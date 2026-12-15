@@ -14,6 +14,11 @@ title_full = "009 इन्द्रके द्वारा त्रिशि
 
 इन्द्रके द्वारा त्रिशिराका वध, वृत्रासुरकी उत्पत्ति, उसके साथ इन्द्रका युद्ध तथा देवताओंकी पराजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु केळलु शल्यनु इंद्र विजयोपाख्यानवन्नु प्रांभिसुवुदु (1-2). त्वष्टनु प्रजापतियागिद्दाग सृष्टिसिद इंद्रद्रोही मग त्रिशिरन तपस्सिनिंद हॆदरिद इंद्रनु अवन प्रलोभनॆगॆ अप्सरॆयरिगॆ आज्ञापिसिदुदु (3-12). प्रयत्निसिदरू अप्सरॆयरु अदरल्लि सोललु चिंतितनाद इंद्रनु वज्रायुधदिंद त्रिशिरनन्नु कॊंदुदु (13-23). ओर्व बडिगन सहायदिंद हतनागि बिद्दिद्द त्रिशिरन शिरगळन्नु कत्तरिसि इंद्रनु स्वर्गक्कॆ मरळिदुदु (24-39). कुपितनाद त्वष्टनु तन्न मगनन्नु कॊंद इंद्रनन्नु कॊल्ललु वृत्रनन्नु सृष्टिसि कळुहिसिदुदु (40-45). वृत्र-इंद्रर युद्धदल्लि इंद्रनु सोललु समालोचनॆ (46-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "009 इन्द्रके द्वारा त्रिशि
 "Yudhishthira said, 'O foremost of monarchs, I wish to know how it was that great and unparalleled misery had to be endured by the illustrious Indra together with his queen.'
 
 "Salya said, 'Listen, O king, to me as I relate this ancient story of the events of former days,--how, O descendant of Bharata, misery befell Indra and his wife. Once Twashtri, the lord of creatures and the foremost of celestials, was engaged in practising rigid austerities. And it is said that from antipathy to Indra he created a son having three heads. And that being of universal form possessed of great lustre hankered after Indra's seat. And possessed of those three awful faces resembling the sun, the moon, and the fire, he read the Vedas with one mouth, drank wine with another, and looked with the third as if he would absorb all the cardinal points. And given to the practice of austerities, and mild being and self-controlled, he was intent upon a life of religious practices and austerities. And his practice of austerities, O subduer of foes, was rigid and terrible and of an exceedingly severe character. And beholding the austerities, courage, and truthfulness of this one possessed of immeasurable energy, Indra became anxious, fearing lest that being should take his place. And Indra reflected, 'How may he be made to addict himself to sensual enjoyments; how may he be made to cease his practice of such rigid austerities? For were the three-headed being to wax strong, he would absorb the whole universe.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजेंद्र! महात्म इंद्रनु भार्यॆयॊडनॆ हेगॆ परम घोर दुःखवन्नु हॊंदिदनु ऎन्नुवुदन्नु तिळियलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _युधिष्ठिरने पूछा—_ राजेन्द्र!
 And it was thus that Indra pondered in his mind; and, O best of Bharata's race, endued with intelligence, he ordered the celestial nymphs to tempt the son of Twashtri. And he commanded them, saying, 'Be quick, and go without delay, and so tempt him that the three-headed being may plunge himself into sensual enjoyment to the utmost extent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “राजन्! भारत! हिंदॆ इंद्रनु भार्यॆयॊडनॆ हेगॆ दुःखवन्नु पडॆदनु ऎन्नुव ई पुरातन इतिहास वृत्तांतवन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् पुरावृत्तमितिहासं पुरातनम्।  
@@ -95,6 +110,11 @@ Furnished with captivating hips, array yourselves in voluptuous attires, and dec
 "Salya continued, 'Commanded by Indra, they then went to the three-headed being. And arriving there, those lovely damsels tempted him with various gestures of love, displaying their fine figures. But engaged in the practice of exceedingly severe austerities, although he looked at them, yet he was not influenced by desire. Of subdued senses he was like the ocean, full to the brim, in gravity. And the nymphs after having tried their best, came back to Indra. And they all with joined hands spoke to the lord of the celestials, saying, 'O, that unapproachable being is incapable of being disturbed by us. O highly gifted being, thou mayst do what now may seem proper to thee.' The high-minded Indra honoured the nymphs and then dismissed them reflecting, O Yudhishthira, solely upon other means of destroying his foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवश्रेष्ठ महातपस्वि त्वष्टनु प्रजापतियागिद्दाग अवनु इंद्रद्रोहदिंद त्रिशिरनॆन्नुव पुत्रनन्नु सृष्टिसिदनष्टॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वष्टा प्रजापतिर्ह्यासीद् देवश्रेष्ठो महातपाः।  
@@ -118,6 +138,11 @@ Furnished with captivating hips, array yourselves in voluptuous attires, and dec
 <details><summary>Ganguli</summary>
 
 And endued with intelligence, he fixed upon a contrivance for destroying the three-headed being.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ विश्वरूपी महाद्युतियु इंद्रन स्थानवन्नु बयसिदनु. सूर्य, चंद्र मत्तु अग्निगळंतिद्द आ मूरु घोर मुखगळवनु ऒंदरिंद वेदगळन्नु पठिसुत्तिद्दनु, ऒंदरिंद सुरॆयन्नु कुडियुत्तिद्दनु मत्तु इन्नॊंदरिंद ऎल्ल दिक्कुगळन्नू कुडिदुबिडुत्तानो ऎन्नुवंतॆ नोडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +185,11 @@ And endued with intelligence, he fixed upon a contrivance for destroying the thr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ तपस्वियु मृदुवू दांतनू आगिद्दु धर्मद तपस्सिनल्लि तॊडगिकॊंडिद्दनु. अरिंदम! अवनु आचरिसलु अतिकष्टवाद महा तीव्र तपस्सन्नु तपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तपस्वी मृदुर्दान्तो धर्मे तपसि चोद्यतः।  
@@ -186,6 +216,11 @@ And endued with intelligence, he fixed upon a contrivance for destroying the thr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ तपोवीर्य, सत्वयुत, अमिततेजसनन्नु नोडि इंद्रनु इवनु इंद्रनागबारदु ऎंदु विषादिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य दृष्ट्वा तपोवीर्यं सत्यं चामिततेजसः।  
@@ -205,6 +240,11 @@ And endued with intelligence, he fixed upon a contrivance for destroying the thr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इवनु भोगगळल्लि तॊडगुवंतॆ हेगॆमाडबेकु? इवनु महातपस्सन्नु तपिसदंतॆ एनु माडबेकु? वर्धिसुत्तिरुव त्रिशिरनु त्रिभुवनवॆल्लवन्नू कबळिसिबिडुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +266,11 @@ And endued with intelligence, he fixed upon a contrivance for destroying the thr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! हीगॆ बहळष्टु योचिसिद बुद्धिमाननु त्वष्टपुत्रन प्रलोभनॆगॆ अप्सरॆयरिगॆ आज्ञापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति संचिन्त्य बहुधा बुद्धिमान् भरतर्षभ।  
@@ -245,6 +290,11 @@ And endued with intelligence, he fixed upon a contrivance for destroying the thr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“त्रिशिरनन्नु कामभोगगळल्लि तॊडगिसि. बेगने होगि क्षिप्रदल्लिये अवनन्नु प्रलोभगॊळिसि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +324,13 @@ And endued with intelligence, he fixed upon a contrivance for destroying the thr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुश्रोणियरे! शृंगारवेषगळन्नु धरिसि मनोहर भावगळिंदॊडगूडि अवनन्नु प्रलोभगॊळिसि मत्तु नन्न भयवन्नु शमनगॊळिसि.
+
+वरांगनॆयरे! नानु अत्मदल्लि अस्वस्थ्यनागिरुवुदन्नु गमनिसिद्देनॆ. अबलॆयरे! ई महाघोर भयवन्नु क्षिप्रदल्लि नाशगॊळिसि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +373,11 @@ And endued with intelligence, he fixed upon a contrivance for destroying the thr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अप्सरॆयरु हेळिदरु: “शक्र! अवनन्नु प्रलोभनगॊळिसलु प्रयतिसुत्तेवॆ. बलनिषूदन! अवनिंद नीनु यावुदे भयवन्नु हॊंदबेकागिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा यत्नं करिष्यामः शक्र तस्य प्रलोभने।  
@@ -347,6 +409,11 @@ _अप्सराएँ बोलीं—_ शक्र! बलनिषू�
 <details><summary>Ganguli</summary>
 
 And he said, 'Let me today hurt my thunderbolt at him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! कण्णुगळिंद ऎल्लवन्नू सुट्टुबिडुवनो ऎंदु कुळितिरुव आ तपोनिधियन्नु प्रलोभगॊळिसलू नावु ऒट्टागि होगुत्तेवॆ. अवनन्नु वशीकरिसलु मत्तु निन्न भयवन्नु कॊनॆगॊळिसलु प्रयत्निसुत्तेवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +450,13 @@ And he said, 'Let me today hurt my thunderbolt at him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “इंद्रनिंद अनुज्ञातराद अवरु त्रिशिरन बळि होदरु. अल्लि आ वरांगनॆयरु विविधभावगळिंद, नृत्यवन्नु मत्तु हागॆये अंग सौष्टववन्नु प्रदर्शिसुत्ता अवनन्नु लोभगॊळिसलु प्रयत्निसिदरु.
+
+आ महातपस्वियु अवरन्नु नोडिदरू हर्षितनागलिल्ल. इंद्रियगळन्नु वशीकरिसि तुंबिद सागरदंतॆ तोरुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -423,6 +497,13 @@ _शल्य बोले—_ राजन्! इन्द्रकी आज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परम यत्नवन्नु माडि अवरु पुनः शक्रन उपस्थितियल्लि बंदु, ऎल्लरू कैमुगिदु देवराजनिगॆ हीगॆ हेळिदरु:
+
+“प्रभो! आ दुर्धर्षनन्नु धैर्यदिंद अलुगाडिसलु शक्यविल्ल. महाभाग! इदर नंतर एनु माडबेको अदन्नु माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तास्तु यत्नं परं कृत्वा पुनः शक्रमुपस्थिताः ॥ १७ ॥  
@@ -453,6 +534,11 @@ _शल्य बोले—_ राजन्! इन्द्रकी आज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महामति शक्रनु अप्सरॆयरन्नु गौरविसि कळुहिसिकॊट्टु आ महात्मन वधॆय उपायवन्नु चिंतिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्पूज्याप्सरसः शक्रो विसृज्य च महामतिः ॥ १९ ॥  
@@ -479,6 +565,11 @@ _शल्य बोले—_ राजन्! इन्द्रकी आज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीर प्रतापवान् धीमान् देवराजनु तुंबा चिंतिसि त्रिशिरन वधॆय कुरितु निश्चयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तूष्णीं चिन्तयन् वीरो देवराजः प्रतापवान् ॥ २० ॥  
@@ -504,6 +595,11 @@ _शल्य बोले—_ राजन्! इन्द्रकी आज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इंदु ई वज्रवन्नु अवन मेलॆ ऎसॆयुत्तेनॆ. इदरिंद अवनु क्षिप्रवागि कॊल्लल्पडुत्तानॆ. ऎष्टे दुर्बलनागिद्द शत्रुवु प्रवृद्धनागुत्तिद्दानॆंदरॆ बलशालियू निर्लक्षिसबारदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +629,13 @@ _शल्य बोले—_ राजन्! इन्द्रकी आज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शास्त्रबुद्धियन्नुपयोगिसि निश्चयिसि वधॆगॆ दृढ मनस्सुमाडिदनु. आग शक्रनु संक्रुद्धनागि अग्नियंतॆ हॊळॆयुत्तिरुव, घोररूपी, भयवन्नुंटुमाडुव वज्रवन्नु त्रिशिरन मेलॆ ऎसॆदनु.
+
+वज्रदिंद जोरागि हॊडॆयल्पट्टु हतनागि अवनु पर्वतशिखरवु मण्णागि नॆलक्कॆ बीळुवंतॆ बिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -566,6 +669,11 @@ _शल्य बोले—_ राजन्! इन्द्रकी आज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु वज्रदिंद हतनागि मलगिद पर्वतदंतिरुवुदन्नु नोडि देवेंद्रनु शांतियन्नु पडॆयलिल्ल. अवनु तेजस्सिनिंद बॆळगुत्तिद्दनु. हतनादरू आ दीप्त तेजस्वियु जीवंतनागिद्दानो ऎंदु तोरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -649,6 +757,11 @@ Even a strong person should not overlook a rising foe, contemptible though he ma
 And thus reflecting upon the lessons inculcated in treatises of learning, he was firmly resolved upon slaying that being. Then Indra, enraged, hurled at the three-headed being his thunderbolt which looked like fire and was terrible to behold, and which inspired dread. And forcibly struck by that thunderbolt, he was slain and fell down, as falls on the earth the loosened summit of a hill. And beholding him slain by the thunderbolt, and lying down huge as a hill, the chief of the celestials found no peace, and felt as if scorched by the effulgent appearance of the dead; for though slain, he had a blazing and effulgent appearance and looked like one alive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भयक्कॆ सिलुकिद शचीपतियु आग अल्लिगॆ बंद बडिगनन्नु नोडिदनु. तक्षणवे पाकशासननु अवनिगॆ हेळिदनु: “बेगने इवन शिरगळन्नु कत्तरिसु. नन्न मातिनंतॆ माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदरण्यं महाराज यत्रास्तेऽसौ निपातितः।  
@@ -675,6 +788,11 @@ And thus reflecting upon the lessons inculcated in treatises of learning, he was
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बडिगनु हेळिदनु: “इवन भुजगळु तुंबा दॊड्डवु. ई गरगसॆयिंद अदु तुंडागुवुदिल्ल. ऒळ्ळॆयवरु अल्लगळॆयुव कॆलसवन्नु माडलू ननगॆ इष्टविल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -711,6 +829,11 @@ _बढ़ईने कहा—_ इसके कंधे तो बड़े 
 And, strange to say, though lifeless, his heads seemed to be alive as they were beheld lying low on the field.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “हॆदरबेड! बेगनॆ नानु हेळिदंतॆ माडु. नन्न प्रसाददिंद निन्न गरगसवु वज्रकल्पवागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा भैस्त्वं शीघ्रमेतद् वै कुरुष्व वचनं मम।  
@@ -735,6 +858,11 @@ _इन्द्रने कहा—_ बढ़ई! तू भय न कर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बडिगनु हेळिदनु: “इंदु ई घोरकर्मवन्नु माडिरुव नीनु यारॆंदु नानु तिळियबेकु? इदन्नु केळलु बयसुत्तेनॆ. सत्यवन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -761,6 +889,11 @@ _बढ़ईने पूछा—_ आज इस प्रकार भया�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “नानु देवराज इंद्र. इदु निनगॆ तिळिदिरलि. नानु हेळिदहागॆ नीनु माडुत्तीयॆ. बडिग! विचारमाडबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमिन्द्रो देवराजस्तक्षन् विदितमस्तु ते।  
@@ -785,6 +918,11 @@ _इन्द्रने कहा—_ बढ़ई! तुझे मालू�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बडिगनु हेळिदनु: “शक्र! ई क्रूर कर्मदिंद नीनु हेगॆ ताने परितपिसुत्तिल्ल? ई ऋषिपुत्रनन्नु कॊंदु निनगॆ हेगॆ ब्रह्महत्यॆय भयविल्ल?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +949,11 @@ _बढ़ईने कहा—_ देवराज! इस क्रूर क
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “ई रीति कॆट्टद्दागि नडॆदुकॊंडिद्दुदक्कॆ पावनगॊळ्ळलु नानु अनंतर धर्मदिंद नडॆदुकॊळ्ळुत्तेनॆ. ई महावीर्यवंतनु नन्न शत्रुवागिद्दनु. नन्न वज्रदिंद हतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्चाद् धर्मं चरिष्यामि पावनार्थं सुदुश्चरम्।  
@@ -831,6 +974,11 @@ _इन्द्रने कहा—_ यह मेरा महान् श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बडिग! ईगलू कूड नानु उद्विग्ननागिद्देनॆ. इवनिंद ईगलू भयगॊळ्ळुत्तेनॆ. बेगनॆ इवन शिरगळन्नु कत्तरिसु. निनगॆ अनुग्रहवन्नु माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्यापि चाहमुद्विग्नस्तक्षन्नस्माद् बिभेमि वै।  
@@ -850,6 +998,11 @@ _इन्द्रने कहा—_ यह मेरा महान् श�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञगळल्लि मानवरु पशुविन शिरोभागवन्नु निनगॆ नीडुत्तारॆ. बडिग! ई अनुग्रहवन्नु नानु निनगॆ नीडुत्तिद्देनॆ. ननगॆ प्रियवादुदन्नु बेग माडु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -876,6 +1029,11 @@ _इन्द्रने कहा—_ यह मेरा महान् श�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “आग महेंद्रन ई मातन्नु केळिद बडिगनु तक्षणवे त्रिशिरन तलॆगळन्नु कॊडलियिंद तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु तक्षा स महेन्द्रवचनात् तदा।  
@@ -896,6 +1054,11 @@ _शल्य कहते हैं—_ राजन्! यह सुनकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तलॆगळन्नु तुंडरिसलु त्रिशिरगळिंद बहळष्टु गिळिगळु, कोगिलॆगळु मत्तु गुब्बिगळु हॊरहारि बंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृत्तेषु ततस्तेषु निष्क्रामन्नण्डजास्त्वथ ।  
@@ -915,6 +1078,11 @@ _शल्य कहते हैं—_ राजन्! यह सुनकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव बायियिंद वेदगळन्नु पठिसुत्तिद्दनो मत्तु सोमवन्नु कुडियुत्तिद्दनो आ बायियिंद ऒंदेसमनॆ कपिंजलगळु हारिबंदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -942,6 +1110,11 @@ _शल्य कहते हैं—_ राजन्! यह सुनकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! यावुदरिंद दिक्कुगळॆल्लवन्नू कुडिदुबिडुववनंतॆ नोडुत्तिद्दनो आ मुखदिंद बहळष्टु कोगिलॆगळु हॊरबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन सर्वा दिशो राजन् पिबन्निव निरीक्षते।  
@@ -968,6 +1141,11 @@ _शल्य कहते हैं—_ राजन्! यह सुनकर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! यावुदरिंद सुरापान माडुत्तिद्दनो त्रिशिरन आ मुखदिंद गुब्बि-गिडुगगळु हॊरबंदवु
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् सुरापं तु तस्यासीद् वक्त्रं त्रिशिरसस्तदा।  
@@ -987,6 +1165,11 @@ _शल्य कहते हैं—_ राजन्! यह सुनकर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तलॆगळु तुंडरिसल्पडलु मघवतनु विज्वरनादनु. संतोषगॊंडु त्रिदिवक्कॆ होगि स्वगृहवन्नु सेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1056,6 +1239,11 @@ And exceedingly afraid of that lustre, Indra remained plunged in thought. And at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापति त्वष्टनु शक्रनिंद तन्न मगनु हतनादुदन्नु केळि क्रोधदिंद कण्णुगळु कॆंपागलु हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेने कृतार्थमात्मानं हत्वा शत्रुं सुरारिहा।  
@@ -1088,6 +1276,11 @@ And exceedingly afraid of that lustre, Indra remained plunged in thought. And at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“तपस्सन्नु तपिसुत्तिरुव, नित्यवू क्षांत, दांत मत्तु जितेंद्रियनागि अनापराधियागिद्द नन्न पुत्रनन्नु यारु हिंसिसिद्दानो आ शक्रन वधॆगागि नानु वृत्रनन्नु उत्पादिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तप्यमानं तपो नित्यं क्षान्तं दान्तं जितेन्द्रियम्।  
@@ -1115,6 +1308,11 @@ _त्वष्टाने कहा—_ मेरा पुत्र सद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न वीर्यवन्नु मत्तु तपस्सिन महाबलवन्नु लोकगळु नोडलि! दुरात्म पापचेतन देवेंद्रनू इदन्नु नोडलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1144,6 +1342,11 @@ _त्वष्टाने कहा—_ मेरा पुत्र सद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ सुमहायश कृद्धतपस्वियु नीरन्नु मुट्टि, अग्नियल्लि आहुतियन्नु हाकि घोर वृत्रनन्नु उत्पादिसि हेळिदनु: “इंद्रशत्रुवे! नन्न तपस्सिन प्रभावदिंद विवर्धनागु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च पश्यतु देवेन्द्रो दुरात्मा पापचेतनः।  
@@ -1171,6 +1374,11 @@ _त्वष्टाने कहा—_ मेरा पुत्र सद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्य-अग्नियर सरिसमनाद अवनु दिववन्नु स्तब्धगॊळिसि बॆळॆदनु. कालसूर्यनंतॆ मेलॆद्दु “एनु माडलि?” ऎंदु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवर्धत दिवं स्तब्ध्वा सूर्यवैश्वानरोपमः।  
@@ -1197,6 +1405,11 @@ _त्वष्टाने कहा—_ मेरा पुत्र सद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“इंद्रनन्नु कॊल्लु!” ऎंदु हेळि अवनु त्रिदिवक्कॆ तॆरळिदनु. आग वृत्र-वासवर नडुवॆ युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रं जहीति चाप्युक्तो जगाम त्रिदिवं ततः।  
@@ -1218,6 +1431,11 @@ _त्वष्टाने कहा—_ मेरा पुत्र सद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग वृत्रनु वीर शतक्रतु देवेंद्रनन्नु हिडिदनु. अवनन्नु जोरागि तिरुगिसि क्रोधसमन्वितनाद वृत्रनु नुंगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1247,6 +1465,13 @@ _त्वष्टाने कहा—_ मेरा पुत्र सद�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृत्रनिंद शक्रनु नुंगल्पडलु महासत्वशाली त्रिदशरु संभ्रांतरागि वृत्रनाशिनी जृंभिकॆ (आकळिकॆ) यन्नु सृष्टिसिदरु.
+
+वृत्रनु आकळिसलु बायि तॆरॆदाग बलसूदननु तन्न अंगांगगळन्नु संक्षिप्तगॊळिसि हॊरबंदनु. अंदिनिंद लोकदल्लि जृंभिकॆयु प्राणिगळल्लि संश्रितळादळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1278,6 +1503,11 @@ _त्वष्टाने कहा—_ मेरा पुत्र सद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हॊरबंदुदन्नु नोडिद ऎल्ल सुररू संतुष्टरादरु. आग पुनः वृत्र-वासवर नडुवॆ युद्धवु प्रारंभवायितु. भरतर्षभ! आ घोर महायुद्धवु तुंबा समयदवरॆगॆ नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहृषुश्च सुराः सर्वे शक्रं दृष्ट्वा विनिःसृतम्।  
@@ -1303,6 +1533,11 @@ _त्वष्टाने कहा—_ मेरा पुत्र सद�
 <details><summary>Ganguli</summary>
 
 And they all consulted with the saints, O descendant of Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि तन्न मत्तु त्वष्टन तपोबलदिंद बलसमन्वित वृत्रनु वर्धिसि अवनदे मेल्गैयागलु शक्रनु हिंदॆ सरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1335,6 +1570,13 @@ And they all consulted with the saints, O descendant of Bharata.
 And they deliberated as to what was proper to be done, and were overwhelmed with dread. And seated on the top of the Mandara mountain, and bent on killing Vritra, they only bethought themselves of Vishnu, the indestructible one.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हिंदॆ सरियलु देवतॆगळु परम विषादगॊंडरु. शक्रन जॊतॆगॆ अवरू कूड त्वष्टन तेजस्सिनिंद विमोहितरादरु. भारत! आग अवरॆल्लरू मुनिगळन्नु कूडि मंत्रालोचनॆगैदरु.
+
+राजन्! एनु माडबेकु ऎंदु चिंतिसि भयमोहितरागि, वृत्रन वधॆयन्नु बयसिद ऎल्लरू महात्म, अव्यय, मंदराग्रदल्लि कुळितिरुव विष्णुवन्नु नॆनॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेत्य सह शक्रेण त्वष्टुस्तेजोविमोहिताः।  
@@ -1347,6 +1589,11 @@ And they deliberated as to what was proper to be done, and were overwhelmed with
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! त्वष्टाके तेजसे मोहित हुए सब देवता देवराज इन्द्र तथा ऋषियोंसे मिलकर सलाह करने लगे कि अब हमें क्या करना चाहिये? राजन्! भयसे मोहित हुए सब देवता बहुत देरतक सोच-विचार करके मन-ही-मन अविनाशी परमात्मा भगवान् विष्णुकी शरणमें गये और वे वृत्रासुरके वधकी इच्छासे मन्दराचलके शिखरपर ध्यानस्थ होकर बैठ गये॥५८-५९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि इंद्रविजयदल्लि ऒंभत्तनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

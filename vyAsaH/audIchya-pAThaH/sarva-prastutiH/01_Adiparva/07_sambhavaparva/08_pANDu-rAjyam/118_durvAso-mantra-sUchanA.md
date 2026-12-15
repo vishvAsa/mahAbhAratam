@@ -22,6 +22,11 @@ title_full = "118 पाण्डुका अनुताप, संन्य�
 
 पाण्डुका अनुताप, संन्यास लेनेका निश्चय तथा पत्नियोंके अनुरोधसे वानप्रस्थ-आश्रममें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पश्चात्तापगॊंड पांडुवु परिव्राजकन जीवनवन्नु तन्नदागिसिकॊंडिदुदु (1-21). तानु वनवन्नु सेरिदॆनॆंब संदेशवन्नु चूडामणि-अंगदगळे मॊदलाद राजवस्तुगळॊडनॆ पांडुवु हस्तिनापुरिगॆ कळुहिसुवुदु (22-41). पत्नियरॊंदिगॆ पांडुवु शतशृंगवन्नु सेरि तपस्सन्नाचरिसिदुदु (42-45).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "118 पाण्डुका अनुताप, संन्य�
 <details><summary>Ganguli</summary>
 
 (Sambhava Parva continued)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तम्म बांधवन सावो ऎन्नुवंथ आ जिंकॆय साविनिंद शोकार्त राज मत्तु अवन पत्नियरु रोदिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुवु हेळिदनु: “सत्यवंतर कुलदल्लि हुट्टिदवरू कूड कामजालविमोहितरागि दुर्गतियन्नु तरुवंथह कृत्यगळन्नु माडि तम्म अंत्यवन्नु तावे तंदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सतामपि कुले जाताः कर्मणा बत दुर्गतिम्।  
@@ -103,6 +118,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टिनिंद सदा धर्मात्मनागिद्द नन्न तंदॆयु कामात्मनागिद्दुदरिंदले बाल्यदल्लिये जीवितांतवन्नु पडॆदनु ऎंदु केळिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +149,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 "Vaisampayana said, 'After the death of that deer, king Pandu with his wives was deeply afflicted and wept bitterly. And he exclaimed, 'The wicked, even if born in virtuous families, deluded by their own passions, become overwhelmed with misery as the fruit of their own deeds. I have heard that my father, though begotten by Santanu of virtuous soul, was cut off while still a youth, only because he had become a slave to his lust. In the soil of that lustful king, the illustrious Rishi Krishna-Dwaipayana himself, of truthful speech, begot me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ कामात्म राजन क्षेत्रदल्लिये सत्यवाग्मि साक्षात् भगवान् ऋषि कृष्णद्वैपायननु नन्नन्नु हुट्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कामात्मनः क्षेत्रे राज्ञः संयतवागृषिः।  
@@ -148,6 +173,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अंथह जन्मवन्नु पडॆदवनागिद्दरू नानु इंदु बुद्धिव्यसनगॊंडु अधमनागि देवत्ववन्नु त्यजिसि दुरात्मनागि बेटॆयल्लि तॊडगिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +207,11 @@ _पाण्डु बोले—_ खेदकी बात है कि श
 <details><summary>Ganguli</summary>
 
 A son though I am of such a being, with my wicked heart wedded to vice, I am yet leading a wandering life in the woods in the chase of the deer. Oh, the very gods have forsaken me! I shall seek salvation now. The great impediments to salvation are the desire to beget children, and other concerns of the world. I shall now adopt the Brahmacharya mode of life and follow in the imperishable wake of my father. I shall certainly bring my passions under complete control by severe ascetic penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न आ अव्यय तंदॆयंतॆ नानू कूड बंधनवे महा व्यसनवॆंदु तिळिदु मोक्षवन्नु अरसुत्तेनॆ. सुवृत्तियन्ने अनुसरिसुत्तेनॆ. नन्नन्नु नानु अतीव तपस्सिनल्लि ऒळगूडिसिकॊंडु निस्संशयवागियू नन्नन्नु त्यजिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +249,11 @@ A son though I am of such a being, with my wicked heart wedded to vice, I am yet
 <details><summary>Ganguli</summary>
 
 Forsaking my wives and other relatives and shaving my head, alone shall I wander over the earth, begging for my subsistence from each of these trees standing here. Forsaking every object of affection and aversion, and covering my body with dust, I shall make the shelter of trees or deserted houses my home.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ई भूमियल्लि एकांगियागि, ऒंदॊंदु दिनवू ऒंदॊंदु मरदडियल्लि, मुनिगळंतॆ मुंडन माडिकॊंडु, भिक्षॆ बेडुत्ता अलॆयुत्तेनॆ. धूळिनिंद तुंबिकॊंडु, यारू वासिसदिद्द मनॆगळल्लि अथवा मरदडियन्ने हासिगॆयन्नागि माडि वासिसुत्तेनॆ. प्रिय-अप्रियवादुदॆल्लवन्नू त्यजिसुत्तेनॆ. शोचिसुवुदू इल्ल, संतोषपडुवुदू इल्ल. निंदॆ मत्तु आत्मसंस्तुतिगळॆरडन्नू ऒंदे समानवागि काणुत्तेनॆ. यारिगू आशीर्वदिसुवुदिल्ल, यारिगू नमस्करिसुवुदिल्ल. ननगॆ याव आय्कॆगळन्नू इट्टुकॊळ्ळुवुदिल्ल, नन्नदॆन्नुवुदु यावुदू इरुवुदिल्ल. नानु यारन्नू कीळुभावदिंद नोडुवुदिल्ल, मत्तु यार मेलू सिट्टागुवुदिल्ल. सर्वभूत हितदल्लि निरतनागि नित्यवू प्रसन्नवदननागिरुत्तेनॆ. चलिसुव मत्तु चलिसदे इरुव नाल्कू प्रकारद भूतगळ्यावुवन्नू कडॆगाणिसदे, उसिराडुव ऎल्ल जीविगळू नन्नदे मक्कळॆंदु तिळिदु समनागि काणुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,6 +412,11 @@ I shall not mock anybody, nor shall I knit my brows at any one, but shall be eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु ऒम्मॆ एळे एळु कुटुंबगळिगॆ भिक्षॆगॆंदु होगुत्तेनॆ. अल्लि भिक्षॆ दॊरकदिद्दरू, अथवा ननगॆ हसिवॆयागिद्दरू हॆच्चिन मनॆगळिगॆ होगुवुदिल्ल. स्वल्पवादरू सरि, मॊदल बारि अवरु ऎष्टु कॊडुत्तारो अष्टन्ने स्वीकरिसुत्तेनॆ. प्रतिनित्यवू भिक्षॆ सिक्किदरू सिक्कदिद्दरू एळु मनॆगळिगिंथ हॆच्चु मनॆगळिंद भिक्षॆ बेडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असम्भवे वा भैक्ष्यस्य चरन्ननशनान्यपि।  
@@ -421,6 +466,13 @@ I shall not mock anybody, nor shall I knit my brows at any one, but shall be eve
 But on the contrary, preserve an equality of behaviour towards all, as if they were, my own children. Once a day shall I beg of five or ten families at the most, and if I do not succeed in obtaining alms, I shall then go without food. I shall rather stint myself than beg more than once of the same person. If I do not obtain anything after completing my round of seven or ten houses, moved by covetousness, I shall not enlarge my round. Whether I obtain or fail to obtain alms. I shall be equally unmoved like a great ascetic. One lopping off an arm of mine with a hatchet, and one smearing another arm with sandal-paste, shall be regarded by me equally.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बनु नन्न भुजवन्नु खड्गदिंद कत्तरिसिदरॆ मत्तु इन्नॊब्बनु नन्न भुजक्कॆ चंदनवन्नु लेपिसिदरॆ, अवरिब्बरल्लि यारन्नू नानु ऒळ्ळॆयवनु अथवा कॆट्टवनॆंदु परिगणिसुवुदिल्ल.
+
+नानु जीवंतवागिरुवुदक्कागली अथवा सायुवुदक्कागली एनन्नू माडुवुदिल्ल. हागॆये मरणवागली जीवनवागली यावुदन्नू दूरविडुवुदिल्ल अथवा बरमाडिकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वास्यैकं तक्षतो बाहुं चन्दनेनैकमुक्षतः।  
@@ -459,6 +511,13 @@ But on the contrary, preserve an equality of behaviour towards all, as if they w
 <details><summary>Ganguli</summary>
 
 I shall not wish prosperity to the one or misery to the other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रति क्षणगळल्लियू जीविसिरुववरु तम्म अभ्युदयक्कागि माडुव ऎल्ल कर्मगळन्नू दाटि निल्लुत्तेनॆ.
+
+आ ऎल्ल अवस्थॆगळल्लियू सर्व इंद्रियक्रियॆगळन्नु परित्यजिसुत्तेनॆ. ऎल्लवन्नु परित्यजिसि धर्मात्मनागि आत्म कल्मशवन्नु तॊळॆदुकॊळ्ळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +564,11 @@ I shall not wish prosperity to the one or misery to the other.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व पाप निर्मुक्तनागि सर्व अनुराग व्यतीतनागि, यावुदर वशक्कू सिगदवनागि, ऎल्लियू निल्लदवनागि, गाळिय धर्मवन्ने नन्न धर्मवन्नागिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्मुक्तः सर्वपापेभ्यो व्यतीतः सर्ववागुराः।  
@@ -540,6 +604,11 @@ I shall not wish prosperity to the one or misery to the other.
 I shall not be pleased with life or displeased with death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति सततवागि वर्तिसुत्ता इदे प्रकारदल्लि नडॆदुकॊंडु निर्भय मार्गदल्लिद्दु देहवन्नु धरिसिकॊंडिरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतया सततं धृत्या चरन्नेवंप्रकारया।  
@@ -570,6 +639,11 @@ I shall not be pleased with life or displeased with death.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर्यवन्नु कळॆदुकॊंड नानु वीर्यवर्जितनागि, स्वधर्मदिंद यावागलू काडल्पट्टु काम सुखवन्नु हॊंदुव नायिय मार्गदल्लि चलिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -612,6 +686,11 @@ I shall not be pleased with life or displeased with death.
 I shall neither desire to live nor to die.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्कृतनागिरलि अथवा असत्कृतनागिरलि, हसिविन कण्णुगळिंद बेरॆ दारियन्नु यारु अनुसरिसुत्तानो आ कामात्मनु नायिगळु नडॆदुहोगुव मार्गदल्लि नडॆदंतागुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृतोऽसत्कृतो वापि योऽन्यं कृपणचक्षुषा।  
@@ -648,6 +727,11 @@ I shall neither desire to live nor to die.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “दुःखार्तनागि हीगॆ हेळिद नृपनु निट्टुसिरु बिडुत्ता कुंति मत्तु माद्रियरन्नु नोडि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा सुदुःखार्तो निःश्वासपरमो नृपः।  
@@ -683,6 +767,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Washing my heart of all sins, I shall certainly transcend those sacred rites productive of happiness, that men perform in auspicious moments, days, and periods. I shall also abstain from all acts of religion and profit and also those that lead to the gratification of the senses. Freed from all sins and snares of the world, I shall be like the wind subject to none. Following the path of fearlessness and bearing myself in this way I shall at last lay down my life. Destitute of the power of begetting children, firmly adhering to the line of duty I shall not certainly deviate therefrom in order to tread in the vile path of the world that is so full of misery. Whether respected or disrespected in the world that man who from covetousness casteth on others a begging look, certainly behaveth like a dog. (Destitute as I am of the power of procreation, I should not certainly, from desire of offspring, solicit others to give me children).'
 
 "Vaisampayana continued, 'The king, having thus wept in sorrow, with a sigh looked at his two wives Kunti and Madri, and addressing them said, 'Let the princess of Kosala (my mother), Vidura, the king with our friends, the venerable Satyavati, Bhishma, the priests of our family, illustrious Soma-drinking Brahmanas of rigid vows and all elderly citizens depending on us be informed, after being prepared for it, that Pandu hath retired into the woods to lead a life of asceticism.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कौसल्यॆ, क्षत्त विदुर, राज मत्तु ऎल्ल बंधुगळिगू, आर्या सत्यवती, भीष्म, मत्तु राज पुरोहितरिगू, महात्म, सोमरस सेविसिद, संशितव्रत ब्राह्मणरिगू, नम्म आश्रयदल्लि वासिसुत्तिरुव पौरवृद्धरिगू, ऎल्लरिगू पांडुवु वनवन्नु सेरिदनु ऎंदु तिळिसि हेळि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -727,6 +816,11 @@ Washing my heart of all sins, I shall certainly transcend those sacred rites pro
 Hearing these words of their lord who had set his heart on a life of asceticism in the woods, both Kunti and Madri addressed him in these proper words, 'O bull of Bharata's race, there are many other modes of life which thou canst adopt and in which thou canst undergo the severest penances along with us, thy wedded wives--in which for the salvation of thy body (freedom from re-birth), thou mayest obtain heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनवासदल्लि धृढमनस्सन्निट्टिद्द पतिय ई मातुगळन्नु केळिद कुंति मत्तु माद्रि ईर्वरू ऒंदे उत्तरवन्नित्तरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निशम्य वचनं भर्तुर्वनवासे धृतात्मनः।  
@@ -757,6 +851,11 @@ Hearing these words of their lord who had set his heart on a life of asceticism 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भरतर्षभ! निन्न धर्मपत्नियराद नम्मिब्बर जॊतॆगूडि इदन्नु शक्यमाडिसिकॊडुवंथ इन्नू बेरॆ आश्रमगळु इवॆ. इदरिंदलू नीनु महा तपस्सन्नु माडि निस्संशयवागियू स्वर्गवन्नु पडॆयलु सार्थकनागुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -814,6 +913,11 @@ We also, in the company of our lord, and for his benefit, controlling our passio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म ऎल्ल इंद्रियगळन्नू हिडितदल्लिट्टुकॊंडु, पतिय लोकदल्लिये परायणरागिरुत्तेवॆ. काम सुखवन्नु त्यजिसि नावू कूड कठिण तपस्सन्नु कैगॊळ्ळुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणिधायेन्द्रियग्रामं भर्तृलोकपरायणे ।  
@@ -845,6 +949,11 @@ We also, in the company of our lord, and for his benefit, controlling our passio
 O king, O thou of great wisdom, if thou abandonest us, we shall then this very day truly depart from this world.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! महाप्राज्ञ! नीनु नम्मन्नु त्यजिसिदरॆ नावु इंदे नम्म जीवनवन्नु कॊनॆगॊळिसुत्तेवॆ ऎन्नुवुदरल्लि संशयवे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि चावां महाप्राज्ञ त्यक्ष्यसि त्वं विशाम्पते।  
@@ -870,6 +979,11 @@ O king, O thou of great wisdom, if thou abandonest us, we shall then this very d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुवु हेळिदनु: “धर्मसंहितगळल्लि हेळिदंतॆ नीवु इदरल्लिये हठवन्निट्टिद्दरॆ, नन्न तंदॆय अव्यय नडतॆयन्ने नन्नदागिसिकॊंडु अनुसरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि व्यवसितं ह्येतद् युवयोर्धर्मसंहितम्।  
@@ -893,6 +1007,11 @@ _पाण्डुने कहा—_ देवियो! यदि तुम 
 <details><summary>Ganguli</summary>
 
 Pandu replied, 'If, indeed, this your resolve springeth from virtue, then with you both I shall follow the imperishable path of my fathers. Abandoning the luxuries of cities and towns, clad in barks of trees, and living on fruits and roots, I shall wander in deep woods, practising the severest penances. Bathing morning and evening, I shall perform the homa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ग्रामद सुखाचारगळन्नु त्यजिसि, महा तपस्सन्नु तपिसुत्तेनॆ; वल्कलवन्नु धरिसि, फलमूलगळन्नु तिंदु महावनदल्लि संचरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -920,6 +1039,11 @@ Pandu replied, 'If, indeed, this your resolve springeth from virtue, then with y
 I shall reduce my body by eating very sparingly and shall wear rags and skins and knotted locks on my head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळिग्गॆ-सायंकाल ऎरडू हॊत्तु अग्नियल्लि आहुति नीडुत्तेनॆ; कृशनागिद्दु, मित आहारवन्नु सेविसिकॊंडु, चर्मवन्नु धरिसि, जटाधरनागि इरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नौ जुह्वन्नुभौ कालावुभौ कालावुपस्पृशन्।  
@@ -941,6 +1065,11 @@ I shall reduce my body by eating very sparingly and shall wear rags and skins an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+छळि, गाळि, बिसिगळन्नु सहिसिकॊंडु, हसिवु, बायारिकॆ, मत्तु आयासगळन्नु परिगणिसदे, दुष्कर तपस्सन्नु माडि ई शरीरवन्नु शोषिसुत्तेनॆ; एकांतशीलनागि, हण्णु मत्तु कायिगळन्नु सेविसुत्ता, पितृगळिगॆ, देवतॆगळिगॆ, वनदल्लिरुववुगळिगॆ, शब्धगळिगॆ मत्तु नीरिगॆ तर्पणॆगळन्नु नीडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -987,6 +1116,11 @@ I shall reduce my body by eating very sparingly and shall wear rags and skins an
 Exposing myself to heat and cold and disregarding hunger and thirst, I shall reduce my body by severe ascetic penances, I shall live in solitude and I shall give myself up to contemplation; I shall eat fruit, ripe or green, that I may find. I shall offer oblations to the Pitris (manes) and the gods with speech, water and the fruits of the wilderness. I shall not see, far less harm, any of the denizens of the woods, or any of my relatives, or any of the residents of cities and towns. Until I lay down this body, I shall thus practise the severe ordinances of the Vanaprastha scriptures, always searching for severer ones that they may contain.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वानप्रस्थ स्वीकरिसिद जनर दर्शनवु कुलवासिगळ्यारन्नू दुःखक्कॊळमाडुवुदिल्ल. इन्नु ग्रामवासिगळु हेगॆ दुःखक्कॊळगागुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वानप्रस्थजनस्यापि दर्शनं कुलवासिनाम् ।  
@@ -1011,6 +1145,11 @@ Exposing myself to heat and cold and disregarding hunger and thirst, I shall red
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति नानु अरण्यशास्त्रदल्लि हेळिदंथ उग्रानुग्रतर विधिगळन्नु स्वीकरिसि, अवुगळिंद नन्न ई देहवन्नु कॊनॆगॊळ्ळिसुवुदन्नु आकांक्षिसुत्तिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1044,6 +1183,11 @@ Exposing myself to heat and cold and disregarding hunger and thirst, I shall red
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति तन्न बार्यॆयरिगॆ हेळिद आ कौरव वंशज राजनु तन्न चूडामणि, अंगद, कुंडल, बॆलॆबाळुव वस्त्र, मत्तु स्त्रीयर आभरणगळन्नु तॆगॆदिट्टनु. ऎल्लवन्नु विप्ररिगित्तु पांडुवु हेळिदनु: “नागपुरक्कॆ होगि पांडुवु वनवन्नु सेरिदनु ऎंदु हेळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा भार्ये ते राजा कौरवनन्दनः।  
@@ -1075,6 +1219,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'The Kuru king, having said this unto his wives, gave away to Brahmanas the big jewel in his diadem, his necklace of precious gold, his bracelets, his large ear-rings, his valuable robes and all the ornaments of his wives. Then summoning his attendants, he commended them, saying, 'Return ye to Hastinapura and proclaim unto all that Pandu with his wives hath gone into the woods, foregoing wealth, desire, happiness, and even sexual appetite.' Then those followers and attendants, hearing these and other soft words of the king, set up a loud wail, uttering, 'Oh, we are undone!' Then with hot tears trickling down their cheeks they left the monarch and returned to Hastinapura with speed carrying that wealth with them (that was to be distributed in charity).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्थ, काम, मत्तु रतिसुखवन्नु त्यजिसि ऎल्लवन्नू बिट्टु तन्न पत्नियरॊंदिगॆ कुरुपुंगवनु वनवन्नु सेरिदनॆंदु हेळि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1115,6 +1264,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Then Dhritarashtra, that first of men, hearing from them everything that had happened in the woods, wept for his brother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भरतसिंहन अनुयात्रि मत्तु परिचारकरु ई मातुगळन्नु केळि बेरॆ बेरॆ करुणाजनक मातुगळिंद घोर आर्तस्वरगळल्लि “हा! हा!” ऎंदु रोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्यानुयातारस्ते चैव परिचारकाः ॥ ४१ ॥  
@@ -1148,6 +1302,11 @@ Then Dhritarashtra, that first of men, hearing from them everything that had hap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बिसि कण्णीरु सुरिसुत्ता, आ महीपतियन्नु बीळ्कॊंडु, आदष्टु बेगने नागपुरक्कॆ अवन संदेशवन्नु कॊंडॊय्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1188,6 +1347,11 @@ Then Dhritarashtra, that first of men, hearing from them everything that had hap
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महावनदल्लि नडॆदुदॆल्लवन्नू यथावत्तागि केळिद नरश्रेष्ठ धृतराष्ट्रनु पांडुविन कुरितु शोचिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1239,6 +1403,11 @@ He brooded over his affliction continually, little relishing the comfort of beds
 "Meanwhile, the Kuru prince Pandu (after sending away his attendants) accompanied by his two wives and eating fruits and roots went to the mountains of Nagasata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव राजपुत्र पांडुवादरू फलमूलगळन्नु सेविसुत्ता तन्न भार्यॆयरन्नॊडगूडि नागसभगिरिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजपुत्रस्तु कौरव्य पाण्डुर्मूलफलाशनः ।  
@@ -1262,6 +1431,11 @@ He brooded over his affliction continually, little relishing the comfort of beds
 <details><summary>Ganguli</summary>
 
 He next went to Chaitraratha, and then crossed the Kalakuta, and finally, crossing the Himavat, he arrived at Gandhamadana. Protected by Mahabhutas, Siddhas, and great Rishis, Pandu lived, O king, sometimes on level ground and sometimes on mountain slopes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु चैत्ररथवन्नु सेरि, वारिशेणियन्नु दाटि, हिमालयवन्नू दाटि, गंधमादनवन्नु सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1291,6 +1465,20 @@ He next went to Chaitraratha, and then crossed the Kalakuta, and finally, crossi
 He then journeyed on to the lake of Indradyumna, whence crossing the mountains of Hansakuta, he went to the mountain of hundred peaks (Sata-sringa) and there continued to practise ascetic austerities.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महा भूत सिद्धरु मत्तु परम ऋषिगळिंद रक्षित आ सम विषम प्रदेशदल्लि राजनु वासिसिदनु.
+
+इंद्रद्युम्न सरोवरवन्नु सेरि, हंसकूटवन्नु दाटि, शतशृंगदल्लि महाराजनु तपस्सिनल्लि तॊडगिदनु.”
+
+
+
+
+
+
+[^]: सहितः ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्ष्यमाणो महाभूतैः सिद्धैश्च परमर्षिभिः।  
@@ -1302,6 +1490,11 @@ He then journeyed on to the lake of Indradyumna, whence crossing the mountains o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! उस समय महाभूत, सिद्ध और महर्षिगण उनकी रक्षा करते थे। वे ऊँची-नीची जमीनपर सो लेते थे। इन्द्रद्युम्न सरोवरपर पहुँचकर तथा उसके बाद हंसकूटको लाँघते हुए वे शतशृंग पर्वतपर जा पहुँचे। जनमेजय! वहाँ वे तपस्वी-जीवन बिताते हुए भारी तपस्यामें संलग्न हो गये॥४९-५०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि पांडुचरित ऎन्नुव नूराहत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

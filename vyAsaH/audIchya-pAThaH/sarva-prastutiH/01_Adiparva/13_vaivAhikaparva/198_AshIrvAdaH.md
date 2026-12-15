@@ -20,6 +20,11 @@ title_full = "198 कुन्तीका द्रौपदीको उपद
 
 कुन्तीका द्रौपदीको उपदेश और आशीर्वाद तथा भगवान् श्रीकृष्णका पाण्डवोंके लिये उपहार भेजना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदिगॆ कुंतिय आशीर्वाद (1-12). कृष्णनु पांडवरिगॆ उडुगॊरॆगळन्नित्तुदु (13-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "198 कुन्तीका द्रौपदीको उपद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पांडवर जॊतॆ सेरिकॊंड द्रुपदनिगॆ यार भयवू, देवतॆगळ भयवू उळियलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -67,6 +77,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'King Drupada, after his alliance with the Pandavas, had all his fears dispelled. Indeed, the monarch no longer stood in fear even of the gods. The ladies of the illustrious Drupada's household approached Kunti and introduced themselves unto her, mentioning their respective names, and worshipped her feet with heads touching the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म द्रुपदन नारियरु कुंतिय बळिबंदु तम्म तम्म हॆसरुगळन्नु हेळिकॊंडु तम्म नॆत्तियन्नु अवळ पादगळिगॆ मुट्टिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीमासाद्य ता नार्यो द्रुपदस्य महात्मनः।  
@@ -86,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रेष्मॆय वस्त्रगळन्नु धरिसिद, मांगल्यवन्नु धरिसिद कृष्णॆयू कूड तन्न अत्तॆगॆ नमस्करिसि कै मुगिदु निंतुकॊंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +143,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Krishna also, attired in red silk and her wrists still encircled with the auspicious thread, saluting her mother-in-law with reverence, stood contentedly before her with joined palms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथॆयु तन्न रूपलक्षणसंपन्नॆ, शीलाचारसमन्वितॆ सॊसॆ द्रौपदिगॆ प्रीतियिंद आशीर्वचनगळन्नित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपलक्षणसम्पन्नां शीलाचारसमन्विताम् ।  
@@ -148,6 +173,11 @@ Krishna also, attired in red silk and her wrists still encircled with the auspic
 <details><summary>Ganguli</summary>
 
 Pritha, out of affection, pronounced a blessing upon her daughter-in-law endued with great beauty and every auspicious mark and possessed of a sweet disposition and good character, saying, 'Be thou unto thy husband as Sachi unto Indra, Swaha unto Vibhavasu, Rohini unto Soma, Damayanti unto Nala, Bhadra unto Vaisravana, Arundhati unto Vasishtha, Lakshmi unto Narayana! O amiable one, be thou the mother of long-lived and heroic children, and possessed of everything that can make thee happy!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इंद्राणियु हरिहयनिगॆ हेगो हागॆ, स्वाहाळु विभावसुविगॆ हेगो हागॆ, रोहिणियु चंद्रनिगॆ हेगो हागॆ, दमयंतियु नळनिगॆ हेगो हागॆ, भद्रळु वैश्रवणनिगॆ हेगो हागॆ, अरुंधतियु वसिष्ठनिगॆ हेगो हागॆ, मत्तु लक्ष्मियु नारायणनिगॆ हेगो हागॆ नीनु निन्न पतियंदिरिगॆ आगु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +213,11 @@ Pritha, out of affection, pronounced a blessing upon her daughter-in-law endued 
 <details><summary>Ganguli</summary>
 
 Let luck and prosperity ever wait on thee! Wait thou ever on husbands engaged in the performance of grand sacrifices. Be thou devoted to thy husbands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जीवंत मक्कळिगॆ मत्तु वीर पुत्ररिगॆ जन्म नीडु, सुभद्रे! बहुसौख्यसमन्वितळागिरु सुभगे! बोग संपन्नळागु. यज्ञपत्नियागु. ऒळ्ळॆय अनुव्रतळागु. आगमिसुव अतिथिगळ, साधुगळ, बालक-वृद्धर, मत्तु गुरुवर्यर यथावत्ताद पूजॆगळल्लिये निन्न वर्षगळु कळॆयलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +281,11 @@ And let thy days be ever passed in duly entertaining and reverencing guests and 
 Be thou installed as the Queen of the kingdom and the capital of Kurujangala, with thy husband Yudhishthira the just! O daughter, let the whole earth, conquered by the prowess of thy husbands endued with great strength, be given away by thee unto Brahmanas at horse-sacrifice!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुजंगलद मुख्य राष्ट्रगळल्लि मत्तु नगरगळल्लि धर्मवत्सल नृपतियॊडनॆ अभिषिक्तळागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुजाङ्गलमुख्येषु राष्ट्रेषु नगरेषु च।  
@@ -276,6 +316,11 @@ Be thou installed as the Queen of the kingdom and the capital of Kurujangala, wi
 O accomplished one whatever gems there are on earth possessed of superior virtues, obtain them, O lucky one, and be thou happy for a full hundred years!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबलशालिगळाद निन्न पतिगळु तम्म विक्रमदिंद ई भूमियन्नु जयिसिदाग महाक्रतु अश्वमेधद समयदल्लि ऎल्ल ब्राह्मणरिगू काणिकॆगळन्नु नीडुवंथवळागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतिभिर्निर्जितामुर्वीं विक्रमेण महाबलैः ।  
@@ -295,6 +340,11 @@ O accomplished one whatever gems there are on earth possessed of superior virtue
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुणान्विते! कल्याणी! पृथ्वियल्लि ऎष्टु बॆलॆबाळुव रत्नगळु इवॆयो अवॆल्लवन्नू पडॆदु नूरारु वर्षगळु सुखदिंद बाळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +369,11 @@ O accomplished one whatever gems there are on earth possessed of superior virtue
 <details><summary>Ganguli</summary>
 
 And, O daughter-in-law, as I rejoice today beholding thee attired in red silk, so shall I rejoice again, when, O accomplished one, I behold thee become the mother of a son!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मदुवॆय पत्तलवन्नुट्टिरुव निनगॆ ईग नानु हेगॆ आशीर्वदिसुत्तिद्देनॆयो हागॆ इन्नॊम्मॆ गुणान्वित पुत्ररन्नु पडॆदागलू निनगॆ आशीर्वदिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +415,13 @@ And, O daughter-in-law, as I rejoice today beholding thee attired in red silk, s
 "Vaisampayana continued, 'After the sons of Pandu had been married, Hari (Krishna) sent unto them (as presents) various gold ornaments set with pearls and black gems (lapis lazuli). And Madhava (Krishna) also sent unto them costly robes manufactured in various countries, and many beautiful and soft blankets and hides of great value, and many costly beds and carpets and vehicles. He also sent them vessels by hundreds, set with gems and diamonds. And Krishna also gave them female servants by thousands, brought from various countries, and endued with beauty, youth and accomplishments and decked with every ornament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु पत्नियन्नु पडॆद नंतर हरियु मुक्तवैडूर्य चित्रगळन्नॊडगूडिद हेम आभरणादिगळन्नु अवरिगॆ कळुहिसिदनु.
+
+माधवनु अवरिगॆ बेरॆ बेरॆ देशगळ अत्यंत बॆलॆबाळुव वस्त्रगळन्नू, मुट्टलु चॆन्नागिरुव सुंदर कंबळि, जिन मत्तु रत्नगळन्नू, बेरॆ बेरॆ तरहद हासिगॆ, आसन मत्तु पल्लक्किगळन्नु बहळ संख्यॆयल्लि, वैडूर्य वज्र चित्रगळिंदॊडगूडिद नूरारु पात्रॆगळन्नु कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु कृतदारेभ्यः पाण्डुभ्यः प्राहिणोद्धरिः।  
@@ -383,6 +445,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु नाना देशगळिंद पडॆद रूप-यौवन-दाक्षिण्यगळिंदॊडगूडिद स्वलंकृत सहस्रारु दासियरन्नू, सुरक्षित पळगिद आनॆगळन्नू, पळगिद स्वलंकृत ऒळ्ळॆय अश्वगळन्नू, मत्तु सुंदर चिन्नद बावुटगळिंद अलंकृत रथगळन्नू कळुहिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +481,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 He also gave them many well-trained elephants brought from the country of Madra, and many excellent horses in costly harness, cars drawn by horses of excellent colours and large teeth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमेयात्म मधुसूदननु कोटि संख्यॆगळल्लि अवरिगॆ चिन्नद गट्टिगळन्नु कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +522,11 @@ He also gave them many well-trained elephants brought from the country of Madra,
 The slayer of Madhu, of immeasurable soul, also sent them coins of pure gold by crores upon crores in separate heaps. And Yudhishthira the just, desirous of gratifying Govinda, accepted all those presents with great joy.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंदनिगॆ प्रियवन्ने बयसिद धर्मराज युधिष्ठिरनु अत्यंत संतोषगॊंडु अवुगळॆल्लवन्नू स्वीकरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् सर्वं प्रतिजग्राह धर्मराजो युधिष्ठिरः।  
@@ -459,6 +536,13 @@ The slayer of Madhu, of immeasurable soul, also sent them coins of pure gold by 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्मराज युधिष्ठिरने अत्यन्त प्रसन्न होकर भगवान् श्रीकृष्णकी प्रसन्नताके लिये वह सारा उपहार ग्रहण कर लिया॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि वैवाहिकपर्वदल्लि नूरातॊंभत्तॊंदनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि वैवाहिकपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-13/100, अध्यायगळु-191/1995, श्लोकगळु-6194/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

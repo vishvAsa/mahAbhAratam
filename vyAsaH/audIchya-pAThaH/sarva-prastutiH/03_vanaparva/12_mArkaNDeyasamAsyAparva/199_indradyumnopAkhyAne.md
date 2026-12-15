@@ -33,6 +33,11 @@ title_full = "199 राजा इन्द्रद्युम्न तथा
 Vaisampayana said, "The sons of Pandu and those Rishis then asked Markandeya, 'Is there anybody that is blessed with longer life than thou?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निनगिंतलू दीर्घायुषिगळाद बेरॆ यारादरू इद्दारॆये” ऎंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मार्कण्डेयमृषयः पाण्डवाः पर्यपृच्छन्नस्ति कश्चिद् भवतश्चिरजाततर इति ॥ १ ॥
@@ -59,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And Markandeya answered them, saying, 'There is without doubt, a royal sage of the name of Indradyumna and his virtue having diminished, he fell from heaven, crying, 'My achievements are lost!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अवरिगॆ हेळिदनु: “इंद्रद्युम्ननॆंब हॆसरिन राजर्षियिद्दानल्ल! अवन पुण्यवु क्षीणवादाग दिवियिंद कॆळगॆ बिद्दनु. “निन्न कीर्तियु मुगिदुहोयितु” ऎंदु अवरु हेळिदरु. अवनु नन्न बळि बंदु केळिदनु: “निमगॆ नन्न परिचयविदॆये” ऎंदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -92,6 +102,11 @@ _मार्कण्डेयजीने कहा—_ ‘है क्यो
 <details><summary>Ganguli</summary>
 
 And he came unto me and asked, 'Dost thou know me?' And I answered him, saying, 'From our anxiety to acquire religious merit we do not confine ourselves to any home. We live but for a night in the same village or town. A person like us, therefore, cannot possibly know thy pursuits. The fasts and vows we observe render us weak in body and unable to follow any worldly pursuits on our own behalf.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ नानु हेळिदॆनु: “नावु रासायनिकरल्ल! नम्म शरीरवन्नु अदुमिट्टुकॊंडु अनुष्ठानमाडि नावु गुरियन्नु तलुपुववरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +165,11 @@ Hence, one like us cannot possibly know thee.' He then asked me, 'Is there any o
 I answered him, saying, 'There liveth on the Himavat an owl of the name of Pravarakarna. He is older than I. He may know thee. The part of the Himavat where he dwelleth is far off from here.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ हिमालयदल्लि प्राकारकर्ण ऎंब हॆसरिन गूबॆयिदॆ. बहुषः अवनु निन्नन्नु गुरुतिसबल्ल. हिमालयवु बहळ दूरदल्लिदॆ. अवनु अल्लि वासिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (तं पुनः प्रत्यब्रवम्) अस्ति खलु हिमवति प्रावारकर्णो नामोलूकः प्रतिवसति। स मत्तश्चिरजातो भवन्तं यदि जानीयादितः प्रकृष्टे चाध्वनि हिमवांस्तत्रासौ प्रतिवसतीति॥४॥
@@ -178,6 +198,13 @@ I answered him, saying, 'There liveth on the Himavat an owl of the name of Prava
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अश्ववागि नन्नन्नु गूबॆयिरुवल्लिगॆ करॆदॊय्दनु.
+
+आ राजर्षियु अवनिगॆ केळिदनु: “नीनु नन्नन्नु गुरुतिसबल्लॆया” ऎंदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +239,13 @@ I answered him, saying, 'There liveth on the Himavat an owl of the name of Prava
 And at this Indradyumna became a horse and carried me to where that owl lived and the king asked the owl, saying, 'Dost thou know me?' And the owl seemed to reflect for a moment and then said unto the king, 'I do not know thee.' And the royal sage Indradyumna thereupon asked the owl, 'Is there any one who is older than thou?' And thus asked the owl answered, saying, There is a lake of the name of Indradyumna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒंदु क्षण योचिसि “निन्नन्नु नानु गुरुतु हिडियलारॆ” ऎंदु हेळिदनु.
+
+इदक्कॆ राजर्षि इंद्रद्युम्ननु पुनः आ गूबॆगॆ केळिदनु: “निनगिंतलू दीर्घायुषिगळाद बेरॆ यारादरू इद्दारॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मुहूर्तमिव ध्यात्वाब्रवीदेनं नाभिजानामि भवन्तमिति स एवमुक्त इन्द्रद्युम्नः पुनस्तमुलूक-मब्रवीद् राजर्षिः॥६॥
@@ -240,6 +274,13 @@ And at this Indradyumna became a horse and carried me to where that owl lived an
 In that lake dwelleth a crane of the name of Nadijangha. He is older than we. Ask thou him.' And at this king Indradyumna taking both myself and the owl went to that lake where the crane Nadijangha dwelt. And that crane was asked by us, 'Dost thou know the king Indradyumna?' And the crane thereupon seemed to reflect a little and then said, 'I do not know king Indradyumna.' And the crane was asked by us, 'Is there any one who is older than thou?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ अवनु उत्तरिसिदनु: “इंद्रद्युम्नसर ऎंब हॆसरिन सरोवरवॊंदिदॆ. अल्लि नाडीजंघ ऎंब हॆसरिन बकपक्षियु वासिसुत्तिदॆ. अवनु ननगिंतलू हॆच्चु वर्ष बाळिदवनु. अवनन्नु केळु.”
+
+नावु अवनन्नु केळिदॆवु: “नीनु राजा इंद्रद्युम्ननन्नु गुरुतिसबल्लॆया” ऎंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्ति कश्चिद् भवतः सकाशाच्चिरजात इति स एवमुक्तोऽब्रवीदस्ति खल्विन्द्रद्युम्नं नाम सरस्तस्मिन् नाडीजङ्घो नाम बकः प्रतिवसति सोऽस्मत्तश्चिरजाततरस्तं पृच्छेति तत इन्द्रद्युम्नो मां चोलूकमादाय तत् सरोऽगच्छद् यत्रासौ नाडीजङ्घो नाम बको बभूव॥७॥
@@ -261,6 +302,15 @@ In that lake dwelleth a crane of the name of Nadijangha. He is older than we. As
 <details><summary>Ganguli</summary>
 
 And he answered us, saying, 'There dwelleth in this very lake a tortoise of the name of Akupara. He is older than I. He may know something of this king. Therefore, enquire ye of Akupara. And then that crane gave information to the tortoise, saying, 'It is intended by us to ask thee something. Please come to us.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒंदु क्षण योचिसि हेळिदनु: “नानु इंद्रद्युम्ननॆन्नुव राजनन्नु तिळिदिल्ल.”
+
+आग नावु केळिदॆवु: “निनगिंतलू हॆच्चुवर्ष जीविसिरुव बेरॆ यारादरू इद्दारॆये?” ऎंदु.
+
+अवनु हेळिदनु: “इल्लिये सरोवरदल्लि अकूपार ऎंब हॆसरिन आमॆयु वासिसुत्तिदॆ. अवनु ननगिंतलू मॊदलु हुट्टिदवनु. बहुषः अवनु राजनन्नु गुरुतिसबल्ल. अकूपारनन्नु केळोण” ऎंदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +343,15 @@ And he answered us, saying, 'There dwelleth in this very lake a tortoise of the 
 And hearing this the tortoise came out of the lake to that part of the bank where we all were and as he came there we asked him, saying, 'Dost thou know this king Indradyumna?' And the tortoise reflected for a moment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग बकनु आ अकूपार कच्छपवन्नु केळिदनु: “ऒंदु विषयद कुरितु निन्नल्लि नावु केळबयसुत्तेवॆ. दयविट्टु हॊरगॆ बा!” ऎंदु.
+
+इदन्नु केळि आ आमॆयु सरोवरदिंद मेलॆद्दु सरोवरद दडदल्लि निंतिद्द नम्म बळि बंदितु.
+
+बंद अवनन्नु नावु प्रश्निसिदॆवु: “नीनु राज इंद्रद्युम्ननन्नु तिळिदिद्दीया?” ऎंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स बकस्तमकूपारं कच्छपं विज्ञापयामास। अस्माकमभिप्रेतं भवन्तं किञ्चिदर्थमभिप्रष्टुं साध्वागम्यतां तावदिति तच्छ्रुत्वा कच्छपस्तस्मात् सरस उत्थायाभ्यगच्छद् यत्र तिष्ठामो वयं तस्य सरसस्तीरे आगतं चैनं वयमपृच्छाम भवानिन्द्रद्युम्नं राजानमभिजानातीति॥९॥
@@ -314,6 +373,11 @@ And hearing this the tortoise came out of the lake to that part of the bank wher
 <details><summary>Ganguli</summary>
 
 And his eyes were filled with tears and his heart was much moved and he trembled all over and was nearly deprived of his senses. And he said with joined hands, 'Alas, do I not know this one?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒंदु क्षण योचिसि, कण्णल्लि नीरन्नु तंदुकॊंडु, उद्विग्नहृदयनागि कंपिसुत्ता, मूर्छॆहोगुवनो ऎंदु तोरुत्ता, कैमुगिदु हेळिदनु: “अवनन्नु हेगॆताने गुरुतिसलारॆ? हिंदॆ ऒंदु साविर बारि अवनु नन्न मेलॆ यज्ञद वेदिकॆगळन्नु कट्टिद्द. अवनु दक्षिणॆयागि कॊट्ट हसुगळ गॊरसिनिंदले ई सरोवरवु निर्मितवागिदॆ. मत्तु नानु इन्नू इदरल्लि वासिसुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +442,13 @@ He had planted the sacrificial stake a thousand times at the time of kindling th
 And an aerial voice was heard which said, addressing Indradyumna, 'Come thou and obtain the place thou deservest in heaven! Thy achievements are great! Come thou cheerfully to thy place!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ कच्छपवु हेळिद्दुदन्नु केळुत्तिद्दंतॆये देवलोकदिंद देवरथवु काणिसिकॊंडितु.
+
+इंद्रद्युम्नन कुरिताद ई मातुगळु केळिबंदवु: “स्वर्गवु निनगागि तॆरॆदिदॆ. यथोचितवाद स्थानवन्नु स्वीकरिसु. नीनु कीर्तिवंतनागिद्दीयॆ. एनू योचिसदे बा” ऎंदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथैतत् सकलं कच्छपेनोदाहृतं श्रुत्वा तदनन्तरं देवलोकाद् देवरथः प्रादुरासीद् वाचश्चाश्रूयन्तेन्द्रद्युम्नं प्रति प्रस्तुतस्ते स्वर्गो यथोचितं स्थानं प्रतिपद्यस्व कीर्तिमानस्यव्यग्रो याहीति॥१२॥
@@ -403,6 +474,11 @@ And an aerial voice was heard which said, addressing Indradyumna, 'Come thou and
 <details><summary>Ganguli</summary>
 
 Here also are certain slokas: The report of virtuous deeds spreadeth over the earth and ascendeth to heaven. As long as that report lasts, so long is the doer said to be in heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुण्य कर्मगळ शब्धवु दिवि भूमिगळल्लि मॊळगुत्तदॆ. ऎल्लियवरॆगॆ ई शब्दवु केळिबरुत्तदॆयो अल्लियवरॆगॆ पुरुषनिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +516,11 @@ Here also are certain slokas: The report of virtuous deeds spreadeth over the ea
 The man whose evil deeds are bruited about, is said to fall down and live, as long as that evil report lasts in the lower regions. Therefore should man be virtuous in his acts if he is to gain Heaven. And he should seek refuge in virtue, abandoning a sinful heart.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इरुव यावुदर अकीर्तियन्नु लोकदल्लि हेळलागुत्तदॆयो, आ अकीर्तिय शब्धवु इरुववरॆगॆ अदु अधमलोकगळल्लि बिद्दिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकीर्तिः कीर्त्यते लोके  
@@ -469,6 +550,11 @@ The man whose evil deeds are bruited about, is said to fall down and live, as lo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद भुवियल्लि नरनु अंत्यदवरॆगू कल्याणकरवागि नडॆदुकॊळ्ळबेकु. पापिष्ठ नडवळिकॆगळन्नु तॊरॆयबेकु. धर्मवन्ने ऒट्टुमाडिकॊळ्ळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +587,11 @@ The man whose evil deeds are bruited about, is said to fall down and live, as lo
 "And hearing these words, the king said, 'Let the car stay here as long as I do not take these old persons to the places whence I brought them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद आ राजनु हेळिदनु: “नानु ई वृद्धरन्नु ऎल्लिंद करॆदुकॊंडु बंदिद्दीनो अल्लिगॆ करॆदॊय्दु बरुववरॆगॆ निल्लु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतच्छ्रुत्वा स राजाब्रवीत्‌ तिष्ठ तावद्‌ यावदिमौ वृद्धौ यथास्थानं प्रतिपादयामीति॥१६॥
@@ -524,6 +615,13 @@ The man whose evil deeds are bruited about, is said to fall down and live, as lo
 And having brought me and the owl Pravarakarna to our respective places, he went away, riding on that car, to the place that was fit for him. Being longlived, I witness all this."
 
 Vaisampayana continued, "It was thus that Markandeya narrated all this unto the son of Pandu. And after Markandeya finished, the sons of Pandu said, 'Blessed be thou! Thou hadst acted properly in causing king Indradyumna who had fallen from Heaven to regain his sphere!' And Markandeya answered them, saying, 'Devaki's son, Krishna, also had thus raised the royal sage Nriga who had sunk in hell and caused him to regain Heaven!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नन्नन्नु, प्राकारकर्ण गूबॆयन्नु यथोचित स्थळगळल्लिरिसि, अवनिगॆ यथोचितवाद स्थानवन्नु नीडलु सिद्धवागिद्द यानदल्लिगॆ हिंदिरुगिदनु.”
+
+ई रीति ननगिंतलू चिरजीविगळिरुवुदन्नु कंडिद्देनॆंदु मार्कंडेयनु पांडवरिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -556,6 +654,13 @@ _पाण्डव बोले—_ ‘आपने यह बहुत अच�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+केळिद पांडवरु प्रीतरागि “साधु! स्वर्गलोकदिंद च्युतनागिद्द राज इंद्रद्युम्ननन्नु स्वर्गदल्लिद्द अवन स्थानक्कॆ पुनः कळुहिसि ऒळ्ळॆयदन्ने माडिदॆ!”
+
+अदक्कॆ अवनु हेळिदनु: “देवकीपुत्र कृष्णनू नरकदल्लि बळलुत्तिद्द राजर्षि नृगनन्नु कष्टगळिंद मेलक्कॆत्ति पुनः स्वर्गवन्नु दॊरकिसिकॊडलिल्लवे?” ऎंदु.”
+</details>
+
 <details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
 
 पाण्डवाश्चोचुः साधु शोभनं भवता कृतं राजानमिन्द्रद्युम्नं स्वर्गलोकाच्च्युतं स्वे स्थाने प्रतिपादयतेत्यथैतानब्रवीदसौ ननु देवकीपुत्रेणापि कृष्णेन नरके मज्जमानो राजर्षिर्नृगस्तस्मात् कृच्छ्रात् पुनः समुत्धृत्य स्वर्गं प्रापित इति॥१८॥
@@ -568,6 +673,11 @@ _पाण्डव बोले—_ ‘आपने यह बहुत अच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि इंद्रद्युम्नोपाख्यानदल्लि नूरातॊंभत्तॊंदनॆय अध्यायवु.
+</details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
 

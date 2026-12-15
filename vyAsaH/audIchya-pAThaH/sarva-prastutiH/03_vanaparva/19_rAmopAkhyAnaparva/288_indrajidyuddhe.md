@@ -14,6 +14,11 @@ title_full = "288 इन्द्रजित्\u200cका मायामय 
 
 इन्द्रजित्‌का मायामय युद्ध तथा श्रीराम और लक्ष्मणकी मूर्च्छा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रावणन मग इंद्रजितुविनॊडनॆ लक्ष्मण मत्तु अंगदर युद्ध; इंद्रजितुवु अंतर्धाननादुदु (1-19). राम- लक्ष्मणरन्नु इंद्रजितुवु हॊडॆदु कॆळगुरुळिसिदुदु (20-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "288 इन्द्रजित्\u200cका मायामय 
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'Learning that Kumbhakarna had with his followers, fallen in battle as also that great warrior Prahasta, and Dhumraksha too of mighty energy, Ravana then addressed his heroic son Indrajit saying, 'O slayer of foes, slay thou in battle Rama and Sugriva and Lakshmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग अनुयायिगळाद महेष्वास प्रहस्त मत्तु अतितेजस धूम्राक्षरॊंदिगॆ कुंभकर्णनु रणदल्लि हतनादुदन्नु केळि रावणनु शूर, पुत्र इंद्रजितुविगॆ हेळिदनु: “अमित्रघ्न! सुग्रीव-सौमित्रियरॊंदिगॆ रामनन्नु कॊल्लु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 My good son, it was by thee that this blazing fame of mine had been acquired by vanquishing in battle that wielder of the thunderbolt, the thousand-eyed Lord of Sachi!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शचीपति सहस्राक्ष वज्रधरनन्नु रणदल्लि गॆद्दु बॆळगुव यशस्सन्नु गळिसिरुव नीने नन्न सत्पुत्र!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया हि मम सत्पुत्र यशो दीप्तमुपार्जितम्।  
@@ -96,6 +111,11 @@ My good son, it was by thee that this blazing fame of mine had been acquired by 
 <details><summary>Ganguli</summary>
 
 Having the power of appearing and vanishing at thy will, slay thou, O smiter of foes, my enemies by means, O thou foremost of all wielders of weapons, of thy celestial arrows received as boons (from the gods)!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमित्रघ्न! शस्त्रभृतरल्लि श्रेष्ठ! अदृश्यनागि अथवा दृश्यनागि पडॆदिरुव दिव्यवाद श्रेष्ठ शरगळिंद नन्न शत्रुगळन्नु कॊल्लु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +148,11 @@ Having the power of appearing and vanishing at thy will, slay thou, O smiter of 
 Rama and Lakshmana and Sugriva are incapable of enduring the bare touch of thy weapons. What shall I say, therefore, of their followers?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! राम, लक्ष्मण, सुग्रीवरु निन्न बाणगळ स्पर्षवन्नु सहिसलु असमर्थरु. इन्नु अवर अनुयायिगळन्नु बिडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामलक्ष्मणसुग्रीवाः शरस्पर्शं न तेऽनघ।  
@@ -151,6 +176,11 @@ Rama and Lakshmana and Sugriva are incapable of enduring the bare touch of thy w
 <details><summary>Ganguli</summary>
 
 That cessation of hostilities which could not be brought about by either Prahasta or Kumbhakarna in battle, be it thine, O mighty-armed one, to bring about!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! महाभुज! प्रहस्त-कुंभकर्णरु माडलिक्कागदे इद्द खरन प्रतीकारवन्नु रणदल्लि नीने पूरैसबेकु. होगु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +214,11 @@ That cessation of hostilities which could not be brought about by either Prahast
 Slaying my enemies with all their army by means of thy keen-edged shafts, enhance my joy to-day, O son, as thou didst once before by vanquishing Vasava!' Thus addressed by him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ वासवनन्नु सॆरॆहिडिदंतॆ इंदु नीनु हरित बाणगळिंद सैनिकरॊंदिगॆ शत्रुगळन्नु कॊंदु नन्नन्नु संतोषगॊळिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमद्य निशितैर्बाणैर्हत्वा शत्रून् ससैनिकान्।  
@@ -207,6 +242,11 @@ Slaying my enemies with all their army by means of thy keen-edged shafts, enhanc
 <details><summary>Ganguli</summary>
 
 Indrajit said--So be it,--and encased in mail he quickly ascended his chariot, and proceeded, O king, towards the field of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई मातुगळिगॆ हागॆये आगलॆंदु हेळि इंद्रजितुवु संपूर्णकवचगळन्नु धरिसि, रथवन्नेरि, रणरंगदॆडॆगॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +276,11 @@ And then that bull amongst Rakshasas loudly announcing his own name, challenged 
 And Lakshmana, thus challenged, rushed towards that Rakshasa, with his bow and arrows, and striking terror into his adversary's heart by means of the flapping of his bow-string on the leathern case of his left hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ राक्षस पुंगवनु तन्न हॆसरन्नु जोरागि गर्जिसि समरदल्लि शुभलक्षण लक्ष्मणनन्नु आह्वानिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विश्राव्य विस्पष्टं नाम राक्षसपुङ्गवः।  
@@ -255,6 +300,11 @@ And Lakshmana, thus challenged, rushed towards that Rakshasa, with his bow and a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लक्ष्मणनु शरदॊंदिगॆ धनुवन्नु हिडिदु चप्पाळॆय घोषदॊंदिगॆ क्षुद्रमृगवन्नु सिंहवु बॆदरिसुवंतॆ ओडिबंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +330,11 @@ And Lakshmana, thus challenged, rushed towards that Rakshasa, with his bow and a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विजयाकांक्षिगळागिद्द, दिव्यास्त्रकोविदरागिद्द, अन्योन्यरॊंदिगॆ स्पर्धिसुत्तिद्द अवरिब्बर नडुवॆ महा युद्धवु नडॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -312,6 +367,11 @@ And Lakshmana, thus challenged, rushed towards that Rakshasa, with his bow and a
 And the encounter that took place between those warriors that defied each other's prowess and each of whom was desirous of vanquishing the other, and both of whom were conversant with celestial weapons, was terrible in the extreme. But when the son of Ravana found that he could not by his arrows gain any advantage over his adversary, that foremost of mighty warriors mustered all his energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न बाणगळ युद्धवु एनू विशेषवागिल्लवॆंदाग बलिगळल्लि श्रेष्ठ रावणियु इन्नू गुरुतर प्रयत्नवन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रावणिस्तु यदा नैनं विशेषयति सायकैः।  
@@ -337,6 +397,11 @@ And the encounter that took place between those warriors that defied each other'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु महावेगद तोमरगळिंद अवनन्नु हॊडॆदनु. आदरॆ सौमित्रियु बरुत्तिरुववुगळन्नु निशित शरगळिंद कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +429,13 @@ And the encounter that took place between those warriors that defied each other'
 <details><summary>Ganguli</summary>
 
 And Indrajit then began to hurl at Lakshmana with great force numberless javelins. The son of Sumitra, however, cut them into fragments by means of his own keen-edged arrows. And those javelins, thus cut into pieces by the keen-edged arrows of Lakshmana, dropped down upon the ground. Then the handsome Angada, the son of Vali, taking up a large tree, rushed impetuously at Indrajit and struck him with it on the head. Undaunted at this, Indrajit of mighty energy sought to smite Angada with a lance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हरित शरगळिंद तुंडरिसल्पट्टु अवु भूमिय मेलॆ बिद्दवु. आग वालिसुत श्रीमान् अंगदनु वृक्षवन्नु कित्तु हिडिदु ओडि बंदु महावेगदल्लि अवन नॆत्तियमेलॆ हॊडॆदनु.
+
+संभ्रांतनागदे वीर्यवंत इंद्रजितुवु प्रासवॊंदन्नु अवन ऎदॆगॆ ऎसॆयलु, लक्ष्मणनु आ प्रासवन्नू कूड तुंडरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +474,11 @@ And Indrajit then began to hurl at Lakshmana with great force numberless javelin
 Just at that juncture, however, Lakshmana cut into pieces the lance taken up by Ravana's son. The son of Ravana then took up a mace and struck on the left flank that foremost of monkeys, the heroic Angada who was then staying close beside him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समीपक्कॆ बंदिद्द वीर वानरपुंगव अंगदन ऎडक्कॆ रावणात्मजनु गदॆयिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभ्याशगतं वीरमङ्गदं रावणात्मजः ॥ १६ ॥  
@@ -435,6 +512,11 @@ Angada, the powerful son of Vali, little recking that stroke, hurled at Indrajit
 And hurled in wrath by Angada for the destruction of Indrajit, that tree, O son of Pritha, destroyed Indrajit's chariot along with his horses and charioteer. And thereupon jumping from his horseless and driverless car, the son of Ravana disappeared from sight, O king, by aid of his powers of illusion. And beholding that Rakshasa, abundantly endued with powers of illusion, disappear so suddenly, Rama proceeded towards that spot and began to protect his troops with care.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ बलवान् वालिसुतनु आ प्रहारक्कॆ मनगॊडलिल्ल. आ अमित्रजितुवु क्रोधदिंद शालवृक्षद कांडवन्नु इंद्रजितुविनॆडॆगॆ ऎसॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमचिन्त्य प्रहारं स बलवान् वालिनः सुतः ॥ १७ ॥  
@@ -464,6 +546,11 @@ And hurled in wrath by Angada for the destruction of Indrajit, that tree, O son 
 <details><summary>Ganguli</summary>
 
 Indrajit, however, with arrows, obtained as boons from the gods, began to pierce both Rama and mighty Lakshmana in every part of their bodies. Then the heroic Rama and Lakshmana both continued to contend with their arrows against Ravana's son who had made himself invisible by his powers of illusion. But Indrajit continued to shower in wrath all over those lions among men his keen-edged shafts by hundreds and thousands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! इंद्रजितुवन्नु कॊल्ललु क्रोधदिंद अंगदनु बिसुट आ वृक्षवु कुदुरॆगळु मत्तु सारथिगळॊंदिगॆ इंद्रजितुविन रथवन्नु ध्वंसमाडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -497,6 +584,11 @@ Indrajit, however, with arrows, obtained as boons from the gods, began to pierce
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अश्व-सारथिगळु हतरागलु रावणात्मजनु मायॆयिंद आ रथदिंद अल्लिये अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हताश्वात् प्रस्कन्द्य रथात् स हतसारथिः ॥ १९ ॥  
@@ -523,6 +615,11 @@ Indrajit, however, with arrows, obtained as boons from the gods, began to pierce
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ बहुमायि राक्षसनु अंतर्धाननादुदन्नु तिळिद रामनु अल्लिगॆ बंदु आ सेनॆयन्नु रक्षिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्हितं विदित्वा तं बहुमायं च राक्षसम् ॥ २० ॥  
@@ -548,6 +645,11 @@ Indrajit, however, with arrows, obtained as boons from the gods, began to pierce
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग वरदिंद पडॆद शरगळिंद अवनु राम मत्तु महारथि लक्ष्मणर अंगांगगळिगॆ गुरियिट्टु हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -580,6 +682,11 @@ Indrajit, however, with arrows, obtained as boons from the gods, began to pierce
 And seeking that invisible warrior who was ceaselessly showering his arrows, the monkeys penetrated into every part of the firmament, armed with huge masses of stone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मायॆयिंद अंतर्धाननागि अदृश्यनागि होराडुत्तिरुव रावणियन्नु शूरराद राम-लक्ष्मणरु शरगळिंद होराडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमदृश्यं शरैः शूरौ माययान्तर्हितं तदा ॥ २२ ॥  
@@ -605,6 +712,11 @@ And seeking that invisible warrior who was ceaselessly showering his arrows, the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु रोषदिंद आ पुरुषसिंहर ऎल्ल अंगांगगळ मेलू नूरारु सहस्रारु बाणगळिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +749,11 @@ And seeking that invisible warrior who was ceaselessly showering his arrows, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बिडुविल्लदे बाणगळन्नु बिडुत्तिद्द अदृश्यनाद अवनन्नु हुडुकुत्ता कपिगळु महाशिलॆगळन्नु हिडिदु आकाशवन्नेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमदृश्यं विचिन्वन्तः सृजन्तमनिशं शरान् ॥ २४ ॥  
@@ -666,6 +783,11 @@ And seeking that invisible warrior who was ceaselessly showering his arrows, the
 <details><summary>Ganguli</summary>
 
 Them as well as the two brothers, however, the invisible Rakshasa began to afflict with his shafts. Indeed, the son of Ravana, concealing himself by his powers of illusion, furiously attacked the monkey host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अदृश्यनागिद्द आ वीर रावणि राक्षसनु मायॆयिंद अवरन्नु आवरिसि बाणगळिंद हॊडॆदुरुळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -699,6 +821,11 @@ Them as well as the two brothers, however, the invisible Rakshasa began to affli
 And the heroic brothers Rama and Lakshmana, pierced all over with arrows, dropped down on the ground like the Sun and the Moon fallen down from the firmament.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शरगळिंद मुच्चल्पट्ट वीर सहोदर रामलक्ष्मणरु सूर्य चंद्ररंतॆ गगनदिंद भूमिय मेलॆ बिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ शरैराचितौ वीरौ भ्रातरौ रामलक्ष्मणौ।  
@@ -708,6 +835,11 @@ And the heroic brothers Rama and Lakshmana, pierced all over with arrows, droppe
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे दोनों बन्धु श्रीराम और लक्ष्मण ऊपरसे नीचेतक बाणोंसे व्याप्त हो गये थे; अतः आकाशसे गिरे हुए सूर्य और चन्द्रमाकी भाँति इस पृथ्वीपर गिर पड़े॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि इंद्रजितु युद्धदल्लि इन्नूराऎप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

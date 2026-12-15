@@ -14,6 +14,11 @@ title_full = "096 राजाके छलरहित धर्मयुक्
 
 राजाके छलरहित धर्मयुक्त बर्तावकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजन कपटरहित धर्मयुक्त व्यवहारद प्रशंसॆ (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "096 राजाके छलरहित धर्मयुक्
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'A king should never desire to subjugate the earth by unrighteous means, even if such subjugation would make him the sovereign of the whole earth. What king is there that would rejoice after obtaining victory by unfair means? A victory stained by unrighteousness is uncertain and never leads to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: जगतीपतियु अधर्मदिंद महियन्नु गॆल्ललु बयसबारदु. अधर्मदिंद विजयवन्नु गळिसि यारुताने तानु भूमिपनॆंदॆनिसिकॊळ्ळुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 Such a victory, O bull of Bharata's race, weakens both the king and the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अधर्मयुक्त विजयवु शाश्वतवादुदल्ल. स्वर्गवन्नु नीडुवंथहुदू अल्ल. भरतर्षभ! अंतह अधर्म विजयवु राजनन्नू राज्यवन्नू नाशगॊळिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मयुक्तो विजयो ह्यध्रुवोऽस्वर्ग्य एव च।  
@@ -90,6 +105,11 @@ Such a victory, O bull of Bharata's race, weakens both the king and the earth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कवचवु तुंडागिरुवनन्नु, नानु निन्नवनागिद्देनॆ ऎंदु हेळुववन्नू, कैमुगिदु शस्त्रवन्नु कॆळगिट्टवनन्नू बंधिसि हिंसिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +134,11 @@ Such a victory, O bull of Bharata's race, weakens both the king and the earth.
 <details><summary>Ganguli</summary>
 
 A warrior whose armour has fallen off, or who begs for quarter, saying, 'I am thine' or joining his hands, or who has laid aside his weapon, may simply be seized but never slain. If a hostile king be vanquished by the troops of the invader, the latter should not himself fight his vanquished foe. On the other hand, he should bring him to his palace and persuade him for a whole year to say, 'I am thy slave!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलदिंद सोलिसिदवनॊडनॆ भूमिपनु युद्ध माडबारदु. ऒंदु वर्षद वरॆगॆ अवनन्नु गौरवदिंद बंधनदल्लिरिसिकॊंडिरबेकु. सोत राजनु गॆद्दवनिगॆ मगनंतॆये आगुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +171,11 @@ A warrior whose armour has fallen off, or who begs for quarter, saying, 'I am th
 Whether he says or does not say this, the vanquished foe, by living for a year in the house of his victor, gains a new lease of life. If a king succeeds in bringing by force a maiden from the house of his vanquished foe, he should keep her for a year and ask her whether she would wed him or any one else.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विक्रमदिंद अपहरिसिद कन्यॆयन्नु ऒंदु वर्षद वरॆगॆ अरमनॆयल्लि प्रत्येकवागिट्टिरबेकु मत्तु अवळन्नु प्रश्निसबारदु. इदे धर्मवन्नु अपहरिसि तंद इतर धनगळ कुरितू पालिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नार्वाक्संवत्सरात् कन्या प्रष्टव्या विक्रमाहृता।  
@@ -170,6 +200,13 @@ Whether he says or does not say this, the vanquished foe, by living for a year i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अपराधियिंद वसूलिमाडिकॊंड धनवन्नु राजनु भोगिसबारदु. अपराधियिंद मुट्टुगोलु हाकिद हसुविन हालन्नु ब्राह्मणरिगॆ कुडियलु कॊडबेकु. अपराधिय ऎत्तन्नु ब्राह्मणरु कुळित गाडिगळन्नु ऎळॆयलु उपयोगिसबेकु. राजनु अपराधियन्नु क्षमिसि अवन वस्तुगळॆल्लवन्नू हिंदॆकॊडलू बहुदु. [^bmr_12_097_97_1]
+
+[^bmr_12_097_97_1]: धर्मसंगरः (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -203,6 +240,11 @@ If she does not agree, she should then be sent back. He should behave similarly 
 The kine taken front the enemy by force should be given away to the Brahmanas so that they may drink the milk of those animals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु राजनॊंदिगे युद्धमाडबेकॆंदु धर्मवु विधिसिदॆ. राज अथवा राजकुमारनल्लदवनु राजन मेलॆ यावुदे कारणदिंदलू शस्त्रप्रयोग माडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञा राजैव योद्धव्यस्तथा धर्मो विधीयते।  
@@ -228,6 +270,11 @@ The kine taken front the enemy by force should be given away to the Brahmanas so
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सेनॆगळु युद्धदल्लि तॊडगिरुवाग ब्राह्मणनु शांतियन्नु बयसि मध्यदल्लि बंदरॆ ऎरडू कडॆयवरू युद्धवन्नु कूडले निल्लिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीकयोः संहतयोर्यदीयाद् ब्राह्मणोऽन्तरा ।  
@@ -252,6 +299,11 @@ The kine taken front the enemy by force should be given away to the Brahmanas so
 <details><summary>Ganguli</summary>
 
 The bulls taken from the enemy should be set to agriculture work or returned to the enemy. It is laid down that a king should fight one that is a king. One that is not a king should never strike one that is a king. If a Brahmana, desirous of peace, fearlessly goes between two contending armies, both should immediately abstain from fight. He would break an eternal rule that would slay or wound a Brahmana. If any Kshatriya breaks that rule, he would become a wretch of his order. In addition to this, that Kshatriya who destroys righteousness and transgresses all wholesome barriers does not deserve to be reckoned as a Kshatriya and should be driven from society.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ बंद ब्राह्मणनन्नु यारे उल्लंघिसिदरू अदु शाश्वत मर्यादॆयन्नु उल्लंघिसिदंतॆ. ई मर्यादॆयन्नु उल्लंघिसदवनु क्षत्रियनॆंदु करॆयल्पडलु योग्यनागुवुदिल्ल. अदर नंतर अवनन्नु क्षत्रियर संसदिगळल्लि मर्यादॆयन्नु कॊडलागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +338,11 @@ The bulls taken from the enemy should be set to agriculture work or returned to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मलोपवन्नु माडि युद्धमर्यादॆयन्नु उल्लंघिसि विजयवन्नु पडॆयुव वृत्तियन्नु जयवन्नु अपेक्षिसुव महीपतियु अनुसरिसबारदु. धर्मदिंद पडॆद विजयक्किंतलू अधिक लाभवु बेरॆ यावुदिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +383,13 @@ The bulls taken from the enemy should be set to agriculture work or returned to 
 A king desirous of obtaining victory should never follow such conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयियाद राजनु बेगने सांत्वन मातुगळिंद मत्तु भोगवस्तुगळन्नित्तु अवरन्नु प्रसन्नगॊळिसबेकु. इदे विजयी राजन परम नीति. [^bmr_12_097_97_2]
+
+[^bmr_12_097_97_2]: न तु वध्यधनं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहसानार्यभूतानि क्षिप्रमेव प्रसादयेत् ।  
@@ -350,6 +414,11 @@ A king desirous of obtaining victory should never follow such conduct.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनुचित रीतियल्लि अवरन्नु तन्न राष्ट्रदिंद हॊरहाकिद्दे आदरॆ अवरे शत्रुगळागि विजयियु व्यसनक्कीडागुवुदन्ने कायुत्तिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +448,11 @@ A king desirous of obtaining victory should never follow such conduct.
 <details><summary>Ganguli</summary>
 
 What gain can be greater than victory won righteously? The excitable classes (of a kingdom recently conquered) should, without delay, be conciliated with soothing speeches and gifts. This is a good policy for the king to adopt. If instead of doing this, these men be sought to be governed with impolicy, they would then leave the kingdom and side with (the victor's) foes and wait for the accession of calamities (in order that they may then make head against the victor).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजनु व्यसनक्कॊळगागुवुदन्ने कायुत्तिरुव आ सुदुष्टरु आपत्तिन समयदल्लि शत्रुविन पक्षवन्नु सेरिकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +486,11 @@ What gain can be greater than victory won righteously? The excitable classes (of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुवन्नु वंचिसबारदु. अवनन्नु यावुदे कारणक्कू अतियागि हिंसिसबारदु. अवनु अतियागि गायगॊंडरॆ जीववन्ने बिट्टुबिडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामित्रो विनिकर्तव्यो नातिच्छेद्यः कथञ्चन।  
@@ -444,6 +523,11 @@ Discontented men, watching for the calamities of the king, promptly side with th
 An enemy should not be deceived by unfair means, nor should be wounded mortally. For, if struck mortally, his very life may pass away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथह राजनु अल्पलाभदिंदले संतुष्टनागुत्तानॆ. अंथवनु परिशुद्ध जीवनवे अत्यंत महत्त्वद्दॆंदु भाविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पेनापि च संयुक्तस्तुष्यत्येव नराधिपः।  
@@ -463,6 +547,11 @@ An enemy should not be deceived by unfair means, nor should be wounded mortally.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार जनपदवु धन-धान्यगळिंद समृद्धवागिदॆयो, राजनन्नु प्रीतिसुव प्रजॆगळिंद तुंबिदॆयो, यार भृत्य-सचिवरु संतुष्टरागिरुवरो आ राजन मूलवु दृढवागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -487,6 +576,13 @@ An enemy should not be deceived by unfair means, nor should be wounded mortally.
 <details><summary>Ganguli</summary>
 
 If a king possessed of little resources be gratified therewith, he would regard life alone to be much. That king whose dominions are extensive and full of wealth, whose subjects are loyal, whose servants and officers are all contented, is said to have his roots firm.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव राजनु ऋत्विजरन्नू, पुरोहितरन्नू, आचार्यरन्नू मत्तु अन्य श्रुतसंमत पूजर्हरन्नु पूजिसुत्तानो अवनु लोकविजयियु ऎंदु करॆयल्पडुत्तानॆ. [^bmr_12_097_97_3]
+
+[^bmr_12_097_97_3]: सहसानार्यभूतानि (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -514,6 +610,11 @@ If a king possessed of little resources be gratified therewith, he would regard 
 That king whose Ritwijas and priests and preceptors and others about him that are well-versed in all scriptures and deserving of honours are duly respected, is said to be conversant with the ways of the world. It was by such behaviour that Indra got the sovereignty of the world. It is by this behaviour that earthly kings succeed in obtaining the status of Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे वर्तनॆयिंद सुरोत्तमनु महियन्नु पडॆदुकॊंडनु. इदन्नु अनुसरिसिये पार्थिवरु इंद्रन विजयवन्नु पडॆदुकॊळ्ळलु बयसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेनैव च वृत्तेन महीं प्राप सुरोत्तमः।  
@@ -537,6 +638,11 @@ That king whose Ritwijas and priests and preceptors and others about him that ar
 <details><summary>Ganguli</summary>
 
 King Pratardana, subjugating his foes in a great battle, took all their wealth, including their very grain and medicinal herbs, but left their land untouched.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ राजा प्रतर्दननु राजनन्नु युद्धदल्लि गॆद्दु अवनिगॆ भूमियॊंदन्नु बिट्टु उळिदॆल्ल धन-धान्यगळन्नु तन्न राजधानिगॆ तॆगॆदुकॊंडु बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +675,11 @@ King Pratardana, subjugating his foes in a great battle, took all their wealth, 
 King Divodasa, after subjugating his foes, brought away the very remnants of their sacrificial fires, their clarified butter (intended for libations), and their food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिवोदासनॆंब राजनु तानु गॆद्द राज्यदल्लि अग्निहोत्राग्नियॊंदन्नुळिसि हविस्सन्नू भोजन सामग्रिगळन्नू तन्न देशक्कॆ तंदनु. अदरिंदागि अवनु तिरस्कृतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निहोत्राग्निशेषं च हविर्भोजनमेव च।  
@@ -599,6 +710,11 @@ King Divodasa, after subjugating his foes, brought away the very remnants of the
 For this reason he was deprived of the merit of his conquests. King Nabhaga (after his conquests) gave away whole kingdoms with their rulers as sacrificial presents unto the Brahmanas, excepting the wealth of learned Brahmanas and ascetics.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नाभागनॆंब राजनु तानु गॆद्द राज्यदल्लिद्द श्रोत्रियर मत्तु तपस्विगळ संपत्तन्नु बिट्टु राजरॊंदिगॆ राष्ट्रगळन्नु ब्राह्मणरिगॆ दक्षिणॆयन्नागित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सराजकानि राष्ट्राणि नाभागो दक्षिणां ददौ।  
@@ -622,6 +738,11 @@ For this reason he was deprived of the merit of his conquests. King Nabhaga (aft
 <details><summary>Ganguli</summary>
 
 The behaviour, O Yudhishthira, of all the righteous kings of old, was excellent, and I approve of it wholly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हिंदिन धर्मज्ञ राजर बळियल्लिद्द विविध ऐश्वर्यगळॆल्लवन्नू युद्धद मूलक स्वाधीनपडिसिकॊळ्ळुव अभिलाषॆयु नन्नल्लियू इद्दित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -654,6 +775,11 @@ The behaviour, O Yudhishthira, of all the righteous kings of old, was excellent,
 That king who desires his own prosperity should seek for conquests by the aid of every kind of excellence but never with that of deceit or with pride.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपतियु सर्वविद्यॆगळ अतिरेकद मूलक जयवन्नु गळिसलु इच्छिसबेकु. मोस मत्तु दंभदिंद तन्न अभिवृद्धियन्नु इच्छिसबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वविद्यातिरेकेण जयमिच्छेन्महीपतिः ।  
@@ -663,6 +789,11 @@ That king who desires his own prosperity should seek for conquests by the aid of
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जिस राजाको अपना वैभव बढ़ानेकी इच्छा हो, वह सम्पूर्ण विद्याओंके उत्कर्षद्वारा विजय पानेकी इच्छा करे; दम्भ या पाखण्डद्वारा नहीं॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि विजिगीषमाणवृत्त ऎन्नुव तॊंभत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

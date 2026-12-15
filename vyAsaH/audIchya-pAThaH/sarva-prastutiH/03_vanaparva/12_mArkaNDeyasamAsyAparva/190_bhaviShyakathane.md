@@ -36,6 +36,11 @@ title_full = "190 युगान्तकालिक कलियुगके 
 "And Yudhishthira said, 'O thou foremost of all speakers, O Muni of Bhrigu's race, that which we have heard from thee about the destruction and re-birth of all things at the end of the Yuga, is, indeed, full of wonder!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय युधिष्ठिरनादरो महामुनि मार्कंडेयनन्नु तन्न साम्राज्यद जगत्तिन भविष्यद गतिय कुरितु पुनः प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु कौन्तेयो मार्कण्डेयं महामुनिम्।  
@@ -66,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मातनाडुववरल्लि श्रेष्ठ! मुने! भार्गव! नावु निन्निंद आश्चर्यवन्नुंटुमाडुव युगद आदियल्लि उंटागुव सृष्टि मत्तु लयगळ कुरितु नडॆदंतॆ हेळिदुदन्नु केळिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्चर्यभूतं भवतः श्रुतं नो वदतां वर।  
@@ -89,6 +99,11 @@ _युधिष्ठिर बोले—_ वक्ताओंमें श
 <details><summary>Ganguli</summary>
 
 I am filled with curiosity, however, in respect of what may happen in the Kali age. When morality and virtue will be at an end, what will remain there! What will be the prowess of men in that age, what their food, and what their amusements?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु ई कलियुगद कुरितु पुनः कुतूहलनागिद्देनॆ. धर्मगळॆल्लवू सेरि गॊंदलगळुंटादाग एनु उळियुत्तदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +142,11 @@ I am filled with curiosity, however, in respect of what may happen in the Kali a
 What will be the period of life at the end of the Yuga?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि मानवरु ऎंथह वीर्यवन्नु पडॆदिरुत्तारॆ? ऎंथह आहार विहारगळन्नु माडुत्तारॆ? अवर आयस्सु एनिरुत्तदॆ? अवर बट्टॆगळु एनागिरुत्तवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंवीर्या मानवास्तत्र किमाहारविहारिणः ।  
@@ -146,6 +166,11 @@ What will be the period of life at the end of the Yuga?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव मितिय नंतर पुनः कृतयुगवु हुट्टुत्तदॆ? मुने! विस्तारवागि हेळु. नीनु विचित्रवाद विषयगळ कुरितु मातनाडुत्तीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +196,11 @@ What will be the period of life at the end of the Yuga?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु मुनिश्रेष्ठ महामुनियु वृष्णिशार्दूलनन्नू पांडवरन्नू रमिसलु पुनः ई मातुगळन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +236,11 @@ What also is the limit, having attained which the Krita age will begin anew? Tel
 "Thus addressed, that foremost of Munis began his discourse again, delighting that tiger of the Vrishni race and the sons of Pandu as well. And Markandeya said, 'Listen, O monarch, to all that hath been seen and heard by me, and to all, O king of kings, that hath been known to me by intuition from the grace of the God of gods! O bull of the Bharata race, listen to me as I narrate the future history of the world during the sinful age.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “भरतर्षभ! भविष्यदल्लि कलुष कालवु बरलु सर्वलोकदल्लि एनागुत्तदॆ ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् मया दृष्टं यत् पुरा श्रुतमेव च।  
@@ -238,6 +273,11 @@ _मार्कण्डेय बोले—_ भरतश्रेष्ठ 
 O bull of the Bharata race, in the Krita age, everything was free from deceit and guile and avarice and covetousness; and morality like a bull was among men, with all the four legs complete.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ कृतदल्लि धर्मवु मनुष्यरल्लि, नाल्कू कलॆगळल्लि गॊंदलगळिल्लदे, तडॆयिल्लदे सरियागिद्दु नॆलॆगॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृते चतुष्पात् सकलो निर्व्याजोपाधिवर्जितः।  
@@ -266,6 +306,11 @@ O bull of the Bharata race, in the Krita age, everything was free from deceit an
 <details><summary>Ganguli</summary>
 
 In the Treta age sin took away one of these legs and morality had three legs. In the Dwapara, sin and morality are mixed half and half; and accordingly morality is said to have two legs only.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रेतदल्लि धर्मवु ऒंदु कालु भागवन्नु कळॆदुकॊंडु, मूरे अंशगळल्लि प्रतिष्ठितवागित्तु. द्वापरदल्लि धर्म-अधर्मगळु अर्ध मिश्रितवारुत्तदॆ ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +351,15 @@ In the dark age (of Kali), O thou best of the Bharata race, morality mixed with 
 And in consequence of the shortness of their lives they will not be able to acquire much knowledge. And in consequence of the littleness of their knowledge, they will have no wisdom. And for this, covetousness and avarice will overwhelm them all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग मूरु अंशगळल्लि अधर्मवु लोकगळन्नु आक्रमिसि निंतिदॆ. नाल्कनॆय अंशद धर्म मात्र मनुष्यनल्लि उळिदुकॊंडिदॆ.
+
+पांडव! युगदिंद इन्नॊंदु युगदल्लि मनुष्यर आयस्सु, वीर्य, बुद्धि मत्तु तेजस्सुगळल्लि ऒंदॊंदु अंश कडिमॆयागुत्ता बरुत्तदॆयॆंदु तिळि.
+
+युधिष्ठिर! राजरु, ब्राह्मणरु, वैश्यरु मत्तु शूद्ररू कूड धर्मदल्लि नडॆयुववरंतॆ तोरिसिकॊळ्ळुत्तारॆ. मनुष्यरु अप्रामाणिकरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिभिरंशैरधर्मस्तु लोकानाक्रम्य तिष्ठति ।  
@@ -337,6 +391,13 @@ And in consequence of the shortness of their lives they will not be able to acqu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि पंडितरॆंदु अभिमानपडुव नररु सत्यवन्नु चुटुकागिसुत्तारॆ मत्तु इदरिंद अवर आयस्सु कडिमॆयागुत्तदॆ.
+
+आयस्सु कडिमॆयागिद्दुदरिंद अवरु संपूर्णवागि अवर ज्ञानवन्नु कलिसिकॊडलु शक्यरागिरुवुदिल्ल. विद्याहीनरादवरु अज्ञानदिंद लोभक्कॊळगागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यहान्या ततस्तेषामायुरल्पं भविष्यति ।  
@@ -361,6 +422,11 @@ And in consequence of the shortness of their lives they will not be able to acqu
 <details><summary>Ganguli</summary>
 
 And wedded to avarice and wrath and ignorance and lust men will entertain animosities towards one another, desiring to take one another's lives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोभक्रोधपरराद, मूढराद, कामासक्तराद मानवरु परस्परर सावन्नु बयसि वैरबद्धरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -394,6 +460,11 @@ And wedded to avarice and wrath and ignorance and lust men will entertain animos
 <details><summary>Ganguli</summary>
 
 And Brahmanas and Kshatriyas and Vaisyas with their virtue contracted and divested of asceticism and truth will all be reduced to an equality with the Sudras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु-क्षत्रियरु मत्तु परस्पररल्लि विवाहवागि तपस्सु मत्तु सत्यगळन्नु तॊरॆदु शूद्रर समनागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +501,13 @@ And Brahmanas and Kshatriyas and Vaisyas with their virtue contracted and divest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॊनॆयल्लिद्दवरु मध्यस्थानदवरागुत्तारॆ; मध्यदल्लिद्दवरु कॊनॆय स्थानक्कॆ इळियुत्तारॆ. युगांतवु हत्तिरबरुवाग ई रीति लोकदल्लि आगुत्तदॆ.
+
+युगक्षयदल्लि सॆणबे अतिश्रेष्ठ वस्त्रवागुत्तदॆ; बडवरु तिन्नुवुदे अति श्रेष्ठ बॆळॆयॆनिसिकॊळ्ळुत्तदॆ; मत्तु पुरुषने भार्यॆय शत्रुवागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईदृशो भविता लोको युगान्ते पर्युपस्थिते।  
@@ -457,6 +535,11 @@ And Brahmanas and Kshatriyas and Vaisyas with their virtue contracted and divest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि गोवुगळु नष्टवागि मनुष्यरु मीनु मत्तु कॆट्ट मांसगळन्नु तिंदु जीविसुववरागुत्तारॆ; आडु-ऒंटॆगळ हालन्नु करॆयुववरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्यामित्राश्च पुरुषा भविष्यन्ति युगक्षये।  
@@ -479,6 +562,11 @@ And Brahmanas and Kshatriyas and Vaisyas with their virtue contracted and divest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि मानवरु अन्योन्यरिंद कदियुत्तारॆ मत्तु अन्योन्यरन्नु हिंसिसुत्तारॆ. अवरु अजपरू, नास्तिकरू आगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यं परिमुष्णन्तो हिंसयन्तश्च मानवाः।  
@@ -499,6 +587,11 @@ And Brahmanas and Kshatriyas and Vaisyas with their virtue contracted and divest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि नदीतीरगळन्नु गुद्दलिगळिंद अगॆदु औषधिगळन्नु बॆळॆसुत्तारॆ. आदरॆ अवुगळल्लियू अल्प फलगळुंटागुवंतागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरित्तीरेषु कुद्दालैर्वापयिष्यन्ति चौषधीः ।  
@@ -518,6 +611,11 @@ And Brahmanas and Kshatriyas and Vaisyas with their virtue contracted and divest
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्राद्ध अथवा देवपूजॆगळल्लि नित्यवू धृतव्रतरागिद्द पुरुषरू कूड लोभ निरतरागि परस्पररन्नु शोषिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +644,11 @@ And the lowest orders of men will rise to the position of the intermediate ones,
 And those men who are devoted to ceremonial rites in honour of the deceased and of the gods, will be avaricious and will also appropriate and enjoy what belongs to others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि तंदॆयु मगनन्नु मत्तु मगनु तंदॆयन्नु शोषिसुत्तानॆ. परस्पररन्नु बळसिकॊळ्ळुवुदरल्लि मितिमीरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता पुत्रस्य भोक्ता च पितुः पुत्रस्तथैव च।  
@@ -570,6 +673,11 @@ And those men who are devoted to ceremonial rites in honour of the deceased and 
 <details><summary>Ganguli</summary>
 
 The father will enjoy what belongs to the son; and the son, what belongs to the father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु वेदनिंदकरागि व्रतगळन्नु नडॆसुवुदिल्ल; हेतुवादुदरिंद लोभितरागि पूजॆगळन्नागली यज्ञगळन्नागली माडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -603,6 +711,11 @@ The father will enjoy what belongs to the son; and the son, what belongs to the 
 And those things will also be enjoyed by men in such times, the enjoyment of which hath been forbidden in the scriptures. And the Brahmanas, speaking disrespectfully of the Vedas, will not practise vows, and their understanding clouded by the science of disputation, they will no longer perform sacrifices and the Homa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानवरु कॆळभूमिगळल्लि कृषि माडुत्तारॆ; हालुकॊडुव हसुगळन्नु नेगिलिगॆ कट्टुत्तारॆ; मत्तु ऒंदेवर्षद करुगळन्नु वाहनगळन्नागि बळसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निम्ने कृषिं करिष्यन्ति योक्ष्यन्ति धुरि धेनुकाः।  
@@ -626,6 +739,11 @@ And those things will also be enjoyed by men in such times, the enjoyment of whi
 <details><summary>Ganguli</summary>
 
 And deceived by the false science of reasons, they will direct their hearts towards everything mean and low. And men will till low lands for cultivation and employ cows and calves that are one year old, in drawing the plough and carrying burthens. And sons having slain their sires, and sires having slain their sons will incur no opprobrium. And they will frequently save themselves from anxiety by such deeds, and even glory in them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगनु तंदॆयन्नु कॊल्लबहुदु मत्तु हागॆये तंदॆयू मगनन्नु कॊल्लबहुदु. आदरॆ निरुद्वेगरागि बहळष्टु वादगळिगॊळगागि यारू निंदनॆयन्नु हॊंदुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -658,6 +776,11 @@ And deceived by the false science of reasons, they will direct their hearts towa
 And the whole world will be filled with mleccha behaviour and notions and ceremonies, and sacrifices will cease and joy will be nowhere and general rejoicing will disappear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रियॆगळन्नु नडॆसदे, यज्ञगळन्नु बिट्टु, आनंदविल्लदे, उत्सवगळिल्लदे इडी जगत्ते म्लेच्छवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 म्लेच्छभूतं जगत् सर्वं निष्क्रियं यज्ञवर्जितम्।  
@@ -681,6 +804,11 @@ And the whole world will be filled with mleccha behaviour and notions and ceremo
 <details><summary>Ganguli</summary>
 
 And men will rob the possession of helpless persons of those that are friendless and of wisdoms also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मानवरु प्रायशः बडवर, बंधुगळ मत्तु विधवॆयरद्दू कूड वित्तगळन्नु अपहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,6 +842,13 @@ And, possessed of small energy and strength, without knowledge and given to avar
 And, O son of Kunti, the kings of the earth, with hearts wedded to sin without knowledge and always boastful of their wisdom, will challenge one another from desire of taking one another's life. And the Kshatriyas also towards the end of such a period will become the thorns of the earth. And filled with avarice and swelling with pride and vanity and, unable and unwilling to protect (their subjects), they will take pleasure in inflicting punishments only. And attacking and repeating their attacks upon the good and the honest, and feeling no pity for the latter, even when they will cry in grief, the Kshatriyas will, O Bharata, rob these of their wives and wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्यबलगळन्नु कळॆदुकॊंडरू सॊक्कागि लोभमोहपरायणरागि, पापाचार परिग्रहरागि मानवरु दुष्टरिंदलू दानगळन्नु स्वीकरिसुत्तारॆ.
+
+कौंतेय! पंडितरॆंदु जंबपडुव मूर्ख, पापबुद्धिय राजरु परस्पररन्नु वधिसलु उद्युक्तरागि हॊडॆदाडुत्तारॆ. युगद अंत्यदल्लि क्षत्रियरु लोककंटकरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वल्पवीर्यबलाः स्तब्धा लोभमोहपरायणाः ।  
@@ -743,6 +878,11 @@ And, O son of Kunti, the kings of the earth, with hearts wedded to sin without k
 And no one will ask for a girl (for purposes of marriage) and no one will give away a girl (for such purposes), but the girls will themselves choose their lords, when the end of the Yuga comes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि मानाहंकार दर्पितरागि, दुरासॆयुळ्ळवरागि अवरु रक्षणॆयन्नु नीडदे केवल शिक्षॆ नीडुवुदरल्लि आसक्तरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरक्षितारो लुब्धाश्च मानाहङ्कारदर्पिताः ।  
@@ -768,6 +908,11 @@ And no one will ask for a girl (for purposes of marriage) and no one will give a
 And the kings of the earth with souls steeped in ignorance, and discontented with what they have, will at such a time, rob their subjects by every means in their power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवरु साधुगळ पत्नियरन्नू संपत्तुगळन्नू अतिक्रमिसि अवरु अळुत्तिद्दरू अनुकंपविल्लदे भोगिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आक्रम्याक्रम्य साधूनां दारांश्चापि धनानि च।  
@@ -788,6 +933,11 @@ And the kings of the earth with souls steeped in ignorance, and discontented wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युगांतवु हत्तिरवागुवाग कन्यॆयन्नु यारू केळुवुदिल्ल; कन्यॆयन्नु यारू कॊडुवुदू इल्ल. स्वयं तावे अवरन्नु हिडियुववरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कन्यां याचते कश्चिन्नापि कन्या प्रदीयते।  
@@ -807,6 +957,11 @@ And the kings of the earth with souls steeped in ignorance, and discontented wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युगांतवु हत्तिरवागुवाग राजरू कूड मूढचेतसरागि असंतुष्टरागि परर संपत्तन्नु सर्व उपायगळिंद अपहरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -833,6 +988,11 @@ And the kings of the earth with souls steeped in ignorance, and discontented wit
 And without doubt the whole world will be mlecchified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! युगांतवु हत्तिरवागुवाग ऒंदु कै इन्नॊंदु कैयल्लिरुवुदन्नु कदियुत्तदॆ; जगत्तॆल्लवू म्लेच्छीभूतवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 म्लेच्छीभूतं जगत् सर्वं भविष्यति न संशयः।  
@@ -857,6 +1017,11 @@ And without doubt the whole world will be mlecchified.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि पंडितरॆंदु तिळिदुकॊंडिरुव नररु सत्यवन्नु चुटुकुगॊळिसुत्तारॆ. वयस्सादवरु मक्कळंतॆ योचिसुत्तारॆ मत्तु मक्कळु वयस्सादवर बुद्धियन्नु हॊंदिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -889,6 +1054,11 @@ And without doubt the whole world will be mlecchified.
 And when the end of the Yuga comes, the right hand will deceive the left; and the left, the right. And men with false reputation of learning will contract Truth and the old will betray the senselessness of the young, and the young will betray the dotage of the old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगांतवु हत्तिरवागुवाग नाचिकॆ स्वभावदवरु शूररॆंदु तिळिदुकॊळ्ळुत्तारॆ मत्तु शूररु नाचिकॆ स्वभावदवरागि अन्योन्यरल्लि विश्वासविरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीरुस्तथा शूरमानी शूरा भीरुविषादिनः।  
@@ -914,6 +1084,11 @@ And when the end of the Yuga comes, the right hand will deceive the left; and th
 And cowards will have the reputation of bravery and the brave will be cheerless like cowards.
 
 And towards the end of the Yuga men will cease to trust one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोभमोहगळु व्यवस्थितगॊंडिरुव जगत्तिनल्लि ऎल्लरू ऒंदन्ने तिन्नुत्तारॆ. अधर्मवु वर्धिसुत्तदॆ. धर्मवु यावुदू इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -944,6 +1119,11 @@ And towards the end of the Yuga men will cease to trust one another.
 <details><summary>Ganguli</summary>
 
 And full of avarice and folly the whole world will have but one kind of food. And sin will increase and prosper, while virtue will fade and cease to flourish. And Brahmanas and Kshatriyas and Vaisyas will disappear, leaving, O king, no remnants of their orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! युगक्षयदल्लि ब्राह्मण, क्षत्रिय, वैश्य यारू उळियुवुदिल्ल. आग लोकवु ऒंदे जातियदागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -977,6 +1157,11 @@ And full of avarice and folly the whole world will have but one kind of food. An
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयु मगनन्नु मत्तु मगनु तंदॆयन्नु क्षमिसुवुदिल्ल. पत्नियरू कूड पतिय शुश्रूषॆयन्नु माडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न क्षंस्यति पिता पुत्रं पुत्रश्च पितरं तथा।  
@@ -1008,6 +1193,11 @@ And full of avarice and folly the whole world will have but one kind of food. An
 And all men towards the end of the Yuga will become members of one common order, without distinction of any kind. And sires will not forgive sons, and sons will not forgive sires. And when the end approaches, wives will not wait upon and serve their husbands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगांतवु हत्तिरवादाग जनरु गोधि मत्तु बार्लिगळन्नु तिन्नुव देशगळिगॆ वलसॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये यवान्ना जनपदा गोधूमान्नास्तथैव च।  
@@ -1031,6 +1221,11 @@ And all men towards the end of the Yuga will become members of one common order,
 <details><summary>Ganguli</summary>
 
 And at such a time men will seek those countries where wheat and barley form the staple food. And, O monarch, both men and women will become perfectly free in their behaviour and will not tolerate one another's acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! बेकादुदन्नु तिंदुकॊळ्ळुत्ता, युगांतवु हत्तिर बंदाग, पुरुषरु मत्तु  स्त्रीयरु अन्योन्यरन्नु सहिसिकॊंडिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1058,6 +1253,11 @@ And at such a time men will seek those countries where wheat and barley form the
 And, O Yudhishthira, the whole world will be mlecchified. And men will cease to gratify the gods by offerings of Sraddhas. And no one will listen to the words of others and no one will be regarded as a preceptor by another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! श्राद्धगळ मूलक पितृगळन्नु तृप्तिपडिसदे जगत्तॆल्लवू म्लेच्छभूतवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 म्लेच्छभूतं जगत् सर्वं भविष्यति युधिष्ठिर।  
@@ -1081,6 +1281,11 @@ And, O Yudhishthira, the whole world will be mlecchified. And men will cease to 
 <details><summary>Ganguli</summary>
 
 And, O ruler of men, intellectual darkness will envelop the whole earth, and the life of man will then be measured by sixteen years, on attaining to which age death will ensue. And girls of five or six years of age will bring forth children and boys of seven or eight years of age will become fathers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! यारू यारॊब्बर विद्यार्थियू यारॊब्बर गुरुवू आगिरुवुदिल्ल मत्तु आग लोकवु अज्ञानद कत्तलॆयिंद तुंबिहोगिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1110,6 +1315,13 @@ And, O ruler of men, intellectual darkness will envelop the whole earth, and the
 And, O tiger among kings, when the end of the Yuga will come, the wife will never be content with her husband, nor the husband with his wife.
 
 And the possessions of men will never be much, and people will falsely bear the marks of religion, and jealousy and malice will fill the world. And no one will, at that time, be a giver (of wealth or anything else) in respect to any one else. And the inhabited regions of the earth will be afflicted with dearth and famine, and the highways will be filled with lustful men and women of evil repute.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युगांतवु हत्तिरबंदाग जीववु हॆच्चागि हदिनारु वर्षगळु मात्र इरुत्तदॆ. आगले प्राणवन्नु बिडुत्तारॆ.
+
+ऐदु अथवा आरु वर्षगळल्लिये कन्यॆयरु प्रसविसुत्तारॆ. मत्तु एळॆंटु वर्षगळल्लिये हुडुगरु तंदॆयरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1144,6 +1356,11 @@ And the possessions of men will never be much, and people will falsely bear the 
 And, at such a time, the women will also entertain an aversion towards their husbands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजशार्दूल! युगांतदल्लि पति-पत्नियरु परस्पररल्लि तृप्तियन्नु पडॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पत्यौ स्त्री तु तदा राजन् पुरुषो वा स्त्रियं प्रति।  
@@ -1170,6 +1387,11 @@ And, at such a time, the women will also entertain an aversion towards their hus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि बडवरागिरत्तारॆ, प्रयोजनविल्लद चिह्नॆगळन्नु धरिसुत्तारॆ, हिंसॆयु हुट्टुत्तदॆ, मत्तु यारू यारॊब्बर दातरू आगिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पद्रव्या वृथालिङ्गा हिंसा च प्रभविष्यति।  
@@ -1190,6 +1412,11 @@ And, at such a time, the women will also entertain an aversion towards their hus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि जनपदगळल्लि बहुमहडिगळ कट्टडगळागुत्तवॆ, चौरायगळल्लि तोळगळु बरुत्तिरुत्तवॆ मत्तु स्त्रीयरु कूदलुगळुळ्ळवरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अट्टशूला जनपदाः शिवशूलाश्चतुष्पथाः ।  
@@ -1209,6 +1436,11 @@ And, at such a time, the women will also entertain an aversion towards their hus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालवु कॊनॆगॊळ्ळुवाग ऎल्लरू ऎल्लवन्नू तिन्नुव क्रूर म्लेच्छरागुत्तारॆ मत्तु ऎल्ल कर्मगळल्लि दारुणरागुत्तारॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1235,6 +1467,11 @@ And, at such a time, the women will also entertain an aversion towards their hus
 And without doubt all men will adopt the behaviour of the mlecchas, become omnivorous without distinction, and cruel in all their acts, when the end of the Yuga will come. And, O thou foremost of the Bharatas, urged by avarice, men will, at that time, deceive one another when they sell and purchase.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! युगांतदल्लि, मारुवाग मत्तु कॊळ्ळुवाग ऎल्लरू, वृत्तिलोभदिंद, ऎल्लदरल्लियु मोसमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रयविक्रयकाले च सर्वः सर्वस्य वञ्चनम्।  
@@ -1254,6 +1491,11 @@ And without doubt all men will adopt the behaviour of the mlecchas, become omniv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युगांतवु हत्तिरवादाग सरियागि तिळिदुकॊळ्ळदे ज्ञानिगळु क्रियॆगळन्नु नडॆसुत्तारॆ; मनस्सिगॆ बंदंतॆ नडॆदुकॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1287,6 +1529,13 @@ And without doubt all men will adopt the behaviour of the mlecchas, become omniv
 And without a knowledge of the ordinance, men will perform ceremonies and rites, and, indeed, behave as listeth them, when the end of the Yuga comes. And when the end of the Yuga comes, urged by their very dispositions, men will act cruelly, and speak ill of one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयवु बंदाग ऎल्ल जनरू स्वभावतः क्रूरकर्मिगळागिद्दु अन्योन्यरन्नु शंकिसुववरागुत्तारॆ.
+
+निर्व्यर्थवागि उद्यानवनगळन्नू मरगळन्नू नाशपडिसुत्तारॆ. लोकदल्लि देहधरिसिरुववर जीवगळु नाशहॊंदुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावात् क्रूरकर्माणश्चान्योन्यमभिशंसिनः ।  
@@ -1308,6 +1557,11 @@ And without a knowledge of the ordinance, men will perform ceremonies and rites,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोभक्कॆ दासरागि ई भूमियल्लि संचरिसुत्तारॆ. ब्राह्मणरू कूड ब्रह्मस्ववन्नु भोगिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1332,6 +1586,11 @@ And without a knowledge of the ordinance, men will perform ceremonies and rites,
 <details><summary>Ganguli</summary>
 
 And people will, without compunction, destroy trees and gardens.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजरू कूड शूद्ररिंद आर्दितरागि भयार्तरागि त्रातरु यारन्नू पडॆयदे हाहाकार माडुत्ता भूमियल्लि तिरुगाडुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1362,6 +1621,11 @@ And people will, without compunction, destroy trees and gardens.
 <details><summary>Ganguli</summary>
 
 And men will be filled with anxiety as regards the means of living.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावाग नररु रौद्ररू, क्रूररू, प्राणिहिंसकरू, जीविगळन्नु कॊल्लुववरू आगुत्तारो आग युगवु अंत्यगॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1400,6 +1664,11 @@ And men will be filled with anxiety as regards the means of living.
 And, O king, overwhelmed with covetousness, men will kill Brahmanas and appropriate and enjoy the possessions of their victims.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलोद्वह! भयगॊंडु पलायन माडुव द्विजरु नदिगळल्लि, पर्वतगळल्लि मत्तु कणिवॆगळल्लि आश्रयवन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रयिष्यन्ति च नदीः पर्वतान् विषमाणि च।  
@@ -1427,6 +1696,13 @@ And, O king, overwhelmed with covetousness, men will kill Brahmanas and appropri
 And the regenerate ones, oppressed by Sudras, and afflicted with fear, and crying Oh and Alas, will wander over the earth without anybody to protect them.
 
 And when men will begin to slay one another, and become wicked and fierce and without any respect for animal life, then will the Yuga come to an end. And, O king, even the foremost of the regenerate ones, afflicted by robbers, will, like crows, fly in terror and with speed, and seek refuge, O perpetuator of the Kuru race, in rivers and mountains and inaccessible regions. And always oppressed by bad rulers with burthens of taxes, the foremost of the regenerate classes, O lord of the earth, will, in those terrible times, take leave of all patience and do improper acts by becoming even the servants of the Sudras. And Sudras will expound the scriptures, and Brahmanas will wait upon and listen to them, and settle their course of duty accepting such interpretations as their guides. And the low will become the high, and the course of things will look contrary. And renouncing the gods, men will worship bones and other relics deposited within walls. And, at the end of the Yuga, the Sudras will cease to wait upon and serve the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! द्विजोत्तमरु कागॆगळंतॆ दस्युगळ पीडॆगॊळगागुत्तारॆ, मत्तु कॆट्टराजर तॆरिगॆय भारदिंदलू पीडितरागिरुत्तारॆ.
+
+महीपाल! दारुण युगक्षयदल्लि धैर्यवन्नु तॊरॆदु शूद्रर परिचारकरागि कॆट्ट कर्मगळन्नु माडुववरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1461,6 +1737,13 @@ And when men will begin to slay one another, and become wicked and fierce and wi
 <details><summary>Ganguli</summary>
 
 And in the asylums of great Rishis, and the teaching institutions of Brahmanas, and in places sacred to the gods and sacrificial compounds, and in sacred tanks, the earth will be disfigured with tombs and pillars containing bony relics and not graced with temples dedicated to the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूद्ररु धर्मवन्नु निर्धरिसुववरागुत्तारॆ; ब्राह्मणरु अवर सेवकरागि, शिष्यरागि अवर प्रमाणदंतॆ नडॆदुकॊळ्ळुववरागुत्तारॆ.
+
+युगक्षयदल्लि ई लोकवु अडिमेलागुत्तदॆ. जनरु देवतॆगळन्नु वर्जिसि एडूकगळन्नु पूजिसुववरागुत्तारॆ. शूद्ररु द्विजर सेवॆयन्नु माडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1499,6 +1782,11 @@ All this will take place at the end of the Yuga, and know that these are the sig
 And when men become fierce and destitute of virtue and carnivorous and addicted to intoxicating drinks, then doth the Yuga come to an end. And, O monarch, when flowers will be begot within flowers, and fruits within fruits, then will the Yuga come to an end. And the clouds will pour rain unseasonably when the end of the Yuga approaches. And, at that time, ceremonial rites of men will not follow one another in due order, and the Sudras will quarrel with the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगवु क्षीणवागुवाग महर्षिगळ आश्रमगळल्लि, ब्राह्मणर वसतिगळल्लि, देवस्थानगळल्लि, चैत्यगळल्लि, नागालयगळल्लि देवगृहगळ भूषणविल्लदे एडूकगळ चिह्नॆगळिरुत्तवॆ. इदे युगांतद लक्षणवन्नु सूचिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्राः परिचरिष्यन्ति न द्विजान् युगसंक्षये।  
@@ -1521,6 +1809,11 @@ And when men become fierce and destitute of virtue and carnivorous and addicted 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावाग नररु रौद्ररागि नित्यवू मांसभक्षकरू मद्यवन्नु सेविसुववरु आगुत्तारो आग युगक्षयवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1549,6 +1842,11 @@ And when men become fierce and destitute of virtue and carnivorous and addicted 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाराज! यावाग हूविनिंद हूवु मत्तु हण्णिनिंद हण्णु हुट्टिकॊळ्ळुत्तदॆयो आग युगक्षयवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1579,6 +1877,11 @@ And when men become fierce and destitute of virtue and carnivorous and addicted 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युगवु कळॆयुवाग पर्ज्यन्यवु कालक्कॆ मळॆसुरिसुवुदिल्ल. मनुष्यर क्रियॆगळु अक्रमवागिरुत्तवॆ. मत्तु शूद्ररु ब्राह्मणरॊंदिगॆ विरोधदल्लिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्रमेण मनुष्याणां भविष्यन्ति तदा क्रियाः।  
@@ -1604,6 +1907,11 @@ And when men become fierce and destitute of virtue and carnivorous and addicted 
 And the earth will soon be full of mlecchas, and the Brahmanas will fly in all directions for fear of the burthen of taxes. And all distinctions between men will cease as regards conduct and behaviour, and afflicted with honorary tasks and offices, people will fly to woody retreats, subsisting on fruits and roots.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे समयदल्लि भूमियु म्लेच्छ संकीर्णवागुत्तदॆ. करभारद भयदिंद विप्ररु हत्तू कडॆ पलायनगैयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मही म्लेच्छजनाकीर्णा भविष्यति ततोऽचिरात्।  
@@ -1623,6 +1931,11 @@ And the earth will soon be full of mlecchas, and the Brahmanas will fly in all d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदू बिडदे ऎल्ल जनपदगळू अनावृष्टियिंद पीडितरागि, फलमूलगळिंदले उपजीवन माडिकॊंडु आश्रमगळ मेलॆ अवलंबिसिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1652,6 +1965,11 @@ And the earth will soon be full of mlecchas, and the Brahmanas will fly in all d
 <details><summary>Ganguli</summary>
 
 And the world will be so afflicted, that rectitude of conduct will cease to be exhibited anywhere.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीतिय कष्टकालदल्लि लोकदल्लि मर्यादॆये इरुवुदिल्ल. शिष्यरु उपदेशदंतॆ नडॆदुकॊळ्ळदे विरुद्धरागिरुत्तारॆ. अनंतर आचार्यरु वत्सरु मत्तु स्नेहितरिल्लदॆये इरुत्तारॆ. मित्ररु, संबंधिगळु मत्तु बांधवरु हणक्कागि बिट्टु होगुत्तारॆ. युगांतदल्लि सर्वभूतगळिगॆ अभाववुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1736,6 +2054,11 @@ And the course of the winds will be confused and agitated, and innumerable meteo
 And all around there will be din and uproar, and everywhere there will be conflagrations. And the Sun, from the hour of his rising to that of setting, will be enveloped by Rahu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिक्कुगळु प्रज्वलिसुत्तवॆ; ऎल्ल नक्षत्रगळू चलिसुत्तवॆ; तारॆगळु अनिष्टवन्नु सूचिसुत्तवॆ; गाळियु विनाशकारियागुत्तदॆ; मत्तु महाभयवन्नु तोरिसुव बहळष्टु उल्कापातगळागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतींषि प्रतिकूलानि वाताः पर्याकुलास्तथा।  
@@ -1761,6 +2084,11 @@ And all around there will be din and uproar, and everywhere there will be confla
 And the deity of a thousand eyes will shower rain unseasonably.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भास्करनु इतर आररॊंदिगॆ उरियुत्तानॆ; ऎल्लॆडॆयल्लियू गुडुगिन तुमुलगळुंटागुत्तवॆ; उदय मत्तु अस्तगळल्लि सूर्यनन्नु मोडगळु कविदिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षड्‌भिरन्यैश्च सहितो भास्करः प्रतपिष्यति।  
@@ -1784,6 +2112,11 @@ And the deity of a thousand eyes will shower rain unseasonably.
 <details><summary>Ganguli</summary>
 
 And when the end of the Yuga comes, crops will not grow in abundance. And the women will always be sharp in speech and pitiless and fond of weeping. And they will never abide by the commands of their husbands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युगांतवु हत्तिरवादाग सहस्राक्षनु कालक्कॆ सरियागि मळॆसुरिसुवुदिल्ल. सस्यगळु बॆळॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1816,6 +2149,11 @@ And when the end of the Yuga comes, crops will not grow in abundance. And the wo
 And when the end of the Yuga comes, sons will slay fathers and mothers. And women, living uncontrolled, will slay their husbands and sons. And, O king, when the end of the Yuga comes, Rahu will swallow the Sun unseasonably. And fires will blaze up on all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरु गडुसागिरुत्तारॆ, क्रूरवागि मातन्नाडुत्तारॆ, मत्तु अवर गंडंदिर मातिनंतॆ नडॆदुकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सस्यानि च न रोक्ष्यन्ति युगान्ते पर्युपस्थिते।  
@@ -1841,6 +2179,11 @@ And when the end of the Yuga comes, sons will slay fathers and mothers. And wome
 And travellers unable to obtain food and drink and shelter even when they ask for these, will lie down on the wayside refraining from urging their solicitations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि मक्कळु तंदॆतायंदिरन्नु कॊल्लुत्तारॆ; स्त्रीयरु गंडंदिरन्नु कॊंदु मक्कळ आश्रयदल्लिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तॄणां वचने चैव न स्थास्यन्ति ततः स्त्रियः।  
@@ -1860,6 +2203,11 @@ And travellers unable to obtain food and drink and shelter even when they ask fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! युगांतदल्लि अकालदल्लि सूर्य-राहुगळ ग्रहणवागुत्तदॆ; मत्तु ऎल्लाकडॆयल्लियू अग्नियु प्रज्वलिसुत्तिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1885,6 +2233,11 @@ And travellers unable to obtain food and drink and shelter even when they ask fo
 <details><summary>Ganguli</summary>
 
 And when the end of the Yuga comes, crows and snakes and vultures and kites and other animals and birds will utter frightful and dissonant cries.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्यटकरु नीरु, भोजनगळन्नु केळिदरू दॊरॆयदे इद्दाग आश्रयगळिल्लदे रस्तॆगळल्लिये वासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1925,6 +2278,13 @@ And people will wander over the earth, uttering, 'O father, O son', and such oth
 "And when those terrible times will be over, the creation will begin anew.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगांतवु हत्तिरवादाग अपशकुनद कागॆगळु, हावुगळु, पक्षिगळु, मृगगळु मत्तु प्राणिगळु घोरवागि किरुचुवरु.
+
+युगांतवु हत्तिरवादाग मित्ररु मत्तु संबंधिगळु तम्म जनरन्नु मत्तु परिसरगळन्नु तॊरॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्घातवायसा नागाः शकुनाः समृगद्विजाः ॥ ८४ ॥  
@@ -1961,6 +2321,13 @@ And people will wander over the earth, uttering, 'O father, O son', and such oth
 <details><summary>Ganguli</summary>
 
 And men will again be created and distributed into the four orders beginning with Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युगांतवु हत्तिरवादाग अवरु देशगळु, दिशगळु, पट्टणगळु, मत्तु पुरगळल्लि क्रमशवागि आश्रयपडॆयुत्तारॆ.
+
+हा तंदे! हा मगने! ऎंदु सुदारुणवागि अन्योन्यरन्नु कूगि करॆयुत्ता जनरु भूमियमेलॆ तिरुगुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2005,6 +2372,15 @@ And men will again be created and distributed into the four orders beginning wit
 And about that time, in order that men may increase, Providence, according to its pleasure, will once more become propitious. And then when the Sun, the Moon, and Vrihaspati will, with the constellation Pushya, enter the same sign, the Krita age will begin again. And the clouds will commence to shower seasonably, and the stars and stellar conjunctions will become auspicious.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुमुलगळॊंदिगॆ वर्तमानदल्लि युगक्षयवागलु ब्राह्मणरिंद प्रारंभवागि लोकवु क्रमेणवागि पुनः हुट्टिकॊळ्ळुत्तदॆ.
+
+ई कालांतरदल्लि पुनः लोकवु वर्धिसुत्तदॆ. पुनः दैववु अभिवृद्धिगॆ अनुकूल माडिकॊडुत्तदॆ.
+
+यावाग चंद्र, सूर्य, तिष्य मत्तु बृहस्पतिगळु ऒंदे राशियल्लि सेरुत्तारो आग कृतयुगवु पुनः प्रारंभवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विजातिपूर्वको लोकः क्रमेण प्रभविष्यति।  
@@ -2039,6 +2415,11 @@ And about that time, in order that men may increase, Providence, according to it
 And the planets, duly revolving in their orbits, will become exceedingly propitious. And all around, there will be prosperity and abundance and health and peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पर्ज्यन्यनु कालक्कॆ मळॆसुरिसुत्तानॆ. नक्षत्रगळु शुभवन्नुंटुमाडुत्तवॆ. प्रदक्षिणॆमाडुव ग्रहगळू कूड एळ्गॆयन्नु सूचिसुत्तवॆ. क्षेम, सुभिक्ष, आरोग्यगळिंद निरामयवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदक्षिणा ग्रहाश्चापि भविष्यन्त्यनुलोमगाः ।  
@@ -2064,6 +2445,11 @@ And the planets, duly revolving in their orbits, will become exceedingly propiti
 <details><summary>Ganguli</summary>
 
 And commissioned by Time, a Brahmana of the name of Kalki will take his birth. And he will glorify Vishnu and possess great energy, great intelligence, and great prowess. And he will take his birth in a town of the name of Sambhala in an auspicious Brahmana family.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालद प्रचोदनॆयिंद कल्कि विष्णुयश ऎंब हॆसरिन महावीर्य महाबुद्धि पराक्रमियाद द्विजनु संभलग्रामदल्लि शुभवाद ब्राह्मण गृहदल्लि हुट्टुत्तानॆ. अवन मनस्सिनंतॆ सर्व वाहनगळू, आयुधगळू, योधरू, शस्त्रगळू कवचगळू नियंत्रणदल्लिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2100,6 +2486,11 @@ And commissioned by Time, a Brahmana of the name of Kalki will take his birth. A
 And vehicles and weapons, and warriors and arms, and coats of mail will be at his disposal as soon as he will think of them. And he will be the king of kings, and ever victorious with the strength of virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु धर्मविजयी राजा चक्रवर्तियागुत्तानॆ. अवनु ई संकुलक्कॆ सिलुकिद लोकवन्नु शांतगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसा तस्य सर्वाणि वाहनान्यायुधानि च ॥ ९४ ॥  
@@ -2134,6 +2525,11 @@ And vehicles and weapons, and warriors and arms, and coats of mail will be at hi
 And he will restore order and peace in this world crowded with creatures and contradictory in its course. And that blazing Brahmana of mighty intellect, having appeared, will destroy all things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेलॆद्द आ उदारमनस्सिन ब्राह्मणनु दीप्तनागि क्षयवन्नु कॊनॆगॊळिसि, सर्वर विनाशकारियू युगद परिवर्तकनू आगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेमं संकुलं लोकं प्रसादमुपनेष्यति।  
@@ -2162,6 +2558,11 @@ And he will be the Destroyer of all, and will inaugurate a new Yuga. And surroun
 [^g3_3_189_4_n1]: Pushya is the eighth lunar asterism consisting of three stars, of which one is, the Cancer. (Vide Wilson's Diet.).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिंद परिवारितनागि आ द्विजनु ऎल्ल म्लेच्छगणगळन्नु ऎल्ले इद्दरू कित्तॊगॆयुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्षेपको हि सर्वस्य युगस्य परिवर्तकः।  
@@ -2172,6 +2573,11 @@ And he will be the Destroyer of all, and will inaugurate a new Yuga. And surroun
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वही सम्पूर्ण कलियुगका संहार करके नूतन सत्ययुगका प्रवर्तक होगा। वह ब्राह्मणोंसे घिरा हुआ सर्वत्र विचरेगा और भूमण्डलमें सर्वत्र फैले हुए नीच स्वभाववाले सम्पूर्ण म्लेच्छोंका संहार कर डालेगा॥९७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि भविष्यकथनदल्लि नूराऎंभत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

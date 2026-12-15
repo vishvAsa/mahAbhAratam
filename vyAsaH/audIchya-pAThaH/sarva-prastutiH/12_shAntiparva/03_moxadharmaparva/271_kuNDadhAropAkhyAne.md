@@ -14,6 +14,11 @@ title_full = "271 धन और काम-भोगोंकी अपेक्�
 
 धन और काम-भोगोंकी अपेक्षा धर्म और तपस्याका उत्कर्ष सूचित करनेवाली ब्राह्मण और कुण्डधार मेघकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्थ-कामगळ भोगक्किंतलू धर्म-तपस्सुगळ उत्कर्षवन्नु प्रतिपादिसुव ब्राह्मण मत्तु कुंडधार मेघन उपाख्यान (1-55).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "271 धन और काम-भोगोंकी अपेक्�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'The Vedas, O Bharata, discourse of Religion. Profit, and Pleasure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारत! पितामह! वेदगळु धर्म, अर्थ मत्तु कामगळन्नु प्रशंसिसुत्तवॆ. इवुगळल्लि यावुदन्नु पडॆयुवुदु विशिष्टवु ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _राजा युधिष्ठिरने पूछा—_ भरतनन
 Tell me, however, O grandsire, the attainment of which (amongst these three) is regarded as superior.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद कुंडधारनु हिंदॆ तन्न भक्तनिगॆ प्रीतियिंद माडिद उपकारवन्नु वर्णिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि इतिहासं पुरातनम्।  
@@ -89,6 +104,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 "Bhishma said, 'I shall, in this connection, recite to thee the ancient narrative of the benefit that Kundadhara in days of old had conferred upon one who was devoted to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॊम्मॆ दरिद्र ब्राह्मणनॊब्बनु सकामनॆयिंद धर्मकार्यवन्नु माडलु बयसि यज्ञक्कागि धनवन्नु अपेक्षिसि धनक्कागि दारुण तपस्सन्नु तपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधनो ब्राह्मणः कश्चित् कामाद् धर्ममवैक्षत।  
@@ -109,6 +129,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ निश्चयिसि अवनु देवतॆगळन्नु पूजिसिदनु. भक्तियिंद पूजिसिदरू अवनिगॆ बेकाद धनवु दॊरॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निश्चयमथो कृत्वा पूजयामास देवताः।  
@@ -128,6 +153,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग चिंताकुलनाद अवनु “मनुष्यरिंद जडत्ववन्नु नीगिकॊंड यावुदादरू देवतॆयु बेगने ननगॆ प्रसन्नवागलि!” ऎंदु प्रार्थिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +190,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 Once on a time a Brahmana destitute of wealth sought to acquire virtue, induced by the desire of fruit. He continually set his heart upon wealth for employing it in the celebration of sacrifices. For achieving his purpose he set himself to the practice of the austerest penances. Resolved to accomplish his purpose, he began to worship the deities with great devotion. But he failed to obtain wealth by such worship of the deities. He thereupon began to reflect, saying unto himself, 'What is that deity, hitherto unadored by men, who may be favourably disposed towards me without delay?' While reflecting in this strain with a cool mind, he beheld stationed before him that retainer of the deities, viz., the Cloud called Kundadhara. As soon as he beheld that mighty-armed being, the Brahmana's feelings of devotion were excited, and he said unto himself, 'This one will surely bestow prosperity upon me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कूडले अवनु सौम्य रूपद देवानुचर कुंडधार ऎंब मेघनु हत्तिर निंतिरुवुदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽथ सौम्येन मनसा देवानुचरमन्तिके।  
@@ -179,6 +214,11 @@ Once on a time a Brahmana destitute of wealth sought to acquire virtue, induced 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनन्नु नोडिदॊडनॆये अवन मेलिन भक्तियु हॆच्चायितु. “इवनु ननगॆ श्रेयस्सन्नु नीडुत्तानॆ. इवन शरीरवे अंथह लक्षणगळिंद कूडिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -205,6 +245,11 @@ Once on a time a Brahmana destitute of wealth sought to acquire virtue, induced 
 Indeed, his form indicates as much. He lives in close proximity to the deities. He has not as yet been adored by other men. He will verily give me abundant wealth without any delay.' The Brahmana, then, having concluded thus, worshipped that Cloud with dhupas and perfumes and garlands of flowers of the most superior kind, and with diverse kinds of offerings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लदे ई देवनु समीपदल्लिये इद्दानॆ. अन्य मनुष्यरिंद सुत्तुवरॆयल्पट्टिल्ल. इवनु ननगॆ शीघ्रदल्लिये अपार धनवन्नु नीडुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संनिकृष्टश्च देवस्य न चान्यैर्मानुषैर्वृतः।  
@@ -224,6 +269,11 @@ Indeed, his form indicates as much. He lives in close proximity to the deities. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ योचिसि आ द्विजनु धूपगळु, गंधगळु, चिक्क-दॊड्ड मालॆगळु, मत्तु विविध नैवेद्यगळिंद अवनन्नु पूजिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +298,11 @@ Indeed, his form indicates as much. He lives in close proximity to the deities. 
 <details><summary>Ganguli</summary>
 
 Thus worshipped, the Cloud became very soon pleased with his worshipper and uttered these words fraught with benefit to that Brahmana, 'The wise have ordained expiation for one guilty of Brahmanicide, or of drinking alcohol or of stealing, or of neglecting all meritorious vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्पकालदल्लिये जलधरनु तुष्टनादनु. तानु अवनिगॆ उपकार माडुत्तेनॆ ऎंदु सूचिसुव ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +330,11 @@ Thus worshipped, the Cloud became very soon pleased with his worshipper and utte
 There is no expiation, however, for one that is ungrateful. Expectation hath a child named Iniquity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मघ्ननिगॆ, सुरापान माडिदवनिगॆ, कळ्ळनिगॆ, व्रतवन्नु मुरिदवनिगॆ सत्पुरुषरु प्रायश्चित्तवन्नु हेळिद्दारॆ. आदरॆ कृतघ्ननिगॆ प्रायश्चित्तवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मघ्ने च सुरापे च चौरे भग्नव्रते तथा।  
@@ -298,6 +358,11 @@ There is no expiation, however, for one that is ungrateful. Expectation hath a c
 <details><summary>Ganguli</summary>
 
 Ire, again, is regarded to be a child of Envy. Cupidity is the child of Deceit. Ingratitude, however, is barren (and hath no offspring).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्मनु आसॆय मग मत्तु क्रोधनु असूयॆय मग ऎंदु हेळिद्दारॆ. लोभनु पीडॆय मगनु. आदरॆ कृतघ्ननु संतानवन्नु पडॆयलु योग्यने अल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -325,6 +390,11 @@ Ire, again, is regarded to be a child of Envy. Cupidity is the child of Deceit. 
 After this, that Brahmana, stretched on a bed of Kusa grass, and penetrated with the energy of Kundadhara, beheld all living beings in a dream. Indeed, in consequence of his absence of passion, penances, and devotion, that Brahmana of cleansed soul, standing aloof from all (carnal) enjoyments, beheld in the night that effect of his devotion to Kundadhara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कुंडधारनु तन्न तेजस्सिनिंद आ ब्राह्मणनन्नु कुशगळ मेलॆ मलगिसि अवनिगॆ सर्वभूतगळन्नू तोरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स ब्राह्मणः स्वप्ने कुण्डधारस्य तेजसा।  
@@ -344,6 +414,11 @@ After this, that Brahmana, stretched on a bed of Kusa grass, and penetrated with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शांति, तपस्सु मत्तु भक्तिसंपन्ननागिद्द आ शुद्धात्म ब्राह्मणनु रात्रियल्लि ई निदर्शनवन्नु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +443,11 @@ After this, that Brahmana, stretched on a bed of Kusa grass, and penetrated with
 <details><summary>Ganguli</summary>
 
 Indeed, O Yudhishthira, he beheld the high-souled Manibhadra of great effulgence stationed in the midst of the deities, employed in giving his orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! स्वप्नदल्लि अवनु महाद्युति मणिभद्रनु अल्लिद्द महात्मा देवतॆगळिगॆ आदेशनीडुत्तिद्दुदन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +475,11 @@ Indeed, O Yudhishthira, he beheld the high-souled Manibhadra of great effulgence
 There the gods seemed to be engaged in bestowing kingdoms and riches upon men, induced by their good deeds, and in taking them away when men fell off from goodness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि देवतॆगळु शुभकर्मिगळिगॆ राज्य-धनगळन्नु कॊडुत्तिद्दरु. मत्तु अशुभकर्मिगळिंद अवुगळन्नु हिंतॆगॆदुकॊळ्ळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र देवाः प्रयच्छन्ति राज्यानि च धनानि च।  
@@ -420,6 +505,11 @@ There the gods seemed to be engaged in bestowing kingdoms and riches upon men, i
 Then, O bull of Bharata's race, Kundadhara of great effulgence, bending himself low, prostrated himself on the ground before the gods in the presence of all the Yakshas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग मणिभद्रनु यक्षर मध्यदल्लि महाद्युति कुंडधारनु देवतॆगळ ऎदिरु भूमिय मेलॆ बिद्दु नमस्करिसिदुदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यतामथ यक्षाणां कुण्डधारो महाद्युतिः।  
@@ -439,6 +529,11 @@ Then, O bull of Bharata's race, Kundadhara of great effulgence, bending himself 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवतॆगळ मातिनंतॆ महायशस्वी मणिभद्रनु भूमिय मेलॆ बिद्दिद्द कुंडधारनिगॆ “निनगेनु बेकु?” ऎंदु केळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +566,11 @@ Then, O bull of Bharata's race, Kundadhara of great effulgence, bending himself 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुंडधारनु हेळिदनु: “देवतॆगळे! ऒंदुवेळॆ नीवु नन्न मेलॆ प्रसन्नरागिद्दीरि ऎंदादरॆ नन्न ई ब्राह्मण भक्तनॊब्बनिद्दानॆ. अवनिगॆ अनुग्रहिसबेकॆंदु बयसुत्तेनॆ. अवनिगॆ एनादरू सुखवागुवंतॆ माडबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि प्रसन्ना देवा मे भक्तोऽयं ब्राह्मणो मम।  
@@ -498,6 +598,11 @@ At the command of the gods the high-souled Manibhadra addressed the prostrate Ku
 Let this one enjoy those fruits, always freed from physical pain of every kind.'
 
 "Bhishma continued, 'Thus addressed, Kundadhara, however, of great celebrity, repeatedly solicited virtue alone for that Brahmana. The gods were highly pleased at it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “देवतॆगळ मातिनंतॆये पुनः मणिभद्रनु महाद्युति कुंडधारनिगॆ ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +633,11 @@ Let this one enjoy those fruits, always freed from physical pain of every kind.'
 <details><summary>Ganguli</summary>
 
 Then Manibhadra said, 'The gods are all pleased with thee as also with this Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“एळु! मेलेळु! निनगॆ मंगळवागलि! कृतार्थनागि सुखियागु. निन्न सखनाद ई ब्राह्मणनु ऎष्टु धनवन्नु प्रार्थिसुत्तिद्दानो अथवा असंख्यवाद धनवन्नु देवतॆगळ शासनदंतॆ नानु नीडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -580,6 +690,11 @@ This one shall become a virtuous-souled person. He shall devote his mind to virt
 The Cloud, Kundadhara, became delighted, O Yudhishthira, at thus having been successful in obtaining his wish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंडधारनादरो मनुष्यर चंचलत्व मत्तु अशाश्वतॆयन्नु विचारिसि ब्राह्मणन तपस्सन्नु हॆच्चिसलु निश्चयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचार्य कुण्डधारस्तु मानुष्यं चलमध्रुवम्।  
@@ -612,6 +727,15 @@ The Cloud, Kundadhara, became delighted, O Yudhishthira, at thus having been suc
 <details><summary>Ganguli</summary>
 
 The boon that he had got was one that was unattainable by anybody else.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंडधारनु हेळिदनु: “धनप्रद! ब्राह्मणनिगागि नानु धनवन्नु याजिसुत्तिल्ल. आ भक्तनिगॆ अनुग्रहवागुवंतॆ बेरॆ एनन्नादरू माड बयसुत्तेनॆ.
+
+रत्नपूर्ण भूमियन्नागली, महा धनसंचयवन्नागली ई भक्तनिगॆ कॊडलु इच्छिसुवुदिल्ल. इवनु धार्मिकनागिये इरलि.
+
+इवन बुद्धियु धर्मदल्लिये रमिसलि. इवनु धर्मदिंदले जीवनवन्नु नडॆसलि. इवनिगॆ धर्मवे प्रधानवागिरलि. इदन्नु अनुग्रहिसबेकॆंदु ननगन्निसुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -654,6 +778,11 @@ _कुण्डधार बोला—_ धनदाता देव! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मणिभद्रनु हेळिदनु: “राज्य मत्तु विविध सुखगळु धर्मफलवे आगिरुवुदरिंद अवनु कायक्लेशगळिल्लद ई फलगळन्ने अनुभविसलि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदा धर्मफलं राज्यं सुखानि विविधानि च।  
@@ -688,6 +817,11 @@ The Brahmana then beheld scattered around him many delicate fabrics of cloth. Wi
 [^g12_12_271_4_n1]: The Brahman evidently refers to the indifference of Kundadhara towards him. He had thought that Kundadhara would, in return for his adorations, grant him wealth. Disappointed in this, he says, when Kundadhara does not mind my adorations, who else will? I had, therefore, better give up all desire for wealth and retire into the woods. The passage, however, seems to be inconsistent with the Brahmana's indifference to the fine fabrics of cloth lying around him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अनंतरवू महायशस्वी कुंडधारनु ब्राह्मणनिगॆ धर्मद अभ्यासमाडिसलु अनेक बारि केळिकॊळ्ळलु देवतॆगळु अदरिंद तुष्टरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदेव बहुशः कुण्डधारो महायशाः।  
@@ -718,6 +852,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 "Bhishma continued, 'Cherishing a distaste for the world, and through the grace also of the gods, that foremost of Brahmanas entered the woods and commenced to undergo the austerest of penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मणिभद्रनु हेळिदनु: “निन्न मत्तु ब्राह्मणन विषयदल्लि देवतॆगळु सुप्रीतरागिद्दारॆ. इवनु धर्मात्मनागुत्तानॆ मत्तु इवन बुद्धियु धर्मदल्लिये स्थिरवागिरुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतास्ते देवताः सर्वा द्विजस्यास्य तथैव च।  
@@ -737,6 +876,11 @@ _तब मणिभद्रने कहा—_ कुण्डधार! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! नंतर मेघ कुंडधारनु अन्यरिगॆ तुंबा दुर्लभवागिद्द मत्तु मनस्सिनल्लि बयसिद्द वरवन्नु पडॆदु कार्यसिद्धियायितॆंदु प्रीतनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -763,6 +907,11 @@ _तब मणिभद्रने कहा—_ कुण्डधार! स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऎच्चॆत्त द्विजसत्तमनु सूक्ष्म नारुबट्टॆगळन्नु नोडिदनु. अक्कपक्कदल्लिरिसिद्द अवुगळन्नु नोडि अवनिगॆ कूडले वैराग्यवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -800,6 +949,11 @@ _तब मणिभद्रने कहा—_ कुण्डधार! स�
 Subsisting upon Such fruits and roots as remained after serving the deities and guests, the mind of that regenerate person, O monarch, was firmly set upon virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “इवने नन्न सुकृतगळन्नु तिळियदे इद्द मेलॆ बेरॆ यारु ताने नन्न कृत्यगळन्नु तिळिदुकॊंडारु? नानु वनक्कॆ होगुत्तेनॆ मत्तु श्रेष्ठ धर्मदिंद जीविसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं न सुकृतं वेत्ति कोन्वन्यो वेत्स्यते कृतम्।  
@@ -825,6 +979,11 @@ _ब्राह्मण मन-ही-मन बोला—_ जब मेर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आ द्विजोत्तमनु वनवन्नु प्रवेशिसि महा तपस्सन्नु आरंभिसिदनु. वैराग्यदिंद देवतॆगळन्नु प्रसन्नगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वेदाद् देवतानां च प्रसादात् स द्विजोत्तमः।  
@@ -844,6 +1003,11 @@ _भीष्मजी कहते हैं—_ राजन्! वैरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! देवतॆगळु मत्तु अतिथिगळिगॆ अर्पिसि उळिद फलमूलगळन्ने तिन्नुत्ता इद्द अवनिगॆ धर्मदल्लि सुखसंतोषवु हुट्टिकॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -867,6 +1031,13 @@ _भीष्मजी कहते हैं—_ राजन्! वैरा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ द्विजनु फलमूलगळॆल्लवन्नू त्यजिसि पर्णाहारियादनु. नंतर आ द्विजसत्तमनु पर्णगळन्नु त्यजिसि जलाहारियादनु.
+
+अनंतर वायुभक्षकनागि अनेक वर्षगळु कळॆदवु. आदरू अवन प्राणवु क्षणिसलिल्ल. अदॊंदु अद्भुतवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यक्त्वा मूलफलं सर्वं पर्णाहारोऽभवद् द्विजः।  
@@ -888,6 +1059,11 @@ _भीष्मजी कहते हैं—_ राजन्! वैरा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदल्लिये श्रद्धॆयन्निट्टु उग्र तपस्सन्नु नडॆसि महा कालवु कळॆयलु अवनिगॆ दिव्यदृष्टियुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1090,11 @@ _भीष्मजी कहते हैं—_ राजन्! वैरा�
 Gradually, the Brahmana, renouncing fruits and roots, betook himself to leaves of trees as his food. Then renouncing leaves, he took to water only as his subsistence. After that he passed many years by subsisting upon air alone. All the while, his strength did not diminish. This seemed exceedingly marvellous. Devoted to virtue and engaged in the practice of the severest austerities, after a long time he acquired spiritual vision. He then reflected, saying unto himself, 'If, being gratified with anybody, I give him wealth, my speech would never be untrue.' With a face lighted up by smiles, he once more began to undergo severer austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनल्लि ई योचनॆयु मूडितु: “ऒंदु वेळॆ नानु तुष्टनागि यारिगादरू महा धनवन्नु कॊडुत्तेनॆंदु हेळिदरॆ नन्न मातु मिथ्यवागलारदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य बुद्धिः प्रादुरासीद् यदि दद्यामहं धनम्।  
@@ -933,6 +1114,11 @@ Gradually, the Brahmana, renouncing fruits and roots, betook himself to leaves o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संतोषदिंद अवनु इन्नू तपस्सन्नु आरंभिसिदनु. मॊत्तॊंदु सिद्धियन्नु पडॆदुकॊंड नंतर अवनु मत्तॆ योचिसिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -963,6 +1149,11 @@ Gradually, the Brahmana, renouncing fruits and roots, betook himself to leaves o
 <details><summary>Ganguli</summary>
 
 And once more, having won (higher) success, he thought that he could, by a fiat of the will, then create the very highest objects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ऒंदु वेळॆ नानु तुष्टनागि यारिगादरू राज्यवन्नु कॊडुत्तेनॆ ऎंदु हेळिदरॆ नन्न मातु सुळ्ळागलारदु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -996,6 +1187,13 @@ And once more, having won (higher) success, he thought that he could, by a fiat 
 "Kundadhara said, 'After having worshipped me with devotion thou didst get sorrow for thy share, what then would have been the good done to thee by me, and what the value of my favour?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ब्राह्मणन तपोयोगदिंद मत्तु सौहार्दतॆयिंद प्रचोदितनागि साक्षात् कुंडधारने अवनिगॆ काणिसिकॊंडनु.
+
+नृप! कुंडधारनन्नु नोडि ब्राह्मणनु विस्मितनादनु मत्तु आगमिसिद अवनन्नु यथाविधियागि पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य साक्षात् कुण्डधारो दर्शयामास भारत ॥ ४० ॥  
@@ -1017,6 +1215,11 @@ And once more, having won (higher) success, he thought that he could, by a fiat 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग कुंडधारनु हेळिदनु: “विप्र! निनगॆ उत्तम दिव्यदृष्टियिदॆ. आ कण्णुगळिंद हिंदिन राजरु याव लोकगळिगॆ होगिद्दारॆन्नुवुदन्नु नोडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1041,6 +1244,11 @@ And once more, having won (higher) success, he thought that he could, by a fiat 
 <details><summary>Ganguli</summary>
 
 Look, look for what end men desire the gratification of carnal enjoyments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग विप्रनु दिव्यदृष्टियिंद सहस्रारु राजरु नरकदल्लि मुळुगिरुवुदन्नु दूरदिंदले कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1073,6 +1281,11 @@ Look, look for what end men desire the gratification of carnal enjoyments.
 The door of heaven is closed unto men.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंडधारनु हेळिदनु: “भक्तियिंद नन्नन्नु पूजिसिद निनगॆ नानु दुःखवन्ने दॊरकिसिद्दरॆ नानु एनु माडिदंतायितु? निनगॆ याव अनुग्रहवुंटागुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां पूजयित्वा भावेन यदि त्वं दुःखमाप्नुयाः।  
@@ -1100,6 +1313,11 @@ _कुण्डधार बोला—_ ब्रह्मन्! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः पुनः नोडु. इदन्नु नोडिद नरनु हेगॆ ताने कामनॆगळन्नु बयसुत्तानॆ? कामनॆगळन्नु बयसुव मनुष्यरिगॆ विशेषवागि स्वर्गद बागिलु मुच्चिरुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य पश्य च भूयस्त्वं कामानिच्छेत् कथं नरः।  
@@ -1125,6 +1343,11 @@ _कुण्डधार बोला—_ ब्रह्मन्! तुम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग ब्राह्मणनु अल्लिद्द पुरुषरन्नु काम, क्रोध, लोभ, भय, मद, निद्रॆ मत्तु आलस्यगळु आक्रमिसिरुवुदन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपश्यत् स कामं च क्रोधं लोभं भयं मदम्।  
@@ -1149,6 +1372,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुंडधारनु हेळिदनु: “ई लोकगळु इवुगळिंद बंधितवागिदॆ. देवतॆगळ ऎल्ल वचनगळिगू विरुद्धवागिये नडॆयुव मनुष्यरिगॆ देवतॆगळू हॆदरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1176,6 +1404,11 @@ _कुण्डधार बोला—_ विप्रवर! देखो, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ अनुज्ञॆयिल्लदे यारू धार्मिकनागुवुदिल्ल. ई तपस्सिनिंद नीनु राज्य मत्तु धनगळन्नु नीडलु शक्तनागिद्दीयॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1209,6 +1442,13 @@ _कुण्डधार बोला—_ विप्रवर! देखो, 
 "Bhishma continued, 'The Brahmana then beheld many men living in this world, embracing lust, and wrath, and cupidity, and fear, and pride, and sleep and procrastination, and inactivity.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग धर्मात्मा ब्राह्मणनु मेघनिगॆ शिरसा नमस्करिसि हेळिदनु: “नीनु नन्नमेलॆ महा अनुग्रहवन्ने माडिद्दीयॆ.
+
+कामलोभदिंद बंधितनागिद्द मत्तु असूयापरनागिद्द नानु मॊदलु निन्न प्रीतियन्नु गुरुतिसलिल्ल. अदक्कॆ नन्नन्नु क्षमिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पपात शिरसा ब्राह्मणस्तोयधारिणे।  
@@ -1230,6 +1470,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब उस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु निन्नन्नु क्षमिसिद्देनॆ” ऎंदु हेळि कुंडधारनु द्विजर्षभनन्नु तन्न बाहुगळिंद बिगिदप्पि अल्लिये अंतर्धाननादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1260,6 +1505,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब उस
 "Bhishma continued, 'Thus addressed, the righteous-souled Brahmana, bending his head unto that Cloud, prostrated himself on the ground, and said, 'Thou hast, indeed, done me a great favour. Unconscious of the great affection shown by thee towards me, I had through the influence of desire and cupidity, failed to display good will towards thee.' Then Kundadhara said unto that foremost of regenerate persons, 'I have forgiven thee,' and having embraced him with his arms disappeared there and then. The Brahmana then roamed through all the worlds, having attained to ascetic success through the grace of Kundadhara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंडधारन प्रसाददिंद मत्तु तपस्सिनिंद युक्तनाद आ ब्राह्मणनु हिंदॆ ई सर्व लोकगळल्लियू संचरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वांस्तदा लोकान् ब्राह्मणोऽनुचचार ह।  
@@ -1279,6 +1529,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब उस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म मत्तु योगगळिंद परम गतियन्नु पडॆदुकॊळ्ळबहुदु. बेकादल्लिगॆ होगबहुदु मत्तु संकल्पिसिदुदन्नु पडॆदुकॊळ्ळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1303,6 +1558,11 @@ _भीष्मजी कहते हैं—_ राजन्! तब उस
 <details><summary>Ganguli</summary>
 
 Through the puissance gained from virtue and penances, one acquires competence to sail through the skies and to fructify all one's wishes and purposes, and finally attain to the highest end. The gods and Brahmanas and Yakshas and all good men and Charanas always adore those that are virtuous but never those that are rich or given up to the indulgence of their desires. The gods are truly propitious to thee since thy mind is devoted to virtue. In wealth there may be a very little happiness but in virtue the measure of happiness is very great.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धार्मिकरन्नु देवतॆगळू, ब्राह्मणरू, संतरू, यक्षरू, मनुष्यरू, चारणरू पूजिसुत्तारॆ. आदरॆ धनाढ्यरन्नु मत्तु कामिगळन्नल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1331,6 +1591,11 @@ Through the puissance gained from virtue and penances, one acquires competence t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न मतियु धर्मरतवागिरुवुदरिंद देवतॆगळु निन्न मेलॆ प्रसन्नरागिद्दारॆ. धनदल्लि सुखवु अल्पमात्रवु. आदरॆ धर्मदल्लि परम सुखविदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्रसन्ना हि ते देवा यत्ते धर्मे रता मतिः।  
@@ -1340,6 +1605,11 @@ Through the puissance gained from virtue and penances, one acquires competence t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! तुम्हारे ऊपर भी देवता बहुत प्रसन्न हैं, जिससे तुम्हारी बुद्धि धर्ममें लगी हुई है। धनमें तो सुखका कोई लेशमात्र ही रहता है। परमसुख तो धर्ममें ही है॥५६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि कुंडधारोपाख्यान ऎन्नुव इन्नूराअरवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

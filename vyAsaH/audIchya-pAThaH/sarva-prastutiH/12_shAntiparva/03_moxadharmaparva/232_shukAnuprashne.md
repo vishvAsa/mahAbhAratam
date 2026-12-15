@@ -34,6 +34,13 @@ title_full = "232 व्यासजीका शुकदेवको सृष
 "Vyasa said, 'Brahma is the effulgent seed from which, existing as it does by itself, hath sprung the whole universe consisting of two kinds of being, viz., the mobile and the immobile. At the dawn of His day, waking up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तेजोमय महत्तत्त्व स्वरूप ब्रह्मने ई सर्व जगत्तिन बीजवु. द्रव्याभ्यंतररहितनाद आ भूतनॊब्बनिंदले स्थावर-जंगमगळॆरडू उत्पन्नवागिवॆ. [^bmr_12_224_224_11]
+
+[^bmr_12_224_224_11]: भारत दर्शन मत्तु गीता प्रॆस् गळल्लि ई मुंदिन श्लोकगळन्नु बेरॆये अध्यायवागि कॊडलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्म तेजोमयं शुक्रं यस्य सर्वमिदं जगत्।  
@@ -57,6 +64,11 @@ _व्यासजी कहते हैं—_ बेटा! तेजोम�
 <details><summary>Ganguli</summary>
 
 He creates with the help of Avidya this universe. At first springs up that which is called Mahat. That Mahat is speedily transformed into Mind which is the soul of the Manifest. Overwhelming the Chit, which is effulgent, with Avidya, Mind creates seven great beings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिनद प्रारंभदल्लि ब्रह्मनु ऎच्चॆत्तु विद्यॆय मूलक जगत्तन्नु सृष्टिसुत्तानॆ. मॊदलु महत्तत्त्व मत्तु नंतर व्यक्तात्मक मनस्सन्नु सृष्टिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -90,6 +102,13 @@ He creates with the help of Avidya this universe. At first springs up that which
 Urged by the desire of creating, Mind, which is far-reaching, which has many courses, and which has desire and doubt for its principal indications, begins to create diverse kinds of objects by modifications of itself. First springs from it Space. Know that its property is Sound. From Space, by modification, arises the bearer of all scents, viz., the pure and mighty Wind. It is said to possess the attribute of Touch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन सृष्टिय अंत्यदल्लि ब्रह्मनु एळु मानस पदार्थगळन्नु लयगॊळिसि नंतरद सृष्टिय प्रारंभदल्लि अवुगळन्ने पुनः सृष्टिसुत्तानॆ. दूर होगबल्ल, अनेक विधदल्लि चलिसबल्ल मत्तु प्रार्थनॆ-संशयगळिंद कूडिद आ मनस्सु चैतन्यदिंद संयुक्तवागिरुत्तदॆ[^bmr_12_224_224_12].
+
+[^bmr_12_224_224_12]: आ मनस्सु बहळ दूरगामियागिद्दु मत्तु अनेक प्रकारवाद गमनागमनवुळ्ळद्दु. प्रार्थनॆ मत्तु संशयगळिंद युक्तवाद आ मनस्सु प्रकाशवंतनाद चिदात्मनन्नु आवरिसि एळु मंदि मानस पुत्ररन्नु सृष्टिसितु. (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिभूयेह चार्चिष्मद् व्यसृजत् सप्त मानसान्।  
@@ -111,6 +130,11 @@ Urged by the desire of creating, Mind, which is far-reaching, which has many cou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सृष्टियन्नु माडलु प्रेरितगॊंड मनस्सु अनेक प्रकारद सृष्टियन्नु माडुत्तदॆ. मनदिंद आकाशवु उत्पन्नवागुत्तदॆ मत्तु शब्दवु अदर गुण ऎंब मतविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -135,6 +159,11 @@ Urged by the desire of creating, Mind, which is far-reaching, which has many cou
 <details><summary>Ganguli</summary>
 
 From Wind also, by modification, springs Light endued with effulgence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विकार हॊंदिद आकाशदिंद सर्वगंधगळन्नू ऒय्युव शुचि, बलवान् वायुवु हुट्टुत्तदॆ मत्तु स्पर्शवु अदर गुण ऎंब मतविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +193,11 @@ Displayed in beauty, and called also Sukram, it starts into existence, thus, pos
 (Thus Space has only Sound for its attribute.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुवू कूड विकारगॊंडु अदरिंद कत्तलॆयन्नु होगलाडिसुव जगजगिसुव बिळी वर्णद ज्योतिस्सत्त्ववु हुट्टुत्तदॆ. रूपवु अदर गुणवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायोरपि विकुर्वाणाज्ज्योतिर्भवति भास्वरम् ।  
@@ -183,6 +217,11 @@ Displayed in beauty, and called also Sukram, it starts into existence, thus, pos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्योतियू कूड विकारहॊंदि अदरिंद रसात्मिक जल मत्तु जलदिंद गंधगुणवुळ्ळ भूमियु हुट्टुत्तवॆ. इदन्ने पूर्व सृष्टि ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -209,6 +248,13 @@ Displayed in beauty, and called also Sukram, it starts into existence, thus, pos
 After Space comes Wind, which has, therefore, both Sound and Touch for its attributes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तरोत्तर भूतगळल्लि हिंदॆ हुट्टिद भूतगळ सर्व गुणगळू प्राप्तवागुत्तवॆ[^bmr_12_224_224_13]. ई पंचभूतगळल्लि यावुदु ऎष्टु समय हेगॆ इरुत्तदॆयो अल्लियवरॆगॆ अदर गुणवू हागॆये इरुत्तदॆ.
+
+[^bmr_12_224_224_13]: आकाशवु मॊदलु हुट्टुवुदरिंद अदक्कॆ शब्दवॊंदे गुण. ऎरडनॆयदाद वायुविगॆ तन्नदे गुणवाद स्पर्श मत्तु आकाशद गुणवाद शब्द ऎरडु गुणगळिवॆ. मूरनॆयदाद ज्योतिगॆ तन्नदे गुणवाद रूप मत्तु वायु-आकाशगळ गुणगळाद स्पर्श-शब्द ई मूरु गुणगळिवॆ. नाल्कनॆयदाद जलक्कॆ तन्नदे गुणवाद रस मत्तु ज्योति-वायु-आकाशगळ गुणगळाद रूप-स्पर्श-शब्द ई नाल्कु गुणगळिवॆ. ऐदनॆयदाद पृथ्विगॆ तन्नदे गुणवाद गंध मत्तु जल-ज्योति-वायु-आकाशगळ गुणगळाद रस-रूप-स्पर्श-शब्द ई ऐदु गुणगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणाः सर्वस्य पूर्वस्य प्राप्नुवन्त्युत्तरोत्तरम्।  
@@ -228,6 +274,11 @@ After Space comes Wind, which has, therefore, both Sound and Touch for its attri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनैपुणतॆयिंद कॆलवरु नीरिनल्लियू गंधविदॆयॆंदु हेळुत्तारॆ. आदरॆ गंधवु भूमिय गुणवु. वायु अथवा जलदल्लि अदु आगंतुक द्रव्य-संपर्कदिंद तिळिदुबरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +303,15 @@ After Space comes Wind, which has, therefore, both Sound and Touch for its attri
 <details><summary>Ganguli</summary>
 
 From Wind comes Light or Fire, which has Sound, Touch, and Form for its attributes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई एळु[^bmr_12_224_224_15] महावीर्य व्यापक पदार्थगळु प्रत्येक-प्रत्येकवागिरुवाग, ऒंदागि सेरदे प्रजॆगळन्नु सृष्टिसलु सर्वतः समर्थवागिरुवुदिल्ल. [^bmr_12_224_224_14]
+
+[^bmr_12_224_224_15]: महत्तत्त्व, मनस्सु, मत्तु पंच महाभूतगळु.
+
+[^bmr_12_224_224_14]: एते सप्तविधात्मानो (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +339,13 @@ From Wind comes Light or Fire, which has Sound, Touch, and Form for its attribut
 From Light is Water, which has Sound, Touch, Form, and Taste for its attributes. From Water is Earth, which has Sound, Touch, Form, Taste, and Scent for its attributes). If anybody, perceiving Scent in Water, were from ignorance to say that it belongs to Water, he would fall into an error, for Scent is the attribute of Earth though it may exist in a state of attachment with Water and also Wind. These seven kinds of entities, possessing diverse kinds of energy, at first existed separately from one another. They could not create objects without all of them coming together into a state of commingling. All these great entities coming together, and commingling with one another, form the constituent parts of the body which are called limbs. In consequence of the combination of those limbs, the sum total, invested with form and having six and ten constituent parts, becomes what is called the body. (When the gross body is thus formed), the subtile Mahat, with the unexhausted residue of acts, then enters that combination called the gross body. Then the original Creator of all beings, having by his Maya divided Himself, enters that subtile form for surveying or overlooking everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महान् पदार्थगळु अन्योन्यरन्नु अवलंबिसि सेरिकॊंडु शरीरत्ववन्नु पडॆदु, पुरुष ऎंदु करॆयल्पडुत्तवॆ[^bmr_12_224_224_16].
+
+[^bmr_12_224_224_16]: आ एळु पदार्थगळू ईश्वरेच्छॆयिंद यावाग परस्परवागि सम्मिळितवागुववो – आग अवुगळु भिन्न-भिन्नवाद सप्त तत्त्वात्मकवाद शरीरगळागि रूपगॊंडवु. अंतह शरीरवॆंब पुरदल्लि वासमाडुवुदरिंदले जीवात्मनन्नु पुरुषनॆंदु करॆयुत्तारॆ. (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समेत्य महात्मानो ह्यन्योन्यमभिसंश्रिताः।  
@@ -304,6 +371,17 @@ From Light is Water, which has Sound, Touch, Form, and Taste for its attributes.
 And inasmuch as he is the original Creator of all beings he is on that account called the Lord of all beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचभूतगळु, मनस्सु मत्तु हत्तु इंद्रियगळु – ई हदिनारु पदार्थगळु शरीरवन्नु आश्रयिसि ऒंदागि मूर्तिवत्तागुत्तवॆ[^bmr_12_224_224_17]. महत्तत्त्व मत्तु भूतगळु भोगावशिष्ट कर्मगळॊंदिगॆ सूक्ष्मरूपदल्लि[^bmr_12_224_224_18] आ शरीरवन्नु प्रवेशिसुत्तवॆ.[^bmr_12_224_224_19]
+
+[^bmr_12_224_224_17]: स्थूल शरीर.
+
+[^bmr_12_224_224_18]: सूक्ष्म शरीर.
+
+[^bmr_12_224_224_19]: मूर्तिमत्ताद देहवु पंचस्थूलमहाभूतगळिंदलू, दशेंद्रियगळिंदलू मत्तु मनस्सिनिंदलू युक्तवागिदॆ. इवुगळिगॆ आश्रयवन्नित्तिरुवुदरिंदले देहक्कॆ शरीरवॆंब हॆसरु बंदिदॆ. शरीरवु उत्पन्नवादॊडनॆये सूक्ष्ममहाभूतगळु जीवगळ भोगावशिष्टवाद कर्मगळॊडनॆ शरीरदल्लि प्रवेशिसुत्तवॆ. (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीरं श्रयणाद् भवति मूर्तिमत्‌ षोडशात्मकम्।  
@@ -327,6 +405,11 @@ And inasmuch as he is the original Creator of all beings he is on that account c
 <details><summary>Ganguli</summary>
 
 It is he who creates all beings mobile and immobile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभूत अथवा महत्तत्त्वद आदिकर्ता ब्रह्मनु तपस्सन्नाचरिसलोसुग समस्त सूक्ष्मभूतगळन्नू जॊतॆयल्लि सेरिसिकॊंडु समष्टि शरीरवन्नु प्रवेशिसुत्तानॆ. आदुदरिंद अवनन्नु प्रजापति ऎंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +440,13 @@ It is he who creates all beings mobile and immobile.
 After having thus assumed the form of Brahman he creates the worlds of the gods, the Rishis, the Pitris, and men; the rivers, the seas, and the oceans, the points of the horizon, countries and provinces, hills and mountains, and large trees, human beings, Kinnaras, Rakshasas, birds, animals domestic and wild, and snakes. Indeed, he creates both kinds of existent things, viz., those that are mobile and those that are immobile; and those that are destructible and those that are indestructible. Of these created objects each obtains those attributes which it had during the previous Creation; and each, indeed, obtains repeatedly the same attributes at every subsequent Creation. Determined in respect of character by either injuriousness or peacefulness, mildness or fierceness, righteousness or unrighteousness, truthfulness or untruthfulness, each creature, at every new creation, obtains that particular attribute which it had cherished before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवने चराचर भूतगळन्नु सृष्टिसुत्तानॆ. अवने परम पुरुषनु. स्वयं हुट्टिल्लद ब्रह्मने देवर्षि, पितृगळु, मानवरु, लोकगळु, नदिगळु, समुद्रगळु, दिक्कुगळु, पर्वतगळु, वनस्पतिगळु, नररु, किन्नररु, राक्षसरु, पशु-पक्षिगळु, मृगगळु, मत्तु उरगगळन्नु सृष्टिसुत्तानॆ. अव्यय[^bmr_12_224_224_20] मत्तु व्यय ऎरडू रीतिय स्थावरजंगमगळन्नू अवने सृष्टिसुत्तानॆ.
+
+[^bmr_12_224_224_20]: नाशहॊंददिरुव आकाशवे मॊदलाद पंच महाभूतगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै सृजति भूतानि स्थावराणि चराणि च।  
@@ -379,6 +469,11 @@ After having thus assumed the form of Brahman he creates the worlds of the gods,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिन सृष्टिय समयदल्लि अवु याव ऎल्ल कर्मगळन्नु हॊंदिद्दवो आ कर्मगळन्ने पुनः पुनः हुट्टि पडॆदुकॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +500,15 @@ After having thus assumed the form of Brahman he creates the worlds of the gods,
 It is in consequence of this that that particular attribute attaches to it. It is the Ordainer himself who attaches variety to the great entities (of Space, Earth, etc.), to the objects of the senses (such as form, etc.), and to size or bulk of existent matter, and appoints the relations of creatures with those multiform entities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विधिनियमदंतॆ जीविगळु हिंदिन सृष्टियल्लि हिंसॆ-अहिंसॆ, मृदु-क्रूर, धर्म-अधर्म मत्तु सत्य-सुळ्ळु मॊदलाद गुण-दोषगळन्नु हॊंदिद्दवो ई सृष्टियल्लियू कूड अदे विषयगळल्लि आसक्तिगळन्नु इट्टुकॊंडु हुट्टुत्तवॆ.[^bmr_12_224_224_22] [^bmr_12_224_224_21]
+
+[^bmr_12_224_224_22]: ऒंदु जन्मदल्लि मनुष्यनु हिंसॆ-अहिंसॆ, मृदुत्व, क्रूरत्व, धर्म-अधर्म, दिट-सटॆ इवुगळल्लि याव गुणगळन्नु अथवा दोषगळन्नु हॊंदिरुवनो मरुहुट्टिनल्लियू अवनु आ संस्कारदिंदले प्रभावितनागि आ गुण अथवा दोषगळल्लिये अनुरक्तनागुत्तानॆ. (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_224_224_21]: तद्भाविता प्रप्रद्यंते तस्मात्तत्तस्य रोचते।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिंस्राहिंस्रे मृदुक्रूरे धर्माधर्मावृतानृते ।  
@@ -424,6 +528,11 @@ It is in consequence of this that that particular attribute attaches to it. It i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशादि महाभूतगळल्लि, शब्दवे मॊदलाद इंद्रियार्थगळल्लि, मत्तु आकृतिगळल्लिरुव भिन्नतॆ-अनेकतॆगळन्नु मत्तु अवुगळु विनियोगिसुव कर्मगळन्नु ब्रह्मने कल्पिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -450,6 +559,11 @@ It is in consequence of this that that particular attribute attaches to it. It i
 Amongst men who have devoted themselves to the science of things, there are some who say that, in the production of effects, exertion is supreme. Some learned persons say that Destiny is supreme, and some that it is Nature which is the agent. Others say that Acts flowing from (personal) exertion, and Destiny, produce effects, aided by Nature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु  कर्मविद जनरु पुरुष प्रयत्नवे मुख्यवॆंदु हेळुत्तारॆ. इतर विप्ररु दैववे प्रधानवॆन्नुत्तारॆ. भूतचिंतकरु ऎल्लवू स्वाभाविकवागिये नडॆयुत्तदॆ ऎन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचित् पुरुषकारं तु प्राहुः कर्मसु मानवाः।  
@@ -473,6 +587,11 @@ Amongst men who have devoted themselves to the science of things, there are some
 <details><summary>Ganguli</summary>
 
 Instead of regarding any of these as singly competent for the production of effects, they say that it is the union of all three that produces all effects. As regards this subject, some say that such is the case; some, that such is not the case; some, that both of these are not the case; and some, that it is not that the reverse of both are not. These, of course, are the contentions of those that depend on Acts, with reference to objects. They however, whose vision is directed to truth regard Brahma as the cause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु पुरुषप्रयत्न, दैवानुग्रह मत्तु स्वभाव ई मूरु सेरिरुवुदरिंदले कार्यसिद्धियागुत्तदॆ ऎन्नुत्तारॆ. ई मूरू यावागलू सेरिये इरुत्तदॆ. अवु बेरॆ बेरॆ ऎंदु भाविसुवुदु अविवेकवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +625,13 @@ Instead of regarding any of these as singly competent for the production of effe
 Penance is the highest good for living creatures. The roots of penance are tranquillity and self-restraint. By penance one obtains all things that one wishes for in one's mind. By penance one attains to that Being who creates the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु इदन्नु सत्यवॆंदु हेळुत्तारॆ. कॆलवरु इदन्नु सत्यवल्लवॆंदु हेळुत्तारॆ. इन्नु कॆलवरु कर्मगळ विषम परिणामगळ कुरितु हेळुत्तारॆ. आदरॆ सत्त्वगुणदल्लिरुववरु ई जगत्तन्नु सृष्टिसिद भूतवु ऎल्लदरल्लियू समनागिये इदॆयॆंदु हेळुत्तारॆ. [^bmr_12_224_224_23]
+
+[^bmr_12_224_224_23]: एतमेव च नैवं च न चोभे नानुभे न च।   अर्थात्: कर्मवादिगळु ई विषयदल्लि पुरुषार्थवे कार्यसाधक ऎंदु हेळुवुदिल्ल. पुरुषार्थवल्ल दैववे कारण ऎंदू हेळुवुदिल्ल. इवॆरडू सेरि कार्यसिद्धिगॆ कारणवागुत्तदॆ ऎंदू हेळुवुदिल्ल. तात्पर्यवॆंदरॆ अवरु ई विषयदल्लि याव निश्चयवन्नू माडुवुदिल्ल. (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतमेव च नैवं च न चोभे नानुभे न च।  
@@ -526,6 +652,13 @@ Penance is the highest good for living creatures. The roots of penance are tranq
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जंतुगळिगॆ तपस्से श्रेयस्करवादुदु. तपस्सिन मूलवे दमॆ मत्तु शमॆ.[^bmr_12_224_224_24] मनस्सिनल्लागुव सर्वकामनॆगळन्नू जंतुवु तपस्सिनिंदले पडॆदुकॊळ्ळुत्तदॆ.
+
+[^bmr_12_224_224_24]: मनो निग्रहवे शमॆयु. बाह्य इंद्रिय निग्रहवे दमॆयु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपो निःश्रेयसं जन्तोस्तस्य मूलं शमो दमः।  
@@ -545,6 +678,11 @@ Penance is the highest good for living creatures. The roots of penance are tranq
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई जगत्तन्नु सृष्टिसिरुव आ ब्रह्मभूतनन्नु तपस्सिनिंदले पडॆदुकॊळ्ळबहुदु. ब्रह्मभूतनादवनु सर्व भूतगळ प्रभुवू आगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +709,11 @@ Penance is the highest good for living creatures. The roots of penance are tranq
 He who (by penance) succeeds in attaining to that Being becomes the puissant master of all beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सिन मूलकवे ऋषिगळु हगलु-रात्रि वेदाध्ययन माडुत्तारॆ. स्वयंभुव ब्रह्मनु तपस्सिन शक्तियिंदले प्रभावितनागि आद्यंतरहितवाद वेदवाणियन्नु हॊरगॆडहिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयस्तपसा वेदानध्यैषन्त दिवानिशम् ।  
@@ -595,6 +738,13 @@ He who (by penance) succeeds in attaining to that Being becomes the puissant mas
 <details><summary>Ganguli</summary>
 
 It is by Penance that the Rishis are enabled to read the Vedas ceaselessly. At the outset the Self-born caused those excellent Vedic sounds, that are embodiments of knowledge and that have neither beginning nor end to (spring up and) flow on (from preceptor to disciple).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळल्लि हेळिरुव ऋषिगळ नामधेयगळु मत्तु सृष्टिक्रमगळंतॆये ब्रह्मनु रात्रिकळॆदु बॆळगादाग सृष्टिसुत्तानॆ मत्तु हॆसरुगळन्नु नीडुत्तानॆ. [^bmr_12_224_224_25]
+
+[^bmr_12_224_224_25]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: नानारूपं च भूतानां कर्मणां च प्रवर्तनम्।   वेदशब्देभ्य एवादौ निर्मिमते स ईश्वरः।   नामधेयानि चर्षीणां याश्च वेदेषु सृष्टयः।।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -659,6 +809,13 @@ From those sounds have sprung all kinds of actions.
 The names of the Rishis, all things that have been created, the varieties of form seen in existent things, and the course of actions, have their origin in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नामभेदगळु, तपस्सु, कर्म, यज्ञगळु, लोकसिद्धि मत्तु आत्मसिद्धियॆंदु करॆयल्पडुववु – इवॆल्लवू वेदगळल्लि हत्तु क्रमगळल्लि वर्णितगॊंडिवॆ[^bmr_12_224_224_26].
+
+[^bmr_12_224_224_26]: वेदगळल्लि बेरॆ बेरॆ हॆसरुगळिंद कूडिद तपस्सु, कर्म, यज्ञगळॆंबुवु लोकसिद्धिय साधनगळॆंदू मत्तु हत्तु क्रमगळिंद आत्मसिद्धियावुदॆंदू हेळल्पट्टिवॆ. (लोकसिद्धिय साधनगळु: शारीर, वाचक मत्तु मानसवॆंब मूरु बगॆय तपस्सुगळु, इष्ट मत्तु पूर्तगळॆंब ऎरडु बगॆय कर्मगळु, मत्तु इल्लिये मुंदॆ हेळल्पडुव नाल्कु बगॆय यज्ञगळु ऒट्टु ऒंबत्तु. हत्तनॆयदु आत्मसिद्धिगॆ साधनगळाद यम-नियमादिगळु. ई हत्तु क्रमगळल्लि वेदगळु कार्यसिद्धिय साधनगळन्नु निरूपिसुत्तवॆ.) (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामभेदतपःकर्मयज्ञाख्या लोकसिद्धयः ॥ २७ ॥
@@ -692,6 +849,13 @@ Indeed, the Supreme Master of all beings, in the beginning, created all things f
 (That consciousness of duality ceases during dreamless slumber or when Emancipation has been attained). That person, however, who has attained to Emancipation, aided by his knowledge, forcibly drives off that consciousness of duality. Two Brahmas should be known, viz., the Brahma represented by sound (i.e., the Vedas), and secondly that which is beyond the Vedas and is supreme. One that is conversant with Brahma represented by sound succeeds in attaining to Brahma that is Supreme.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अत्यंत गहनवाद याव ब्रह्मवस्तुविन कुरितु वेदवाक्यगळु हेळुत्तवॆयो मत्तु उपनिषत्तुगळु स्पष्टवागि वर्णिसुत्तवॆयो आ ब्रह्मवस्तुवन्नु क्रमयोग[^bmr_12_224_224_27]दिंद काणबहुदु.
+
+[^bmr_12_224_224_27]: क्रमयोगद कुरितु सुमारागि होलुव ऎरडु व्याख्यॆगळिवॆ: (1) स्वाध्याय, गार्हस्थ्य, संध्यावंदनादि नित्यकर्मगळु, कृच्छ-चांद्रायणादि तपस्सु, यज्ञ, पूर्तकर्म (इष्टापूर्तगळु: बावि-सरोवर मॊदलादवुगळन्नु तोडिसुवुदु), योग, दान, गुरुशुश्रूषॆ मत्तु समाधि – ई हत्तु क्रमयोगगळॆंदु व्याख्यानकाररु हेळुत्तारॆ. (भारत दर्शन) (2) हत्तु प्रकारद क्रमगळु ई रीति इवॆ: वेदाध्ययन, पत्नियन्नु स्वीकरिसि गृहस्थधर्मवन्नु अवलंबिसुवुदु, कृच्छ्रचांद्रायणवे मॊदलाद वानप्रस्थाश्रमद तपस्सु, सर्वाश्रम साधारणवाद संध्योपासनादि कर्मगळु, ज्योतिष्ठोमादि यज्ञ, कीर्तिकर सरोवर मत्तु उद्यानगळ पूर्तकर्म, ध्यान मॊदलाद मानस धर्म, वैश्वानराख्यद ब्रह्मदर्शन, दहरादि ग्रहगळ उपासनॆ मत्तु विशुद्धस्वरूपद ज्ञान. ई हत्तु प्रकारद क्रमगळिंद सांसारिक दुःखदिंद पारागि परब्रह्मनन्नु हॊंदबहुदु. (दामोदर सात्वालेकर्: स्वाध्याय मंडल)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मसिद्धिस्तु वेदेषु प्रोच्यते दशभिः क्रमैः।  
@@ -715,6 +879,15 @@ Indeed, the Supreme Master of all beings, in the beginning, created all things f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देहाभिमानी जीववु अनुभविसुव प्रत्येक द्वैत भावगळु कर्मगळिंद हुट्टुत्तवॆ. आत्मज्ञानदिंद मनुष्यनु प्रायशः अदन्नु त्यजिसुत्तानॆ मत्तु ज्ञानद बलदिंद मोक्षवन्नु हॊंदुत्तानॆ. [^bmr_12_224_224_28] [^bmr_12_224_224_29]
+
+[^bmr_12_224_224_28]: द्वंद्वयुक्तोऽपि देहिनः।   (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_224_224_29]: तमात्मसिद्धिर्विज्ञानाज्जहाति पुरुषो बलात्।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मजोऽयं पृथग्भावो द्वन्द्वयुक्तोऽपि देहिनः।  
@@ -734,6 +907,11 @@ Indeed, the Supreme Master of all beings, in the beginning, created all things f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन ऎरडु स्वरूपगळन्नु तिळियबेकु: शब्दब्रह्म मत्तु परब्रह्म. शब्दब्रह्मदल्लि निष्णातनादवनु परब्रह्मवन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -758,6 +936,13 @@ Indeed, the Supreme Master of all beings, in the beginning, created all things f
 <details><summary>Ganguli</summary>
 
 The slaughter of animals is the sacrifice laid down for the Kshatriyas. The growing of corn is the sacrifice laid down for the Vaisyas. Serving the three other orders is the sacrifice laid down for the Sudras. Penances (or worship of Brahma) is the sacrifice laid down for the Brahmanas. In the Krita age the performance of sacrifices was not necessary.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धवु क्षत्रियरिगॆ यज्ञ. हविर्यज्ञवु वैश्यरद्दु. परिचार यज्ञवु शूद्ररिगॆ. तपोयज्ञवु ब्राह्मणरिगॆ. [^bmr_12_224_224_30]
+
+[^bmr_12_224_224_30]: आलंभयज्ञाः (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -785,6 +970,11 @@ The slaughter of animals is the sacrifice laid down for the Kshatriyas. The grow
 Such performance became necessary in the Treta age. In the Dwapara, sacrifices have begun to fall off. In the Kali, the same is the case with them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रेतायुगदल्लि ई रीतिय यज्ञविधिगळिद्दवु. कृतयुगदल्लि इरलिल्ल. द्वापरदल्लि इवु क्रमवागि क्षीणिसुत्ता बंदु कलियुगदल्लि लुप्तवागि होगुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रेतायुगे विधिस्त्वेष यज्ञानां न कृते युगे।  
@@ -804,6 +994,11 @@ Such performance became necessary in the Treta age. In the Dwapara, sacrifices h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्ययुगदल्लि मनुष्यरु अद्वैतनिष्ठरागिद्दरु. ऋक्, यजु, सामवेद मत्तु स्वर्गगळ यज्ञादि काम्यकर्मगळु तपस्सिगिंत बेरॆ ऎंदु तिळिदु अवॆल्लवुगळन्नू त्यजिसि केवल तपस्सन्ने आचरिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -828,6 +1023,11 @@ Such performance became necessary in the Treta age. In the Dwapara, sacrifices h
 <details><summary>Ganguli</summary>
 
 In Krita age, men, worshipping only one Brahma, looked upon the Richs, the Samans, the Yajuses and the rites and sacrifices that are performed from motives of advantage, as all different from the object of their worship, and practised only Yoga, by means of penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रेतायुगदल्लि महाबलिष्ठ राजरु प्रादुर्भविसिदरु. अवरॆल्लरू समस्त स्थावर-जंगमगळ नियामकरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -863,6 +1063,13 @@ In the Treta age, many mighty men appeared that swayed all mobile and immobile o
 (Though the generality of men in that age were not naturally inclined to the practice of righteousness, yet those great leaders forced them to such practice.) Accordingly, in that age, the Vedas, and sacrifices and the distinctions between the several orders, and the four modes of life, existed in a compact state. In consequence, however, of the decrease in the period of life in Dwapara, all these, in that age, fall off from that compact condition.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रेतायुगदल्लि वेदगळु, यज्ञगळु मत्तु वर्णाश्रमधर्मगळु सुव्यवस्थितवागि पालिसल्पडुत्तिद्दवु. द्वापरयुगदल्लि परमायुविन परिमाणवु क्षीणिसिद्दुदरिंद इवुगळ परिपालनॆयल्लि जनरु भ्रष्टरागतॊडगिदरु. [^bmr_12_224_224_31]
+
+[^bmr_12_224_224_31]: वेदा (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रेतायां संहता वेदा यज्ञा वर्णाश्रमास्तथा।  
@@ -886,6 +1093,13 @@ In the Treta age, many mighty men appeared that swayed all mobile and immobile o
 <details><summary>Ganguli</summary>
 
 In the Kali age, all the Vedas become so scarce that they may not be even seen by men. Afflicted by iniquity, they suffer extermination along with the rites and sacrifices laid down in them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कलियुगदल्लि वेदगळु कंडरू अवु अखिलवागि काणुवुदिल्ल. केवल धर्मसेतुगळु इल्लदिरुवुदर कारण यज्ञगळॊंदिगॆ अवु नष्टवागुत्तवॆ. [^bmr_12_224_224_32]
+
+[^bmr_12_224_224_32]: केवलाधर्मपीडिताः।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -913,6 +1127,11 @@ In the Kali age, all the Vedas become so scarce that they may not be even seen b
 The righteousness which is seen in the Krita age is now visible in such Brahmanas as are of cleansed souls and as are devoted to penances and the study of the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि याव धर्मवु ब्राह्मणरल्लि कंडुबरुत्तदॆयो आ धर्मवु इतर युगगळल्लियू जितेंद्रिय, तपोनिरत मत्तु वेदविद्वांसरल्लि प्रतिष्ठितगॊंडिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृते युगे यस्तु धर्मो ब्राह्मणेषु प्रदृश्यते।  
@@ -938,6 +1157,15 @@ The righteousness which is seen in the Krita age is now visible in such Brahmana
 As regards the other yugas, it is seen that without at once giving up the duties and acts that are consistent with righteousness, men, observant of the practices of their respective orders, and conversant with the ordinance of the Vedas are led by the authority of the scriptures, to betake themselves from motives of advantage and interest to sacrifices and vows and pilgrimages to sacred waters and spots.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युग-युगदल्लि वेदवादी मत्तु स्वधर्मनिष्ठ पुरुषरु धर्मद क्षीणतॆय कारणदिंद विकारवशरागुत्तारॆ मत्तु इदरिंदागि धर्मवु प्रत्येक-प्रत्येकवागिदॆयॆंदु तोरुत्तदॆ[^bmr_12_224_224_34]. [^bmr_12_224_224_33]
+
+[^bmr_12_224_224_34]: त्रेतायुगदल्लि अग्निहोत्रगळन्नु माडुत्तिद्द ब्राह्मणरु आचार व्यवहारगळन्नु अतिक्रमिसदे वेदोक्त प्रमाणानुसारवागि यज्ञादि धर्म, अदरॊंदिगॆ उपवासादि हन्नॊंदु व्रतगळु, मत्तु तीर्थदर्शनादि धर्मकर्मगळन्नु इच्छापूर्वकवागि आचरिसुत्तिद्दरु. इदर द्विजातियवरू स्वर्गवन्नु बयसि यज्ञगळन्नु माडुत्तिद्दरु. द्वापरयुगदल्लि ब्राह्मणादि मूरू वर्णगळु पुत्रादि लौकिक कामनॆगळिगागि यज्ञगळन्नु माडुत्तिद्दरु. कलियुगदल्लि केवल शत्रुमारण मॊदलाद इच्छॆयिंद मात्र जनरु यज्ञगळन्नु माडुत्तारॆ. (दामोदर् सात्वालेकर्: स्वाध्याय मंडल)
+
+[^bmr_12_224_224_33]: यथागमम् (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सधर्मव्रतसंयोगं यथाधर्मं युगे युगे।  
@@ -957,6 +1185,11 @@ As regards the other yugas, it is seen that without at once giving up the duties
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मळॆगालदल्लि विश्वद भूतगळु हेगॆ वृद्धिहॊंदुत्तवॆयो मत्तु मळॆगाल कळॆद नंतर हेगॆ क्षीणिसुत्तवॆयो हागॆ युग-युगदल्लियू धर्मगळु वृद्धिसुत्तवॆ मत्तु क्षीणिसुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -985,6 +1218,13 @@ As in the season of rains a large variety of new objects of the immobile order a
 As the same phenomena reappear with the reappearance of the seasons, even so, at each new Creation the same attributes appear in each new Brahman and Hara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदाद मेलॆ ऒंदरंतॆ बरुव ऋतुकालगळल्लि आया ऋतुविन लक्षणगळु हेगॆ काणिसिकॊळ्ळुत्तवॆयो हागॆये सृष्टि-संहारगळन्नॊडगूडिद ब्रह्मन हगलु रात्रिगळल्लि हगलिन मत्तु रात्रिय लक्षणगळु कंडुबरुत्तवॆ. [^bmr_12_224_224_35]
+
+[^bmr_12_224_224_35]: ब्रह्महरादिशु (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथर्तुष्वृतुलिङ्गानि नानारूपाणि पर्यये ।  
@@ -1004,6 +1244,11 @@ As the same phenomena reappear with the reappearance of the seasons, even so, at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चतुर्युगात्मक कालपुरुषन कलाकाष्ठादि भेदगळ नानात्व, धर्म-अधर्मगळ वृद्धि-क्षीणतॆगळ भेदद विभिन्नत्व मत्तु अवन अनादिनिधनत्वद कुरितु मॊदले निनगॆ वर्णिसिद्देनॆ. आ कालवे प्रजॆगळन्नु हुट्टिसि संहरिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1028,6 +1273,13 @@ As the same phenomena reappear with the reappearance of the seasons, even so, at
 <details><summary>Ganguli</summary>
 
 I have, before this, spoken to thee of Time which is without beginning and without end, and which ordains this variety in the universe. It is that Time which creates and swallows up all creatures. All the innumerable creatures that exist subject to pairs of opposites and according to their respective natures, have Time for their refuge. It is Time that assumes those shapes and it is Time that upholds them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जीविगळु स्वाभाविक सुखदुःखादि द्वंद्वगळिंद कूडिरुवुदक्कॆ कालवे कारणवु. कालवे अवुगळन्नु संयम मत्तु नियमगळल्लि इडुत्तदॆ. कालवे ऎल्ल भूतगळन्नू धरिसिकॊंडिरुत्तदॆ. पालिसुत्तदॆ. कालवे स्वयं सर्वभूतस्वरूपवु[^bmr_12_224_224_36].
+
+[^bmr_12_224_224_36]: हीगॆ कालवु धरिसि पोषिसुत्तदॆ. उत्पत्तियल्लि स्थानवन्नु हॊंदिदॆ मत्तु भूतगळन्नु उपसंहारमाडुव यमनू कूड कालवे. ऎल्ल प्राणिगळिगू हेरळवागि सुख-दुःखादि द्वंद्वगळिंद कूडिरुवुदु अवुगळ स्वभावदिंदले. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1059,6 +1311,11 @@ I have, before this, spoken to thee of Time which is without beginning and witho
 <details><summary>Ganguli</summary>
 
 I have thus discoursed to thee, O son, on the topics about which thou hadst inquired, viz., Creation, Time, Sacrifices and other rites, the Vedas, the real actor in the universe, action, and the consequences of action.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! नीनु नन्नन्नु केळिदंतॆ निनगॆ सृष्टि, काल, क्रियॆ, वेदगळु, कर्त, कार्य, क्रियाफल ऎल्लवन्नू हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

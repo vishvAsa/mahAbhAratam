@@ -14,6 +14,11 @@ title_full = "035 कौरवोंद्वारा उत्तर दिश
 
 कौरवोंद्वारा उत्तर दिशाकी ओरसे आकर विराटकी गौओंका अपहरण और गोपाध्यक्षका उत्तरकुमारको युद्धके लिये उत्साह दिलाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कौरवरु उत्तरदिक्किनिंद बंदु विराटन गोवुगळन्नु हिडिदुदु (1-5). गोपालकनु विषयवन्नु अरमनॆय स्त्रीयर मध्यदल्लिद्द विराटन मग भूमिंजयनिगॆ निवेदिसुवुदु (6-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "035 कौरवोंद्वारा उत्तर दिश
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'When the king of the Matsyas, anxious of recovering the kine, had set out in pursuit of the Trigartas, Duryodhana with his counsellors invaded the dominions of Virata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मत्स्यराजनु आ तन्न हसुगळन्नु बिडिसिकॊळ्ळुवुदक्कागि त्रिगर्तराजनॆडॆगॆ होगिरलु, इत्त दुर्योधननु मंत्रिगळॊडनॆ विराटन मेलॆ धाळिमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And Bhishma and Drona, and Karna, and Kripa acquainted with the best of weapons, Aswatthaman, and Suvala's son, and Dussasana, O lord of men, and Vivingsati and Vikarna and Chitrasena endued with great energy, and Durmukha and Dussaha,--these and many other great warriors, coming upon the Matsya dominion speedily drove off the cowherds of king Virata and forcibly took away the kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म, द्रोण, कर्ण, श्रेष्ठ अस्त्रगळन्नु बल्ल कृप, अश्वत्थाम, सौबल, प्रभु दुःशासन, विविंशति, विकर्ण, वीर्यवंत चित्रसेन, दुर्मुख, दुःसह, मत्तु इतर महारथरु इवरॆल्लरू मत्स्यद मेलॆ ऎरगि, विराटराजन तुरुहट्टिगळन्नु त्वरितवागि आक्रमिसि, गोधनवन्नु बलात्कारवागि वशपडिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -113,6 +128,11 @@ And Bhishma and Drona, and Karna, and Kripa acquainted with the best of weapons,
 And the Kauravas, surrounding all sides with a multitude of cars, seized sixty thousands of kine. And loud was the yell of woe set up by the cowherds smitten by those warriors in that terrible conflict. And the chief of the cowherds, greatly affrighted speedily mounted on a chariot and set out for the city, bewailing in affliction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ कुरुगळु दॊड्द रथसमूहदॊडनॆ सुत्तलू मुत्ति अरवत्तु साविर गोवुगळन्नु हिडिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिं गवां सहस्राणि कुरवः कालयन्ति च।  
@@ -143,6 +163,11 @@ And the Kauravas, surrounding all sides with a multitude of cars, seized sixty t
 And entering the city of the king, he proceeded to the place, and speedily alighting from the chariot, got in for relating (what had happened).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भयंकर हॊडॆदाटदल्लि आ महारथरिंद पॆट्टु तिंद गोपालर बॊब्बॆ तुरुहट्टिगळल्लि जोरायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोपालानां तु घोषस्य हन्यतां तैर्महारथैः।  
@@ -168,6 +193,11 @@ And entering the city of the king, he proceeded to the place, and speedily aligh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग हॆदरिद गोमुख्यस्थनादरो बेग रथवन्नेरि, आर्तनंतॆ हुय्यलिडुत्ता नगरक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोपाध्यक्षो भयत्रस्तो रथमास्थाय सत्वरः।  
@@ -187,6 +217,11 @@ And entering the city of the king, he proceeded to the place, and speedily aligh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु राजन पुरवन्नु हॊक्कु, अरमनॆगॆ होगि, बळिक रथदिंद बेग इळिदु, नडॆदुदॆल्लवन्नू हेळलु ऒळहॊक्कनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -213,6 +248,13 @@ And entering the city of the king, he proceeded to the place, and speedily aligh
 <details><summary>Ganguli</summary>
 
 And beholding the proud son of Matsya, named Bhuminjaya, he told him everything about the seizure of the royal kine. And he said, the Kauravas are taking away sixty thousand kine. Rise, therefore, O enhancer of the kingdom's glory, for brining back thy cattle. O prince, if thou art desirous of achieving (the kingdom's) good set out thyself without loss of time. Indeed, the king of the Matsyas left thee in the empty city.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिंजयनॆंब हॆसरिन मत्स्यराजन मानवंत मगनन्नु कंडु अवनिगॆ नाडिन गोवुगळ सूरॆय कुरितु ऎल्लवन्नू तिळिसिदनु:
+
+“कुरुगळु निन्न अरवत्तु साविर गोवुगळन्नु हिडिदॊय्युत्तिद्दारॆ. राष्ट्रवर्धक आ गोधनवन्नु गॆद्दु तरलु ऎद्देळु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -250,6 +292,11 @@ And beholding the proud son of Matsya, named Bhuminjaya, he told him everything 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजपुत्र! राज्यद हिताकांक्षियागि नीनु स्वतः बेग हॊरडु. दॊरॆ मत्स्यनु निन्नन्निल्लि शून्यनगरक्कॆ रक्षकनन्नागि माडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजपुत्र हितप्रेप्सुः क्षिप्रं निर्याहि च स्वयम्।  
@@ -278,6 +325,11 @@ And beholding the proud son of Matsya, named Bhuminjaya, he told him everything 
 <details><summary>Ganguli</summary>
 
 The king (thy father) boasteth of thee in court, saying, 'My son, equal unto me, is a hero and is the supporter of (the glory of) my race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ राजनु सभॆय नडुवॆ नन्न मग ननगॆ अनुरूपनादवनु. शूर, कुलोद्धारक, बाणगळल्लियू अस्त्रगळल्लियू निपुणनाद योध. नन्न मग यावागलू वीर ऎंदु निन्नन्नु हॊगळुत्तिरुत्तानॆ. दॊरॆय आ मातु सत्यवे आगलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -330,6 +382,11 @@ My son is a warrior skilled in arrows and weapons and is always possessed of gre
 O chief of herd-owners, bring thou back the kine after vanquishing the Kurus, and consume thou their troops with the terrific energy of thy arrows. Do thou like a leader of elephants rushing at a herd, pierce the ranks of the foe with straight arrows of golden wings, discharged from thy bow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोसंपत्तुगळुळ्ळवरल्लि श्रेष्ठने! कुरुगळन्नु गॆद्दु गोवुगळन्नु मरळिसु. निन्न भयंकर शरतेजस्सिनिंद अवर सैन्यवन्नु सुट्टुहाकु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आवर्तय कुरून् जित्वा पशून् पशुमतां वर।  
@@ -353,6 +410,11 @@ O chief of herd-owners, bring thou back the kine after vanquishing the Kurus, an
 <details><summary>Ganguli</summary>
 
 Thy bow is even like a Vina.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बिल्लिनिंद बिट्ट, चिन्नद गरियुळ्ळ, गॆण्णन्नु नेर माडिद बाणगळिंद शत्रुसैन्यगळन्नु गजेंद्रनंतॆ भेदिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -385,6 +447,11 @@ Thy bow is even like a Vina.
 Its two ends represent the ivory pillows; its string, the main chord; its staff, the finger-board; and the arrows shot from it musical notes. Do thou strike in the midst of the foe that Vina of musical sound. Let thy steeds, O lord, of silvery hue, be yoked unto thy car, and let thy standard be hoisted, bearing the emblem of the golden lion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडु तुडिगट्टुगळे उपधानवागिरुव, हॆदॆयॆंब तंतियन्नू, चापवॆंब दंडवन्नू, बाणगळॆंब वर्णगळन्नू उळ्ळ महानादवन्नुंटुमाडुव निन्न धनुस्सॆंब वीणॆयन्नु वैरिगळ नडुवॆ मिडिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाशोपधानां ज्यातन्त्रीं चापदण्डां महास्वनाम्।  
@@ -415,6 +482,11 @@ Its two ends represent the ivory pillows; its string, the main chord; its staff,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभू! बॆळ्ळियंतह निन्न बिळिय कुदुरॆगळन्नु रथक्कॆ हूडु. अदर मेलॆ निन्न चिन्नद सिंहध्वजवन्नु हारिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -452,6 +524,11 @@ Its two ends represent the ivory pillows; its string, the main chord; its staff,
 Let thy keen-edged arrows endued with wings of gold, shot by thy strong arms, obstruct the path of those kings and eclipse the very sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न दृढ बाहुगळिंद बिट्ट चिन्नद गरिगळुळ्ळ, हॊळॆयुव मॊनॆगळन्नुळ्ळ, राजर आयुष्यवन्नु मुगिसुव बाणगळु सूर्यनन्नु मुच्चलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुक्मपुङ्खाः प्रसन्नाग्रा मुक्ता हस्तवता त्वया।  
@@ -482,6 +559,11 @@ Let thy keen-edged arrows endued with wings of gold, shot by thy strong arms, ob
 Vanquishing all the Kurus in battle like unto the wielder of the thunderbolt defeating the Asuras, return thou again to the city having achieved great renown.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु राक्षसरन्नु गॆद्दंतॆ कुरुगळन्नॆल्ल युद्धदल्लि गॆद्दु महायशवन्नु पडॆदु मत्तॆ ई पुरवन्नु प्रवेशिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रणे जित्वा कुरून्‌ सर्वान् वज्रपाणिरिवासुरान्।  
@@ -509,6 +591,11 @@ Vanquishing all the Kurus in battle like unto the wielder of the thunderbolt def
 Son of Matsya's king, thou art the sole refuge of this kingdom, as that foremost of virtuous warriors, Arjuna is of the sons of Pandu. Even like Arjuna of his brothers, thou art, without doubt, the refuge of those dwelling within these dominions. Indeed, we, the subject of this realm, have our protector in thee.' [^g4_4_35_1_n1]
 
 [^g4_4_35_1_n1]: To understand the comparison would require in the reader a knowledge of the mechanism of the Indian Vina. Briefly, the Vina consists of a bamboo of about cubits attached to two gourds towards its ends. Along the bamboo which serves the purpose of a finger-board, is the main chord and several thinner wires. All these pass over a number of frets, two and a half heptachords, representing the total compass of the instrument. The wires rest towards their ends on two pieces of ivory called Upadhanas in Sanskrit or Swaris in Urdu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्स्यराज पुत्रनाद नीने ईग राष्ट्रक्कॆ परमगति. देशवासिगळॆल्ल इंदु गतियुळ्ळवरागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -543,6 +630,11 @@ Son of Matsya's king, thou art the sole refuge of this kingdom, as that foremost
 "Vaisampayana continued, 'Thus addressed by the cowherd in the presence of the females, in words breathing courage, the prince indulging in self-commendation within the female apartments, spoke these words.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंतःपुरदल्लि हॆंगसर नडुवॆ अवनु हीगॆ हेळलु, भूमिंजयनु धैर्यकॊडुव आ मातन्नु हॊगळुत्ता, ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रीमध्य उक्तस्तेनासौ तद् वाक्यमभयंकरम्।  
@@ -552,6 +644,11 @@ Son of Matsya's king, thou art the sole refuge of this kingdom, as that foremost
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! उस समय राजकुमार उत्तर अन्तःपुरमें स्त्रियोंके बीचमें बैठा था। वहीं उस गोपाध्यक्षने उससे ये निर्भय बनानेवाली उत्साहजनक बातें कहीं। अतः वह अपनी प्रशंसा करता हुआ इस प्रकार कहने लगा॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि गोपवाक्यदल्लि मूवत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

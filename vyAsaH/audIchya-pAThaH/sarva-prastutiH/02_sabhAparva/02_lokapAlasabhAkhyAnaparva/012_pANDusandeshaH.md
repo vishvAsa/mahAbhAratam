@@ -44,6 +44,11 @@ title_full = "012 राजा हरिश्चन्द्रका माह
 "Yudhishthira said,--'O thou foremost of eloquent men, as thou hast described the different Sabhas unto me, it appeareth that almost all the monarchs of the earth are to be found in the Sabha of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मातनाडुववरल्लि श्रेष्ठ! प्रभो! नीनु हेळिदंतॆ वैवस्वतन सभॆयल्लि प्रायषः लोकद राजरुगळॆल्लरू इद्दारॆ ऎंदायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायशो राजलोकस्ते कथितो वदतां वर।  
@@ -74,6 +79,11 @@ _युधिष्ठिर बोले—_ वक्ताओंमें श
 And, O master, almost all the Nagas, and principal Daityas, and rivers, and oceans, are to be found in the Sabha of Varuna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरुणन सभॆयल्लि नागगळु, दैत्येंद्ररु, नदिगळु मत्तु सागरगळु इद्दारॆ ऎंदु नीनु हेळिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरुणस्य सभायां तु नागास्ते कथिता विभो।  
@@ -99,6 +109,11 @@ And, O master, almost all the Nagas, and principal Daityas, and rivers, and ocea
 And so the Yakshas, the Guhyakas, the Rakshasas, the Gandharvas and Apsaras and the Deity (Yama) having the bull for his vehicle, are to be found in the Sabha of the lord of treasures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये धनपतिय सभॆयल्लि यक्षरु, गुह्यकरु, राक्षसरु, गंधर्वरु, अप्सरॆयरु मत्तु भगवान् वृषध्वजनु इद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा धनपतेर्यक्षा गुह्यका राक्षसास्तथा।  
@@ -122,6 +137,11 @@ And so the Yakshas, the Guhyakas, the Rakshasas, the Gandharvas and Apsaras and 
 <details><summary>Ganguli</summary>
 
 Thou hast said that in the Sabha of the Grandsire are to be seen all the great Rishis, all the gods, all the branches of learning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तु पितामहन सभॆयल्लि महर्षिगळु, सर्व देवतॆगळु मत्तु सर्व शास्त्रगळु इवॆयॆंदु हेळिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +175,11 @@ Thou hast said that in the Sabha of the Grandsire are to be seen all the great R
 As regards the Sabha of Sakra, however, thou hast named, O Muni, all the gods, the Gandharvas, and various Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शतक्रतुविन सभॆयल्लि देवतॆगळु, मुनिगळु, निर्दिष्ट गंधर्वरु मत्तु विविध महर्षिगळु इद्दारॆंदु हेळिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रस्य तु सभायां तु देवाः संकीर्तिता मुने।  
@@ -178,6 +203,11 @@ As regards the Sabha of Sakra, however, thou hast named, O Muni, all the gods, t
 <details><summary>Ganguli</summary>
 
 But, O great Muni, thou hast mentioned one and only one king, viz., the royal Rishi Harishchandra as living in the Sabha of the illustrious chief of the gods. What act was performed by that celebrated king, or what ascetic penances with steady vows, in consequence of which he hath been equal to Indra himself?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामुने! आदरॆ नीनु महात्म देवेंद्रन सभॆयल्लि ऒब्बने राजर्षि हरिश्चंद्रनु इद्दानॆंदु हेळिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +234,11 @@ But, O great Muni, thou hast mentioned one and only one king, viz., the royal Ri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु एनु माडिदनु अथवा तपस्सन्नु माडिदने अथवा व्रतगळन्नु माडिदने? यावुदरिंद आ महायशनु शक्रनॊंदिगॆ स्पर्धिसुत्तिद्दानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +273,13 @@ But, O great Muni, thou hast mentioned one and only one king, viz., the royal Ri
 O Brahmana, how didst thou also meet with my father, the exalted Pandu, now a guest in the region of the Pitris? O exalted one of excellent vows hath he told thee anything?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! मत्तु पितृलोकक्कॆ होदाग नीनु नन्न तंदॆ महाभाग पांडुवन्नु नोडिदॆ. अवनॊंदिगॆ भेटियु हेगित्तु?
+
+भगवन्! अवनु निन्नल्लि एनु हेळिदनु ऎन्नुवुदन्नु तिळियलु बयसुत्तेनॆ. निन्निंद सर्ववन्नू केळि तिळिदुकॊळ्ळबेकॆंब कुतूहलवागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृलोकगतश्चैव त्वया विप्र पिता मम।  
@@ -268,6 +310,13 @@ O Brahmana, how didst thou also meet with my father, the exalted Pandu, now a gu
 <details><summary>Ganguli</summary>
 
 O tell me all as I am exceedingly curious to hear all this from thee."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “प्रभु राजेंद्र! हरिश्चंद्रन कुरितु केळिद्दीयाद्दरिंद निनगॆ आ धीमंतन महात्मॆयन्नु हेळुत्तेनॆ[^bmr_02_011_11_1].
+
+[^bmr_02_011_11_1]: गोरखपुर संपुटदल्लि हरिश्चंद्रन कुरितु नारदनु हेळिद इन्नू कॆलवु श्लोकगळिवॆ: इक्ष्वाकूणां कुले जातस्त्रिशंकुर्नाम पार्थिवः। अयोध्याधिपतिर्वीरो विश्वामित्रेण संस्थितः।। तस्य सत्यवती नाम पत्नी केकयवंशजा। तस्यां गर्भः समभवद् धर्मेण कुरुनंदन।। सा च काले महाभागा जन्ममासं प्रविश्य वै। कुमारं जनयामास हरिश्चंद्रमकल्मषं।। स वै राजा हरिश्चंद्रस्त्रैशंकव इति स्मृतः।। अर्थात्: इक्ष्वाकु कुलदल्लि हुट्टिद त्रिशंकु ऎंब हॆसरिन राज वीरनु अयोध्याधिपतियागि विश्वामित्रनिंद स्थापिसल्पट्टिद्दनु. कुरुनंदन! अवन पत्नी सत्यवती ऎंब हॆसरिन केकयवंशजॆयु धर्मप्रकारवागि गर्भवतियादळु. आ महाभागॆयु जन्ममासवन्नु तलुपिदाग अवळल्लि अकल्मषनाद हरिश्चंद्र ऎंब हॆसरिन कुमारनु जन्मताळिदनु. अवने त्रैशंकु राजा हरिश्चंद्रनॆंदु प्रसिद्धनागिद्दानॆ. श्री मार्कंडेय पुराणदल्लि राजा हरिश्चंद्रन कथॆयु बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -330,6 +379,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ बलवंत राजनु सर्वमहीक्षितर साम्राटनागिद्दु सर्व महीपालरू अवन आज्ञॆयन्नु पालिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा बलवानासीत् सम्राट् सर्वमहीक्षिताम्।  
@@ -353,6 +407,11 @@ _नारदजीने कहा—_ शक्तिशाली राजे
 <details><summary>Ganguli</summary>
 
 O monarch, mounted alone upon a victorious car adorned with gold, that king by the prowess of his weapons brought the whole earth with her seven islands under his sway.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरेश्वर! अवनु एकांगियागि हेमविभूषित रथवन्नेरि ऎळू द्वीपगळन्नु तन्न शस्त्रप्रतापदिंद गॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -380,6 +439,11 @@ O monarch, mounted alone upon a victorious car adorned with gold, that king by t
 And, O monarch, having subjugated the whole earth with her mountains, forests, and woods, he made preparations for the great sacrifice called the Rajasuya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! शैलवनकाननगळ सहित सर्व महियन्नू गॆद्दु अवनु महाक्रतु राजसूयवन्नु नॆरवेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निर्जित्य महीं कृत्स्नां सशैलवनकाननाम्।  
@@ -399,6 +463,11 @@ And, O monarch, having subjugated the whole earth with her mountains, forests, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आज्ञॆयंतॆ सर्व महीपालरू धन मत्तु अन्य संपत्तुगळन्नु तंदु आ यज्ञदल्लि द्विजर सेवॆ माडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -425,6 +494,11 @@ And, O monarch, having subjugated the whole earth with her mountains, forests, a
 And all the kings of the earth brought at his command wealth unto that sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नरेश्वरनु याजकरिगॆ प्रीतियिंद अवरु केळिदुदक्किंतलू ऐदु पट्टु धनवन्नु अल्लिये अदे समयदल्लिये दानवन्नागित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रादाच्च द्रविणं प्रीत्या याचकानां नरेश्वरः।  
@@ -444,6 +518,11 @@ And all the kings of the earth brought at his command wealth unto that sacrifice
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञवु मुगिद नंतर अवनु नाना दिक्कुगळिंद बंदु सेरिद्द ब्राह्मणरन्नु विविध संपत्तुगळन्नित्तु तृप्तिपडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +553,11 @@ And all the kings of the earth brought at his command wealth unto that sacrifice
 <details><summary>Ganguli</summary>
 
 All of them consented to become distributors of food and gifts unto the Brahmanas that were fed on the occasion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विविध भक्ष्य भोज्यगळिंद रत्नगळ राशिगळिंद मुदितगॊंड द्विजरु संतोषदिंद नृपरॆल्लरल्लि नीनु अधिक तेजस्वि मत्तु यशस्वि ऎंदु हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -508,6 +592,11 @@ All of them consented to become distributors of food and gifts unto the Brahmana
 At that sacrifice king Harishchandra gave away unto all who asked, wealth that was five times what each had solicited. At the conclusion of the sacrifice, the king gratified the Brahmanas that came from various countries with large presents of various kinds of wealth. The Brahmanas gratified with various kinds of food and enjoyable articles, given away unto them to the extent of their desires, and with the heaps of jewels distributed amongst them, began to say,--King Harischandra is superior to all kings in energy and renown.--And know, O monarch, O bull of the Bharata race, it was for this reason that Harischandra shone more brightly than thousands of other kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! भरतर्षभ! ई कारणगळिंद हरिश्चंद्रनु सहस्रारु राजरुगळन्नू मीरि बॆळगुत्तानॆ ऎन्नुवुदन्नु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मात् कारणाद् राजन् हरिश्चन्द्रो विराजते।  
@@ -540,6 +629,11 @@ At that sacrifice king Harishchandra gave away unto all who asked, wealth that w
 The powerful Harischandra having concluded his great sacrifice, became installed, O king, in the sovereignty of the earth and looked resplendent on his throne.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! आ महायज्ञवन्नु मुगिसिद प्रतापवान् हरिश्चंद्रनु आ शुभसाम्राज्यद अभिषिक्तनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाप्य च हरिश्चन्द्रो महायज्ञं प्रतापवान्।  
@@ -563,6 +657,11 @@ The powerful Harischandra having concluded his great sacrifice, became installed
 <details><summary>Ganguli</summary>
 
 O bull of the Bharata race, all those monarchs that perform the sacrifice of Rajasuya, (attaining to the region of Indra) pass their time in felicity in Indra's company.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! महाक्रतु राजसूयवन्नु याजिसुव अन्य महीपालरू महेंद्रनॊंदिगॆ संतोषपडुत्तारॆ. भरतर्षभ! यारु संग्रामदल्लि पलायनमाडदे निधनवन्नु हॊंदुत्तारो अवरू कूड अवन सभॆयन्नु सेरि आनंदिसुत्तारॆ. मत्तु यारु तीव्र तपस्सिन मूलक इल्लि देहवन्नु त्यजिसुत्तारो अवरू कूड अवन आस्थानवन्नु सेरि नित्यवू श्रीमंतरागि बॆळगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -646,6 +745,11 @@ Those again that yield up their bodies after severe ascetic penances also attain
 O king of the Kuru race, O son of Kunti, thy father Pandu, beholding the good fortune of Harischandra and wondering much thereat, hath told thee something.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवनंदन! कौंतेय! हरिश्चंद्रन श्रीयन्नु नोडिद नृपति पांडुवु विस्मितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता च त्वाऽऽह कौन्तेय पाण्डुः कौरवनन्दन।  
@@ -699,6 +803,11 @@ Knowing that I was coming to the world of men, he bowed unto me and said,--Thou 
 <details><summary>Ganguli</summary>
 
 And having done this let him commence the grand sacrifice called Rajasuya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! निन्न वशदल्लिरुव भ्रातर मूलक महियन्नु गॆल्ललु समर्थनागिद्दीयॆ. राजसूय क्रतुवन्नु कैगॊळ्ळतक्कद्दु ऎंदु अवनु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -777,6 +886,11 @@ He is my son; if he performeth that sacrifice, I may, like Harischandra, soon at
 It hath been said,--O king, that the performance of this great sacrifice is attended with many obstacles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र पांडव! अवन संकल्पदंतॆ माडु. पूर्वजर सहित अवनु महेंद्रन लोकवन्नु सेरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य त्वं पुरुषव्याघ्र संकल्पं कुरु पाण्डव।  
@@ -807,6 +921,11 @@ It hath been said,--O king, that the performance of this great sacrifice is atte
 A class of Rakshasas called Brahma Rakshasas, employed in obstructing all sacrifices, always search for loop-holes when this great sacrifice is commenced.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपते! ई क्रतुविनल्लि महा विघ्नगळु बंदॊदगुत्तवॆ ऎंदु नंबिकॆयिदॆ. यज्ञगळन्नु नाशपडिसुव ब्रह्मराक्षसरु इदरल्लिरुव दुर्बलतॆयन्नु हुडुकिकॊंडिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुविघ्नश्च नृपते क्रतुरेष स्मृतो महान्।  
@@ -832,6 +951,11 @@ A class of Rakshasas called Brahma Rakshasas, employed in obstructing all sacrif
 On the commencement of such a sacrifice a war may take place destroying the Kshatriyas and even furnishing occasion for the destruction of the whole Earth. A slight obstacle may involve the whole Earth in ruin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्विक्षयकारक युद्धवु मुंदॆबरुत्तदॆ मत्तु अंथह क्षयवन्नु सूचिसुव निमित्तगळु कॆलवु कंडुबरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धं च क्षत्रशमनं पृथिवीक्षयकारणम्।  
@@ -855,6 +979,11 @@ On the commencement of such a sacrifice a war may take place destroying the Ksha
 <details><summary>Ganguli</summary>
 
 Reflecting upon all this, O king of kings do what is for thy good. Be thou watchful and ready in protecting the four orders of thy subjects. Grow, thou in prosperity, and enjoy thou felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! इदर कुरितु चॆन्नागि योचिसु. यावुदु क्षेमवॆनिसुत्तदॆयो अदन्नु माडु. नित्यवू चातुर्वर्ण्यद रक्षणॆयन्नु मरॆयबेड. नीनु कूड वृद्धि हॊंदु, संतोषपडु, मत्तु द्विजरिगॆ दानगळन्नित्तु तृप्तिपडिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -889,6 +1018,13 @@ Reflecting upon all this, O king of kings do what is for thy good. Be thou watch
 Gratify thou the Brahmanas with gifts of wealth. I have now answered in detail all that thou hast asked me. With thy leave I will now go to the city (Dwaravati) of that Dasarhas."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु केळिद्दुदॆल्लवन्नू विस्तारवागि नानु निनगॆ हेळिद्देनॆ. निन्निंद बीळ्कॊंडु नानु ईग दाशार्हनगरिय कडॆ होगुत्तेनॆ[^bmr_02_011_11_2]. ””
+
+[^bmr_02_011_11_2]: श्रीमद्भागवतदल्लि नारदनु श्रीकृष्णन सुधर्म सभॆगॆ होगि अल्लि युधिष्ठिरनु राजसूय यागवन्नु माडलु बयसुत्तानॆ ऎन्नुवुदन्नु हेळिद प्रसंगविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भव एधस्व मोदस्व धनैस्तर्पय च द्विजान्।  
@@ -918,6 +1054,11 @@ Gratify thou the Brahmanas with gifts of wealth. I have now answered in detail a
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--'O Janamejaya, having said this unto the son of Pritha, Narada went away, accompanied by those Rishis with whom he had come.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! राजन्! पार्थनिगॆ ई रीति हेळि नारदनु तन्न जॊतॆगिद्द ऋषिगळॊंदिगॆ हॊरटु होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -952,6 +1093,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And after Narada had gone away, king Yudhishthira, O thou of the Kuru race, began to think, along with his brothers, of that foremost of sacrifices called Rajasuya.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कौरव! नारदनु होद नंतर पार्थनु भ्रातृगळ सहित क्रतुश्रेष्ठ राजसूयद कुरितु चिंतनॆमाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते तु नारदे पार्थो भ्रातृभिः सह कौरवः।  
@@ -961,6 +1107,13 @@ And after Narada had gone away, king Yudhishthira, O thou of the Kuru race, bega
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नारदजीके चले जानेपर कुरुश्रेष्ठ कुन्तीनन्दन राजा युधिष्ठिर अपने भाइयोंके साथ राजसूय नामक श्रेष्ठ यज्ञके विषयमें विचार करने लगे॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि सभापर्वदल्लि ब्रह्मसभावर्णनॆ ऎन्नुव हन्नॊंदनॆय अध्यायवु.  
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि सभापर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-1/18, उपपर्वगळु-20/100, अध्यायगळु-236/1995, श्लोकगळु-7619/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

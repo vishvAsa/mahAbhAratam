@@ -14,6 +14,11 @@ title_full = "312 संहारक्रमका वर्णन"
 
 संहारक्रमका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+संहारक्रमद वर्णनॆ (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "312 संहारक्रमका वर्णन"
 <details><summary>Ganguli</summary>
 
 "Yajnavalkya said, Listen to me, O foremost of men, as I tell thee what the duration of time is in respect to the Unmanifest (or the Supreme Purusha). Ten thousand Kalpas are said to constitute a single day of his.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याज्ञवल्क्यनु हेळिदनु: “इदूवरॆगॆ नानु तत्त्वगळ सृष्टिसंख्यॆगळन्नू कालसंख्यॆगळन्नू अनुक्रमवागि हेळिद्देनॆ. ईग संहारक्रमद कुरितु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्य, अक्षर, अनादिनिधन ब्रह्मनु पुनः पुनः हेगॆ जंतुगळन्नु सृष्टिसुत्तानॆ मत्तु संहरिसुत्तानॆ ऎन्नुवुदन्नू केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -77,6 +92,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 <details><summary>Ganguli</summary>
 
 The duration of his night is equal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् अव्यक्तनु हगलु कळॆयितॆंदु तिळिदु रात्रि मलगबेकॆंदु मनस्सुमाडि अहंकारकृत नरनन्नु प्रचोदिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +124,11 @@ The duration of his night is equal.
 When his night expires, he awakes, O monarch, and first creates herbs and plants which constitute the sustenance of all embodied creatures. He then creates Brahman who springs from a golden egg. That Brahman is the form of all created things, as has been heard by us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अव्यक्तनिंद प्रचोदितनागि अहंकारनु शतसहस्रांशु सूर्यनागि तन्नन्नु हन्नॆरडु रूपगळन्नागि विभागिसिकॊंडु अग्नियोपादियल्लि प्रज्वलिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शतसहस्रांशुरव्यक्तेनाभिचोदितः ।  
@@ -129,6 +154,11 @@ When his night expires, he awakes, O monarch, and first creates herbs and plants
 Having dwelt for one whole year within that egg, the great ascetic Brahman, called also Prajapati (Lord of all creatures), came out of it and created the whole Earth, and the Heaven above. The Lord then, it is read in the Vedas, O king, placed the sky between Heaven and Earth separated from each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अवनु तन्न प्रखर तेजस्सिनिंद जरायुज, अंडज, स्वेदज मत्तु उद्भिज्जगळॆंब नाल्कु प्रकारद जीवगळन्नू भस्ममाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधं महीपाल निर्दहत्याशु तेजसा।  
@@ -148,6 +178,11 @@ Having dwelt for one whole year within that egg, the great ascetic Brahman, call
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कण्णुमुच्चि तॆगॆयुवुदरॊळगॆ स्थावर-जंगमगळॆल्लवू नाशहॊंदि भूमियु सुत्तलू आमॆय बॆन्निनंतॆ काणुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -174,6 +209,11 @@ Having dwelt for one whole year within that egg, the great ascetic Brahman, call
 Seven thousand and five hundred Kalpas measure the day of Brahman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अमितबलशालियु जगत्तन्नु भस्ममाडि उळिद केवल भूमियन्नु प्रबलवाद नीरिन प्रवाहदिंद बेगने ऎल्लकडॆगळिंद तुंबुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जगद् दग्ध्वामितबलः केवलां जगतीं ततः।  
@@ -197,6 +237,11 @@ Seven thousand and five hundred Kalpas measure the day of Brahman.
 <details><summary>Ganguli</summary>
 
 Persons conversant with the science of Adhyatma say that his night also is of an equal duration. Brahmana, called Mahan, then creates Consciousness called Bhuta and endued with excellent essence. Before creating any physical bodies out of the ingredients called the Great elements, Mahan or Brahma, endued with penances, created four others called his sons. They are the sires of the original sires, O Best of kings, as heard by us. It hath been also heard by us, O monarch that the senses (of knowledge) along with the four inner faculties, have sprung from the (five Great elements called) Pitris, and that the entire universe of mobile and immobile Beings has been filled with those Great elements. The puissant Consciousness created the five Bhutas. These are Earth, Wind, Space, Water, and Light numbering the fifth. This Consciousness (who is a Great Being and) from whom springs the third creating, has five thousand Kalpas for his night, and his day is of equal duration. Sound, Touch, Form, Taste, and Scent,--these five are called Visesha. They inhere into the five great Bhutas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अनंतर कालाग्निगॆ सिलुकि नीरु बत्तिहोगुत्तदॆ. नीरु नष्टवाद नंतर आ महा अनलनु प्रज्वलिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -226,6 +271,11 @@ Persons conversant with the science of Adhyatma say that his night also is of an
 All creatures, O king, incessantly pervaded by these five, desire one another's companionship, become subservient to one another; and challenging one another, transcend one another; and led by those immutable and seductive principles, creatures kill one another and wander in this world entering into numerous orders of Being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिगू शाखवन्नुंटुमाडुव महाबल धग-धगिसुत्तिरुव एळु विधद ज्वालॆगळिंद कूडिद अग्नियन्नु अप्रमेय महाबलिष्ठ भगवान् वायुवु ऎंटु विधद रूपगळन्नु धरिसि मेलॆ-कॆळगॆ मत्तु अड्डड्डवागि रभसदिंद बीसुत्ता भक्षिसिबिडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमप्रमेयोऽतिबलं ज्वलमानं विभावसुम् ।  
@@ -253,6 +303,11 @@ All creatures, O king, incessantly pervaded by these five, desire one another's 
 Three thousands of Kalpas represent the duration of their day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अप्रतिम बलशाली भयंकर वायुवन्नु आकाशवु नुंगिबिडुत्तदॆ. गर्जन-तर्जनगळन्नु माडुव आकाशवन्नु अदक्किंतलू अधिक बलशालियाद मनस्सु नुंगिबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमप्रतिबलं भीममाकाशं ग्रसतेऽऽत्मना ।  
@@ -276,6 +331,11 @@ Three thousands of Kalpas represent the duration of their day.
 <details><summary>Ganguli</summary>
 
 The measure of their night also is the same. The Mind roveth over all things, O king, led on by the Senses. The Senses do not perceive anything. It is the Mind that perceives through them. The Eye sees forms when aided by the Mind but never by itself. When the Mind is distracted, the Eye fails to perceive with even the objects fully before it. It is commonly said that the Senses perceive. This is not true, for it is the Mind that perceives through the Senses. When the cessation takes place of the activity of the Mind, the cessation of the activity of the Senses follows. That is the cessation of the activity of the Senses which is the cessation of the activity of the Mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वात्मा प्रजापति अहंकारवु मनस्सन्नु नुंगुत्तदॆ. अनंतर भूत-भव्य-भविष्यत्तुगळन्नु तिळिदिरुव महान् आत्मवु अहंकारवन्नु नुंगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +367,11 @@ The measure of their night also is the same. The Mind roveth over all things, O 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऎल्लकडॆगळल्लियू कै-कालु-कण्णु-शिरस्सु-मुख-किविगळिरुव, समस्तलोकगळन्नू आवरिसि निंतिरुव, अंगुष्ठद गिण्णिनष्टु मात्रवे आकारदल्लि ऎल्ल प्राणिगळ हृदयगळल्लियू विराजमाननागिरुव, अणिम-लघिमा-प्राप्ति मॊदलाद अष्टैश्वर्यगळिगॆ ऒडॆयनागिरुव, ज्योति, अव्यय महात्म विश्वद ईश्वरनु अनंत महत्तत्त्ववन्नु नुंगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +412,13 @@ The measure of their night also is the same. The Mind roveth over all things, O 
 One should thus regard the Senses to be under the domination of the Mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अक्षय अव्यय निर्विकार परमात्मन स्वरूपवे ऎल्लवू आगुत्तवॆ. अवनिंदले भूत-भव्य-मनुष्यर स्रष्टार अनघन सृष्टियू आगुत्तदॆ. [^bmr_12_300_300_1]
+
+[^bmr_12_300_300_1]: भूतभव्यभविष्याणां (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समभवत् सर्वमक्षयाव्ययमव्रणम् ।  
@@ -382,6 +454,11 @@ Indeed, the Mind is said to be the Lord of all the Senses. O thou of great fame,
 [^g12_12_312_1_n5]: The duration here given has reference to the day and the night of the Mahabhutas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! हीगॆ नानु संहारक्रमवन्नु यथावत्तागि हेळिद्देनॆ. मुंदॆ नीनु अध्यात्म, अधिभूत मत्तु अधिदैवगळ कुरितु केळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषोऽप्ययस्ते राजेन्द्र यथावत् समुदाहृतः।  
@@ -391,6 +468,11 @@ Indeed, the Mind is said to be the Lord of all the Senses. O thou of great fame,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजेन्द्र! इस प्रकार मैंने तुम्हारे समक्ष संहारक्रमका यथावत्‌रूपसे वर्णन किया है। अब तुम अध्यात्म, अधिभूत और अधिदैवका वर्णन सुनो॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि याज्ञवल्क्यजनकसंवाद ऎन्नुव मुन्नूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

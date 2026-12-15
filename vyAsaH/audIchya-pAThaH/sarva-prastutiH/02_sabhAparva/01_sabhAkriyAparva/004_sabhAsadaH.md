@@ -20,6 +20,11 @@ title_full = "004 मयद्वारा निर्मित सभाभव
 
 मयद्वारा निर्मित सभाभवनमें धर्मराज युधिष्ठिरका प्रवेश तथा सभामें स्थित महर्षियों और राजाओं आदिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सभाप्रवेश (1-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -177,6 +182,13 @@ The king also gave unto each of those Brahmanas a thousand kine.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर राज युधिष्ठिरनु अदन्नु प्रवेशिसिदनु. आ समयदल्लि नराधिपनु हत्तु साविर ब्राह्मणरिगॆ घृतपायस, मधु, मत्तु मूलफलगळ भक्षगळ भोजनवन्नित्तनु मत्तु अवरिगॆ वस्त्र भूषण-नानारीतिय मालॆगळन्नु कॊट्टनु. [^bmr_02_004_4_1]
+
+[^bmr_02_004_4_1]: गोरखपुर संपुटदल्लि ई श्लोकद मॊदलु मयनु अर्जुननिगित्त ध्वजद कुरित ई श्लोकगळिवॆ: तां तु कृत्वा सभां श्रेष्ठां मयश्चार्जुनमब्रवीत्। एषा सभा सव्यसाचिन् ध्वजो ह्यात्र भविष्यति।। भूतानां च महावीर्यो ध्वजाग्रे किंकरो गणः। तव विस्फारघोषेण मेघवन्निनदिष्यति।। अयं हि सूर्यसंकाशो ज्वलनस्य रथोत्तमाः।। यामयः कृतो ह्येष ध्वजो वानरलक्षणः। असज्जमानो वृक्षेषु धूमकेतुरिवोच्छ्रितः।। बहुवर्णं हि लक्ष्येत ध्वजं वानरलक्षणं। ध्वजोत्कटं ह्यनवमं युद्धे द्रक्ष्यसि विष्ठितं।। इत्युक्त्वाऽऽलिंग्य बीभत्सुं विसृष्टः प्रययौ मयः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रवेशनं तस्यां चक्रे राजा युधिष्ठिरः।  
@@ -250,6 +262,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And, O Bharata, the voice of the gratified Brahmanas uttering,--'What an auspicious day is this! became so loud that it seemed to reach heaven itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभुवु प्रतियॊब्बनिगॆ सहस्र गोवुगळन्नित्तनु. भारत! अल्लिय पुण्याहघोषवु स्वर्गदवरॆगू केळिबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददौ तेभ्यः सहस्राणि गवां प्रत्येकशः पुनः।  
@@ -273,6 +290,11 @@ And, O Bharata, the voice of the gratified Brahmanas uttering,--'What an auspici
 <details><summary>Ganguli</summary>
 
 And when the Kuru king entered the palatial sabha having also worshipped the gods with various kinds of music and numerous species of excellent and costly perfumes, the athletes and mimes and prize-fighters and bards and encomiasts began to gratify that illustrious son of Dharma by exhibiting their skill.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कुरुश्रेष्ठनु वाद्यगळु, विविध गीतगळु मत्तु नानाविधद सुगंधगळिंद देवतॆगळन्नु पूजिसुत्तिरलु अल्लि मल्लरु, नटरु, झल्लरु, सूतरु, वैतालिकरु महात्म युधिष्ठिरनन्नु एळु रात्रिगळवरॆगॆ सेविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +358,11 @@ And thus celebrating his entry into the palace, Yudhishthira with his brothers s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भ्रातृगळ सहित आ रम्य सभॆयन्नु पूजिसिद पांडवनु दिवियल्लिय शक्रन हागॆ रमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा स कृत्वा पूजां तां भ्रातृभिः सह पाण्डवः।  
@@ -355,6 +382,11 @@ And thus celebrating his entry into the palace, Yudhishthira with his brothers s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ सभॆयल्लि पांडवर सहित ऋषिगळु कुळितिद्दरु. मत्तु नाना देशगळिंद समागत नरेंद्ररू कुळितिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +427,15 @@ And thus celebrating his entry into the palace, Yudhishthira with his brothers s
 <details><summary>Ganguli (vv. 10–20)</summary>
 
 Upon the seats in that palace sat, along with the Pandavas, Rishis and kings that came from various countries, viz., Asita and Devala, Satya, Sarpamali and Mahasira; Arvavasu, Sumitra, Maitreya, Sunaka and Vali; Vaka, Dalvya, Sthulasira, Krishna-Dwaipayana, and Suka Sumanta, Jaimini, Paila, and the disciples of Vyasa, viz., ourselves; Tittiri, Yajanavalkya, and Lomaharshana with his son; Apsuhomya, Dhaumya, Animandavya; and Kausika; Damoshnisha and Traivali, Parnada, and Varayanuka, Maunjayana, Vayubhaksha, Parasarya, and Sarika; Valivaka, Silivaka, Satyapala, and Krita-srama; Jatukarna, and Sikhavat. Alamva and Parijataka; the exalted Parvata, and the great Muni Markandeya; Pavitrapani, Savarna, Bhaluki, and Galava. Janghabandhu, Raibhya, Kopavega, and Bhrigu: Harivabhru, Kaundinya, Vabhrumali, and Sanatana, Kakshivat, and Ashija, Nachiketa, and Aushija, Nachiketa, and Gautama; Painga, Varaha, Sunaka, and Sandilya of great ascetic merit: Kukkura, Venujangha, Kalapa and Katha;--these virtuous and learned Munis with senses and souls under complete control, and many others as numerous, all well-skilled in the Vedas and Vedangas and conversant with (rules of) morality and pure and spotless in behaviour, waited on the illustrious Yudhishthira, and gladdened him by their sacred discourses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असित देवल, सत्य, सर्पमाली, महाशिर, अर्वावसु, सुमित्र, मैत्रेय, शुलक, बलि, वक, दाल्भ्य, स्थूलशिर, कृष्णद्वैपायन, व्यासशिष्यराद नानु, शुक, सुमंतु, जैमिनि, मत्तु पैल[^bmr_02_004_4_2], तित्तिरि, याज्ञवल्क्य, मगनॊंदिगॆ लोमहर्षण, अप्सुहोम, धौम्य, अणीमंडव्य[^bmr_02_004_4_3], कौशिक, दामोष्णीष, त्रैवणि, पर्णाद, घटजानुक, मौंजायन, वायुभक्ष, पाराशर्य, सारिक, बलवाक, शिनीवाक, सुत्यपाल, कृतश्रम, जातूकर्ण, शिखावा, सुबल, पारिजातक, पर्वत, महाभाग मिनि मार्कांडेय, जंघाबंधु, रैभ्य, कोपवेगस्रब, भृगु, हरिबभ्रु, कौंडिन्य, बभृमाली, सनातन, कक्षीवान, औषिष, नाचिकेत, गौतम, महातपराद पैंग, वराह, शुनक, शांडिल्य, कर्कर, वेणुजंघ, कलाप, कठ, मॊदलाद धरसंहित, धृतात्म, जितेंद्रिय मुनिगळु मत्तु अन्य बहळष्टु वेदपारंगतरु आ महात्मन सभॆयल्लि उपस्थितरिद्दरु. आ पुण्य, धर्मज्ञ, शुचि मत्तु अमल ऋषिसत्तमरु कथॆगळन्नु हेळुत्तिद्दरु.
+
+[^bmr_02_004_4_2]: व्यासर ऐवरु प्रमुख शिष्यरु.
+
+[^bmr_02_004_4_3]: ई मुनियिंद धर्मनिगॆ शूद्रयोनियल्लि (विदुरनागि) जन्म तळॆयुवंतॆ शाप दॊरकित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +515,11 @@ Upon the seats in that palace sat, along with the Pandavas, Rishis and kings tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये, श्रीमंत महात्म धर्मात्म क्षत्रियश्रेष्ठरु धर्मराजन उपस्थितियल्लिद्दरु: मुंजकेतु, विवर्धन, संग्रामजित्, दुर्मुख, वीर्यवान उग्रसेन, कक्षसेन, क्षितिपति क्षेमकक्ष, अपराजित कांबोजराज कमल, देव वज्रधरनु कालकेय असुररन्नु हेगो हागॆ यवनरन्नु ऒब्बने सततवू नडुगिसुत्तिद्द महाबल कंपन.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +605,11 @@ And so also numerous principal Kshatriyas, such as the illustrious and virtuous 
 Kakshasena, the lord of the Earth, Kshemaka the invincible; Kamatha, the king of Kamvoja, and the mighty Kampana who alone made the Yavanas to ever tremble at his name just as the god that wieldeth the thunder-bolt maketh those Asuras, the Kalakeyas, tremble before him; Jatasura, and the king of the Madrakas, Kunti, Pulinda the king of the Kiratas, and the kings of Anga and Vanga, and Pandrya, and the king of Udhara, and Andhaka; Sumitra, and Saivya that slayer of foes; Sumanas, the king of the Kiratas, and Chanur the King of the Yavanas, Devarata, Bhoja, and the so called Bhimaratha, Srutayudha--the king of Kalinga, Jayasena the king of Magadha; and Sukarman, and Chekitana, and Puru that slayer of foes; Ketumata, Vasudana, and Vaideha and Kritakshana: Sudharman, Aniruddha, Srutayu endued with great strength; the invincible Anuparaja, the handsome Karmajit; Sisupala with his son, the king of Karusha; and the invincible youths of the Vrishni race, all equal in beauty unto the celestials, viz., Ahuka, Viprithu, Sada, Sarana, Akrura, Kritavarman, and Satyaka, the son of Sini; and Bhismaka, Ankriti, and the powerful Dyumatsena, those chief of bowmen viz., the Kaikeyas and Yajnasena of the Somaka race; these Kshatriyas endured with great might, all well-armed and wealthy, and many others also regarded as the foremost, all waited upon Yudhishthira, the son of Kunti, in that Sabha, desirous of ministering to his happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मद्रकांत जटासुर, कुंति, किरातराज कुणिंद, हागॆये अंग-वंगर सहित पुंड्रक, पांड्य, उद्रज मत्तु अंधक.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जटासुरो मद्रकाणां च राजा  
@@ -626,6 +677,11 @@ Kakshasena, the lord of the Earth, Kshemaka the invincible; Kamatha, the king of
 And those princes also, endued with great strength, who dressing themselves in deer-skins learnt the science of weapons under Arjuna, waited upon Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! किरातराज सुमन, यवनाधिपति जाणूर, देवरात भोज, भीमरथ, श्रुतायुध, कलिंग जयत्सेन, मगध, सुशर्म, चेकितान, अमित्रकर्षण सुरथ, केतुमान्, वसुदान, वैदेहि कृतक्षण, सुधर्मा, अनिरुद्ध, महाबल श्रुतायु, अनूपराज, दुर्धर्ष, क्षेमजि, सुदक्षिण, मगनॊंदिगॆ शिशुपाल, करूषाधिपति, वृष्णिगळल्लि दुर्धर्ष, देवरूपिणि कुमार आहुक, विपृथु, गद, सारण, अक्रूर, कृतवर्म, शिनिय सुत सात्यकि, भीष्मक, अथाहृति, वीर्यवान द्युमत्सेन, केकय, महेष्वास सौमकि यज्ञसेन, मत्तु अर्जुननु स्वीकरिसिद्द रौरवजिनगळन्नु धरिसि धनुर्वेदवन्नु कलियुत्तिद्द महाबलशालि राजपुत्ररु, अल्लिये कलियुत्तिद्द वृष्णिनंदन कुमार रौक्मिणेय, सांब, युयुधान मत्तु सात्यकि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनं ये च संश्रित्य राजपुत्रा महाबलाः ॥ ३३ ॥  
@@ -665,6 +721,11 @@ And those princes also, endued with great strength, who dressing themselves in d
 <details><summary>Ganguli (vv. 35–37)</summary>
 
 And O king, the princes also of the Vrishni race, viz., Pradyumna (the son of Rukmini) and Samva, and Yuyudhana the son of Satyaki and Sudharman and Aniruddha and Saivya that foremost of men who had learnt the science of arms under Arjuna these and many other kings, O lord of the Earth, used to wait on Yudhishthira on that occasion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! इवरु मत्तु इन्नू अन्य बहळष्टु राजरु, धनंजयन नित्य सख तुंबुरु, गीतवाद्य कुशल, शम्यतालविशारद गंधर्व, अप्सरॆयरु, ताल लयगळ विशारद किन्नररु, मत्तु अमात्यन सहित चित्रसेन, इवरॆल्ल गंधर्वरू तुंबुरुविन निर्देशनदल्लि ऒट्टिगे संगीत हाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -767,6 +828,11 @@ And that friend of Dhananjaya, Tumvuru, and the Gandharva Chittasena with his mi
 And seated in that Sabha, those bull among men, of rigid vows and devoted to truth, all waited upon Yudhishthira like the celestials in heaven waiting upon Brahma."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यतानगळिंद क्रमबद्धवागि हाडुत्ता आ मनोरंजकरु पांडुपुत्ररन्नु मत्तु ऋषिगळन्नु रमिसुत्ता उपासिसुत्तिद्दरु. आ सभॆयल्लि आसीनरागिद्द सुव्रत सत्यसंगरवु दिवियल्लि ब्रह्मनन्नु देवतॆगळु हेगो हागॆ युधिष्ठिरनन्नु उपासिसुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां सभायामासीनाः सुव्रताः सत्यसंगराः।  
@@ -776,6 +842,11 @@ And seated in that Sabha, those bull among men, of rigid vows and devoted to tru
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे देवतालोग दिव्यलोककी सभामें ब्रह्माजीकी उपासना करते हैं, उसी प्रकार कितने ही सत्यप्रतिज्ञ और उत्तम व्रतका पालन करनेवाले महापुरुष उस सभामें बैठकर महाराज युधिष्ठिरकी आराधना करते थे॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद सभापर्वदल्लि सभापर्वदल्लि सभाप्रवेशवॆन्नुव नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

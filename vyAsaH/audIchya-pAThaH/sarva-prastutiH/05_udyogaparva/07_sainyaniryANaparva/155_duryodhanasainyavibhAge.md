@@ -14,6 +14,11 @@ title_full = "155 दुर्योधनके द्वारा सेना
 
 दुर्योधनके द्वारा सेनाओंका विभाजन और पृथक्-पृथक् अक्षौहिणियोंके सेनापतियोंका अभिषेक
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु तन्न सेनॆगळ विभागगळन्नु रचिसिद्दुदु (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "155 दुर्योधनके द्वारा सेना
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'After that night had passed away, king Duryodhana, O Bharata, distributed (in proper order) his eleven Akshauhinis of troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! रात्रियु कळॆयलु राजा दुर्योधननु तन्न हन्नॊंदु सेनॆगळन्नु विंगडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महीपतियु तन्न पुरुषरन्नु, आनॆगळन्नु, कुदुरॆगळन्नु अवरवर गुणगळ आधारद मेलॆ सारवुळ्ळवरु, मध्यमरु मत्तु कीळादवरॆंदु बेरॆ बेरॆ सेनॆगळल्लि विभजिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And arranging his men, elephants, cars, and steeds, into three classes, viz., superior, middling, and inferior, the king distributed them amongst his divisions (by placing them in the van, centre, and rear of the ranks).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरद कांडगळु, तूणीरगळु, कल्लुबंडॆगळु, तोमरगळु, ईटिगळु, कल्लुगळु, ध्वजगळु, पताकॆगळु, शरासन तोमरगळु, विचित्ररीतिय हग्गगळु, नेणुगळु, कंबळिगळु, कूदलन्नु ऎळॆयुव आयुधगळु, ऎण्णॆ, बॆल्ल, मरळुगळु, विषसर्पगळु तुंबिद मडिकॆगळु, मरद मेणगळु, धूळुगळु, गंटॆगळुळ्ळ फलकगळु, कॊडलि खड्गगळु, व्याघ्र चर्म, चिरतॆय चर्म, वस्तिगळु, शृंगगळु, प्रासवे मॊदलाद विविध आयुधगळु, कुठार, कुद्दाल, मत्तु ऎळ्ळॆण्णॆ-हरळॆण्णॆगळिंद सुसज्जितरागि, बण्णबण्णद उडुपुगळन्नु धरिसिद आ सेनॆयु पावकनंतॆ प्रज्वलिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +200,11 @@ And arranging his men, elephants, cars, and steeds, into three classes, viz., su
 And furnished with timber and planks for repairing the damages their cars might sustain in the press of battle, with large quivers borne on cars, with tiger-skins and other stiff leather for enveloping the sides of cars, with barbed javelins to be hurled by the hand, with quivers borne on the backs of steeds and elephants, with long-handled spears of iron and missiles, with quivers borne on the backs of foot-soldiers with heavy clubs of woods, with flagstaffs and banners, with long heavy shafts shot from bows, with diverse kinds of nooses and lassoes, with armour of various kinds, with short-pointed clubs of wood, with oil, treacle, and sand, with earthen pots filled with poisonous snakes, with pulverised lac and other inflammable matter, with short spears furnished with tinkling bells, with diverse weapons of iron, and machines, for hurling hot treacle, water, and stones, with whistling clubs of hard wood, with wax and heavy mallets, with clubs of wood having iron spikes, with plough-poles and poisoned darts, with long syringes for pouring warm treacle and planks of cane, with battle-axes and forked lances with spiked gauntlets, with axes and pointed iron-spikes, with cars having their sides covered with skins of tigers, and leopards, with sharp-edged circular planks of wood, with horns, with javelins and various other weapons of attack, with axes of the kuthara species, and spades, with cloths steeped in oil, and with clarified butter, the divisions of Duryodhana, glittering with robes embroidered with gold and decked with various kinds of jewels and gems and consisting of warriors endued with handsome persons, blazed forth like fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कवचिगळु, शूररु, शस्त्रगळल्लि कृतनिश्रमरु, कुलीनरु, हयविज्ञानवन्नु तिळिदवरु सारथिगळागि निवेशितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा कवचिनः शूराः शस्त्रेषु कृतनिश्चयाः।  
@@ -210,6 +235,11 @@ And furnished with timber and planks for repairing the damages their cars might 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिष्टगळन्नु कट्टिद, कक्ष्यगळन्नु कट्टिद, ध्वज-पताकॆगळन्नु कट्टिद, नाल्कु कुदुरॆगळन्नु कट्टिद्द रथगळॆल्लवू ऎल्ल शस्त्रगळिंद तुंबिद्दवु. ऎल्लवू संहृष्ट वाहनगळागिद्दवु. ऎल्लवुगळल्लि नूरारु शरासनगळिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +293,13 @@ And cased in coats of mail and well-skilled in weapons, accomplished in horse-lo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडु कुदुरॆगळिगॆ ऒब्ब उस्तुवारियिद्दनु. पक्कदल्लि इन्नॊब्ब सारथियिद्दनु. इब्बरू रथिगळल्लि श्रेष्ठरागिद्दरु. इब्बरु रथिकरू हयवित्तरागिद्दरु.
+
+अल्लि ऎल्लॆल्लू गुप्त नगरगळंतॆ शत्रुगळिगॆ जयिसलसाध्यवाद हलवु साविर हेममालि रथगळिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धुर्ययोर्हययोरेकस्तथान्यौ पार्ष्णिसारथी ।  
@@ -303,6 +340,11 @@ And cased in coats of mail and well-skilled in weapons, accomplished in horse-lo
 And all the cars were furnished with various drugs, and with horses having rows of bells and pearls on their heads, and with banners and flagstaffs, and with ornaments gracing their steeples and turrets and with shields, swords, and lances, and javelins and spiked maces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथगळंतॆ आनॆगळिगॆ कूड कक्ष्यगळन्नु कट्टिद्दरु. अलंकारगॊंडु रत्नवंत गिरिगळंतॆ काणुत्तिद्दवु. प्रतियॊंदक्कू एळु जनरिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा रथास्तथा नागा बद्धकक्षाः स्वलंकृताः।  
@@ -322,6 +364,11 @@ And all the cars were furnished with various drugs, and with horses having rows 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरल्लि इब्बरु अंकुशधररागिद्दरु. इब्बरु उत्तम धनुर्धररागिद्दरु. इब्बरु श्रेष्ठ खड्गधररागिद्दरु मत्तु ऒब्बनु शक्ति मत्तु पताकॆगळन्नु हिडिदवनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +400,11 @@ And all the cars were furnished with various drugs, and with horses having rows 
 And unto each of those cars were yoked four steeds of the best breed. And upon each of them were kept a hundred bows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कौरवन बलदल्लि सर्वायुधकोषकगळिंद तुंबिद सहस्रारु मत्त गजगळु इद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजैर्मत्तैः समाकीर्णं सर्वमायुधकोशकैः ।  
@@ -376,6 +428,11 @@ And unto each of those cars were yoked four steeds of the best breed. And upon e
 <details><summary>Ganguli</summary>
 
 And each car had one driver in charge of the couple of steeds in front, and two drivers in charge of the couple of steeds attached to the wheels on the two sides. And both of the last-mentioned drivers were skilled car-warriors, while the car-warrior himself was also skilled in driving steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि सवारियल्लिरुव हत्तु साविर विचित्रकवचगळन्नु धरिसिद, पताकॆगळन्नुळ्ळ, अलंकृतगॊंडिरुव कुदुरॆगळिद्दवु. प्रतियॊंदन्नु चॆन्नागि हिडिदिद्दरु. संतोषदल्लिट्टिद्दरु. बंगारद पट्टिगळन्नु हॊदॆसिद्दरु. अनेक नूरु साविर कुदुरॆगळिद्दरू ऎल्लवन्नू नियंत्रणदल्लिरिसलागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -440,6 +497,11 @@ And the elephants also were furnished with rows of bells and pearls and decked w
 And, O king, the army of the illustrious Kuru king, teemed with innumerable infuriate elephants, bearing on their backs loads of weapons and quivers filled with arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि हेममालिगळाद, नानारूपविकारगळ, नाना कवच शस्त्रगळन्नु धरिसिद पदाति नररिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानारूपविकाराश्च नानाकवचशस्त्रिणः ।  
@@ -476,6 +538,11 @@ And, O king, the army of the illustrious Kuru king, teemed with innumerable infu
 And there were also thousands of steeds ridden by brave soldiers accoutred in mail, decked in ornaments, and furnished with flags.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु रथक्कॆ हत्तु आनॆगळिद्दवु, ऒंदु आनॆगॆ हत्तु कदुरॆसवारिगळिद्दवु. ऒंदु कुदुरॆगॆ नाल्कू कालुगळल्लि हत्तु पादरक्षकरिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथस्यासन् दश गजा गजस्य दश वाजिनः।  
@@ -506,6 +573,11 @@ And there were also thousands of steeds ridden by brave soldiers accoutred in ma
 And numbering in hundreds and thousands, all those steeds were free from the habit of scratching the ground with their forehoofs. And they were all well-trained, and decked with ornaments of gold, and exceedingly obedient to their riders. And of foot-soldiers, there were hundreds of thousands of diverse mien, accoutred in armours of diverse kinds and armed also with weapons of diverse species, and decked with golden ornaments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒडकन्नु मुच्चलु ऒंदु रथक्कॆ ऐवत्तु आनॆगळन्नू, नूरु कुदुरॆगळन्नू, प्रति कुदुरॆगॆ एळु पुरुषरन्नू इडलागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथस्य नागाः पञ्चाशन्नागस्यासन् शतं हयाः।  
@@ -530,6 +602,11 @@ And numbering in hundreds and thousands, all those steeds were free from the hab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु सेनॆयल्लि ऐनूरु आनॆगळू मत्तु अष्टे संख्यॆय रथगळू इरुत्तवॆ. अंतह हत्तु सेनॆगळु ऒंदु पृतनवॆनिसिकॊळ्ळुत्तदॆ. हत्तु पृतनगळु ऒंदु वाहिनि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -559,6 +636,11 @@ And numbering in hundreds and thousands, all those steeds were free from the hab
 <details><summary>Ganguli</summary>
 
 And unto each car, were assigned ten elephants, and unto each elephant ten horses, and unto each horse ten foot-soldiers, as protectors. Again, a large body of troops was kept as a reserve for rallying the ranks that would be broken. And this reserve consisted of cars, unto each of which were attached fifty elephants; and unto each elephant were attached a hundred horses; and unto each horse were attached seven foot-soldiers. Five hundred cars, as many elephants (fifteen hundred horses, and two thousand five hundred foot-soldiers) constitute a Sena. Ten Senas constitute a Pritana; and ten Pritanas, a Vahini. In common parlance, however, the words Sena, Vahini, Pritana, Dhwajini, Chamu, Akshauhini, and Varuthini are used in the same sense.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ वाहिनी, पृतना, सेना, ध्वजिनि, सादिनी, अक्षौहिणी, वरूथिनी ऎंदु पर्यायशब्धगळन्नू बळसुत्तारॆ. हीगॆ धीमत कौरवन सेनॆयु रचिसल्पट्टित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -611,6 +693,11 @@ And unto each car, were assigned ten elephants, and unto each elephant ten horse
 'It was thus that the intelligent Kaurava arrayed his force. Between the two sides, the total number was eighteen Akshauhinis. Of this, the Pandava force consisted of seven Akshauhinis, while the Kaurava force consisted of ten Akshauhinis and one more.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॊंदु मत्तु एळु सेरि ऒट्टु हदिनॆंटु अक्षौहिणिगळिद्दवु: पांडवर बलदल्लि एळे अक्षौहिणिगळिद्दवु. कौरवर बलवु हन्नॊंदु अक्षौहिणियदागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षौहिण्यस्तु सप्तैव पाण्डवानामभूद् बलम्।  
@@ -634,6 +721,11 @@ And unto each car, were assigned ten elephants, and unto each elephant ten horse
 <details><summary>Ganguli</summary>
 
 Five times fifty men constitute a Patti. Three Pattis make a Senamukha or Gulma. Three Gulmas make a Gana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऐदु इप्पत्तैदु सैनिकरन्नु ऒंदु पत्ति ऎन्नुत्तारॆ. अंथह मूरु सेनामुख अथवा गुल्मवॆनिसिकॊळ्ळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,6 +758,11 @@ Five times fifty men constitute a Patti. Three Pattis make a Senamukha or Gulma.
 In Duryodhana's army, there were thousands and hundred of such Ganas consisting of warriors capable of smiting (the foe) and longing for battle. And the mighty-armed king Duryodhana, selecting from among them brave and intelligent warriors, made them the leaders of his troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हत्तु गुल्मगळु ऒंदु गणवागुत्तदॆ. दुर्योधनन सेनॆयल्लि अंथह युद्धोत्सुकराद, प्रहारिगळाद हत्तु साविर गणगळिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयो गुल्मा गणस्त्वासीद्‌ गणास्त्वयुतशोऽभवन्।  
@@ -685,6 +782,11 @@ In Duryodhana's army, there were thousands and hundred of such Ganas consisting 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि महाबाहु राजा दुर्योधननु शूररू बुद्धिवंतरू आदवरन्नु नोडि सेनापतिगळन्नागि नियोजिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -713,6 +815,11 @@ In Duryodhana's army, there were thousands and hundred of such Ganas consisting 
 <details><summary>Ganguli</summary>
 
 And placing an Akshauhini of troops under each of those best of men, viz., Kripa, Drona, Salya, Jayadratha, the king of the Sindhus, Sudakshina the ruler of the Kamvojas, Kritavarman, Drona's son (Aswatthaman), Karna, Bhurisravas, Sakuni, the son of Suvala, and the mighty Vahlika, the king used to bring them daily before him and at all hours, and speak to them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रत्येकवागि अक्षौहिणिगळिगॆ प्रणेत नरसत्तम पार्थिवरन्नु करॆयिसि विधिपूर्वकवागि अभिषेकिसिदनु: कृप, द्रोण, शल्य, महारथि सैंधव, कांबोज सुदक्षिण, कृतवर्म, द्रोण पुत्र, कर्ण, भूरिश्रव, सौबल शकुनि मत्तु महारथि बाह्लीक.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -749,6 +856,11 @@ And placing an Akshauhini of troops under each of those best of men, viz., Kripa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! दिवस दिवसवू, प्रतिवेळॆयू अवरिगॆ प्रत्यक्षवागि विविध सूचनॆगळन्नु पुनः पुनः कॊडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवसे दिवसे तेषां प्रतिवेलं च भारत।  
@@ -774,6 +886,11 @@ And placing an Akshauhini of troops under each of those best of men, viz., Kripa
 And he repeatedly offered them worship before his very eyes. And thus appointed, all warriors, with all their followers, became desirous of doing what was most agreeable to the king.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ विनयितराद अवरॆल्लरू अवन आज्ञॆयन्नु अनुसरिसुव सैनिकरागि राजनिगॆ प्रियवादुदन्नु माडलु उत्सुकरागिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा विनियताः सर्वे ये च तेषां पदानुगाः।  
@@ -783,6 +900,13 @@ And he repeatedly offered them worship before his very eyes. And thus appointed,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उनके जो अनुयायी थे, उनको भी उसी प्रकार यथायोग्य स्थानोंपर नियुक्त कर दिया गया। वे राजाओंके सैनिक राजा दुर्योधनका प्रिय करनेकी इच्छा रखकर अपने-अपने कार्यमें तत्पर हो गये॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि सेनानिर्याण पर्वदल्लि दुर्योधनसैन्यविभागददल्लि नूराऐवत्तॆरडनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि सेनानिर्याण पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-4/18, उपपर्वगळु-26/100, अध्यायगळु-815/1995, श्लोकगळु-26687/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

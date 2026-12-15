@@ -14,6 +14,11 @@ title_full = "113 कौरवपक्षके दस प्रमुख म�
 
 कौरवपक्षके दस प्रमुख महारथियोंके साथ अकेले घोर युद्ध करते हुए भीमसेनका अद्भुत पराक्रम
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भगदत्त, कृप, शल्य, कृतवर्म, अवंतिय विंदानुविंदरु, जयद्रथ, चित्रसेन, विकर्ण मत्तु दुर्मर्षण ई हत्तु कौरव योधरॊंदिगॆ भीमसेनन युद्ध (1-40). अर्जुननु भीमसेननन्नु सेरलु दुर्योधननु सुशर्मनन्नु भीमार्जुनर वधॆगॆ कळुहिसिदुदु (41-48).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "113 कौरवपक्षके दस प्रमुख म�
 <details><summary>Ganguli</summary>
 
 Sanjaya said, "Hearing these words of the high-souled Drona, Bhagadatta and Kripa and Salya and Kritavarman, and Vinda and Anuvinda of Avanti, and Jayadratha the ruler of the Sindhus, and Chitrasena and Vikarna and Durmarshana and others, these ten warriors of thy army, supported by a large host consisting of many nationalities, fought with Bhimasena, desirous of winning high renown in the battle for Bhishma's sake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! भगदत्त, कृप, शल्य, सात्वत कृतवर्म, अवंतिय विंदानुविंदरु, सैंधव जयद्रथ, चित्रसेन, विकर्ण मत्तु युव दुर्मर्षण ई हत्तु निन्न कडॆय योधरु नाना देशगळिंद ऒट्टुगूडिसिद महासेनॆयॊंदिगॆ समरदल्लि भीष्मन महा यशस्सन्नु बयसुत्ता भीमन मेलॆ आक्रमणमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +93,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यनु ऒंभत्तु बाणगळिंदलू, कृतवर्मनु मूरु बाणगळिंदलू, मत्तु कृपनु ऒंभत्तु शरगळिंदलू भीमसेननन्नु हॊडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शल्यस्तु नवभिर्बाणैर्भीमसेनमताडयत् ।  
@@ -102,6 +117,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मारिष! चित्रसेन, विकर्ण मत्तु भगदत्तरू कूड हत्तु हत्तु भल्लॆगळिंद भीमसेननन्नु हॊडॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -123,6 +143,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सैंधवनु मूरु बाणगळिंद अवन जत्रुदेशवन्नू, अवंतिय विंदानुविंदरिब्बरु ऐदैदु शरगळिंदलू मत्तु दुर्मर्षणनु इप्पत्तु निशित शरगळिंद पांडवनन्नु हॊडॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +176,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! धार्तराष्ट्रन आ ऎल्ल महारथरन्नू, सर्वलोक प्रवीररन्नू महाबल भीमसेननु अनेक बाणगळिंद प्रत्येक प्रत्येकवागि हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +211,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ऐवत्तरिंद शल्यनन्नु मत्तु ऎंटरिंद कृतवर्मनन्नु हॊडॆदु कृपन चापवन्नु बाणदॊंदिगॆ मध्यदल्लिये कत्तरिसिदनु. धनुस्सु तुंडादवनन्नु पुनः ऐदरिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तभिः शल्यमाविध्यत् कृतवर्माणमष्टभिः ।  
@@ -200,6 +235,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये विंदानुविंदरन्नु मूररिंद, दुर्मर्षणनन्नु इप्पत्तरिंद मत्तु चित्रसेननन्नु ऐदरिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +261,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विकर्णनन्नु हत्तु मत्तु जयद्रथनन्नु ऐदु बाणगळिंद हॊडॆदु भीमनु पुनः सैंधवनन्नु मूररिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +293,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग रथिगळल्लि श्रेष्ठ गौतमनु इन्नॊंदु धनुस्सन्नु तॆगॆदुकॊंडु संरब्धनागि भीमनन्नु हत्तु निशित शरगळिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +351,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक बाणगळिंद चुच्चल्पट्ट महागजदंतॆ प्रतापवान् महाबाहु भीमसेननु क्रुद्धनागि आहवदल्लि गौतमनन्नु अनेक शरगळिंद प्रहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्रुद्धो महाराज भीमसेनः प्रतापवान्।  
@@ -321,6 +376,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु आ कालांतक समद्युतियु मूरु शरगळिंद सैंधवन सारथियन्नू कुदुरॆगळन्नू मृत्युलोकक्कॆ कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवस्य तथाश्वांश्च सारथिं च त्रिभिः शरैः।  
@@ -340,6 +400,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तक्षणवे कुदुरॆगळन्नु कळॆदुकॊंडु रथदिंद कॆळगॆ धुमुकि आ महारथनु संयुगदल्लि भीमसेनन मेलॆ निशित शरगळन्नु प्रयोगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +432,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! भरतश्रेष्ठ भीमनु भल्लगळॆरडरिंद महात्म सैंधवन धनुस्सन्नु मध्यदल्लिये ऎरडु भागगळन्नागि तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य भीमो धनुर्मध्ये द्वाभ्यां चिच्छेद मारिष।  
@@ -386,6 +456,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धनुस्सु तुंडागलु, कुदुरॆगळु हतवागि, सारथियू हतनागि विरथनागिद्द अवनु अवसरदिंद चित्रसेनन रथवन्नेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -407,6 +482,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि रणदल्लि पांडवनु ऒंदु अद्भुत कर्मवन्ने माडिदनु: ऎल्ल लोकगळू नोडुत्तिद्दंतॆये आ महारथनु महारथरन्नु तडॆदु सैंधवनन्नु विरथनन्नागि माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +515,11 @@ _संजय कहते हैं—_ राजन्! भगदत्त, �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन अतीव विक्रमवन्नु सहिसिकॊळ्ळलारद शल्यनु कम्मारनिंद हदगॊळिसल्पट्ट एळु तीक्ष्णशरगळन्नु हूडि भीमनन्नु हॊडॆदु निल्लु निल्लु ऎंदु कूगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +568,11 @@ Salya could not brook to see the prowess that Bhimasena displayed, for saying un
 Then that mighty car-warrior of the Pandavas, filled with wrath, that celebrated hero, deeply, pierced the ruler of the Madras with three arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! शल्यन कारणदिंदागि अरिंदम कृप, कृतवर्म, भगदत्त, अवंतिय विंदानुविंदरु, चित्रसेन, दुर्मर्षण, विकर्ण, वीर्यवान् सिंधुराज इवरु तक्षणवे भीमनन्नु प्रहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपश्च कृतवर्मा च भगदत्तश्च वीर्यवान्।  
@@ -505,6 +595,11 @@ Then that mighty car-warrior of the Pandavas, filled with wrath, that celebrated
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनादरो अवरन्नु ऐदैदु शरगळिंद तिरुगि हॊडॆदनु मत्तु शल्यनन्नु एळरिंद मत्तु पुनः हत्तु शरगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च तान् प्रतिविव्याध पञ्चभिः पञ्चभिः शरैः।  
@@ -524,6 +619,11 @@ Then that mighty car-warrior of the Pandavas, filled with wrath, that celebrated
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु अवनन्नु ऒंभत्तरिंद मत्तु पुनः ऐदरिंद हॊडॆदु, अवन सारथियन्नु कवचवन्नु गाढवागि हॊगुवंतॆ भल्लदिंद हॊडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +645,11 @@ Then that mighty car-warrior of the Pandavas, filled with wrath, that celebrated
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशोकनु पॆट्टुतिंदुदन्नु वीक्षिसि प्रतापवान् भीमसेननु मद्रराजनन्नु मूरु बाणगळिंद तोळुगळिगू वक्षस्थळक्कू प्रहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशोकं प्रेक्ष्य निर्भिन्नं भीमसेनः प्रतापवान्।  
@@ -565,6 +670,11 @@ Then that mighty car-warrior of the Pandavas, filled with wrath, that celebrated
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये अवनु इतर महेष्वासरन्नू नेरवागि होगुव मूरु मूरु बाणगळिंद प्रहरिसि सिंहदंतॆ गर्जिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +703,11 @@ Then that mighty car-warrior of the Pandavas, filled with wrath, that celebrated
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रयत्निसुत्तिद्द आ महेष्वासरू युद्धदुर्मद पांडवनन्नु बग्गिरदे इरुव अग्रभागगळन्नु हॊंदिद मूरु मूरु बाणगळिंद अवन मर्मस्थानगळल्लि हॊडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हि यत्ता महेष्वासाः पाण्डवं युद्धकोविदम्।  
@@ -612,6 +727,11 @@ Then that mighty car-warrior of the Pandavas, filled with wrath, that celebrated
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अतियागि नोवुंटागुवंतॆ हॊडॆयल्पट्टरू भीमसेननु मोडगळु मळॆनीरन्नु सुरिदरू पर्वतवु हेगॆ विचलितवागिरुवुदिल्लवो हागॆ विव्यथनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -640,6 +760,11 @@ Then that mighty car-warrior of the Pandavas, filled with wrath, that celebrated
 And he pierced the ruler of the Pragjyotishas, O king, in that battle, with a hundred arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ महायशनु शल्यनन्नु ऒंभत्तु बाणगळिंद जोरागि हॊडॆदु, दृढनाद प्राग्ज्योतिषनन्नु नूररिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु क्रोधसमाविष्टः पाण्डवानां महारथः।  
@@ -661,6 +786,11 @@ And he pierced the ruler of the Pragjyotishas, O king, in that battle, with a hu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग हस्तपळगिद आ महात्मनु सुतीक्ष्ण क्षुरप्रदिंद सात्वतन चापवन्नु बाणगळॊंदिगॆ कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -690,6 +820,11 @@ And he pierced the ruler of the Pragjyotishas, O king, in that battle, with a hu
 <details><summary>Ganguli</summary>
 
 Of great renown, he then pierced Kripa with many arrows, and then, displaying great dexterity, he cut off with a keen-edged shaft the bow, with arrow fixed thereon, of the high-souled Kritavarman. Then Kritavarman, that scorcher of foes, taking up another bow, struck Vrikodara between his eyebrows with a long arrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! तक्षणवे इन्नॊंदु धनुस्सन्नु हिडिदु कृतवर्मनु नाराचदिंद वृकोदरनन्नु हुब्बुगळ नडुवॆ तागुवंतॆ हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -725,6 +860,11 @@ Of great renown, he then pierced Kripa with many arrows, and then, displaying gr
 Bhima, however, in that battle, having pierced Salya with nine arrows made wholly of iron, and Bhagadatta with three, and Kritavarman with eight, pierced each of the others with Gautama at their head, with two arrows. Those warriors also, in return, pierced him, O king, with sharp-pointed shafts. Though thus afflicted by those mighty car-warriors with all kinds of weapons, yet, regarding them all as straw, he coursed on the field without any anxiety. Those foremost of car-warriors (on the other hand), with great coolness, sped at Bhima sharp-pointed arrows by hundreds and thousands. The heroic and mighty Bhagadatta then, in that battle, hurled at him a dart of fierce impetuosity furnished with a golden staff.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनादरो समरदल्लि ऒंभत्तु आयसगळिंद शल्यनन्नु हॊडॆदु भगदत्तनन्नु मूररिंदलू, कृतवर्मनन्नु ऎंटरिंदलू, ऎरॆडॆरडरिंद गौतमरे मॊदलाद रथरन्नु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमस्तु समरे विद्ध्वा शल्यं नवभिरायसैः।  
@@ -746,6 +886,11 @@ Bhima, however, in that battle, having pierced Salya with nine arrows made wholl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवरु समरदल्लि अवनन्नु निशितशरगळिंद हॊडॆदरु. सुत्तलू ऎल्लकडॆगळिंदलू महारथरिंद पीडितनादरू कूड अवरन्नु तृणसमानरॆंदु परिगणिसि भीमनु व्यथॆयिल्लदे होराडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +916,11 @@ Bhima, however, in that battle, having pierced Salya with nine arrows made wholl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ रथिगळल्लि श्रेष्ठरू कूड अव्यग्ररागि भीमन मेलॆ नूरारु सहस्रारु निशित शरगळन्नु प्रयोगिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +951,11 @@ Bhima, however, in that battle, having pierced Salya with nine arrows made wholl
 <details><summary>Ganguli</summary>
 
 And the Sindhu king, of strong arms, hurled at him a lance and an axe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन मेलॆ वीर महारथ भगदत्तनु महावेगद, स्वर्णदंडद, महा अमूल्यवाद शक्तियन्नु समरदल्लि ऎसॆदनु. राजन्! हागॆये राज महाभुज सैंधवनु तोमरवन्नू, कृपनु शतघ्नियन्नू मत्तु संयुगदल्लि शल्यनु बाणवन्नू ऎसॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -848,6 +1003,11 @@ And Kripa, O king, hurled at him a Sataghni, and Salya an arrow. And the other g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इतर महेष्वासरू ऐदैदु शिलीमुखिगळन्नु भीमसेननन्नु अनुलक्षिसि बलपूर्वकवागि प्रयोगिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथेतरे महेष्वासाः पञ्च पञ्च शिलीमुखान्।  
@@ -871,6 +1031,11 @@ And Kripa, O king, hurled at him a Sataghni, and Salya an arrow. And the other g
 <details><summary>Ganguli</summary>
 
 The son of the Wind-god then cut off, with a sharp shaft, that lance in twain. And he cut off that axe also with three shafts, as if it were a sesame stalk.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिलात्मजनु तोमरवन्नु क्षुरप्रदिंद ऎरडु माडिदनु. मूरु बाणगळिंद पट्टिशवन्नू कूड ऎळ्ळिन गिडदंतॆ तुंडरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -897,6 +1062,11 @@ The son of the Wind-god then cut off, with a sharp shaft, that lance in twain. A
 <details><summary>Ganguli</summary>
 
 And with five shafts winged with the feathers of the Kanka bird, he cut that Sataghni into fragments. That mighty car-warrior then, having cut off the arrow sped by the ruler of the Madras, forcibly cut off the dart sped by Bhagadatta in that battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒंभत्तु कंकपत्रिगळिंद शतघ्नियन्नु तुंडरिसिदनु मत्तु आ महाबलनु मद्रराजनु प्रयोगिसिद्द शरवन्नू कत्तरिसि रणदल्लि भगदत्तनु कळुहिसिद्द शक्तियन्नू कूडले कत्तरिसिदनु. हागॆये रणश्लाघी भीमसेननु इतरर घोर शरगळु ऒंदॊंदन्नू मूरु मूरु सन्नतपर्व शरगळिंद तुंडरिसिदनु. अवरॆल्ल महेष्वासरन्नू मूरु मूरु शरगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -967,6 +1137,11 @@ As regards the other fierce shafts, Bhimasena, proud of his feats in battle, cut
 Then Dhananjaya, during the progress of that dreadful battle, beholding the mighty car-warrior Bhima striking the foe and battling (against many) with his arrows, came thither on his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग समरदल्लि शत्रुयोधरन्नु सायकगळिंद संहरिसुत्तिद्द महारथ भीमनन्नु नोडि आ महारणवु नडॆयुत्तिरुवल्लिगॆ धनंजयनु रथदल्लि धाविसि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धनंजयस्तत्र वर्तमाने महारणे।  
@@ -999,6 +1174,11 @@ Then Dhananjaya, during the progress of that dreadful battle, beholding the migh
 Then those bulls among men, of thy army, beholding those two high-souled sons of Pandu together, gave up all hopes of victory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! अल्लि ऒट्टिगे होराडुत्तिद्द आ वीर महात्म पांडवरिब्बरन्नू नोडि निन्नवरु जयद आसॆयन्ने बिट्टुबिट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तु तत्र महात्मानौ समेतौ वीक्ष्य पाण्डवौ ॥ ४६ ॥  
@@ -1029,6 +1209,11 @@ Then those bulls among men, of thy army, beholding those two high-souled sons of
 <details><summary>Ganguli</summary>
 
 Then Arjuna, desirous of slaying Bhishma, placing Sikhandin before him, approached Bhima who had been fighting with those great car-warriors and fell upon those fierce combatants, numbering ten, of thy army, O Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! भीष्मन निधनाकांक्षियागि शिखंडियन्नु मुंदिट्टुकॊंडु महारथ भीष्मनॊडनॆ युद्ध माडुत्तिद्द बीभत्सु अर्जुननु रणदल्लि भीमनु निन्नवराद याव हत्तु योधरॊडने होराडुत्तिद्दनो अवरन्नु रणदल्लि ऎदुरिसि, भीमन हितवन्नु बयसि अवर मेलॆ प्रहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1090,6 +1275,11 @@ Then Vibhatsu, desirous of doing what was agreeable to Bhima, pierced all those 
 Then king Duryodhana urged Susarman, for the destruction of both Arjuna and Bhimasena, saying, 'O Susarman, go thou quickly supported by a large force.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजा दुर्योधननु अर्जुन भीमसेनरिब्बर वधॆगागि सुशर्मनन्नु प्रचोदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनो राजा सुशर्माणमचोदयत्।  
@@ -1113,6 +1303,11 @@ Then king Duryodhana urged Susarman, for the destruction of both Arjuna and Bhim
 <details><summary>Ganguli</summary>
 
 Slay those two sons of Pandu, viz., Dhananjaya and Vrikodara.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सुशर्मन्! होगु! सेनॆगळिंद परिवारितरागिरुव अवरिब्बरु पांडुसुत धनंजय-वृकोदररन्नु कॊल्लु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1142,6 +1337,11 @@ Slay those two sons of Pandu, viz., Dhananjaya and Vrikodara.'
 Hearing these words of his, the Trigarta king who ruled the country called Prasthala, quickly rushed in battle upon those two bowmen, viz., Bhima and Dhananjaya, and surrounded them both by many thousands of cars. Then commenced a fierce battle between Arjuna and the foe."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ शासनवन्नु केळि प्रस्थलाधिप त्रिगर्तनु रणदल्लि धन्वि भीमार्जुनरिब्बरन्नू अनेक साविर रथगळिंद ऎल्लकडॆगळिंद सुत्तुवरॆदनु. आग शत्रुगळॊंदिगॆ अर्जुनन युद्धवु प्रारंभवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वचनं तस्य त्रैगर्तः प्रस्थलाधिपः।  
@@ -1153,6 +1353,11 @@ Hearing these words of his, the Trigarta king who ruled the country called Prast
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनकी यह बात सुनकर प्रस्थलाके स्वामी त्रिगर्तराज सुशर्माने रणक्षेत्रमें धावा करके भीमसेन और अर्जुन दोनों धनुर्धर वीरोंको अनेक सहस्र रथोंद्वारा सब ओरसे घेर लिया। उस समय अर्जुनका शत्रुओंके साथ घोर युद्ध होने लगा॥५२-५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि भीमपराक्रम ऎन्नुव नूराऒंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

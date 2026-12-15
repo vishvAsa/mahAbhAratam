@@ -14,6 +14,11 @@ title_full = "150 श्रीकृष्णका कौरवोंके प
 
 श्रीकृष्णका कौरवोंके प्रति साम, दान और भेदनीतिके प्रयोगकी असफलता बताकर दण्डके प्रयोगपर जोर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुरुसंसदियल्लि तानु हेगॆ साम-दान-बेध-दंडोपायगळन्नु बळसि शांतियन्नु तरलु प्रयत्निसिदॆनॆंदु कृष्णनु युधिष्ठिरनल्लि हेळिकॊळ्ळुवुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "150 श्रीकृष्णका कौरवोंके प
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'Though thus addressed by Bhishma, and Drona, and Vidura, and Gandhari, and Dhritarashtra, that wicked wight could not yet be brought to his senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “भीष्म, द्रोण, विदुररु, गांधारि मत्तु धृतराष्ट्ररु हीगॆ हेळिदरू आ मंदनु तन्न बुद्धियन्नु बदलिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ र�
 On the other hand, the wicked Duryodhana, disregarding them all, rose (and left the assembly) with eyes red in anger. And all the kings (invited by him), prepared to lay down their lives, followed him behind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु कडॆगणिसि, रोषदिंद रक्तलोचननागि सिट्टिनिंद मेलॆद्दनु. अवन हिंदॆ जीवितवन्नु तॊरॆद इतर राजरु हिंबालिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवधूयोत्थितो मन्दः क्रोधसंरक्तलोचनः ।  
@@ -87,6 +102,11 @@ On the other hand, the wicked Duryodhana, disregarding them all, rose (and left 
 <details><summary>Ganguli</summary>
 
 King Duryodhana then repeatedly ordered those wicked-hearted rulers, saying, 'Today constellation Pushya is ascendant--march ye (this very day) to Kurukshetra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दुष्टचेतसनु अल्लिद्द राज पार्थिवरिगॆ “इंदु पुष्य. कुरुक्षेत्रक्कॆ प्रयाणिसि!” ऎंदु पुनः पुनः अज्ञापिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ King Duryodhana then repeatedly ordered those wicked-hearted rulers, saying, 'To
 Impelled by Fate, those monarchs then, with their soldiers, gladly set out, making Bhishma their generalissimo.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कालचोदितरराद आ पृथिवी पालकरु सैनिकरॊंदिगॆ भीष्मनन्नु सेनापतियन्नागि माडिकॊंडु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते पृथिवीपालाः प्रययुः सहसैनिकाः।  
@@ -142,6 +167,11 @@ Impelled by Fate, those monarchs then, with their soldiers, gladly set out, maki
 <details><summary>Ganguli</summary>
 
 Eleven Akshauhinis of troops have been, O King, assembled for the Kauravas. At the head of that host, shineth Bhishma, with the device of the palmyra on the banner of his car. In view, therefore, of What hath happened, do now, O monarch, that which seemeth to be proper.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हन्नॊंदु अक्षौहिणी सेनॆ मत्तु पार्थिवरु समागतरागिद्दरु. अवर प्रमुखनागि तालकेतु भीष्मनु मिंचिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +201,11 @@ Eleven Akshauhinis of troops have been, O King, assembled for the Kauravas. At t
 I have told thee, O king, everything that, O Bharata, that was said by Bhishma, Drona, Vidura, Gandhari and Dhritarashtra, in my presence. The arts beginning with conciliation were all, O king, employed by me from desire of establishing brotherly feelings (between yourselves and your cousins), for the preservation of this race, and for the growth and prosperity of the (earth's) population. When conciliation failed, I employed the art of (producing) dissensions and mentioned, ye Pandavas, all your ordinary and extraordinary feats.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ईग अल्लि होगि युक्तवादुदु एनॆंदु तिळिदिद्दीयो अदन्नु माडु. भारत! नन्न समक्षमदल्लि भीष्म, द्रोण, विदुर, गांधारि मत्तु धृतराष्ट्रनु हेळिद मातन्नु मत्तु कुरुसंसदियल्लि नडॆदुदन्नु राजन्! निनगॆ हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदत्र युक्तं प्राप्तं च तद् विधत्स्व विशाम्पते।  
@@ -192,6 +227,11 @@ I have told thee, O king, everything that, O Bharata, that was said by Bhishma, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मॊदलु नानु सौभ्रातृत्ववन्नु इच्छिसि, कुरुवंशदल्लि ऒडकु बरबारदॆंदु, प्रजॆगळ अभिवृद्धिगागि सामवन्नु बळसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +264,11 @@ I have told thee, O king, everything that, O Bharata, that was said by Bhishma, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग सामवु सोतितो आग पुनः भेदवन्नु बळसिदॆनु. निम्म देव मानुष संहित कर्मगळन्नु वर्णिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनर्भेदश्च मे युक्तो यदा साम न गृह्यते।  
@@ -254,6 +299,11 @@ I have told thee, O king, everything that, O Bharata, that was said by Bhishma, 
 Indeed, when Suyodhana showed no respect for the conciliatory words, (I spoke), I caused all the kings to be assembled together and endeavoured to produce dissension (amongst them).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग सुयोधननु नन्न सामपूर्वक वाक्यवन्नु केळलिल्लवो आग सर्वपार्थिवरल्लि भेदवन्नु बित्तलु प्रयत्निसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा नाद्रियते वाक्यं सामपूर्वं सुयोधनः।  
@@ -277,6 +327,11 @@ Indeed, when Suyodhana showed no respect for the conciliatory words, (I spoke), 
 <details><summary>Ganguli</summary>
 
 Extraordinary and awful and terrible and superhuman indications, O, Bharata, were then manifested by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! विभो! नानु अद्भुत, घोर, दारुण अमानुष कर्मगळन्नु तोरिसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +361,15 @@ Extraordinary and awful and terrible and superhuman indications, O, Bharata, wer
 <details><summary>Ganguli</summary>
 
 O lord, rebuking all the kings, making a straw of Suyodhana, terrifying Radha's son and repeatedly censuring Suvala's son for the gambling match of Dhritarashtra's sons, and once again endeavouring to disunite all the kings by means of both words and intrigues, I again had recourse to conciliation. For the unity of Kuru's race and in view of the special requirements of the business (at hand), I spoke also of gift.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजरन्नु हॆदरिसिदॆनु; सुयोधननन्नु तृणीकरिसिदॆनु, मत्तु राधेय-सौबलरन्नु पुनः पुनः हळिदॆनु.
+
+नानु पुनः पुनः धार्तराष्ट्रर न्यूनतॆगळन्नु तोरिसि निंदिसिदॆनु. सर्व नृपरन्नू मातु मत्तु सलहॆगळिंद भेदिसलु प्रयत्निसिदॆ.
+
+पुनः सामवन्नु बळसि, कुरुवंशदल्लि भेदवुंटागबारदॆंदु, कार्यसिद्धियागबेकॆंदु ई लाभगळ कुरितु हेळिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +403,15 @@ O lord, rebuking all the kings, making a straw of Suyodhana, terrifying Radha's 
 <details><summary>Ganguli</summary>
 
 Indeed, I said, 'Those heroes, the sons of Pandu, sacrificing their pride, will live in dependence on Dhritarashtra, Bhishma and Vidura. Let the kingdom be given to thee. Let them have no power. Let: it all be as the king (Dhritarashtra), as Ganga's son (Bhishma) and as Vidura say for thy good. Let the kingdom be thine. Relinquish but five villages (to the Pandavas). O best of kings, without doubt they deserve to be supported by thy father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ई बालक पांडवरु मान, मदगळन्नु तॊरॆदु धृतराष्ट्र, भीष्म मत्तु विदुररिगॆ शरणु बरुत्तारॆ.
+
+अवरु राज्यवन्नु निमगॆ ऒप्पिसि, अवर ईशत्ववन्नु तॊरॆयुत्तारॆ. राज, गांगेय मत्तु विदुररु हेळिदंतागलि.
+
+राजसत्तम! ऎल्लवू निन्न राज्यवागलि. ऐदु ग्रामगळन्नु बिट्टुकॊडु. निन्न तंदॆयु अवश्यवागि अवरन्नु पोषिसबल्लनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -375,6 +448,11 @@ Indeed, I said, 'Those heroes, the sons of Pandu, sacrificing their pride, will 
 Though addressed thus, that wicked soul do not still give you your share. I, therefore, see that chastisement, and nothing else, is now the means that should be employed against those sinful persons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टु हेळिदरू आ दुष्टात्मनु तन्न भाववन्नु बदलायिसलिल्ल. ईग ननगॆ अवर पापगळिगॆ नाल्कनॆयदाद दंडवल्लदे बेरॆ एनू काणुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तोऽपि दुष्टात्मा नैव भागं व्यमुञ्चत।  
@@ -405,6 +483,11 @@ Though addressed thus, that wicked soul do not still give you your share. I, the
 Indeed, all those kings have already marched to, Kurukshetra. I have now told thee everything that had happened in the assembly of the Kurus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरदे विनाशक्कॆ नराधिपरु कुरुक्षेत्रक्कॆ हॊरटिद्दारॆ. कुरुसंसदियल्लि नडॆदुदॆल्लवन्नू निनगॆ हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्याताश्च विनाशाय कुरुक्षेत्रं नराधिपाः।  
@@ -430,6 +513,11 @@ Indeed, all those kings have already marched to, Kurukshetra. I have now told th
 They will not, O son of Pandu, give thee thy kingdom without battle. With death waiting before them, they have all become the cause of a universal destruction.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! युद्धविल्लदे अवरु निनगॆ राज्यवन्नु हिंदिरुगिसुवुदिल्ल. विनाशक्कॆ कारणरागुव अवरु मृत्युवन्नु ऎदुरिसिद्दारॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते राज्यं प्रयच्छन्ति विना युद्धेन पाण्डव।  
@@ -439,6 +527,13 @@ They will not, O son of Pandu, give thee thy kingdom without battle. With death 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुनन्दन! वे कौरव बिना युद्ध किये तुम्हें राज्य नहीं देंगे। उन सबके विनाशका कारण जुट गया है और उनका मृत्युकाल भी आ पहुँचा है॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्वदल्लि कृष्णवाक्यदल्लि नूरानल्वत्तॆंटनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-4/18, उपपर्वगळु-55/100, अध्यायगळु-811/1995, श्लोकगळु-26396/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

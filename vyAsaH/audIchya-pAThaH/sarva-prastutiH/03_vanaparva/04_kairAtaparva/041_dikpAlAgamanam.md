@@ -14,6 +14,11 @@ title_full = "041 अर्जुनके पास दिक्पालों
 
 अर्जुनके पास दिक्पालोंका आगमन एवं उन्हें दिव्यास्त्र-प्रदान तथा इन्द्रका उन्हें स्वर्गमें चलनेका आदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननल्लिगॆ लोकपालर आगमन (1-15). यमनु दंडास्त्रवन्नु अर्जुननिगित्तुदु (16-24). वरुणनु पाशगळन्नु अर्जुननिगॆ नीडिदुदु (25-30). कुबेरनु अंतर्धान अस्त्रवन्नु नीडिदुदु (31-34). इंद्रनु अर्जुननन्नु देवलोकक्कॆ बा ऎंदू, अल्लि ऎल्ला दिव्यास्त्रगळन्नू नीडुवॆनॆंदु हेळिदुदु (35-38). लोकपालकर निर्गमन (39-42).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "041 अर्जुनके पास दिक्पालों
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "The wielder of the Pinaka, having the bull for his sign, thus disappeared in the very sight of the gazing son of Pandu, like the sun setting in the sight of the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवनु नोडुत्तिद्दंतॆये सूर्यनु लोकदिंद अस्तनागुवंतॆ पिनाकी वृषभध्वजनु अल्लिये अदृश्यनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Arjuna, that slayer of hostile heroes, wondered much at this, saying, 'O, I have seen the great god of gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! परवीरह अर्जुननु “नानु साक्षात् महादेवनन्नु नोडिदॆ!” ऎंदु परम विस्मितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः परं चक्रे विस्मयं परवीरहा।  
@@ -89,6 +104,11 @@ Arjuna, that slayer of hostile heroes, wondered much at this, saying, 'O, I have
 'Fortunate, indeed I am, and much favoured, for I have both beheld and touched with my hand the three-eyed Hara the wielder of the Pinaka, in his boon-giving form. I shall win success. I am already great. My enemies have already been vanquished by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“त्र्यंबक हर पिनाकी वरद सुंदरनन्नु नानु नोडि मत्तु अवनु तन्न कैगळिंद नन्नन्नु मुट्टि नानु धन्यनादॆ! अनुगृहीतनादॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्योऽस्म्यनुगृहीतोऽस्मि यन्मया त्र्यम्बको हरः।  
@@ -108,6 +128,11 @@ Arjuna, that slayer of hostile heroes, wondered much at this, saying, 'O, I have
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु नाने मीरि कृतार्थनागि हिंदिरुगुत्तिद्देनॆ. हिंदिरुगि शत्रुगळॆल्लरन्नू गॆल्लुवुदक्कॆ इदन्नु बळसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -138,6 +163,11 @@ Arjuna, that slayer of hostile heroes, wondered much at this, saying, 'O, I have
 <details><summary>Ganguli</summary>
 
 My purposes have been already achieved.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वैडूर्यवर्णदिंद हॊळॆयुत्तिद्द ऎल्ल दिक्कुगळन्नू बॆळगुत्ता जलचरगणगळिंद, नागगळु, नदनदिगळु, दैत्यरु, साध्यरु, मत्तु देवतॆगळिंद सुत्तुवरॆदु, जलवासिगळ ऒडॆय श्रीमान् जलेश्वर वरुणनु आ प्रदेशक्कॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +231,11 @@ And while the son of Pritha, endued with immeasurable energy, was thinking thus,
 There came also the lord Kuvera of body resembling pure gold, seated on his car of great splendour, and accompanied by numerous Yakshas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि बंगारद बण्णद, सुंदर विमानवन्नेरि, यक्षरिंद अनुसरिसल्पट्ट प्रभु कुबेरनु अल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ जाम्बूनदवपुर्विमानेन महार्चिषा ।  
@@ -232,6 +267,11 @@ There came also the lord Kuvera of body resembling pure gold, seated on his car 
 And the lord of treasures, possessed of great beauty, came there to see Arjuna, illuminating the firmament with his effulgence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इडी आकाशवन्ने बॆळगिसुत्ता नोडलु अद्भुतनागि काणुत्तिद्द श्रीमान् कुबेरनु अर्जुननन्नु काणलु बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्योतयन्निवाकाशमद्भुतोपमदर्शनः ।  
@@ -255,6 +295,11 @@ And the lord of treasures, possessed of great beauty, came there to see Arjuna, 
 <details><summary>Ganguli</summary>
 
 And there came also Yama himself, of great beauty, the powerful destroyer of all the worlds, accompanied by those lords of the creation--the Pitris--both embodied and disembodied.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये लोकांतक प्रतापि, दंडपाणि, अचिंत्यात्म, सर्वभूतगळन्नु विनाशमाडुव, वैवस्वत, धर्मराज श्रीमान् साक्षात् यमनु मूर्तिवंत मत्तु अमूर्तिवंत लोकभावन पितृगळॊडनॆ तन्न विमानद प्रभॆयन्नु गुह्यक-गंधर्व-पन्नग ई मूरू लोकगळन्नू बॆळगिसुत्ता, युगांतदल्लि कंडुबरुव ऎरडनॆय सूर्यनो ऎन्नुवंतॆ तोरुत्ता आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +364,11 @@ And the god of justice, of inconceivable soul, the son of Surya, the destroyer o
 Having arrived there, they beheld, from the effulgent and variegated summits of the great mountain, Arjuna engaged in ascetic austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महागिरिय शिखरगळन्नु विचित्र कांतियिंद बॆळगिसुत्ता अल्लिगॆ बंदु तपस्सिनल्लि तॊडगिद्द अर्जुननन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते भानुमन्ति चित्राणि शिखराणि महागिरेः।  
@@ -349,6 +399,11 @@ Having arrived there, they beheld, from the effulgent and variegated summits of 
 And there came in a moment the illustrious Sakra also, accompanied by his queen, seated on the back of (the celestial elephant) Airavata, and surrounded also by all the deities. And in consequence of the white umbrella being held over his head, he looked like the moon amid fleecy clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे समयदल्लि भगवान् शक्रनु ऐरावतवन्नेरि, सुरगणगळिंद सुत्तुवरॆदु, इंद्राणियॊडनॆ अल्लिगॆ आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहूर्ताद् भगवानैरावतशिरोगतः ।  
@@ -374,6 +429,13 @@ And there came in a moment the illustrious Sakra also, accompanied by his queen,
 <details><summary>Ganguli</summary>
 
 And eulogised by Gandharvas, and Rishis endued with wealth of asceticism, the chief of the celestials alighted on a particular summit of the mountain, like a second sun.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन तलॆय मेलॆ हिडिदिद्द बिळीबण्णद छत्रदिंद अवनु बिळिय मोडगळ मरॆयल्लिद्द चंद्रनंतॆ शोभिसिदनु.
+
+गंधर्वरु मत्तु तपोधन ऋषिगळु अवनन्नु संस्तुतिसुत्तिरलु अवनु गिरिशृंगवन्नु सेरि उदयिसुत्तिरुव सूर्यनंतॆ निंतुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +468,11 @@ And eulogised by Gandharvas, and Rishis endued with wealth of asceticism, the ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग मोडगळ ध्वनियन्नु हॊंदिद्द धीमंत, परमधर्मज्ञ, दक्षिणदिक्किनल्लिरुव यमनु शुभध्वनियल्लि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मेघस्वनो धीमान् व्याजहार शुभां गिरम्।  
@@ -431,6 +498,13 @@ And eulogised by Gandharvas, and Rishis endued with wealth of asceticism, the ch
 <details><summary>Ganguli</summary>
 
 Then Yama possessed of great intelligence, and fully conversant with virtue, who had occupied a summit on the south, in a voice deep as that of the clouds, said these auspicious words, 'Arjuna, behold us, the protectors of the worlds, arrive here! We will grant thee (spiritual) vision, for thou deservest to behold us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अर्जुन! अर्जुन! इल्लि सेरिरुव लोकपालकराद नम्मन्नु नोडु. नम्मन्नु नोडलु अर्हनाद निनगॆ दृष्टियन्नु नीडुत्तिद्देवॆ.
+
+नीनु पूर्वदल्लि अमितात्म महाबलि नर ऎंब हॆसरिन ऋषियागिद्दॆ. मगू! ब्रह्मन आदेशदंतॆ नीनु महावीर्य पराक्रमि इंद्रनिगॆ हुट्टि मनुष्यरल्लि बंदिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +550,13 @@ Then Yama possessed of great intelligence, and fully conversant with virtue, who
 <details><summary>Ganguli</summary>
 
 Thou wert in thy former life a Rishi of immeasurable soul, known as Nara of great might At the command, O child, of Brahma, thou hast been born among men! O sinless one, by thee shall be vanquished in battle the highly virtuous grandsire of the Kurus--Bhishma of great energy--who is born of the Vasus. Thou shalt also defeat all the Kshatriyas of fiery energy commanded by the son of Bharadwaja in battle. Thou shalt also defeat those Danavas of fierce prowess that have been born amongst men, and those Danavas also that are called Nivatakavachas. And, O son of the Kuru race, O Dhananjaya, thou shalt also slay Karna of fierce prowess, who is even a portion of my father Surya, of energy celebrated throughout the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! मुट्टलु अग्नियंतिरुव, भारद्वाजनिंद रक्षित क्षत्रियरन्नु, मनुष्यरागि जन्मतळॆद महावीर दानवरु, मत्तु निवातकवचरन्नू नीनु नियंत्रिसबेकागिदॆ.
+
+धनंजय! सर्वलोकतापिनि नन्न तंदॆ देवन अंशवागिरुव महावीर कर्णनन्नु नीनु वधिसुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -533,6 +614,11 @@ Thou wert in thy former life a Rishi of immeasurable soul, known as Nara of grea
 And, O son of Kunti, smiter of all foes, thou shalt also slay all the portions of celestials and Danavas and the Rakshasas that have been incarnate on earth. And slain by thee, these shall attain to the regions earned by them according to their acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! अरिकर्शन! भूमिय मेलॆ बंदिरुव देव-गंधर्व-राक्षसर अंशगळन्नु नीनु युद्धदल्लि उरुळिसिद नंतर तम्म तम्म कर्मफलगळिगनुगुणवागि गतियन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अंशाश्च क्षितिसम्प्राप्ता देवदानवरक्षसाम् ॥ २२ ॥  
@@ -567,6 +653,11 @@ And, O son of Kunti, smiter of all foes, thou shalt also slay all the portions o
 And, O Phalguna, the fame of thy achievements will last for ever in the world: thou hast gratified Mahadeva himself in conflict.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फल्गुन! लोकदल्लि निन्न कीर्तियु अक्षयवागिरुत्तदॆ. नीनु साक्षात् महादेवनन्नु महायुद्धदल्लि मॆच्चिसिद्दीयॆ. विष्णुविन जॊतॆगूडि नीनु भूमिय भारवन्नु कडिमॆमाडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षया तव कीर्तिश्च लोके स्थास्यति फाल्गुन।  
@@ -592,6 +683,11 @@ And, O Phalguna, the fame of thy achievements will last for ever in the world: t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! तडॆयलु असाद्यवाद ई दंडास्त्रवन्नु स्वीकरिसु. ई अस्त्रदिंद नीनु महाकर्मगळन्नु ऎसगबल्लॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -636,6 +732,11 @@ Thou shalt, with Vishnu himself, lighten the burden of the earth. O accept this 
 Vaisampayana continued, "O Janamejaya, the son of Pritha then received from Yama that weapon duly, along with the Mantras and rite, and the mysteries of hurling and withdrawing it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! कुरुनंदन! इदन्नु विधिवत्तागि मंत्र, उपचार, मोक्ष मत्तु हिंतॆगॆदुकॊळ्ळुवदर जॊतॆ स्वीकरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिजग्राह तत् पार्थो विधिवत् कुरुनन्दनः।  
@@ -661,6 +762,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग जलधर, श्यामवर्णि, जलवासिगळ ऒडॆय, पश्चिम दिक्किनल्लि स्थित, प्रभु वरुणनु ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जलधरश्यामो वरुणो यादसां पतिः।  
@@ -684,6 +790,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Then Varuna, the lord of all aquatic creatures, blue as the clouds, from a summit he had occupied on the west, uttered these words, 'O son of Pritha, thou art the foremost of Kshatriyas, and engaged in Kshatriya practices. O thou of large coppery eyes, behold me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थ! क्षत्रधर्मवन्नु परिपालिसुत्तिरुव क्षत्रियरल्लि नीनु मुख्य. ताम्रवर्णद विशाल कण्णुगळिंद नन्नन्नु नोडु. नानु जलेश्वर वरुण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -717,6 +828,11 @@ Then Varuna, the lord of all aquatic creatures, blue as the clouds, from a summi
 I am Varuna, the lord of waters. Hurled by me, my nooses are incapable of being resisted. O son of Kunti, accept of me these Varuna weapons along with the mysteries of hurling and withdrawing them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! ऎदुरिसलसाध्य वारुण पाशगळन्नु निनगॆ नीडुत्तिद्देनॆ. अदन्नु हिंदॆ तॆगॆदुकॊळ्ळुव रहस्यदॊंदिगॆ स्वीकरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया समुद्यतान् पाशान् वारुणाननिवारितान्।  
@@ -745,6 +861,11 @@ I am Varuna, the lord of waters. Hurled by me, my nooses are incapable of being 
 <details><summary>Ganguli</summary>
 
 With these, O hero, in the battle that ensued of your on account of Taraka (the wife of Vrihaspati), thousands of mighty Daityas were seized and tied.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदरिंद नानु तारकासुरनॊडनॆ संग्रामद समयदल्लि सहस्रारु वीर महात्म दैत्यरन्नु बंधिसि सोलिसिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -782,6 +903,11 @@ With these, O hero, in the battle that ensued of your on account of Taraka (the 
 Accept them of me. Even if Yama himself by thy foe, with these in thy hands, he will not be able to escape from thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महासत्व! प्रसादवागि निनगॆ कॊडुत्तिरुव इवुगळन्नु नन्निंद स्वीकरिसु. इदन्नु नीनु प्रयोगिसिदाग अंतकनू कूड निन्निंद उळियलार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादिमान् महासत्त्व मत्प्रसादसमुत्थितान् ।  
@@ -805,6 +931,11 @@ Accept them of me. Even if Yama himself by thy foe, with these in thy hands, he 
 <details><summary>Ganguli</summary>
 
 When thou wilt armed with these, range over the field of battle, the land, beyond doubt, will be destitute of Kshatriyas.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई अस्त्रदॊंदिगॆ नीनु संग्रामक्कॆ होदाग भूमियु क्षत्रियरिल्लदंतागुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -839,6 +970,11 @@ When thou wilt armed with these, range over the field of battle, the land, beyon
 Vaisampayana continued, "After both Varuna and Yama had given away their celestial weapons, the lord of treasures having his home on the heights of Kailasa, then spake, 'O son of Pandu, O thou of great might and wisdom, I too have been pleased with thee. And this meeting with thee giveth me as much pleasure as a meeting with Krishna. O wielder of the bow with the left hand, O thou of mighty arms, thou wert a god before, eternal (as other gods).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरुण मत्तु यमरु दिव्यास्त्रगळन्नु नीडिद नंतर कैलासवासि, धनाध्यक्षनु मातनाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कैलासनिलयो धनाध्यक्षोऽभ्यभाषत ।  
@@ -871,6 +1007,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 In ancient Kalpas, thou hadst every day gone through ascetic austerities along with us. O best of men, I grant thee celestial vision. O thou of mighty arms, thou wilt defeat even invincible Daityas and Danavas. Accept of me also without loss of time, an excellent weapon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! सव्यसाचि! सनातन पूर्वदेव! हिंदिन कल्पगळल्लि नित्यवू नीनु नम्म सहायक्कॆंदु श्रमिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -936,6 +1077,11 @@ With this thou wilt be able to consume the ranks of Dhritarashtra.
 <details><summary>Ganguli</summary>
 
 Take then this favourite weapon of mine called Antarddhana. Endued with energy and prowess and splendour, it is capable of sending the foe to sleep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्निंदलू कूड ननगॆ प्रियवाद, शत्रुगळ ओजस्सु, तेजस्सु मत्तु द्युतिगळन्नु कसिदु, मूर्छॆगॊळिसुव अंतर्धान अस्त्रवन्नु स्वीकरिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1018,6 +1164,11 @@ O thou of invincible prowess I take it up for giving it to thee. Endued with the
 "After these words had been spoken, the Kuru prince Arjuna endued with great strength, duly received from Kuvera that celestial weapon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुरुनंदन महाबाहु अर्जुननु विधिवत्तागि कुबेरन महाबल दिव्य अस्त्रवन्नू स्वीकरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनो महाबाहुर्विधिवत् कुरुनन्दनः ।  
@@ -1037,6 +1188,11 @@ O thou of invincible prowess I take it up for giving it to thee. Endued with the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग देवराजनु अक्लिष्टकर्मि पार्थनिगॆ संतविसुत्ता मृदुवाद मोडगळ गुडुगिन स्वरदल्लि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1067,6 +1223,11 @@ O thou of invincible prowess I take it up for giving it to thee. Endued with the
 <details><summary>Ganguli</summary>
 
 Then the chief of the celestials addressing Pritha's son of ceaseless deeds in sweet words, said, in a voice deep as that the clouds or the kettle-drum, 'O thou mighty-armed son of Kunti, thou art an ancient god.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कुंतिय मग महाबाहो! हिंदॆ नीनु ईशनागिद्दॆ मत्तु उत्तम सिद्धियन्नु हॊंदि साक्षात् देवलोकक्कॆ होगिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1101,6 +1262,11 @@ Then the chief of the celestials addressing Pritha's son of ceaseless deeds in s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! महत्तरवाद देवकार्यवे निन्न कार्य. नीनु स्वर्गवन्नु एरबेकागिदॆ. महाद्युति! सिद्धनागिरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवकार्यं तु सुमहत् त्वया कार्यमरिंदम।  
@@ -1124,6 +1290,11 @@ Then the chief of the celestials addressing Pritha's son of ceaseless deeds in s
 <details><summary>Ganguli</summary>
 
 Thou hast already achieved the highest success, and acquired the statue of a god. But, O represser of foes, thou hast yet to accomplish the purposes of the gods. Thou must ascend to heaven. Therefore prepare thou O hero of great splendour! My own car with Matali as charioteer, will soon descend on the earth. Taking thee, O Kaurava, to heaven, I will grant thee there all my celestial weapons.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगोस्करवागि मातलियु नडॆसुव नन्न रथवु भूमिगॆ बरुत्तदॆ. कौरव! अल्लि नानु निनगॆ इतर दिव्यास्त्रगळन्नु कॊडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1156,6 +1327,11 @@ Thou hast already achieved the highest success, and acquired the statue of a god
 "Beholding those protectors of the worlds assembled together on the heights of Himavat, Dhananjaya, the son of Kunti, wondered much, Endued with great energy, he then duly worshipped the assembled Lokapalas, with words, water, and fruits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गिरिय मेलॆ सेरिद्द आ लोकपालकरन्नु नोडि धीमंत कुंतिपुत्र धनंजयनु विस्मितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् दृष्ट्वा लोकपालांस्तु समेतान्‌ गिरिमूर्धनि।  
@@ -1175,6 +1351,11 @@ Thou hast already achieved the highest success, and acquired the statue of a god
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महातेजस्वि अर्जुननु सेरिद्द लोकपालकरन्नु विधिवत्तागि मातु-फलगळिंद पूजिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1199,6 +1380,11 @@ Thou hast already achieved the highest success, and acquired the statue of a god
 <details><summary>Ganguli</summary>
 
 The celestials then returning that worship, went away. And the gods capable of going everywhere at will, and endued with the speed of the mind, returned to the places whence they had come."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतियागि धनंजयनन्नु सत्करिसि मनस्सिगॆ बंदल्लिगॆ मनोवेगदल्लि होगबल्ल विबुध सर्व देवतॆगळू ऎल्लिंद बंदिद्दरो अल्लिगॆ तॆरळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1226,6 +1412,11 @@ The celestials then returning that worship, went away. And the gods capable of g
 "That bull among men--Arjuna--having obtained weapons thus, was filled with pleasure. And he regarded himself as one whose desires had been fulfilled and who was crowned with success."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ अर्जुननु अस्त्रगळन्नु पडॆदु, कृतार्थनादॆ मत्तु मनस्सिनल्लिरुव ऎल्लवन्नू संपूर्णवागि पडॆदिद्देनॆ ऎंदु तिळिदु तुंबा संतोषगॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनो मुदं लेभे लब्धास्त्रः पुरुषर्षभः।  
@@ -1235,6 +1426,13 @@ The celestials then returning that worship, went away. And the gods capable of g
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर देवताओंसे दिव्यास्त्र प्राप्त करके पुरुषोत्तम अर्जुनको बड़ी प्रसन्नता हुई; उन्होंने अपने-आपको कृतार्थ एवं पूर्णमनोरथ माना॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आरण्यकपर्वदल्लि कैरातपर्वदल्लि देवप्रस्तानदल्लि नल्वत्तॆरडनॆय अध्यायवु.  
+इदु श्री महाभारतद आरण्यकपर्वदल्लि कैरातपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-31/100, अध्यायगळु-339/1995, श्लोकगळु-11133/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

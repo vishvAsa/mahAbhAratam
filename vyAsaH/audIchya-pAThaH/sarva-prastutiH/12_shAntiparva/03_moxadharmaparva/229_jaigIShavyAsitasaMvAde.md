@@ -14,6 +14,11 @@ title_full = "229 जैगीषव्यका असित-देवलको
 
 जैगीषव्यका असित-देवलको समत्वबुद्धिका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जैगीशव्यनु असित-देवलनिगॆ समत्वबुद्धियन्नु उपदेशिसिदुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "229 जैगीषव्यका असित-देवलको
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'By what disposition, what course of duties, what knowledge, and what energy, does one succeed in attaining to Brahma which is immutable and which is beyond the reach of primordial nature.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मनुष्यनु ऎंथह शील, ऎंतह आचरणॆ, ऎंतह विद्यॆ मत्तु यावुदर आश्रयदिंद प्रकृतिगिंतलू श्रेष्ठवागिरुव अविनाशी ब्रह्मस्थानवन्नु पडॆदुकॊळ्ळुत्तानॆ?” [^bmr_12_222_222_1]
+
+[^bmr_12_222_222_1]: किंपराक्रमः (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _युधिष्ठिरने पूछा—_ पितामह! कै�
 "Bhishma said, 'One that is engaged in the practice of the religion of nivritti, that eats abstemiously, and that has his senses under complete control, can attain to Brahma which is immutable and which is above primordial nature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नियतनू, अल्पाहारियू, जितेंद्रियनू आगि मोक्षधर्मवन्नु पालिसुववनु प्रकृतिगिंतलू श्रेष्ठवागिरुव अविनाशी ब्रह्मस्थानवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मोक्षधर्मेषु नियतो लघ्वाहारो जितेन्द्रियः।  
@@ -91,6 +108,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 <details><summary>Ganguli</summary>
 
 In this connection is cited the old narrative, O Bharata, of the discourse between Jaigishavya and Asita.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ई विषयदल्लि पुरातन इतिहासवागिरुव जैगीषव्य मत्तु असितर[^bmr_12_222_222_2] संवादवन्नु उदाहरिसुत्तारॆ.
+
+[^bmr_12_222_222_2]: असितदेवल मत्तु जैगीषव्यर कथॆयु ईगागले शल्यपर्वद सारस्वत पर्वद अध्याय 49 रल्लि बंदिदॆ. असित-देवलनु व्यासकृत महाभारतवन्नु पितृगळिगॆ हेळिदनॆंदिदॆ (आदिपर्व, अनुक्रमणिका पर्व, अध्याय 1, श्लोक 64).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +142,11 @@ In this connection is cited the old narrative, O Bharata, of the discourse betwe
 Once on a time Asita-Devala addressed Jaigishavya who was possessed of great wisdom and fully acquainted with the truths of duty and morality.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ, धर्मशास्त्रगळन्नु तिळिदिद्द, क्रोधितनागदिद्द मत्तु हर्षितनू आगदिद्द जैगीषव्यनन्नु असित-देवलनु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जैगीषव्यं महाप्रज्ञं धर्माणामागतागमम् ।  
@@ -142,6 +171,11 @@ Once on a time Asita-Devala addressed Jaigishavya who was possessed of great wis
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वंदिसिदरॆ नीनु प्रीतनागुवुदिल्ल; निंदिसिदरॆ कुपितनागुवुदिल्ल. निनगिरुव ई प्रज्ञॆयु ऎंथहुदु? इदु निनगॆ ऎल्लिंद हेगॆ बंदिदॆ? इदर आश्रयवादरू एनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +202,11 @@ _देवल बोले—_ मुनिवर! यदि आपको को
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रश्निसिद असित-देवलनिगॆ महातपस्वि जैगीषव्यनु असंदिग्धवाद पुष्कल अर्थगळन्नु कॊडुव शुचियाद ई महावाक्यवन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तेनानुयुक्तः स तमुवाच महातपाः।  
@@ -192,6 +231,11 @@ _भीष्मजी कहते हैं—_ राजन्! देवल�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“द्विज! नीनु प्रश्निसुव आ पुण्यकर्मिगळिगॆ गतियाद, परम निष्ठॆयाद मत्तु शांतियुक्तवाद प्रज्ञॆय कुरितु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +262,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 "Devala said, 'Thou art not gladdened when praised.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवल! पुण्यकर्मिगळु तम्मन्नु निंदिसुववरल्लियू, प्रशंसिसुववरल्लियू मत्तु तम्म सुकृतगळन्नु मुच्चिडुववरल्लियू समभावदिंदिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निन्दत्सु च समा नित्यं प्रशंसत्सु च देवल।  
@@ -238,6 +287,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अहितरु कठोरवागि मातनाडिदरू मनीषिणरु तिरुगि कठोरवागि मातनाडुवुदिल्ल. हॊडॆयुववरन्नु प्रतियागि हॊडॆयलु इच्छिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्ताश्च न वदिष्यन्ति वक्तारमहिते हितम्।  
@@ -257,6 +311,11 @@ _जैगीषव्य बोले—_ मुनिश्रेष्ठ! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दॊरॆयदे इद्दुदक्कॆ शोकिसुवुदिल्ल. आ कालदल्लि यावुदु दॊरकिदॆयो अदरिंदले जीवन नडॆसिकॊळ्ळुत्तारॆ. हिंदॆ नडॆदुहोदुदर कुरितु शोकिसुवुदिल्ल. अवुगळन्नु स्मरिसिकॊळ्ळुवुदू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +346,11 @@ Thou dost not give way to wrath when blamed or censured. What, indeed, is thy wi
 "Jaigishavya said, 'O foremost of Rishis, I shall tell thee of that which is the highest end, that which is the supreme goal, that which is tranquillity, in the estimation of all persons of righteous acts. They, O Devala, who behave uniformly towards those that praise them and those that blame them, they who conceal their own vows and good acts, they who never indulge in recriminations, they who never say even what is good when it is calculated to injure (instead of producing any benefit), they who do not desire to return injury for injury received, are said to be men possessed of wisdom. They never grieve for what is yet to come. They are concerned with only what is before them and acts as they should. They never indulge in sorrow for what is past or even call it to their minds. Possessed of power and regulated minds, they do at their pleasure, according to the way in which it should be done, what waits for them to do in respect of all objects, O Devala, if solicited regardfully thereto. Of mature knowledge, of great wisdom, with wrath under complete control, and with their passions kept under sway, they never do an injury to any one in thought, word, or deed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवल! शक्तिवंतराद व्रतानुष्ठानुगळन्नु माडुत्तिरुव पूज्यरु यारादरू यावुदादरू कामनॆगळन्नु मनस्सिनल्लिट्टुकॊंडु विशेष प्रयोजन सिद्धिगागि तम्म बळि बंदरॆ अवरिगॆ अवरु यथोचित सहायवन्नु माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्राप्तानां च पूज्यानां कामादर्थेषु देवल।  
@@ -306,6 +370,11 @@ Thou dost not give way to wrath when blamed or censured. What, indeed, is thy wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्यॆयु पक्ववागिरुव, महाप्राज्ञ जितक्रोध जितेंद्रियरु ऎंदू मनसारॆ अथवा कर्मगळ मूलक अथवा मातिनल्लि पापगळन्नॆसगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -332,6 +401,11 @@ Thou dost not give way to wrath when blamed or censured. What, indeed, is thy wi
 Destitute of envy, they never injure others, and possessed of self-control, they are never pained at the sight of other people's prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु ऎंदू अन्योन्यरल्लि ईर्ष्यॆयन्नु ताळुवुदिल्ल. अन्योन्यरन्नु हिंसिसुवुदिल्ल. अंथह धीररु इन्नॊब्बर समृद्धियन्नु नोडि हॊट्टेकिच्चु पडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीर्षवो न चान्योन्यं विहिंसन्ति कदाचन।  
@@ -351,6 +425,11 @@ Destitute of envy, they never injure others, and possessed of self-control, they
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु इतररन्नु निंदिसुव मत्तु प्रशंसिसुव मातन्नु आडुवुदिल्ल. अवरु ऎंदू तम्मदे निंदनॆ मत्तु प्रशंसॆयन्नु माडिकॊळ्ळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +454,11 @@ Destitute of envy, they never injure others, and possessed of self-control, they
 <details><summary>Ganguli</summary>
 
 Such men never indulge in exaggerated speeches, or set themselves in praising others, or in speaking ill of them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु ऎल्लरीतियल्लि प्रशांतरागिरुत्तारॆ. सर्वभूतगळ हितदल्लिये निरतरागिरुत्तारॆ. अवरु ऎंदू क्रोधिसुवुदिल्ल, हर्षिसुवुदिल्ल, मत्तु अपराधवन्नॆसगुवुदिल्ल. अवरु हृदयदल्लिरुव अज्ञानवॆंब गंटन्नु बिच्चि ऎसॆदु आनंददिंद सर्वत्र संचरिसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -406,6 +490,11 @@ Such men never indulge in exaggerated speeches, or set themselves in praising ot
 <details><summary>Ganguli</summary>
 
 They are again never affected by praise and blame uttered by others in respect of them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिगॆ बांधवर्यारू इरुवुदिल्ल. अवरु यारिगू बंधुगळागिरुवुदिल्ल. अवरिगॆ शत्रुगळू इरुवुदिल्ल. मित्ररु यारू इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -459,6 +548,13 @@ They are tranquil in respect of all their desires, and are engaged in the good o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! हीगॆ माडुव मनुष्यरु सर्वदा सुखदिंद जीविसुत्तारॆ. इदे धर्मवन्नु अनुसरिसुववरु धर्मज्ञरु. ई धर्ममार्गदिंद च्युतरादवरु सुखबंदाग हर्षिसुत्तारॆ मत्तु कष्टवु बंदाग उद्विग्नरागुत्तारॆ. [^bmr_12_222_222_3]
+
+[^bmr_12_222_222_3]: ये धर्मं चानुरुध्यंते (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये धर्मं चानुरुद्ध्यन्ते धर्मज्ञा द्विजसत्तम।  
@@ -484,6 +580,11 @@ They are tranquil in respect of all their desires, and are engaged in the good o
 I have now betaken myself to the path of righteousness. Decried by others, why shall I get annoyed with them, or praised by others, why shall I be pleased? Let men obtain whatsoever objects they please from whatsoever pursuits in which they engage themselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथह धर्ममार्गवन्ने अनुसरिसुत्तिरुव नानु याव कारणक्कागि यारन्नु ताने द्वेषिसलि? ऒब्बनिंद निंदिसल्पट्टु मत्तॊब्बनिंद प्रशंसितनादरॆ याव कारणक्कागि नानु संतोषिसलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आस्थितस्तमहं मार्गमसूयिष्यामि कं कथम्।  
@@ -503,6 +604,11 @@ I have now betaken myself to the path of righteousness. Decried by others, why s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरिगॆ इतररन्नु निंदिसुवुदरिंद अथवा प्रशंसिसुवुदरिंद लाभवुंटागुवुदादरॆ आगलि. आदरॆ अवर निंदॆयिंद नानु कुग्गुवुदू इल्ल. प्रशंसनॆयिंद हिग्गुवुदू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -529,6 +635,11 @@ I have now betaken myself to the path of righteousness. Decried by others, why s
 (I am indifferent to acquisitions and losses). Praise and blame are unable to contribute to my advancement or the reverse. He that has understood the truths of things becomes gratified with even disregard as if it were ambrosia.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तत्त्वविदु विचक्षणनु इतररु माडुव अपमानवन्नु अमृतवॆंदे भाविसि तृप्तनागबेकु. हागॆये इतररु माडुव सम्मानवन्नु विषवॆंदे भाविसि उद्विग्ननागबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमृतस्येव संतृप्येदवमानस्य तत्त्ववित् ।  
@@ -548,6 +659,11 @@ I have now betaken myself to the path of righteousness. Decried by others, why s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वदोषगळिंद विमुक्तनादवनु अपमानिसल्पट्टरू ई लोकदल्लि मत्तु परलोकदल्लि सुखवागि निद्रिसुत्तानॆ. आदरॆ अंथवनन्नु अपमानिसुववनु पापदिंद बंधितनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -572,6 +688,11 @@ I have now betaken myself to the path of righteousness. Decried by others, why s
 <details><summary>Ganguli</summary>
 
 The man of wisdom is truly annoyed with regard as if it were poison.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परम गतियन्नु बयसुव मनीषिणरु ई व्रतवन्नु आश्रयिसि सुखवन्नु हॊंदुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -605,6 +726,11 @@ The man of wisdom is truly annoyed with regard as if it were poison.
 He who is freed from all faults sleeps fearlessly both here and hereafter even if insulted by others. On the other hand, he who insults him, suffers destruction. Those men of wisdom who seek to attain to the highest end, succeed in obtaining it by observing conduct such as this. The man who has vanquished all his senses is regarded to have performed all the sacrifices. Such a person attains to the highest rung, viz., that of Brahma, which is eternal and which transcends the reach of primordial nature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल रीतिय कामना संकल्पगळन्नु परित्यजिसिद जितेंद्रियनु प्रकृतिगिंतलू श्रेष्ठवाद शाश्वत ब्रह्मस्थानवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतश्च समाहृत्य क्रतून् सर्वान् जितेन्द्रियः।  
@@ -634,6 +760,13 @@ The very gods, the Gandharvas, the Pisachas, and the Rakshasas, cannot reach the
 [^g12_12_229_5_n2]: K.P. Singha mistranslates this verse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परम गतियन्नु पडॆद इंथवन दिव्यपदवियन्नु देवतॆगळागली, गंधर्व-पिशाच-राक्षसरागली अनुसरिसलाररु[^bmr_12_222_222_4].””
+
+[^bmr_12_222_222_4]: हीगिरुवुदु मनुष्यरिगॆ मात्र साध्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्य देवा न गन्धर्वा न पिशाचा न राक्षसाः।  
@@ -643,6 +776,11 @@ The very gods, the Gandharvas, the Pisachas, and the Rakshasas, cannot reach the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 परमगतिको प्राप्त हुए उस ज्ञानी महात्माके पदका अनुसरण न देवता कर पाते हैं न गन्धर्व, न पिशाच कर पाते हैं और न राक्षस ही॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि जिगीषव्यासितसंवाद ऎन्नुव इन्नूराइप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

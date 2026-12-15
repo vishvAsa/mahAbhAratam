@@ -24,6 +24,11 @@ title_full = "045 जरत्कारुको अपने पितरों
 
 जरत्कारुको अपने पितरोंका दर्शन और उनसे वार्तालाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जरत्कारु मत्तु संकटदल्लिद्द अवन पितृगळ संवाद (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "045 जरत्कारुको अपने पितरों
 (Astika Parva continued)
 
 "Meanwhile the great ascetic Jaratkaru wandered over the whole earth making the place where evening fell his home for the night. And gifted with ascetic power, he roamed, practising various vows difficult to be practised by the immature, and bathing also in various sacred waters. And the Muni had air alone for his food and was free from desire of worldly enjoyment. And he became daily emaciated and grew lean-fleshed. And one day he saw the spirits of his ancestors, heads down, in a hole, by a cord of virana roots having only one thread entire. And that even single thread was being gradually eaten away by a large rat dwelling in that hole. And the Pitris in that hole were without food, emaciated, pitiable, and eagerly desirous of salvation. And Jaratkaru, approaching the pitiable one, himself in humble guise, asked them, 'Who are ye hanging by this cord of virana roots?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “इदे समयदल्लि महातपस्वि जरत्कारुवु सायंकाल ऎल्लिरुत्तानो अल्लिये तंगुत्ता इडी पृथ्वियमेलॆ तिरुगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _उग्रश्रवाजी कहते हैं—_ इन्हीं
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महातेजस्विगळिगू असाध्यवॆनिसुव कार्यपालनॆ माडुत्ता पुण्यक्षेत्रगळल्लि तीर्थस्नानगळन्नु माडुत्ता संचरिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +119,13 @@ _उग्रश्रवाजी कहते हैं—_ इन्हीं
 The single weak root that is still left in this cord of virana roots already eaten away by the rat, dwelling in this hole, is itself being gradually eaten away by the same rat with his sharp teeth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निराहारनागि केवल गाळियन्ने सेविसुत्ता दिन दिनवू तन्न देहवन्नु ऒणगिसुत्तिद्दनु. ऒम्मॆ अवनु ऒंदु बावियल्लि तलॆकॆळगागि नेलुत्तिद्द तन्न पितृगळन्नु कंडनु.
+
+आ बिलदल्लिये वासिसुत्तिद्द इलिगळु तिंदु जीर्णवाद ऒंदे ऒंदु वीरणद बेरन्नु हिडिदु अवरु नेताडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायुभक्षो निराहारः शुष्यन्नहरहर्मुनिः ।  
@@ -133,6 +155,11 @@ The single weak root that is still left in this cord of virana roots already eat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आहारविल्लदे बडकलु बिद्दु, मेलॆ बरलु स्वल्पवू शक्तियिल्लदे अर्त दीनरूपिगळाद दीनर बळिबंदु अवनु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +191,11 @@ The single weak root that is still left in this cord of virana roots already eat
 The little that remains of that single thread will soon be cut away. It is clear ye shall then have to fall down into this pit with faces downwards.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इदे बिलदल्लि वासिसुत्तिरुव इलियिंद तिन्नल्पट्टु दुर्बलवागिरुव ई वीरणद बेरन्नु हिडिदु नेताडुत्तिरुव नीवु यारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 के भवन्तोऽवलम्बन्ते वीरणस्तम्बमाश्रिताः ।  
@@ -189,6 +221,11 @@ The little that remains of that single thread will soon be cut away. It is clear
 Seeing you with faces downwards, and overtaken by this great calamity, my pity hath been excited.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीवु हिडिदु निंतिरुव ई वीरण बेरिन दारवु इलियिंद तिन्नल्पट्टु निधानवागि हरिदुहोगुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीरणस्तम्बके मूलं यदप्येकमिह स्थितम्।  
@@ -212,6 +249,11 @@ Seeing you with faces downwards, and overtaken by this great calamity, my pity h
 <details><summary>Ganguli</summary>
 
 What good can I do to you. Tell me quickly whether this calamity can be averted by a fourth, a third, or even by the sacrifice of a half of this my asceticism, O, relieve yourselves even with the whole of my asceticism. I consent to all this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई आळवाद बावियल्लि नीवु तलॆकॆळगागि बीळुत्तीरि ऎन्नुवुदल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +282,13 @@ What good can I do to you. Tell me quickly whether this calamity can be averted 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अधोमुखरागिरुव निम्मन्नु नोडि ननगॆ अतीव दुःखवागुत्तिदॆ. निमगॆ प्रियवाद याव कार्यवन्नु माडलि हेळि.
+
+नन्न तपोबलद कालुभागदिंद अथवा मूररल्लि ऒंदु भाग अथवा अर्धभागदिंद निम्म ई आपत्तन्नु निवारिसबहुदादरॆ बेग हेळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +330,11 @@ What good can I do to you. Tell me quickly whether this calamity can be averted 
 Do ye as ye please.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा, नन्न समग्र तपस्सिन बलदिंद निम्म ई ऎल्ल कष्टगळु दूरागुववॆंदरॆ हेळि. अदक्कू नानु सिद्धनिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवापि समग्रेण तरन्तु तपसा मम।  
@@ -309,6 +363,11 @@ Do ye as ye please.'
 <details><summary>Ganguli</summary>
 
 "The Pitris said, 'Venerable Brahmacharin, thou desirest to relieve us. But, O foremost of Brahmanas, thou canst not dispel our affliction by thy asceticism. O child, O first of speakers, we too have the fruits of our asceticism. But, O Brahmana, it is for the loss of children that we are falling down into this unholy hell. The grandsire himself hath said that a son is a great merit. As we are about to be cast in this hole, our ideas are no longer clear. Therefore, O child, we know thee not, although thy manhood is well-known on earth. Venerable thou art and of good fortune, thou who thus from kindness grievest for us worthy of pity and greatly afflicted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृगळु हेळिदरु: “ब्रह्मचारि! नम्मन्नु उद्धरिसलु बयसुत्तिद्दीयॆ. आदरॆ निन्न तपस्सिनिंद नम्मन्नु उळिसलु शक्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +401,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगु! नम्मल्लि कूड तपस्सिन श्रेष्ठ फलगळिवॆ. आदरॆ ब्राह्मण! संतानद कॊरतॆयिंदागि नावु ई नरकदल्लि बीळुत्तिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +443,11 @@ _पितरोंने कहा—_ विप्रवर! आप बूढ�
 O Brahmana, listen, who we are.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगु! इल्लि नेताडुत्तिरुव नम्म ज्ञान प्रतिभॆयु कुंदुत्तिदॆ. आदुदरिंद नीनु पौरुषदल्लि लोकदल्लॆल्ला विख्यातनागिद्दरू नमगॆ निन्नन्नु गुरुतिसलु साध्यवागुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतानं हि परो धर्म एवमाह पितामहः।  
@@ -411,6 +480,11 @@ O Brahmana, listen, who we are.
 We are Rishis of the Yayavara sect, of rigid vows. And, O Muni, from loss of children, we have fallen down from a sacred region. Our severe penances have not been destroyed; we have a thread yet. But we have only one thread now.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभाग नीनु पूजिसलर्ह. शोचिसुत्तिरुव नम्म समदुःखियागिद्दीयॆ. द्विज! नावु यारु मत्तु याव कारणक्कागि शोचिसुत्तिद्देवॆ ऎन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन त्वा नाभिजानीमो लोके विख्यातपौरुषम्।  
@@ -441,6 +515,11 @@ We are Rishis of the Yayavara sect, of rigid vows. And, O Muni, from loss of chi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नावु यायावरा ऎंब हॆसरिन संशितव्रत ऋषिगळु. संतानविल्लदिरुव कारणदिंद नावु पुण्यलोकदिंद भ्रष्टरागिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकात् पुण्यादिह भ्रष्टाः संतानप्रक्षयान्मुने।  
@@ -466,6 +545,11 @@ We are Rishis of the Yayavara sect, of rigid vows. And, O Muni, from loss of chi
 It matters little, however, whether he is or is not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म तपस्सिन पुण्यगळु इन्नू संपूर्णवागि नशिसिहोगिल्ल.  आदुदरिंद नमगॆ ई दारवादरू आधारवागिदॆ. आदरॆ इदु इद्दरू ऒंदे इल्लदिद्दरू ऒंदे.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति त्वेकोऽद्य नस्तन्तुः सोऽपि नास्ति यथा तथा।  
@@ -489,6 +573,11 @@ It matters little, however, whether he is or is not.
 <details><summary>Ganguli</summary>
 
 Unfortunate as we are, we have a thread in one, known as Jaratkaru. The unfortunate one has gone through the Vedas and their branches and is practising asceticism alone. He being one with soul under complete control, desires set high, observant of vows, deeply engaged in ascetic penances, and free from greed for the merits or asceticism, we have been reduced to this deplorable state. He hath no wife, no son, no relatives. Therefore, do we hang in this hole, our consciousness lost, like men having none to take care of them. If thou meetest him, O, tell him, from thy kindness to ourselves, Thy Pitris, in sorrow, are hanging with faces downwards in a hole. Holy one, take a wife and beget children. O thou of ascetic wealth, thou art, O amiable one, the only thread that remaineth in the line of thy ancestors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंदभाग्यराद नम्म कुलद एकत्र बंधुविनल्लि नम्म उळिद अल्पभाग्यविदॆ. अवनु जरत्कारुवॆंदु ख्यात वेदवेदांगपारंगत, नियतात्म, सुव्रत, सुमहातपस्वि महात्मनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +610,11 @@ Unfortunate as we are, we have a thread in one, known as Jaratkaru. The unfortun
 O Brahmana, the cord of virana roots that thou seest we are hanging by, is the cord representing our multiplied race. And, O Brahmana, these threads of the cord of virana roots that thou seest as eaten away, are ourselves who have been eaten up by Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवन तपस्सिन लोभदिंदागि नावु ई परिस्थितियल्लिद्देवॆ. अवनिगॆ हॆंडति, पुत्र अथवा बांधवर्यारू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन स्म तपसो लोभात् कृच्छ्रमापादिता वयम्।  
@@ -545,6 +639,11 @@ O Brahmana, the cord of virana roots that thou seest we are hanging by, is the c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदरिंदागि नावु हीगॆ नष्टसंज्ञरागि अनाथरंतॆ ई बावियल्लि नेताडुत्तिद्देवॆ. नीनु अवनन्नु कंडरॆ नम्म मेलिन करुणॆयिंद अवनिगॆ इदन्नु तिळिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +675,11 @@ O Brahmana, the cord of virana roots that thou seest we are hanging by, is the c
 This root thou seest hath been half-eaten and by which we are hanging in this hole is he that hath adopted asceticism alone. The rat that thou beholdest is Time of infinite strength. And he (Time) is gradually weakening the wretch Jaratkaru engaged in ascetic penances tempted by the merits thereof, but wanting in prudence and heart. O excellent one, his asceticism cannot save us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न पितृगळु ऒंदु बावियल्लि दीनरागि अधोमुखरागि नेताडुत्तिद्दारॆ. साधुवे! पत्नियन्नु हॊंदि, मक्कळन्नु पडॆ. नीनॊब्बने अवरिगिरुव ऒंदे ऒंदु कुलतंतु.’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितरस्तेऽवलम्बन्ते गर्ते दीना अधोमुखाः।  
@@ -605,6 +709,15 @@ This root thou seest hath been half-eaten and by which we are hanging in this ho
 <details><summary>Ganguli</summary>
 
 Behold, our roots being torn, cast down from higher regions, deprived of consciousness by Time, we are going downwards like sinful wretches. And upon our going down into this hole with all our relatives, eaten up by Time, even he shall sink with us into hell. O child, whether it is asceticism, or sacrifice, or whatever else there be of very holy acts, everything is inferior. These cannot count with a son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! नावु हिडिदिरुव ई वीरणद बेरु नम्म कुलवन्नु मुंदुवरिसबहुदागिरुव ऒंदे ऒंदु कुलस्तंभ.
+
+ब्राह्मण! निनगॆ काणुत्तिरुवंतॆ जीर्णवागिरुव ई बेरन्नु तिन्नुत्तिरुववने काल.
+
+ब्राह्मण! नावु हिडिदु नेताडुत्तिरुव अर्ध तिंदु जीर्णवागिरुव ई बेरे तपस्सिनल्लिरुव अवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -648,6 +761,11 @@ Behold, our roots being torn, cast down from higher regions, deprived of conscio
 <details><summary>Ganguli</summary>
 
 O child, having seen all, speak unto that Jaratkaru of ascetic wealth. Thou shouldst tell him in detail everything that thou hast beheld. And, O Brahmana, from thy kindness towards us, thou shouldst tell him all that would induce him to take a wife and beget children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! नीनु नोडुव इलिये आ बहाबलि काल. अवनु मंदात्म, अचेतस, तपोलुब्ध मत्तु तपोनिरत जरत्कारुवन्नु निधानवागि भक्षिसुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -698,6 +816,19 @@ O child, having seen all, speak unto that Jaratkaru of ascetic wealth. Thou shou
 Amongst his friends, or of our own race, who art thou, O excellent one, that thus grievest for us all like a friend? We wish to hear who thou art that stayest here.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तम! अवन तपस्सु नम्मन्नु पारुमाडुवुदिल्ल. नम्म मूलवे तुंडागिदॆ, मत्तु कालांतरदिंद नम्म मनस्सु गायगॊंडिदॆ. नावु हेगॆ ई नरकदल्लि पापिगळंतॆ अधोगतिगिळियुत्तिद्देवॆ नोडु!
+
+नम्म पूर्व पितामहरॊंदिगॆ नावु ऎंदु ई आळदल्लि मुळुगुत्तेवो आग अवनू कूड कालनिंद छिद्रछिद्रनागि नम्मॊंदिगॆ नरकवन्नु सेरुत्तानॆ.
+
+मगु! तपस्सागली, यज्ञवागली अथवा बेरॆ यावुदे महा पुण्यकार्यवागली - अवॆल्लवू संततिगॆ समानवल्ल ऎन्नुवुदु सत्यवंतर मत.
+
+मगु! तपस्वि जरत्कारुवन्नु कंडरॆ अवनिगॆ नीनु इल्लि नोडिदुदॆल्लवन्नू मत्तु नम्म ई मातुगळन्नू यथावत्तागि हेळु.
+
+अवनु पत्नियन्नु माडिकॊंडु पुत्रनन्नु पडॆदु नम्मन्नु रक्षिसबेकॆंदरॆ ब्राह्मण! नीनु इदन्नु अवनिगॆ तिळिसबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि नस्तत् तपस्तस्य तारयिष्यति सत्तम।  
@@ -719,6 +850,11 @@ Amongst his friends, or of our own race, who art thou, O excellent one, that thu
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘साधुशिरोमणे! उस जरत्कारुकी तपस्या हमें इस संकटसे नहीं उबारेगी। देखिये, हमारी जड़ें कट गयी हैं, कालने हमारी चेतनाशक्ति नष्ट कर दी है और हम अपने स्थानसे भ्रष्ट होकर नीचे इस गड्‌ढेमें गिर रहे हैं। जैसे पापियोंकी दुर्गति होती है, वैसे ही हमारी होती है। हम समस्त बन्धु-बान्धवोंके साथ जब इस गड्‌ढेमें गिर जायँगे, तब वह जरत्कारु भी कालका ग्रास बनकर अवश्य इसी नरकमें आ गिरेगा। तात! तपस्या, यज्ञ अथवा अन्य जो महान् एवं पवित्र साधन हैं, वे सब संतानके समान नहीं हैं। तात! आप तपस्याके धनी जान पड़ते हैं। आपको तपस्वी जरत्कारु मिल जाय तो उससे हमारा संदेश कहियेगा और आपने यहाँ जो कुछ देखा है, वह सब उसे बता दीजियेगा! ब्रह्मन्! हमें सनाथ बनानेकी दृष्टिसे आप जरत्कारुके साथ इस प्रकार वार्तालाप कीजियेगा, जिससे वह पत्नी-संग्रह करे और उसके द्वारा पुत्रोंको जन्म दे। तात! जरत्कारुके बान्धव जो हमलोग हैं, हमारे लिये अपने कुलकी भाँति अपने भाई-बन्धुके समान आप सोच कर रहे हैं। अतः साधुशिरोमणे! बताइये, आप कौन हैं? हम सब लोगोंमेंसे आप किसके क्या लगते हैं, जो यहाँ खड़े हुए हैं? हम आपका परिचय सुनना चाहते हैं’॥२८—३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि जरत्कारुपितृदर्शन ऎन्नुव नलवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

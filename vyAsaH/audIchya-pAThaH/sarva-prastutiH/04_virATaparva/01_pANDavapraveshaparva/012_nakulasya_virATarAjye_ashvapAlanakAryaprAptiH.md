@@ -20,6 +20,11 @@ title_full = "012 नकुलका विराटके अश्वोंक
 
 नकुलका विराटके अश्वोंकी देखरेखमें नियुक्त होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तन्न आस्थानवन्नु प्रवेशिसिद नकुलनन्नु यारॆंदु राजा विराटनु प्रश्निसिदुदु (1-5). नकुल-विराटर संभाषणॆ मत्तु नकुलनु विराटन कुदुरॆलायदल्लि नेमकगॊळ्ळुवुदु (6-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "012 नकुलका विराटके अश्वोंक
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'After a while, another powerful son of Pandu was seen making towards king Virata in haste. And as he advanced, he seemed to everyone like solar orb emerged from the clouds. And he began to observe the horses around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर तन्न कुदुरॆगळन्नु नोडुत्तिद्द विराटराजनिगॆ इन्नॊब्ब पांडव प्रभु काणिसिकॊंडनु. मोडदिंद मुक्तनागि मेलेरि बरुत्तिरुव सूर्यमंडलदंतिद्द अवनन्नु प्रतियॊब्बरू नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 And seeing this, the king of the Matsyas said to his followers, 'I wonder whence this man, possessed of the effulgence of a celestial, cometh. He looks intently at my steeds. Verily, he must be proficient in horse-lore. Let him be ushered into my presence quickly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कूड कुदुरॆगळन्नु नोडुत्तिद्दनु. हागॆ नोडुत्तिद्द अवनन्नु मत्स्यराजनु कंडनु. बळिक आ शत्रुनाशक तन्न अनुचररल्लि केळिदनु: “देवतॆगळंतॆ हॊळॆयुत्तिरुव ई व्यक्ति ऎल्लिंद बरुत्तिद्दानॆ?
+
+नन्न कुदुरॆगळन्नु चॆन्नागि नोडुत्तिरुव इवनु विचक्षणनाद हयज्ञनागिरले बेकु. देवतॆयंतॆ हॊळॆयुत्तिरुव आ वीरनन्नु नन्न बळि बेग बरमाडि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +127,11 @@ He is a warrior and looks like a god!' And that destroyer of foes then went up t
 "Virata said, 'I will give thee vehicles, wealth, and spacious quarters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ शत्रुनाशकनु राजन बळि होगि हेळिदनु: “अरस! निनगॆ जयवागलि! मंगळवागलि! दॊरॆये! कुदुरॆगळ विषयदल्लि चॆन्नागि तिळिदिरुव नानु सदा सम्मतनागिद्देनॆ. नानु निन्न कुदुरॆगळिगॆ निपुणनाद सूतनागुवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्येत्य राजानममित्रहाब्रवी-  
@@ -142,6 +164,11 @@ He is a warrior and looks like a god!' And that destroyer of foes then went up t
 <details><summary>Ganguli</summary>
 
 Thou shalt be the manager of my horses. But first tell me whence thou comest, who thou art, and how also thou happenest to come here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “निनगॆ वाहनगळन्नू, हणवन्नू, मनॆयन्नू कॊडुत्तेनॆ. नन्न कुदुरॆगळिगॆ सूतनागलु अर्हनागिद्दीयॆ. नीनु ऎल्लिंद बंदॆ, यार मग, हेगॆ बंदॆ ऎन्नुवुदन्नू नीनु बल्ल कुशलतॆयन्नू तिळिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +210,13 @@ _विराटने कहा—_ भद्र पुरुष! मैं त
 <details><summary>Ganguli</summary>
 
 Tell us also all the arts thou art master of.' Nakula replied, 'O mower of enemies, know that Yudhishthira is the eldest brother of the five sons of Pandu. I was formerly employed by him to keep his horses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नकुलनु हेळिदनु: “शत्रुकर्शन! ऐवरु पांडुपुत्ररल्लि हिरियनादवनु राजा युधिष्ठिर. अवनु तन्न कुदुरॆगळन्नु नोडिकॊळ्ळलु नन्नन्नु हिंदॆ नेमिसिकॊंडिद्दनु.
+
+कुदुरॆगळ प्रकृति, अवुगळिगॆ शिक्षणवन्नु कलिसुवुदन्नू, दुष्ट कुदुरॆगळन्नु पळगिसुवुदन्नू मत्तु अवुगळिगॆ ऎल्ल रीतिय चिकित्सॆगळन्नू नानु तिळिदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +262,11 @@ _नकुल बोले—_ शत्रुदमन! सुनिये, प
 I am acquainted with the temper of steeds, and know perfectly the art of breaking them. I know also how to correct vicious horses, and all the methods of treating their diseases. No animal in my hands becometh weak or ill. Not to speak of horses, even mares in my hands will never be found to be vicious. People called me Granthika by name and so did Yudhishthira, the son of Pandu.'
 
 "Virata said, 'Whatever horses I have, I consign to thy care even from today. And all the keepers of my horses and all my charioteers will from today be subordinate to thee. If this suits thee, say what remuneration is desired by thee. But, O thou that resemblest a celestial, the office of equerry is not worthy of thee. For thou lookest like a king and I esteem thee much. The appearance here hath pleased me as much as if Yudhishthira himself were here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न कैयल्लि याव कुदुरॆयू बॆदरुवुदिल्ल. नानु पळगिसिद हॆण्णु कुदुरॆगळु तंटॆ माडुवुदिल्ल. इन्नु गंडुकुदुरुगळु हेगिद्दावु! जनरु मत्तु पांडव युधिष्ठिरनू नन्नन्नु ग्रंथिकनॆंब हॆसरिनिंद करॆयुत्तिद्दरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +332,11 @@ I am acquainted with the temper of steeds, and know perfectly the art of breakin
 Oh, how does that blameless son of Pandu dwell and divert himself in the forest, now destitute of servants as he is.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “इंदिनिंद नन्न कुदुरॆगळु मत्तु रथगळॆल्लवू निन्न अधीनदल्लिरलि. नन्न अश्वयोजकरू सारथिगळू निन्न आश्रयदल्लिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदस्ति किंचिन्मम वाजिवाहनं  
@@ -320,6 +364,13 @@ _विराटने कहा—_ ग्रन्थिक! मेरे प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरोपम! निनगॆ इदु इष्टवादरॆ नीनु बयसुव वेतनवन्नु तिळिसु. हयकर्म निनगॆ अनुरूपवादद्दल्ल ऎंदु ननगन्निसुत्तदॆ. राजनंतॆ हॊळॆयुत्तिरुव नीनु नन्न सम्मतनागिरुवॆ.
+
+सुंदरांग! निन्न ई दर्शनवु ननगॆ युधिष्ठिरन दर्शनक्कॆ समनागिदॆ. दोषरहितनाद आ पांडवनु सेवकरिल्लदे वनदल्लि हेगॆ वासिसुत्तिद्दानॆ? हेगॆ संतोषपडुत्तिद्दानॆ?””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +418,11 @@ _विराटने कहा—_ ग्रन्थिक! मेरे प�
 "Vaisampayana continued, 'That youth, like unto a chief of the Gandharvas, was treated thus respectfully by the delighted king Virata. And he conducted himself there in such a manner as to make himself dear and agreeable to all in the palace. And no one recognised him while living under Virata's protection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हागॆ आ गंधर्वराजसमनाद युवकनु हर्षित विराटराजनिंद सत्कृतनादनु. नगरदल्लि प्रियनू संतोषदायकनू आगि ओडाडुत्तिद्द अवनन्नु बेरॆ यारू गुरुतिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा स गन्धर्ववरोपमो युवा  
@@ -396,6 +452,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And it was in this manner then the sons of Pandu, the very sight of whom had never been fruitless, continued to live in the country of the Matsyas. And true to their pledge those lords of the earth bounded by her belt of seas passed their days of incognito with great composure notwithstanding their poignant sufferings.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीतियल्लि आ अमोघदर्शन पांडवरु मत्स्यराजन बळियल्लि वासिसुत्तिद्दरु. समुद्रपर्यंतवाद भूमिय ऒडॆयरु तम्म प्रतिज्ञॆगनुसारवागि तुंब दुःखितरागि आदरू समाधानचित्तरागि अज्ञातवासवन्नु माडुत्तिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं हि मत्स्ये न्यवसन्त पाण्डवा  
@@ -407,6 +468,11 @@ And it was in this manner then the sons of Pandu, the very sight of whom had nev
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जिनका दर्शन अमोघ है, वे पाण्डवगण इस प्रकार अपनी प्रतिज्ञाके अनुसार मत्स्यदेशमें रहने और एकाग्रतापूर्वक अज्ञातवासका समय व्यतीत करने लगे। वे सागरसे घिरी हुई सम्पूर्ण पृथ्वीके अधिपति होकर भी अत्यन्त कष्ट उठा रहे थे॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद विराटपर्वदल्लि वैराटपर्वदल्लि पुरप्रवेशदल्लि नकुलप्रवेशवॆन्नुव हन्नॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

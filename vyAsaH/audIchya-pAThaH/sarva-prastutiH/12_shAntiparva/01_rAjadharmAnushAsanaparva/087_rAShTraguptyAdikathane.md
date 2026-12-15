@@ -14,6 +14,11 @@ title_full = "087 राष्ट्रकी रक्षा तथा वृ�
 
 राष्ट्रकी रक्षा तथा वृद्धिके उपाय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राष्ट्रद रक्षणॆ मत्तु राष्ट्रद कोशसंग्रह (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "087 राष्ट्रकी रक्षा तथा वृ�
 "Yudhishthira said, 'How, O king, may a kingdom be consolidated, and how should it be protected? I desire to know this. Tell me all this, O bull of Bharata's race!'
 
 "Bhishma said, 'Listen to me with concentrated attention. I shall tell thee how a kingdom may be consolidated, and how also it may be protected. A headman should be selected for each village. Over ten villages (or ten headmen) there should be cone superintendent. Over two such superintendents there should be one officer (having the control, therefore, of twenty villages).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! नानु राष्ट्रद रक्षणॆ मत्तु राष्ट्रद संग्रहगळ कुरितु चॆन्नागि तिळिदुकॊळ्ळ बयसुत्तेनॆ. अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 Above the latter should be appointed persons under each of whom should be a century of villages; and above the last kind of officers, should be appointed men each of whom should have a thousand villages under his control.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राष्ट्ररक्षणॆ मत्तु राष्ट्रद संग्रहद कुरितु ऎल्लवन्नू चॆन्नागि हेळुत्तेनॆ. एकमनस्कनागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राष्ट्रगुप्तिं च ते सम्यग् राष्ट्रस्यैव तु संग्रहम्।  
@@ -85,6 +100,11 @@ _भीष्मजीने कहा—_ राजन्! अब मैं ब
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु ग्रामक्कॆ ऒब्ब अधिपतियिरबेकु. हत्तु ग्रामगळिगॆ इन्नॊब्ब अधिपतियिरबेकु. इप्पत्तु ग्रामगळिगॆ मत्तॊब्ब अधिपतियिरबेकु. नूरु ग्रामगळिगॆ बेरॊब्ब अधिपतियिरबेकु. साविर ग्रामगळिगॆ बेरॆये ऒब्ब अधिपतियिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,15 @@ _भीष्मजीने कहा—_ राजन्! अब मैं ब
 <details><summary>Ganguli</summary>
 
 The headman should ascertain the characteristics of every person in the village and all the faults also that need correction. He should report everything to the officer (who is above him and is) in charge of ten villages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ग्रामद अधिपतियु ग्रामद दोषगळन्नु परिपालिसबेकु. अवनु हत्तु ग्रामगळ अधिपतिगॆ मत्तु हत्तु ग्रामगळ अधिपतियु इप्पत्तु ग्रामगळ अधिपतिगॆ विषयगळन्नु क्रोढीकरिसि तिळिसुत्तिरबेकु. [^bmr_12_088_88_1]
+
+[^bmr_12_088_88_1]: प्रतिभावयेत्। ऎंब पाठांतरविदॆ.
+
+इप्पत्तु ग्रामगळ अधिपतियु तन्न ग्रामगळ जनरल्लि नडॆयुव विषयगळन्नु क्रोढीकरिसि ऎल्लवन्नू नूरु ग्रामगळ पालकनिगॆ निवेदिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,6 +182,11 @@ The headman should ascertain the characteristics of every person in the village 
 The latter, again, should report the same to the officer (who is above him and is) in charge of twenty villages. The latter, in his turn, should report the conduct of all the persons within his dominion to the officer (who is above him and is) in charge of a hundred villages. The village headman should have control over all the produce and the possessions of the village. Every headman should contribute his share for maintaining the lord of ten villages, and the latter should do the same for supporting the lord of twenty villages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कंदाय रूपदल्लि  बरुव ग्रामद उत्पत्ति-आहारपदार्थगळन्नु आ ग्रामद अधिपतियु तनगागि बळसिकॊंडु ऒंदु अंशवन्नु हत्तु ग्रामगळ अधिपतिगॆ कळुहिसबेकु. हत्तु ग्रामगळ अधिपतियु हीगॆ पडॆदुकॊंडिदुदरल्लि ऒंदु अंशवन्नु इप्पत्तु ग्रामगळ अधिपतिगॆ नीडबेकु. हीगॆये नूरुग्रामगळ मत्तु साविरग्रामगळ अधिपतिगळिगू कंदायवु सल्लबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानि ग्राम्याणि भोज्यानि ग्रामिकस्तान्युपाश्रियात्।  
@@ -184,6 +218,11 @@ The latter, again, should report the same to the officer (who is above him and i
 The lord of a hundred villages should receive every honour from the king and should have for his support a large village, O chief of the Bharatas, populous and teeming with wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! नूरु ग्रामगळ अध्यक्षनु ऒंदु संपद्भरित मत्तु जनसंकुलविरुव विशाल ग्रामद आदायवन्नु संपूर्णवागि पडॆदुकॊळ्ळलु अर्हनागुत्तानॆ. भारत! हीगॆ राजन राज्यवु अनेकर अधिकारक्कॆ ऒळपट्टिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रामं ग्रामशताध्यक्षो भोक्तुमर्हति सत्कृतः।  
@@ -213,6 +252,11 @@ The lord of a hundred villages should receive every honour from the king and sho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम सहस्रग्रामद अधिपतियु ऒंदु उपनगरद आदायवन्नु भोगिसलु अर्हनागुत्तानॆ. आदरॆ अवनु राष्ट्रियन गमनक्कॆ तंदु धान्य-हिरण्यगळन्नु भोगिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाखानगरमर्हस्तु सहस्रपतिरुत्तमः ॥ ८ ॥  
@@ -236,6 +280,11 @@ The lord of a hundred villages should receive every honour from the king and sho
 <details><summary>Ganguli</summary>
 
 Such a village, so assigned to a lord of hundred villages, should be, however, within the control of the lord of a thousand villages. That high officer, again, viz., the lord of a thousand villages, should have a minor town for his support.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ग्रामाधिपतिगळु ग्रामगळल्लि माडबेकाद कार्यगळन्नु धर्मज्ञनू आलस्यरहितनू आद सचिवनु नोडिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +317,11 @@ Such a village, so assigned to a lord of hundred villages, should be, however, w
 <details><summary>Ganguli</summary>
 
 He should enjoy the grain and gold and other possessions derivable from it. He should perform all the duties of its wars and other internal affairs pertaining to it. Some virtuous minister, with wrathfulness should exercise supervision over the administration affairs and mutual relations of those officers. In every town, again, there should be an officer for attending to every matter relating to his jurisdiction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नगर नगरदल्लियू नक्षत्रगळिगिंतलू उच्छ स्थानदल्लिरुव घोररूपद ग्रहदंतॆ ओर्व सर्वार्थचिंतकनु इरबेकु. ऎल्लरिगू निकटवर्तियागिद्दु ऎल्ल कार्यगळन्नू स्वयं परिशीलिसुत्तिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,6 +386,13 @@ Like some planet of dreadful form moving above all the asterisms below, the offi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मारुव बॆलॆ, प्रयाणद खर्चु, नौकरर वेतन मत्तु व्यापारिगळ योगक्षेमगळन्नु परिशीलिसि वाणिज्य तॆरिगॆयन्नु हाकबेकु. [^bmr_12_088_88_2]
+
+[^bmr_12_088_88_2]: इदक्कॆ मॊदलु भारतदर्शनदल्लि ई श्लोकगळिवॆ: तेषां वृत्थिं परिणयेत्कश्चिद्राष्ट्रेषु तच्चरः। जिघांसवः पापकामाः परस्वादयिनः शठाः। रक्षाभ्यधिकृता नाम तेभ्यो रक्षेदिमाः प्रजाः।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्रयं क्रयमध्वानं भक्तं च सपरिच्छदम् ॥ १३ ॥  
@@ -361,6 +422,11 @@ Like some planet of dreadful form moving above all the asterisms below, the offi
 <details><summary>Ganguli</summary>
 
 Such an officer should ascertain the conduct of those under him through his spies. Such high officers should protect the people from all persons of murderous disposition, all men of wicked deeds, all who rob other people of their wealth, and all who are full of deceit, and all of whom are regarded to be possessed by the devil.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पदार्थगळ उत्पत्तिगॆ बीळुव खर्चु, अवुगळ माराटद नंतर दॊरॆयुव लाभ, पदार्थद गुणमट्ट इवन्नु परिशीलिसि पदार्थगळ मेलॆ तॆरिगॆयन्नु हाकबेकु. पदार्थगळन्नु तयारिसुववरिगू आदाय तॆरिगॆयन्नु हाकबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -400,6 +466,11 @@ Such an officer should ascertain the conduct of those under him through his spie
 Taking note of the sales and the purchases, the state of the roads, the food and dress, and the stocks and profits of those that are engaged in trade, the king should levy taxes on them. Ascertaining on all occasions the extent of the manufactures, the receipts and expenses of those that are engaged in them, and the state of the arts, the king should levy taxes upon the artisans in respect of the arts they follow. The king, O Yudhishthira, may take high taxes, but he should never levy such taxes as would emasculate his people.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! राजनु पदार्थगळ उत्पत्ति, अदक्कॆ तगलुव वॆच्च, अवुगळिंद बरुव आदाय, क्रय-विक्रयगळिंद बरुव आदाय – इवुगळॆल्लवन्नू चॆन्नागि परिशीलिसि निव्वळ लाभक्कॆ अनुगुणवागि तॆरिगॆयन्नु हाकबेकु. ऎल्ल पदार्थगळ्गू ऒंदे विधद तॆरिगॆयन्नु हेरबारदु. कडिमॆ आदायविरुववनिगॆ कडिमॆ तॆरिगॆयन्नु, हॆच्चु आदायविरुववनिगॆ हॆच्चु तॆरिगॆयन्नु मत्तु हॆच्चु लाभ बरुव पदार्थगळिगॆ हॆच्चु तॆरिगॆयन्नु हाकबेकु. करभारदिंद प्रजॆगळ नाशवागदंतॆ राजनु नोडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्चावचकरा दाप्या महाराज्ञा युधिष्ठिर ॥ १५ ॥  
@@ -435,6 +506,11 @@ Taking note of the sales and the purchases, the state of the roads, the food and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळ फलवु दॊरकदिद्दरॆ यारू कर्मगळल्लि तॊडगुवुदिल्ल. कर्तनागि तन्न कर्मफलगळिगॆ भागियागुव रीतियल्लि कृषि-वाणिज्यगळल्लि तॊडगिरुव कर्तरिगॆ तम्म कर्म फलगळु दॊरॆयुव रीतियल्लि राजनु करगळन्नु हाकबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलं कर्म च निर्हेतु न कश्चित् सम्प्रवर्तते।  
@@ -466,6 +542,11 @@ Taking note of the sales and the purchases, the state of the roads, the food and
 <details><summary>Ganguli</summary>
 
 No tax should be levied without ascertaining the outturn and the amount of labour that has been necessary to produce it. Nobody would work or seek for outturns without sufficient cause. The king should, after reflection, levy taxes in such a way that he and the person who labours to produce the article taxed may both share the value.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+करवन्ने तॆगॆदुकॊळ्ळदे तन्नन्नु तानु हाळुमाडिकॊळ्ळलू बारदु. धनवन्नु बयसि कृषि-वाणिज्यादिगळल्लि तॊडगिरुववर मूलवन्नू नाशगॊळिसबारदु. अति आसॆय द्वारवन्नु मुच्चि यथोचित तॆरिगॆगळन्नु मात्रवे जनर मेलॆ हाकुवुदरिंद राजनु जनरिगॆ प्रियदर्शननागुत्तानॆ. प्रजॆगळ अदायवन्नु अतियागि कबळिसुववनॆंदु प्रख्यातनाद राजनन्नु प्रजॆगळु द्वेषिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +585,13 @@ No tax should be levied without ascertaining the outturn and the amount of labou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळु द्वेषिसुवर राजनिगॆ ऎल्लिय श्रेयस्सु? प्रजॆगळ प्रीतिगॆ पात्रनादवनु सुखियागुत्तानॆ. करुविगू हालन्नु बिट्टु हसुविनिंद हालन्नु करॆदुकॊळ्ळुवंतॆ बुद्धिवंत राजनु राष्ट्रवन्नु करॆदुकॊळ्ळबेकु. [^bmr_12_088_88_3]
+
+[^bmr_12_088_88_3]: नाप्रियो ऎंब पाठांतरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रद्विष्टस्य कुतः श्रेयो नाप्रियो लभते फलम्।  
@@ -531,6 +619,11 @@ The king should not, by his thirst, destroy his own foundations as also those of
 If the calf be permitted to suck, it grows strong, O Bharata, and bears heavy burthens. If, on the other hand, O Yudhishthira, the cow be milked too much, the calf becomes lean and fails to do much service to the owner.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! युधिष्ठिर! करुविगॆ बेकागुवष्टु हालन्नु बिट्टु करॆयुवुदरिंद आ बलिष्ठ करुवु पीडॆगळन्नु सहिसिकॊळ्ळबहुदु. युधिष्ठिर! करुवु दॊड्डदागि कार्यगळन्नु माडलु तॊडगिद नंतरवे चॆन्नागि हालन्नु करॆयबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भृतो वत्सो जातबलः पीडां सहति भारत।  
@@ -551,6 +644,11 @@ If the calf be permitted to suck, it grows strong, O Bharata, and bears heavy bu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राष्ट्रवन्नु अतियागि करॆदरॆ अदु याव महत्कार्यगळन्नू साधिसलारदु. लभिसिदष्टु आदायदल्लिये जीवन निर्वहणॆ माडुव राजनु राष्ट्रवन्नु अनुग्रहिसिदंतागुत्तदॆ. इदरिंद अवनु महाफलवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +680,13 @@ If the calf be permitted to suck, it grows strong, O Bharata, and bears heavy bu
 <details><summary>Ganguli</summary>
 
 Similarly, if the kingdom be drained much, the subjects fail to achieve any act that is great. That king who protects his kingdom himself and shows favour to his subjects (in the matter of taxes and imposts) and supports himself upon what is easily obtained, succeeds in earning many grand results. Does not the king then obtain wealth sufficient for enabling him to cope with his wants? The entire kingdom, in that case, becomes to him his treasury, while that which is his treasury becomes his bed chamber.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आपत्कालक्कॆंदु प्रजॆगळु इट्टुकॊंडिरुव धनवन्नु राजनु कसिदुकॊळ्ळबारदु. राष्ट्रवु कोशवन्नु अवलंबिसिरुत्तदॆ. ई कोशवु मनॆमनॆयल्लियू इरुत्तदॆ. [^bmr_12_088_88_4]
+
+[^bmr_12_088_88_4]: आपदर्थं च निर्यातं धनं त्विह विवर्धयेत्। ऎंब पाठांतरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -620,6 +725,11 @@ Similarly, if the kingdom be drained much, the subjects fail to achieve any act 
 If the inhabitants of the cities and the provinces be poor, the king should, whether they depend upon him immediately or mediately, show them compassion to the best of his power. Chastising all robbers that infest the outskirts, the king should protect the people of his villages and make them happy. The subjects, in the case, becoming sharers of the king's weal and woe, feel exceedingly gratified with him. Thinking, in the first instance, of collecting wealth, the king should repair to the chief centres of his kingdom one after another and endeavour to inspire his people with fright.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नगर मत्तु ग्रामीण जनरु नेरवागि अथवा मध्यस्थर मूलक राजन आश्रयवन्नु पडॆयनु बंदरॆ अवरॆल्लरन्नू यथाशक्तियागि अनुकंपदिंद नोडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरजानपदान् सर्वान् संश्रितोपश्रितांस्तथा ।  
@@ -652,6 +762,11 @@ If the inhabitants of the cities and the provinces be poor, the king should, whe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बाह्य जनरन्नु भेदिसि मध्यम रीतियल्लि अवरिंद तॆरिगॆयन्नु भोगिसबेकु. हीगॆ माडुवुदरिंद सुखित दुःखितराद जनरु कुपितरागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्यं जनं भेदयित्वा भोक्तव्यो मध्यमः सुखम्।  
@@ -680,6 +795,11 @@ If the inhabitants of the cities and the provinces be poor, the king should, whe
 <details><summary>Ganguli</summary>
 
 He should say unto them, 'Here, calamity threatens us. A great danger has arisen in consequence of the acts of the foe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळिंद धनवन्नु संग्रहिसुव मॊदले राजनु अदर अवश्यकतॆय कुरितु जनरिगॆ तिळिसबेकु. तन्न राष्ट्रदल्लि संचरिसि राष्ट्रक्किरुव भयवन्नु तोरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -720,6 +840,11 @@ He should say unto them, 'Here, calamity threatens us. A great danger has arisen
 There is every reason, however, to hope that the danger will pass away, for the enemy, like a bamboo that has flowered, will very soon meet with destruction. Many foes of mine, having risen up and combined with a large number of robbers, desire to put our kingdom into difficulties, for meeting with destruction themselves. In view of this great calamity fraught with dreadful danger, I solicit your wealth for devising the means of your protection. When the danger passes away, I will give you what I now take. Our foes, however, will not give back what they (if unopposed) will take from you by force.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई आपत्तु उत्पन्नवागिदॆ. परर आक्रमणद भयवुंटागिदॆ. बिदिरिनल्लि बिट्ट फलवु बिदिरन्ने नाशगॊळिसुवंतॆ शत्रुगळु दस्युगळॊंदिगॆ सेरि नम्म मेलॆ धाळियिडुत्तिद्दारॆ. नम्म राष्ट्रवन्नु ध्वंसमाडलु बयसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयमापत्समुत्पन्ना परचक्रभयं महत् ।  
@@ -747,6 +872,11 @@ There is every reason, however, to hope that the danger will pass away, for the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई घोर दारुण भयवु प्राप्तवागिरुवुदरिंद निम्मन्नु रक्षिसलोसुग निम्मिंद धनवन्नु प्रार्थिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्यामापदि घोरायां सम्प्राप्ते दारुणे भये।  
@@ -770,6 +900,11 @@ There is every reason, however, to hope that the danger will pass away, for the 
 <details><summary>Ganguli</summary>
 
 On the other hand (if unopposed), they will even slay all your relatives beginning with your very spouses. You certainly desire wealth for the sake of your children and wives. I am glad at your prosperity, and I beseech you as I would my own children. I shall take from you what it may be within your power to give me. I do not wish to give pain to any one. In seasons of calamity, you should, like strong bulls, bear such burthens. In seasons of distress, wealth should not be so dear to you. A king conversant with the considerations relating to Time should, with such agreeable, sweet, and complimentary words, send his agents and collect imposts from his people.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भयवु कळॆदुहोद नंतर अवॆल्लवन्नू निमगॆ हिंदिरुगिसुत्तेनॆ. शत्रुगळादरो नम्मन्नु सोलिसिदरॆ निम्मिंद धनवन्नु तॆगॆदुकॊंडु अदन्नु निमगॆ हिंदिरुगिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -797,6 +932,11 @@ On the other hand (if unopposed), they will even slay all your relatives beginni
 Pointing out to them the necessity of repairing his fortifications and of defraying the expenses of his establishment and other heads, inspiring them with the fear of foreign invasion, and impressing them with the necessity that exists for protecting them and enabling them to ensure the means of living in peace, the king should levy imposts upon the Vaisyas of his realm. If the king disregards the Vaisyas, they become lost to him, and abandoning his dominions remove themselves to the woods. The king should, therefore, behave with leniency towards them. The king, O son of Pritha, should always conciliate and protect the Vaisyas, adopt measures for inspiring them with a sense of security and for ensuring them in the enjoyment of what they possess, and always do what is agreeable to them. The king, O Bharata, should always act in such a way towards the Vaisyas that their productive powers may be enhanced. The Vaisyas increase the strength of a kingdom, improve its agriculture, and develop its trade.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरू मॊदल्गॊंडु अवरु नम्मॆल्लरन्नू नाशपडिसुत्तारॆ. पुत्र-कळत्र-मित्रर रक्षणॆगागि नीवु संग्रहिसिट्ट धनवन्नु ईग ननगॆ कॊडिरॆंदु प्रार्थिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कलत्रमादितः कृत्वा सर्वं वो विनशेदिति।  
@@ -817,6 +957,11 @@ Pointing out to them the necessity of repairing his fortifications and of defray
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगन अभिवृद्धियिंद संतोषपडुवंतॆ नानु निम्म प्रभाववन्नु नोडि संतोषपडुत्तिद्देनॆ. राष्ट्रक्कॆ पीडॆयुंटागद रीतियल्लि निम्मिंद यथाशक्ति पडॆदुकॊंडु अनुग्रहिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नन्दामि वः प्रभावेण पुत्राणामिव चोदये।  
@@ -836,6 +981,11 @@ Pointing out to them the necessity of repairing his fortifications and of defray
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलिष्ठ ऎत्तु दुर्गम स्थळदल्लियू भारवन्नु हॊरुवंतॆ नीवॆल्लरू देशक्कॊदगिद आपत्तिनल्लि भारवन्नु हॊरबेकु. आपत्तिनल्लि धनद मेलिन व्यामोहदिंद कार्यवन्नु कैगॊळ्ळबेडि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -862,6 +1012,11 @@ Pointing out to them the necessity of repairing his fortifications and of defray
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समयज्ञानविरुववनु इदरंतॆ स्नेहयुक्त अनुनयपूर्ण सुमधुर मातुगळिंद प्रजॆगळन्नु ऒप्पिसि तन्न सैनिकरन्नु धनसंग्रहक्कागि प्रजॆगळ मनॆगळिगॆ कळुहिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति वाचा मधुरया श्लक्ष्णया सोपचारया।  
@@ -881,6 +1036,11 @@ Pointing out to them the necessity of repairing his fortifications and of defray
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रचार, भृत्यभरण, गो-ग्रामगळिगॆ इरुव भयवन्नु होगलाडिसि योगक्षेमवन्नुंटुमाडुवुदु – ई कारणगळन्नु हेळि धनिक वैश्यरिंद तॆरिगॆयन्नु तॆगॆदुकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -912,6 +1072,11 @@ Pointing out to them the necessity of repairing his fortifications and of defray
 A wise king, therefore, should always gratify them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपेक्षिसिदरॆ गोधनिक वैश्यरु अरण्यक्कॆ होगि नाशवागिबिडुत्तारॆ. आदुदरिंद अवरॊंदिगॆ विशेषवागि मृदुपूर्वकवागि व्यवहरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपेक्षिता हि नश्येयुर्गोमिनोऽरण्यवासिनः ।  
@@ -931,6 +1096,11 @@ A wise king, therefore, should always gratify them.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! सांत्वन, रक्षणॆ, दान, व्यवहारगळिगॆ सरियाद व्यवस्थॆ मत्तु बहुमानगळिंद वैश्यरॊंदिगॆ विश्वासदिंदिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -955,6 +1125,11 @@ A wise king, therefore, should always gratify them.
 <details><summary>Ganguli</summary>
 
 Acting with heedfulness and leniency, he should levy mild imposts upon them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैश्यरिगॆ अवर श्रमक्कॆ तक्कुदाद फलवन्नु कॊडुत्तले इरबेकु. एकॆंदरॆ अवरु व्यवहार कृषिगळिंद राष्ट्रवन्नु वृद्धिगॊळिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -982,6 +1157,11 @@ Acting with heedfulness and leniency, he should levy mild imposts upon them.
 It is always easy to behave with goodness towards the Vaisyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद बुद्धिवंत राजनु प्रयत्नपट्टु वैश्यरॊंदिगॆ प्रीतियन्नु बॆळॆसिकॊळ्ळबेकु. दयवंतनू अप्रमत्तनू आगिद्दुकॊंडु मृदुवाद तॆरिगॆगळन्नु अवरिंद तॆगॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् गोमिषु यत्नेन प्रीतिं कुर्याद् विचक्षणः।  
@@ -1007,6 +1187,11 @@ It is always easy to behave with goodness towards the Vaisyas.
 There is nothing productive of greater good to a kingdom, O Yudhishthira, then the adoption of such behaviour towards the Vaisyas of the realm.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! अय्या! वैश्यरु ऎल्लकडॆयू क्षेमदिंद सुलभवागि संचरिसुवंतिरबेकु. राजनादवनिगॆ इदक्कॆ समनाद मत्तु इदक्किंतलू हॆच्चिन हितकर कार्यवु बेरॆ यावुदू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वत्र क्षेमचरणं सुलभं नाम गोमिषु।  
@@ -1016,6 +1201,11 @@ There is nothing productive of greater good to a kingdom, O Yudhishthira, then t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर! राजाको वैश्योंके लिये ऐसा प्रबन्ध करना चाहिये, जिससे वे देशमें सब ओर कुशलपूर्वक विचरण कर सकें। राजाके लिये इससे बढ़कर हितकर काम दूसरा नहीं है॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि राष्ट्रगुप्त्यादिकथन ऎन्नुव ऎंभत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

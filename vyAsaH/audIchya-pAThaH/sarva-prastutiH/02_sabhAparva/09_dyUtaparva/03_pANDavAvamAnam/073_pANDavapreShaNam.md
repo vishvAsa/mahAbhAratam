@@ -20,6 +20,11 @@ title_full = "073 धृतराष्ट्रका युधिष्ठि�
 
 धृतराष्ट्रका युधिष्ठिरको सारा धन लौटाकर एवं समझा-बुझाकर इन्द्रप्रस्थ जानेका आदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+एनु माडबेकॆंदु केळलु (1) धृतराष्ट्रनु युधिष्ठिरनिगॆ इंद्रप्रस्थक्कॆ मरळि, दुर्योधनादिगळ विरुद्ध वैरवन्नु साधिसदे, वृद्ध गांधारि मत्तु राजनन्नु गौरविसिकॊंडु, निन्न राज्यवन्नु आळु ऎंदु सलहॆयन्नु नीडुवुदु (2-15). युधिष्ठिरनु द्रौपदि मत्तु तम्मंदिरॊडनॆ रथगळन्नेरि इंद्रप्रस्थद कडॆ प्रयाणिसिदुदु (16-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "073 धृतराष्ट्रका युधिष्ठि�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said,--'O king, thou art our master. Command us as to what we shall do. O Bharata, we desire to remain always in obedience to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! ईग नावु एनु माडबेकु? नमगॆ आज्ञापिसु. नीनु नम्म ऒडॆय. भारत! नित्यवू नावु निन्न शासनदंतॆ नडॆदुकॊळ्ळलु बयसुत्तेवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,11 @@ _युधिष्ठिर बोले—_ राजन्! आप हमा�
 "Dhritarashtra replied.--'O Ajatasatru, blest be thou. Go thou in peace and safety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “अजातशत्रु! निनगॆ मंगळवागलि! शांति मत्तु सुखदिंद होगु. निनगॆ अनुज्ञॆयिदॆ. निन्न राज्यवन्नु धनदॊंदिगॆ आळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रो भद्रं ते अरिष्टं स्वस्ति गच्छत।  
@@ -106,6 +121,11 @@ _धृतराष्ट्रने कहा—_ अजातशत्रो!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ई वृद्धनु निनगॆ नीडुव सलहॆयन्नु हृदयक्कॆ तॆगॆदुको. एकॆंदरॆ इदु निश्चयवागियू परम श्रेयस्सिगॆ पथ्य.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +152,11 @@ _धृतराष्ट्रने कहा—_ अजातशत्रो!
 Commanded by me, go, rule thy own kingdom with thy wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! महाप्राज्ञ! मगने! निनगॆ धर्मगळ सूक्ष्म गतियु तिळिदिदॆ. विनीतनागिरुवॆ मत्तु वृद्धर सेवॆ माडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेत्थ त्वं तात धर्माणां गतिं सूक्ष्मां युधिष्ठिर।  
@@ -151,6 +176,11 @@ Commanded by me, go, rule thy own kingdom with thy wealth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎल्लि बुद्धियिदॆयो अल्लि शांतियिरुत्तदॆ. शांतनागि होगु. कट्टिगॆयल्लदुदन्नु शस्त्रवु कडियुवुदिल्ल. कट्टिगॆय मेलॆ मात्र शस्त्रवन्नु प्रयोगिसबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +213,11 @@ Commanded by me, go, rule thy own kingdom with thy wealth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम पुरुषनु वैरत्ववन्नु तिळिदिरुवुदिल्ल. गुणगळन्नु नोडुत्तानॆ, अवगुणगळन्नल्ल मत्तु विरोधवन्नु साधिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +253,11 @@ Commanded by me, go, rule thy own kingdom with thy wealth.
 <details><summary>Ganguli</summary>
 
 And, O child, take to heart this command of an old man, this wholesome advice that I give, and which is even a nutritive regimen. O Yudhishthira, O child, thou knowest the subtle path of morality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! नराधमरु मात्र मातनाडुवाग अपमान माडुत्तारॆ. आदरॆ उत्तम पुरुषरु हेळदे इद्द अथवा हेळिद यावुदे अहित मातुगळिगॆ प्रतिक्रियॆ तोरिसदे सहिसिकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -257,6 +297,11 @@ And, O child, take to heart this command of an old man, this wholesome advice th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संतरु सुकृतगळन्नु मात्र नॆनपिनल्लिट्टुकॊळ्ळुत्तारॆ मत्तु गुरुतिसुत्तारॆ. द्वेषदल्लि माडिदवुगळन्नल्ल. एकॆंदरॆ अवरिगॆ तम्म मेलॆये विश्वासविरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्मरन्ति सुकृतान्येव न वैराणि कृतान्यपि।  
@@ -285,6 +330,11 @@ And, O child, take to heart this command of an old man, this wholesome advice th
 <details><summary>Ganguli</summary>
 
 Possessed of great wisdom, thou art also humble, and thou waitest also upon the old.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई सत्समागमदल्लि नीनु गौरवयुतवागि नडॆदुकॊंडिद्दीयॆ. मगने! दुर्योधनन कॆट्ट वर्तनॆगळन्नु हृदयक्कॆ तॆगॆदुकॊळ्ळबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +366,11 @@ Possessed of great wisdom, thou art also humble, and thou waitest also upon the 
 <details><summary>Ganguli</summary>
 
 Where there is intelligence, there is forbearance. Therefore, O Bharata, follow thou counsels of peace. The axe falleth upon wood, not upon stone. (Thou art open to advice, not Duryodhana). They are the best of men that remember not the acts of hostility of their foes; that behold only the merits, not the faults, of their enemies; and that never enter into hostilities themselves. They that are good remember only the good deeds of their foes and not the hostile acts their foes might have done unto them. The good, besides, do good unto others without expectation of any good, in return. O Yudhishthira, it is only the worst of men that utter harsh words in quarrelling; while they that are indifferent reply to such when spoken by others. But they that are good and wise never think of or recapitulate such harsh words, little caring whether these may or may not have been uttered by their foes. They that are good, having regard to the state of their own feelings, can understand the feelings of others, and therefore remember only the good deeds and not the acts of hostility of their foes. Thou hast acted even as good men of prepossessing countenance do, who transgress not the limits of virtue, wealth, pleasure and salvation. O child, remember not the harsh words of Duryodhana. Look at thy mother Gandhari and myself also, if thou desirest to remember only what is good. O Bharata, look at me, who am thy father unto you and am old and blind, and still alive.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! निन्न ऋणाकांक्षिगळागि उपस्थितरिरुव ई वृद्धरू अंधरू आद निन्न तायि गांधारि मत्तु तंदॆ नन्नन्नु नोडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +405,13 @@ Where there is intelligence, there is forbearance. Therefore, O Bharata, follow 
 <details><summary>Ganguli</summary>
 
 It was for seeing our friends and examining also the strength and weakness of my children, that I had, from motives of policy, suffered this match at dice to proceed. O king those amongst the Kurus that have thee for their ruler, and the intelligent Vidura conversant with every branch of learning for their counsellor, have, indeed, nothing to grieve for.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मित्ररन्नु मत्तु पुत्रर बलाबलवन्नु नोडुवुदक्कोस्कर नानु ई द्यूतवन्नु एर्पडिसिद्दॆ.
+
+राजन्! निन्न अनुशासनदल्लिरुव कुरुगळ मत्तु धीमंत सर्वशास्त्रविशारद मंत्रि विदुरन कुरितु शोकिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -389,6 +451,13 @@ It was for seeing our friends and examining also the strength and weakness of my
 In thee is virtue, in Arjuna is patience, in Bhimasena is prowess, and the twins, those foremost of men, is pure reverence for superiors. Blest be thou, O Ajatasatru. Return to Khandavaprastha, and let there be brotherly love between thee and thy cousins. Let thy heart also be ever fixed on virtue.'"
 
 Vaisampayana continued,--"That foremost of the Bharatas--king Yudhishthira the just--then, thus addressed by his uncle, having gone through every ceremony of politeness, set out with his brothers for Khandavaprastha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लि धर्मविदॆ. अर्जुननल्लि वीर्यविदॆ. भीमसेननल्लि पराक्रमविदॆ मत्तु यमळरल्लि श्रद्धॆ, गुरु-हिरियर शुश्रूषॆयिदॆ.
+
+अजातशत्रु! निनगॆ मंगळवागलि! खांडवप्रस्थवन्नु सेरु. निन्न भ्रातृगळल्लि निनगॆ सौहार्दत्व इरलि मत्तु निन्न मनस्सु धर्मदल्लि नॆलॆसिरलि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +501,11 @@ Vaisampayana continued,--"That foremost of the Bharatas--king Yudhishthira the j
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भरतश्रेष्ठ धर्मराज युधिष्ठिरनु ई मातुगळॆल्लवन्नू गौरवान्वितवागि ऒप्पिकॊंडु भ्रातृगळ सहित हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो भरतश्रेष्ठ धर्मराजो युधिष्ठिरः।  
@@ -462,6 +536,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 And accompanied by Draupadi and ascending their cars which were all of the hue of the clouds, with cheerful hearts they all set out for that best of cities called Indraprastha."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु मेघदंतॆ गर्जिसुव रथगळन्नेरि कृष्णॆय सहित हृष्ठमनस्करागि उत्तम पुर इंद्रप्रस्थद कडॆ हॊरटरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते रथान् मेघसंकाशानास्थाय सह कृष्णया।  
@@ -471,6 +550,13 @@ And accompanied by Draupadi and ascending their cars which were all of the hue o
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे मेघके समान शब्द करनेवाले रथोंपर द्रौपदीके साथ बैठकर प्रसन्नमनसे नगरोंमें उत्तम इन्द्रप्रस्थको चल दिये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि इंद्रप्रस्थक्कॆ युधिष्ठिरन प्रयाण ऎन्नुव अरवत्तैदनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-1/18, उपपर्वगळु-27/100, अध्यायगळु-290/1995, श्लोकगळु-9348/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

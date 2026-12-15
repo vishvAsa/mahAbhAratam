@@ -15,6 +15,11 @@ title_full = "158 नर-नारायण-आश्रमसे वृषप�
 
 नर-नारायण-आश्रमसे वृषपर्वाके यहाँ होते हुए राजर्षि आर्ष्टिषेणके आश्रमपर जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननन्नु ऎदुरुगॊळ्ळलु श्वेतगिरिगॆ प्रयाणिसि वृषपर्वनल्लि तंगिदुदु (1-18). वृषपर्वनल्लि ब्राह्मणरु मत्तु सेवकरन्निरिसि मुंदुवरॆदुदु (19-25). गंधमादन पर्वतद वर्णनॆ (26-90).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "158 नर-नारायण-आश्रमसे वृषप�
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "On that Rakshasa having been slain, that lord, the royal son of Kunti, returned to the hermitage of Narayana and began to dwell there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ राक्षसनन्नु कॊंदनंतर प्रभु राज कौंतेयनु पुनः नारायणाश्रमक्कॆ होगि अल्लि वासिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _वैशम्पायनजी कहते हैं—_ उस राक�
 And once on a time, remembering his brother Jaya (Arjuna), Yudhishthira summoned all his brothers, together with Draupadi and said these words, 'We have passed these four years peacefully ranging the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु दिन अवनु द्रौपदिय सहित ऎल्ल तम्मंदिरन्नू सेरिसि, तम्म जयनन्नु नॆनपिसिकॊळ्ळुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स समानीय तान् सर्वान् भ्रातॄनित्यब्रवीद् वचः।  
@@ -89,6 +104,11 @@ And once on a time, remembering his brother Jaya (Arjuna), Yudhishthira summoned
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नावु वनदल्लि संतोषदिंद तिरुगाडुत्ता नाल्कु वर्षगळु कळॆदु होदवु. ऐदनॆय वर्षदल्लि तन्न उद्देशगळन्नु पूरैसिद नंतर पर्वतराज, श्रेष्ठ श्वेतशिखरक्कॆ बीभत्सुवु बरुववनिद्दानॆ. नावू कूड अवनन्नु भेटिमाडुव उद्देशदिंद अल्लिगॆ होगिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +183,11 @@ It hath been appointed by Vibhatsu that about the fifth year he will come to tha
 And we also, eagerly anxious of meeting him on his arrival have made up our minds to repair thither. Partha of unrivalled prowess hath appointed with me, saying, 'I shall remain abroad for five years, with the object of learning military science.' In the place like unto the region of the gods, shall we behold the wielder of Gandiva, arrive after having obtained the weapons.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमित तेजस्वि पार्थनु ऐदु वर्षगळ काल विद्यार्थियागि वासिसुत्तेनॆ ऎंदु नन्नॊंदिगॆ हिंदॆ मातुकॊट्टिद्द.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि च कृतोद्देशः समागमदिदृक्षुभिः।  
@@ -195,6 +220,11 @@ And we also, eagerly anxious of meeting him on his arrival have made up our mind
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि नावु देवलोकदिंद अस्त्रगळन्नु पडॆदु ई लोकक्कॆ हिंदिरुगुव अरिंदम गांडीवधन्वियन्नु नोडुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -230,6 +260,11 @@ And we also, eagerly anxious of meeting him on his arrival have made up our mind
 Having said this, the Pandava summoned the Brahmanas, and the sons of Pritha having gone round the ascetics of rigid austerities and thereby pleased them, informed them of the matter mentioned above. Thereupon the Brahmanas gave their assent, saying, 'This shall be attended by prosperity and welfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि पांडवनु ऎल्ल ब्राह्मणरन्नू करॆदु आ तपस्विगळिगॆ कारणवन्नु तिळिसि अवरॊंदिगॆ आलोचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणं चैव तत् तेषामाचचक्षे तपस्विनाम्।  
@@ -253,6 +288,11 @@ Having said this, the Pandava summoned the Brahmanas, and the sons of Pritha hav
 <details><summary>Ganguli</summary>
 
 O foremost of the Bharatas, these troubles shall result in happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनु आ उग्रतपस्विगळिगॆ प्रदक्षिणॆ माडलु अवरु संतोषगॊंडु अदु मंगळकरवू कुशलवू आदुदॆंदु अनुमोदिसिदरु: “भरतर्षभ! कष्टगळु बेगने सुखगळागि फलिसुत्तवॆ. धर्मज! क्षात्रधर्मद प्रकार नडॆदु नीनु ई भूमियन्नु परिपालिसुत्तीयॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +325,11 @@ O foremost of the Bharatas, these troubles shall result in happiness.
 <details><summary>Ganguli</summary>
 
 O pious one, gaining the earth by the Kshatriya virtue, thou shall govern it.' Then in obedience to these words of the ascetics, that represser of foes, Yudhishthira, set out with his brothers and those Brahmanas, followed by the Rakshasa and protected by Lomasa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राज परंतपनु तपस्विगळ मातन्नु स्वीकरिसि, विप्ररु मत्तु तम्मंदिरॊंदिगॆ, द्रौपदियन्नॊडगूडि, घटोत्कचने मॊदलाद राक्षसरु हिंबालिसि बरुत्तिरलु, लोमशन रक्षणॆयल्लि हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +367,11 @@ O pious one, gaining the earth by the Kshatriya virtue, thou shall govern it.' T
 And that one of mighty energy, and of staunch vows, with his brothers, at places went on foot and at others were carried by the Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु दूर काल्नडिगॆयल्लि होदरॆ, इन्नु कॆलवु दूर अल्लल्लि आ महातेजस्वि सुव्रतनु सहोदररॊंदिगॆ राक्षसरन्नेरि प्रयाणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्वचित् पद्भ्यां ततोऽगच्छद्‌ राक्षसैरुह्यते क्वचित्।  
@@ -353,6 +403,11 @@ And that one of mighty energy, and of staunch vows, with his brothers, at places
 Then king Yudhishthira, apprehending many troubles, proceeded towards the north abounding in lions and tigers and elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर तन्न बहळ कष्टगळ कुरितु चिंतिसुत्ता राज युधिष्ठिरनु सिंह, हुलि मत्तु आनॆगळ गुंपुगळिंद कूडिद उत्तर दिक्किगॆ प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा बहून् क्लेशान्‌ विचिन्तयन्।  
@@ -378,6 +433,11 @@ Then king Yudhishthira, apprehending many troubles, proceeded towards the north 
 <details><summary>Ganguli</summary>
 
 And beholding on the way the mountain Mainaka and the base of the Gandhamadana and that rocky mass Sweta and many a crystal rivulet higher and higher up the mountain, he reached on the seventeenth day the sacred slopes of the Himalayas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कैलास मत्तु मैनाक पर्वतगळन्नु, गंधमादन पर्वतद बुडवन्नू, कल्लुबंडॆगळ राशियंतिरुव मेरुपर्वतद शिखरवन्नू, मंगळकर नदिगळन्नू नोडुत्ता हदिनेळने दिनदल्लि पुण्य हिमालयद तप्पलिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +474,13 @@ And beholding on the way the mountain Mainaka and the base of the Gandhamadana a
 <details><summary>Ganguli</summary>
 
 And, O king, not far from the Gandhamadana, Pandu's son beheld on the sacred slopes of the Himavan covered with various trees and creepers the holy hermitage of Vrishaparva surrounded by blossoming trees growing near the cascades. And when those repressers of foes, the sons of Pandu, had recovered from fatigue, they went to the royal sage, the pious Vrishaparva and greeted him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! गंधमादनद हत्तिर हिमालयद मडिलल्लि हरियुत्तिरुव पुण्य नदिय अंचिनल्लि हुट्टिद नाना द्रुमलतॆगळिंद सुत्तुवरॆयल्पट्ट, वृषपर्वन पुण्यकर आश्रमवन्नु पांडवरु कंडरु.
+
+अरिंदम पांडवरु राजर्षि वृषपर्वनल्लिगॆ होगि अवनन्नु अभिनंदिसि अल्लि आयासवन्नु कळॆदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +522,11 @@ And, O king, not far from the Gandhamadana, Pandu's son beheld on the sacred slo
 And that royal sage received with affection those foremost of Bharatas, even as his own sons. And those repressers of foes passed there seven nights, duly regarded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजर्षियु भरतर्षभरन्नु मक्कळंतॆ बरमाडिकॊंडनु मत्तु आ अरिंदमरु अल्लि सत्कृतरागि एळुरात्रिगळु तंगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यनन्दत् स राजर्षिः पुत्रवद् भरतर्षभान्।  
@@ -478,6 +550,11 @@ And that royal sage received with affection those foremost of Bharatas, even as 
 <details><summary>Ganguli</summary>
 
 And when the eighth day came, taking the permission of that sage celebrated over the worlds, they prepared to start on their journey.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎंटने दिन बंदाग आ लोकविश्रुत ऋषि वृषपर्वनॊंदिगॆ विचारमाडि प्रयाण बॆळॆसलु निर्धरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +583,11 @@ And when the eighth day came, taking the permission of that sage celebrated over
 <details><summary>Ganguli</summary>
 
 And having one by one introduced unto Vrishaparva those Brahmanas, who, duly honoured, remained in his charge as friends; and having also entrusted the highsouled Vrishaparva with their remaining robes, the sons of Pandu, O king, left in the hermitage of Vrishaparva their sacrificial vessels together with their ornaments and jewels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिरुगि बरुववरॆगॆ प्रतियॊब्ब ब्राह्मणनन्नू नॆंटरंतॆ सत्कृतरन्नागिसि इट्टुकॊळ्ळलु अवरन्नु वृषपर्वनिगॆ ऒप्पिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +627,15 @@ And having one by one introduced unto Vrishaparva those Brahmanas, who, duly hon
 And wise and pious and versed in every duty and having a knowledge of the past as well as the future, that one gave instructions unto those best of the Bharatas, as unto his own sons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर पांडवरु तम्म उत्तम उडुपुगळन्नू सुंदर आभरणगळन्नू वृषपर्वन आ आश्रमदल्लि इरिसिदरु.
+
+भूत-भविष्यगळन्नु अरितिद्द, कुशलनू सर्वधर्मविदुवू आद आ धर्मज्ञनु मक्कळंतिद्द भरतर्षभरिगॆ उपदेश नीडिदनु.
+
+अवनिंद बीळ्कॊंडु आ महात्म वीररु कृष्णॆयॊंदिगॆ मत्तु महात्म ब्राह्मणरॊंदिगॆ उत्तर दिक्किनल्लि हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतीतानागते विद्वान् कुशलः सर्वधर्मवित् ॥ २६ ॥  
@@ -575,6 +666,11 @@ And wise and pious and versed in every duty and having a knowledge of the past a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपति वृषपर्वनु पांडवरन्नु महातेजस्वि ब्राह्मणरिगॆ ऒप्पिसि आ कौंतेयरन्नु तन्न शुभ आशीर्वादगळॊंदिगॆ अनुसंधिसि, हॊरट अवरन्नु हिंबालिसि अवरिगॆ दारियन्नु तोरिसि हिंदिरुगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +706,11 @@ And wise and pious and versed in every duty and having a knowledge of the past a
 Then taking his permission those high-souled ones set out towards the north.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यविक्रम कौंतेय युधिष्ठिरनु तन्न तम्मंदिरॊडनॆ नाना मृगगणगळिंद कूडिद दारियन्नु हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नानामृगगणैर्जुष्टं कौन्तेयः सत्यविक्रमः ।  
@@ -641,6 +742,11 @@ Then taking his permission those high-souled ones set out towards the north.
 And as they set out the magnanimous Vrishaparva followed them to a certain distance. Then having entrusted the Pandavas unto the care of the Brahmanas and instructed and blessed them and given directions concerning their course, Vrishaparva of mighty energy retraced his steps.
 
 "Then Kunti's son, Yudhishthira of unfailing prowess, together with his brothers, began to proceed on foot along the mountain path, inhabited by various kinds of beasts. And having dwelt at the mountain slopes, densely overgrown with trees, Pandu's son on the fourth day reached the Sweta mountain, like unto a mighty mass of clouds, abounding in streams and consisting of a mass of gold and gems. And taking the way directed by Vrishaparva, they reached one by one the intended places, beholding various mountains.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाना वृक्षगळिंद सुत्तुवरॆयल्पट्ट गिरिकंदरगळल्लि तंगुत्ता नाल्कनॆय दिन पांडवरु श्वेत पर्वतक्कॆ बंदरु. आ शुभ शैलवु महा मोडदंतॆ तोरुत्तित्तु. यथेच्छ नीरिनिंद तुंबित्तु. मणिकांचनगळिंद सुंदरवागित्तु मत्तु अनेक शिखरगळन्नु हॊंदित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -686,6 +792,13 @@ And as they set out the magnanimous Vrishaparva followed them to a certain dista
 And over and over they passed with ease many inaccessible rocks and exceedingly impassable caves of the mountain. And Dhaumya and Krishna and the Parthas and the mighty sage Lomasa went on in a body and none grew tired.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृशपर्वनु हेळिद्द दारियन्ने हिडिदु विविध पर्वतगळन्नु नोडुत्ता सुखदिंद इन्नू मेलिन पर्वतगळन्नु, परम दुर्गम गुहॆगळन्नू, बहळष्टु दुर्गगळन्नू दाटि मुंदुवरॆदरु.
+
+धौम्य, कृष्णॆ, पार्थरु, मत्तु महानृषि लोमश ऒट्टिगॆ अल्लियवरॆगॆ एनू आयासविल्लदे बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपर्युपरि शैलस्य गुहाः परमदुर्गमाः।  
@@ -710,6 +823,11 @@ And over and over they passed with ease many inaccessible rocks and exceedingly 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महावीररु मृगपक्षिगळिंद कूडिद्द, नाना पक्षि संकुलगळिंद कूडिद्द, रॆंबॆयिंद रॆंबॆगॆ हारुत्तिद्द मंगगळ गुंपुगळिंद कूडिद्द, सुमनोहरवाद, पुण्य पद्मगळिंदिरुव सरोवरगळिरुव, मत्तु दट्ट अरण्यदिंद कूडिद्द महागिरि मान्यवंतवन्नु तलुपिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते मृगद्विजसंघुष्टं नानाद्रुमलतायुतम् ।  
@@ -731,6 +849,11 @@ And over and over they passed with ease many inaccessible rocks and exceedingly 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर किंपुरुषर वासस्थानवाद, सिद्धचारणरु सेविसुव गंधमादन पर्वतवन्नु नोडि, अवर रोमगळु निमिरि निंतवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -755,6 +878,11 @@ And over and over they passed with ease many inaccessible rocks and exceedingly 
 <details><summary>Ganguli</summary>
 
 And those highly fortunate ones arrived at the sacred and mighty mountain resounding with the cries of birds and beasts and covered with various trees and creepers and inhabited by monkeys, and romantic and furnished with many lotus-lakes and having marshes and extensive forests.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि विद्याधररु मत्तु किन्नरियरु अलॆदाडुत्तिद्दरु. आनॆ सिंहगळ हिंडुगळु, मत्तेरिद शरभगळु, मृदुनिनादगैयुव इन्नू इतर मृगगळिंद कूडिद्द आ गंधमादन वनवु नंदनवनदंतित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -784,6 +912,11 @@ And those highly fortunate ones arrived at the sacred and mighty mountain resoun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुविन वीर मक्कळु मनस्सु-हृदयगळिगॆ आनंद नीडुव आ शुभ अरण्य काननवन्नु संतोषदिंद क्रमेणवागि प्रवेशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -833,6 +966,11 @@ And then with their down standing erect, they saw the mountain Gandhamadana, the
 And the war-like sons of Pandu gradually entered into the forest of the Gandhamadana, like unto the Nandana gardens, delightful to the mind and heart and worthy of being inhabited and having beautiful groves. And as those heroes entered with Draupadi and the high-souled Brahmanas, they heard notes uttered by the mouths of birds, exceedingly sweet and graceful to the ear and causing delight and dulcet and broken by reason of excess of animal spirits. And they saw various trees bending under the weight of fruits in all seasons, and ever bright with flowers--such as mangoes and hog-plums and bhavyas and pomegranates, citrons and jacks and lakuchas and plantains and aquatic reeds and parvatas and champakas and lovely kadamvas and vilwas, wood-apples and rose-apples and kasmaris and jujbes and figs and glomerous figs and banians and aswatthas and khirikas and bhall atakas and amalkas and bibhitakas and ingudas and karamardas and tindukas of large fruits--these and many others on the slopes of the Gandhamadana, clustered with sweet and nectarine fruits.
 
 And besides these, they beheld champakas and asokas and ketakas and vakulas and punnagas and saptaparnas and karnikaras, and patals, and beautiful kutajas and mandaras, and lotuses, and parijatas, and kovidaras and devadarus, and salas, and palmyra palms, and tamalas, and pippalas, and salmalis and kinsukas, and singsapas, and saralas and these were inhabited by Chakoras, and wood-peckers and chatakas, and various other birds, singing in sweet tones pleasing to the ear. And they saw lakes beautiful on all sides with aquatic birds, and covered all around with kumudas, and pundarikas, and kokanadas, and utpalas, and kalharas, and kamalas and thronged on all sides with drakes and ruddy geese, and ospreys, and gulls and karandavas, and plavas, and swans, and cranes, and shags, and other aquatic birds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदि मत्तु महात्म ब्राह्मणरॊंदिगॆ आ वीररु प्रीतियन्नु हुट्टिसुव, सिहियाद, मधुरवाद, शुभवाद, किवितुंबुव, सुमधुर हक्किगळ निनादगळन्नु केळिदरु. हण्णुगळ भारदिंद बग्गिरुव ऎल्ल कालगळल्लियू हण्णुगळिंद तुंबिरुव, ऎल्ल कालगळल्लियू हूवुगळिंद तुंबिरुव मरगळन्नु –मावु, आम्रतक (हलसु), तॆंगु, तिंदुक, मुंजातक, मादल, अंजूर, दाळिंबॆ, सीबॆ, खर्जूर, द्राक्षि, हुणिसॆ, निंबॆ, बेवु, बिल्व, कपित्थ (बेल), नेरळॆ, पारावत, काश्मरी, बदरी, प्लक्ष, उदुंबर (अत्ति), आल, अश्वत्थ, क्षीरिक, भल्लतक, आमलक (नॆल्लि), हरीतक, बिभीतक, इंगुद, तिंदुक, करमर्त इवे मॊदलाद नाना जातिय अमृतसदृश फलभरित मर-गिडगळन्नु आ गंधमादन पर्वतद कणिवॆगळल्लि नोडिदरु. हागॆये हूगळिंद तुंबिद चंपक, अशोक, पुन्नाग, केदगॆ, वकुल, सप्तपर्ण, कर्णिकार, पाटल, कुटज, मंदार, इंदीवर, पारिजात, कोविदार, देवदारु, शाल, ताल, तमाल, पिप्पल, हिंगुक, शाल्मली, किंशुक, शिंशुप, सरल मुंताद साविरारु जातिय पुष्पवृक्षगळन्नू नोडिदरु. अल्लि अगणित संख्यॆयल्लिद्द चकोर, शतपत्र, भृंगराज, गिणि, कोकिल, कलविंड (गुब्बच्चि), हारीत, जीवजीवक, प्रियक, जातक इवे मुंताद सुमधुरवागि इंपागि निनादगैयुत्तिद्द नानाजातिय पक्षिगळन्नू नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -921,6 +1059,13 @@ And those foremost of men saw those lotus-lakes beautified with assemblages of l
 And some sat on the boughs of the kutajas, spreading their gorgeous tails, and looking like crowns worn by the trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु प्रसन्न नीरिरुव, कुमुद, बिळिय कुमुदिलॆ, नीलि कुमुदिलॆ, कॆंपु कुमुदिलॆ मत्तु कमलगळिंद तुंबिरुव विचित्र सरोवरगळन्नु कंडरु.
+
+कदंब, चक्रवाक, कुर, नीरुकोळि, कारंड, प्लव, हंस, कौर्मदगळु मत्तु इतर जलपक्षिगळु ऎल्लॆडॆयल्लियू तुंबिकॊंडिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चकोरैः शतपत्रैश्च भृङ्गराजैस्तथा शुकैः ॥ ५२ ॥  
@@ -970,6 +1115,11 @@ And some sat on the boughs of the kutajas, spreading their gorgeous tails, and l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ सरोवरगळल्लिद्द पुष्पगळ मकरंदवन्नु सविदु मदिसिद दुंबिगळु झेंकारनिनादगळन्नु माडुत्तिद्दवल्लदे, पद्मपुष्पगळ परागदिंद आच्छादितवागिद्द दुंबिगळु कॆंपागियू काणुत्तिद्दवु. अंतह सुंदर अनेकानेक दृश्यगळन्नु नोडुत्ता पांडवरु प्रयाणिसुत्तिद्दरु. ऒंदॆडॆयल्लि अवरु नविलुगळ समूहगळन्नु कंडरु. कॆलवु गंडु नविलुगळु हॆण्णु नविलुगळॊडनॆ सेरि गुडुगिन शब्धवन्नु केळि आनंददिंद गरिगळन्नु पसरिसि हृदयंगमवागि कूगि नृत्यवाडुत्तिद्दवु. मत्तॆ कॆलवु नविलुगळु मरद रॆंबॆगळ मेलॆये जागरवाडुत्तिद्दवु. अदन्नु नोडिदरॆ वृक्षक्कॆ किरीटविट्टंतॆ काणुत्तित्तु. मरगळ मध्य मध्यदल्लि सण्ण सण्ण सरोवरगळिद्दवु. अवुगळल्लि सिंधुवारगळॆंब नीळवाद कमलद बळ्ळिगळिद्दवु. अवु मन्मथन शूलायुधगळोपादियल्लि काणुत्तिद्दवु. पर्वत शिखरगळल्लि कर्णिकारवृक्षगळिद्दु अवुगळ कुसुमगळु हॊंबण्णदिंद प्रकाशिसुत्तिद्दवु मत्तु आ पुष्पगळु दुंडागिद्दु पर्वतद कर्णकुंडलगळोपादियल्लि प्रकाशिसुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1122,6 +1272,11 @@ And in the glades they beheld the graceful sindhuvaras like unto the darts of Cu
 And on the summits of the mountain, they saw blooming karnikaras bearing blossoms of a golden hue, appearing like ear-rings of excellent make. And in the forest they saw blossoming kuruvakas, like unto the shafts of Cupid, which smiteth one with desire and maketh him uneasy. And they saw tilakas appearing like unto beauty-spots painted on the forehead of the forest. And they saw mango trees graced with blossoms hummed over by black bees, and serving the purpose of Cupid's shafts. And on the slopes of the mountain there were diverse blossoming trees, looking lovely, some bearing flowers of a golden hue, and some, of the hue of the forest-conflagration, and some, red and some sable, and some green like unto lapises.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्गदल्लि नडॆदु होगुत्तिरुवाग पांडवरु पुष्पभरितवाद कुरवक वृक्षगळन्नु कंडरु. अवुगळल्लिद्द हूगळन्नु कामन बाणगळिगॆ होलिसबहुद्दागित्तु. आ पुष्पगळ सॊबगन्नु ऎष्टु नोडिदरू तृप्तियागुत्तिरलिल्ल. अल्लिद्द तिलक वृक्षगळु अरण्यक्कॆ तिलकप्रायवागिद्दवु. आगतानॆ चिगुरि हूवागिद्द माविन मरगळन्नू पांडवरु दारियल्लि कंडरु. आ वृक्षगळल्लि पुष्परसवन्नु हीरुत्ता अनेक दुंबिगळु झेंकारमाडुत्तिद्दवु. आ वृक्षगळॆल्लवू नयनमनोहरवागिद्दु मन्मथन बाणगळंतिद्दवु. इन्नू अनेक वृक्षगळु हूविनिंद कूडि कंगॊळिसुत्तिद्दवु. कॆलवु कॆंपुबण्णद हूगळिंदलू मत्तु कॆलवु हॊंबण्णद हूगळिंदलू शोभिसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णिकारान् विकसितान् कर्णपूरानिवोत्तमान् ।  
@@ -1195,6 +1350,13 @@ And besides these, there were ranges of salas and tamalas and patalas and vakula
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎत्तरवागि बॆळॆदिद्द साल, तमाल, पाटल मत्तु बकुळ वृक्षगळु पुष्पभरितवागिद्दु पर्वतक्कॆ हाकिरुव पुष्पमालिकॆगळोपादियल्लि कंगॊळिसुत्तिद्दवु. जनमेजय! स्पटिकशिलॆयष्टु स्वच्छवागिद्द नीरुळ्ळ सरोवरगळन्नू, अवुगळल्लिद्द नयन मनोहरवाद बिळिय रॆक्कॆगळ कलहंस, कॊक्करॆ मॊदलाद पक्षिगळन्नू, कमल-कुशेशयगळन्नू नोडुत्ता, नीरन्नु कुडिदु मत्तु सरोवरगळल्लि मिंदु दणिवारिसिकॊळ्ळुत्ता पांडवरु मुंदॆ मुंदॆ प्रयाणमाडिदरु. आ वनद सॊबगन्नु नोडुत्तिद्द पांडवरु भ्रांतरागि तॆरॆद कण्णुगळन्नु मुच्चुत्तले इरलिल्ल. अवरिगॆ ऎल्लवू आश्चर्यकरवागि कंडितु. कमल, कह्लार, उत्पल मत्तु पुंडरीक पुष्पगळ मेलॆ बीसिद सुगंधमय मंदमारुतवु पांडवर मेलॆ बीसि अवरिगॆ मत्तष्टु आनंदवन्नुंटुमाडितु.
+
+युधिष्ठिरनादरो आ श्रेष्ठ पर्वतदल्लिद्द वृक्षगळन्नु नोडि भीमसेननन्नुद्देशिसि ई मधुरवाक्यगळल्लि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1668,6 +1830,11 @@ And from many cascades, torrents high as several palmyra palms (placed one upon 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“भीमसेन! निश्चयवागियू ई गंधमादन पर्वतद वनवु ऎष्टु सॊगसागिदॆ! ई काननवु देवलोकद वृक्षगळिंद तुंबिहोगिदॆ. ऎल्ल वृक्षगळू, गिड-बळ्ळिगळू फल-पुष्पभरितवागिवॆ. मुळ्ळिन गिडगळिल्ल. फलपुष्पगळिल्लद ऒंदु मरवन्नागली, गिडवन्नागली, बळ्ळियन्नागली नावु काणलिल्ल. नाना विधद, नाना जातिगळ, नाना बण्णद मर-गिड-बळ्ळिगळिवॆ. ई मरगळ चिगुरॆलॆगळन्नु तिंदु सुमधुरवागि ध्वनिमाडुत्तिरुव गंडुकोगिलॆगळिंद निबिडवागिद्दु नोडुववरिगॆ नेत्रानंदवन्नू कर्णानंदवन्नू एककालदल्लि नीडुत्तिवॆ. इल्लिरुव ई सरोवरवन्नादरू नोडु! अरळिद कमलगळिंद तुंबिहोगिदॆ. दुंबिगळु इवुगळ मधुर मधुरसवन्नु कुडिदु मदिसिरुववु. ई समयदल्लिये सरोवरवन्नु आनॆगळु कलकुत्तिवॆ. भीमसेन! ई सरोवरवन्नु नोडु! इल्लिरुव कमलगळु मालॆयाकारदल्लिद्दु मूर्तिमत्तागिरुव लक्ष्मिगॆ हाकिरुव हारदोपादियल्लि काणिसुत्तिवॆ. निश्चयवागियू ई वनलक्ष्मियु अनेकानेक सुगंधमय पुष्पगळिंद अलंकृतळागिरुवळु! अत्तकडॆ नोडु भीम! आ प्रदेशगळल्लिये देवतॆगळु विहरिसुत्तिद्दारॆ. नाविल्लि बंदु धन्यरादॆवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भास्कराभाः प्रभाभिश्च शारदाभ्रघनोपमाः ॥ ९२ ॥  
@@ -1869,6 +2036,11 @@ And, O represser of foes, see this mountain having minerals, rivulets, and beaut
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ उत्तम मार्गवन्नु प्रयाणिसि आ पर्वतेंद्रन दर्शनदिंद संतोषगॊंड परंतपर मनस्सु तृप्तियन्ने हॊंदलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते प्रीतमनसः शूराः प्राप्ता गतिमनुत्तमाम् ॥ १०१ ॥
@@ -1928,6 +2100,11 @@ Vaisampayana said, "Having attained excellent state, those valiant and warlike r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि हूवु हण्णुगळिंद तुंबिद्द वृक्षगळ संकुलवागिद्द राजर्षि आर्ष्टिषेणन आश्रमवन्नु नोडिदरु. तीव्र तपस्सिनिंद केवल धमनिगळिंद कट्टल्पट्टिद्दनो ऎन्नुवष्टु कृशनागिद्द सर्वधर्मगळ पारंगत आर्ष्टिषेणन बळि बंदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते तिग्मतपसं कृशं धमनिसंततम्।  
@@ -1937,6 +2114,11 @@ Vaisampayana said, "Having attained excellent state, those valiant and warlike r
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर वे कठोर तपस्वी दुर्बलकाय तथा नस-नाड़ियोंसे ही व्याप्त राजर्षि आर्ष्टिषेणके समीप गये, जो सम्पूर्ण धर्मोंके पारंगत विद्वान् थे॥१०३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि यक्षयुद्धपर्वदल्लि गंधमादनप्रवेशदल्लि नूराऐवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

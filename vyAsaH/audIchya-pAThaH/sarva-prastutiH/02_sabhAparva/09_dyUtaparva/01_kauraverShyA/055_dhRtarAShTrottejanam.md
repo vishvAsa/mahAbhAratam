@@ -70,6 +70,11 @@ _दुर्योधन बोला—_ पिताजी! जिसके �
 Thou knowest everything, but yet confoundest me. Like a boat fastened to another, thou and I are tied to each other. Art thou unmindful of thy own interests? Or, dost thou entertain hostile feeling towards me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “नावॆगॆ कट्टिद नावॆयंतॆ नीनु तिळिदवनागिद्दरू नन्नल्लि गॊंदलवन्नुंटुमाडुत्तिद्दीयॆ! स्वार्थद कुरितु निनगॆ स्वल्पवू चिंतॆयिल्लवे? नीनु नन्नन्नु द्वेषिसुत्तीया?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानन् वै मोहयसि मां नावि नौरिव संयता।  
@@ -101,6 +106,11 @@ Thou knowest everything, but yet confoundest me. Like a boat fastened to another
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न अनुशासनदल्लिरुव धार्तराष्ट्ररु नन्न संगडविद्दारॆये? भविष्यद विचारगळ कुरितु माडबेकादुदु बहळविदॆ ऎंदु सदा नीनु योचिसुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न सन्तीमे धार्तराष्ट्रा येषां त्वमनुशासिता।  
@@ -131,6 +141,11 @@ Thou knowest everything, but yet confoundest me. Like a boat fastened to another
 These thy sons and allies are doomed to destruction, inasmuch as they have thee for their ruler, for thou describest as attainable in the future what is to be done at the present moment. He often trippeth whose guide acts under the instructions of others. How then can his followers expect to come across a right path?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रेरित मार्गदर्शिगॆ वैरिगळिंद प्रभावितनागि याव मार्गवन्नु तॆगॆदुकॊळ्ळबेकु ऎन्नुवुदे गॊंदलमयवागिदॆयादरॆ अवनन्नु अनुसरिसुवरु हेगॆ तानॆ अवन मार्गदल्लि नडॆयबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परनेयोऽग्रणीर्यस्य स मार्गान् प्रति मुह्यति।  
@@ -159,6 +174,11 @@ These thy sons and allies are doomed to destruction, inasmuch as they have thee 
 <details><summary>Ganguli</summary>
 
 O king, thou art of mature wisdom; thou hast the opportunity to listen to the words of old, and thy senses also are under thy control. It behoveth thee not to confound us who are ready to seek our own interests.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वृद्धरन्ने सेवॆगैयुत्तिरुव निन्न बुद्धियु हळतागि होगिदॆ. जितेंद्रियनागिद्दरू नीनु नम्म कार्यगळिगॆ संबंधिसिदंतॆ बहळष्टु गॊंदलगळन्नुंटुमाडुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +213,13 @@ O king, thou art of mature wisdom; thou hast the opportunity to listen to the wo
 Vrihaspati hath said that the usage of kings are different from those of common people. Therefore kings should always attend to their own interests with vigilance. The attainment of success is the sole criterion that should guide the conduct of a Kshatriya. Whether, therefore, the means is virtuous or sinful, what scruples can there be in the duties of one's own order?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदंतॆ राजन नडतॆयु इतर जनर नडतॆगिंथ भिन्नवागिरबेकु. आदुदरिंद राजनु सदा तन्न स्वार्थ्यवन्नु चिंतिसुत्तिरबेकु मत्तु अदक्कागि प्रयत्निसुत्तिरबेकु.
+
+भरतर्षभ! महाराज! क्षत्रियन नडवळिकॆयु जयवन्नु पडॆयुवुदक्कागिये इरबेकु. अदु धर्मवागिरलि अथवा अधर्मवागिरलि, अदे अवन नडतॆयागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकवृत्ताद् राजवृत्तमन्यदाह बृहस्पतिः ।  
@@ -225,6 +252,11 @@ Vrihaspati hath said that the usage of kings are different from those of common 
 He that is desirous of snatching the blazing prosperity of his foe, should, O bull of the Bharata race, bring every direction under his subjection like the charioteer taming the steeds with his whip.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! वैरिगळ संपत्तन्नु पडॆयुव आसॆयिंद सारथियु तन्न चाटियन्नु ऎल्लॆडॆयल्लियू बीसबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकालयेद् दिशः सर्वाः प्रतोदेनेव सारथिः।  
@@ -244,6 +276,11 @@ He that is desirous of snatching the blazing prosperity of his foe, should, O bu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शस्त्रवन्नु तिळिदवनु कत्तरिसुव खड्गद कुरितल्लदे अदु बहिरंगवागली अथवा मुच्चुमरॆयल्लियागली शत्रुवन्नु कॆळगुरुळिसुवुदक्कॆ मात्र इदॆ ऎंदु तिळिदिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +332,11 @@ Those used to handling weapons say that, a weapon is not simply an instrument th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+असंतोषवे संपत्तिन मूल. आदुदरिंदले नानु असंतुष्टनागिरलु बयसुत्तेनॆ. राजन्! अत्युत्तम एळिगॆयन्नु हॊंदिदवने परम राजकारणि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंतोषः श्रियो मूलं तस्मात् तं कामयाम्यहम्।  
@@ -318,6 +360,11 @@ Those used to handling weapons say that, a weapon is not simply an instrument th
 <details><summary>Ganguli</summary>
 
 He that paineth another is, O king, to be regarded a foe by him that is pained. Discontent is the root of prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऐश्वर्य अथवा धनविरुवाग ममत्ववन्नु साधिसुवुदु सरियल्लवे? हिंदॆ गळिसिद्दुदन्नु कसिदुकॊळ्ळुवुदे राजधर्मवॆंदु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -345,6 +392,11 @@ He that paineth another is, O king, to be regarded a foe by him that is pained. 
 Therefore, O king, I desire to be discontented. He that striveth after the acquisition of prosperity is, O king, a truly politic person. Nobody should be attached to wealth and affluence, for the wealth that hath been earned and hoarded may be plundered. The usages of kings are even such. It was during a period of peace that Sakra cut off the head of Namuchi after having given a pledge to the contrary, and it was because he approved of this eternal usage towards the enemy that he did so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोहबेडवॆंदु ऒप्पंदमाडिकॊंड शक्रनु नमूचिय शिरवन्नु कत्तरिसिदनु. अवनु माडिद्दुदु शत्रुविनॊंदिगॆ नडॆदुकॊळ्ळुव ऒंदु सनातन नडतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्रोहसमयं कृत्वा चिच्छेद नमुचेः शिरः।  
@@ -364,6 +416,11 @@ Therefore, O king, I desire to be discontented. He that striveth after the acqui
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्पवु इलियन्नु हेगॆ नुंगुत्तदॆयो हागॆ भूमियु विरोधिसदिरुव राजनन्नु मत्तु प्रवासवन्ने माडदिरुव ब्राह्मणनन्नु नुंगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +457,11 @@ Therefore, O king, I desire to be discontented. He that striveth after the acqui
 Like a snake that swalloweth up frogs and other creatures living in holes, the earth swalloweth up a king that is peaceful and a Brahmana that stirreth not out of home. O king, none can by nature be any person's foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हुट्टिनिंदले यारू इन्नॊब्ब पुरुषन शत्रुवागिरुवुदिल्ल. तन्न हागॆ नडॆदुकॊळ्ळुव यारू अवनिगॆ शत्रुवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति वै जातितः शत्रुः पुरुषस्य विशाम्पते।  
@@ -430,6 +492,11 @@ Like a snake that swalloweth up frogs and other creatures living in holes, the e
 He is one's foe, and not anybody else, who hath common pursuits with one. He that from folly neglecteth a growing foe, hath his vitals cut off as by a disease that he cherished without treatment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुपक्षवु वृद्धिसुत्तिरुवुदन्नु मोहदिंद नोडिदवनु हरडुत्तिरुव व्याधियन्नु हेगो हागॆ अदर बुडवन्ने कत्तरिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शत्रुपक्षं समृध्यन्तं यो मोहात् समुपेक्षते।  
@@ -455,6 +522,11 @@ He is one's foe, and not anybody else, who hath common pursuits with one. He tha
 A foe, however insignificant, if suffered to grow in prowess, swalloweth one like the white ants at the root of a tree eating off the tree itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎष्टे सण्णदिरलि, पराक्रमदल्लि वृद्धिसुत्तिरुव शत्रुवु खंडितवागियू वृक्षद बुडदल्लि बॆळॆयुत्तिरुव हुत्तवु वृक्षवन्नु हेगो हागॆ नुंगिबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पोऽपि ह्यरिरत्यर्थं वर्धमानः पराक्रमैः।  
@@ -478,6 +550,11 @@ A foe, however insignificant, if suffered to grow in prowess, swalloweth one lik
 <details><summary>Ganguli</summary>
 
 O Bharata, O Ajamida, let not the prosperity of the foe be acceptable to thee. This policy (of neglecting the foe) should always be borne on their heads by the wise even like a load. He that always wisheth for the increase of his wealth, ever groweth in the midst of his relatives even like the body naturally growing from the moment of birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आजमीढ! भारत! शत्रुविन अभिवृद्धियु निन्नन्नु संतोषगॊळिसदिरलि! सत्यवंतर शिरद मेलिरुव ई न्यायवु ऒंदु भारवे सरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +587,11 @@ O Bharata, O Ajamida, let not the prosperity of the foe be acceptable to thee. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टिदागिनिंद हेगॆ बॆळॆयुत्ता बंदिद्दीवो हागॆ नम्म संपत्तू कुड बॆळॆयुत्तदॆ ऎंदु बयसुववनु तन्न बंधुबांधवरॊडनॆ हेगॆ ताने अभिवृद्धियन्नु हॊंदबल्ल? विक्रमवे शीघ्र अभिवृद्धि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -552,6 +634,11 @@ O Bharata, O Ajamida, let not the prosperity of the foe be acceptable to thee. T
 <details><summary>Ganguli</summary>
 
 Prowess conferreth speedy growth. Coveting as I do the prosperity of the Pandavas. I have not yet made it my own. At present I am a prey to doubts in respect of my ability. I am determined to resolve those doubts of mine. I will either obtain that prosperity of theirs, or lie down having perished in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर ऐश्वर्यवन्नु पडॆयुववरॆगॆ नानु अपायदल्लिद्देनॆ. नानु आ श्रीयन्नु पडॆयुत्तेनॆ अथवा युद्धदल्लि मरणहॊंदुत्तेनॆ. विशांपते! अवनिगॆ सदृशनागिरदिद्दरॆ नानु एकॆ तानॆ जीविसबेकु? पांडवरु दिन नित्यवू वर्धिसुत्तिद्दारॆ. नावु मात्र निंतल्लिये निंतिद्देवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +686,11 @@ O king when the state of my mind is such, what do I care now for life, for the P
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! आज जो मेरी दशा है, इसमें मेरे जीवित रहनेसे क्या लाभ? पाण्डव प्रतिदिन उन्नति कर रहे हैं और हम लोगोंकी वृद्धि (उन्नति) अस्थिर है—अधिक कालतक टिकनेवाली नहीं जान पड़ती है॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि दुर्योधनसंताप ऎन्नुव ऐवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

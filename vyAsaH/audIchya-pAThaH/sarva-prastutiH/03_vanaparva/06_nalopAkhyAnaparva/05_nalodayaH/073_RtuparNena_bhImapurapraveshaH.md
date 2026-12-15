@@ -14,6 +14,11 @@ title_full = "073 ऋतुपर्णका कुण्डिनपुरम�
 
 ऋतुपर्णका कुण्डिनपुरमें प्रवेश, दमयन्तीका विचार तथा भीमके द्वारा ऋतुपर्णका स्वागत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऋतुपर्णन रथघोषवन्नु केळिद दमयंतियु नलनु बंदिद्दानॆंदु तिळिदु संतसगॊंडिदुदु (1-18). ऋतुपर्णन आगमनदिंद अच्चरिगॊंड भीमनु स्वयंवरद सिद्धतॆगळन्नु काणदे अच्चरिगॊंड ऋतुपर्णनन्नु सत्करिसि विश्रांतिगॆ कळुहिसिदुदु (19-27). योचिसिद दमयंतियु बाहुकनल्लिगॆ दूतियोर्वळन्नु कळुहिसलु निर्धरिसिदुदु (28-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "073 ऋतुपर्णका कुण्डिनपुरम�
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'After Rituparna of prowess incapable of being baffled had, in the evening, arrived at the city of the Vidarbhas, the people brought unto king Bhima the tidings (of his arrival).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “सत्यविक्रम ऋतुपर्णनु सायंकालदल्लि विदर्भवन्नु तलुपिदनु. अवनु बंदिरुवुदरन्नु जनरु राज भीमनिगॆ तिळिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 And at the invitation of Bhima, the king (of Ayodhya) entered the city of Kundina, filling with the rattle of his car all the ten points, direct and transverse, of the horizon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज भीमन वचनदंतॆ तन्न रथघोशवु ऎल्ल दशदिक्कुगळल्लियू मॊळगुत्तिरलु कुंडिन पुरवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भीमवचनाद् राजा कुण्डिनं प्राविशत् पुरम्।  
@@ -87,6 +102,11 @@ And at the invitation of Bhima, the king (of Ayodhya) entered the city of Kundin
 <details><summary>Ganguli</summary>
 
 And the steeds of Nala that were in that city heard that sound, and hearing it they became delighted as they used to be in the presence of Nala himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नलन कुदुरॆगळु रथद ध्वनियन्नु केळिदवु मत्तु केळि हिंदॆ नलसन्निधियल्लिद्दंतॆ हर्षगॊंडवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +139,11 @@ And the steeds of Nala that were in that city heard that sound, and hearing it t
 And Damayanti also heard the sound of that car driven by Nala, like the deep roar of the clouds in the rainy season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मळॆगालद आदियल्लि मेघद गंभीर गुडुगिनंतिद्द नलन आ रथघोषवन्नु दमयंतियू केळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्ती तु शुश्राव रथघोषं नलस्य तम्।  
@@ -143,6 +168,11 @@ And Damayanti also heard the sound of that car driven by Nala, like the deep roa
 <details><summary>Ganguli</summary>
 
 And Bhima and the steeds (of Nala) regarded the clatter of that car to be like that which they used to hear in days of yore when king Nala himself urged his own steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हयगळु योचिसिद्दंतॆ भैमियू कूड हिंदॆ नलनु तन्न कुदुरॆगळन्नु हूडि रथ ओडिसुत्तिद्द हागॆये ई रथघोषवू इदॆ ऎंदु योचिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +206,11 @@ And Bhima and the steeds (of Nala) regarded the clatter of that car to be like t
 <details><summary>Ganguli</summary>
 
 And the peacocks on the terraces, and the elephants in the stables, and the horses also, all heard the rattle of Rituparna's car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गच्चिन मेलिद्द नविलुगळु, गजशालॆयल्लिद्द आनॆगळु, मत्तु कुदुरॆगळु महीपतिय ई रथघोशवन्नु केळि, मळॆगाल प्रारंभवायितेनो ऎंदु नोडुवरीतियल्लि मेलॆ नोडतॊडगिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -238,6 +273,11 @@ And hearing the sound, so like the roar of the clouds, the elephants and the pea
 And Damayanti said, 'Because the rattle of his car filling the whole earth, gladdens my heart, it must be King Nala (that has come).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दमयंतियु हेळिदळु: “मेदिनियन्ने आवरिसुवंतिद्द ई रथनिर्घोषवु ननगॆ इष्टॊंदु संतोषवन्नु कॊडुत्तिदॆयादरॆ इवनु महीपति नलने इरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथासौ रथनिर्घोषः पूरयन्निव मेदिनीम्।  
@@ -261,6 +301,11 @@ _(उस समय) दमयन्तीने (मन-ही-मन) कहा
 <details><summary>Ganguli</summary>
 
 If I do not see Nala, of face bright as the moon, that hero with countless virtues, I shall certainly die.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु आ चंद्राभवक्त्र असंकेयगुण वीर नलनन्नु नोडदे इद्दरॆ नानु निस्संदेहवागि नाशवागि होगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -288,6 +333,11 @@ If I do not see Nala, of face bright as the moon, that hero with countless virtu
 If I am not clasped today in that hero's thrilling embrace, I shall certainly cease to be.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नानु आ वीरन बाहुगळ सुखस्पर्षवन्नु हॊंददे इद्दरॆ निस्संदेहवागि नाशवागि होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि वै तस्य वीरस्य बाह्वोर्नाद्याहमन्तरम्।  
@@ -311,6 +361,11 @@ If I am not clasped today in that hero's thrilling embrace, I shall certainly ce
 <details><summary>Ganguli</summary>
 
 If Naishadha with voice deep as that of the clouds doth not come to me today, I shall enter into a pyre of golden brilliance. If that foremost of kings, powerful as a lion and gifted with the strength of an infuriated elephant, doth not present himself before me, I shall certainly cease to live.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु आ मेघनिर्घोष, बंगारदंतॆ हॊळॆयुव  नैषधनु नन्नल्लिगॆ बरदे इद्दरॆ निस्संदेहवागि नानु नाशवागुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +393,11 @@ If Naishadha with voice deep as that of the clouds doth not come to me today, I 
 I do not remember a single untruth in him, or a single wrong done by him to others. Never hath he spoken an untruth even in jest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु मत्तगजवन्नू निल्लिसुवंतह सिंहविक्रांत राजेंद्रनु बरदे इद्दरॆ नानु निस्संदेहवागियू नाशवागुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मां सिंहविक्रान्तो मत्तवारणविक्रमः।  
@@ -357,6 +417,11 @@ I do not remember a single untruth in him, or a single wrong done by him to othe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुळ्ळन्नाडिद्दे नॆनपिल्ल. माडिद तप्पुगळु यावुदू नॆनपिल्ल. आ महात्मनु तमाषॆगॆंदादरू कॊट्ट मातन्नु इट्टुकॊळ्ळदे इद्दुदु नॆनपिल्ल. वीरनू, क्षमावंतनू, मृदुस्वभावदवनू, जितेंद्रियनू आद आ नन्न प्रभु नन्न नैषधनिगॆ याव नीच वृत्तिगळू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +478,11 @@ Oh, my Nala is exalted and forgiving and heroic and magnificent and superior to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन गुणगळन्नु स्मरिसुत्ता, दिन रात्रियू अवन कुरिते चिंतिसुत्ता, प्रियनिंद दूरवाद ई हृदयवु शोकदिंद दीनवागिदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणांस्तस्य स्मरन्त्या मे तत्पराया दिवानिशम्।  
@@ -436,6 +506,11 @@ Oh, my Nala is exalted and forgiving and heroic and magnificent and superior to 
 <details><summary>Ganguli</summary>
 
 Night and day dwelling upon his perceptions, my heart, in absence of that dear one, is about to burst in grief.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “भारत! ई रीति विलपिसुत्ता बुद्दि कळॆदुकॊंडवळंतॆ अवळु पुण्यश्लोकनन्नु नोडलोसुग अरमनॆय महा महडिगॆ हत्ति होदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +538,11 @@ Night and day dwelling upon his perceptions, my heart, in absence of that dear o
 "Thus bewailing as if devoid of sense, Damayanti, O Bharata, ascended the terrace (of her mansion) with the desire of seeing the righteous Nala. And in the yard of the central mansion she beheld king Rituparna on the car with Varshneya and Vahuka. And Varshneya and Vahuka, descending for that excellent vehicle, unyoked the steeds, and kept the vehicle itself in a proper place. And king Rituparna also, descending from the car, presented himself before king Bhima possessed of terrible prowess. And Bhima received him with great respect, for in the absence of a proper occasion, a great person cannot be had (as a guest). And honoured by Bhima, king Rituparna looked about him again and again, but saw no traces of the Swayamvara. And the ruler of the Vidarbhas, O Bharata, approaching Rituparna, said, 'Welcome!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद रथद मध्यम कक्षदल्लि बाहुक मत्तु वार्ष्णेयर सहित कुळितिद्द महीपाल ऋतुपर्णनन्नु नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मध्यमकक्षायां ददर्श रथमास्थितम्।  
@@ -482,6 +562,11 @@ Night and day dwelling upon his perceptions, my heart, in absence of that dear o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेय मत्तु बाहुकरु आ उत्तम रथवन्नु निल्लिसि रथदिंदिळिदु हयगळन्नु बिच्चिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +599,11 @@ Night and day dwelling upon his perceptions, my heart, in absence of that dear o
 What is the occasion of this thy visit?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप ऋतुपर्णनु रथदिंद इळिदु भीमपराक्रमि महाराज भीमन बळिबंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवतीर्य रथोपस्थादृतुपर्णो नराधिपः ।  
@@ -537,6 +627,11 @@ What is the occasion of this thy visit?'
 <details><summary>Ganguli</summary>
 
 And king Bhima asked this without knowing that Rituparna had come to obtain the hand of his daughter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमनु अकस्मात्तागि यावुदे कारणवू इल्लदे बंदिद्द अवनन्नु उत्तम गौरवदिंद स्वागतिसिदनु. अवनिगॆ स्त्रीयरु हूडिद्द उपायवु तिळिदिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -589,6 +684,11 @@ And king Bhima asked this without knowing that Rituparna had come to obtain the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तन्न मगळ सलुवागिये आ नृपतियु बंदिद्दानॆ ऎंदु तिळियदे, “स्वागत! नन्निंद याव कार्यवागबेकु?” ऎंदु राजनु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं कार्यं स्वागतं तेऽस्तु राज्ञा पृष्टः स भारत॥२२॥
@@ -619,6 +719,11 @@ And king Bhima asked this without knowing that Rituparna had come to obtain the 
 And king Rituparna, of unbaffled prowess and gifted with intelligence, saw that there were no other kings or princes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत सत्यपराक्रमि राज ऋतुपर्णनादरू राजरन्नागली, राजपुत्ररन्नागली यारन्नू नोडलिल्ल. स्वयंवरद मातन्नू केळलिल्ल मत्तु विप्रर समागमवन्नू नोडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभिजज्ञे स नृपतिर्दुहित्रर्थे समागतम्।  
@@ -644,6 +749,11 @@ And king Rituparna, of unbaffled prowess and gifted with intelligence, saw that 
 <details><summary>Ganguli</summary>
 
 Nor did he hear any talk relating to the Swayamvara, nor saw any concourse of Brahmanas. And at this, the king of Kosala reflected a while and at length said, 'I have come here to pay my respects to thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनल्लिये इदन्नॆल्ला योचिसि कोसलाधिपनु “निम्मन्नु अभिनंदिसलु नानु बंदिद्देनॆ!” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -681,6 +791,11 @@ Nor did he hear any talk relating to the Swayamvara, nor saw any concourse of Br
 <details><summary>Ganguli</summary>
 
 And the king Bhima was struck with astonishment, and reflected upon the (probable) cause of Rituparna's coming, having passed over a hundred yojanas. And he reflected, 'That passing by other sovereigns, and leaving behind him innumerable countries, he should come simply to pay his respect to me is scarcely the reason of his arrival. What he assigneth to be the cause of his coming appeareth to be a trifle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज भीमनादरू मुगुळ्नक्कु तन्न मनस्सिनल्लिये योचिसिदनु: “बहु ग्रामगळन्नु अतिक्रमिसि शतयोजनक्किंतलू अधिक दूर बरलु इवनिगॆ एनादरॊंदु कारणविरबहुदु. सुम्मने इल्लिगॆ बंदिरलिक्किल्ल. इवनु इल्लिगॆ बरलु निर्दिष्टवाद अल्पकार्यवॊंदु इद्दिरबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -743,6 +858,11 @@ And the king Bhima was struck with astonishment, and reflected upon the (probabl
 However, I shall learn the true reason in the future.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नृपतियन्नु सत्करिसि “विश्रमिसु!” ऎंदु कळुहिसिदनु. “सत्कृतनागिद्देनॆ!” ऎंदु पुनः पुनः अवनु हेळिदनु. सत्कारदिंद हर्षितनाद अवनु राजन सहचररॊडगूडि तोरिसिद अतिथिगृहक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्राम्यतामित्युवाच क्लान्तोऽसीति पुनः पुनः।  
@@ -771,6 +891,11 @@ However, I shall learn the true reason in the future.'
 And although king Bhima thought so, he did not dismiss Rituparna summarily, but said unto him again and again, 'Rest, thou art weary.' And honoured thus by the pleased Bhima, king Rituparna was satisfied, and with a delighted heart, he went to his appointed quarters followed by the servants of the royal household."
 
 "Vrihadaswa continued, 'And, O king, after Rituparna had gone away with Varshneya, Vahuka took the car to the stables. And there freeing the steeds, and tending them according to rule, and soothing them himself, sat down on a side of the car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वार्ष्णेयन जॊतॆयल्लि नृप ऋतुपर्णनु होद नंतर बाहुकनु रथशालॆगॆ होगि रथवन्नु निल्लिसिदनु. आ अश्वगळन्नु बिच्चि अवुगळिगॆ शास्त्रोक्त परिचरि माडिदनु. अवुगळ नीडिकॆगळन्नु स्वयं पूरैसि रथवन्नेरि कुळितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -815,6 +940,11 @@ And although king Bhima thought so, he did not dismiss Rituparna summarily, but 
 Meanwhile, the princess of Vidharva, Damayanti, afflicted with grief, having beheld the royal son of Bhangasura, and Varshneya of the Suta race, and also Vahuka in that guise, asked herself, 'Whose is this car-rattle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप भांगस्वरि, सूतपुत्र वाष्णेय मत्तु कुरूपि बाहुकनन्नु कंडु शोकार्तळाद वैदर्भि दमयंतियु चिंतिसतॊडगिदळु: “नलनंतॆये रथध्वनियन्नु माडिदवरु यारु? नैषधने काणुत्तिल्लवल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दमयन्त्यपि शोकार्ता दृष्ट्वा भाङ्गासुरिं नृपम् ॥ ३२ ॥  
@@ -850,6 +980,13 @@ Meanwhile, the princess of Vidharva, Damayanti, afflicted with grief, having beh
 <details><summary>Ganguli</summary>
 
 It was loud as that of Nala, but I do not see the ruler of the Nishadhas. Certainly, Varshneya hath learnt the art from Nala, and it is for this the rattle of the car driven by him hath been even like that of Nala. Or, is Rituparna equally skilled with Nala so that the rattle of his car seemeth to be like that of Nala?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहुषः वार्ष्णेयने ई विद्यॆयन्नु कलितिरबहुदु. आदरिंदले अवनु नलनंतॆये रथ निर्घोष माडिरबहुदु.
+
+अथवा राज ऋतुपर्णनु नलनष्टे निपुणनिरबहुदु. आद्दरिंद अवन रथनिर्घोशवु नलनंतॆये केळिरबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -894,6 +1031,11 @@ It was loud as that of Nala, but I do not see the ruler of the Nishadhas. Certai
 And reflecting thus, O monarch, the blessed and beauteous girl sent a female messenger in search of Nishada."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ई रीति तर्किसुत्ता दमयंतियु नृप नैषधनन्नु हुडुकलोसुग दूतियॊब्बळन्नु कळुहिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सा तर्कयित्वा तु दमयन्ती विशाम्पते।  
@@ -903,6 +1045,11 @@ And reflecting thus, O monarch, the blessed and beauteous girl sent a female mes
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर! इस प्रकार विचार करके शुभलक्षणा दमयन्तीने नलका पता लगानेके लिये अपनी दूतीको भेजा॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि ऋतुपर्णन भीमपुरप्रवेश ऎन्नुव ऎप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

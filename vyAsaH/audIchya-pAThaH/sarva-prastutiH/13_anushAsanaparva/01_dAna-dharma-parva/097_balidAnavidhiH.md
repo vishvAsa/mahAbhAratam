@@ -14,6 +14,11 @@ title_full = "097 गृहस्थधर्म, पंचयज्ञ-कर�
 
 गृहस्थधर्म, पञ्चयज्ञ-कर्मके विषयमें पृथ्वीदेवी और भगवान् श्रीकृष्णका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गृहस्थधर्म मत्तु यज्ञगळ विषयदल्लि श्रीकृष्ण-पृथ्वीदेवियर संवाद (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "097 गृहस्थधर्म, पंचयज्ञ-कर�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O foremost one of Bharata's race, do thou relate to me all the duties of the household mode and tell me all that a man should do in order to attain to prosperity in this world.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! पार्थिव! गृहस्थाश्रमद अखिल धर्मगळन्नू हेळु. ई लोकदल्लि मनुष्यनु एनन्नु माडि समृद्धियन्नु पडॆयुत्तानॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने कहा—_ भरतश्रेष्ठ!
 "Bhishma said, 'O Bharata, I shall, in this connection, recite to thee the old story of Vasudeva and the goddess Earth, The puissant Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “जनाधिप! भारत! ई विषयदल्लि हिंदॆ वासुदेव मत्तु पृथ्वियर नडुवॆ नडॆद संवादवन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि पुरावृत्तं जनाधिप।  
@@ -91,6 +106,11 @@ O excellent prince of Bharata's race, after hymning the praises of the goddess E
 "Vasudeva said, 'Having adopted the state of a householder, what acts should I, or one like me, perform and how are such acts to fructify in good?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! प्रतापवान् वासुदेवनु पृथ्वी देवियन्नु संस्तुतिसि नीनु ननगॆ केळिद प्रश्नॆयन्ने अवळल्लि केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्तुत्य पृथिवीं देवीं वासुदेवः प्रतापवान्।  
@@ -115,6 +135,11 @@ O excellent prince of Bharata's race, after hymning the praises of the goddess E
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “धरे! गृहस्थधर्मवन्नाश्रयिसिद नानु अथवा नन्नंथवरु अवश्यवाद याव कार्यवन्नु माडबेकु अथवा यावुदन्नु माडि सुखियागबल्लरु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +171,11 @@ _भगवान् श्रीकृष्णने पूछा—_ वसु
 "The goddess Earth said, 'O Madhava, the Rishis, the deities, the Pitris, and men should be worshipped, and sacrifices should be performed, by a householder. Do thou also learn this from me that the deities are always pleased with sacrifices, and men are gratified with hospitality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियु हेळिदळु: “माधव! मनुष्यरु ऋषिगळन्नु, पितृगळन्नु मत्तु अतिथिगळन्नु पूजिसबेकु मत्तु सत्करिसबेकु. अदन्नु हेगॆ माडबेकॆंदु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयः पितरो देवा मनुष्याश्चैव माधव।  
@@ -165,6 +195,12 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सदा यज्ञदिंद देवतॆगळन्नु आराधिसबेकु. सततवागि
+अतिथिसत्कार माडुत्ता मनुष्यरन्नु पूजिसबेकु. मधुसूदन! इच्छानुसार नित्यवू योग्य ब्राह्मणरिगॆ भोजनवन्नु माडिसुवुदरिंद ऋषिगणगळु प्रीतरागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +224,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! नित्यवू अग्निहोत्रवन्नु माडि वैश्वदेव-बलिहरणगळन्नु कॊडबेकु. अदरिंद देवतॆगळु संतुष्टरागुत्तारॆ. पितृगळ प्रसन्नतॆगागि नित्यवू अन्न, जल अथवा हालु, गॆड्डॆ-गॆणसुगळु मत्तु हण्णुगळ मूलकवागियादरू श्राद्धवन्नु माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +290,11 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सिद्धान्नदिंद अग्नियल्लि यथाविधियागि वैश्वदेववन्नु माडबेकु. मॊदलु अग्नीषोमरिगू नंतर विश्वेदेवतॆगळिगू, धन्वंतिरिगू मत्तु नंतर प्रतियॊब्ब प्रजापतिगू प्रत्येक प्रत्येकवागि होममाडबेकॆंब विधिनियमविदॆ. अदे क्रमदल्लि बलिकर्मवन्नू माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्नीषोमं वैश्वदेवं धान्वन्तर्यमनन्तरम् ।  
@@ -280,6 +326,15 @@ _पृथ्वीने कहा—_ माधव! गृहस्थ पु�
 <details><summary>Ganguli</summary>
 
 Therefore, the householder should gratify them with such objects as they desire. By such acts, O slayer of Madhu, the Rishis also are gratified. The householder, abstaining from food, should daily attend to his sacred fire and to his sacrificial offerings. The deities, O slayer of Madhu, are gratified with such acts. The householder should daily offer oblations of food and water, or of fruits, roots and water, for the gratification of the Pitris, and the Vaiswadeva offering should be performed with rice boiled, and oblations of clarified butter unto Agni, Soma, and Dhanwantari. He should offer separate and distinct oblations unto Prajapati. He should make sacrificial offerings in due order; to Yama in the Southern region, to Varuna in Western region, to Soma in the Northern region, to Prajapati within the homestead, to Dhanwantari in the North-eastern region, and to Indra in the Eastern region. He should offer food to men at the entrance of his house. These, O Madhava, are known as the Vali offerings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! दक्षिणदल्लि यमनिगू, पश्चिमदल्लि वरुणनिगू, उत्तरदल्लि सोमनिगू, वास्तुमध्यदल्लि प्रजापतिगळिगू, ईशान्यदल्लि धन्वंतरिगू, मत्तु पूर्वदल्लि शक्रनिगू बलियन्नु सपर्पिसबेकु. मनॆय बागिलिनल्लि मनुविगॆ बलियन्नु हाकबेकॆंदु हेळुत्तारॆ. मरुद्गणगळिगू देवतॆगळिगू बलियन्नु मनॆयॊळगॆ समर्पिसबेकु. [^bmr_13_100_100_1] [^bmr_13_100_100_2]
+
+[^bmr_13_100_100_1]: प्रजापतेः (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_13_100_100_2]: मनुष्येभ्य अर्थात् सनकादि मनुष्यरिगॆ (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +395,11 @@ The Vali should be offered to the Maruts and the deities in the interior of one'
 To the Viswedevas it should be offered in open air, and to the Rakshasas and spirits the offerings should be made at night. After making these offerings, the householder should make offerings unto Brahmanas, and if no Brahmana be present, the first portion of the food should be thrown into the fire. When a man desires to offer Sraddha to his ancestors, he should, when the Sraddha ceremony is concluded, gratify his ancestors and then make the Vali offerings in due order. He should then make offerings unto the Viswedevas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये विश्वेदेवरिगॆ बलियन्नु आकाशदल्लि हाकबेकु. निशाचर भूतगळिगॆ बलियन्नु रात्रि कॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव विश्वेदेवेभ्यो बलिमाकाशतो हरेत्।  
@@ -359,6 +419,11 @@ To the Viswedevas it should be offered in open air, and to the Rakshasas and spi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्ल देवतॆगळिगू बलियन्नु समर्पिसि नंतर ब्राह्मणनिगॆ विधिपूर्वकवागि भिक्षॆयन्नु नीडबेकु. ब्राह्मणनु सिगदिद्दरॆ अन्नद अग्रग्रासवन्नु अग्नियल्लि होममाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -385,6 +450,11 @@ To the Viswedevas it should be offered in open air, and to the Rakshasas and spi
 <details><summary>Ganguli</summary>
 
 He should next invite Brahmanas and then properly regale guests arrived at his house, with food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृगळिगॆ श्राद्धवन्नु नीडलु बयसिदवनु मॊदलु श्राद्धकर्मवन्नु मुगिसबेकु. पितृगळन्नु तृप्तिगॊळिसिद नंतर विधिपूर्वकवागि बलिहरण, वैश्वदेवगळन्नु माडि, ब्राह्मणरिगॆ भोजन माडिसि अवरिंद स्वस्तिवाचनवन्नु माडिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +484,13 @@ He should next invite Brahmanas and then properly regale guests arrived at his h
 By this act, O prince, are guests gratified. He who does not stay in the house long, or, having come, goes away after a short time, is called a guest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अनंतर उळिद अन्नदिंद मॊदलु अतिथिगळिगॆ सत्करिसि भोजनवन्नु नीडबेकु. इदु मनुष्यरन्नू तृप्तिगॊळिसुत्तदॆ. [^bmr_13_100_100_3]
+
+[^bmr_13_100_100_3]: ततोऽनेन विशेषेण अर्थात् नंतर प्रत्येकवागि माडिद अन्नदिंद (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्नेन विशेषेण भोजयेदतिथीनपि ।  
@@ -439,6 +516,11 @@ By this act, O prince, are guests gratified. He who does not stay in the house l
 <details><summary>Ganguli</summary>
 
 To his preceptor, to his father, to his friend and to a guest, a householder should say, 'I have got this in my house to offer thee today!' And he should offer it accordingly every day. The householder should do whatever they would ask him to do. This is the established usage. The householder, O Krishna, should take his food last of all after having offered food to all of them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू स्थिरनागि ऒंदे कडॆ इरदिरुववनन्नु अतिथियॆंदु करॆयुत्तारॆ. गृहस्थनु आचार्य, तंदॆ, आप्तमित्र मत्तु अतिथिगॆ इंतह वस्तुवु नन्नल्लिदॆ. इदन्नु स्वीकरिसिरि ऎंदु प्रतिनित्यवू निवेदिसिकॊळ्ळबेकु. अवरु हेळिदंतॆ माडुवुदु धर्मवॆंदु हेळलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +559,13 @@ To his preceptor, to his father, to his friend and to a guest, a householder sho
 The householder should worship, with offerings of Madhuparka his king, his priest, his preceptor, and his father-in-law as also Snataka Brahmanas even if they were to stay in his house for a whole year.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहस्थनु यावागलू यज्ञशिष्ट अन्नवन्ने उण्णबेकु. राजरु, ऋत्विजरु, स्नातकरु, गुरु मत्तु हॆण्णुकॊट्ट माव – इवरु ऒंदु वर्ष कळॆदनंतर मनॆगॆ आगमिसिदरॆ अवरन्नु मधुपर्क[^bmr_13_100_100_4]दिंद अर्चिसबेकु.
+
+[^bmr_13_100_100_4]: हालु, मॊसरु, तुप्प, जेनुतुप्प मत्तु सक्करॆ इवुगळ मिश्रण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थः पुरुषः कृष्ण शिष्टाशी च सदा भवेत्।  
@@ -507,6 +596,11 @@ The householder should worship, with offerings of Madhuparka his king, his pries
 <details><summary>Ganguli</summary>
 
 In the morning as well as in the evening, food should be offered on the ground to dogs, Swapachas, and birds. This is called the Vaiswadeva offering.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नायिगळिगॆ, चांडालरिगॆ मत्तु पक्षिगळिगॆ भूमिय मेलॆ अन्नवन्निडबेकु. ई कर्मक्कॆ वैश्वदेववॆंदु हॆसरु. इदन्नु बॆळिग्गॆ मत्तु संजॆ माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,6 +634,13 @@ In the morning as well as in the evening, food should be offered on the ground t
 The householder, who performs these ceremonies with a mind unclouded by passion, obtains the blessings of the Rishis in this world, and after death attains to the heavenly regions.'" [^g13_13_97_4_n1]
 
 [^g13_13_97_4_n1]: Literally, they who cook for dogs, i.e., keep dogs a, companions; meaning members of the lowest caste.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनसूयकनागि ई गृहस्थधर्मगळन्नु पालिसुववनु ई लोकदल्लि परम श्रेयस्सन्नु पडॆदु अवसानानंतरदल्लि स्वर्गदल्लि मॆरॆयुत्तानॆ.”” [^bmr_13_100_100_5]
+
+[^bmr_13_100_100_5]: स इहर्षिवरान्प्राप्य प्रेत्यलोके महीयते।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -579,6 +680,11 @@ The householder, who performs these ceremonies with a mind unclouded by passion,
 "Bhishma continued, "The puissant Vasudeva, having listened to all this from the goddess Earth, acted accordingly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भूमिय ई मातन्नु केळि प्रतापवान् वासुदेवनु हागॆये माडिदनु. नीनू कूड सततवू इदन्ने आचरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति भूमेर्वचः श्रुत्वा वासुदेवः प्रतापवान्।  
@@ -604,6 +710,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 Do thou also act in the same way. By performing these duties of a householder, O king, thou shalt acquire fame in this world and attain to heaven after death!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! ई गृहस्थधर्मवन्नु नीनू कूड नडॆसिदरॆ इहलोकदल्लि यशस्सन्नु हॊंदि मरणानंतर स्वर्गवन्नु सेरुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् गृहस्थधर्मं त्वं चेष्टमानो जनाधिप।  
@@ -613,6 +724,11 @@ Do thou also act in the same way. By performing these duties of a householder, O
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनेश्वर! इस गृहस्थ-धर्मका पालन करते रहनेपर तुम इहलोकमें सुयश और परलोकमें स्वर्ग प्राप्त कर लोगे॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि बलिदानविधि ऎन्नुव नूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

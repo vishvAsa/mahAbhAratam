@@ -18,6 +18,11 @@ title_full = "173 गन्धर्वका वसिष्ठजीकी म
 
 गन्धर्वका वसिष्ठजीकी महत्ता बताते हुए किसी श्रेष्ठ ब्राह्मणको पुरोहित बनानेके लिये आग्रह करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऋषि वसिष्ठन कुरितु केळलु, गंधर्वनु अर्जुननिगॆ अवन साधनॆगळन्नु वर्णिसिदुदु (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "173 गन्धर्वका वसिष्ठजीकी म
 (Chaitraratha Parva continued)
 
 "Vaisampayana continued, 'Hearing this, Arjuna said, 'O Gandharva, whence arose the hostility between Viswamitra and Vasishtha both of whom dwelt in a celestial hermitage? O, tell us all about it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “गंधर्वन ई मातुगळन्नु केळिद भरतर्षभ अर्जुननु परम संतुष्टनागि पूर्ण चंद्रनंतॆ कांतियुक्तनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 "The Gandharva replied, 'O Partha, the story of Vasishtha is regarded as a Purana (legend) in all the three worlds. Listen to me as I recite it fully.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठन अतीव तपोबलद कुरितु कुतूहल हुट्टिद कुरुसत्तमनु महेष्वास गंधर्वनल्लि केळिकॊंडनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच च महेष्वासो गन्धर्वं कुरुसत्तमः।  
@@ -95,6 +110,11 @@ _वैशम्पायनजी कहते हैं—_ भरतश्र
 There was, in Kanyakuvja, O bull of Bharata's race, a great king of worldwide fame named Gadhi, the son of Kusika. The virtuous Gadhi had a son named Viswamitra, that grinder of foes, possessing a large army and many animals and vehicles. And Viswamitra, accompanied by his ministers, used to roam in quest of deer through the deep woods and over picturesque marascetic penances the propitious lord Vivaswat, by the help of Vasishtha's (ascetic power).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वसिष्ठ ऎंब हॆसरिन ऋषिय कुरितु हेळिदॆयल्ल अवन कुरितु केळलु बयसुत्तेनॆ. यथावत्तागि ननगॆ हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसिष्ठ इति तस्यैतदृषेर्नाम त्वयेरितम्।  
@@ -118,6 +138,11 @@ There was, in Kanyakuvja, O bull of Bharata's race, a great king of worldwide fa
 <details><summary>Ganguli</summary>
 
 And Samvarana, that bull among men with due rites took Tapati's hand on that mountain-breast which was resorted to by the celestials and the Gandharvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वपते! नन्न पूर्वजर पुरोहितनागिद्द भगवानृषिय कुरितु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -154,6 +179,11 @@ The royal sage, with the permission of Vasishtha, desired to sport with his wife
 "The Gandharva continued, 'This, O Partha, is the history of Tapati of old, the daughter of Vivaswat. It is for her that thou art (called) Tapatya. King Samvarana begot upon Tapati a son named Kuru, who was the foremost of ascetics. Born in the race of Kuru, thou art, O Arjuna, to be called Tapatya.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वनु हेळिदनु: “अमररिंदलू जयिसलाध्य काम क्रोधगळन्नु तपस्सिनिंद जयिसि अवु तन्न चरणगळन्नु ऒत्तुवंतॆ माडिदवने अवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मणो मानसः पुत्रो वसिष्ठोऽरुन्धतीपतिः।  
@@ -185,6 +215,11 @@ _गन्धर्वने कहा—_ वसिष्ठजी ब्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्रन अपराधदिंद उंटाद अत्यंत कोपवन्नु सहिसिकॊंडु कुशिकरनन्नु नाशपडिसदे इद्दवनु अवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु नोच्छेदनं चक्रे कुशिकानामुदारधीः।  
@@ -210,6 +245,11 @@ _गन्धर्वने कहा—_ वसिष्ठजी ब्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रव्यसन संतप्तनादाग शक्तिवंतनागिद्दरू विश्वामित्रन विनाशक्कागि यावुदे दारुण कृत्यवन्नू माडद प्रभुवु अवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रव्यसनसंतप्तः शक्तिमानप्यशक्तवत् ।  
@@ -229,6 +269,11 @@ _गन्धर्वने कहा—_ वसिष्ठजी ब्रह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सागरवु हेगॆ ऒंदु गडियन्नु दाटि मुंदॆ बरुवुदिल्लवो हागॆ अवनु यमक्षयदिंद मृतराद तन्न पुत्ररन्नु पुनः करॆयिसिकॊळ्ळलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -250,6 +295,11 @@ _गन्धर्वने कहा—_ वसिष्ठजी ब्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई विजितात्म महात्मनन्नु पडॆद इक्ष्वाकु वंशद नराधिपरु इडी पृथ्वियन्ने पडॆदु महीपालरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं प्राप्य विजितात्मानं महात्मानं नराधिपाः।  
@@ -269,6 +319,11 @@ _गन्धर्वने कहा—_ वसिष्ठजी ब्रह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! ऋषिसत्तम वसिष्ठनन्नु श्रेष्ठ पुरोहितनन्नागि पडॆद आ नृपरु हलवारु क्रतुगळन्नु याजिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +345,11 @@ _गन्धर्वने कहा—_ वसिष्ठजी ब्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवश्रेष्ठ! अमररिगॆ बृहस्पतियु हेगो हागॆ आ ऎल्ल नृपसत्तमरिगॆ ई ब्रह्मर्षियु यज्ञयागादिगळन्नु माडिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि तान् याजयामास सर्वान् नृपतिसत्तमान्।  
@@ -310,6 +370,11 @@ _गन्धर्वने कहा—_ वसिष्ठजी ब्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद धर्मप्रधानात्म वेदधर्मविदीप्सित गुणवंत ब्राह्मण यारन्नादरू निन्न पुरोहितनन्नागि माडिकॊळ्ळलु हुडुकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् धर्मप्रधानात्मा वेदधर्मविदीप्सितः ।  
@@ -329,6 +394,11 @@ _गन्धर्वने कहा—_ वसिष्ठजी ब्रह
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! क्षत्रियनागि हुट्टिदवनु, पृथ्वियन्नु जयिसुव इच्छॆयुळ्ळवनु राज्याभिवृद्धिगागि मॊदलु पुरोहितनन्नु पडॆयुव कार्यवन्नु माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -351,6 +421,11 @@ _गन्धर्वने कहा—_ वसिष्ठजी ब्रह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महियन्नु जयिसलिच्छिसुव राजनु तन्न पुरस्सरदल्लि ब्रह्मकार्यवन्नु माडबेकु. आदुदरिंद गुणवंत द्विज यारादरू निम्म पुरोहितनागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महीं जिगीषता राज्ञा ब्रह्मकार्यं पुरस्सरम्।  
@@ -361,6 +436,11 @@ _गन्धर्वने कहा—_ वसिष्ठजी ब्रह
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पृथ्वीको जीतनेकी इच्छावाले राजाको उचित है कि वह ब्राह्मणको अपने आगे रखे; अतः कोई गुणवान्, जितेन्द्रिय, वेदाभ्यासी, विद्वान् तथा धर्म, काम और अर्थका तत्त्वज्ञ ब्राह्मण आपका पुरोहित हो॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि पुरोहितकरणकथनदल्लि नूराअरवत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -20,6 +20,11 @@ title_full = "032 नकुलके द्वारा पश्चिम द�
 
 नकुलके द्वारा पश्चिम दिशाकी विजय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नकुलन पश्चिम दिग्विजय (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,13 @@ title_full = "032 नकुलके द्वारा पश्चिम द�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"I shall now recite to you the deeds and triumphs of Nakula, and how that exalted one conquered the direction that had once been subjugated by Vasudeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नकुलन विजय कर्मगळ कुरितु मत्तु आ प्रभुवु वासुदेवनु गॆद्दिद्द[^bmr_02_029_29_1] प्रदेशगळन्नु हेगॆ गॆद्दनॆन्नुवुदन्नु हेळुत्तेनॆ.
+
+[^bmr_02_029_29_1]: पश्चिम दिक्किन प्रदेशगळॆंदे? श्रीकृष्णनु ई प्रदेशगळन्नु ई मॊदले गॆद्दिद्दने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 The intelligent Nakula, surrounded by a large host, set out from Khandavaprastha for the west, making this earth tremble with the shouts and the leonine roars of the warriors and the deep rattle of chariot wheels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खांडवप्रसदिंद हॊरटु पश्चिम दिशाभिमुखवागि महा सेनॆयॊंदिगॆ योधर महा सिंहनाद गर्जनॆगळु मत्तु रथवेगद निनाददिंद वसुधॆयन्ने कंपिसुत्ता आ मतिवंतनु हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +138,11 @@ The intelligent Nakula, surrounded by a large host, set out from Khandavaprastha
 And the hero first assailed the mountainous country called Rohitaka that was dear unto (the celestial generalissimo) Kartikeya and which was delightful and prosperous and full of kine and every kind of wealth and produce.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु बहुधनयुक्त गो, अश्व धन धान्ययुक्त, कार्तिकेयन अच्चुमॆच्चिन रोहीतकवन्नु तलुपिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बहुधनं रम्यं गवाढ्यं धनधान्यवत्।  
@@ -159,6 +181,11 @@ And the hero first assailed the mountainous country called Rohitaka that was dea
 <details><summary>Ganguli</summary>
 
 And the encounter the son of Pandu had with the Mattamyurakas of that country was fierce. And the illustrious Nakula after this, subjugated the whole of the desert country and the region known as Sairishaka full of plenty, as also that other one called Mahetta. And the hero had a fierce encounter with the royal sage Akrosa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि शूर मत्तमयूरकरॊंदिगॆ नडॆद महा युद्धदल्लि महाद्युतियु मरुभूमि राज्य मत्तु धन्यसमृद्ध शैरीषक - महेच्छगळन्नु, शिबिगळन्नु, त्रिगर्तरन्नु, अंबष्ठरन्नु, मालवानरन्नु, पंचकर्पटरन्नु, मध्यमिकरन्नु मत्तु वाटधान ब्राह्मणरन्नु वशपडॆसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +293,13 @@ And making circuitous journey that bull among men then conquered the (Mlechcha) 
 And the illustrious hero soon brought under subjection the mighty Gramaniya that dwelt on the shore of the sea, and the Sudras and the Abhiras that dwelt on the banks of the Saraswati, and all those tribes that lived upon fisheries, and those also that dwelt on the mountains, and the whole of the country called after the five rivers, and the mountains called Amara, and the country called Uttarayotisha and the city of Divyakutta and the tribe called Dwarapala. And the son of Pandu, by sheer force, reduced to subjection the Ramathas, the Harahunas, and various kings of the west. And while staying there Nakula sent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये सुत्तुवरॆदु पुष्करारण्यदल्लि वासिसुत्तिद्द उत्सवसंकेतक गणगळन्नु, सिंधुनदीतीरदल्लि वासिसुत्तिद्द वुहाबलशालि ग्रामणेयरन्नु, सरस्वती तीरदल्लि वासिसुत्तिद्द, मीनिंदले जीविसुतिद्द्द मत्तु पर्वतवासि शूद्र मत्तु अभीर गणगळन्नू, ऐदु नदि प्रदेश[^bmr_02_029_29_2]वॆल्लवन्नू, पश्चिम पर्यटवन्नु, उत्तर ज्योतिकवन्नु, वृंदाटक पुरवन्नु, मत्तु द्वारपाल, पश्चिमद राजराद रमटरु, हारणरु मत्तु ऎल्लरन्नू महाद्युति पुरुषर्षभ पांडवनु सोलिसि, वशपडिसिकॊंडु शासनवन्नु स्थासिदनु.
+
+[^bmr_02_029_29_2]: ईगिन पंजाबे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिन्धुकूलाश्रिता ये च ग्रामणीया महाबलाः ॥ ९ ॥  
@@ -329,6 +363,15 @@ And the illustrious hero soon brought under subjection the mighty Gramaniya that
 O Bharata, messengers unto Vasudeva. And Vasudeva with all the Yadavas accepted his sway.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि इरुवाग विजयियु वासुदेवनिगॆ[^bmr_02_029_29_3] संदेशवन्नु कळुहिसलु अवनु अल्लिय हत्तु राज्यगळॊडनॆ[^bmr_02_029_29_4] शासनवन्नु स्वीकरिसिदनु.
+
+[^bmr_02_029_29_3]: श्रीकृष्णनल्लियू नकुलनु होदनॆंदरॆ इदॊंदु राजसूय यागद मुन्न सांप्रदायिकवागि माडबेकाद दिग्विजय ऎंदु हेळबहुदु.
+
+[^bmr_02_029_29_4]: हत्तु वार्ष्णेय कुलगळ राज्यगळु यावुवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामठान् हारहूणांश्च प्रतीच्याश्चैव ये नृपाः ॥ १२ ॥  
@@ -362,6 +405,11 @@ O Bharata, messengers unto Vasudeva. And Vasudeva with all the Yadavas accepted 
 <details><summary>Ganguli</summary>
 
 And the mighty hero, proceeding thence to Sakala, the city of the Madras, made his uncle Salya accept from affection the sway of the Pandavas. And, O monarch, the illustrious prince deserving the hospitality and entertainment at his uncle's hands, was well entertained by his uncle. And skilled in war, the prince, taking from Salya a large quantity of jewels and gems, left his kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर मद्रदेशद राजधानि शाकलवन्नु सेरि अल्लि आ बलियु सोदरमाव शल्यनन्नु प्रीतिपूर्वकवागि वशपडिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -401,6 +449,11 @@ And the mighty hero, proceeding thence to Sakala, the city of the Madras, made h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आ सत्कारार्ह युधांपतियु राजनिंद सत्कृतनागि बहळष्टु रत्नगळन्नु पडॆदु हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन सत्कृतो राज्ञा सत्कारार्हो विशाम्पते ॥ १५ ॥  
@@ -434,6 +487,13 @@ And the mighty hero, proceeding thence to Sakala, the city of the Madras, made h
 And the son of Pandu then reduced to subjection the fierce Mlechchas residing on the sea coast, as also the wild tribes of the Palhavas, the Kiratas, the Yavanas, and the Sakas. And having subjugated various monarchs, and making all of them pay tributes, Nakula that foremost of the Kurus, full of resources, retraced his way towards his own city. And, O king, so great was the treasure which Nakula brought that ten thousand camels could carry it with difficulty on their backs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु सागरद दंडॆयल्लिद्द परमदारुण म्लेच्छरन्नु, पह्लवरन्नु मत्तु बर्बररन्नु ऎल्लरन्नू वशपडिसिकॊंडनु.
+
+पार्थिवरन्नु वशपडिसिकॊंडु रत्नगळन्नु गळिसिद नंतर चित्रमार्गविदु नरश्रेष्ठ नकुलनु हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सागरकुक्षिस्थान् म्लेच्छान् परमदारुणान् ॥ १६ ॥  
@@ -464,6 +524,11 @@ And the son of Pandu then reduced to subjection the fierce Mlechchas residing on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ महात्मनु संग्रहिसिद्द महाधनवन्नु हत्तुसाविर ऒंटॆगळु बहळ कष्टपट्टु हॊत्तु तंदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +572,11 @@ And the son of Pandu then reduced to subjection the fierce Mlechchas residing on
 And arriving at Indraprastha, the heroic and fortunate son of Madri presented the whole of that wealth unto Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर श्रीमान् माद्रीसुतनु इंद्रप्रस्थक्कॆ होगि वीर युधिष्ठिरनन्नु भेटियागि अवनिगॆ धनवन्नु अर्पिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रप्रस्थगतं वीरमभ्येत्य स युधिष्ठिरम्।  
@@ -538,6 +608,11 @@ And arriving at Indraprastha, the heroic and fortunate son of Madri presented th
 "Thus, O king, did Nakula subjugate the countries that lay to the west--the direction that is presided over by the god Varuna, and that had once before been subjugated by Vasudeva himself!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ भरतर्षभ नकुलनु वासुदेवनिंद गॆल्लल्पट्टिद्द वरुणनिंद पालित पश्चिम दिक्कन्नु गॆद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विजित्य नकुलो दिशं वरुणपालिताम्।  
@@ -547,6 +622,13 @@ And arriving at Indraprastha, the heroic and fortunate son of Madri presented th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! इस प्रकार भगवान् वासुदेवके द्वारा अपने अधिकारमें की हुई, वरुणपालित पश्चिम दिशापर विजय पाकर नकुल इन्द्रप्रस्थ लौट आये॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि दिग्विजयपर्वदल्लि नकुलप्रातीचीविजय ऎन्नुव इप्पत्तॊंभत्तनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि सभापर्वदल्लि दिग्विजयपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-1/18, उपपर्वगळु-23/100, अध्यायगळु-254/1995, श्लोकगळु-8227/73840.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

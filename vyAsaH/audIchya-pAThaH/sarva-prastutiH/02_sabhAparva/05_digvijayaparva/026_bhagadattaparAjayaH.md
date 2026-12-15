@@ -35,6 +35,11 @@ title_full = "026 अर्जुनके द्वारा अनेक द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मन्! अवरु दिक्कुगळ मेलॆ विजय साधिसिदुदर कुरितु विस्तारवागि हेळु. पूर्वजर महा चरित्रवन्नु ऎष्टु केळिदरू तृप्तियागुत्तिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिशामभिजयं ब्रह्मन् विस्तरेणानुकीर्तय ।  
@@ -65,6 +70,13 @@ _जनमेजय बोले—_ ब्रह्मन्! दिग्व�
 Vaisampayana continued,--thus addressed, Dhananjaya replied unto Bhagadatta, saying,--'If thou wilt give thy promise to do this, thou hast done all I desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मॊदलनॆयदागि निनगॆ धनंजयन विजयद कुरितु हेळुत्तेनॆ. पार्थरु ऒंदे वेळॆयल्लि वसुंधरॆयन्नु जयिसिदरु[^bmr_02_023_23_1].
+
+[^bmr_02_023_23_1]: अर्जुन, भीम मत्तु नकुल-सहदेवरु ऒंदे समयदल्लि नाल्कू दिक्कुगळन्नु जयिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनंजयस्य वक्ष्यामि विजयं पूर्वमेव ते।  
@@ -84,6 +96,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मॊट्टमॊदलनॆयदागि महाबाहु धनंजयनु अति तीव्रäकर्मगळिंद कुणिंद देशद महीपतिगळन्नु वशीकरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -105,6 +122,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनार्त, कालकूट मत्तु कुणिंदरन्नु जयिसि, आ पापजितनु सुमंडलनन्नु तन्न अनुसैनिकनन्नागि माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनर्तान् कालकूटांश्च कुलिन्दांश्च विजित्य सः।  
@@ -124,6 +146,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनॊंदिगॆ सव्यसाची परंतपनु सकल द्वीपवन्नु मत्तु सकलद्वीपवासि पार्थिव प्रतिविंध्यनन्नु जयिसिदनु. एळु द्वीपगळ नृपर मत्तु अर्जुनन सेनॆगळ मध्यॆ तुमुल युद्धवे नडॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +197,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And having thus subjugated the king of Pragjyotisha, Dhananjaya of long arms, the son of Kunti, then marched towards the north--the direction presided over by the lord of treasures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवरन्नु जयिसिद आ महेष्वासनु अवरॆल्लर सहित प्राग्ज्योतिष पुरद मेलॆ आक्रमण माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तानपि महेष्वासान् विजिग्ये भरतर्षभ।  
@@ -196,6 +228,11 @@ And having thus subjugated the king of Pragjyotisha, Dhananjaya of long arms, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अल्लिय महाराज भगदत्तनॊंदिगॆ महात्म पांडवन महायुद्धवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र राजा महानासीद् भगदत्तो विशाम्पते।  
@@ -215,6 +252,11 @@ And having thus subjugated the king of Pragjyotisha, Dhananjaya of long arms, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राग्ज्योतिषवु किरात मत्तु चीनरिंद हागू सागर मडुविनल्लि वासिसुत्तिद्द इन्नू इतर बहळष्टु योद्धरिंद सुत्तुवरॆयल्पट्टित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -242,6 +284,11 @@ And having thus subjugated the king of Pragjyotisha, Dhananjaya of long arms, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजयनॊडनॆ ऎंटु दिनगळु युद्धमाडिद आ राजनु रणरंगदल्लि अयासहॊंददे मुगुळ्नगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स दिवसानष्टौ योधयित्वा धनंजयम्।  
@@ -261,6 +308,11 @@ And having thus subjugated the king of Pragjyotisha, Dhananjaya of long arms, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहु पांडवनंदन! पाकशासन दायादि! युद्धदल्लि शोभिसुव निन्न ई वीर्यवु यावुदक्कू कडिमॆयिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +334,11 @@ And having thus subjugated the king of Pragjyotisha, Dhananjaya of long arms, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुरेंद्रन सखनाद नानु रणदल्लि शक्रननिगॆ सरिसम. आदरू मगु! युद्धदल्लि निन्नन्नु ऎदुरिसलु साध्यविल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं सखा महेन्द्रस्य शक्रादनवरो रणे।  
@@ -301,6 +358,11 @@ And having thus subjugated the king of Pragjyotisha, Dhananjaya of long arms, th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवेय! निनगागि नानु एनुमाडबेकॆंदु बयसुत्तीयॆ हेळु! पुत्रक! महाबाहु! ननगॆ केळिद्दुदन्नु माडिकॊडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +398,13 @@ And having thus subjugated the king of Pragjyotisha, Dhananjaya of long arms, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “कुरुवृषभ धर्मपुत्र राजा युधिष्ठिरनन्नु पार्थिवनॆंदु परिगणिसि अवनिगॆ करवन्नु कॊडबेकॆंबुदे नन्न इच्छॆ.
+
+नीनु नन्न तंदॆय मित्र मत्तु नन्न मेलॆयू प्रीतियन्नु तोरिसुत्तिद्दीयॆ. आदुदरिंद नानु निनगॆ आज्ञॆयन्नु माडुत्तिल्ल. प्रीतिपूर्वकवागि कॊडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरूणामृषभो राजा धर्मपुत्रो युधिष्ठिरः।  
@@ -369,6 +438,11 @@ _अर्जुन बोले—_ महाराज! धर्मज्ञ �
 That bull amongst men, that son of Kunti, then conquered the mountainous tracts and their outskirts, as also the hilly regions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगदत्तनु हेळिदनु: “कुंतिय मगनाद नीनु ननगॆ हेगो हागॆ राज युधिष्ठिरनु कूड हौदु. ऎल्लवन्नू माडुत्तेनॆ. निनगागि बेरॆ एनन्नु माडबेकु?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीमातर्यथा मे त्वं तथा राजा युधिष्ठिरः।  
@@ -378,6 +452,11 @@ That bull amongst men, that son of Kunti, then conquered the mountainous tracts 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भगदत्तने कहा—_ कुन्तीकुमार! मेरे लिये जैसे तुम हो वैसे राजा युधिष्ठिर हैं, मैं यह सब कुछ करूँगा। बोलो, तुम्हारे लिये और क्या करूँ?॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि दिग्विजयपर्वदल्लि अर्जुनदिग्विजयदल्लि भगदत्तन पराभव ऎन्नुव इप्पत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

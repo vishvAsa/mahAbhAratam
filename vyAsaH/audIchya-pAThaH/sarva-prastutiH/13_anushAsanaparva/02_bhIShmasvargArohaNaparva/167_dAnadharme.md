@@ -18,6 +18,11 @@ title_full = "167 भीष्मके अन्त्येष्टि-सं
 और भीष्मका श्रीकृष्ण आदिसे देहत्याग की अनुमति लेते हुए  
 धृतराष्ट्र और युधिष्ठिरको कर्तव्यका उपदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उत्तरायणवु प्राप्तवागलु युधिष्ठिरनु भीष्मनिगागि तानु संग्रहिसिद्द मंगळ वस्तुगळन्नु तॆगॆदुकॊंडु, वासुदेव कृष्ण मत्तु इतररन्नॊडगूडि कुरुक्षेत्रदल्लिद्द भीष्मनल्लिगॆ होदुदु (1-17). युधिष्ठिर, धृतराष्ट्र मत्तु कृष्णरॊडनॆ मातनाडि भीष्मनु प्राणत्यागक्कॆ अनुमतियन्नु केळुवुदु (18-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "167 भीष्मके अन्त्येष्टि-सं
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Then the royal son of Kunti, having duly honoured the citizens and the inhabitants of the province, dismissed them to their respective homes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर राजा कुंतीसुतनु पौर-जानपद जनरन्नु यथान्यायवागि पूजिसि तम्म तम्म मनॆगळिगॆ होगलु अनुमतियन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग पांडुसुत नृपनु वीररन्नु कळॆदुकॊंडिद्द मत्तु पतियंदिरन्नु कळॆदुकॊंडिद्द नारीगणगळिगॆ अपार ऐश्वर्यवन्नु दानमाडि संतविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सान्त्वयामास नारीश्च हतवीरा हतेश्वराः।  
@@ -93,6 +108,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अभिषिक्तनागि राज्यवन्नु पडॆद महाप्राज्ञ नरश्रेष्ठ धर्मभृतरल्लि श्रेष्ठ युधिष्ठिरनु मंत्रिगळे मॊदलाद समस्त प्रकृतिगणगळन्नू अवरवर स्थानगळल्लि नियोजिसि शक्तियुत द्विज मुख्यरिंद श्रेष्ठ आशीर्वादगळन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिषिक्तो महाप्राज्ञः प्राप्य राज्यं युधिष्ठिरः।  
@@ -117,6 +137,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीमान् पुरुषर्षभनु आ उत्तम नगरदल्लि ऐवत्तु रात्रिगळन्नु कळॆदु अनंतर कौरवाग्र्य भीष्मनन्नु स्मरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उषित्वा शर्वरीः श्रीमान् पञ्चाशन्नगरोत्तमे।  
@@ -138,6 +163,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्यनु हिंदिरुगि उत्तरायणद कडॆ होगुत्तिरुवुदन्नु नोडि अवनु याजकरिंद परिवारितनागि गजपुरदिंद हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +198,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 The Pandava king then consoled these women, who had lost their heroic husbands and sons in the battle, with abundant gift of wealth. Having recovered his kingdom, Yudhishthira of great wisdom caused himself to be duly installed on the throne. That foremost of men then assured all his subjects by diverse acts of good will. That foremost of righteous men then set himself to earn the substantial blessing of the Brahmanas, of the foremost military officers, and the leading citizens. The blessed monarch having passed fifty nights in the capital recollected the time indicated by his grandsire as the hour of his departure from this world. Accompanied by a number of priests he then set out of the city named after the elephant, having seen that the sun ceasing to go southwards had begun to proceed in his northward course. Yudhishthira the son of Kunti took with him a large quantity of clarified butter and floral garlands and scents and silken cloths and excellent sandalwood and Aquilaria Agallocha and dark sloe wood, for cremating the body of Bhishma. Diverse kinds of costly garlands and gems also were among those stores.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ मॊदले कौंतेय युधिष्ठिरनु भीष्मन संसाधनॆगागि तुप्प, मालॆ, गंध, पट्टॆवस्त्रगळु, चंदन-अगरु -कप्पु अगरु मॊदलादवुगळु, मत्तु महाबॆलॆबाळुव विविद रत्नगळन्नू मालॆगळन्नू कळुहिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +236,11 @@ The Pandava king then consoled these women, who had lost their heroic husbands a
 <details><summary>Ganguli</summary>
 
 Placing Dhritarashtra ahead and queen Gandhari celebrated for her virtues, and his own mother Kunti and all his brothers also, Yudhishthira of great intelligence, accompanied by Krishna and Vidura of great wisdom, as also by Yuyutsu and Yuyudhana, and by his other relatives and followers forming a large train, proceeded, his praises hymned the while by eulogists and bards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ धीमान् पुरुषर्षभनु धृतराष्ट्रनन्नु मुंदिरिसिकॊंडु यशस्विनी गांधारी, तायि पृथॆ, सहोदररु, जनार्दननन्नु अनुसरिसिद धीमंत विदुर, कौरव्य युयुत्सु, युयुधान, मत्तु महा राजभोग्य वस्तुगळिंद कूडिकॊंडु स्तुतिसल्पडुत्ता  भीष्मन मूरु अग्निगळन्नू अनुसरिसुत्ता भीष्मनिद्दॆडॆगॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +304,11 @@ The sacrificial fires of Bhishma were also borne in the procession. Thus accompa
 Soon he came upon the spot where the son of Santanu was till lying on his bed of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवपतियंतॆ पुरदिंद हॊरटु अवनु कुरुक्षेत्रदल्लिद्द नृप शांतनवनन्नु तलुपिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निश्चक्राम पुरात् तस्माद् यथा देवपतिस्तथा।  
@@ -287,6 +332,11 @@ Soon he came upon the spot where the son of Santanu was till lying on his bed of
 <details><summary>Ganguli</summary>
 
 He beheld his grandsire waited upon with reverence by Parasara's son Vyasa of great intelligence, by Narada, O royal sage, by Devala and Asita, and also by the remnant of unslain kings assembled from various parts of the country.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर्षे! धीमंत पारशर्य व्यास, नारद मत्तु देवल-असितरु हत्तिरदल्लिद्द, नाना देशगळिंद बंदु हतरागदे उळिदिद्द नृपरिंद ऎल्लकडॆगळिंद रक्षणॆगॊळगागिद्द, वीरशयनदल्लि मलगिद्द भीष्मनन्नु नृपतियु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +405,11 @@ He beheld his grandsire waited upon with reverence by Parasara's son Vyasa of gr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग सहोदररॊडनॆ कौंतेय धर्मराजनु रथदिंद इळिदु अरिंदम पितामहननन्नू द्वैपायनने मॊदलाद विप्ररन्नू नमस्करिसिदनु. अवरू कूड अवनन्नु प्रतिनंदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्याथ कौन्तेयः पितामहमरिंदम ।  
@@ -380,6 +435,13 @@ He beheld his grandsire waited upon with reverence by Parasara's son Vyasa of gr
 <details><summary>Ganguli</summary>
 
 Indeed, the king saw that his high-souled grandsire, as he lay on his heroic bed, was guarded on all sides by the warriors appointed for that duty. Alighting from his car, King Yudhishthira with his brothers saluted his grandsire, the chastiser of all foes. They also saluted the Rishis with the island-born Vyasa at their head. They were saluted in return by them. Accompanied by his priests each of whom resembled the grandsire Brahman himself, as also by his brothers, Yudhishthira of unfading glory then approached that spot whereon Bhishma lay on his bed of arrows surrounded by these reverend Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मकल्प ऋत्विजरु मत्तु सहोदररन्नॊडगूडि आ अच्युतनु ऋषिगळिंद सुत्तुवरॆयल्पट्टु शरतल्पदमेलिद्द भीष्मनन्नु समीपिसिदनु.
+
+कौरव्य! आग धर्मराज युधिष्ठिरनु सहोदररॊंदिगॆ मलगिद्द नदीसुत भरतश्रेष्ठनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -409,6 +471,11 @@ Indeed, the king saw that his high-souled grandsire, as he lay on his heroic bed
 Then king Yudhishthira the just, at the head of his brothers, addressed that foremost one of Kuru's race, viz., the son of the River Ganga, as he lay on that bed of his, saying, 'I am Yudhishthira, O king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नृपते! जाह्नवीसुत! महाबाहो! नानु युधिष्ठिर! निनगॆ नमस्करिसुत्तिद्देनॆ. निनगॆ केळिसुत्तिदॆ ताने? नानु निनगॆ एनु माडबहुदॆन्नुवुदन्नु हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरोऽहं नृपते नमस्ते जाह्नवीसुत।  
@@ -432,6 +499,11 @@ Then king Yudhishthira the just, at the head of his brothers, addressed that for
 <details><summary>Ganguli</summary>
 
 Salutations to thee, O son of the River Janhavi! If thou hearest me still, tell me what I am to do for thee! Bearing with me thy sacrificial fires, I have come here, O king, and wait upon thee at the hour indicated!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! विभो! नीनु हेळिद समयक्कॆ सरियागि निन्न अग्निगळन्नू, आचार्य-ब्राह्मणरन्नू, ऋत्विजरन्नू मत्तु नन्न सहोदररन्नू करॆदुकॊंडु बंदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -459,6 +531,11 @@ Salutations to thee, O son of the River Janhavi! If thou hearest me still, tell 
 Preceptors of all branches of learning, Brahmanas, Ritwiks, all my brothers, thy son, viz., king Dhritarashtra of great energy, are all here with my counsellors as also Vasudeva of great prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वि! निन्न पुत्र जनेश्वर धृतराष्ट्रनु तन्न अमात्यरॊंदिगॆ मत्तु वीर्यवान् वासुदेवनू कूड इल्लि उपस्थितरिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रश्च ते महातेजा धृतराष्ट्रो जनेश्वरः।  
@@ -484,6 +561,11 @@ Preceptors of all branches of learning, Brahmanas, Ritwiks, all my brothers, thy
 The remnant of unslain warriors, and all the denizens of Kurujangala, are also here. Opening thy eyes, O chief of Kuru's race, do thou behold them!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुजांगलदल्लि अळिदुळिद राजरॆल्लरू बंदिद्दारॆ. कुरुशार्दूल! कण्णुगळन्नु तॆरॆदु इवरन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतशिष्टाश्च राजानः सर्वे च कुरुजांगलाः।  
@@ -507,6 +589,11 @@ The remnant of unslain warriors, and all the denizens of Kurujangala, are also h
 <details><summary>Ganguli</summary>
 
 Whatever should be done on this occasion has all been arranged and provided for by me. Indeed, at this hour which thou hadst indicated, all things have been kept ready!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नीनु हेळिदुदॆल्लवन्नू माडिद्देनॆ. एनु माडबेकॆंदु नीनु बयसिद्दॆयो अवॆल्लवन्नू नानु संग्रहिसिकॊंडु बंदिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +626,11 @@ Whatever should be done on this occasion has all been arranged and provided for 
 "Vaisampayana continued, 'Thus addressed by Kunti's son of great intelligence, the son of Ganga opened his eyes and saw all the Bharatas assembled there and standing around him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत कुंतीपुत्रनु हीगॆ हेळलु गांगेयनु तन्नन्नु सुत्तुवरॆदु निंतिद्द ऎल्ल भारतरन्नू नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु गाङ्गेयः कुन्तीपुत्रेण धीमता।  
@@ -558,6 +650,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग वाग्मी भीष्मनु तन्न विपुल भुजवन्नु मेलॆत्ति गंभीर मेघध्वनियल्लि कालक्कॆ तक्कुदाद ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +679,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 The mighty Bhishma then, taking the strong hand of Yudhishthira, addressed him in a voice deep as that of the clouds. That thorough master of words said, 'By good luck, O son of Kunti, thou hast come here with all thy counsellors, O Yudhishthira! The thousand-rayed maker of day, the holy Surya has begun his northward course. I have been lying on my bed here for eight and fifty nights.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कौंतेय! युधिष्ठिर! ऒळ्ळॆयदायितु! भगवान् सहस्रांशु दिवाकरनु दक्षिणायनदिंद उत्तरायणक्कॆ तिरुगिरुवाग अमात्यरॊंदिगॆ नीनु इल्लिगॆ बंदिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -615,6 +717,11 @@ The mighty Bhishma then, taking the strong hand of Yudhishthira, addressed him i
 Stretched on these sharp-pointed arrows I have felt this period to be as long as if it was a century.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु ई शयनवन्नु पडॆदु इंदिगॆ नूराऐवत्तॆंटु रात्रिगळु कळॆदुहोदवु. निशिताग्र ई शरगळ मेलॆ मलगिरुवुदरिंद अदु नूरु वर्षगळंतॆ तोरुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टपञ्चाशतं रात्र्यः शयानस्याद्य मे गताः।  
@@ -638,6 +745,11 @@ Stretched on these sharp-pointed arrows I have felt this period to be as long as
 <details><summary>Ganguli</summary>
 
 O Yudhishthira, the lunar month of Magha has come. This is, again, the lighted fortnight and a fourth part of it ought by this (according to my calculations) be over.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! पुण्य माघमासवु प्रारंभवागिदॆ. ई मासदल्लि मूरु भागगळु उळिदिवॆयाद्दरिंद इदु शुक्लपक्षवे आगिरबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -672,6 +784,11 @@ Having said so unto Yudhishthira the son of Dharma, Ganga's son Bhishma then sal
 "Bhishma said, 'O king, thou art well-conversant with duties. All thy doubts, again, relating to the science of wealth have been well-solved. Thou hast waited upon many Brahmanas of great learning. The subtle sciences connected with the Vedas, all the duties of religion, O king, and the whole of the four Vedas, are well-known to thee! Thou shouldst not grieve, therefore, O son of Kuru! That which was pre-ordained has happened. It could not be otherwise. Thou hast heard the mysteries relating to the deities from the lips of the island-born Rishi himself. Yudhishthira and his brothers are morally as much thy sons as they are the sons of Pandu. Observant of the duties of religion, do thou cherish and protect them. In their turn, they are always devoted to the service of their seniors. King Yudhishthira the just is pure-souled. He will always prove obedient to thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मपुत्र युधिष्ठिरनिगॆ हीगॆ हेळि गांगेयनु धृतराष्ट्रनन्नु करॆदु कालक्कॆ तक्कुदाद ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु गाङ्गेयो धर्मपुत्रं युधिष्ठिरम्।  
@@ -702,6 +819,11 @@ Having said so unto Yudhishthira the son of Dharma, Ganga's son Bhishma then sal
 I know that he is devoted to the virtue of compassion or abstention from injury. He is devoted to his seniors and preceptors. Thy sons were all wicked-souled. They were wedded to wrath and cupidity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! धर्मगळन्नु तिळिदुकॊंडिद्दीयॆ. अर्थशास्त्रद संशयगळन्नु चॆन्नागि निर्णयिसिकॊंडिरुवॆ. अनेक शास्त्रगळन्नु तिळिदिरुव अनेक विप्ररन्नु नीनु सेवॆगैदिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् विदितधर्मोऽसि सुनिर्णीतार्थसंशयः ।  
@@ -721,6 +843,11 @@ _भीष्मजी बोले—_ राजन्! तुम धर्म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजेश्वर! वेदशास्त्रगळॆल्लवन्नू, धर्मगळन्नू, नाल्कु वेदगळन्नू, अवुगळ अंगगळॆल्लवन्नू नीनु अर्थमाडिकॊंडिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -748,6 +875,11 @@ _भीष्मजी बोले—_ राजन्! तुम धर्म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! शोकिसबारदु! हेगॆ आगबेकित्तो अदु हागॆये आगिहोयितु! कृष्णद्वैपायननिंद नीनु देवरहस्यवन्नू केळिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शोचितव्यं कौरव्य भवितव्यं हि तत् तथा।  
@@ -773,6 +905,11 @@ _भीष्मजी बोले—_ राजन्! तुम धर्म�
 Overwhelmed by envy, they were all of wicked behavior.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवरु हेगॆ पांडुविन मक्कळो धर्मतः अवरु निन्न मक्कळू कूड. गुरुशुश्रूषणॆयल्लिये निरतरागिरुव अवरन्नु धर्मदल्लिद्दुकॊंडु पालिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा पाण्डोः सुता राजंस्तथैव तव धर्मतः।  
@@ -792,6 +929,11 @@ Overwhelmed by envy, they were all of wicked behavior.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न निर्देशनदल्लिये नडॆदुकॊळ्ळुव ई धर्मराजनु शुद्धात्मनु. इवनु क्रूरनल्ल. गुरुवत्सलनु ऎंदु नानु तिळिदुकॊंडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -816,6 +958,11 @@ Overwhelmed by envy, they were all of wicked behavior.
 <details><summary>Ganguli</summary>
 
 It behoveth thee not to grieve for them!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न पुत्ररु दुरात्मरू, क्रोध-लोभ परायणरू, असूयापररू आगिद्दरु. दुर्वृत्तराद अवर कुरितु शोकिसबारदु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -848,6 +995,11 @@ It behoveth thee not to grieve for them!'
 "Vaisampayana continued, 'Having said this much unto Dhritarashtra of great wisdom, the Kuru hero then addressed Vasudeva of mighty arms.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मनीषिणि धृतराष्ट्रनिगॆ हीगॆ हेळि कौरव भीष्मनु महाबाहु वासुदेवनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा वचनं धृतराष्ट्रं मनीषिणम्।  
@@ -876,6 +1028,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'O holy one, O god of all gods, O thou that art worshipped by all the deities and Asuras, O thou that didst cover the three worlds with three steps of thine, salutations to thee, O wielder of the conch, the discus, and the mace!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! देवदेवेश! सुरासुरनमस्कृत! त्रिविक्रम! शंखचक्रगदाधर! निनगॆ नमस्कार!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -928,6 +1085,11 @@ Thou art Vasudeva, thou art of golden body, thou art the one Purusha (or active 
 Do thou, O lotus-eyed one, rescue me, O foremost of all beings!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैकुंठ! पुरुषोत्तम! ननगॆ अनुज्ञॆयन्नु नीडु! नीनु पांडवरन्नु रक्षिसबेकु. नीने इवर परायणनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रायस्व पुण्डरीकाक्ष पुरुषोत्तम नित्यशः।  
@@ -956,6 +1118,15 @@ Do thou, O lotus-eyed one, rescue me, O foremost of all beings!
 <details><summary>Ganguli</summary>
 
 Do thou, give me permission, O Krishna, to depart from this world, O thou that art Supreme felicity, O foremost of all beings! The sons of Pandu should ever be protected by thee. Thou art, indeed, already their sole refuge. Formerly, I spoke to the foolish Duryodhana of wicked understanding that thither is Righteousness where Krishna is, and that there is victory where Righteousness is. I further counselled him that relying on Vasudeva as his refuge, he should make peace with the Pandavas. Indeed, I repeatedly told him, 'This is the fittest time for thee to make peace! The foolish Duryodhana of wicked understanding, however, did not do my bidding. Having caused a great havoc on earth, at last, he himself laid down his life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ऎल्लि कृष्णनिरुवनो अल्लि धर्म मत्तु ऎल्लि धर्मविरुवुदो अल्लि जय” ऎंदु हिंदॆ नानु दुर्बुद्धि मंदबुद्धि दुर्योधननिगॆ हेळिद्दॆ.
+
+“पुत्र! वासुदेवन सहायदिंद पांडवरॊडनॆ संधिमाडिको. इदे संधानक्कॆ परम समय!” ऎंदु पुनः पुनः हेळिद्दॆ.
+
+आ मूढ अति मंदबुद्धियु नन्न मातिनंतॆ माडलिल्ल. ईग ई पृथ्वियन्नु नाशगॊळिसि तानू निधनहॊंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -988,6 +1159,11 @@ Do thou, give me permission, O Krishna, to depart from this world, O thou that a
 Thee, O illustrious one, I know to be that ancient and best of Rishis who dwelt for many years in the company of Nara, in the retreat of Vadari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! नीनु नरन सहित बदरियल्लि बहुकाल वासिसुत्तिद्द पुराण ऋषिसत्तमनॆंदु तिळिदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वां तु जानाम्यहं देवं पुराणमृषिसत्तमम्।  
@@ -1011,6 +1187,11 @@ Thee, O illustrious one, I know to be that ancient and best of Rishis who dwelt 
 <details><summary>Ganguli</summary>
 
 The celestial Rishi Narada told me this, as also Vyasa of austere penances. Even they have said unto me that. Thyself and Arjuna are the old Rishis Narayana and Nara born among men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्विगळाद नर-नारायणरु मनुष्यरागि हुट्टिद्दारॆ ऎंदु ननगॆ नारद मत्तु व्यासरु हेळिद्दरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1068,6 +1249,11 @@ Do thou, O Krishna, grant me leave, I shall cast off my body. Permitted by thee,
 "Vasudeva said, 'I give thee leave, O Bhishma! Do thou, O king, attain to the status of the Vasus, O thou of great splendour, thou hast not been guilty of a single transgression in this world. O royal sage, thou art devoted to thy sire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “भीष्म! निनगॆ अनुमतियन्नु नीडुत्तिद्देनॆ. पार्थिव! नीनु वसुगळन्नु सेरुवॆ. महाद्युते! निनगॆ यावरीतियू पापवू इल्ल ऎंदु नानु कंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुजानामि भीष्म त्वां वसून् प्राप्नुहि पार्थिव।  
@@ -1095,6 +1281,11 @@ Thou art, therefore, like a second Markandeya! It is for that reason that death 
 "Vaisampayana continued, 'Having said these words, the son of Ganga once more addressed the Pandavas headed by Dhritarashtra, and other friends and well-wishers of his, 'I desire to cast off my lifebreaths. It behoveth you to give me leave. Ye should strive for attaining to truth. Truth constitutes the highest power. Ye should always live with Brahmanas of righteous conduct, devoted to penances, ever abstaining from cruel behaviour, and who have their souls under control!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजर्षे! नीनु मार्कंडेयनंतॆ पितृभक्तनागिरुवॆ. आदुदरिंदले मृत्युवु सेवकनंतॆ निन्न वशदल्लिदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृभक्तोऽसि राजर्षे मार्कण्डेय इवापरः।  
@@ -1119,6 +1310,11 @@ Thou art, therefore, like a second Markandeya! It is for that reason that death 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळिद गांगेयनु पांडवरिगॆ, धृतराष्ट्र मुख्यरिगॆ मत्तु अल्लिद्द ऎल्ल सुहृदयरिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1146,6 +1342,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नानीग प्राणपरित्यागमाडलु बयसिद्देनॆ. ननगॆ अनुज्ञॆयन्नु नीडबेकु. नीवु सत्यवंतरागिरलु प्रयत्निसबेकु. एकॆंदरॆ सत्यवे परम बल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणानुत्स्रष्टुमिच्छामि तत्रानुज्ञातुमर्हथ ।  
@@ -1165,6 +1366,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतरर कुरितु दयावंतरागिरबेकु. सदैव नियतेंद्रियरागिरबेकु. ब्रह्मण्यरू, धर्मशीलरू, तपोनीतरू आगिरबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1193,6 +1399,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Having said these words unto his friends and embraced them all, the intelligent Bhishma once more addressed Yudhishthira, saying, 'O king, let all Brahmanas, especially those that are endued with wisdom, let them who are preceptors, let those who are priests capable of assisting as sacrifices, be adorable in thy estimation.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि ऎल्ल सुहृदयरन्नू आलंगिसि आ धीमंतनु पुनः युधिष्ठिरनिगॆ ई मातन्नाडिदनु.
+
+“नराधिप! ब्राह्मणरन्नु अदरल्लू विशेषवागि प्राज्ञ आचार्यरन्नु मत्तु ऋत्विजरन्नु नीनु नित्यवू पूजिसबेकु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा सुहृदः सर्वान् सम्परिष्वज्य चैव ह।  
@@ -1204,6 +1417,11 @@ Having said these words unto his friends and embraced them all, the intelligent 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर बुद्धिमान् भीष्मजीने अपने सब सुहृदोंको गले लगाया और युधिष्ठिरसे पुनः इस प्रकार कहा—‘युधिष्ठिर! तुम्हें सामान्यतः सभी ब्राह्मणोंकी विशेषतः विद्वानोंकी और आचार्य तथा ऋत्विजोंकी सदा ही पूजा करनी चाहिये’॥५१-५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि भीष्मस्वर्गारोहणपर्वदल्लि दानधर्म ऎन्नुव नूराऐवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

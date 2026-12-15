@@ -14,6 +14,11 @@ title_full = "115 अकृतव्रणके द्वारा युधि
 
 अकृतव्रणके द्वारा युधिष्ठिरसे परशुरामजीके उपाख्यानके प्रसंगमें ऋचीक मुनिका गाधिकन्याके साथ विवाह और भृगुऋषिकी कृपासे जमदग्निकी उत्पत्तिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+महेंद्र पर्वतदल्लि युधिष्ठिरनु परशुराम शिष्य अकृतव्रणनन्नु भेटियागि परशुरामन कुरितु केळिदुदु (1-8). कन्यकुब्जद राज गाधिय मगळन्नु मुनि ऋचीकनु वरिसिद्दुदु; ऒंदे किवियु कप्पागिरुव वेगवागि होगबल्ल ऒंदु साविर बिळि कुदुरॆगळु कन्याशुल्कवॆंदु हेळुवुदु (9-15). ऋचीकनु वरुणनिंद कुदुरॆगळन्नु पडॆदु, कन्याशुल्कवागि कॊट्टु, गाधिय मगळन्नु विवाहवादुदु (16-18). माव भृगुवल्लि ऋचीकन पत्नियु तन्न तायिगॆ संतानवन्नु केळिदाग, भृगुवु अवळिगू अवळ तायिगू संतानद वरवन्नु कॊट्टिदुदु; ऋचीकनिगॆ जमदग्नियु मगनागि जनिसिदुदु (19-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "115 अकृतव्रणके द्वारा युधि
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The protector of the earth spent there a single night, and with his brothers, paid the highest honours to the religious men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पृथिवीपतियु ऒंदु रात्रियन्नु अल्लि कळॆद नंतर, सहोदररॊंदिगॆ तापसरिगॆ परम सत्कारवन्नु माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And Lomasa made him acquainted with the names of all of them, such as the Bhrigus, the Angiras, the Vasishthas, and the Kasyapas. And the royal saint paid visit to them all and made obeisance to them with joined palms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु अल्लिरुव ऎल्ल तापसरन्नू – भृगुगळन्नु, अंगिरसरन्नु, वासिष्ठरन्नु मत्तु काश्यपरन्नु – करॆयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोमशस्तस्य तान् सर्वानाचख्यौ तत्र तापसान्।  
@@ -91,6 +106,13 @@ And Lomasa made him acquainted with the names of all of them, such as the Bhrigu
 And then he asked the valiant Akritavrana, who was a follower of Parasurama, when will the revered Parasurama show himself to the religious men here? It is desired on that occasion to obtain a sight of the descendant of Bhrigu.'
 
 "Akritavrana said, 'Thy journey to this spot is already known to Rama, whose soul spontaneously knows everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु भेटिमाडिद राजर्षियु अंजलीबद्धनागि अवरिगॆ अभिनंदिसिदनु, मत्तु परशुरामन अनुचर वीर अकृतव्रणनिगॆ केळिदनु:
+
+“भगवान् रामनु ऎंदु तापसरिगॆ काणिसिकॊळ्ळुत्तानॆ? अदे समयदल्लि नानू कूड भार्गवनन्नु नोडलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +147,13 @@ And then he asked the valiant Akritavrana, who was a follower of Parasurama, whe
 <details><summary>Ganguli</summary>
 
 And he is in every way well-pleased with thee, and he will show himself readily to thee. And the saints who practise penances here, are permitted to see him on the fourteenth and the eighth day of the lunar course. On the morrow at the end of this very night there will set in the fourteenth day of the lunar course. On that occasion thou wilt have a sight of him, clad in a sable deerskin, and wearing his hair in the form of a matted mass."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अकृतव्रणनु हेळिदनु: “अत्मनन्नु तिळिदिरुव रामनिगॆ नीनु बरुत्तीयॆ ऎंदु तिळिदिदॆ. रामनिगॆ निन्न मेलॆ प्रीतियिदॆ मत्तु बेगने निनगॆ काणिसिकॊळ्ळुत्तानॆ.
+
+चतुर्दशी मत्तु अष्टमिगळल्लि रामनु तापसरिगॆ काणिसिकॊळ्ळुत्तानॆ. ई रात्रि कळॆदरॆ चतुर्दशियागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +193,11 @@ _अकृतव्रणने कहा—_ राजन्! आत्मज�
 "Yudhishthira said, Thou hast been a follower of the mighty Rama, Jamadagni's son; thou must, therefore, have been the eye-witness of all the deeds achieved by him in former days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नीनु वीर महाबलि जामदग्नियन्नु अनुसरिसुत्तिद्दीयॆ मत्तु नीनु अवनु हिंदॆ नडॆसिद ऎल्ल कार्यगळन्नू प्रत्यक्षवागि कंडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवाननुगतो रामं जामदग्न्यं महाबलम्।  
@@ -183,6 +217,11 @@ _युधिष्ठिरने पूछा—_ मुने! आप मह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद हेगॆ मत्तु याव कारणक्कागि रामनु क्षत्रियरॆल्लरन्नू रणरंगदल्लि सोलिसिदनु ऎन्नुवुदन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -414,6 +453,13 @@ And on that occasion, all that was for the good of the world of beings, was comm
 And at this very time there lived on the earth a mighty monarch in the land of Kanyakuvja, a sovereign whose military force was exceedingly great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अकृतव्रणनु हेळिदनु: “कन्यकुब्जदल्लि गाधि ऎंदु लोकदल्लि विश्रुतनाद महाबलि महा राजनिद्दनु. अवनु वनवासक्कॆ होदनु.
+
+वनदल्लि वासिसुत्तिरुवाग अवनिगॆ अप्सरॆयंतिरुव कन्यॆयु जनिसिदळु. भारत! भार्गव ऋचीकनु अवळन्नु वरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु पृथिव्यां पृथिवीपतिः ॥ १९ ॥  
@@ -456,6 +502,15 @@ And his name of Gadhi was famous in the world. He, however, betook himself to a 
 "Akritavrana said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजनु आ संशितव्रत ब्राह्मणनिगॆ हेळिदनु: “हिंदिनिंदलू नडॆदुकॊंडु बंदंथह ऒंदु ऒळ्ळॆय संप्रदायवु नम्म कुलदल्लिदॆ.
+
+द्विजोत्तम! ऒंदे किवियु कप्पागिरुव वेगवागि होगबल्ल ऒंदु साविर बिळिय कुदुरॆगळु कन्याशुल्क ऎंदु तिळि[^bmr_03_115_115_1].
+
+[^bmr_03_115_115_1]: मुंदॆ उद्योगपर्वदल्लि नारदनु गालवन कथॆयन्नु हेळुवाग इदे प्रसंगद उल्लेकविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच ततो गाधिर्ब्राह्मणं संशितव्रतम्।  
@@ -486,6 +541,11 @@ And his name of Gadhi was famous in the world. He, however, betook himself to a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् भार्गव! आदरू ई मातन्नु निन्नल्लि हेळबारदु. एकॆंदरॆ नन्न मगळन्नु निन्नंतह महात्मनिगॆ कॊडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि भगवान् वाच्यो दीयतामिति भार्गव।  
@@ -510,6 +570,11 @@ And his name of Gadhi was famous in the world. He, however, betook himself to a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋचीकनु हेळिदनु: “ऒंदे किवियु कप्पागिरुव वेगदल्लि ओडुव ऒंदु साविर बिळी कुदुरॆगळन्नु कॊडुत्तेनॆ, मत्तु निन्न मगळु नन्न पत्नियागुवळु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +620,11 @@ _ऋचीक बोले—_ राजन्! मैं आपको एक �
 Thus having given his word, O king, he went and said to Varuna, 'Give me a thousand fleet steeds brown in colour, and each with one black ear. I want the same as dowry for my marriage.' To him Varuna forthwith gave a thousand steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अकृतव्रणनु हेळिदनु: “राजन्! हीगॆ प्रतिज्ञॆमाडिद अवनु वरुणनिगॆ हेळिदनु: “ऒंदे किवियु कप्पागिरुव वेगदल्लि ओडुव ऒंदु साविर बिळी कुदुरॆगळन्नु शुल्कवागि ननगॆ कॊडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेति प्रतिज्ञाय राजन् वरुणमब्रवीत्।  
@@ -593,6 +663,13 @@ _अकृतव्रण कहते हैं—_ राजन्! इस प
 Those steeds had issued out of the river Ganga; hence the spot hath been named: The horse's landing place. And in the city of Kanyakuvja, the daughter of Gadhi, Satyavati by name, was given in marriage; and the gods themselves were of the party of the bride.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वरुणनु अवनिगॆ ऒंदु सहस्र कुदुरॆगळन्नु कॊट्टनु. आ कुदुरॆगळु हॊरबंद स्थळवु अश्वतीर्थवॆंदु विख्यातवागिदॆ.
+
+अनंतर गाधियु तन्न मगळु सत्यवतियन्नु गंगातीरद कन्यकुब्जदल्लि अवनिगॆ कॊट्टनु. आग देवतॆगळू वरन दिब्बणदल्लि इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदश्वतीर्थं विख्यातमुत्थिता यत्र ते हयाः।  
@@ -628,6 +705,11 @@ Those steeds had issued out of the river Ganga; hence the spot hath been named: 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+साविर कुदुरॆगळन्नु पडॆदु, देवतॆगळन्नू कंडु, मत्तु धर्मदिंद पत्नियन्नु पडॆद द्विजसत्तम ऋचीकनु बयसिद हागॆ बेकादष्टु आ सुमध्यमॆयॊडनॆ रमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मेण लब्ध्वा तां भार्यामृचीको द्विजसत्तमः।  
@@ -647,6 +729,11 @@ Those steeds had issued out of the river Ganga; hence the spot hath been named: 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! विवाहद नंतर पत्नियॊंदिगॆ मगनन्नु नोडलु भृगुश्रेष्ठनु बंदनु मत्त अवरन्नु नोडि संतोषगॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -679,6 +766,11 @@ Those steeds had issued out of the river Ganga; hence the spot hath been named: 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पतिपत्नियरु आ सुरगणार्चित गुरुवन्नु कुळ्ळिरिसि अर्चिसि कैजोडिसि अवन हत्तिर निंतुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भार्यापती तमासीनं गुरुं सुरगणार्चितम्।  
@@ -702,6 +794,11 @@ Those steeds had issued out of the river Ganga; hence the spot hath been named: 
 <details><summary>Ganguli</summary>
 
 Richika, the most excellent of the sacerdotal caste, thus procured a thousand steeds, and had a sight of the dwellers of heaven and won a wife in the proper form. And he enjoyed himself with the girl of slender waist, and thus gratified all the wishes and desire that he ever had. And when the marriage had been celebrated, O king, his father Bhrigu came on a visit to see him and his wife; and he was glad to see his praiseworthy son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सॊसॆयन्नु नोडि संतोषगॊंड भृगुवु हेळिदनु: “सुभगे! वरवन्नु केळु. निनगॆ बेकादुदन्नु कॊडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -731,6 +828,11 @@ And the husband and wife together paid their best respects to him, who was worsh
 "Bhrigu said, 'During the days that your season lasts, thou and thy mother must take a bath, with the ceremony for bringing forth a male child. And ye two must then separately embrace two different trees--she a peepal tree, and thou a fig tree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु आ गुरुवल्लि तनगॆ मत्तु तन्न तायिगॆ पुत्ररन्नु केळिकॊंडाग अवनु आ प्रसादवन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वै प्रसादयामास तं गुरुं पुत्रकारणात्।  
@@ -755,6 +857,11 @@ And the husband and wife together paid their best respects to him, who was worsh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “ऋतुवाद नंतर नीनु मत्तु निन्न तायियु पुंसवन स्नानमाडि अवळु अश्वत्थ वृक्षवन्नू नीनु औदुंबर वृक्षवन्नू आलंगिसबेकु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -805,6 +912,11 @@ And, O dutiful girl, here are two pots of rice and milk, prepared by me with the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अकृतव्रणनु हेळिदनु: “राजन्! आदरॆ अवरु आलिंगन माडुवाग अदलु बदलु माडिकॊंडरु. ई विपर्यासवन्नु तिळिद भृगुवु मत्तॊंदु दिन बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -869,6 +981,11 @@ I having ransacked the whole universe to find the drugs, the essence whereof hat
 It must be taken as food with the greatest care.' And saying this, he vanished from sight. The two ladies, however, made an interchange both in the matter of the pots of rice, and likewise as regards the trees (to be embraced by each). Then after the lapse of very many days, the revered saint, once more came. And he came knowing (what had happened) by his attribute of divine knowledge. Then Bhrigu possessed of mighty strength, spake to Satyavati, his daughter-in-law, saying, 'O dutiful girl! O my daughter of a lovely brow, the wrong pot of rice thou tookest as food. And it was the wrong tree which was embraced by thee. It was thy mother who deluded thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महातेजस्वि भृगुवु सॊसॆ सत्यवतिगॆ हेळिदनु: “ब्राह्मणनागिद्दरू क्षत्रियनागि वर्तिसुव मगनु निनगॆ हुट्टुत्तानॆ. क्षत्रियनादरू महा ब्राह्मणनागि नडॆदुकॊळ्ळुव, महावीरनागिद्दरू साधुगळ मार्गदल्लि नडॆयुव मगनु निन्न तायिगॆ हुट्टुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोवाच महातेजा भृगुः सत्यवतीं स्नुषाम्।  
@@ -916,6 +1033,11 @@ A son will be born of thee, who, though of the priestly caste, will be of a char
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवळु तन्न मावनन्नु पुनः पुनः केळिकॊंडळु: “हीगॆ नन्न मगनु आगुवुदु बेड. नन्न मॊम्मगनु हागॆ आगलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रसादयामास श्वशुरं सा पुनः पुनः।  
@@ -939,6 +1061,11 @@ A son will be born of thee, who, though of the priestly caste, will be of a char
 <details><summary>Ganguli</summary>
 
 And, O Pandu's son, he replied, 'So let it be!' And thus he was pleased to grant her prayer. Then she brought forth on the expected day a son by name Jamadagni.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! “हागॆये आगलि!” ऎंदु अवनु अवळिगॆ संतोषवन्नु तंदनु. काल बंदाग अवळिगॆ तेजस्सु मत्तु वर्चस्सिनिंद कूडिद भार्गवनंदन जमदग्नियु पुत्रनागि जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -965,6 +1092,11 @@ And, O Pandu's son, he replied, 'So let it be!' And thus he was pleased to grant
 <details><summary>Ganguli</summary>
 
 And this son of Bhrigu was endowed with both splendour and grace. And he grew in years and in strength, and excelled he other saints in the proficiency of his Vaidik lore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवेय! आ तेजस्वियु वेदाध्ययनदल्लि महातेजस्विगळाद बहळ ऋषिगळन्नू मीरि बॆळॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -999,6 +1131,11 @@ And this son of Bhrigu was endowed with both splendour and grace. And he grew in
 O chieftain of Bharata's race, to him, rivalling in lustre the author of light (the sun), came spontaneously and without instruction the knowledge of the entire military art and of the fourfold missile arms.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! वर्चस्सिनल्लि भास्करनंतिद्द अवनिगॆ संपूर्ण धनुर्वेद मत्तु नाल्कु विधद शास्त्रगळु तावागिये बंदवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु कृत्स्नो धनुर्वेदः प्रत्यभाद् भरतर्षभ।  
@@ -1008,6 +1145,11 @@ O chieftain of Bharata's race, to him, rivalling in lustre the author of light (
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! सूर्यके समान तेजस्वी जमदग्निकी बुद्धिमें सम्पूर्ण धनुर्वेद और चारों प्रकारके अस्त्र स्वतः स्फुरित हो गये॥४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि कार्तवीर्योपाख्यानदल्लि नूराहदिनैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

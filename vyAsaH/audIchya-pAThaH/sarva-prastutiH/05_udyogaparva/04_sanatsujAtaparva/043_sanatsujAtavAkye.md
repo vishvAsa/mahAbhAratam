@@ -14,6 +14,11 @@ title_full = "043 ब्रह्मज्ञानमें उपयोगी 
 
 ब्रह्मज्ञानमें उपयोगी मौन, तप, त्याग, अप्रमाद एवं दम आदिके लक्षण तथा मदादि दोषोंका निरूपण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वेदाध्ययनद कुरिताद धृतराष्ट्रन संशयगळन्नु निवारिसि (1-5) सनत्सुजातनु तपस्सिन वृद्धि-क्षयगळ कुरितू (6-22), ब्राह्मणरॆंदु यारन्नु करॆयबेकॆंदू (23-37) तिळिसिकॊडुवुदु.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +121,11 @@ _सनत्सुजातने कहा—_ राजन्! जहाँ �
 "Sanat-sujata said, 'I tell thee truly that the man that hath not restrained his senses is not rescued from his sinful acts by either the Sama or the Rig, or the Yajus Veda. The Vedas never rescue from sin the deceitful person living by deceit. On the other hand, like newfledged birds forsaking their nest, the Vedas forsake such a person at the end.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “याव द्विजनु ऋग्-यजु-सामवेदगळन्नु अध्ययन माडुत्तानो अवने पापगळन्नु माडिदरॆ पापवु अवनिगॆ तागुत्तदॆयो अथवा तागुवुदिल्लवो?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋचो यजूंषि यो वेद सामवेदं च वेद यः।  
@@ -151,6 +161,11 @@ _धृतराष्ट्र बोले—_ विद्वन्! जो �
 "Dhritarashtra said, 'O thou that hast restrained thy senses, if, indeed, the Vedas are not competent to rescue a person without the aid of virtue, whence then is this delusion of the Brahmanas that the Vedas are always destructive of sins?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सनत्सुजातनु हेळिदनु: “साम-ऋग्-यजुर्वेदगळु वेदाध्यायियन्नु पापकर्मगळ फलदिंद मुक्तगॊळिसुवुदिल्ल. नानु सुळ्ळु हेळुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैनं सामान्यृचो वापि न यजूंष्यविचक्षणम्।  
@@ -181,6 +196,11 @@ _सनत्सुजातने कहा—_ राजन्! मैं त�
 <details><summary>Ganguli</summary>
 
 "Sanat-sujata said, 'O magnanimous one, this universe hath sprung from that Supreme Soul by the union of Conditions respecting name, form, and other attributes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मायावि मिथ्याचारियन्नु वेदगळु पापदिंद रक्षिसुवुदिल्ल. रॆक्कॆबंद पक्षिगळु गूडन्नु बिट्टु हॊरटुहोगुवंतॆ मरणकालदल्लि वेदगळु पापियन्नु तॊरॆदुबिडुत्तवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +238,11 @@ _सनत्सुजातने कहा—_ राजन्! मैं त�
 <details><summary>Ganguli</summary>
 
 The Vedas also, pointing it out duly, declare the same, and inculcate that the Supreme Soul and the universe are different and not identical. It is for attaining to that Supreme Soul that asceticism and sacrifices are ordained, and it is by these two that the man of learning earneth virtue. Destroying sin by virtue, his soul is enlightened by knowledge. The man of knowledge, by the aid of knowledge, attaineth to the Supreme Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “विचक्षण! वेदगळे वेदविदनन्नु रक्षिसलु अशक्तवॆंदादरॆ एकॆ ब्राह्मणरु ई सनातन प्रलापवन्नु माडिकॊंडु बंदिद्दारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +380,11 @@ Indeed, the fruits of ascetic austerities performed in this world have to be enj
 As regards those Brahmanas employed in ascetic practices (who have the mastery of their souls), even these regions are capable of yielding fruits.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सनत्सुजातनु हेळिदनु: “ई लोकदल्लि तपिसिद तपस्सिन फलवु अन्यत्रदल्लि काणिसिकॊळ्ळुत्तदॆ. आदरॆ ब्राह्मणर तपस्सु ई लोकदल्लिये वृद्धियागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिल्ँलोके तपस्तप्तं फलमन्यत्र भुज्यते।  
@@ -396,6 +426,11 @@ As regards those Brahmanas employed in ascetic practices (who have the mastery o
 "Dhritarashtra said, 'O Sanat-sujata, how can ascetic austerities which are all of the same kind, be sometimes successful and sometimes unsuccessful? Tell us this in order that we may know it!'
 
 "Sanat-sujata said, 'That asceticism which is not stained by (desire and other) faults is said to be capable of procuring emancipation, and is, therefore, successful, while the asceticism that is stained by vanity and want of true devotion is regarded unsuccessful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “तपस्सु हेगॆ समृद्ध अथवा केवलवागुत्तदॆ? सनत्सुजात! अदन्नु नमगॆ तिळियुवंतॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +564,11 @@ _धृतराष्ट्र बोले—_ सनत्सुजातज�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सनत्सुजातनु हेळिदनु: “राजन्! क्रोधवे मॊदलाद हन्नॆरडु हागू क्रूरतॆ मॊदलाद आरु अदर दोषगळु. धर्म, दयॆ मॊदलाद हन्नॆरडु गुणगळु द्विजरद्दु ऎंदु शास्त्रगळल्लि विदितवागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधादयो द्वादश यस्य दोषा-  
@@ -570,6 +610,11 @@ _सनत्सुजातने कहा—_ राजन्! तपस्�
 Anger, lust, avarice, ignorance of right and wrong, discontent, cruelty, malice, vanity, grief, love of pleasure, envy, and speaking ill of others, are generally the faults of human beings. These twelve should always be avoided by men. Any one amongst these can singly effect the destruction of men, O bull among men. Indeed, every one of these wait for opportunity in respect of men, like a hunter expectant of opportunities in respect of deer. Assertion of one's own superiority, desire of enjoying others' wives, humiliating others from excess of pride, wrathfulness, fickleness, and refusing to maintain those worthy of being maintained, these six acts of wickedness are always practised by sinful men defying all dangers here and hereafter. He that regards the gratification of lust to be one of life's aims, he that is exceedingly proud, he that grieves having given away, he that never spends money, he that persecutes his subjects by exacting hateful taxes, he that delights in the humiliation of others, and he that hates his own wives,--these seven are others that are also called wicked. Righteousness, truth (abstention from injury and truthfulness of speech), self-restraint, asceticism, delight in the happiness of others, modesty, forbearance, love of others, sacrifices, gifts, perseverance, knowledge of the scriptures,--these twelve constitute the practices of Brahmanas. He that succeeds in acquiring these twelve, becomes competent to sway the entire earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोध, काम, लोभ, मोह, प्रापंचिक व्यवहारगळल्लि आसक्ति, निष्ठुरतॆ, असूयॆ, जंभ, शोक, आसॆ, हॊट्टॆकिच्चु, मत्तु जुगुप्सॆ ई हन्नॆरडु मानुष दोषगळन्नु नरनु सदा वर्जिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोधः कामो लोभमोहौ विधित्सा  
@@ -596,6 +641,11 @@ Anger, lust, avarice, ignorance of right and wrong, discontent, cruelty, malice,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! इवुगळल्लि ऒंदॊंदू मनुष्यनन्नु पर्युपासिसि बेटॆगारनु समय कादु ऎच्चरतप्पिरुव प्राणिगळन्नु बेटॆयाडुवंतॆ अजागरूकनागिरुववन विनाशक्कॆ कारणवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +677,11 @@ Anger, lust, avarice, ignorance of right and wrong, discontent, cruelty, malice,
 <details><summary>Ganguli</summary>
 
 He that is endued with three, two, or even one, of these, should be regarded of heavenly prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आत्मश्लाघनॆ, दुरासॆ, जंभदिंद इतररन्नु अवमानिसुवुदु, कारणविल्लदे कोपगॊळ्ळुवुदु, चपलतॆ, अरक्षणॆ ई आरु धर्मगळन्नु पापिष्ट नररु पालिसुत्तारॆ. कष्टद समयदल्लिद्दरू अवरु इवुगळन्नु माडलु हॆदरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -664,6 +719,11 @@ He that is endued with three, two, or even one, of these, should be regarded of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संभोगद कुरिते योचिसुवुदु, इन्नॊब्बरिगॆ विषदंतॆ उपद्रववन्नित्तु संतोषपडुवुदु, दानवन्नित्तु पश्चात्तापपडुवुदु, कृपणतॆ, दुर्बलतॆ, इंद्रियगणगळन्ने प्रशंसिसुवुदु, वनितॆयरन्नु द्वेषिसुवुदु - इवे एळु आ क्रूर धर्मगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्भोगसंविद् विषमोऽतिमानी  
@@ -696,6 +756,11 @@ He that is endued with three, two, or even one, of these, should be regarded of 
 <details><summary>Ganguli</summary>
 
 Self-restraint, renunciation, and knowledge of Self,--in these are emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म, सत्य, दम, तपस्सु, अमात्सर्य, अकृत्यद विषयदल्लि नाचिकॆ पडुवुदु, कारणविल्लदे कोपगॊळ्ळदिरुवुदु, असूयॆपडदिरुवुदु, यज्ञ, दान, धृति, अध्ययन इवे ब्राह्मणन हन्नॆरडु महाव्रतगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -738,6 +803,11 @@ Self-restraint, renunciation, and knowledge of Self,--in these are emancipation.
 Those Brahmanas that are endued with wisdom, say, that these are attributes in which truth predominates. Self-restraint is constituted by eighteen virtues. Breaches and non-observance of ordained acts and omissions, falsehood, malice, lust, wealth, love of (sensual) pleasure, anger, grief, thirst, avarice, deceit, joy in the misery of others, envy, injuring others, regret, aversion from pious acts, forgetfulness of duty, calumniating others, and vanity-he that is freed from these (eighteen) vices; is said by the righteous to be self-restrained. The eighteen faults (that have been enumerated) constitute what is called mada or pride.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई हन्नॆरडु गुणगळिंदलू संपन्नरागिरुववनु ई पृथ्वियॆल्लवन्नू आळुत्तानॆ. मूरु, अथवा ऎरडु अथवा ऒंदादरू इद्दरू उळिद हन्नॆरडन्नू अवनु साधिसिकॊळ्ळबहुदु ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वेतेभ्यः प्रभवेद् द्वादशभ्यः  
@@ -764,6 +834,11 @@ Those Brahmanas that are endued with wisdom, say, that these are attributes in w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दम, त्याग मत्तु अप्रमादतॆ इवुगळल्लि अमृतत्वविदॆयॆंदू, इवु सत्यवन्नु साधिसलु प्रमुखवादवुगळॆंदू तिळिदवरु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -797,6 +872,11 @@ Those Brahmanas that are endued with wisdom, say, that these are attributes in w
 <details><summary>Ganguli</summary>
 
 Renunciation is of six kinds. The reverse of those six again are faults called mada. (The faults, therefore, that go by the name of mada are eighteen and six). The six kinds of renunciation are all commendable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दमक्कॆ इरुव हदिनॆंटु दोषगळल्लि ऒंदन्नु आचरिसिदरू अदक्कॆ प्रतिकूलवागुत्तदॆ: अनृत, असूयॆ, काम, अर्थ, आसॆ, क्रोध, शोक, तृष्णॆ, लोभ, पैशुन, मत्सर, अंटिकॊंडिरुवुदु, परिताप, रति, अपस्मार, मत्तु अतिवाद. ई दोषगळिंद विमुक्तनादवनु दमदिंद आत्म नियंत्रण माडिकॊंडिद्दानॆ ऎंदु साधुगळु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -880,6 +960,11 @@ Renunciation is of six kinds. The reverse of those six again are faults called m
 The third only is difficult of practice, but by that all sorrow is overcome. Indeed, if that kind of renunciation be accomplished in practice, he that accomplishes it overcomes all the pairs of contraries in the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आरु विधद त्यागगळु श्रेयस्करवादवु. प्रियवादुदन्नु पडॆदु हर्षगॊळ्ळदिरुवुदु; अप्रियवादुदु बंदॊदगिदाग व्यथॆगॊळ्ळदिरुवुदु; अर्हनादवनु बेरॆयारन्नू केळदे पत्नियागली, मगनन्नागली केळिदाग, अवनु हेळबारदुदन्नु हेळिदरू, कॊडुवुदु - इदन्नु मूरनॆय श्रेष्ठ त्यागवॆन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेयांस्तु षड्विधस्त्यागः श्रियं प्राप्य न हृष्यति।  
@@ -937,6 +1022,11 @@ The third only is difficult of practice, but by that all sorrow is overcome. Ind
 <details><summary>Ganguli</summary>
 
 'The six kinds of renunciation are all commendable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वस्तुगळन्नु त्यजिसुवुदु, आसॆयिंद अवुगळन्नु बळसदे इरुवुदु, कर्मगळल्लि आसॆगळन्निट्टुकॊळ्ळदिरुवुदु, ऎल्ल वस्तुगळिद्दू, शिष्यन बुद्धियंतॆ गुणयुक्तनागिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1058,6 +1148,11 @@ These are truth, meditation, distinction of subject and object, capacity for dra
 'So also the attribute of mada (the opposite of dama or self-restraint) hath faults which have all been indicated (in the scriptures). These faults should be avoided. I have spoken (to thee) of renunciation and self-knowledge. And as, self-Knowledge hath eight virtues, so the want of it hath eight faults. Those faults should be avoided. O Bharata, he that is liberated from this five senses, mind, the past and the future, becomes happy. O king, let thy soul be devoted to truth; all the worlds are established on truth; indeed, self-control, renunciation, and self-knowledge are said to have truth for their foremost attribute. Avoiding (these) faults, one should practise asceticism here. The Ordainer hath ordained that truth alone should be the vow of the righteous. Asceticism, that is dissociated from these faults and endued with these virtues, becomes the source of great prosperity, I have now briefly told these about that sin-destroying and sacred subject which thou hadst asked me and which is capable of liberating a person from birth, death, and decrepitude.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्रमादवन्नु ऎंटु दोषगळु काडुत्तवॆ. आ दोषगळन्नु परित्यजिसबेकु. भारत! अवु ऐदु इंद्रियगळु, मनस्सु, अतीत मत्तु भविष्य. इवुगळिंद मुक्तनादवनु सुखियागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टौ दोषाः प्रमादस्य तान्‌ दोषान् परिवर्जयेत्।  
@@ -1120,6 +1215,11 @@ These are truth, meditation, distinction of subject and object, capacity for dra
 "Sanat-sujata, 'There is but one Brahman which is Truth's self.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई दोषगळिंद विमुक्तवाद मत्तु ई गुणगळिंद कूडिद तपस्सु मात्र वृद्धियागुत्तदॆ. राजेंद्र! नीनु केळिद्दुदक्कॆ उत्तरिसिद्देनॆ. इन्नू एनन्नु केळलु बयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्तेनैव दोषेण तपोव्रतमिहाचरेत् ।  
@@ -1155,6 +1255,11 @@ These are truth, meditation, distinction of subject and object, capacity for dra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “कॆलवु जनरु ऐदु वेदगळन्नू ओदि पंचवेदिगळॆंदु करॆयल्पडुत्तारॆ. इन्नु कॆलवरु नाल्कु वेदगळन्नु, मत्तॆ कॆलवरु मूरु वेदगळन्नु, द्विवेदगळन्नु, इन्नु इतररु ऒंदे वेदवन्नु, मत्तु वेदवन्नु कलियदवरू इद्दारॆ. इवरल्लि यारु अधिकरु? यारन्नु ब्राह्मणरॆंदु करॆयबेकु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1218,6 +1323,11 @@ It is from ignorance of that One, that god-heads have been conceived to be diver
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सनत्सुजातनु हेळिदनु: “राजेंद्र! ऒंदे वेदद अज्ञानदिंद ऒंदे सत्यद बहळ वेदगळुंटादवु. अवुगळल्लि प्रतियॊंदू सत्यवन्नु आधरिसिवॆ. ई रीति वेदवन्नु दाटि इरुवुदर महत्तिन कुरितु प्रज्ञॆयन्नुंटुमाडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकस्य वेदस्याज्ञानाद् वेदास्ते बहवः कृताः।  
@@ -1248,6 +1358,11 @@ _सनत्सुजातने कहा—_ राजन्! सृष्�
 But who is there, O king, that hath attained to Truth's self or Brahman?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दान, वेदाध्ययन मत्तु यज्ञगळन्नु लोभदिंद माडिदरॆ, संकल्पवु सत्यदिंद कळचिबिद्दु सुळ्ळागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वेदमविज्ञाय प्राज्ञोऽहमिति मन्यते।  
@@ -1276,6 +1391,11 @@ But who is there, O king, that hath attained to Truth's self or Brahman?
 <details><summary>Ganguli</summary>
 
 Man regardeth himself wise without knowing that One Object of knowledge, and from desire of happiness is engaged in study and the practices of charity and sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सत्यवन्नु अवधरिसिये यज्ञगळन्नु माडबेकु. मनसा, वाचा मत्तु कर्मगळिंद संकल्पसिद्ध पुरुषन संकल्पगळू पूरैसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1336,6 +1456,11 @@ They have deviated from Truth (Brahman) and entertain purposes corresponding (wi
 <details><summary>Ganguli</summary>
 
 When however, one's purposes become abortive (through absence of knowledge of Self), one should adopt vows of silence and such like, called Dikshavrata. Indeed, Diksha cometh from the root Diksha, meaning the observance of vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संकल्पवन्नु गौप्यवागिडदे दीक्षॆय व्रतवन्नाचरिसबेकु. धातु ‘सत्य’दिंदले परम संतरॆंदु बंदिदॆ. ज्ञानवु प्रत्यक्षवागिद्दरॆ तपस्सु परोक्षवागिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1400,6 +1525,11 @@ As regards those that have knowledge of Self, with them Truth is the highest obj
 Therefore, O Kshatriya, never think that one can be a Brahman (Brahman-knowing) by only reading the scriptures. He, on the other hand, should be known by thee to be possessed of the knowledge of the Brahman who doth not deviate from Truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहुपाठिगळंतॆ पठिसुव ब्राह्मणरन्नु तिळिदिरबेकु. क्षत्रिय! आदुदरिंद केवल पठिसुवुदरिंद ब्राह्मणनागुवुदिल्ल. यारु सत्यवन्नु बिट्टु होगुवुदल्लवो अंथवरन्नु नीनु ब्राह्मणरॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् क्षत्रिय मा मंस्था जल्पितेनैव वै द्विजम्।  
@@ -1430,6 +1560,11 @@ Therefore, O Kshatriya, never think that one can be a Brahman (Brahman-knowing) 
 <details><summary>Ganguli</summary>
 
 O Kshatriya, the verses that were recited by Atharvan to a conclave of great sages, in days of old, are known by the name of Chhandas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रिय! हिंदॆ अथर्वनु ऋषिगळन्नु सृष्टिसुवाग हेळिदुदन्नु वेदगळॆंदु हेळुत्तारॆ. चंदगळन्नु अध्ययनमाडियू यारु वेदवु एनन्नु तिळिसुत्तदॆयो अदन्नु अर्थमाडिकॊळ्ळदवनु वेदविदुवल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1498,6 +1633,11 @@ They are not be regarded as acquainted with the Chhandas who have only read thro
 <details><summary>Ganguli</summary>
 
 On the other hand, having waited upon those that are acquainted with the Vedas, have not the righteous attained to the Object that is knowable by the Vedas?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! वेदगळ अक्षरगळन्नु तिळिदवरिद्दारॆये हॊरतु, वेदगळन्नु संपूर्णवागि अर्थमाडिकॊंडवरु यारू इल्ल. यारु वेदवेद्यनन्नु तिळिदिल्लवो अवनु वेदविदनल्ल. सत्यदल्लि नॆलॆसिरुववनु वेदविदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1634,6 +1774,11 @@ He, however, that is established in Truth, know the Object knowable by the Vedas
 Amongst those faculties which lead to perception of the body as the acting agent, there is none by which true knowledge may be acquired.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर विचक्षणक्कॆ यारु व्याख्यानमाडबल्लरो, यारु इतरर ऎल्ल संशयगळन्नू निवारिसबल्लरो अवरन्नु नानु ब्राह्मणरॆंदु तिळियुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिजानामि ब्राह्मणं व्याख्यातारं विचक्षणम्।  
@@ -1662,6 +1807,11 @@ Amongst those faculties which lead to perception of the body as the acting agent
 <details><summary>Ganguli</summary>
 
 By the mind alone one cannot acquire the knowledge of Self and Not-Self. Indeed, he that knoweth Self also knoweth what is Not-self. He, on the other hand, that knoweth only what is Not-self, doth not know Truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर अन्वेषणॆगॆ पूर्वक्कागली दक्षिणक्कागली, अड्डवागली, उद्दवागली, ऎल्लियू होगबेकागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1719,6 +1869,11 @@ By the mind alone one cannot acquire the knowledge of Self and Not-Self. Indeed,
 He, again, that knoweth the proofs, knoweth also that which is sought to be proved.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सन्नू हंदाडिसदे सुम्मनॆ कुळितुकॊंडरॆ अंतरात्मदल्लि वासिसिरुव ब्रह्मनु तानागिये बरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तूष्णीम्भूत उपासीत न चेष्टेन्मनसापि च।  
@@ -1749,6 +1904,11 @@ He, again, that knoweth the proofs, knoweth also that which is sought to be prov
 But what that Object in its nature is (which is sought to be proved) is not known to either the Vedas or those that are acquainted with the Vedas. For all that, however, those Brahmanas that are (truly) acquainted with the Vedas succeed in obtaining a knowledge of the Object knowable (by the Vedas) through the Vedas. As the branch of a particular tree is sometimes resorted to for pointing out the lunar digit of the first day of the lighted fortnight so the Vedas are used for indicating the highest attributes of the Supreme Soul. I know him to be a Brahmana (possessing a knowledge of Brahman) who expoundeth the doubts of others, having himself mastered all his own doubts, and who is possessed of the knowledge of Self. One cannot find what the Soul is by seeking in the East, the South, the West, the North, or in the subsidiary directions or horizontally. Very rarely can it be found in him who regardeth this body be to Self. Beyond the conception of even the Vedas, the man of Yoga-meditation only can behold the Supreme. Completely restraining all thy senses and thy mind also seek thou that Brahman which is known to reside in thy own Soul. He is not a Muni who practiseth only Yoga-meditation; nor he who liveth only in the woods (having retired from the world). He, however, is a Muni and is superior to all who knoweth his own nature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मौनदिंद मुनियागुत्तानॆ; अरण्यदल्लि वासिसुवुदरिंदल्ल. यारु अक्षरवादुदन्नु तिळिदुकॊंडिरुवनो अवनन्ने श्रेष्ठ मुनियॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मौनान्न स मुनिर्भवति नारण्यवसनान्मुनिः।  
@@ -1777,6 +1937,11 @@ But what that Object in its nature is (which is sought to be proved) is not know
 <details><summary>Ganguli</summary>
 
 In consequence of one's being able to expound every object (Vyakarana), one is said to be endued with universal knowledge (Vaiyakarana); and, indeed, the science itself is called Vyakarana owing to its being able to expound every object to its very root (which is Brahman).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल पद-अर्थगळन्नू बिडिसि विंगडिसि तोरिसुववनु वैयाकरणियॆनिसुवनु. लोकगळु प्रत्यक्षवागि काणुव नरनु सर्वदर्शियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1839,6 +2004,11 @@ The man who beholdeth all the regions as present before his eyes, is said to be 
 A Kshatriya also, that practises such virtues, may behold Brahman. He may also attain to that high state by ascending step by step, according to what is indicated in the Vedas. Knowing it for certain, I tell thee this.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रिय! ऒंदर नंतर इन्नॊंदु वेदगळन्नु तिळिदु सत्यदल्लि नॆलॆसिरुव ब्राह्मणनु ब्रह्मनन्नु काणुत्तानॆ ऎंदु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मादिषु स्थितोऽप्येवं क्षत्रिय ब्रह्म पश्यति।  
@@ -1848,6 +2018,11 @@ A Kshatriya also, that practises such virtues, may behold Brahman. He may also a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! पूर्वोक्त धर्म आदिमें स्थित होनेसे तथा वेदोंका क्रमसे (विधिवत्) अध्ययन करनेसे भी मनुष्य इसी प्रकार परमात्माका साक्षात्कार करता है। यह बात अपनी बुद्धिद्वारा निश्चय करके मैं तुम्हें बता रहा हूँ॥६३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि सनत्सुजात पर्वदल्लि सनत्सुजातवाक्यदल्लि नल्वत्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "346 नारायणकी महिमासम्बन्ध�
 
 नारायणकी महिमासम्बन्धी उपाख्यानका उपसंहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारायणीय समाप्ति (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "346 नारायणकी महिमासम्बन्ध�
 Vaisampayana said, "On one occasion, while residing in the retreat of Nara and Narayana, Narada the son of Pramesthi, having duly accomplished the rites and observances in honour of the deities, set himself to perform thereafter the rites in honour of the Pitris. Beholding him thus prepared, the eldest son of Dharma, viz., the puissant Nara addressed him, saying, 'Whom art thou worshipping, O foremost of regenerate persons, by these rites and observances in connection with the deities and the Pitris? O foremost of all persons endued with intelligence, tell me this, agreeably to the scriptures. What is this that thou art doing? What also are the fruits desired by thee of those rites thou hast addrest thyself in performing?'
 
 "Narada said, "Thou saidst unto me on a former occasion that rites and observances in honour of the deities should be accomplished.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नरनारायणरु हेळिद मातन्नु केळि अत्यंत भक्तिवंतनाद नारदनु देवनल्लि एकांतित्ववन्नु हॊंदिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -60,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Thou saidst that the rites in honour of the deities constitute the highest sacrifice and are equivalent to the worship of the eternal Supreme Soul. Instructed by that teaching, I always sacrifice in honour of the eternal and immutable Vishnu, through these rites that I perform in worshipping the deities. It is from that Supreme Deity that Brahma, the Grandsire of all the worlds, took his rise in days of yore. That Brahma, otherwise called Prameshthi, filled with cheerfulness, caused my sire (Daksha) to start into being. I was the son of Brahma, created before all others, by a fiat of his will (although I had to take birth afterwards as the son of Daksha through a curse of that Rishi). O righteous and illustrious one, I am per-forming these rites in honour of the Pitris for the sake of Narayana, and agreeable to those ordinances that have been laid down by himself. The illustrious Narayana is the father, mother, and grandfather (of all creatures).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरनारायणाश्रमदल्लि सहस्रवर्षगळ पर्यंत भगवदाख्यानवन्नु केळि मत्तु अव्यय हरियन्नु नोडि नारदनु तन्नदे आश्रमविद्द हिमवत्पर्वक्कॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +109,11 @@ Thou saidst that the rites in honour of the deities constitute the highest sacri
 In all sacrifices performed in honour of the Pitris, it is that Lord of the universe who is adored and worshipped.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ख्याततपस्विगळाद नरनारायण ऋषिगळू कूड अदे रम्य आश्रमदल्लि उत्तम तपस्सन्नु तपिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावपि ख्याततपसौ नरनारायणावृषी ॥ ३ ॥  
@@ -125,6 +145,11 @@ In all sacrifices performed in honour of the Pitris, it is that Lord of the univ
 On one occasion, the deities, who were sires, taught their children the Srutis. Having lost their knowledge of the Srutis, the sires had to acquire it again from those sons unto whom they had communicated it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमितविक्रांतनू पांदवर कुलोद्वहनू आद नीनू कूड ई कथॆयन्नु मॊदलिनिंदलू केळि इंदु पवित्रात्मनागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमप्यमितविक्रान्तः पाण्डवानां कुलोद्वहः ॥ ४ ॥  
@@ -150,6 +175,11 @@ On one occasion, the deities, who were sires, taught their children the Srutis. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवसत्तम! कर्म, मनस्सु मत्तु मातुगळिंद यारु अव्यय विष्णुवन्नु द्वेषिसुत्तानो अवनिगॆ परलोकवू इल्ल; इहलोकदल्लियू सुखविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +212,11 @@ On one occasion, the deities, who were sires, taught their children the Srutis. 
 In consequence of this incident, the sons, who had thus to communicate the Mantras unto their sires, acquired the status of sires (and the sire, for having obtained the Mantras from their sons, acquired the status of sons).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विबुधश्रेष्ठ देव नारायण हरियन्नु यारु द्वेषिसुत्तारो अवर पितृगळु शाश्वत वर्षगळ वरॆगॆ नरकदल्लि मुळुगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मज्जन्ति पितरस्तस्य नरके शाश्वतीः समाः ॥ ६ ॥  
@@ -207,6 +242,11 @@ In consequence of this incident, the sons, who had thus to communicate the Mantr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि तम्मन्नु तावे हेगॆ द्वेषिसियारु? पुरुषव्याघ्र! विष्णुवु लोकक्के आत्मनु ऎंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -238,6 +278,11 @@ In consequence of this incident, the sons, who had thus to communicate the Mantr
 <details><summary>Ganguli</summary>
 
 Without doubt, what the deities did on that occasion is well known to you two. Sons and sires (on that occasion) had thus to worship each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! अय्या! नम्म गुरु ऋषि गंधवतीसुतनु नमगॆ ई परमात्मन महात्म्यॆयन्नु हेळिद्दरु. अवनिंद केळिदुदन्नु नानु निनगॆ हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +379,11 @@ Having first spread some blades of Kusa grass, the deities and the Pitris (who w
 "Vrishakapi said, I ant the Creator of the worlds. I am resolved to create those that are to be called Pitris.--Saying these words, he began to think of those high ordinances that should regulate the rites to be gone through in honour of the Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णद्वैपायन व्यासनु प्रभु नारायण ऎंदु तिळि. पुरुषव्याघ्र! बेरॆ यारु ताने महाभारतवन्नु रचिसबहुदागित्तु? आ प्रभुविन हॊरतागि बेरॆ यारु ताने नानाविधद धर्मगळ कुरितु हेळबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णद्वैपायनं व्यासं विद्धि नारायणं भुवि।  
@@ -354,6 +404,11 @@ Having first spread some blades of Kusa grass, the deities and the Pitris (who w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु संकल्पिसिदंतॆये ई महायज्ञवु नडॆयलि. नीनु अश्वमेधद संकल्पवन्नु माडिद्दीयॆ. तत्त्वतः धर्मवन्नू केळि तिळिदुकॊंडिद्दीयॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +441,13 @@ Having first spread some blades of Kusa grass, the deities and the Pitris (who w
 While thus engaged, he saw that the three balls of mud, shaken off his tusk, had fallen towards the South. He then said unto himself,--These balls, shaken off my tusk, have fallen on the Earth towards the southern direction of her surface. Led by this, I declare that these should be known henceforth by the name of Pitris. Let these three that are of no particular shape, and that are only round, come to be regarded as Pitris in the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महा आख्यानवन्नु केळि नृप पारिक्षितनु यज्ञवन्नु समाप्तगॊळिसलु ऎल्ल क्रियॆगळन्नू प्रारंभिसिदनु. [^bmr_12_334_334_1]
+
+[^bmr_12_334_334_1]: सूत उवाच (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् तु महदाख्यानं श्रुत्वा पार्थिवसत्तमः।  
@@ -412,6 +474,13 @@ _सूतपुत्र कहते हैं—_ शौनक! वैशम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! नानु हेळिद ई नारायणीय आख्यानवन्नु हिंदॆ नारदनु ऋषिगळू, पांडवरू, कृष्ण-भीष्मरू केळुत्तिरुवाग नन्न गुरु व्यासनिगॆ हेळिद्दनु. [^bmr_12_334_334_2]
+
+[^bmr_12_334_334_2]: इल्लि वैशंपायन उवाच ऎंदु इरबेकागित्तु??
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +540,11 @@ Even thus do I create the eternal Pitris. I am the father, the grandfather, and 
 By those rites He worshipped His own self, and having finished the worship, disappeared there and then.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवने परम गुरु. भुवन पति, धरणीधर. शमनियम निधि. शृतिविनय निधियू द्विजर परम हितैषियू अमरर हितैषियू आद हरियु निनगॆ आश्रयनागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि परमगुरुर्जनभुवनपतिः  
@@ -501,6 +575,13 @@ By those rites He worshipped His own self, and having finished the worship, disa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सिन निधि, महत्तरवादवुगळिगिंतलू महत्तरनाद, यशोवंत, अरिष्टगळन्नु होगलाडिसुव, एकांतिगळ शरणद, अभयदायक, मखभागहरनाद अवनु निनगॆ आश्रयनागलि. [^bmr_12_334_334_3]
+
+[^bmr_12_334_334_3]: भारत दर्शनदल्लि ई श्लोकविल्ल. इदक्कॆ बदलागि अदरल्लि ई कॆळगिन श्लोकविदॆ: असुरवधकरस्तपसां निधिः सुमहतां यशसां च भाजनम्।   मधुकैटभहा कृतधर्मविदां गतिदोऽभयदो मखभागहरोऽस्तु शरं स ते।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरवधकरस्तपसां निधिः  
@@ -530,6 +611,13 @@ By those rites He worshipped His own self, and having finished the worship, disa
 Hence have the Pitris come to be called by the name of Pinda. Even this is the foundation of the designation. Agreeably to the words uttered by Vrishakapi on that occasion, the Pitris receive the worship offered by all. They who perform sacrifices in honour of and adore the Pitris, the deities, the preceptor or other reverend senior guests arrived at the house, kine, superior Brahmanas, the goddess Earth, and their mothers, in thought, word, and deed, are said to adore and sacrifice unto Vishnu himself. Pervading the bodies of all existent creatures, the illustrious Lord is the Soul of all things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रिगुणातिगनू, तुष्पंचधरनू, संपूर्णवाद यज्ञगळ फलभागहरनू, नित्यनू, अजितनू, अतिबलनू आद आ देवनु सुकृत ऋषिगळिगॆ मत्तु आत्मगरिगॆ उत्तम गतियन्नु नीडुत्तानॆ. [^bmr_12_334_334_4]
+
+[^bmr_12_334_334_4]: ्रिगुणो विगुणश्चतुरात्मधरः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिगुणो विगुणश्चतुरात्मधरः  
@@ -557,6 +645,11 @@ Hence have the Pitris come to be called by the name of Pinda. Even this is the f
 <details><summary>Ganguli</summary>
 
 Unmoved by happiness or misery, His attitude towards all is equal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ लोकसाक्षि, अज, पुरुष, रविवर्ण, ईश्वर, अनेक गतिगळल्लि चलिसुवववन्नु ऒंदे मनस्सिनिंद बारि बारि नमस्करिसिरि. सलिलोद्भव ब्रह्मनू आ नारायण ऋषियन्नु नमस्करिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +687,11 @@ Unmoved by happiness or misery, His attitude towards all is equal.
 Endued with greatness, and of great soul, Narayana has been said to be the soul of all things in the universe.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवने लोकयोनि. अमृत पद. सूक्ष्म. पुराण. अचल मत्तु परम. जितमनस्कराद सांख्ययोगिगळु अवनन्नु बुद्धिय मूलक वरिसुत्तारॆ. अंतह सनातन श्रीहरियन्नु सततवू नमस्करिसि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि लोकयोनिरमृतस्य पदं  
@@ -605,6 +703,11 @@ Endued with greatness, and of great soul, Narayana has been said to be the soul 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे इस जगत्‌के आदिकारण, अमृतपद (मोक्षके आश्रय) सूक्ष्मस्वरूप, दूसरोंको शरण देनेवाले, अविचल और सनातन पद हैं। उदार शौनक! अपने मनको वशमें रखनेवाले सांख्ययोगी बुद्धिके द्वारा उन्हींका वरण करते हैं॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि नारायणीय ऎन्नुव मुन्नूरामूवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

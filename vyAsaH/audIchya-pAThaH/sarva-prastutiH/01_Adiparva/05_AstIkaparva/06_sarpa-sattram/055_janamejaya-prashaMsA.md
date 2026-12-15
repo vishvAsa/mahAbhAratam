@@ -20,6 +20,11 @@ title_full = "055 आस्तीकके द्वारा यजमान, �
 
 आस्तीकके द्वारा यजमान, यज्ञ, ऋत्विज्, सदस्यगण और अग्निदेवकी स्तुति-प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आस्तीकनु जनमेजयन सर्पयागवन्नु हॊगळिदुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "055 आस्तीकके द्वारा यजमान, �
 (Astika Parva continued)
 
 "Astika said, 'Soma and Varuna and Prajapati performed sacrifices of old in Prayaga. But thy sacrifice, O foremost one of Bharata's race, O son of Parikshit, is not inferior to any of those. Let those dear unto us be blessed!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आस्तीकनु हेळिदनु: “भारताग्र्य! पारिक्षित! निन्न ई यज्ञवु सोमन यज्ञ, वरुणन यज्ञ, मत्तु प्रयागदल्लि प्रजापतियु नडॆसिद यज्ञगळ हागॆये इदॆ. नम्म प्रियजनरिगॆ कल्याणवागलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,13 @@ _आस्तीकने कहा—_ भरतवंशियोंमें 
 <details><summary>Ganguli</summary>
 
 Sakra performed a hundred sacrifices. But this sacrifice of thine, O foremost one of Bharata's race, O son of Parikshit, is fully equal to ten thousand sacrifices of Sakra. Let those dear unto us be blessed!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारताग्र्य! पारिक्षित! शक्रन यज्ञगळु नूरॆंदु हेळुत्तारॆ. हागॆये इतरर यज्ञसंख्यॆयू नूरॆंदु हेळुत्तारॆ. निन्न ई यज्ञवु आ ऎल्ल यज्ञगळिगॆ समानवागिदॆ. नम्म प्रियजनरिगॆ मंगळवागलि! [^bmr_01_050_50_1]
+
+[^bmr_01_050_50_1]: तथा पुरोस्तुल्यसंख्यं ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -120,6 +137,11 @@ Sakra performed a hundred sacrifices. But this sacrifice of thine, O foremost on
 Like the sacrifice of Yama, of Harimedha, or of king Rantideva, is the sacrifice of thine, O foremost one of Bharata's race, O son of Parikshit. Let those dear unto us be blessed!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारताग्र्य! पारिक्षित! निन्न ई यज्ञवु यमन यज्ञ, हरिमेधन यज्ञ, मत्तु राजा रंतिदेवन यज्ञगळंतिदॆ. नम्म प्रियजनरिगॆ कल्याणवागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमस्य यज्ञो हरिमेधसश्च  
@@ -147,6 +169,11 @@ Like the sacrifice of Yama, of Harimedha, or of king Rantideva, is the sacrifice
 <details><summary>Ganguli</summary>
 
 Like the sacrifice of Maya, of king Sasavindu, or of king Vaisravana, is this sacrifice of thine, O foremost one of Bharata's race, O son of Satyavati, in which he himself was the chief priest, is this sacrifice of Nriga, of Ajamida, of the son of Dasaratha, is this sacrifice of thine, O foremost one of Bharata's race, O son of Parikshit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारताग्र्य! पारिक्षित! निन्न ई यज्ञवु गयन यज्ञ, राजा शशबिंदुविन यज्ञ, राजा वैश्रवणन यज्ञगळंतिदॆ. नम्म प्रियजनरिगॆ कल्याणवागलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +205,11 @@ Like the sacrifice of Maya, of king Sasavindu, or of king Vaisravana, is this sa
 Let those dear unto us be blessed!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारताग्र्य! पारिक्षित! निन्न ई यज्ञवु नृगन यज्ञ, अजमीढन यज्ञ मत्तु राजा दाशरथिय यज्ञगळंतिदॆ. नम्म प्रियजनरिगॆ कल्याणवागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृगस्य यज्ञस्त्वजमीढस्य चासीद्  
@@ -205,6 +237,13 @@ Let those dear unto us be blessed!
 <details><summary>Ganguli</summary>
 
 Like the sacrifice of king Yudhishthira, the son of a god and belonging to Ajamida race, heard of (even) in the heavens, is this sacrifice of thine. O foremost one of Bharata's race, O son of Parikshit, let those dear unto us be blessed!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारताग्र्य! पारिक्षित! निन्न ई यज्ञवु स्वर्गदल्लिय देवतॆगळू केळिद्द अजमीढन वंशज राजा युधिष्ठिरन यज्ञदंतिदॆ. नम्म प्रियजनरिगॆ मंगळवागलि! [^bmr_01_050_50_2]
+
+[^bmr_01_050_50_2]: देवस्य सूनोर् ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +280,11 @@ Like the sacrifice of king Yudhishthira, the son of a god and belonging to Ajami
 Like the sacrifice of Krishna (Dwaipayana), the son of Satyavati, in which he himself was the chief priest, is this sacrifice of thine, O foremost one of Bharata's race, O son of Parikshit Let those dear unto us be blessed!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारताग्र्य! पारिक्षित! निन्न ई यज्ञवु स्वयं ताने कर्मचारियागिद्द सत्यवतीसुत कृष्णन यज्ञदंतिदॆ. नम्म प्रियजनरिगॆ मंगळवागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णस्य यज्ञः सत्यवत्याः सुतस्य  
@@ -269,6 +313,11 @@ Like the sacrifice of Krishna (Dwaipayana), the son of Satyavati, in which he hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि सेरिरुव ऋत्विजरु सूर्याग्नि वर्चस्सुळ्ळवरु मत्तु अवरु वृत्रहर इंद्रन क्रतुविनंतॆये निन्न ई यज्ञवन्नु नडॆसुत्तिद्दारॆ. अवरिगॆ तिळियदे इद्द ज्ञानवे इल्ल. अवरिगॆ कॊट्ट एनू ऎंदू निष्फलवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +356,11 @@ Like the sacrifice of Krishna (Dwaipayana), the son of Satyavati, in which he hi
 <details><summary>Ganguli</summary>
 
 These (Ritwiks and Sadasyas) that are here engaged in making thy sacrifice, like unto that of the slayer of Vritra, are of splendour equal to that of the sun. There now remains nothing for them to know, and gifts made to them become inexhaustible (in merit). It is my conviction that there is no Ritwik in all the worlds who is equal to thy Ritwik, Dwaipayana. His disciples, becoming Ritwiks, competent for their duties, travel over the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वैपायनन समान ऋत्विजनु लोकगळल्लॆल्लू इल्ल ऎंदु नन्न निश्चय. स्वकर्म दक्षराद अवन ऋत्विज शिष्यरु यज्ञमाडिसलु इडी भूमियल्लि संचरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -351,6 +405,11 @@ These (Ritwiks and Sadasyas) that are here engaged in making thy sacrifice, like
 The high-souled bearer of libation (viz., Agni), called also Vibhavasu and Chitrabhanu, having gold for his vital seed and having his path, marked by black smoke, blazing up with flames inclined to the right, beareth these thy libations of clarified butter to the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म विभावसु चित्रभानु हिरण्यरेत, विश्वभुक्, मत्तु यार दारि कप्पागिदॆयो आ प्रदीप्तमान अग्नि देवनु दक्षिणावर्त शिखॆयिंद प्रज्वलगॊंडु निन्न आहुतियन्नु भक्षिसलु कातरिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभावसुश्चित्रभानुर्महात्मा  
@@ -383,6 +442,13 @@ The high-souled bearer of libation (viz., Agni), called also Vibhavasu and Chitr
 <details><summary>Ganguli</summary>
 
 In this world of men there is no other monarch equal to thee in the protection of subjects. I am ever well-pleased with thy abstinence. Indeed, thou art either Varuna, or Yama, the god of Justice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई जीवलोकदल्लि प्रजॆगळन्नु पालिसुव निन्न समनाद इन्नॊब्ब नृपनिल्ल. राज! निन्न धैर्यदिंद नन्न मनस्सु सदा प्रसन्नवागिरुत्तदॆ. नीनु साक्षात् धर्मराज अथवा यमनंतॆ प्रभावशालियु. [^bmr_01_050_50_3]
+
+[^bmr_01_050_50_3]: वरुणो ऎंब पाठांतरविदॆ (नीलकंठ).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +485,13 @@ In this world of men there is no other monarch equal to thee in the protection o
 Like Sakra himself, thunderbolt in hand, thou art, in this world, the protector of all creatures. In this earth there is no man so great as thou and no monarch who is thy equal in sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु लोकद ऎल्ल प्रजॆगळन्नु पालिसुव साक्षात् वज्रपाणि शक्रनंतिद्दीयॆ. निन्नंतह पुरुषेंद्रनु ई लोकदल्लि इन्नॊब्बनिल्ल, हागॆये निन्नंतह यज्ञ गृहपतियु इन्नॊब्बन्निल्ल. [^bmr_01_050_50_4]
+
+[^bmr_01_050_50_4]: भूपतिरस्ति जज्ञे ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रः साक्षाद् वज्रपाणिर्यथेह  
@@ -453,6 +526,11 @@ Like Sakra himself, thunderbolt in hand, thou art, in this world, the protector 
 Thou art like Khatwanga, Nabhaga, and Dilipa. In prowess thou art like Yayati and Mandhatri. In splendour equal to the sun, and of excellent vows, thou art O monarch, like Bhishma! Like Valmiki thou art of energy concealed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु खट्वांग, नाभाग अथवा दिलीपनंतिरुवॆ. प्रभावदल्लि ययाति मत्तु मांधातर समाननागिरुवॆ. निन्न तेजस्सु आदित्यन तेजस्सिगॆ समान. सुव्रत! नीनु भीष्मन हागॆ बॆळगुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खट्वाङ्गनाभागदिलीपकल्प  
@@ -480,6 +558,11 @@ Thou art like Khatwanga, Nabhaga, and Dilipa. In prowess thou art like Yayati an
 <details><summary>Ganguli</summary>
 
 Like Vasishtha thou hast controlled thy wrath. Like Indra is thy lordship. Thy splendour also shines like that of Narayana. Like Yama art thou conversant with the dispensation of justice. Thou art like Krishna adorned with every virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मतदल्लि वाल्मीकियंतॆ निन्न सुधैर्यवु अडकवागिरुवुदु. वसिष्ठनंतॆ निन्न कोपवु नियतवादुदु. निन्न प्रभुत्ववु इंद्रनंतिदॆ मत्तु द्युतियु नारायणनंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +599,11 @@ Like Vasishtha thou hast controlled thy wrath. Like Indra is thy lordship. Thy s
 Thou art the home of the good fortune that belongs to the Vasus. Thou art also the refuge of the sacrifices. In strength thou art equal to Damvodbhava. Like Rama (the son of Jamadagni) thou art conversant with the scriptures and arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यमन हागॆ नीनु धर्मविनिश्चयगळन्नु तिळिदवनागिद्दीयॆ. कृष्णन हागॆ सर्वगुणोपपन्ननागिद्दीयॆ. वसुगळ निवासदल्लिरुव हागॆ संपत्तु निन्नल्लिदॆ मत्तु ऎल्ल क्रतुगळ निधियागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमो यथा धर्मविनिश्चयज्ञः  
@@ -548,6 +636,11 @@ Thou art the home of the good fortune that belongs to the Vasus. Thou art also t
 <details><summary>Ganguli</summary>
 
 In energy thou art equal to Aurva and Trita. Thou inspirest terror by thy looks like Bhagiratha.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलदल्लि नीनु दंभोद्भवन समनागिद्दीयॆ. शस्त्रास्त्र ज्ञानदल्लि रामन समनागिद्दीयॆ. तेजस्सिनल्लि और्व मत्तु त्रितर समाननागिद्दीयॆ. मत्तु भगीरथनंतॆ निन्न कडॆ नोडलू कठिनवागुत्तदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -605,6 +698,11 @@ In energy thou art equal to Aurva and Trita. Thou inspirest terror by thy looks 
 "Sauti said, 'Astika, having thus adored them, gratified them all, viz., the king, the Sadasyas, the Ritwiks and the sacrificial fire. And king Janamejaya beholding the signs and indications manifested all around, addressed them as follows.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “हीगॆ स्तुतिसल्पट्ट राज, सदस्यरु, ऋत्विजरु मत्तु हव्यवाहन सर्वरू प्रसन्नरादरु. अवरॆल्लरू हॊरतोरिसिद इंगितवन्नु गमनिसिद राज जनमेजयनु हीगॆ हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्तुताः सर्व एव प्रसन्ना  
@@ -616,6 +714,11 @@ In energy thou art equal to Aurva and Trita. Thou inspirest terror by thy looks 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _उग्रश्रवाजी कहते हैं—_ आस्तीकके इस प्रकार स्तुति करनेपर यजमान राजा जनमेजय, सदस्य, ऋत्विज् और अग्निदेव सभी बड़े प्रसन्न हुए। इन सबके मनोभावों तथा बाह्य चेष्टाओंको लक्ष्य करके राजा जनमेजय इस प्रकार बोले॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सर्पसत्रदल्लि आस्तीककृतराजस्तवदल्लि ऐवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

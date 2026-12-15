@@ -14,6 +14,11 @@ title_full = "011 लक्ष्मीके निवास करने औ�
 
 लक्ष्मीके निवास करने और न करने योग्य पुरुष, स्त्री और स्थानोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऎंतह पुरुषनल्लि अथवा स्त्रीयल्लि श्रीयु नित्यवू वासिसुत्ताळॆ ऎंब युधिष्ठिरन प्रश्नॆगॆ भीष्मनु श्री मत्तु रुक्मिणियर संवादवन्नु तिळिसुवुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "011 लक्ष्मीके निवास करने औ�
 "Yudhishthira said, 'Tell me, O grandsire, in what kind of man or woman, O chief of the Bharatas, does the goddess of prosperity always reside?'
 
 "Bhishma said, 'I shall, in this connection, narrate to thee what occurred and what I have heard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! पितामह! तात! ऎंतह पुरुषनल्लि अथवा स्त्रीयल्लि पद्मिनि श्रीयु नित्यवू वासिसुत्ताळॆ ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _युधिष्ठिरने पूछा—_ तात! भरतश्�
 Once on a time, beholding the goddess of prosperity blazing with beauty and endued with the complexion of the lotus, the princess Rukmini the mother of Pradyumna that bore the device of the Makara on his banner, filled with curiosity, asked this question in the presence of Devaki's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदर कुरितु नोडिदहागॆ मत्तु केळिदहागॆ देवकीपुत्रन सन्निधियल्लि रुक्मिणियु लक्ष्मियन्नु केळिदुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्णयिष्यामि यथावृत्तं यथाश्रुतम्।  
@@ -103,6 +118,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 Who are those beings by whose side thou stayest and whom thou favours? Who again, are those whom thou dost not bless with favour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विस्मित चारुनेत्रॆ, मकरध्वज प्रद्युम्नन तायि रुक्मिणियु नारायणन तॊडॆयमेलॆ कुळितिद्द, पद्मसमान मुखविद्द प्रज्वलिसुत्तिद्द श्रीयन्नु नोडि कुतूहलदिंद केळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणस्याङ्कगतां ज्वलन्तीं  
@@ -130,6 +150,11 @@ Who are those beings by whose side thou stayest and whom thou favours? Who again
 <details><summary>Ganguli</summary>
 
 O thou that art dear unto Him that is the lord of all creatures, tell me this truly, O thou that art equal to a great Rishi in penances and puissance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महर्षिकन्ये! त्रिलोकेश्वरभूतकांते! नीनु याव भूतगळन्नु उपसेविसुत्तीयॆ? ऎल्लि नीनु स्थिरवागि निल्लुवॆ? हेगिरुववरन्नु सेविसुवॆ? तत्त्वतः अदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +195,11 @@ O thou that art dear unto Him that is the lord of all creatures, tell me this tr
 <details><summary>Ganguli</summary>
 
 Thus addressed by the princess, the goddess of prosperity, with a face as beautiful as the moon, and moved by grace, in the presence of him who has Garuda on his banner, said these words in reply that were sweet and charming.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवियु हीगॆंदु प्रश्निसलु चंद्रमुखी श्रीयु प्रसन्नळागि गरुडध्वजन समक्षमदल्लि मधुरवाद मत्तु मनोहरवाद ई मातन्नाडिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +265,13 @@ _लक्ष्मी बोलीं—_ देवि! मैं प्रत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुभगे! सत्यवंतनल्लियू, धैर्यदिंद चॆन्नागि मातनाडुववनल्लियू, कार्यकुशलनल्लियू, कार्यदल्लिये यावागलू निरतनागिरुववनल्लियू नानु वासमाडुत्तेनॆ. कार्यशीलनल्लदवनल्लियू, नास्तिकनल्लियू, वर्णसंकरवुळ्ळवनल्लियू, पडॆदुकॊंड उपकारवन्नु स्मरिसदेइरुववनल्लियू, दुराचारियल्लियू, क्रूरियल्लियू, कळ्ळनल्लियू मत्तु गुरुजनरल्लि दोषदृष्टियिरुववनल्लियू नानु वासमाडुवुदिल्ल. [^bmr_13_011_11_1]
+
+[^bmr_13_011_11_1]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: अक्रोधने देवपरे कृतज्ञे जितेंद्रिये नित्यमुदीर्णसत्ये।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाकर्मशीले पुरुषे वसामि  
@@ -263,6 +300,11 @@ _लक्ष्मी बोलीं—_ देवि! मैं प्रत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवी! यारु तेजस्सु, बल, सत्त्व मत्तु सारगळल्लि हीनरागिरुवरो, ऎल्लॆंदरल्लि संतोषपडुवरो अथवा कोपगॊळ्ळुवरो, मत्तु मनोरथगळन्नु यारु गुप्तवागिट्टुकॊंडिरुवरो अंतह नररल्लि नानु निल्लुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +340,11 @@ _लक्ष्मी बोलीं—_ देवि! मैं प्रत�
 "Sree said, 'O blessed lady, I always reside with him that is eloquent, active, attentive to business, free from wrath, given to the worship of the deities, endued with gratitude, has his passions under complete control, and is high-minded in everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवी! यारु तमगागि यावुदन्नू इच्छिसुवुदे इल्लवो, अंतरात्मनन्नु नोयिसुवुदे यार स्वभाववागिरुवुदो, अंतह अल्पतृप्त पुरुषरल्लि नानु पूर्णमनस्सिनिंद वासिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चात्मनि प्रार्थयते न किञ्चिद्  
@@ -328,6 +375,11 @@ _लक्ष्मी बोलीं—_ देवि! मैं प्रत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु धर्मशीलरल्लि, धर्मज्ञरल्लि, महात्मरल्लि, वृद्धर सेवॆमाडुववरल्लि, दांतरल्लि, मत्तु महात्म सत्त्वज्ञरल्लि वासिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +436,11 @@ _लक्ष्मी बोलीं—_ देवि! मैं प्रत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयरल्लि, क्षमाशीलरल्लि, दांतरल्लि, देव-द्विजपररल्लि, सत्यशीलरल्लि मत्तु स्वभावनिरतरल्लि नानु वासिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसामि स्त्रीषु कान्तासु देवद्विजपरासु च।  
@@ -405,6 +462,13 @@ _लक्ष्मी बोलीं—_ देवि! मैं प्रत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनॆयल्लि सुत्तलू बिद्दिरुव पात्रॆ-पदार्थगळन्नु सरियाद स्थळगळल्लि इडदे इरुववळन्नू, विवेचिसदे कार्यमाडुववळन्नू, यावागलू पतिगॆ प्रतिकूलवागि मातनाडुववळन्नू, इतरर मनॆबागिलिनल्लिये इरलु आसक्तळागिरुववळन्नू, नाचिकॆ बिट्टवळन्नू नानु परित्यागमाडुत्तेनॆ. [^bmr_13_011_11_2]
+
+[^bmr_13_011_11_2]: इदक्कॆ मॊदलु ई अधिक श्लोकगळिवॆ: स्वधर्मशीलेषु च धर्मवित्सु वृद्धोपसेवानिरते च दांते।   कृतात्मनि क्षांतिपरे समर्थे क्षांतासु दांतासु तथाबलासु।   सत्यस्वभावार्जवसंयुतासु वसामि देवद्विजपूजिकासु।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -435,6 +499,11 @@ _लक्ष्मी बोलीं—_ देवि! मैं प्रत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दयारहितळू, पापियू, कुरूपियू, धैर्यविल्लदवळू, जगळगंटियू, तूकडिसुववळू मत्तु यावागलू मलगिरुववळन्नु नानु परित्यजिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +540,11 @@ _लक्ष्मी बोलीं—_ देवि! मैं प्रत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू सत्यवन्ने हेळुव, प्रियदर्शिनियराद, सौभाग्यवतियराद, गुणान्वितराद, पतिव्रतॆयराद, कल्याणशीलराद मत्तु विभूषितॆयराद नारियरल्लि नानु वासिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यासु नित्यं प्रियदर्शनासु  
@@ -502,6 +576,11 @@ _लक्ष्मी बोलीं—_ देवि! मैं प्रत�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यानगळल्लि, कन्यॆयरल्लि, विभूषणगळल्लि, यज्ञगळल्लि, मळॆसुरिसुव मेघगळल्लि, अरळिद कमलगळल्लि, शरत्कालद नक्षत्रपंक्तिगळल्लि नानु वासिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +623,11 @@ _लक्ष्मी बोलीं—_ देवि! मैं प्रत�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शैलगळल्लि, गोशालॆगळल्लि, वनगळल्लि, अरळिद कन्नैदिलॆ-कमलगळिंद कूडिद सरोवरगळल्लि, हंसस्वननाददिंद मत्तु क्रौंचपक्षिगळ स्वरगळिंद शोभितवाद हागू दडगळल्लि दट्टवागि बॆळॆद वृक्षगळिंद शोभिसुव नदिगळल्लि, तपस्वि-सिद्ध-द्विजरु सेविसुव मत्तु सिंह-गजगळिंद अल्लोलकल्लोलगॊळ्ळुव जलपूर्ण नदिगळल्लि नित्यवू नानु वासिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नदीषु हंसस्वननादितासु  
@@ -585,6 +669,11 @@ I never reside with one that is inattentive to business, that is an unbeliever, 
 I reside with those women also that are devoted to truth and sincerity and that worship the deities. I do not reside with those women also that do not attend to household furniture and provisions scattered all around the house, and that always utter words contrary to the wishes of their husbands. I always avoid those women that are fond of the houses of other people and that have no modesty. On the other hand, I reside with those women that are devoted to their husbands, that are blessed in behaviour, and that are always decked in ornaments and attired in good robes. I always reside with those women that are truthful in speech, that are of handsome and agreeable features, that are blessed and that are endued with all accomplishments. I always avoid such women as are sinful and unclean or impure, as always lick the corners of their mouths, as have no patience or fortitude, and as are fond of dispute and quarrelling, as are given to much sleep, and as always lie down. I always reside in conveyances and the animals that drag them, in maidens, in ornaments and good vestments, in sacrifices, in clouds charged with rain, in full-blown lotuses, and in those stars that bespangle the autumnal firmament. I reside in elephants, in the cow pen, in good seats, and in lakes adorned with full-blown lotuses.
 
 I live also in such rivers as babble sweetly in their course, melodious with the music of cranes, having banks adorned with rows of diverse trees, and restored to by Brahmanas and ascetics and others crowned with success. I always reside in those rivers also that have deep and large volumes of rolling waters rendered turbid by lions and elephants plunging into them for bathing or slaking their thirst. I reside also in infuriate elephants, in bovine bulls, in kings, on the throne and good men. I always reside in that house in which the inmate pours libation on the sacrificial fire and worships kine, Brahmanas and the deities. I reside in that house where at the proper time offerings are made unto the deities, in course of worship.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मदिसिद आनॆयल्लियू, होरियल्लियू, नरेंद्रनल्लियू, सिंहासनदल्लियू, सत्पुरुषनल्लियू नानु नित्य वासमाडुत्तेनॆ. यार मनॆयल्लि हव्यवाहननल्लि होमवु नडॆयुत्तदॆयो, गो-ब्राह्मण-देवतॆगळ अर्चनॆयु नडॆयुत्तदॆयो, कालगळल्लि देवतॆगळिगॆ पुष्पबलियन्नु नीडुत्तारो आ गृहदल्लि नानु नित्यवू वासमाडिकॊंडिरुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +720,11 @@ I live also in such rivers as babble sweetly in their course, melodious with the
 I always reside in such Brahmanas as are devoted to the study of the Vedas, in Kshatriyas devoted to the observance of righteousness, in Vaisyas devoted to cultivation, and the Sudras devoted to the (menial) service of the three upper classes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू स्वाध्यायनिरतरागिरुव द्विजरल्लि, सदैव धर्माभिरतनागिरुव क्षत्रियनल्लि, कृषियल्लि निरतनागिरुव वैश्यनल्लि मत्तु नित्यवू शुश्रूषॆयल्लि निरतनागिरुव शूद्रनल्लि नानु नित्यवू वासिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाध्यायनित्येषु सदा द्विजेषु  
@@ -658,6 +752,11 @@ I always reside in such Brahmanas as are devoted to the study of the Vedas, in K
 <details><summary>Ganguli</summary>
 
 I reside, with a heart firm and unchangeable, in Narayana, in my embodied self. In Him is righteousness in its perfection and full measure, devotion to the Brahmanas, and the quality of agreeableness. Can I not say, O lady that I do not reside in my embodied form, (in any of these places that I have mentioned, except Narayana)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकमनस्कळागि सर्वभावदिंद शरीरवन्नु ताळि नानु नारायणनल्लि वासिसुत्तेनॆ. एकॆंदरॆ अवनल्लिये महाधर्मवु सन्निहितवागिदॆ. अवनल्लि ब्राह्मण्यतॆयिदॆ. अवनु सर्वरिगू प्रियनादवनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -694,6 +793,11 @@ I reside, with a heart firm and unchangeable, in Narayana, in my embodied self. 
 That person in whom I reside in spirit increases in righteousness and fame and wealth and objects of desire.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवी! नारायणन हॊरतागि बेरॆ ऎल्लियू नानु शरीरियागि वासिसुवुदिल्ल. इदे रूपदल्लि नानु बेरॆ याव स्थळदल्लि इरलू साध्यविल्ल. नानु याव पुरुषनल्लि भावना मात्रदिंद नॆलॆसिरुवॆनो अवनु धर्म-यशस्सु-कामगळिंद वृद्धिसुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं शरीरेण वसामि देवि  
@@ -705,6 +809,11 @@ That person in whom I reside in spirit increases in righteousness and fame and w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 देवि! मैं नारायणके सिवा अन्यत्र शरीरसे नहीं निवास करती हूँ। मैं यहाँ ऐसा नहीं कह सकती कि सर्वत्र इसी रूपमें रहती हूँ। जिस पुरुषमें भावनाद्वारा निवास करती हूँ वह धर्म, यश, धन और कामसे सम्पन्न होकर सदा बढ़ता रहता है॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि श्रीरुक्मिणीसंवाद ऎन्नुव हन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

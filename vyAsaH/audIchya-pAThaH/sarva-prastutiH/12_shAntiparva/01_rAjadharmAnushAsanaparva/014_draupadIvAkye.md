@@ -14,6 +14,11 @@ title_full = "014 द्रौपदीका युधिष्ठिरको 
 
 द्रौपदीका युधिष्ठिरको राजदण्डधारणपूर्वक पृथ्वीका शासन करनेके लिये प्रेरित करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदियु राजदंडधारणपूर्वक पृथ्विय शासनमाडुवंतॆ युधिष्ठिरनन्नु प्रेरेपिसुवुदु (1-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "014 द्रौपदीका युधिष्ठिरको 
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "When Kunti's son, king Yudhishthira the just, remained speechless after listening to his brothers who were telling these truths of the Vedas, that foremost of women, viz., Draupadi, of large eyes and great beauty, and noble descent, O monarch, said these words unto that bull among kings seated in the midst of his brothers that resembled so many lions and tigers, and like the leader in the midst of a herd of elephants. Ever expectant of loving regards from all her husbands but especially from Yudhishthira, she was always treated with affection and indulgence by the king. Conversant with duties and observant of them in practice, that lady of large hips, casting her eyes on her lord, desired his attention in shooting and sweet words and said as follows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विविध वेदनिश्चयगळ कुरितु तम्मंदिरु हेळुत्तिद्दरू कौंतेय धर्मराज युधिष्ठिरनु सुम्मनिरलु सत्कुलसंपन्नॆ विशालाक्षि स्त्रीयरल्लि श्रेष्ठॆ नित्यवू विशेष अभिमानदिंद युधिष्ठिरन सेवॆगैयुत्तिद्द, विपुलश्रोणी धर्मज्ञॆ धर्मदर्शिनी द्रौपदियु आनॆगळिंद सुत्तुवरॆयल्पट्ट सलगदंतॆ सहोदरर मध्यदल्लि कुळितिद्द सिंहशार्दूल राज पतियन्नु नोडि सांत्वन पूर्णवाद ई मधुर मातुगळन्नाडिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -87,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Draupadi said, These thy brothers, O Partha, are crying and drying their palates like chatakas but thou dost not gladden them..
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पार्थ! निन्न ई सहोदररु बाडिद मुखवुळ्ळवरागिद्दारॆ. निन्नन्नु बेडिकॊळ्ळुत्तिद्दरू नीनु अवरन्नु अभिनंदिसुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे ते भ्रातरः पार्थ शुष्यन्ते स्तोकका इव।  
@@ -115,6 +130,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 O monarch, gladden these thy brothers, that resemble infuriated elephants (in prowess), with proper words,--these heroes that have always drunk of the cup of misery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! मदिसिद महागजगळंतिरुव इवरन्नु संतोषगॊळिसु. सततवू दुःखवन्ने अनुभविसुत्तिरुव अवरन्नु निन्न मातुगळिंद समाधानगॊळिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,6 +173,15 @@ O monarch, gladden these thy brothers, that resemble infuriated elephants (in pr
 <details><summary>Ganguli</summary>
 
 Why, O king, while living by the side of the Dwaita lake, didst thou say unto these thy brothers then residing with thee, and suffering from cold and wind and sun, even these words, viz.,--' rushing to battle from. desire of victory, we will slay Duryodhana and enjoy the earth that is capable of granting every wish. Depriving great car-warriors of their cars and slaying huge elephants, and strewing the field of battle with the bodies of car-warriors and horsemen and heroes, ye chastisers of foes, ye will perform great sacrifices of diverse kinds with presents in profusion. All these sufferings, due to a life of exile in the woods, will then end in happiness.' O foremost of all practisers of virtue, having thyself said these words unto thy brothers then, why, O hero, dost thou depress our hearts now? A eunuch can never enjoy wealth. A eunuch can never have children even as there can be no fish in a mire (destitute of water).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ द्वैतवनदल्लि सहोदरर सहित छळि-गाळि-बिसिलुगळिंद पीडितरागिद्दाग नीनु अवरिगॆ हेळिद्द ई मातुगळु निनगॆ हेगॆ ईग नॆनपिल्ल?
+
+“विजयेच्छुगळाद नावु युद्धदल्लि दुर्योधननन्नु वधिसि, रथिगळन्नु रथहीनरन्नागिसि, महागजगळन्नु संहरिसि, कुदुरॆ सवाररिंद कूडिद रथगळिंद ई भूमियन्नु मुच्चि सकल कामनवस्तुगळिंदलू समृद्धवाद ई मेदिनियन्नु भोगिसोण. समृद्ध दान-दक्षिणॆगळिंद कूडिद विविध यज्ञगळन्नु यजिसि वनवासदल्लि पडॆद दुःखवु मुंदॆ सुखदल्लिये कॊनॆगॊळ्ळुवंतॆ माडोण!”
+
+धर्मभृतरल्लि श्रेष्ठने! वीर! इदे मुंतागि आग स्वयं नीने मातनाडि ईग पुनः नम्म मनस्सन्नु एकॆ नोयिसुत्तिरुवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +231,11 @@ Why, O king, while living by the side of the Dwaita lake, didst thou say unto th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हेडियु वसुधॆयन्नु भोगिसलार. हेडियु धनवन्नु संग्रहिसलार. कॆसरिनल्लि मीनुगळु इरलारदंतॆ हेडिय मनॆयल्लि पुत्ररू इरलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न क्लीबो वसुधां भुङ्क्ते न क्लीबो धनमश्नुते।  
@@ -232,6 +266,11 @@ Why, O king, while living by the side of the Dwaita lake, didst thou say unto th
 A Kshatriya without the rod of chastisement can never shine. A Kshatriya without the rod of chastisement can never enjoy the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! दंडधारियल्लद क्षत्रियनु शोभिसुवुदिल्ल. दंडधारियल्लदवनु भूमियन्नु भोगिसुवुदिल्ल. दंडधारियल्लद राजन प्रजॆगळु सुखवागिरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नादण्डः क्षत्रियो भाति नादण्डो भूमिमश्नुते।  
@@ -251,6 +290,11 @@ A Kshatriya without the rod of chastisement can never shine. A Kshatriya without
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! सर्वभूतगळल्लि मित्रत्व, दान, अध्ययन मत्तु तपस्सु इवु ब्राह्मणन धर्म. राजनद्दल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -275,6 +319,11 @@ A Kshatriya without the rod of chastisement can never shine. A Kshatriya without
 <details><summary>Ganguli</summary>
 
 The subjects of a king that is without the rod of chastisement can never have happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुष्टनिग्रह, शिष्ट परिपालनॆ मत्तु युद्धदल्लि पलायन माडदिरुवुदु - इवु राजर परम धर्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +354,11 @@ The subjects of a king that is without the rod of chastisement can never have ha
 <details><summary>Ganguli</summary>
 
 Friendship for all creatures, charity, study of the Vedas, penances,--these constitute the duties of a Brahmana and not of a king, O best of kings! Restraining the wicked, cherishing the honest, and never retreating from battle,--these are the highest duties of kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारल्लि क्षमॆ मत्तु क्रोधगळॆरडू, दान-आदानगळॆरडू, भय-अभयगळॆरडू, निग्रह-अनुग्रहगळॆरडू इरुत्तवॆयो आ राजने धर्मविदुवॆंदु हेळबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +397,11 @@ Friendship for all creatures, charity, study of the Vedas, penances,--these cons
 He is said to be conversant with duties in whom are forgiveness and wrath, giving and taking, terrors and fearlessness, and chastisement and reward. It was not by study, or gift, or mendicancy, that thou hast acquired the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ई राज्यवन्नु वेदाध्ययनदिंदागली, दानगळिंदागली, इतररन्नु सांत्वनगॊळिसिदुदरिंदागली, यज्ञ-यागगळन्नु माडिदुदरिंदागली, अथवा इतररन्नु बेडि पडॆदुकॊळ्ळलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न श्रुतेन न दानेन न सान्त्वेन न चेज्यया।  
@@ -373,6 +432,11 @@ He is said to be conversant with duties in whom are forgiveness and wrath, givin
 <details><summary>Ganguli</summary>
 
 That force of the enemy, O hero, ready to burst upon thee with all its might, abounding with elephants and horse and cars, strong with three kinds of strength protected by Drona and Karna and Aswatthaman and Kripa, has been defeated and slain by thee, O hero!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! अत्यंत वीररागिद्द, आनॆ-कुदुरॆ-रथगळॆंब मूरु श्रेष्ठ सेनाभागगळिंद संपन्नवागिद्द, द्रोण-कर्ण-अश्वत्थाम-कृपरिंद रक्षितवागिद्द शत्रुसेनॆगळन्नु संहरिसि गळिसिद ई वसुंधरॆयन्नु नीनु भोगिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +474,11 @@ That force of the enemy, O hero, ready to burst upon thee with all its might, ab
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! पुरुषशार्दूल! प्रभो! नाना जनपदगळिंद कूडिरुव ई जंबूद्वीपवन्नु नीनु दंडदिंद शत्रुगळन्नु मर्दिसि पडॆदुकॊंडिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जम्बूद्वीपो महाराज नानाजनपदैर्युतः ।  
@@ -433,6 +502,11 @@ That force of the enemy, O hero, ready to burst upon thee with all its might, ab
 <details><summary>Ganguli</summary>
 
 It is for this that I ask thee to enjoy the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! महामेरुविन कॆळभागदल्लिरुव जंबूद्वीपदंतॆये इरुव इन्नॊंदु द्वीप क्रौंचवन्नु नीनु दंडदिंद मर्दिसि पडॆदुकॊंडिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +545,11 @@ It is for this that I ask thee to enjoy the earth.
 Formerly, O puissant one, thou hadst, O monarch, swayed with might, the region called Jambu, O tiger among men, abounding with populous districts. Thou hadst also, O ruler of men, swayed with might that other region called Kraunchadwipa situate on the west of the great Meru and equal unto Jambu-dwipa itself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! महामेरु पर्वतद पूर्वदल्लिरुव मत्तु क्रौंचद्वीपदंतिरुव शाकद्वीपवन्नू कूड नीनु दंडदिंद शत्रुगळन्नु मर्दिसि स्वाधीनपडॆसिकॊंडिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रौञ्चद्वीपेन सदृशः शाकद्वीपो नराधिप।  
@@ -507,6 +586,11 @@ Formerly, O puissant one, thou hadst, O monarch, swayed with might, the region c
 Thou hadst swayed with might, O king, that other region called Sakadwipa on the east of the great Meru and equal to Krauncha-dwipa itself. The region called Bhadraswa, on the north of the great Meru and equal to Sakadwipa was also swayed by thee, O tiger, among men!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! महामेरुविन उत्तरदल्लिरुव शाकद्वीपक्कॆ कूडिकॊंडिरुव भद्राश्ववन्नू नीनु दंडदिंद शत्रुगळन्नु मर्दिसि पडॆदुकॊंडिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तरेण महामेरोः शाकद्वीपेन सम्मितः।  
@@ -530,6 +614,11 @@ Thou hadst swayed with might, O king, that other region called Sakadwipa on the 
 <details><summary>Ganguli</summary>
 
 Thou hadst even penetrated the ocean and swayed with might other regions, too, O hero, and the very islands begirt by the sea and containing many populous provinces.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर! अनेक देशगळिंद कूडिरुव द्वीप-द्वीपांतरगळन्नू, समुद्रद आचॆ इरुव ऎल्ल प्रदेशगळन्नू दंडदिंदले अधिकारक्कॊळपडिसिकॊंडिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -557,6 +646,11 @@ Thou hadst even penetrated the ocean and swayed with might other regions, too, O
 Having, O Bharata, achieved such immeasurable feats, and having obtained (through them) the adorations of the Brahmanas, how is it that thy soul is not gratified? Seeing these brothers of thine before thee, O Bharata,--these heroes swelling with might and resembling bulls or infuriated elephants (in prowess),--why dost thou not address them in delightful words?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! महाराज! ई अप्रतिम कर्मगळन्नु माडि द्विजरिंद गौरविसल्पट्टरू निनगदु संतोषवन्नु नीडुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान्यप्रतिमेयानि कृत्वा कर्माणि भारत।  
@@ -576,6 +670,11 @@ Having, O Bharata, achieved such immeasurable feats, and having obtained (throug
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! निन्नॊडनॆ सहकरिसिद ई निन्न मदिसिद आनॆगळंतॆ मत्तु गूळिगळंतिरुव सहोदररन्नु नोडि आनंदिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +701,13 @@ Having, O Bharata, achieved such immeasurable feats, and having obtained (throug
 <details><summary>Ganguli</summary>
 
 All of you are like celestials. All of you are capable of resisting foes. All of you are competent to scorch your enemies. If only one of you had become my husband, my happiness would even then have been very great. What need I say then, O tiger among men, when all of you, numbering five, are my husbands (and look after me) like the five senses inspiring the physical frame? The words of my mother-in-law who is possessed of great knowledge and great foresight, cannot be untrue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमररंतिरुव, शत्रुगळ वेगवन्नु तडॆयबल्ल, परंतपरु ऒब्बॊब्बरू नन्नन्नु सुखदिंदिट्टिरलु समर्थरॆंदु ननगन्निसुत्तदॆ.
+
+शरीरद सर्वेंद्रियगळू मनुष्यनन्नु सुखपडिसलु श्रमिसुवंतॆ ई ऎल्ल पुरुषव्याघ्र नरर्षभ पतिगळू प्रयत्निसुत्तिद्दारॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +737,11 @@ All of you are like celestials. All of you are capable of resisting foes. All of
 <details><summary>Ganguli</summary>
 
 Addressing me, she said, 'O princess of Panchala, Yudhishthira will ever keep you in happiness, O excellent lady!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वदर्शिनियाद सर्वज्ञॆ नन्न अत्तॆ कुंतियु ननगॆ ई सत्यवन्ने हेळुत्तिद्दळु: “पांचाली! अनुत्तमे! तन्न पराक्रमदिंद सहस्रारु राजरन्नु संहरिसि युधिष्ठिरनु निनगॆ सुखवन्नु नीडुत्तानॆ!” जनाधिप! आदरॆ निन्न मोहदिंदागि आ मातु व्यर्थवायितॆंदे ननगन्निसुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -663,6 +774,11 @@ Addressing me, she said, 'O princess of Panchala, Yudhishthira will ever keep yo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अण्णनु मरुळादरॆ तम्मंदिरू अवनन्नु अनुसरिसुत्तारॆ. राजेंद्र! निन्न मरुळुतनदिंदागि पांडवरॆल्लरू मरुळागुत्तारॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येषामुन्मत्तको ज्येष्ठः सर्वे तेऽप्यनुसारिणः।  
@@ -686,6 +802,11 @@ Addressing me, she said, 'O princess of Panchala, Yudhishthira will ever keep yo
 <details><summary>Ganguli</summary>
 
 Having slain many thousands of kings possessed of active prowess, I see, O monarch, that through thy folly thou art about to make that feat futile. They whose eldest brother becomes mad, have all to follow him in madness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! ऒंदुवेळॆ निन्न सहोदररु मरुळागिरदिद्दरॆ इष्टरल्लि उळिद नास्तिकरॊंदिगॆ निन्नन्नु बंधिसि भूमियन्नु आळुत्तिद्दरु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,6 +835,11 @@ Having slain many thousands of kings possessed of active prowess, I see, O monar
 Through thy madness, O king, all the Pandavas are about to become mad.
 
 If, O monarch, these thy brothers were in their senses, they would then have immured thee with all unbelievers (in a prison) and taken upon themselves the government of the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति मूढनंतॆ नडॆदुकॊळ्ळुववनिगॆ ऎंदिगू श्रेयस्सु दॊरॆयुवुदिल्ल. हीगॆ अपमार्गदल्लि होगुववनिगॆ धूपगळिंदलू, कण्णिगॆ अंजनादिगळन्नु हच्चुवुदरिंदलू, मूगिगॆ चूर्णवन्नु हाकुवुदरिंदलू, मत्तु इतर औषधिगळिंदलू चिकॆत्सॆगळन्नु नडॆसबेकागुत्तदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -753,6 +879,11 @@ If, O monarch, these thy brothers were in their senses, they would then have imm
 That person who from dullness of intellect acts in this way never succeeds in winning prosperity. The man that treads along the path of madness should be subjected to medical treatment by the aid of incense and collyrium, of drugs applied through the nose, and of other medicines. O best of the Bharatas, I am the worst of all my sex, since I desire to live on even though I am bereaved of my children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! नानु लोकद स्त्रीयरॆल्लॆल्ला अधमळॆंदु भाविसुत्तेनॆ. शत्रुगळिंद ई रीति मोसगॊंडॆनादरू जीविसिरलु इच्छिसुत्तेनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहं सर्वाधमा लोके स्त्रीणां भरतसत्तम ॥ ३५ ॥  
@@ -778,6 +909,11 @@ That person who from dullness of intellect acts in this way never succeeds in wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवरु निन्नन्नु समाधान पडॆसलु प्रयत्निसुत्तिद्दारॆ. नीनादरो इडी भूमियन्ने पडॆदरू स्वयं निनगे आपत्तन्नु तंदुकॊळ्ळुत्तिद्दीयॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -815,6 +951,11 @@ That person who from dullness of intellect acts in this way never succeeds in wi
 Thou shouldst not disregard the words spoken by me and by these brothers of thine that are endeavouring thus (to dissuade thee from thy purpose). Indeed, abandoning the whole earth, thou art inviting adversity and danger to come upon thee. Thou shinest now, O monarch, even as those two best of kings, viz., Mandhatri and Amvarisha, regarded by all the lords of earth, did in former days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजसत्तमराद मांधाता-अंबरीषरंतॆ ऎल्ल राजरिंदलू पुरस्कृतरागि राज्यभारमाडि नीनू कूड विराजिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽस्तां सम्मतौ राज्ञां पृथिव्यां राजसत्तम ॥ ३७ ॥  
@@ -840,6 +981,11 @@ Thou shouldst not disregard the words spoken by me and by these brothers of thin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धर्मदिंद प्रजॆगळन्नु पालिसुत्ता ई पर्वत-वन-द्वीपगळिंद कूडिद देवी पृथ्वियन्नु आळुवुदर कुरितु उदासीननागबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -872,6 +1018,11 @@ Thou shouldst not disregard the words spoken by me and by these brothers of thin
 Protecting thy subjects righteously, govern the goddess Earth with her mountains and forests and islands. Do not, O king, become cheerless. Adore the gods in diverse sacrifices. Fight thy foes. Make gifts of wealth and clothes and other objects of enjoyment unto the Brahmanas, O best of kings!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! विविध यज्ञगळिंद देवतॆगळन्नु आराधिसु. पुरगळन्नू, भोगवस्तुगळन्नू, वस्त्रगळन्नू ब्राह्मणरिगॆ दानमाडु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यजस्व विविधैर्यज्ञैर्युध्यस्वारीन् प्रयच्छ च।  
@@ -881,6 +1032,11 @@ Protecting thy subjects righteously, govern the goddess Earth with her mountains
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नृपश्रेष्ठ! नाना प्रकारके यज्ञोंका अनुष्ठान और शत्रुओंके साथ युद्ध कीजिये। ब्राह्मणोंको धन, भोगसामग्री और वस्त्रोंका दान कीजिये॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि द्रौपदीवाक्य ऎन्नुव हदिनाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

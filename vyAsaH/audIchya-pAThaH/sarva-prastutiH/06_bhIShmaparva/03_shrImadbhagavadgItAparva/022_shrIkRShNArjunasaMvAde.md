@@ -14,6 +14,11 @@ title_full = "022 युधिष्ठिरकी रणयात्रा, �
 
 युधिष्ठिरकी रणयात्रा, अर्जुन और भीमसेनकी प्रशंसा तथा श्रीकृष्णका अर्जुनसे कौरवसेनाको मारनेके लिये कहना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडव सेनॆय वर्णनॆ (1-14). कृष्णनु अर्जुननिगॆ हेळिद मातु (15-16). धृतराष्ट्र-संजयर संवाद (17-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "022 युधिष्ठिरकी रणयात्रा, �
 <details><summary>Ganguli</summary>
 
 Sanjaya said,--"Then, O bull of Bharata's race, king Yudhishthira, disposing his own troops in counter array against the divisions of Bhishma, urged them on, saying,--'The Pandavas have now disposed their forces in counter array agreeably to what is laid down (in the scriptures).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भरतर्षभ! आग राजा युधिष्ठिरनु तन्न सेनॆयन्नू भीष्मन सेनॆगळिगॆ प्रतिव्यूहवागि रचिसि प्रतिचोदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पांडवरु शास्त्रगळल्लि हेळिरुवंतॆ सेनॆगळन्नु प्रतिव्यूहवागि रचिसिद्दारॆ. कुरूद्वहरे! ऒळ्ळॆय युद्धवन्नु माडि स्वर्गवन्नु पडॆयिरि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथोद्दिष्टान्यनीकानि प्रत्यव्यूहन्त पाण्डवाः ।  
@@ -82,6 +97,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! तद�
 <details><summary>Ganguli</summary>
 
 Ye sinless ones, fight fairly, desirous of (entering) the highest heaven'.--In the centre (of the Pandava army) was Sikhandin and his troops, protected by Arjuna. And Dhristadyumna moved in the van, protected by Bhima.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मध्यदल्लि शिखंडिय सेनॆयन्नु सव्यसाचियु रक्षिसुत्तिद्दनु. धृष्टद्युम्नन सेनॆयन्नु स्वयं भीमनु परिपालिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ Ye sinless ones, fight fairly, desirous of (entering) the highest heaven'.--In t
 The southern division (of the Pandava army) was protected. O king, by that mighty bowman, the handsome Yuyudhana, that foremost combatant of the Satwata race, resembling Indra himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! दक्षिणभागद सेनॆयन्नु सुंदर, सात्वताग्र्य, शक्रनंतिरुव धनुष्मत युयुधाननु पालिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीकं दक्षिणं राजन् युयुधानेन पालितम्।  
@@ -134,6 +159,11 @@ The southern division (of the Pandava army) was protected. O king, by that might
 <details><summary>Ganguli</summary>
 
 Yudhisthira was stationed on a car that was worthy of bearing Mahendra himself, adorned with an excellent standard, variegated with gold and gems, and furnished with golden traces (for the steeds), in the midst of his elephant divisions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळ हिंडिन मध्यॆ युधिष्ठिरनु महेंद्रन यानदंतिद्द उत्तम ध्वजस्थंभविरुव, चिन्न-रत्नगळिंद अलंकरिसल्पट्टिद्द, कांचनदंतिद्द कुदुरॆगळन्नु कट्टिद रथदल्लि कुळितिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -170,6 +200,11 @@ Yudhisthira was stationed on a car that was worthy of bearing Mahendra himself, 
 His pure white umbrella with ivory handle, raised over his head, looked exceedingly beautiful; and many great Rishis walked around the king uttering words in his praise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेलॆ ऎत्ति हिडिद दंतद स्थंभक्कॆ कट्टिद्द श्वेत छत्रवु अतीववागि बॆळगुत्तिरलु, आ नरेंद्रनन्नु संस्तुतिसुत्ता महर्षिगळु प्रदक्षिणॆ हाकि नडॆयुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुच्छ्रितं दन्तशलाकमस्य  
@@ -197,6 +232,11 @@ His pure white umbrella with ivory handle, raised over his head, looked exceedin
 <details><summary>Ganguli</summary>
 
 And many priests, and regenerate Rishis and Siddhas, uttering hymns in his praise wished him, as they walked around, the destructions of his enemies, by the aid of Japas, and Mantras, efficacious drugs, and diverse propitiatory ceremonies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरोहितरु, महर्षि-वृद्धरु, मत्तु सिद्धरू कूड जप, मंत्र, औषधिगळिंद अवनन्नु सुत्तुवरॆदु शत्रुवधॆयन्नु हेळुत्ता स्वस्तिवाचन माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +268,11 @@ And many priests, and regenerate Rishis and Siddhas, uttering hymns in his prais
 That high-souled chief of the Kurus, then giving away unto the Brahmanas kine and fruits and flowers and golden coins along with cloths proceeded like Sakra, the chief of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ कुरूत्तम महात्मनु ब्राह्मणरिगॆ वस्त्रगळु, गोवुगळु, फल-पुष्पगळु मत्तु नाण्यगळन्नित्तु अमररॊंदिगॆ शक्रनंतॆ मुंदुवरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स वस्त्राणि तथैव गाश्च  
@@ -255,6 +300,11 @@ That high-souled chief of the Kurus, then giving away unto the Brahmanas kine an
 <details><summary>Ganguli</summary>
 
 The car of Arjuna, furnished with a hundred bells, decked with Jamvunada gold of the best kind, endued with excellent wheels, possessed of the effulgence of fire, and unto which were yoked white steeds, looked exceedingly brilliant like a thousand suns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरु गंटॆगळन्नु कट्टिद्द, उत्तम जांबूनद चिन्नद चित्रगळन्नु पडॆदिद्द, श्वेत हय मत्तु चक्रगळ अर्जुनन रथवु अग्निय तेजस्सन्नु पडॆदु सहस्र सूर्यरंतॆ विभ्राजिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +347,11 @@ The car of Arjuna, furnished with a hundred bells, decked with Jamvunada gold of
 And on that ape-bannered car the reins of which were held by Kesava, stood Arjuna with Gandiva and arrows in hand--a bowman whose peer exists not on earth, nor ever will.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवनु हिडिदिद्द आ कपिध्वज रथदल्लि यार समनाद धनुर्धरनु ई पृथ्वियल्लिये इल्लवो, इरलिल्लवो मत्तु मुंदॆ ऎंदू इरुवुदिल्लवो अवनु गांडीव बाणगळन्नु कैयल्लि हिडिदु निंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमास्थितः केशवसंगृहीतं  
@@ -320,6 +375,11 @@ And on that ape-bannered car the reins of which were held by Kesava, stood Arjun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न पुत्रन सेनॆयन्नु पुडिमाडुवनो अंतिरुव, अतीव रौद्र, भयवन्नुंटुमाडुव रूपवुळ्ळ, अनायुधनागियू तन्न उत्तम भुजगळिंद नर, अश्व, आनॆगळन्नु भस्ममाडबल्ल भुजद्वयगळ आ भीमसेननु यमळरिब्बरॊंदिगॆ वीररथर सेनॆयन्नु रक्षिसुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -372,6 +432,11 @@ For crushing thy sons' troops he who assumeth the most awful form,--who, diveste
 [^g6_6_22_1_n6]: Verse 15 is read variously. As the last word of the first line, I read Achakarsha for raraksha, and accordingly I take that as a genitive and not an ablative particle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तिनल्लिरुव सिंहद आटद नडुगॆयुळ्ळ, लोकदल्लि महेंद्रन हागिरुव, सेनॆय मुंदॆ होगुत्तिरुव आ दुरासद, वारणराजदर्प, वृकोदरनन्नु नोडि निन्न योधरु भयविग्नरागि सत्ववन्नु कळॆदुकॊंडु कॆसरिनल्लि सिक्किकॊंड आनॆगळंतॆ भयभीतरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स भीमसेनः सहितो यमाभ्यां  
@@ -411,6 +476,11 @@ For crushing thy sons' troops he who assumeth the most awful form,--who, diveste
 "Unto that invincible prince Gudakesa staying in the midst of his troops, Janardana, O chief of Bharata's race, said--He, who scorching us with his wrath, stayeth in the midst of his forces, he, who will attack our troops like a lion, he, who performed three hundred horse-sacrifices,--that banner of Kuru's race, that Bhishma,--stayeth yonder!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनीकमध्यदल्लि निंतिद्द राजपुत्र, दुरासद, भरतश्रेष्ठ, गुडाकेशनिगॆ जनार्दननु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनीकमध्ये तिष्ठन्तं राजपुत्रं दुरासदम्।  
@@ -441,6 +511,11 @@ For crushing thy sons' troops he who assumeth the most awful form,--who, diveste
 <details><summary>Ganguli</summary>
 
 Yon ranks around him on all sides great warriors like the clouds shrouding the bright luminary.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “तन्न सिट्टिनिंद नम्म सेनॆयन्नु सुडुत्तिरुव, नम्म सेनॆयन्नु सिंहदंतॆ नोडुत्तिरुव अवने मूरुनूरु अश्वमेधगळन्नु माडिद कुरुवंशध्वज भीष्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -482,6 +557,13 @@ _भगवान् वासुदेव बोले—_ धनंजय! य�
 <details><summary>Ganguli</summary>
 
 O foremost of men, slaying yon troops, seek battle with yonder bull of Bharata's race."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई सेनॆगळु आ महानुभावनन्नु उरियुत्तिरुव सूर्यनन्नु मोडगळु हेगो हागॆ सुत्तुवरॆदिवॆ. पुरुषपवीर! इवरन्नु कॊंदु भरतर्षभनिंद युद्धवन्नु बयसु.””[^bmr_06_022_22_1]
+
+[^bmr_06_022_22_1]: अनेक संपुटगळल्लि ई संदर्भदल्लि अर्जुननु दुर्गास्तोत्रदिंद देवियन्नु प्रार्थिसिद प्रकरणवन्नु वर्णिसलागिदॆ. ई समयदल्लि युद्धसन्नद्धराद धृतराष्ट्रन मक्कळ अपार सेनॆयन्नु नोडि अर्जुनन हितार्थवागि कृष्णनु हेळुत्तानॆ: शुचिर्भूत्वा महाबाहो संग्रामाभिमुखे स्थितः। पराजयाय शत्रूणां दुर्गास्तोत्रमुदीरय।। आग पार्थनु रथदिंदिळिदु बद्धांजलियागि दुर्गॆयन्नु स्तुतिसिदनु: नमस्ते सिद्धसेनानि आर्ये मंदरवासिनि। कुमारी कालि कापाली कपिले कृष्णपिंगले।। भद्रकालि नमस्तुभ्यं महाकालि नमोस्तुते। चंडि चंडे नमस्तुभ्यं तारिणी वरवर्णिनी।। कात्यायिनी महाभागे करालि विजये जये। शिखिपिच्छध्वजधरे नानाभरणभूषिते।। आट्टशूलप्रहरणे खड्गखेटकधारिणी। गोपेंद्रस्यानुजे ज्येष्ठे नंदगोपकुलोद्भवे।। महिषासृक्प्रिये नित्यं कौशिकी पीतवासिनी। अट्टहासे कोकमुखे नमस्तेऽस्तु रणप्रिये।। उमे शाकंभरी श्वेते कृष्णे कैटभनाशिनी। हिरण्याक्षी विरूपाक्षी सुधूमाक्षि नमोस्तु ते।। वेदश्रुति महापुण्ये ब्रह्मण्ये जातवेदसि। जंबूकटकचैत्येषु नित्यं सन्निहितालये।। त्वं ब्रह्मविद्या विद्यानां महानिद्रा च देहिनां। स्कंदमातर्भगवती दुर्गे कांतारवासिनी।। स्वाहाकारः स्वधा चैव कला काष्ठा सरस्वती। सावित्री वेदमाता च तथा वेदांत उच्यते।। स्तुतासि त्वं महादेवी विशुद्धेनांतरात्मना। जयो भवतु मे नित्यं त्वत्प्रसादाद्रणाजिरे।। कांतारभयदुर्गेषु भक्तानां चालयेषु च। नित्यं वससि पाताले युद्धे जयसि दानवान्।। त्वं जंभनी मोहिनी च माया ह्रीः श्रीस्तथैव च। संध्या प्रभावती चैव सावित्री जननी तथा।। तुष्टिः पुष्टिर्धृतिर्दीप्तिश्चंद्रादित्यविवर्धिनी। भूतिर्भूतिमतां संख्ये वीक्ष्यसे सिद्धचारणैः।। आग देवियु प्रत्यक्षळागि – स्वल्पेनैव तु कालेन शत्रूंजेष्यसि पांडव। नरस्त्वमसि दुर्धर्ष नारायणसहायवान्। अजेयस्त्वं रणेऽरीणामपि वज्रभृतः स्वयं।। ऎंदु हेळि अंतर्हितळादळु. ई सन्निवेशवु पुणॆय परिष्कृत संपुटदल्लि इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

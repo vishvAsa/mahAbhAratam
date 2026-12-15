@@ -14,6 +14,11 @@ title_full = "117 दिवोदासका ययातिकन्या म
 
 दिवोदासका ययातिकन्या माधवीके गर्भसे प्रतर्दन नामक पुत्र उत्पन्न करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दिवोदासनु हर्यश्वनंतॆये गालवनॊंदिगॆ ऒप्पंद माडिकॊंडु माधवियल्लि प्रतर्दननॆंब मगनन्नु पडॆदुदु (1-15). गालवनु अवनिंद कुदुरॆगळन्नू माधवियन्नू स्वीकरिसिदुदु (16-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,13 @@ title_full = "117 दिवोदासका ययातिकन्या म
 "Narada said, 'Galava then, addressing Madhavi, said, The ruler of the Kasis is an illustrious king known by the name of Divodasa. He is the son of Bhimasena, is endued with great prowess, and is a mighty sovereign. O blessed maiden, we are now going to him. Follow me slowly and grieve not. That ruler of men is virtuous and devoted to truth and hath his passions under control.'
 
 "Narada Continued, 'When the muni came before that king he was received with due hospitality by the latter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गालवनु हेळिदनु: “इवनु महावीर, महीपाल, काशिय ऒडॆय, प्रभु, दिवोदास ऎंदु प्रख्यातनागिरुववनु. नराधिप भीमसेनन मग.
+
+भद्रे! अवनल्लिगॆ होगुत्तिद्देवॆ. निधानवागि बा. शोकिस बेड! आ जनेश्वरनु धार्मिक, संयमि मत्तु सत्यवंत.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -84,6 +96,11 @@ _मार्गमें गालवने राजकन्या माध�
 Galava, then, began to urge the monarch for begetting a child.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “अवनल्लिगॆ होगि मुनियु अवनिंद याथान्यायवागि सत्कृतनादनु. अनंतर गालवनु नृपनिगॆ मक्कळन्नु पडॆयलु प्रचोदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुपागम्य स मुनिर्न्यायतस्तेन सत्कृतः।  
@@ -109,6 +126,11 @@ _नारदजी कहते हैं—_ राजा दिवोदा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दिवोदासनु हेळिदनु: “द्विज! ई हिंदॆये नानु इदर कुरितु केळिद्देनॆ. एकॆ विस्तारवागि हेळुत्तिरुवॆ? द्विजसत्तम! एकॆंदरॆ इदर कुरितु केळिदागलिंद इदन्नु माडबेकॆंदु ननगॆ आसॆयागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतमेतन्मया पूर्वं किमुक्त्वा विस्तरं द्विज।  
@@ -128,6 +150,11 @@ _दिवोदास बोले—_ ब्रह्मन्! यह सब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतर नराधिपरन्नु बिट्टु नीनु नन्नल्लिगॆ बंदिरुवॆ ऎन्नुवुदू ननगॆ हॆच्चिन गौरवद विषयवागिदॆ. निन्न उद्देशवन्नू पूरैसुवल्लि नानु उपयोगक्कॆ बरुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +176,11 @@ _दिवोदास बोले—_ ब्रह्मन्! यह सब 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गालव! हर्यश्वनल्लिरुवष्टे संपत्तु नन्नल्लिदॆ. नानू कूड इवळल्लि ऒब्बने राजनन्नु हुट्टिसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एव विभवोऽस्माकमश्वानामपि गालव।  
@@ -168,6 +200,11 @@ _दिवोदास बोले—_ ब्रह्मन्! यह सब 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “हागॆये आगलॆंदु द्विजश्रेष्ठनु महीपतिगॆ हेळलु राजनु आ कन्यॆयन्नु विधिपूर्वकवागि स्वीकरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +249,13 @@ _दिवोदास बोले—_ ब्रह्मन्! यह सब 
 <details><summary>Ganguli</summary>
 
 Thus addressed, Divodasa said, 'I heard of all this before. Thou needest not speak much. O Brahmana. I may tell thee, O best of Brahmanas, that as soon as I heard of this matter, my heart was set upon it. This also is a mark of great honour to me that passing over all other kings thou hast come to me, Without doubt, thy object will be gained. In the matter of the steeds, O Galava, my wealth is like that of king Haryyaswa. I shall, therefore, beget only one royal son upon this maiden.' Hearing these words, that best of Brahmanas gave that damsel unto the king, and, the king, thereupon, duly wedded her. And the royal sage then sported with her, as Surya with Prabhavati, Agni with Swaha, Vasava with Sachi, Chandra with Rohini, Yama with Urmila, Varuna with Gauri, Kuvera with Riddhi, Narayana with Lakshmi, Sagara with Jahnavi, Rudra with Rudrani, the Grandsire with Saraswati, Vasishtha's son Saktri with Adrisyanti, Vasishtha with Arundhati (called also Akshamala), Chyavana with Sukanya, Pulastya with Sandhya, Agastya with the princess of Vidarbha Lopamudra, Satyavan with Savitri, Bhrigu with Puloma, Kasyapa with Aditi, Richika's son Jamadagni with Renuka, Kusika's son Viswamitra with Himavati, Vrihaspati with Tara, Sukra with Sataprava, Bhumipati with Bhumi, Pururavas with Urvasi, Richika with Satyavati, Manu with Saraswati, Dushyanta with Sakuntala, the eternal Dharma with Dhriti, Nala with Damayanti, Narada, with Satyavati, Jaratkaru with Jaratkaru, Pulastya with Pratichya, Urnayus with Menaka, Tumvuru with Rambha, Vasuki with Satasirsha, Dhananjaya with Kamari, Rama with the princess of Videha Sita, or Janardana with Rukmini. And unto king Divodasa, that sporting with and taking delight in her, Madhavi bore a son named Pratardana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभावतियल्लि रवियंतॆ, स्वाहाळल्लि अग्नियंतॆ, शचियल्लि वासवनंतॆ, रोहिणियल्लि चंद्रनंतॆ, धूमोर्णळल्लि यमनंतॆ, गौरियल्लि वरुणनंतॆ, चर्ध्मळल्लि धनेश्वरनंतॆ, लक्ष्मियल्लि नारायणनंतॆ, जाह्नवियल्लि सागरदंतॆ, रुद्राणियल्लि रुद्रनंतॆ, वेदगळल्लि पितामहनंतॆ, अदृश्यंतळल्लि शक्तियंतॆ, अक्षमालॆयल्लि वसिष्ठनंतॆ, सुकन्यॆयल्लि च्यवननंतॆ, संध्यॆयल्लि पुलस्त्यनंतॆ, वैदर्भियल्लि अगस्त्यनंतॆ, सावित्रियल्लि सत्यवाननंतॆ, पुलोमॆयल्लि भृगुवंतॆ, अदितियल्लि कश्यपनंतॆ, रेणुकॆयल्लि आर्चीकनंतॆ, हेमवतियल्लि कौशिकनंतॆ, तारॆयल्लि बृहस्पतियंतॆ, शतपर्वॆयल्लि शुक्रनंतॆ, भूमियॊंदिगॆ भूमिपतियंतॆ, ऊर्वशियल्लि पुरूरवनंतॆ, सत्यवतियल्लि ऋचीकनंतॆ, मत्तु सरस्वतियल्लि मनुविनंतॆ आ राजर्षियु अवळॊंदिगॆ रमिसिदनु.
+
+हीगॆ रमिसुत्तिरुव भूपति दिवोदासनु माधवियल्लि प्रतर्दननॆन्नुव ओर्व पुत्रनन्नु हुट्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +303,11 @@ Thus addressed, Divodasa said, 'I heard of all this before. Thou needest not spe
 And after she had borne him a son, the holy Galava came to Divodasa at the appointed time, and said unto him, 'Let the maiden come with me, and let the steeds also thou art to give me remain with thee, for I desire to go elsewhere, O ruler of Earth, for dower.' Thus addressed, the virtuous king Divodasa, who was devoted to truth, thereupon, gave back the maiden to Galava at the appointed time.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग समयवु बंदाग भगवान् गालवनु दिवोदासनल्लिगॆ होगि ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाजगाम भगवान् दिवोदासं स गालवः।  
@@ -278,6 +327,11 @@ And after she had borne him a son, the holy Galava came to Divodasa at the appoi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पृथिवीपते! कन्यॆयन्नु ननगॆ हिंदिरुगिसु. कुदुरॆगळु निन्नल्लिये इरलि. शुल्कार्थक्कॆ इतररल्लि होगुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +353,11 @@ And after she had borne him a son, the holy Galava came to Divodasa at the appoi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग धर्मात्म महीपति दिवोदासनु आ समयदल्लि आ कन्यॆयन्नु गालवनिगॆ हिंदिरुगिसि सत्यस्थितनादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवोदासोऽथ धर्मात्मा समये गालवस्य ताम्।  
@@ -308,6 +367,11 @@ And after she had borne him a son, the holy Galava came to Divodasa at the appoi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्मात्मा राजा दिवोदास अपनी की हुई सत्य प्रतिज्ञा पर अटल रहनेवाले थे; अतः उन्होंने गालवको वह कन्या लौटा दी॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराहदिनैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

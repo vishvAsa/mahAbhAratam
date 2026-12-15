@@ -18,6 +18,11 @@ title_full = "018 मूर्च्छावस्थामें सारथ�
 
 मूर्च्छावस्थामें सारथिके द्वारा रणभूमिसे बाहर लाये जानेपर प्रद्युम्नका अनुताप और इसके लिये सारथिको उपालम्भ देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रथदल्लि मूर्छॆगॊंड प्रद्युम्ननु सारथि दारुकनु रणदिंद आचॆ करॆदुकॊंडु होगलु, ऎच्चॆद्द प्रद्युम्ननु सारथियन्नु निंदिसुवुदु (1-6). दारुक-प्रद्युम्नर संवाद (7-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "018 मूर्च्छावस्थामें सारथ�
 <details><summary>Ganguli</summary>
 
 "Vasudeva continued, 'O king, afflicted with the arrows of Salwa, when Pradyumna became senseless the Vrishnis who had come to the fight were all disheartened and filled with grief!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “बलिश्रेष्ठ प्रद्युम्ननन्नु शाल्वन बाणगळु चुच्चलु, होराडलु बंदिद्द वृष्णिगळु गुरितप्पि बुद्धियन्नु कळॆदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रद्युम्ननु कॆळगुरुळलु वृष्णि मत्तु अंधकर सेनॆयु हाहाकारवन्नुंटुमाडितु मत्तु शत्रुसेनॆयु संतसगॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +109,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ ब�
 And the combatants of the Vrishni and Andhaka races burst into exclamations of Oh! and Alas! while great joy was felt by the enemy and beholding him thus deprived of sense, his trained charioteer, the son of Daruka, soon carried him off the field by the help of his steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु मूर्छॆगॊंडिदुदन्नु नोडि, अवन कुशल सारथि दारुकनु अवनन्नु तक्षणवे अतिवेगद कुदुरॆगळॊंदिगॆ रणरंगदिंद आचॆ करॆदुकॊंडु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा मोहितं दृष्ट्वा सारथिर्जवनैर्हयैः।  
@@ -113,6 +133,11 @@ And the combatants of the Vrishni and Andhaka races burst into exclamations of O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रथवु होगुत्तिरलु स्वल्प दूरदल्लिये शत्रुगळ रथगळन्नु तडॆहिडियुवुदरल्लि प्रवीणनु ऎच्चॆद्दु धनुस्सन्नु ऎत्ति हिडिदु सारथिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +164,11 @@ And the combatants of the Vrishni and Andhaka races burst into exclamations of O
 The car had not gone far when that best of warriors regained his senses, and taking up his bow addressed his charioteer, saying, 'O son of the Suta tribe, what hast thou done? Why dost thou go leaving the field of battle? This is not the custom of the Vrishni heroes in battle!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सौति! एनॆंदु योचिसि ई रथवन्नु हिंदॆ तॆगॆदुकॊंडु होगुत्तिद्दीयॆ? इदु वृष्णिप्रवीररु रणरंगदल्लि अनुसरिसुव धर्म ऎंदु हेळुवुदिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौते किं ते व्यवसितं कस्माद् यासि पराङ्‌मुखः।  
@@ -162,6 +192,11 @@ The car had not gone far when that best of warriors regained his senses, and tak
 <details><summary>Ganguli</summary>
 
 O son of a Suta, hast thou been bewildered at the sight of a Salwa in that fierce encounter? Or hast thou been disheartened, beholding the fight? O! tell me truly thy mind!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौति! ई महायुद्धदल्लि शाल्वनन्नु नोडि निन्न बुद्धियन्नु कळॆदुकॊंडिल्ल ताने? अथवा रणवन्नु नोडि विषादगॊंडॆये? यथावत्तागि नीनु ननगॆ हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +229,11 @@ O son of a Suta, hast thou been bewildered at the sight of a Salwa in that fierc
 The charioteer answered. 'O son of Janardana, I have not been confounded, nor hath fear taken possession of me. On the other hand, O son of Kesava, the task, I ween, of vanquishing Salwa is difficult for thee! Therefore, O hero, I am slowly retiring from the field. This wretch is stronger than thou art! It behoveth a charioteer to protect the warrior on the car, however, when he is deprived of his senses! O thou gifted with length of days, thou shouldst always be protected by me, even as it behoveth thee to protect me! Thinking that the warrior on the car should always be protected (by his charioteer), I am carrying thee away!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “जनार्दन! ननगॆ बुद्धिनाशवू आगलिल्ल अथवा भयवू आवरिसलिल्ल. केशवनंदन! आदरॆ शाल्वनु निनगॆ अति भारदवनु ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानार्दने न मे मोहो नापि मां भयमाविशत्।  
@@ -214,6 +254,11 @@ _सूतपुत्रने कहा—_ जनार्दनकुमा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! आ पापियु हॆच्चु बलशालियादुदरिंद नानु निधानवागि हिंदॆ सरिदॆनु. रणरंगदल्लि मूर्छॆतप्पि बिद्द शूरनन्नु रथद सारथियु रक्षिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽपयामि शनैर्वीर बलवानेष पापकृत्।  
@@ -233,6 +278,11 @@ _सूतपुत्रने कहा—_ जनार्दनकुमा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हेगॆ नन्नन्नु रक्षिसुत्तीयो हागॆ नानू कूड सदा निन्नन्नु रक्षिसबेकु. रथियन्नु यावागलू रक्षिसबेकु ऎंदु नानु हिंदॆ सरिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -257,6 +307,11 @@ _सूतपुत्रने कहा—_ जनार्दनकुमा�
 <details><summary>Ganguli</summary>
 
 Further, O thou of mighty arms, thou art alone, while the Danavas are many. Thinking, O son of Rukmini, that thou art not equal to them in the encounter, I am going away!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! नीनादरो ऒब्बने इद्दीयॆ. दानवरु बहुसंख्यॆयल्लि इद्दारॆ. रौक्मिणेय! युद्धवु असमवागिदॆ ऎंदु तिळिदु नानु हिंदॆ सरिदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +347,13 @@ Further, O thou of mighty arms, thou art alone, while the Danavas are many. Thin
 "Vasudeva continued, 'When the charioteer had spoken thus, he, O Kauravya, who hath the makara for his mark replied unto him, saying, 'Turn the car! O son of Daruka, never do so again; never, O Suta, turn thou from the fight, while I am alive! He is no son of the Vrishni race who forsaketh the field or slayeth the foe fallen at his feet and crying I am thine! or killeth a woman, a boy, or an old man, or a warrior in distress, deprived of his car or with his weapons broken! Thou art born in the race of charioteers and trained to thy craft! And, O son of Daruka, thou art acquainted with the customs of the Vrishnis in battle!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “कौरव्य! सूतनु ई रीति मातनाडुत्तिरलु आ मकरकेतुवु सूतनिगॆ “रथवन्नु पुनः हिंदॆ तॆगॆदुकॊंडु होगु!” ऎंदु आज्ञॆयन्नित्तनु.
+
+“दारुकात्मज! इन्नु मुंदॆ ऎंदू ई रीति नानु जीवंतविरुवागले रणदिंद हिंदॆसरियुव कॆलसवन्नु पुनः माडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवति सूते तु तदा मकरकेतुमान्।  
@@ -314,6 +376,11 @@ Further, O thou of mighty arms, thou art alone, while the Danavas are many. Thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वृष्णिकुलदल्लि हुट्टिद यारू संगरवन्नु बिट्टुबरुवुदिल्ल अथवा बिद्दवनन्नु कॊल्लुवुदिल्ल मत्तु शरणु बंदवनन्नु कॊल्लुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स वृष्णिकुले जातो यो वै त्यजति संगरम्।  
@@ -333,6 +400,11 @@ Further, O thou of mighty arms, thou art alone, while the Danavas are many. Thin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये यारू स्त्री, वृद्ध, अथवा बालकनन्नु, रथदिंद बिद्दवनन्नु, गुंपिनिंद बेरॆयादवनन्नु, शस्त्र-आयुधगळु तुंडागिरुववनन्नु कॊल्लुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +431,11 @@ Further, O thou of mighty arms, thou art alone, while the Danavas are many. Thin
 Versed as thou art with all the customs of the Vrishnis in battle, do thou, O Suta, never again fly from the field as thou hast done!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनादरो सूतकर्मदल्लि पळगिद सूतकुलदल्लि जनिसिद्दीयॆ मत्तु दारुक! नीनु महेष्वास वृष्णियर धर्मवन्नु तिळिदिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं च सूतकुले जातो विनीतः सूतकर्मणि।  
@@ -378,6 +455,11 @@ Versed as thou art with all the customs of the Vrishnis in battle, do thou, O Su
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौति! युद्धद ऎदुरिनल्लि वृष्णिगळ नडतॆय कुरितु चॆन्नागि तिळिदुकॊंडिद्द नीनु पुनः ऎंदू यावुदे संदर्भदल्लियू ई रीति हिंदॆ सरियकूडदु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +484,11 @@ Versed as thou art with all the customs of the Vrishnis in battle, do thou, O Su
 <details><summary>Ganguli</summary>
 
 What will the irrepressible Madhava, the elder brother of Gada, say to me when he heareth that I have left the field of battle in bewilderment or that I have been struck on the back--a run-away from the combat!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंजरिदरॆ, हिंदिनिंद हॊडॆदरॆ अथवा भयदिंद रणपलायन माडिदरॆ गदाग्रज, दुराधर्ष माधवनु नन्न कुरितु एनॆंदु योचिसुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +516,11 @@ What will the irrepressible Madhava, the elder brother of Gada, say to me when h
 What will the elder brother of Kesava, the mighty-armed Baladeva, clad in blue and inebriate with wine, say, when he returneth?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु केशवन अण्ण आ नीलवस्त्रधारि, मदोत्कट, महाबाहु, बलदेवनु हिंदिरुगि बंदु एनु हेळियानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केशवस्याग्रजो वापि नीलवासा मदोत्कटः।  
@@ -452,6 +544,11 @@ What will the elder brother of Kesava, the mighty-armed Baladeva, clad in blue a
 <details><summary>Ganguli</summary>
 
 What also, O Suta, will that lion among men, the grand-son of Sini (Satyaki), that great warrior, say on hearing that I have forsaken the fight?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौति! सारथि! नानु रणदिंद पलायनमाडिदॆनॆंदरॆ शिनिय मॊम्मग, नरसिंह, महाधनु समितिंजय, सांब, दुर्धर्ष चारुदेष्ण, गद मत्तु सारणरु, महाबाहु अक्रूरनू एनु हेळियारु? वृष्णिवीररु शूररू संभावितरू, संतरू मत्तु नित्यवू पुरुषरॆंदु अभिप्राय पट्टिरुव स्त्रीयरु ऒट्टिगे नन्न कुरितु एनु मातनाडिकॊंडारु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +631,11 @@ What also will the wives of the Vrishni heroes when they meet together, say of m
 They will even say This Pradyumna is a coward who cometh here, leaving the battle! Fie on him!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रद्युम्ननु भयपट्टुकॊंडिद्दानॆ! महायुद्धवन्नु त्यजिसि ओडिहोगुत्तानॆ! अवनिगॆ धिक्कार! ऎंदु हेळुत्तारॆ. अवनु साधु ऎंदु हेळुवुदिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रद्युम्नोऽयमुपायाति भीतस्त्यक्त्वा महाहवम् ।  
@@ -553,6 +655,11 @@ They will even say This Pradyumna is a coward who cometh here, leaving the battl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौति! ननगॆ धिक्कारवन्नु हेळि परिहासमाडुवुदक्किंत नन्न सावे ननगॆ ऒळ्ळॆयदु. नन्नन्नु पुनः हिंदॆ करॆदुकॊंडु बरबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -577,6 +684,11 @@ They will even say This Pradyumna is a coward who cometh here, leaving the battl
 <details><summary>Ganguli</summary>
 
 They will never say, Well done! Ridicule, with exclamation of Fie, is to me or a person like me O Suta, more than death! Therefore, do thou never again leave the field of battle! Reposing the charge on me, Hari the slayer of Madhu, hath gone to the sacrifice of the Bharata lion (Yudhishthira)! Therefore, I cannot bear to be quiet now!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसंहारक हरियु नन्न मेलॆ भारवन्नु ऒप्पिसि अमिततेजस भरतसिंह पार्थन यज्ञक्कॆ होदनु. सूतज! वीर कृतवर्मनु शाल्वनन्नु नानु तडॆयुत्तेनॆ, नीनु निल्लु ऎंदु हेळि नन्नन्नु तडॆगट्टिद्द. आ हृदिकात्मजनिगॆ हिंदिरुगि बरबेड ऎंदु हेळिद्द. ईग नानु रणवन्नु त्यजिसि हिंदिरुगि बंदु आ महारथिगॆ एनु हेळलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -660,6 +772,11 @@ For honouring me the son of Hridika desisted!
 Having left the field of battle, what shall I say unto that mighty warrior when I meet him? When that irrepressible one of mighty arms--the holder of the conch, the discus, and the mace--returneth, what shall I say unto him of eyes like lotus leaves?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुरादर्ष, शंखचक्रगदाधर, पुरुष, पुंडरीकाक्ष, महाभुजनु मरळि बंदाग अवनिगॆ नानु एनु हेळलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपयान्तं दुराधर्षं शङ्खचक्रगदाधरम् ।  
@@ -691,6 +808,11 @@ Having left the field of battle, what shall I say unto that mighty warrior when 
 Satyaki, and Valadeva, and others of the Vrishni and Andhaka races always boast of me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सात्यकि, बलदेव मत्तु नन्नॊंदिगॆ सततवू स्पर्धिसुत्तिरुव इतर अंधकवृष्णिगळिगॆ नानु एनु हेळलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिं बलदेवं च ये चान्येऽन्धकवृष्णयः।  
@@ -714,6 +836,11 @@ Satyaki, and Valadeva, and others of the Vrishni and Andhaka races always boast 
 <details><summary>Ganguli</summary>
 
 What shall I say unto them? O Suta, having left the field of battle and with wounds of arrows on my back while being carried away by thee, I shall, by no means, be able to live!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौति! विवशनागिरुवाग ई रणवन्नु त्यजिसि निन्निंद हिंदॆ करॆतरल्पट्ट नन्न हिंदिनिंद बिद्द बाणगळिंद नानु हेगॆ ताने जीविसलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -741,6 +868,11 @@ What shall I say unto them? O Suta, having left the field of battle and with wou
 Therefore, O son of Daruka, turn that car speedily, and never do so again even in times of greatest danger!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारुकनंदन! तक्षणवे ई रथवन्नु हिंदिरुगिसु मत्तु इंथह कॆलसवन्नु ऎंदू यावुदे संदर्भदल्लियू माडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निवर्त रथेनाशु पुनर्दारुकनन्दन।  
@@ -760,6 +892,11 @@ Therefore, O son of Daruka, turn that car speedily, and never do so again even i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सौति! भीतनागि रणदिंद ओडिहोगुत्तिरुवाग हिंदिनिंद शरगळ पॆट्टुतिंद नानु नन्न जीवद कुरितु ऎंदू आलोचिसुवुदिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -784,6 +921,11 @@ Therefore, O son of Daruka, turn that car speedily, and never do so again even i
 <details><summary>Ganguli</summary>
 
 I do not, O Suta, think life worth much, having fled from the field like a coward, and my back pierced, with the arrows (of the enemy)! Hast thou ever seen me. O son of Suta, fly in fear from the field of battle like coward?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतपुत्र! कापुरुषनंतॆ (हेडियंतॆ) नानु भयार्दितनागि रणवन्नु तॊरॆदु ओडिहोगिद्दुदन्नु नीनु ऎंदादरू नोडिद्दीया?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -811,6 +953,11 @@ I do not, O Suta, think life worth much, having fled from the field like a cowar
 O son of Daruka, it behoved thee not to forsake the battle, while my desire of fight was not yet gratified! Do thou, therefore, go back to the field.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारुकात्मज! युद्धदल्लि ननगॆ इन्नू आसॆयिरुवाग संग्रामवन्नु बिट्टु बंदिद्दुदु निनगॆ युक्तवल्ल. रणरंगक्कॆ हिंदिरुगु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न युक्तं भवता त्यक्तुं संग्रामं दारुकात्मज।  
@@ -820,6 +967,11 @@ O son of Daruka, it behoved thee not to forsake the battle, while my desire of f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘दारुककुमार! तुझे संग्रामभूमिका परित्याग करना कदापि उचित नहीं था। विशेषतः उस अवस्थामें, जब कि मैं युद्धकी अभिलाषा रखता था। अतः जहाँ युद्ध हो रहा है, वहाँ चल’॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि सौभवधोपाख्यानदल्लि हत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

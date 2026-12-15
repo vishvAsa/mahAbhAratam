@@ -14,6 +14,11 @@ title_full = "065 भीमसेनको युद्धका भार स�
 
 भीमसेनको युद्धका भार सौंपकर श्रीकृष्ण और अर्जुनका युधिष्ठिरके पास जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णार्जुनरु ऒट्टिगे बंदुदन्नु नोडि कर्णनु हतनादनॆंदे भाविसि युधिष्ठिरनु अवरिब्बरिगू अभिनंदनापूर्वकवागि मातनाडिदुदु (1-48).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "065 भीमसेनको युद्धका भार स�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Having vanquished the son of Drona and achieved a mighty and heroic feat that is exceedingly difficult of accomplishment, Dhananjaya, irresistible by foes, and with bow outstretched in his hands, cast his eyes among his own troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौणियन्नु पराजयगॊळिसुव आ महा दुष्कर आर्यकर्मवन्नॆसगिद नंतर शत्रुगळिंद ऎदुरिसलु असाध्यनाद उग्रधन्वि धनंजयनु तन्न सेनॆयन्नु अवलोकिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 <details><summary>Ganguli</summary>
 
 The brave Savyasaci, gladdening those warriors of his that were still battling at the head of their divisions and applauding those among them that were celebrated for their former achievements, caused the carwarriors of his own army to continue to stand in their posts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूर सव्यसाचियु सेनॆय अग्रभागदल्लि युद्धमाडुत्तिद्द शूररन्नु प्रशंसॆमाडि हर्षगॊळिसुत्ता सेनॆय हिंदिरुववरन्नू प्रशंसिसुत्ता अवरॆल्लरन्नू रथानीकदल्लि स्थिररागि निल्लुवंतॆ प्रचोदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +125,12 @@ The brave Savyasaci, gladdening those warriors of his that were still battling a
 Not seeing his brother Yudhishthira of Ajamida's race, the diadem-decked Arjuna, adorned, besides, with a necklace of gold, speedily approached Bhima and enquired of him the whereabouts of the king, saying, "Tell me, where is the king?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि ज्येष्ठ भ्रातर आजमीढ बीमनन्नु नोडि किरीटमाली अर्जुननु बेगनॆ अवन बळिसारि राजन वृत्तांतवन्नु तिळियलु राजनॆल्लि ऎंदु केळिदनु.
+8045058 भीम उवाच।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपश्यमानस्तु किरीटमाली  
@@ -147,6 +168,12 @@ Not seeing his brother Yudhishthira of Ajamida's race, the diadem-decked Arjuna,
 Thus asked, Bhima said, "King Yudhishthira the just, hath gone away from this place, his limbs scorched with Karna's shafts. It is doubtful whether he still liveth!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “कर्णन बाणगळिंद गायगॊंडिरुव राजा धर्मपुत्र युधिष्ठिरनु इल्लिंद हॊरटुहोगिद्दानॆ. हेगो अवनिन्नू जीविसिरबहुदु!”
+8045059 अर्जुन उवाच।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपयात इतो राजा धर्मपुत्रो युधिष्ठिरः।  
@@ -173,6 +200,11 @@ _भीमसेनने कहा—_ धर्मपुत्र राजा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “इल्लिंद नीनु शीघ्रवागि होगि कुरुसत्तम राजन समाचारवन्नु तिळिदुको! कर्णन बाणगळिंद अतियागि गायगॊंडिरुव राजनु शिबिरक्कॆ होगिरबहुदु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +240,14 @@ _अर्जुन बोले—_ यदि ऐसी बात है तो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रियुद्धदल्लि कूड आ तरस्वियु द्रोणन प्रहारगळिंद अतियागि गायगॊंडिद्दनु. आदरॆ जयवन्नु प्रतीक्षिसुत्तिद्द अवनु द्रोणनु हतनागुववरॆगू रणदल्लिये निंतिद्दनु.
+
+आदरॆ इंदु कर्णनिंद पीडितनाद महानुभाव पांडवाग्र्यनु शिबिरक्कॆ हॊरटुहोगिद्दानॆ ऎन्नुवुदरल्लि संशयविल्ल. भीम! इंदु अवन बग्गॆ तिळियलु नीनु हॊरटुहोगु. नानु शत्रुगणगळन्नु विरोधिसि इल्लिये निल्लुत्तेनॆ!”
+8045062 भीम उवाच।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +287,11 @@ _अर्जुन बोले—_ यदि ऐसी बात है तो
 Hearing those words, Arjuna said, "For this reason go thou quickly from the spot for bringing intelligence of the king, that best of all the descendants of Kuru! Without doubt, deeply pierced by Karna with shafts, the king hath gone to the camp! In that fierce passage at arms, though deeply pierced by Drona with keen shafts, the king endued with great activity, had still stayed in battle, expectant of victory, until Drona was slain! That foremost one among the Pandavas, possessed of great magnanimity, was greatly imperilled by Karna in today's battle! For ascertaining his condition, quickly go hence, O Bhima! I will stay here, checking all our foes!" Thus addressed, Bhima said, "O thou of great glory, go thyself for ascertaining the condition of the king, that bull amongst the Bharatas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “महानुभाव! नीने होगि भरतर्षभ राजन विचारवन्नु तिळिदुकॊंडु बा! अर्जुन! ऒंदुवेळॆ नाने अल्लिगॆ होदरॆ युद्ध प्रवीररु भयदिंद नानु हॊरटुहोदनॆंदु मातनाडिकॊळ्ळुत्तारॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमेव जानीहि महानुभाव  
@@ -270,6 +315,11 @@ _भीमसेनने कहा—_ महानुभाव! तुम्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुननु भीमसेननिगॆ इंतॆंदनु: “संशप्तकरु नन्न ऎदुरागि निंतिद्दारॆ. इवरन्नु संहरिसदॆ शत्रुसेनॆगळन्नु बिट्टु इल्लिंद होगलु ननगॆ शक्यवागुत्तिल्ल!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +363,11 @@ If, O Arjuna, I go there, many foremost of heroes will then say that I am fright
 "Sanjaya continued, 'Hearing in the midst of foes, those words of his brother Bhimasena that were difficult of accomplishment, Arjuna, desiring to see the king, addressed the Vrishni hero, saying, "Urge the steeds, O Hrishikesha, leaving this sea of troops!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग तन्न वीर्यवन्ने आश्रयिसिद्द भीमसेननु अर्जुननिगॆ हेळिदनु: “कुरुप्रवीर! धनंजय! युद्धदल्लि संशप्तकरॊडनॆ नानु होराडुत्तेनॆ. सर्वरन्नू नानु संहरिसुत्तेनॆ. नीनु होगु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीदर्जुनं भीमसेनः  
@@ -347,6 +402,11 @@ If, O Arjuna, I go there, many foremost of heroes will then say that I am fright
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळ मध्यदल्लि अण्ण भीमसेनन आ सुदुष्कर मातन्नु आलिसि अर्जुननु कुरुश्रेष्ठ युधिष्ठिरनन्नु नोडलु मुंदॆ होगुत्ता वृष्णिप्रवर कृष्णनिगॆ इंतॆंदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +451,11 @@ _संजय कहते हैं—_ राजन्! शत्रुओं�
 I desire, O Keshava to see king Ajatasatru!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हृषीकेश! केशव! समुद्ररूपद ई रणवन्नु दाटि कुदुरॆगळन्नु ओडिसु! अजातशत्रु राजनन्नु नोडलु बयसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चोदयाश्वान् हृषीकेश विहायैतद् बलार्णवम्।  
@@ -423,6 +488,11 @@ _अर्जुन बोले—_ हृषीकेश! अब आप इस
 "Sanjaya continued, 'Just as he was on the point of urging the steeds, Keshava, that foremost one of the Dasharhas, addressed Bhima, saying, "This feat is not at all wonderful for thee, O Bhima! I am about to go (hence). Slay these assembled foes of Partha!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सर्वदाशार्हर प्रमुख केशवनु कुदुरॆगळन्नु ओडिसुत्ता भीमनिगॆ इंतॆंदनु: “भीम! वीर! निन्न कर्मदल्लि आश्चर्यवेनू इल्ल. अरिसंघगळन्नु नीनु संहरिसलु शक्तनागिरुवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हयान् सर्वदाशार्हमुख्यः  
@@ -450,6 +520,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 Then Hrishikesha proceeded with very great speed to the spot where king Yudhishthira was, O king, borne by those steeds that resembled Garuda, having stationed Bhima, that chastiser of foes, at the head of the army and having commanded him, O monarch, to fight (with the samsaptakas). Then those two foremost of men, (Krishna and Arjuna), proceeding on their car, approached the king who was lying alone on his bed. Both of them, alighting from that car, worshipped the feet of king Yudhishthira the just.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग गरुडनंतिरुव कुदुरॆगळ मूलक शीघ्रातिशीघ्रवागि राजा युधिष्ठिरनिरुवल्लिगॆ हृषीकेश मत्तु अर्जुनरु बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ययौ हृषीकेशो यत्र राजा युधिष्ठिरः।  
@@ -473,6 +548,13 @@ Then Hrishikesha proceeded with very great speed to the spot where king Yudhisht
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवरु शत्रुसेनॆगळन्नु ऎदुरिसलु अरिंदम भीमनन्निरिसि वृकोदरनिगॆ युद्धद कुरितागि सलहॆगळन्नू नीडिद्दरु.
+
+आग आ इब्बरु पुरुषप्रवीररू हॊरटु ऒब्बने मलगिद्द राजा युधिष्ठिरनन्नु तलुपि रथदिंद इब्बरू कॆळक्किळिदु धर्मराजन पादगळिगॆ वंदिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +592,11 @@ Then Hrishikesha proceeded with very great speed to the spot where king Yudhisht
 Beholding that bull of tigers among men safe and sound, the two Krishnas became filled with joy, like the twin Ashvinis on seeing Vasava. The king then congratulated them both like Vivasvat congratulating the twin Ashvinis, or like Brihaspati congratulating Sankara and Vishnu after the slaughter of the mighty asura Jambha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! अश्विनी देवतॆगळु वासवनन्नु हेगो हागॆ अभिनंदिसिद आ इब्बरु पुरुषव्याघ्र कुशलि कृष्णार्जुनरन्नु नोडि राजा युधिष्ठिरनु विवस्वतनु अश्विनी देवतॆगळन्नु हेगो हागॆ मत्तु महासुर जंभनु हतनागलु गुरु बृहस्पतियु शक्र-विष्णु इब्बरन्नू हेगो हागॆ संतोषदिंद अभिनंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा पुरुषव्याघ्रं क्षेमिणं पुरुषर्षभम्।  
@@ -535,6 +622,11 @@ Beholding that bull of tigers among men safe and sound, the two Krishnas became 
 <details><summary>Ganguli</summary>
 
 King Yudhishthira the just, thinking that Karna had been slain, became filled with joy, and that scorcher of foes thereupon addressed them in these words in a voice choked with delight.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हतनादनॆंदे भाविसि धर्मराज युधिष्ठिरनु आ परंतपरिब्बरिगॆ प्रीतियिंद हर्षगद्गदनागि ई मातुगळन्नाडिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +680,11 @@ King Yudhishthira the just, thinking that Karna had been slain, became filled wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भरतर्षभ! आ महासत्त्वराद केशव अर्जुनरन्नु ऒट्टिगे नोडि अमित्रघ्न कौंतेय युधिष्ठिरनु गांडीवधन्वियिंद आधिरथियु युद्धदल्लि हतनादनॆंदु भाविसि, मुगुळ्नगुत्ता अत्यंत सांत्वनपूर्वक मधुर मातुगळिंद अवरिब्बरन्नू अभिनंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महासत्त्वौ हि तौ दृष्ट्वा सहितौ केशवार्जुनौ।  
@@ -617,6 +714,11 @@ King Yudhishthira the just, thinking that Karna had been slain, became filled wi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! यही सोचकर कुन्तीकुमार युधिष्ठिरने मुसकराकर शत्रुसूदन श्रीकृष्ण और अर्जुनकी प्रशंसा करते हुए परम मधुर और सान्त्वनापूर्ण वचनोंद्वारा उन दोनोंका अभिनन्दन किया॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि कर्णपर्वदल्लि धर्मराजशोधन ऎन्नुव नल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

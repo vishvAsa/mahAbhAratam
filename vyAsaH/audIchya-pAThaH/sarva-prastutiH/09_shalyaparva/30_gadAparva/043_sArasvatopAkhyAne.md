@@ -14,6 +14,11 @@ title_full = "043 ऋषियोंके प्रयत्नसे सरस
 
 ऋषियोंके प्रयत्नसे सरस्वतीके शापकी निवृत्ति, जलकी शुद्धि तथा अरुणासंगममें स्नान करनेसे राक्षसों और इन्द्रका संकटमोचन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सरस्वतियु अरुणातीर्थवाद कथॆ (1-26). अरुणतीर्थद महात्मॆ (27-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "043 ऋषियोंके प्रयत्नसे सरस
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Cursed by the intelligent Vishvamitra in anger, Sarasvati, in that auspicious and best of tirthas, flowed, bearing blood in her current.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “क्रुद्ध धीमत विश्वामित्रनिंद शपितळाद आ शुभ्र श्रेष्ठ तीर्थदल्लि रक्तवु हरियतॊडगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Then, O king, many Rakshasas came, O Bharata, and lived happily there, drinking the blood that flowed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! ऎल्ल राक्षसरु अल्लिगॆ होगि रक्तवन्नु कुडिदु सुखवन्नु हॊंदुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाजग्मुस्ततो राजन् राक्षसास्तत्र भारत।  
@@ -87,6 +102,11 @@ Then, O king, many Rakshasas came, O Bharata, and lived happily there, drinking 
 <details><summary>Ganguli</summary>
 
 Exceedingly gratified with that blood, cheerfully and without anxiety of any kind, they danced and laughed there like persons that have (by merit) attained to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तुंबा तृप्तरागि, चिंतॆगळन्नु कळॆदुकॊंडु सुखिगळागि अवरु स्वर्गवन्ने जयिसिदरो ऎन्नुवंतॆ नगुत्ता कुणिदाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ Exceedingly gratified with that blood, cheerfully and without anxiety of any kin
 After some time had passed away, some Rishis, possessed of wealth of asceticism, came to the Sarasvati, O king, on a sojourn to her tirthas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! स्वल्प कालद नंतर तपोधन ऋषिगळु तीर्थयात्रॆगैयुत्ता सरस्वती तीरक्कॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्यचित् त्वथ कालस्य ऋषयः सुतपोधनाः।  
@@ -138,6 +163,11 @@ After some time had passed away, some Rishis, possessed of wealth of asceticism,
 <details><summary>Ganguli</summary>
 
 Those foremost of Munis, having bathed in all the tirthas and obtained great happiness, became desirous of acquiring more merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द ऎल्ल तीर्थगळल्लि मुळुगि मुनिपुंगवरु परम संतोषवन्नु हॊंदिदरु. राजन्! तपोलुब्धराद आ विशारदरु आ तीर्थक्कू बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +201,11 @@ Those foremost of Munis, having bathed in all the tirthas and obtained great hap
 <details><summary>Ganguli</summary>
 
 Those learned persons at last came, O king, to that tirtha where the Sarasvati ran a bloody current.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! अल्लिगॆ बंदु आ महाभागरु दारुण सरस्वतिय नीरु रक्तदिंद कूडिद्दुदन्नू अनेक राक्षसरु अदन्नु कुडियुत्तिरुवुदन्नू नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +242,11 @@ Those learned persons at last came, O king, to that tirtha where the Sarasvati r
 Those highly blessed ones, arriving at that frightful tirtha, saw the water of the Sarasvati mixed with blood and that innumerable Rakshasas, O monarch, were drinking it. Beholding those Rakshasas, O king, those ascetics of rigid vows made great endeavours for rescuing the Sarasvati from that plight. Those blessed ones of high vows, arrived there, invoked that foremost of rivers and said these words unto her, 'Tell us the reason, O auspicious lady, why this lake in thee hath been afflicted with such distress Hearing it, we shall endeavour (to restore it to its proper condition).' Thus questioned, Sarasvati, trembling as she spoke, informed them of everything that had occurred.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ राक्षसरन्नु नोडि संशितव्रत मुनिगळु सरस्वतियन्नु उद्धरिसलु परम प्रयत्नगळन्नु माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान्‌ दृष्ट्वा राक्षसान् राजन् मुनयः संशितव्रताः।  
@@ -227,6 +267,11 @@ Those highly blessed ones, arriving at that frightful tirtha, saw the water of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाभाग महाव्रतरॆल्लरू ऒट्टागि सरित श्रेष्ठॆयन्नु करॆदु इंतॆंदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु सर्वे महाभागाः समागम्य महाव्रताः।  
@@ -246,6 +291,11 @@ Those highly blessed ones, arriving at that frightful tirtha, saw the water of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कल्याणी! निन्न ई मडुवु राक्षसरिंद समाकुलवागिरलु कारणवेनॆंदु हेळु! अदन्नु केळि नावु अदक्कॆ परिहारद प्रयत्नवन्नु माडुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +328,11 @@ Those highly blessed ones, arriving at that frightful tirtha, saw the water of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नडुगुत्ता अवळु नडॆदुदॆल्लवन्नू अवरिगॆ हेळिदळु. दुःखितळागिद्द अवळन्नु नोडि तपोधनरु हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा सर्वमाचष्ट यथावृत्तं प्रवेपती।  
@@ -303,6 +358,11 @@ Those highly blessed ones, arriving at that frightful tirtha, saw the water of t
 Seeing her afflicted with woe, those ascetics said, 'We have heard the reason. We have heard of thy curse, O sinless lady! All of us shall exert ourselves!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अनघे! शापद कारणवन्नु नावु केळिदॆवु. नावॆल्ल तपोधनरू इरुव प्रयत्नगळन्नु माडुत्तेवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणं श्रुतमस्माभिः शापश्चैव श्रुतोऽनघे।  
@@ -326,6 +386,11 @@ Seeing her afflicted with woe, those ascetics said, 'We have heard the reason. W
 <details><summary>Ganguli</summary>
 
 Having said these words unto that foremost of rivers, they then consulted with one another thus, 'All of us shall emancipate Sarasvati from her curse.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सरितश्रेष्ठॆगॆ हीगॆ हेळि अवरु “नावॆल्लरू ई सरस्वतियन्नु शापदिंद विमोचनॆगॊळिसोण!” ऎंदु परस्पररल्लि मातनाडिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -385,6 +450,11 @@ Then all those Brahmanas, O king, worshipping Mahadeva, that lord of the univers
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर आ मातिनिंदले सरस्वतियु तन्न स्वभाववन्नु पडॆदु हिंदिनंतॆ प्रसन्न नीरागि हरियतॊडगिदळु. आ सरितश्रेष्ठॆयु शापविमुक्तळागि मॊदलिनंतॆये आदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तु सा प्रभावेण प्रकृतिस्था सरस्वती।  
@@ -409,6 +479,11 @@ Then all those Brahmanas, O king, worshipping Mahadeva, that lord of the univers
 <details><summary>Ganguli</summary>
 
 Beholding the water of Sarasvati purified by those Munis, the Rakshasas (that had taken up their abode there), afflicted with hunger, sought the protection of those Munis themselves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सरस्वतिय नीरिगॆ मुनिगळु माडिदुदन्नु नोडि हसिवु-बायारिकॆगळिंद बळलिद्द राक्षसरु अंजली बद्धरागि आ कृपायुक्त मुनिगळॆल्लरल्लि पुनः पुनः केळिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -442,6 +517,11 @@ Beholding the water of Sarasvati purified by those Munis, the Rakshasas (that ha
 <details><summary>Ganguli</summary>
 
 Afflicted with hunger, the Rakshasas, with joined hands, repeatedly said unto those ascetics filled with compassion, these words, 'All of us are hungry! We have swerved from eternal virtue! That we are sinful in behaviour is not of our free will!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नावु हसिविनिंद संकटपडुत्तिद्देवॆ. शाश्वतवागि धर्महीनरू आगिद्देवॆ. स्व-इच्छॆयिंद नावु ई पापकार्यगळन्नु माडुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +559,11 @@ Afflicted with hunger, the Rakshasas, with joined hands, repeatedly said unto th
 Through the absence of your, grace and through our own evil acts, as also through the sexual sins of our women, our demerits increase and we have become Brahma-Rakshasas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निम्मंथवर अप्रसन्नतॆयिंदागिये नावु दुष्कर्मगळन्नु माडुत्ता होगुत्तेवॆ. नम्म पापवु सदा वर्धिसुत्ता बंदु ईग नावु ब्रह्मराक्षसरागिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च नः कामकारोऽयं यद् वयं पापकारिणः।  
@@ -510,6 +595,11 @@ Through the absence of your, grace and through our own evil acts, as also throug
 <details><summary>Ganguli</summary>
 
 So amongst Vaisyas and Sudras, and Kshatriyas, those that hate and injure Brahmanas became Rakshasas. Ye best of Brahmanas, make arrangements then for our relief! Ye are competent to relieve all the worlds!' Hearing these words of theirs, those ascetics praised the great river.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्नु द्वेषिसुव वैश्य-शूद्र-क्षत्रियरु इल्लि राक्षसरागि हुट्टुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -546,6 +636,11 @@ So amongst Vaisyas and Sudras, and Kshatriyas, those that hate and injure Brahma
 For the rescue of those Rakshasas, with rapt minds those ascetics said, 'The food over which one sneezed, that in which there are worms and insects, that which may be mixed with any leavings of dishes, that which is mixed with hair, that which is mixed with tears, that which is trodden upon shall form the portion of these Rakshasas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आचार्य-ऋत्विज-गुरु-वृद्धजन मत्तु प्राणिगळन्नु यारु अपमानिसुत्तारो अवरु इल्लि राक्षसरागुत्तारॆ. स्त्रीयर योनिदोषदिंदागि पापगळु हॆच्चागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्यमृत्विजं चैव गुरुं वृद्धजनं तथा।  
@@ -565,6 +660,11 @@ For the rescue of those Rakshasas, with rapt minds those ascetics said, 'The foo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकगळन्ने उद्धरिसबल्ल द्विजसत्तमराद नीवु नम्म मेलॆ कारुण्यवन्नु तोरिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +689,11 @@ For the rescue of those Rakshasas, with rapt minds those ascetics said, 'The foo
 <details><summary>Ganguli</summary>
 
 The learned man, knowing all this, shall carefully avoid these kinds of food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर मातन्नु केळि मुनिगळु महानदि सरस्वतियन्नु स्तुतिसि तृप्तिगॊळिसिदरु. अनंतर प्रसन्नमनस्कराद अवरु राक्षसर मोक्षक्कागि हीगॆ हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -617,6 +722,11 @@ The learned man, knowing all this, shall carefully avoid these kinds of food.
 <details><summary>Ganguli</summary>
 
 He that shall take such food shall be regarded as eating the food of Rakshasas!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“उगुळागली कीटवागली बिद्दिरुव, तिंदु मिक्किद, कूदलिरुव, तिरस्कारपूर्वकवागि कॊट्टिरुव, अळुविन कण्णीरु बिद्दिरुव, नायियु मुट्टिरुव अन्नगळॆल्लवू राक्षसरु भक्षिसलु योग्यवादवुगळु. आदुदरिंद विद्वांसनु अंथह दोषगळिरुव अन्नवन्नु यावागलू प्रयत्नपूर्वकवागि वर्जिसबेकु. इंतह अन्नवन्नु तिन्नुववनु राक्षसान्नवन्नु तिंदंतॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +767,11 @@ Having purified the tirtha in this way, those ascetics thus solicited that river
 Janamejaya said, "For what reason was Indra tainted with the sin of Brahmanicide? How also did he become cleansed by bathing in that tirtha?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ तीर्थवन्नु शुद्धिगॊळिसि राक्षसर मोक्षक्कागि आ तपोधन ऋषिगळु पुनः नदी सरस्वतियन्नु प्रचोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोधयित्वा ततस्तीर्थमृषयस्ते तपोधनाः ॥ २८ ॥  
@@ -690,6 +805,13 @@ Janamejaya said, "For what reason was Indra tainted with the sin of Brahmanicide
 Vaishampayana said, "Listen to that history, O ruler of men!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! ऋषिगळ इंगितवन्नु अरित सरितश्रेष्ठॆयु तन्न शरीरवन्नु ऎणॆगॆंपागि परिवर्तिसिकॊंडळु.
+
+राक्षसरु अवळल्लि स्नानमाडि शरीरत्याग माडि स्वर्गक्कॆ होदरु. महाराज! आ अरुणा तीर्थवु ब्रह्महत्यादोषवन्नू होगलाडिसुवंथहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षीणां मतं ज्ञात्वा ततः सा सरितां वरा ॥ २९ ॥  
@@ -719,6 +841,11 @@ Vaishampayana said, "Listen to that history, O ruler of men!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदर अर्थवन्नु अरितुकॊंडिद्द शतक्रतु देवराजनु आ श्रेष्ठ तीर्थदल्लि स्नानमाडि ब्रह्महत्यापापदिंद विमुक्तनादनु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -754,6 +881,11 @@ Vaishampayana said, "Listen to that history, O ruler of men!
 <details><summary>Ganguli</summary>
 
 Hear of those occurrences as they happened!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भगवान् शक्रनु ब्रह्महत्यादोषवन्नु एकॆ पडॆदुकॊंडनु? मत्तु ई तीर्थदल्लि मुळुगि अवनु हेगॆ अकल्मषनादनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -793,6 +925,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! भगव�
 Hear how Vasava, in days of yore, broke his treaty with Namuchi!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनेश्वर! हिंदॆ वासवनु नमुचियॊडनॆ माडिकॊंडिद्द ऒप्पंदवन्नु हेगॆ मुरिदनु ऎन्नुव ई उपाख्यानवन्नु नडॆदहागॆ केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणुष्वैतदुपाख्यानं यथावृत्तं जनेश्वर ॥ ३३ ॥  
@@ -827,6 +964,13 @@ _वैशम्पायनजीने कहा—_ जनेश्वर! �
 The Asura Namuchi, from fear of Vasava, had entered a ray of the Sun. Indra then made friends with Namuchi and entered into a covenant with him, saying, 'O foremost of Asuras, I shall not slay thee, O friend, with anything that is wet or with anything that is dry! I shall not slay thee in the night or in the day! I swear this to thee by truth. Having made this covenant, the lord Indra one day beheld a fog. He then, O king, cut off Namuchi's head, using the foam of water (as his weapon). The severed head of Namuchi thereupon pursued Indra from behind, saying unto him from a near point these words, 'O slayer of a friend, O wretch!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासवन भीतियिंद नमुचियु सूर्यरश्मियन्नु सेरिदनु. अवनॊंदिगॆ इंद्रनु सख्यमाडिकॊंडु ई रीतिय ऒप्पंदवन्नू माडिकॊंडनु:
+
+“असुरश्रेष्ठ! सखा! नानु निन्नन्नु ऒद्दॆयागिरुव अथवा ऒणगिरुवुदरिंदागली, रात्रि अथवा हगलिनल्लियागली कॊल्लुवुदिल्ल. सत्यद मेलॆ आणॆयिट्टु नानु शपथमाडुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नमुचिर्वासवाद् भीतः सूर्यरश्मिं समाविशत् ॥ ३४ ॥  
@@ -857,6 +1001,11 @@ The Asura Namuchi, from fear of Vasava, had entered a ray of the Sun. Indra then
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई रीतिय ऒप्पंदवन्नु माडिकॊंडु ईश्वर वासवनु मंजन्नु सृष्टिसि नीरिन नॊरॆयिंदले अवन शिरवन्नु कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स कृत्वा समयं दृष्ट्वा नीहारमीश्वरः ॥ ३६ ॥  
@@ -882,6 +1031,11 @@ The Asura Namuchi, from fear of Vasava, had entered a ray of the Sun. Indra then
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+छिन्नवाद नमुचिय आ शिरवु “हे मित्रघातक! पापि!” ऎंदु हेळुत्ता शक्रनन्नु हत्तिरदिंदले अनुसरिसि होगुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1068,11 @@ The Asura Namuchi, from fear of Vasava, had entered a ray of the Sun. Indra then
 Urged on incessantly by that head, Indra repaired to the Grandsire and informed him, in grief, of what had occurred.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ शिरदिंद पुनः पुनः निंदिसल्पडुत्तिद्द इंद्रनु संतप्तनागि पितामह ब्रह्मनिगॆ नडॆदुदन्नु निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स शिरसा तेन चोद्यमानः पुनः पुनः ॥ ३८ ॥  
@@ -943,6 +1102,11 @@ Urged on incessantly by that head, Indra repaired to the Grandsire and informed 
 <details><summary>Ganguli</summary>
 
 The Supreme Lord of the universe said unto him, 'Performing a sacrifice, bathe with due rites, O chief of the celestials, in Aruna, that tirtha which saveth from the fear of sin!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ लोकगुरुवु “देवेंद्र! यथाविधियागि अरुणतीर्थदल्लि स्नानाचमनीयगळन्नु माडु! आ तीर्थवु ब्रह्महत्यादोषवन्नु होगलाडिसुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1046,6 +1210,13 @@ The divine Sarasvati repaired to the Aruna, and flooded it with her waters. This
 Thus addressed, Shakra, at these words of Brahma, O Janamejaya, performed in that abode of Sarasvati diverse sacrifices. Giving away many gifts and bathing in that tirtha, he of a hundred sacrifices, the piercer of Vala, duly performed certain sacrifices and then plunged in the Aruna. He became freed from the sin arising out of the slaughter of a Brahmana. The lord of heaven then returned to heaven with a joyful heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! अवनु हीगॆ हेळलु बलभिदनु अरुणतीर्थदल्लि यथावत्तागि स्नानाचमनीयगळन्नु माडिदनु.
+
+अदरिंद त्रिदशेश्वरनु ब्रह्महत्यॆयन्नु माडिदुदरिंदुंटाद पापदिंद मुक्तनागि संहृष्टनागि त्रिदिवक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स सरस्वत्याः कुञ्जे वै जनमेजय ॥ ४३ ॥  
@@ -1079,6 +1250,11 @@ Thus addressed, Shakra, at these words of Brahma, O Janamejaya, performed in tha
 <details><summary>Ganguli</summary>
 
 The head of Namuchi also fell into that stream, O Bharata, and the Asura obtained many eternal regions, O best of kings, that granted every wish."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! राजसत्तम! नमुचिय शिरस्सादरो अल्लिये बिद्दुहोयितु मत्तु अवनु वांछित फलगळन्नु नीडुव अक्षय लोकगळन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1120,6 +1296,11 @@ The head of Namuchi also fell into that stream, O Bharata, and the Asura obtaine
 Vaishampayana continued, "The high-souled Baladeva having bathed in that tirtha and given away many kinds of gifts, obtained great merit. Of righteous deeds, he then proceeded to the great tirtha of Soma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म बलरामनु अल्लियू कूड स्नानाचमनीयगळन्नु माडि अनेक विधद दानगळन्नु नीडि आर्यकर्मद धर्मवन्नु पडॆदु सोमन महातीर्थक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राप्युपस्पृश्य बलो महात्मा  
@@ -1147,6 +1328,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 There, in days of yore, Soma himself, O king of kings, had performed the Rajasuya sacrifice. The high-souled Atri, that foremost of Brahmanas, gifted with great intelligence became the Hotri in that grand sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवेंद्र! अल्लि हिंदॆ साक्षात् सोमनु विधिवत्तागि राजसूययागवन्नु नॆरवेरिसिद्दनु. आ मुख्यक्रतुविनल्लि धीमान् विप्रमुख्य महात्म अत्रियु होतारनागिद्दनु,
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1184,6 +1370,11 @@ There, in days of yore, Soma himself, O king of kings, had performed the Rajasuy
 Upon the conclusion of that sacrifice, a great battle took place between the gods (on the one side) and the Danavas, the Daityas, and the Rakshasas (on the other). That fierce battle is known after the name of (the Asura) Taraka. In that battle Skanda slew Taraka. There, on that occasion, Mahasena (Skanda), that destroyer of Daityas, obtained the command of the celestial forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ यज्ञद कॊनॆयल्लि देवतॆगळॊंदिगॆ दानव-दैत्य-राक्षसर महा तारक ऎंब हॆसरिन अति तीव्र संग्रामवु नडॆयितु. आ संग्रामदल्लि स्कंदनु तारकनॆंबुववनन्नु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यान्तेऽभूत् सुमहद् दानवानां  
@@ -1213,6 +1404,11 @@ Upon the conclusion of that sacrifice, a great battle took place between the god
 In that tirtha is a gigantic Aswattha tree. Under its shade, Kartikeya, otherwise called Kumara, always resides in person."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सोमतीर्थदल्लिये दैत्यरन्नु अंत्यगॊळिसिद महासेननु देवतॆगळ सेनापत्यवन्नु पडॆदुकॊंडनु. अश्वत्थवृक्षविरुव अल्लिये साक्षात् कार्तिकेय कुमारनु सदा नॆलसिरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैनापत्यं लब्धवान् देवतानां  
@@ -1224,6 +1420,11 @@ In that tirtha is a gigantic Aswattha tree. Under its shade, Kartikeya, otherwis
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसीमें दैत्यविनाशक महासेन कार्तिकेयने देवताओंका सेनापतित्व ग्रहण किया था। जहाँ वह पाकड़का श्रेष्ठ वृक्ष है, वहाँ साक्षात् कुमार कार्तिकेय इस तीर्थमें सदा निवास करते हैं॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां सारस्वतोपाख्यान ऎन्नुव नल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

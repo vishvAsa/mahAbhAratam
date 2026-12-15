@@ -20,6 +20,11 @@ title_full = "015 सौभनाशकी विस्तृत कथाके
 
 सौभनाशकी विस्तृत कथाके प्रसंगमें द्वारकामें युद्धसम्बन्धी रक्षात्मक तैयारियोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सौभवधॆयन्नु विस्तारवागि हेळबेकॆंदु केळलु कृष्णनु सौभनु द्वारकॆयन्नु आक्रमण माडिदुदर कुरितु हेळुवुदु (1-4). द्वारकॆय सुरक्षतॆय वर्णनॆ (5-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "015 सौभनाशकी विस्तृत कथाके
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O illustrious Vasudeva of mighty arms, tell thou in detail of the death of the lord of Saubha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “वासुदेव! महाबाहो! महामते! नीनु हेळिदुदरिंद तृप्तनागिल्ल. सौभन वधॆयन्नु विस्तारवागि हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ My curiosity hath not been appeased by the narration.'
 "Vasudeva said, 'O mighty-armed king, hearing that the son of Srutasravas (Sisupala) had been slain by me, Salwa, O best of the Bharata race, came to the city of Dwaravati! And, O son of Pandu, the wicked king, stationing his forces in array, besieged that city around and above.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “भरतश्रेष्ठ! महाबाहु नृप श्रौतश्रवनु नन्निंद हतनादनु ऎंदु केळि शाल्वनु उपायदिंद द्वारवती पुरक्कॆ धाळियिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतं श्रुत्वा महाबाहो मया श्रौतश्रवं नृप।  
@@ -110,6 +125,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुनंदन! आ सुदुष्टात्म शाल्वनु ऎल्ल कडॆयिंदलू मत्तु आकाशदिंदलू तन्न सेनॆयॊंदिगॆ पुरवन्नु मुत्तिगॆ हाकिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +167,11 @@ _भगवान् श्रीकृष्ण बोले—_ महाबा
 And stationing himself in the upper regions, the king began his fight with the city.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरवन्नु हिडिदिट्टु निंत आ महीपालनु युद्धमाडिदनु. अल्लि ऎल्लकडॆयल्लियू ऎल्लर नडुवॆयू युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रस्थोऽथ महीपालो योधयामास तां पुरीम्।  
@@ -171,6 +196,11 @@ And stationing himself in the upper regions, the king began his fight with the c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भरतश्रेष्ठ! भरतर्षभ! आ पुरियु ऎल्लॆल्लियू सुरक्षतॆय तयारि नडॆसित्तु - ऎल्लॆडॆयू पताकॆगळु, तोरणगळु, चक्रगळु, पहरॆगळु, शौचालयगळु, यंत्रगळु, कंदकगळु, बेकादल्लि सागिसबल्ल मंचगळु, अट्टगळु, एणिगळु, गोपुरगळु, कूदलु ऎळॆयुव साधनगळु, दीवटिगॆ मत्तु बॆंकिय चंडुगळन्नु हारिसबल्ल चाटिबिल्लुगळु, ऒंटॆगळु, भेरि-नगारिगळु, उरिसलु कट्टिगॆ मत्तु हुल्लु, नूरारु कॊल्लुव आयुधगळु - कल्लुगळु, बॆंकिचंडुगळु, कब्बिणद मत्तु चर्मद आयुधगळु, कॊडलिगळु, मलवन्नु ऎसॆयुववरु हीगॆ शास्त्रदल्लि तोरिसिद विधदल्लिये तयारिगॊंडित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +310,15 @@ And, O bull of the Bharata race, the city at that time was well-fortified on all
 And the city was also well-defended by numerous cars, and, O tiger among Kurus, by Gada and Shamva and Uddhava and others, and by warriors of prowess tried in battle, all well-born and capable of encountering any foe! And these all placing themselves on commanding posts, aided by cavalry and standard-bearers, began to defend the town. And Ugrasena and Uddhava and others, to prevent carelessness, Proclaimed throughout the city that nobody should drink.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुशार्दूल! अनेक विधद द्रव्यगळिंद तुंबिद्द पुरियन्नु हिंदिरुगि आक्रमिसबल्ल, युद्धदल्लि तम्म वीरत्ववन्नु हिंदॆ तोरिसिद्द, अभिख्यात कुलगळल्लि हुट्टिद्द गद, सांब मत्तु उद्धव मॊदलाद समर्थ पुरुषरु कायुत्तिद्दरु.
+
+अदर सारक्कॆ हॆसराद सेनॆयु मध्यदल्लि उत्तम सेनॆयिंदलू कुदुरॆगळिंदलू पदातिगळिंदलू रक्षितगॊंडित्तु.
+
+उग्रसेन, उद्धव मॊदलाद अधिकारिगळु, प्रमादवागबारदॆंदु नगरदल्लि यारू मद्यसेवनॆ माडबारदु ऎंदु आदेशवन्नु घोषिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शास्त्रदृष्टेन विधिना सुयुक्ता भरतर्षभ।  
@@ -328,6 +367,11 @@ And the city was also well-defended by numerous cars, and, O tiger among Kurus, 
 And all the Vrishnis and the Andhakas, well-knowing that they would be slain by Salwa if they behaved carelessly, remained sober and watchful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुडिद अमलिनल्लिद्दरॆ नराधिप शाल्वनु नम्मन्नु सुलभवागि नाशपडिसबल्लनु ऎंदु ऎल्ल वृष्णि अंधकरू कुडियदे इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमत्तेष्वभिघातं हि कुर्याच्छाल्वो नराधिपः।  
@@ -364,6 +408,11 @@ And all the Vrishnis and the Andhakas, well-knowing that they would be slain by 
 And the police soon drove out of the city all mimes and dancers and singers of the Anartta country.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आनर्तद ऎल्ल नट, नर्तक, गायकरन्नु पुरद हॊरगॆ वासिसुवंतॆ ऎल्ल वित्तसंचयद रक्षकरु एर्पडिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनर्ताश्च तथा सर्वे नटा नर्तकगायनाः।  
@@ -389,6 +438,11 @@ And the police soon drove out of the city all mimes and dancers and singers of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सेतुवॆगळन्नु ऒडॆयलायितु मत्तु ऎल्ल नौकॆगळ प्रयाणवन्नू प्रतिबंधिसलायितु. कौरव्य! ऎल्ल गोडॆगळन्नू मॊळॆगळन्निरिसि सुरक्षितगॊळिसलायितु मत्तु कणिवॆ कंदरगळन्नु मुच्चिसलायितु. कुरुश्रेष्ठ! ऎरडु योजनॆय दूरदवरॆगॆ पुरद सुत्तलू भूमियन्नु विषमवन्नागि माडलायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +510,11 @@ And all the bridges over rivers were destroyed, and boats forbidden to ply, and 
 And the land around the city for full two miles was rendered uneven, and holes and pits were dug thereon, and combustibles were secreted below the surface. Our fort, O sinless one, is naturally strong and always well-defended and filled with all kinds of weapons!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! प्राकृतिकवागि नम्म दुर्गवु विषमवादुदु, मत्तु प्राकृतिकवागि सुरक्षितवागिदॆ, मत्तु विशेषवागि प्राकृतिकवागि आयुधगळिंद तुंबिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रकृत्या विषमं दुर्गं प्रकृत्या च सुरक्षितम्।  
@@ -479,6 +538,11 @@ And the land around the city for full two miles was rendered uneven, and holes a
 <details><summary>Ganguli</summary>
 
 And in consequence of the preparations made, our city was more prepared than ever to meet the foe. And, O chief of the Bharatas, in consequence of all this, the city looked like that of Indra himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! सुरक्षितवू, गुप्तवू, सर्वायुधगळिंद कूडिद आ पुरवु इंद्रन पुरदंतॆ तोरुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +570,11 @@ And in consequence of the preparations made, our city was more prepared than eve
 And, O king, at the time of Salwa's approach, nobody could either enter or leave the town of the Vrishnis and the Andhakas without presenting the sign that had been agreed upon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सौभनु आक्रमण माडिद समयदल्लि वृष्णि-अंधकर पुरदिंद मुद्रॆयिल्लदे यारू हॊरहोगलु साध्यविरलिल्ल मत्तु मुद्रॆयिल्लदे ऒळबरलू साध्यविरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चामुद्रोऽभिनिर्याति न चामुद्रः प्रवेश्यते।  
@@ -525,6 +594,11 @@ And, O king, at the time of Salwa's approach, nobody could either enter or leave
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! कौरव! प्रतियॊंदु रथदारिगळल्लू मत्तु ऎल्ल चौकगळल्लियू कुदुरॆ मत्तु आनॆगळन्नेरिद सैनिकरु इरुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -554,6 +628,11 @@ And, O king, at the time of Salwa's approach, nobody could either enter or leave
 <details><summary>Ganguli</summary>
 
 And all the streets of the town and the open spaces were filled with numerous elephants and horses!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभुज! सेनॆगॆ वेतनभत्तॆगळन्नु कॊडलागित्तु. आयुध-कवचगळन्नु कॊडलागित्तु मत्तु अल्लियवरॆगॆ सेनॆगॆ कॊडबेकाद ऎल्लवन्नू कॊडलागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -586,6 +665,11 @@ And all the streets of the town and the open spaces were filled with numerous el
 And, O thou of mighty arms, the combatants were all specially gratified with allowances and wages, and rations, and weapons, and dresses!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारू तन्न वेतनद कुरितु सिट्टुमाडिरलिल्ल. यारिगू अधिक वेतनवन्नु नीडिरलिल्ल. यारिगू विशेष अनुग्रहविरलिल्ल मत्तु यार पराक्रमवन्नू नोडदे इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कुप्यवेतनी कश्चिन्न चातिक्रान्तवेतनी।  
@@ -616,6 +700,11 @@ And, O thou of mighty arms, the combatants were all specially gratified with all
 And amongst the combatants there was none who was not paid in gold, and none who was not paid at all, and none who was not somehow obliged, and none who was not of tried valour! And, O thou of eyes like lotus-leaves, it was thus Dwaraka, abounding in well-ordered arrangements, was defended by Ahuka (Ugrasena)!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजीवलोचन! हीगॆ द्वारकॆयु चॆन्नाद वेतनवन्नु हॊंदिद्द सेनॆयॊंदिगॆ आहुकनिंद रक्षितगॊंडित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सुविहिता राजन् द्वारका भूरिदक्षिणा।  
@@ -625,6 +714,11 @@ And amongst the combatants there was none who was not paid in gold, and none who
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कमलनयन राजन्! जिसमें बहुत-से दक्ष मनुष्य निवास करते थे उस द्वारकानगरीकी रक्षाके लिये इस प्रकारकी व्यवस्था की गयी थी। वह राजा उग्रसेनके द्वारा भलीभाँति सुरक्षित थी॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि सौभवधोपाख्यानदल्लि हदिनारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

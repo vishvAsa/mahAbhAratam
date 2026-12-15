@@ -14,6 +14,11 @@ title_full = "070 ब्राह्मणके धनका अपहरण �
 
 ब्राह्मणके धनका अपहरण करनेसे होनेवाली हानिके विषयमें दृष्टान्तके रूपमें राजा नृगका उपाख्यान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणन धनवन्नु अपहरिसुवुदरिंद उंटागुव हानिय विषयद दृष्टांत रूपक राजा नृगन उपाख्यान (1-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "070 ब्राह्मणके धनका अपहरण �
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection, O perpetuator of Kuru's race, is recited by the righteous the narrative of the great calamity that overtook king Nriga in consequence of his spoliation of what had belonged to a Brahmans.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कुरूद्वह! ई विषयदल्लि श्रेष्ठ पुरुषरु ओर्व ब्राह्मणन धनवन्नु तॆगॆदुकॊंड कारणदिंदागि राजा नृगनु महा कष्टवन्नु अनुभविसबेकागि बंद आ प्रसंगवन्नु हेळुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +75,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! हिंदॆ द्वारावतिय निर्माणकार्यवु नडॆयुत्तिद्दाग हुल्लु-बळ्ळिगळिंद मुच्चिद्द ऒंदु महा बावियु काणिसितॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निविशन्त्यां पुरा पार्थ द्वारवत्यामिति श्रुतिः।  
@@ -85,6 +100,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जलार्थिगळु महा श्रमदिंद आ बावियन्नु मुच्चिद्द कसवन्नु तॆगॆयतॊडगिदरु. आग अवरु अदरॊळगिद्द ऒंदु महाकायद मॊसळॆयन्नु कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +144,11 @@ _भीष्मजी कहते हैं—_ कुरुश्रेष्
 Some time before, certain young men of Yadu's race, while searching for water, had come upon a large well covered with grass and creepers. Desirous of drawing water from it, they laboured very much for removing the creepers that covered its mouth. After the mouth had been cleaned, they beheld within the well a very large lizard residing within it. The young men made strong and repeated efforts for rescuing the lizard from that situation. Resembling a very hill in size, the lizard was sought to be freed by means of cords and leathern tongs. Not succeeding in their intention the young men then went to Janardana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु मेलक्कॆत्तलु सहस्रारु जनरु प्रयत्न माडिदरु. पर्वतदंतिद्द अदन्नु हग्ग मत्तु चर्मद पट्टिगळिंद कट्टि मेलॆ ऎळॆयलु प्रयत्निसिदरु. आदरू अदन्नु मेलॆ ऎत्तलु साध्यवागदाग अवरु जनार्दननल्लिगॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चोद्धरणे यत्नमकुर्वंस्ते सहस्रशः ॥ ४ ॥  
@@ -156,6 +181,11 @@ Some time before, certain young men of Yadu's race, while searching for water, h
 <details><summary>Ganguli</summary>
 
 Addressing him they said, 'Covering the entire space of a well, there is a very large lizard to be seen. Notwithstanding our best efforts we have not succeeded in rescuing it from that situation.' Even this was what they represented unto Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“बाविय तुंबा अवरिसिकॊंडु ऒंदु महा मॊसळॆयन्नु मेलॆत्तलु यारिंदलू साध्यवागुत्तिल्ल” ऎंदु कृष्णनिगॆ निवेदिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,6 +221,11 @@ Addressing him they said, 'Covering the entire space of a well, there is a very 
 Vasudeva then proceeded to the spot and took out the lizard and questioned it as to who it was. The lizard said that it was identical with the soul of king Nriga who had flourished in days of old and who had performed many sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि वासुदेवनु आ बाविय बळि होदनु. अवनु आ मॊसळॆयन्नु मेलक्कॆत्तिदनु मत्तु तन्न पावन करगळ स्पर्षदिंद राजा नृगनन्नु उद्धरिसिदनु. आग नृगनु कृष्णनिगॆ हिंदिन कालदल्लि सहस्र यज्ञगळन्नु माडिदवनु तानु ऎंदु तन्न परिचयवन्नु माडिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वासुदेवेन समुद्‌धृतश्च  
@@ -222,6 +257,11 @@ Unto the lizard that said those words, Madhava spoke, 'Thou didst perform many r
 Why, then, O king, hast thou come to such a distressful end? Do thou explain what this is and why it has been brought about. We have heard that thou didst repeatedly make gifts unto the Brahmanas of hundreds upon hundreds of thousands and once again eight times hundreds upon hundreds of ten thousands of kine. Why, therefore, has this end overtaken thee?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि माधवनु अवनिगॆ हेळिदनु: “नीनु शुभकर्मगळन्ने माडिद्दीयॆ. पापकर्मगळन्नु माडिल्ल. अदरू नीनु हेगॆ ई तरहद दुर्गतियन्नु पडॆदुकॊंडॆ? नरेंद्र! इंतह कष्टवु निनगॆ एकॆ दॊरॆयितु ऎन्नुवुदन्नु हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा ब्रुवाणं तु तमाह माधवः  
@@ -251,6 +291,13 @@ Why, then, O king, hast thou come to such a distressful end? Do thou explain wha
 Nriga then replied unto Krishna, saying, 'On one occasion a cow belonging to a Brahmana who regularly worshipped his domestic fire, escaping from the owner's abode while he was absent from home entered my flock.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! हिंदॆ नीनु मॊदलु ऒंदु लक्ष गोवुगळन्नू पुनः नूरु गोवुगळन्नू, पुनः नूरु गोवुगळन्नु मत्तु पुनः ऎंभत्तु लक्ष गोवुगळन्नू[^bmr_13_069_69_1] द्विजरिगॆ दानवागित्तॆ ऎंदु नावु केळिद्देवॆ. निन्न आ ऎल्ल दानगळ पुण्यफलवु ऎल्लिगॆ होयितु?”
+
+[^bmr_13_069_69_1]: ऒट्टु ऎंभत्तॊंदु लक्षद ऎरडु नूरु गोवुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं सहस्राणि गवां शतं पुनः  
@@ -272,6 +319,11 @@ Nriga then replied unto Krishna, saying, 'On one occasion a cow belonging to a B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नृगनु कृष्णनिगॆ हेळिदनु: “परदेशक्कॆ होगिद्द ओर्व अग्निहोत्रि ब्राह्मणन ऒंदु गोवु यावागलो ओडिबंदु नन्न गोवुगळ गुंपिनल्लि सेरिकॊंडु बिट्टित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +350,11 @@ Nriga then replied unto Krishna, saying, 'On one occasion a cow belonging to a B
 The keepers of my cattle included that cow in their tale of a thousand. In time that cow was given away by me unto a Brahmana, acting as I did from desire of happiness in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न पशुपालकरु ऒंदु साविर गोवुगळन्नु ऎणिसुवाग अदन्नू सेरिसिबिट्टिद्दरु. मरणानंतर स्वर्गप्राप्तिय आकांक्षॆयिंद नानु अवुगळन्नु ओर्व ब्राह्मणनिगॆ दानवागि कॊट्टुबिट्टॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गवां सहस्रे संख्याता तदा सा पशुपैर्मम।  
@@ -317,6 +374,11 @@ The keepers of my cattle included that cow in their tale of a thousand. In time 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु दिनगळ नंतर परदेशदिंद हिंदिरुगिद आ ब्राह्मणनु तन्न गोवन्नु हुडुकतॊडगिदनु. हुडुकुत्ता अवनु तन्न गोवन्नु इन्नॊब्बन मनॆयल्लिरुवुदन्नु कंडु “ई हसुवु नन्नदु” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -341,6 +403,11 @@ The keepers of my cattle included that cow in their tale of a thousand. In time 
 <details><summary>Ganguli</summary>
 
 The true owner, returning home, sought for his lost cow and at last saw it in the house of another.' Finding her, the owner said, 'This cow is mine!' The other person contested his claim, till both, disputing and excited with wrath, came to me. Addressing me one of them said, 'Thou hast been the giver of this cow!' The other one said, 'Thou hast robbed me of this cow--she is mine! I then solicited the Brahmana unto whom I had given that cow, to return the gift in exchange for hundreds upon hundreds of other kine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरिब्बरू जगळवाडतॊडगिदरु. मत्तु अत्यंत क्रोधितरागि नन्न बळि बंदरु. अवरल्लि ऒब्बनु हेळिदनु: “ई गोवन्नु नीने ननगॆ दानदल्लि कॊट्टिद्दॆ” इन्नॊब्बनु: “वास्तवदल्लि ई गोवु नन्नदु. नीनु इदन्नु कद्दिद्दॆ!” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -372,6 +439,11 @@ Without acceding to my earnest solicitations, he addressed me, saying. 'The cow 
 The mills she yields is very sweet. She is regarded as worthy of every praise in my house. She is nourishing, besides, a weak child of mine that has just been weaned. She is incapable of being given up by me.' Having said these words, the Brahmana went away. I then solicited the other Brahmana offering him an exchange, and saying, 'Do thou take a hundred thousand kine for this one cow.' The Brahmana, however, replied unto me, saying, 'I do not accept gifts from persons of the kingly order. I am able to get on without help. Do thou then, without loss of time, give me that very cow which was mine.' Even thus, O slayer of Madhu, did that Brahmana speak unto me. I offered to make gifts unto him of gold and silver and horses and cars. That foremost of Brahmanas refused to accept any of these as gift and went away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु “ई गोविन बदलिगॆ निनगॆ हत्तु साविर गोवुगळन्नु कॊडुत्तेनॆ” ऎंदु दानवन्नु पडॆदुकॊंडिद्द ब्राह्मणनिगॆ हेळिदॆनु. आदरॆ अवनु “देशकालक्कॆ अनुरूपवागिरुव, हॆच्चिन हालन्नु कॊडुव, सरळवू अति वत्सलॆयू आगिरुव, सिहि हालन्नु कॊडुव ई हसुवु नन्न मनॆयल्लि सदा इरुवंतादरॆ नानु धन्यनागुत्तेनॆ” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतेन शतसंख्येन गवां विनिमयेन वै।  
@@ -393,6 +465,11 @@ The mills she yields is very sweet. She is regarded as worthy of every praise in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कृशनागिरुव नन्न मगनन्नु ई गोवु पोषिसुत्तिदॆ. आद्दरिंद इदन्नु तॊरॆयलु नानु शक्यनिल्ल” ऎंदु हेळि अवनु हॊरटे होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +494,11 @@ The mills she yields is very sweet. She is regarded as worthy of every praise in
 <details><summary>Ganguli</summary>
 
 Meanwhile, urged by time's irresistible influence, I had to depart from this world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु इन्नॊब्ब विप्रनल्लि “आ गोविन बदलागि नानु निनगॆ ऒंदु लक्ष गोवुगळन्नु नीडुत्तेनॆ. स्वीकरिसबेकु” ऎंदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -449,6 +531,11 @@ Meanwhile, urged by time's irresistible influence, I had to depart from this wor
 Wending to the region of the Pitris I was taken to the presence of the king of the dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! आग ब्राह्मणनु हेळिदनु: “नानु राजर दानवन्नु स्वीकरिसुवुदिल्ल. नानु धनसंपादिसलु शक्यनागिद्देनॆ. ननगॆ नन्न अदे गोवन्नु शीघ्रवागि तंदुकॊडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न राज्ञां प्रतिगृह्णामि शक्तोऽहं स्वस्य मार्गणे।  
@@ -468,6 +555,11 @@ Wending to the region of the Pitris I was taken to the presence of the king of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु अवनिगॆ चिन्न, बॆळ्ळि, रथ मत्तु कुदुरॆगळन्नु – ऎल्लवन्नू कॊडलु बयसिदॆ. आदरॆ आ ब्राह्मणर्षभनु नन्निंद एनन्नू स्वीकरिसदे सुम्मने हॊरटु होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +586,11 @@ Wending to the region of the Pitris I was taken to the presence of the king of t
 Worshipping me duly Yama addressed me, saying, 'The end cannot be ascertained, O king, of thy deed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई कालद नंतर कालधर्मक्कॆ सिलुकिद नानु पितृलोकवन्नु सेरि धर्मराजन बळि होदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु चोदितः कालधर्मणा।  
@@ -515,6 +612,13 @@ Worshipping me duly Yama addressed me, saying, 'The end cannot be ascertained, O
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यमनादरो नन्नन्नु पूजिसि ई मातन्नाडिदनु: “राजन्! निन्न पुण्य कर्मगळन्नु ऎणिसलू साध्यविल्ल.
+
+आदरॆ निनगॆ तिळियदॆये ऒंदु पापवु निन्निंद नडॆदुहोगिदॆ. नीनु बयसिदंतॆ इदन्नु मॊदलु भोगिसबहुदु अथवा नंतर भोगिसबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +645,11 @@ Worshipping me duly Yama addressed me, saying, 'The end cannot be ascertained, O
 <details><summary>Ganguli</summary>
 
 There is, however, a little sin which was unconsciously perpetrated by thee. Do thou suffer the punishment for that sin now or afterwards as it pleases thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रक्षणॆमाडुत्तेनॆ ऎंदु हेळिद्द आ निन्न प्रतिज्ञॆयु, ब्राह्मणनु तन्न गोवन्नु कळॆदुकॊंडिदुदरिंद सुळ्ळागि होयितु. मत्तु आ ब्राह्मणन गोवन्नु तिळियदे नीनु अपहरिसिबिट्टिद्दॆ. ई रीति मूरु विधदल्लि नीनु पापवन्नॆसगिद्दीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -575,6 +684,11 @@ Thou hadst (upon thy accession to the throne) sworn that thou wouldst protect (a
 Even this has been the two-fold sin thou hast committed.' I answered, saying, 'I shall first undergo the distress of punishment, and when that is over, I shall enjoy the happiness that is in store for me, O lord!' After I had said those words unto the king of the dead, I fell down on the Earth. Though fallen down I still could hear the words that Yama said unto me very loudly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रभो! मॊदलु नानु पापवन्नु भोगिसि नंतर पुण्यवन्नु बोगिसुत्तेनॆ” ऎंदु धर्मराजनिगॆ हेळुत्तिरुवागले नानु भूमिय मेलॆ बिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वं कृच्छ्रं चरिष्येऽहं पश्चाच्छुभमिति प्रभो।  
@@ -607,6 +721,11 @@ Even this has been the two-fold sin thou hast committed.' I answered, saying, 'I
 Those words were, Janardana the son of Vasudeva, will rescue thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बीळुत्तिरुवाग ननगॆ यमनु उच्छस्वरदल्लि हेळिद ई मातु नन्न किविगळ मेलॆ बिद्दितु: “ऒंदु सहस्र दिव्य वर्षगळु पूर्णवाद नंतर निन्न पापकर्मद भोगवु समाप्तवागुत्तदॆ. आग वासुदेव जनार्दननु निन्नन्नु उद्धरिसुत्तानॆ मत्तु निन्न पुण्यकर्मगळ प्रभावदिंद प्राप्तवाद सनातन लोकगळिगॆ होगुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्रौषं पतितश्चाहं यमस्योच्चैः प्रभाषतः।  
@@ -637,6 +756,11 @@ Those words were, Janardana the son of Vasudeva, will rescue thee!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बावियल्लि बिद्दाग ननगॆ तिर्यग्योनियु दॊरकिदॆ मत्तु नन्न शिरवु कॆळगागिदॆ ऎंदु कंडुकॊंडॆनु. ई योनियल्लियू कूड नन्न पूर्वजन्मद स्मरणशक्तियु नन्नॊडनित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कूपेऽऽत्मानमधःशीर्षमपश्यं पतितश्च ह ।  
@@ -665,6 +789,11 @@ Those words were, Janardana the son of Vasudeva, will rescue thee!
 <details><summary>Ganguli</summary>
 
 Upon the completion of a full thousand years, when the demerit will be exhausted of thy sinful act, thou shalt then attain to many regions of inexhaustible felicity that have been acquired by thee through thy own acts of righteousness. Falling down I found myself, with head downwards, within this well, transformed into a creature of the intermediate order. Memory, however, did not leave me. By thee I have been rescued today.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! इंदु नीनु नन्नन्नु उद्धरिसिदॆ. तपोबलवल्लदे इदक्कॆ बेरॆ याव कारणविदॆ? अनुमति नीडु. नानु स्वर्गक्कॆ तॆरळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -698,6 +827,11 @@ Upon the completion of a full thousand years, when the demerit will be exhausted
 What else can it testify to than the puissance of thy penances? Let me have thy permission. O Krishna! I desire to ascend to heaven! permitted then by Krishna, king Nriga bowed his head unto him and then mounted a celestial car and proceeded to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! कृष्णनिंद अनुज्ञातनागि जनार्दननिगॆ नमस्करिसि अवनु दिव्य विमानदल्लि कुळितु दिवक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातः स कृष्णेन नमस्कृत्य जनार्दनम्।  
@@ -721,6 +855,11 @@ What else can it testify to than the puissance of thy penances? Let me have thy 
 <details><summary>Ganguli</summary>
 
 After Nriga had thus proceeded to heaven, O best of the Bharatas, Vasudeva recited this verse, O delighter of the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! कुरुनंदन! नृगनु दिवक्कॆ हॊरटुहोद नंतर वासुदेवनु ई श्लोकवन्नु हाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -748,6 +887,11 @@ After Nriga had thus proceeded to heaven, O best of the Bharatas, Vasudeva recit
 No one should consciously appropriate anything belonging to a Brahmana. The property of a Brahmana, if taken, destroys the taker even as the Brahmana's cow destroyed king Nriga!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“तिळिद पुरुषनु ब्राह्मणन स्वत्तन्नु अपहरिसबारदु. ब्राह्मणन गोवु नृगनन्नु हेगो हागॆ ब्राह्मणनिंद अपहरिसिदुदु अपहरिसिदवनन्नु नाशगॊळिसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणस्वं न हर्तव्यं पुरुषेण विजानता।  
@@ -771,6 +915,11 @@ No one should consciously appropriate anything belonging to a Brahmana. The prop
 <details><summary>Ganguli</summary>
 
 I tell thee, again, O Partha, that a meeting with the good never proves fruitless. Behold, king Nriga was rescued from hell through meeting with one that is good. As a gift is productive of merit even so an act of spoliation leads to demerit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! सज्जनर संगवु सत्पुरुषनिगॆ व्यर्थवागुवुदिल्ल. नोडु! साधुपुरुषन समागमदिंद नृगनु नरकदिंद विमुक्तनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -798,6 +947,11 @@ I tell thee, again, O Partha, that a meeting with the good never proves fruitles
 Hence also, O Yudhishthira, one should avoid doing any injury to kine.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! गोदानमाडुवुदरिंद याव फलवु दॊरॆयुत्तदॆयो हागॆये गोविगॆ द्रोहमाडुवुदरिंद अष्टे दॊड्ड कुफलवन्नु भोगिसबेकागुत्तदॆ. आदुदरिंद गोविगॆ ऎंदू कष्टकॊडबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रदानफलवत् तत्र द्रोहस्तत्र तथाफलः।  
@@ -807,6 +961,11 @@ Hence also, O Yudhishthira, one should avoid doing any injury to kine.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर! गौओंका दान करनेसे जैसा उत्तम फल मिलता है, वैसे ही गौओंसे द्रोह करनेपर बहुत बड़ा कुफल भोगना पड़ता है; इसलिये गौओंको कभी कष्ट नहीं पहुँचाना चाहिये॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि नृगोपाख्यान ऎन्नुव अरवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

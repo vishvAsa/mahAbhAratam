@@ -34,6 +34,11 @@ title_full = "016 दुर्योधनकी सेनाका वर्ण
 Sanjaya said,--"When the night had passed away, loud became the noise made by the kings, all exclaiming, Array! Array!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग रात्रियु कळॆयलु “हॊरडि! हॊरडि!” ऎंब भूमिपालर कूगिन महा शब्धवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रजन्यां व्युष्टायां शब्दः समभवन्महान्।  
@@ -73,6 +78,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 'With the blare of conches and the sound of drums that resembled leonine roars, O Bharata, with the neigh of steeds, and the clatter of car-wheels, with the noise of obstreperous elephants and the shouts, clapping of arm-pits, and cries of roaring combatants, the din caused everywhere was very great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कडॆगळिंदलू शंख-दुंदुभिगळ निर्घोष, सिंहनाद, कुदुरॆगळ हींकारद शब्ध, रथचक्रगळ शब्ध, आनॆगळ घीळु, योधर गर्जनॆ, चप्पळॆ, तोळुगळन्नु चप्परिसुव शब्ध हीगॆ तुमुलवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शङ्खदुन्दुभिघौषैश्च सिंहनादैश्च भारत ।  
@@ -106,6 +116,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details><summary>Ganguli</summary>
 
 The large armies of the Kurus and the Pandavas, O king, rising at sunrise, completed all their arrangements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! राजेंद्र! सूर्यनु उदयिसिदाग कुरुपांडव सेनॆगळ, निन्न पुत्रर मत्तु पांडवर आ महासेनॆयु संपूर्णवागि  काणिसिकॊंडवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +204,11 @@ Then when the Sun rose, the fierce weapons of attack and defence and the coats o
 The ranks of cars, standing in profusion, looked like cities. And thy father, stationed there, shone brilliantly, like the full moon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि बंगारदिंद अलंकरिसिसल्पट्ट आनॆगळु मत्तु रथगळु विद्युत्तिनिंदॊडगूडिद मोडगळंतॆ हॊळॆदु काणुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र नागा रथाश्चैव जाम्बूनदपरिष्कृताः।  
@@ -214,6 +234,11 @@ The ranks of cars, standing in profusion, looked like cities. And thy father, st
 And the warriors armed with bows and swords and scimitars and maces, javelins and lances and bright weapons of diverse kinds, took up their positions in their (respective) ranks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहुसंख्यॆयल्लिद आ रथगळ सेनॆगळु नगरगळंतॆ तोरुत्तिद्दवु. अल्लि निन्न तंदॆयु पूर्णचंद्रनंतॆ अतीववागि शोभिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथानीकान्यदृश्यन्त नगराणीव भूरिशः ।  
@@ -233,6 +258,11 @@ And the warriors armed with bows and swords and scimitars and maces, javelins an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योधरु धनुस्सु, खड्ग, गदॆ, शक्ति, तोमर मॊदलाद शुभ्र प्रहरणगळन्नु हिडिदु तम्म तम्म सेनॆगळल्लि निंतिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -265,6 +295,11 @@ And the warriors armed with bows and swords and scimitars and maces, javelins an
 And resplendent standards were seen, set up by thousands, of diverse forms, belonging to both ourselves and the foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आनॆगळु, रथगळु, पदातिगळु मत्तु तुरगगळु नूरारु सहस्रारु संख्यॆगळल्लि वागुरद आकारदल्लि रचिसल्पट्टिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजाः पदाता रथिनस्तुरगाश्च विशाम्पते।  
@@ -289,6 +324,11 @@ And resplendent standards were seen, set up by thousands, of diverse forms, belo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मल्लि मत्तु अवरल्लि सहस्रारु हॊळॆयुत्तिरुव बहुविधद आकारगळ ध्वजगळु हाराडुत्तिरुवुदु कंडुबंदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +355,11 @@ And resplendent standards were seen, set up by thousands, of diverse forms, belo
 And made of gold and decked with gems and blazing like fire, those banners in thousands endued with great effulgence, looked beautiful like heroic combatants cased in mail gazed at those standards, longing for battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कांचन मणिगळिंद अलंकरिसल्पट्ट, अग्नियंतॆ बॆळगुत्तिरुव आ कवचधारि राजर सहस्रारु ध्वजगळु मिंचुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काञ्चना मणिचित्राङ्गा ज्वलन्त इव पावकाः।  
@@ -334,6 +379,11 @@ And made of gold and decked with gems and blazing like fire, those banners in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महेंद्रन सदनक्कॆ कट्टिद शुभ्रवाद महेंद्र ध्वजगळंतॆ युद्धकांक्षिणराद, सन्नद्धराद आ वीररु काणुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +408,11 @@ And made of gold and decked with gems and blazing like fire, those banners in th
 <details><summary>Ganguli</summary>
 
 And many foremost of men, with eyes large as those of bulls endued with quivers, and with hands cased in leathern fences, stood at the heads of their divisions, with their bright weapons upraised.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चर्मद कैबंदिगळन्नु धरिसि आयुधगळन्नु मेलॆत्ति हिडिदु, मुखगळन्नु मेलॆमाडिकॊंडु आ ऋषभाक्ष मनुष्येंद्ररु सेनॆगळ मुंदॆ निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -392,6 +447,11 @@ And many foremost of men, with eyes large as those of bulls endued with quivers,
 <details><summary>Ganguli</summary>
 
 And Suvala's son Sakuni, and Salya, Jayadratha and the two princes of Avanti named Vinda and Anuvinda, and the Kekaya brothers, and Sudakshina the ruler of the Kamvojas and Srutayudha the ruler of the Kalingas, and king Jayatsena, and Vrihadvala the ruler of the Kosalas, and Kritavarman of Satwata's race,--these ten tigers among men, endued with great bravery and possessing arms that looked like maces,--these performers of sacrifices with plentiful gifts (to Brahmanas), stood each at the head of an Akshauhini of troops.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौबल शकुनि, शल्य, सैंधव जयद्रथ, अवंतिय विंद-अनुविंदरिब्बरु, कांबोजद सुदक्षिण, श्रुतायुध, कलिंगद राज जयत्सेन, कौशल्य, बृहद्बल, सात्वत कृतवर्म – ई हत्तु परिघदंतह बाहुगळिद्द, भूरिदक्षिणॆगळन्नित्तु यज्ञगळन्नु माडिद्द पुरुषव्याघ्र शूररु अक्षौहिणिगळ नायकरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +494,11 @@ And Suvala's son Sakuni, and Salya, Jayadratha and the two princes of Avanti nam
 These and many other kings and princes, mighty car-warriors conversant with policy, obedient to the commands of Duryodhana, all cased in mail, were seen stationed in their respective divisions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरु इन्नू इतर बहळष्टु दुर्योधनन वशानुग नीतिमंत मत्तु महाबल राजरु मत्तु राजपुत्ररु ऎल्लरू कृष्णाजिनगळन्नु कट्टि, ध्वज, मालॆगळन्नु कट्टिकॊंडु तम्म तम्म सेनॆगळल्लि युद्ध सन्नद्धरागिरुवुदु कंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवो दुर्योधनवशानुगाः।  
@@ -465,6 +530,11 @@ These and many other kings and princes, mighty car-warriors conversant with poli
 <details><summary>Ganguli</summary>
 
 All of them, cased in black deer-skins, endued with great strength, accomplished in battle, and cheerfully prepared, for Duryodhana's sake, to ascend to the region of Brahma, stood there commanding ten efficient Akshauhinis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई हत्तु समृद्ध वाहिनिगळल्लिद्द अवरु संतोषदिंद दुर्योधननिगागि ब्रह्मलोकक्कॆ होगलु दीक्षितरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +576,11 @@ All of them, cased in black deer-skins, endued with great strength, accomplished
 The eleventh great division of the Kauravas, consisting of the Dhartarashtra troops, stood in advance of the whole army. There in the van of that division was Santanu's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हन्नॊंदनॆयदु ऎल्ल सेनॆगळ मुंदॆ इद्द, शांतनवनु अग्रणियागिद्द धार्तराष्ट्री कौरवर महासेनॆयागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादशी धार्तराष्ट्रा कौरवाणां महाचमूः।  
@@ -537,6 +612,11 @@ The eleventh great division of the Kauravas, consisting of the Dhartarashtra tro
 With his white head-gear, white umbrella, and white mail, O monarch, we beheld Bhishma of unfailing prowess look like the risen moon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! बिळिय मुंडासु, बिळिय कुदुरॆ, बिळिय कवचगळिंद आ अच्युत भीष्मनु उदयिसुत्तिरुव चंद्रमनंतॆ तोरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेतोष्णीषं श्वेतहयं श्वेतवर्माणमच्युतम् ।  
@@ -561,6 +641,13 @@ With his white head-gear, white umbrella, and white mail, O monarch, we beheld B
 <details><summary>Ganguli</summary>
 
 His standard bearing the device of a palmyra of gold himself stationed on a car made of silver, both the Kurus and the Pandavas beheld that hero looking like the moon encircled by white clouds. The great bowmen amongst the Srinjayas headed by Dhrishtadyumna, (beholding Bhishma) looked like little animals when they would behold a mighty yawning lion. Indeed, all the combatants headed by Dhrishtadyumna repeatedly trembled in fear. These, O king, were the eleven splendid divisions of thy army. So also the seven divisions belonging to the Pandavas were protected by foremost of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंगारद तालध्वजविरुव बॆळ्ळिय रथद मेलॆ निंतिद्द भीष्मनु कुरुपांडवरिगॆ बिळिय मोडगळ मध्यॆ इरुव सूर्यनंतॆ कंडनु.
+
+सेनॆगळ मुंदॆ इरुव भीष्मनन्नु नोडि महेष्वास धृष्टद्युम्नन नायकत्वदल्लिद्द पांडवरु मत्तु सृंजयरु नडुगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -590,6 +677,11 @@ His standard bearing the device of a palmyra of gold himself stationed on a car 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बायिकळॆद महासिंहवन्नु नोडि क्षुद्रमृगगळु हेगो हागॆ धृष्टद्युम्नन नायकत्वदल्लिद्द ऎल्लरू भीतरागि पुनः पुनः नडुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जृम्भमाणं महासिंहं दृष्ट्वा क्षुद्रमृगा यथा ॥ २४ ॥  
@@ -615,6 +707,11 @@ His standard bearing the device of a palmyra of gold himself stationed on a car 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! इवु श्रीजुष्टवागिरुव निन्न हन्नॊंदु वाहिनिगळु. हागॆये महापुरुष पांडवरिंद पालितवाद एळिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -645,6 +742,11 @@ His standard bearing the device of a palmyra of gold himself stationed on a car 
 <details><summary>Ganguli</summary>
 
 Indeed, the two armies facing each other looked like two oceans at the end of the Yuga agitated by fierce Makaras, and abounding with huge crocodiles.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परस्पररन्नु ऎदुरिसि सेरिद्द आ ऎरडू सेनॆगळू महा मॊसळॆगळिंद कूडिद, उन्मत्त मसळॆगळिंद कूडिद युगांतद सागरगळंतॆ कंडवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -682,6 +784,11 @@ Never before, O king, did we see or hear of two such armies encountering each ot
 [^g6_6_16_1_n2]: A Kshatriya failing bravely in fight at once goes to the highest regions of bliss.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई तरह सेनॆगळु युद्धक्कागि ई विधदल्लि सेरिरुवुदन्नु इदक्कू मॊदलु नोडिरलिल्ल केळिरलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव नस्तादृशो राजन् दृष्टपूर्वो न च श्रुतः।  
@@ -691,6 +798,11 @@ Never before, O king, did we see or hear of two such armies encountering each ot
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! कौरवोंकी इतनी बड़ी सेनाका वैसा संगठन मैंने पहले कभी न तो देखा था और न सुना ही था॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भगवद्गीता पर्वदल्लि सैन्यवर्णनॆयॆंब हदिनारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

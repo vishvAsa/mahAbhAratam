@@ -20,6 +20,11 @@ title_full = "230 जरिता और उसके बच्चोंका �
 
 जरिता और उसके बच्चोंका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विह्वलराद जरितॆ मत्तु मक्कळु रोदिसुवुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "230 जरिता और उसके बच्चोंका �
 (Khandava-daha Parva continued)
 
 "Vaisampayana said, 'Hearing those words of her sons Jarita continued, 'The little mouse that had come out of this hole was seized by a hawk with his claws and carried away hence. Therefore, ye may fearlessly enter this hole now.' The young ones replied, 'We are not by any means certain of that mouse having been taken away by the hawk. There may be other mice living here. From them we have every fear. Whereas it is doubtful whether fire will at all approach us here. Already we see an adverse wind blowing the flames away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जरितॆयु हेळिदळु: “इलियु ई बिलदिंद हॊरबंदितु मत्तु ऒंदु गिडुगवु तन्न पंजगळिंद अदन्नु ऎत्तिकॊंडु हारिहोयितु. नीवु इन्नु भयपडबेकादुदु एनू इल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _जरिताने कहा—_ बच्चो! चूहा इस बि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सारंगगळु हेळिदवु: “गिडुगवु इलियन्नु ऎत्तिकॊंडु होयितु ऎन्नुवुदु नमगॆ तिळियले इल्ल. ई बिलदल्लि इन्नू इतर इलिगळु इरबहुदु. नमगॆ अवुगळ भयवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +119,11 @@ _शाङ्‌र्गक बोले—_ हम किसी तरह य�
 If we enter the hole, death is certain at the hands of the dwellers in the hole.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गाळियु हिंदिरुगिद हागॆ काणुत्तदॆ. अग्नियु इल्लिगे बरुत्तिद्दानॆ ऎन्नुवुदरल्लि संशयविल्ल. माता! बिलदल्लि वासिसुववरिंद नमगॆ मृत्यु आगुत्तदॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशयो वह्निरागच्छेद् दृष्टं वायोर्निवर्तनम्।  
@@ -133,6 +153,11 @@ If we enter the hole, death is certain at the hands of the dwellers in the hole.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+माता! संशयविद्दवरन्नु सावु गॆल्लुत्तदॆ ऎन्नुवुदु निःसंशय. ईग नीनु आकाशक्कॆ हारु. नमगिंतलू सुंदर पुत्ररन्नु पडॆयुवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +191,13 @@ If we enter the hole, death is certain at the hands of the dwellers in the hole.
 But if we remain where we are, death is uncertain. O mother, a position in which death is uncertain is better than that in which it is certain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जरितॆयु हेळिदळु: “आ बलशालि गिडुगवु बिलद हत्तिर बंदिद्दुदन्नु, हत्तिर सुळिदाडिद्दुदन्नु, मत्तु इलियन्नु हिडिदु बिलदिंद ऎत्तिकॊंडु हारि होगिद्दुदन्नु नाने नोडिद्देनॆ.
+
+अदु हारिद तक्षणवे आ गिडुगद हिंदॆ नानू हारिहोदॆ मत्तु आ बिलदिंद इलियन्नु तॆगॆदुकॊंडु होगिद्दुदक्कॆ नानु अदक्कॆ आशीर्वदिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं वेगेन तं यान्तमद्राक्षं पततां वरम्।  
@@ -197,6 +229,11 @@ _जरिताने कहा—_ बच्चो! जब पक्षिय�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नम्म वैरियन्नु ऎत्तिकॊंडु हारि होगुत्तिरुव श्वेनराजने! नीनु निरमित्र हिरण्मय दिववन्नु हॊंदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो नो द्वेष्टारमादाय श्येनराज प्रधावसि।  
@@ -225,6 +262,11 @@ _जरिताने कहा—_ बच्चो! जब पक्षिय�
 <details><summary>Ganguli</summary>
 
 It is thy duty, therefore, to escape thyself, for, if thou livest thou mayest obtain other children as good.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हसिवॆयिंदिद्द आ पक्षियु अदन्नु तिंद बळिक अदर अनुज्ञॆयन्नु पडॆदु नन्न मनॆगॆ हिंदिरुगिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +300,11 @@ It is thy duty, therefore, to escape thyself, for, if thou livest thou mayest ob
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्ररे! विश्वासदिंद बिलवन्नु प्रवेशिसि. भयपडबेकादद्दु एनू इल्ल. गिडुगवु इलियन्नु ऎत्तिकॊंडु होगिद्दुदन्नु नानु नोडिद्देनॆ. अदरल्लि संशयवे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविशध्वं बिलं पुत्रा विश्रब्धा नास्ति वो भयम्।  
@@ -282,6 +329,11 @@ It is thy duty, therefore, to escape thyself, for, if thou livest thou mayest ob
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सारंगगळु हेळिदवु: “माता! इलियन्नु ऎत्तिकॊंडु होगिद्दुदु नमगॆ तिळिदिल्ल. अदन्नु तिळियदे नावु बिलवन्नु प्रवेशिसुवुदु अशख्य.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -320,6 +372,11 @@ _शाङ्‌र्गका बोले—_ माँ! बाजने च�
 "Their mother then said, 'Ye children, I myself saw the mighty hawk, that best of birds, swoop down and fly away with the mouse from the hole. And while he was flying away swiftly, I followed him behind and pronounced blessing on him for his having taken away the mouse from the hole. I said unto him. 'O king of hawks, because thou art flying away with our enemy, the mouse, in thy claws, mayest thou, without a foe, live in heaven with a golden body.' Afterwards when that hawk devoured the mouse, I came away, obtaining his leave. Therefore, ye children, enter this hole trustfully. Ye have nothing to fear. The mouse that was its inmate was seized and taken away by the hawk in my sight.' The young ones again said, 'O mother, we do not by any means know that the mouse hath been carried away by the hawk. We cannot enter this hole in the ground without being certain of the fact.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जरितॆयु हेळिदळु: “आदरॆ गिडुगवु इलियन्नु ऎत्तिकॊंडु होयितु ऎंदु ननगॆ संपूर्ण तिळिदिदॆ. आदुदरिंद भयपडबेकागिद्दुदु इल्ल. नानु हेळिदंतॆ माडिरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं तमभिजानामि हृतं श्येनेन मूषिकम्।  
@@ -348,6 +405,11 @@ _जरिताने कहा—_ बेटो! मैं जानती ह
 <details><summary>Ganguli</summary>
 
 Their mother said, 'I know to a certainty that the mouse hath been carried away by the hawk. Therefore, ye children, ye have nothing to fear; do what I say.' The young ones again said, 'We do not, O mother, say that thou art dispelling our fears with a false story.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सारंगगळु हेळिदवु: “मिथ्योपचारदिंद नीनु नम्म ई महाभयवन्नु होगलाडिसलारॆ. ऒंदे कुलद बांधवरॊडनॆ बुद्धिवंतिकॆयन्नु तोरिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +449,11 @@ _शाङ्‌र्गका बोले—_ माँ! तुम झूठ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नावु निनगॆ उपकारवेनन्नू माडिल्ल. नीनु नम्मन्नु सरियागि तिळिदू इल्ल. पीडितराद नम्मन्नु नोडिकॊळ्ळुत्तिरुव सती नीनु यारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चोपकृतमस्माभिर्न चास्मान् वेत्थ ये वयम्।  
@@ -417,6 +484,11 @@ _शाङ्‌र्गका बोले—_ माँ! तुम झूठ�
 For whatever is done by a person when his reason hath been disturbed can scarcely be said to be that person's deliberate act. Thou hast not been benefited by us, nor dost thou know who we are. Why dost thou, therefore, strive to protect us at so much cost to thyself? Who are we to thee? Thou art young and handsome, and capable of seeking out thy husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तरुणियागिद्दीयॆ, सुंदरियागिद्दीयॆ मत्तु भर्तुविन अर्हळागिरुवॆ. निन्न पतिय हिंदॆ होगु. सुंदर पुत्ररन्नु पडॆयुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तरुणी दर्शनीयासि समर्था भर्तुरेषणे।  
@@ -442,6 +514,11 @@ For whatever is done by a person when his reason hath been disturbed can scarcel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावु अग्नियन्नु प्रवेशिसि शुभलोकगळन्नु पडॆयुत्तेवॆ. अथवा ऒंदुवेळॆ अग्नियु नम्मन्नु सुडदिद्दरॆ नीनु पुनः नम्मल्लिगॆ हिंदिरुगि बरबहुदु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -483,6 +560,11 @@ For whatever is done by a person when his reason hath been disturbed can scarcel
 Go unto thy husband. Thou shalt obtain good children again. Let us by entering the fire attain to regions of felicity. If, however, the fire consume us not, thou mayest come back and obtain us again.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई मातुगळन्नु केळिद आ सारंगियु पुत्ररन्नु खांडवदल्लिये बिट्टु अग्नियिल्लद सुरक्षित स्थळक्कॆ हारि होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता ततः शार्ङ्गी पुत्रानुत्सृज्य खाण्डवे।  
@@ -506,6 +588,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The parent bird then, thus addressed by her sons, left them in Khandava and hastily went to the spot where there was no fire and there was safety. Then Agni in haste and with fierce flames approached the spot where the sons of Mandapala were.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर तीक्ष्ण ज्वालॆगळिंद उरियुत्तिरुव हव्यवाहननु मंदपालन पुत्रराद सारंगगळु इरुवल्लिगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -538,6 +625,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The young birds saw the blazing fire come towards them. Then Jaritari, the eldest of the four, in the hearing of Agni, began to speak.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न तेजस्सिनिंद ज्वलिसुत्तिरुव ज्वलननन्नु नोडि सारंग जरितारनु पावकनिगॆ केळुवहागॆ ई मातुगळन्नाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं ज्वलितं दृष्ट्वा ज्वलनं ते विहंगमाः।  
@@ -547,6 +639,11 @@ The young birds saw the blazing fire come towards them. Then Jaritari, the eldes
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब उस जलती हुई आगको देखकर वे पक्षी आपसमें वार्तालाप करने लगे। उनमेंसे जरितारिने अग्निदेवको यह बात सुनायी॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि खांडवदाहपर्वदल्लि शांङृकोपाख्यानदल्लि इन्नूरा इप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

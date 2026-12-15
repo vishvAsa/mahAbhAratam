@@ -14,6 +14,11 @@ title_full = "079 अर्जुन और बभ्रुवाहनका �
 
 अर्जुन और बभ्रुवाहनका युद्ध एवं अर्जुनकी मृत्यु
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बभृवाहननु विनयदिंद अर्जुननन्नु पूजिसलु अर्जुननु अवनन्नु धिक्करिसिदुदु (1-7). उलूपिय सूचनॆयंतॆ बभ्रुवाहननु यज्ञकुदुरॆयन्नु कट्टिहाकि अर्जुननॊडनॆ युद्धक्कॆ हॊरटिदुदु (8-17). बभ्रुवाहन-अर्जुनर युद्ध; अर्जुननु मूर्छॆहोदुदु (18-35). तंदॆयु मूर्छितनादुदन्नु नोडि बभ्रुवाहननू मूर्छितनादुदु; चित्रांगदॆयु रणभूमियन्नु प्रवेशिसिदुदु (36-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "079 अर्जुन और बभ्रुवाहनका �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वीर तंदॆयु बंदिद्दानॆंदु केळि नृपति बभ्रुवाहननु विनयदिंद आर्यब्राह्मणरन्नु मुंदिट्टुकॊंडु अर्घ्यगळॊंदिगॆ पट्टणदिंद हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -52,6 +62,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The ruler of Manipura, Vabhruvahana, hearing that his sire Arjuna had arrived within his dominions, went out with humility, with a number of Brahmanas and some treasure in his van. Remembering, however, the duties of Kshatriyas, Dhananjaya of great intelligence, seeing the ruler of Manipura arrive in that guise, did not approve of it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रधर्मवन्नु स्मरिसिकॊंड मेधावी धनंजयनु हीगॆ बंदिरुव मणिपूरेश्वरनन्नु अभिनंदिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -84,6 +99,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The righteous-souled Phalguna angrily said, 'This conduct of thine is not becoming. Thou hast certainly fallen away from Kshatriya duties.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धर्मात्मा फल्गुननु कोपदिंदले अवनिगॆ हेळिदनु: “क्षत्रधर्मद हॊरक्किरुव ई प्रक्रियॆयु निनगॆ युक्तवादुदल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच च स धर्मात्मा समन्युः फाल्गुनस्तदा।  
@@ -109,6 +129,11 @@ The righteous-souled Phalguna angrily said, 'This conduct of thine is not becomi
 I have come here as the protector of Yudhishthira's sacrificial horse. Why, O son, wilt thou not fight me, seeing that I have come within thy dominions?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! युधिष्ठिरन यज्ञ कुदुरॆयन्नु संरक्षिसुत्ता निन्न राज्यक्कॆ नानु बंदिरुवाग नन्नॊडनॆ नीनु एकॆ युद्धमाडुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संरक्ष्यमाणं तुरगं यौधिष्ठिरमुपागतम् ।  
@@ -132,6 +157,11 @@ I have come here as the protector of Yudhishthira's sacrificial horse. Why, O so
 <details><summary>Ganguli</summary>
 
 Fie on thee, O thou of foolish understanding, fie on thee that hast fallen away from Kshatriya duties! Fie on thee that would receive me peacefully, even though I have come here for battling with thee. In thus receiving me peacefully thou actest like a woman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धक्कागि बंदिरुव नन्नन्नु साम्यदिंद स्वागतिसुत्तिरुव, क्षत्रधर्मवन्नु तिळियदिरुव अत्यंत दुर्बुद्धियाद निनगॆ धिक्कारवु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +190,11 @@ Fie on thee, O thou of foolish understanding, fie on thee that hast fallen away 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बदुकिरुवाग नीनु याव पुरुषार्थवन्नू साधिसिल्ल. ईग युद्धमाडलु आगमिसिरुव नन्नन्नु स्त्रीयंतॆ साम्यदिंद स्वागतिसुत्तिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वया पुरुषार्थो हि कश्चिदस्तीह जीवता।  
@@ -185,6 +220,11 @@ Fie on thee, O thou of foolish understanding, fie on thee that hast fallen away 
 O thou of wretched understanding, if I had come to thee, leaving aside my arms, then would this behaviour of thine have been fit, O worst of men.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्मते! नराधम! ऒंदुवेळॆ नानु शस्त्रगळन्नु बदिगिट्टु इल्लिगॆ बंदिद्दॆनादरॆ निन्न ई प्रक्रियॆयु युक्तवागुत्तित्तो एनो!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यहं न्यस्तशस्त्रस्त्वामागच्छेयं सुदुर्मते ।  
@@ -208,6 +248,11 @@ O thou of wretched understanding, if I had come to thee, leaving aside my arms, 
 <details><summary>Ganguli</summary>
 
 Learning that these words were addressed by her husband, the daughter of the Snake-king, viz., Ulupi unable to tolerate it, pierced through the Earth and came up to that spot. She beheld her son standing there perfectly cheerless and with face hanging down. Indeed, the prince was repeatedly rebuked by his sire who was desirous of battle with him, O monarch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न पतियु हीगॆ हेळुत्तिरुवुदन्नु तिळिद पन्नगात्मजॆ उलूपियु कोपवन्नु सहिसिकॊळ्ळलारदे भूमियन्ने भेदिसिकॊंडु पाताळदिंद मेलॆ बंदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -243,6 +288,13 @@ Learning that these words were addressed by her husband, the daughter of the Sna
 The daughter of the snake, with every limb possessed of beauty, viz., Ulupi, said these words consistent with righteousness and duty unto the prince who was conversant with righteousness and duty,--'Know that I am thy mother Ulupi that am the daughter of a snake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! अल्लि अवळु मुखकॆळगॆ माडिकॊंडु एनुमाडबेकॆंदु विमर्शिसुत्तिरुव मगनन्नू मत्तु युद्धार्थियाद पतियु अवनन्नु कठोरमातुगळिंद निंदिसुत्तिरुवुदन्नू नोडिदळु.
+
+आग आ क्षत्रधर्मवन्नु तिळिदिद्द सुंदरसर्वांगी उरगात्मजॆ उलूपियु बभ्रुवाहननिगॆ इंतॆंदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा ददर्श ततः पुत्रं विमृशन्तमधोमुखम्।  
@@ -270,6 +322,11 @@ The daughter of the snake, with every limb possessed of beauty, viz., Ulupi, sai
 Do thou accomplish my behest, O son, for thou wouldst then attain to great merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु नन्नन्नु निन्न तायि पन्नगात्मजॆ उलूपियॆंदु तिळि! मगू! नन्न ई मातन्नु केळु. इदरिंद नीनु महाधर्मवन्नॆसगिदंतागुत्तदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उलूपीं मां निबोध त्वं मातरं पन्नगात्मजाम्।  
@@ -293,6 +350,11 @@ Do thou accomplish my behest, O son, for thou wouldst then attain to great merit
 <details><summary>Ganguli</summary>
 
 Fight thy father, this foremost one of Kuru's race, this hero that is irresistible in battle. Without doubt, he will then be gratified with thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! नीनु ई कुरुश्रेष्ठ धनंजयनॊडनॆ युद्धमाडु! इदरिंदले निनगॆ संतोषवागुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +388,11 @@ Fight thy father, this foremost one of Kuru's race, this hero that is irresistib
 In this way was king Vabhruvahana incited against his sire by his (step) mother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! हीगॆ तायियिंद उत्साहगॊळिसल्पट्ट महातेजस्वी राजा बभ्रुवाहननु युद्धक्कॆ मनस्सु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं दुर्मर्षितो राजा स मात्रा बभ्रुवाहनः।  
@@ -349,6 +416,11 @@ In this way was king Vabhruvahana incited against his sire by his (step) mother.
 <details><summary>Ganguli</summary>
 
 At last, endued as he was with great energy, he made up his mind, O chief of the Bharata's, to fight Dhananjaya. Putting on his armour of bright gold and his effulgent head-gear, he ascended an excellent car which had hundreds of quivers ready on it. That car was equipt with necessaries for battle and had steeds yoked to it that were endued with the speed of the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कांचन कवचवन्नु मत्तु हॊळॆयुत्तिरुव शिरस्त्राणवन्नू तॊट्टु, नूरारु भत्तळिकॆगळन्नु तुंबिसिद्द महारथवन्नेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +450,11 @@ At last, endued as he was with great energy, he made up his mind, O chief of the
 It had excellent wheels and a strong Upashkara, and was adorned with golden ornaments of every kind. Raising his standard which was decorated most beautifully and which bore the device of a lion in gold, the handsome prince Vabhruvahana proceeded against his sire for battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वोपकरणगळिंद कूडिद्द, मनोवेगदल्लि होगबल्ल कुदुरॆगळन्नु कट्टिद्द, चक्रवे मॊदलाद इतर सामाग्रिगळिंद कूडिद्द, हॊळॆयुव सुवर्णमय आभरणगळिंद अलंकृतगॊंडिद्द, परमार्चितवाद हिरण्मय सिंहध्वजवन्नु मेलेरिसिकॊंडु राजा बभ्रुवाहननु पार्थनन्नु ऎदुरिसि हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वोपकरणोपेतं युक्तमश्वैर्मनोजवैः ।  
@@ -403,6 +480,11 @@ It had excellent wheels and a strong Upashkara, and was adorned with golden orna
 <details><summary>Ganguli</summary>
 
 Coining upon the sacrificial steed which was protected by Partha, the heroic prince caused it to be seized by persons well-versed in horse-lore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वीर बभ्रुवाहननु पार्थन रक्षॆयल्लिद्द आ यज्ञद कुदुरॆयन्नु हयशिक्षाविशारद पुरुषरिंद कट्टिहाकिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +514,11 @@ Beholding the steed seized, Dhananjaya became filled with joy.
 Standing on the Earth, that hero began to resist the advance of his son who was on his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कुदुरॆयन्नु कट्टिहाकिदुदन्नु नोडि संतोषगॊंड धनंजयनु भूमियमेलॆ निंतुकॊंडे रथस्थनागिरुव मगनन्नु रणदल्लि तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीतं वाजिनं दृष्ट्वा प्रीतात्मा स धनंजयः।  
@@ -455,6 +542,11 @@ Standing on the Earth, that hero began to resist the advance of his son who was 
 <details><summary>Ganguli</summary>
 
 The king afflicted the hero with repeated showers of shafts endued with whetted points and resembling snakes of virulent poison. The battle that took, place between sire and son was incomparable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग राजा बभ्रुवाहननु वीर अर्जुननन्नु सर्पविषगळिगॆ समानवाद सहस्रारु निशित बाणगळिंद पीडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -488,6 +580,11 @@ The king afflicted the hero with repeated showers of shafts endued with whetted 
 It resembled the encounter between the deities and the Asuras of old. Each was gratified with obtaining the other for an antagonist.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परस्पररिगॆ संतोषवन्नु कॊडुत्तिद्द आ तंदॆ-मगन नडुवॆ देवासुरर नडुवॆ नडॆदंथह सरिसाटियिल्लद महायुद्धवे नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः समभवद् युद्धं पितुः पुत्रस्य चातुलम्।  
@@ -513,6 +610,11 @@ It resembled the encounter between the deities and the Asuras of old. Each was g
 Then Vabhruvahana, laughing, pierced the diadem-decked Arjuna, that foremost of men, in the shoulder with a straight shaft.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र बभ्रुवाहननु नतपर्व शरदिंद किरीटिय जत्रुदेशक्कॆ हॊडॆदु जोरागि नक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किरीटिनं प्रविव्याध शरेणानतपर्वणा ।  
@@ -532,6 +634,11 @@ Then Vabhruvahana, laughing, pierced the diadem-decked Arjuna, that foremost of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हुत्तवन्नु हेगो हागॆ आ बाणवु पुंखदॊंदिगॆ कौंतेयनन्नु भेदिसि भूमिय ऒळहॊक्कितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +663,11 @@ Then Vabhruvahana, laughing, pierced the diadem-decked Arjuna, that foremost of 
 <details><summary>Ganguli</summary>
 
 Equipt with feathers, that shaft penetrated Arjuna's body like a snake penetrating on an anthill. Piercing the son of Kunti through, the shaft went deep into the Earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीमान् अर्जुननु गाढवेदनॆयिंद उत्तम धनुस्सन्नु अवलंबिसि हागॆये निंतुकॊंडनु. आग अवनु दिव्य तेजस्सिनिंद कूडिद्द यज्ञपशुविनंतॆये काणुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +706,11 @@ Equipt with feathers, that shaft penetrated Arjuna's body like a snake penetrati
 Feeling acute pain, the intelligent Dhananjaya rested awhile, supporting himself on his excellent bow. He stood, having recourse to his celestial energy and seemed to outward appearance like one deprived of life. That foremost of men, then regaining consciousness, praised his son highly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महीपते! पुनः संज्ञॆगळन्नु पडॆदुकॊंड पुरुषर्षभ शक्रात्मजनु मगनन्नु प्रशंसिसुत्ता ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स संज्ञामुपलभ्याथ प्रशस्य पुरुषर्षभः।  
@@ -622,6 +739,11 @@ Feeling acute pain, the intelligent Dhananjaya rested awhile, supporting himself
 <details><summary>Ganguli</summary>
 
 Possessed of great splendour, the son of Sakra said, 'Excellent, Excellent, O mighty-armed one, O son of Chitrangada!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भले! भले! महाबाहो! मगू! चित्रांगदात्मज! पुत्रक! अनुरूपवाद निन्न ई कॆलसवन्नु नोडि नानु हर्षितनागिद्देनॆ. पुत्र! ई बाणवन्नु निन्न मेलॆ प्रयोगिसुत्तिद्देनॆ. युद्धदल्लि स्थिरवागिरु!” हीगॆ हेळि आ अमित्रह अर्जुननु नाराचगळन्नु अवन मेलॆ सुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -669,6 +791,11 @@ Possessed of great splendour, the son of Sakra said, 'Excellent, Excellent, O mi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवदिंद हॊरट वज्रद मिंचुगळिगॆ समान प्रभॆयुळ्ळ आ नाराचगळॆल्लवन्नू राजा बभ्रुवाहननु मूरु मूरु भागगळन्नागि तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् स गाण्डीवनिर्मुक्तान्‌ वज्राशनिसमप्रभान्।  
@@ -698,6 +825,13 @@ O son, beholding this feat, so worthy of thee, I am highly gratified with thee. 
 King Vabhruvahana, however, with his own broad-headed shafts, cut all those arrows which were shot from Gandiva and which resembled the thunder-bolt of Indra in splendour, some in twain and some into three parts. Then the standard, decked with gold and resembling a golden palmyra, on the king's car was cut off by Partha with some excellent shafts of his. The son of Pandu, laughing, next slew the king's steeds endued with large size and great speed. Descending from his car, the king inflamed with rage, fought his sire on foot. Gratified with the prowess of his son, that foremost one of the sons of Pritha, viz., the son of the wielder of the thunder-bolt, began to afflict him greatly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थनु दिव्य क्षुरप्र शरगळिंद सुवर्णतालवृक्षदंतिद्द बभ्रुवाहनन कांचन ध्वजवन्नु अवन रथदिंद अपहरिसिदनु.
+
+पांडवर्षभनु नगुत्ता राज बभ्रुवाहनन महावेगपराक्रमगळिद्द महाकायद कुदुरॆगळन्नु कूड निर्जीवगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पार्थः शरैर्दिव्यैर्ध्वजं हेमपरिष्कृतम्।  
@@ -720,6 +854,11 @@ King Vabhruvahana, however, with his own broad-headed shafts, cut all those arro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परम कुपितनाद राजा बभ्रुवाहननु रथदिंद कॆळगिळिदु पदातियागिये तंदॆ पांडव अर्जुननॊडनॆ कोपदिंद युद्धमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रथादवतीर्याथ राजा परमकोपनः।  
@@ -739,6 +878,11 @@ King Vabhruvahana, however, with his own broad-headed shafts, cut all those arro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुगळ वृषभ वज्रधरात्मजनु मगन विक्रमदिंद संतुष्टनागि मगनन्नु हॆच्चु पीडिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -770,6 +914,11 @@ King Vabhruvahana, however, with his own broad-headed shafts, cut all those arro
 The mighty Vabhruvahana, thinking that his father was no longer able to face him, again afflicted him with many shafts resembling snakes of virulent poison.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आक्रमण माडदिरुवुदन्नु नोडि तंदॆयु विमुखनादनॆंदे तिळिदु बलशाली बभ्रुवाहननु सर्पद विषदंतिद्द शरगळिंद पुनः अवनन्नु प्रहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मन्यमानो विमुखं पितरं बभ्रुवाहनः।  
@@ -793,6 +942,11 @@ The mighty Vabhruvahana, thinking that his father was no longer able to face him
 <details><summary>Ganguli</summary>
 
 From a spirit of boyishness he then vigorously pierced his father in the breast with a whetted shaft equipt with excellent wings. That shaft, O king, penetrated the body of Pandu's son and reaching his very vital caused him great pain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग बाल्यतनदिंद बलवंतनाद बभ्रुवाहननु पुंखगळिद्द निशित पत्रियिंद तंदॆय हृदयक्कॆ हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -819,6 +973,13 @@ From a spirit of boyishness he then vigorously pierced his father in the breast 
 <details><summary>Ganguli</summary>
 
 The delighter of the Kurus, Dhananjaya, deeply pierced therewith by his son, then fell down in a swoon on the Earth, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ बाणवु उरियुत्तिरुव बॆंकियंतॆ तेजस्सिनिंद बॆळगुत्ता पांडवन मर्मवन्नु भेदिसि ऒळहॊक्कु अत्यंत दुःखवन्नुंटुमाडितु.
+
+राजन्! हागॆ मगनिंत अति जोरागि हॊडॆयल्पट्ट कुरुनंदन धनंजयनु मूर्छितनागि नॆलक्कुरुळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -851,6 +1012,11 @@ The delighter of the Kurus, Dhananjaya, deeply pierced therewith by his son, the
 <details><summary>Ganguli</summary>
 
 When that hero, that bearer of the burthens of the Kuru's fell down, the son of Chitrangada also became deprived of his senses. The latter's swoon was due to his exertions in battle as also to his grief at seeing his sire slain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवर वीर दुरंधरनु कॆळक्कुरुळलु चित्रांगदन मगनू कूड मूर्छितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -887,6 +1053,11 @@ He had been pierced deeply by Arjuna with clouds of arrows.
 He, therefore, fell down at the van of battle embracing the Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदले अर्जुनन बाणसंघगळिंद अतियागि गायगॊंडु बळलिद्द राजा बभ्रुवाहननु युद्धदल्लि तंदॆयु हतनादुदन्नु नोडि मूर्छॆहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यायम्य संयुगे राजा दृष्ट्वा च पितरं हतम् ॥ ३६ ॥  
@@ -921,6 +1092,11 @@ He, therefore, fell down at the van of battle embracing the Earth.
 Rearing that her husband had been slain and that her son had fallen down on the Earth, Chitrangada, in great agitation of mind, repaired to the field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पतियु हतनादुदन्नु मत्तु मगनु भूमिय मेलॆ बिद्दुदन्नु नोडि परितपिसिद चित्रांगदॆयु रणांगणवन्नु प्रवेशिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्तारं निहतं दृष्ट्वा पुत्रं च पतितं भुवि।  
@@ -952,6 +1128,11 @@ Rearing that her husband had been slain and that her son had fallen down on the 
 Her heart burning with sorrow, weeping piteously the while, and trembling all over, the mother of the ruler of Manipura saw her slain husband."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोकसंतप्तहृदयियागि रोदिसुत्तिद्द आ शुभॆ मणिपूरपतिय मातॆयु तन्न पतियु हतनागिरुवुदन्नु नोडिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोकसंतप्तहृदया रुदती वेपती भृशम्।  
@@ -961,6 +1142,11 @@ Her heart burning with sorrow, weeping piteously the while, and trembling all ov
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मणिपुर-नरेशकी माताका हृदय शोकसे संतप्त हो उठा था! रोती और काँपती हुई चित्रांगदाने देखा कि पतिदेव मारे गये॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अर्जुनबभ्रुवाहनयुद्ध ऎन्नुव ऎप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

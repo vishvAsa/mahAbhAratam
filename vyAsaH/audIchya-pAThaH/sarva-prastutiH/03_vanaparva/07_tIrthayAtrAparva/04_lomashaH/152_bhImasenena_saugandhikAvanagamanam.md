@@ -34,6 +34,11 @@ title_full = "152 भीमसेनका सौगन्धिक वनमे
 Vaisampayana said, "When that foremost of monkeys had gone away, Bhima, the best of strong men, began to range the huge Gandhamadana along that path.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वानर श्रेष्ठनु हॊरटुहोदनंतर बलशालिगळल्लि श्रेष्ठ भीमनादरो अदे मार्गदल्लि विपुल गंधमादनद कडॆ नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते तस्मिन् हरिवरे भीमोऽपि बलिनां वरः।  
@@ -64,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And he went on, thinking of Hanuman's body and splendour unrivalled on earth, and also of the greatness and dignity of Dasaratha's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भुवियल्लि अप्रतिमवागिद्द अवन देहवन्नू मत्तु कांतियन्नू, दाशरथि रामनॊंदिगॆ अवनिगागिद्द अनुभववन्नू नॆनपिसिकॊळ्ळुत्ता मुंदुवरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुस्मरन् वपुस्तस्य श्रियं चाप्रतिमां भुवि।  
@@ -89,6 +99,11 @@ And he went on, thinking of Hanuman's body and splendour unrivalled on earth, an
 <details><summary>Ganguli</summary>
 
 And proceeding in search of the place filled with lotuses of that kind, Bhima beheld romantic woods, and groves, and rivers, and lakes graced with trees bearing blossoms, and flowery woodlands variegated with various flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौगंधिका वनद कडॆ भिरुसागि नडॆयुत्तिरुवाग आ रमणीय वन मत्तु उपवनगळु अल्लाडिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +133,11 @@ And proceeding in search of the place filled with lotuses of that kind, Bhima be
 And, O Bharata, he beheld herds of mad elephants besmeared with mud, resembling masses of pouring clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि अवनु बहुबण्णगळ अरळिद कमलद हूवुगळिरुव वनगळन्नु, मैमेलॆ कॆसरन्नु ऎरचिकॊंडु मळॆगालद मोडगळ गुंपिनंतॆ तोरुत्तिद्द मदिसिद आनॆगळ हिंडुगळन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तवारणयूथानि पङ्कक्लिन्नानि भारत ।  
@@ -143,6 +163,11 @@ And, O Bharata, he beheld herds of mad elephants besmeared with mud, resembling 
 And that graceful one went on with speed, beholding by the wayside woods wherein there stood with their mates deer of quick glances, holding the grass in their mouths.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारियल्लि जिंकॆगळु मत्तु जिंकॆ मरिगळु, बायितुंब हुल्लन्नु तिन्नुत्ता तम्म सुंदर कण्णुगळिंद जोरागि मुंदुवरॆयुत्तिद्द आ श्रीमंतनन्नु नोडिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हरिणैश्चपलापाङ्गैर्हरिणीसहितैर्वनम् ।  
@@ -166,6 +191,11 @@ And that graceful one went on with speed, beholding by the wayside woods wherein
 <details><summary>Ganguli</summary>
 
 And fearless from prowess, Bhimasena, as if invited by the breeze-shaken trees of the forest ever fragrant with flowers, bearing delicate coppery twigs, plunged into the mountainous regions inhabited by buffaloes, bears and leopards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर भयवे इल्लद आ भीमसेननु शौर्यदिंद काडुकोण, हंदि मत्तु हुलिगळु वासिसुत्तिद्द गिरिय मेलॆ बिद्दनु. अवनन्नु स्वागतिसुत्तिवॆयो ऎन्नुवंतॆ आ अरण्यदल्लिय मरगळु गाळिबीसि हूतुंबिद रॆंबॆगळन्नु बीसि कोमल पुष्पगळन्नु अवन मेलॆ सुरिसुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +242,11 @@ And on the way, he passed by lotus-lakes haunted by maddened black-bees, having 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दारियल्लि कैमुगिदु निंतिवॆयो ऎंदु तोरुत्तिरुव दुंबिगळु सुत्तुवरॆदिद्द कमलगळ सरोवरगळन्नु, सुंदर तीर्थगळन्नु दाटिदनु. अवन मनस्सु मत्तु दृष्टि हूवन्नु हॊत्तिद्द पर्वतद मेलॆये इत्तु. द्रौपदिय मातुगळन्ने मॆलकुहाकुत्ता भीमनु शीघ्रवागि मुंदुवरॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -261,6 +296,11 @@ And having for his provisions on the journey the words of Draupadi, Bhima went o
 <details><summary>Ganguli</summary>
 
 And when the sun passed the meridian, he saw in the forest scattered over with deer, a mighty river filled with fresh golden lotuses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिनवु मुंदुवरॆद हागॆ अवनु जिंकॆगळु तुंबिकॊंडिद्द वनदल्लि शुद्धवाद कांचन पद्मगळु तुंबिकॊंडिद्द, मत्त कारंडगळिंद कूडिद्द, चक्रवाकगळिंद शोभिसुत्तिद्द, आ पर्वतक्कॆ शुद्ध कमलगळ मालॆयन्नु रचिसलागिदॆयो ऎन्नुवंतॆ इरुव नदियन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +359,11 @@ And being crowded with swans and Karandavas, and graced with Chakravakas, the ri
 And in that river that one of great strength found the extensive assemblage of Saugandhika lotuses, effulgent as the rising sun, and delightful to behold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ नदिय तिरुविनल्लि महासत्वनु सौगंधिका महावनवन्नु कंडनु मत्तु कूडले अवनल्लि कांतियल्लि उदयिसुव सूर्यनंतिरुव संतोषवु हुट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां नद्यां महासत्त्वः सौगन्धिकवनं महत्।  
@@ -344,6 +389,11 @@ And in that river that one of great strength found the extensive assemblage of S
 And beholding it, Pandu's son thought within himself that his object had been gained, and also mentally presented himself before his beloved worn out by exile."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु कंड पांडुनंदननु तानु बयसिद्दुदु दॊरॆयितॆंदु योचिसिदनु मत्तु अवन मनस्सु वनदल्लि कष्टपडुत्तिरुव तन्न प्रियॆय कडॆ होयितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् दृष्ट्वा लब्धकामः स मनसा पाण्डुनन्दनः।  
@@ -353,6 +403,11 @@ And beholding it, Pandu's son thought within himself that his object had been ga
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस वनको देखकर पाण्डुनन्दन भीमने मन-ही-मन यह अनुभव किया कि मेरा मनोरथ पूर्ण हो गया। फिर उन्हें वनवासके क्लेशोंसे पीड़ित अपनी प्रियतमा द्रौपदीकी याद आ गयी॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सौगंधिकाहरणवॆंब नूराऐवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

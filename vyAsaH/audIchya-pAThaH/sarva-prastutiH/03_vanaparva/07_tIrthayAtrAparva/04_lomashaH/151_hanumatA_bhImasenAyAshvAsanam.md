@@ -14,6 +14,11 @@ title_full = "151 श्रीहनुमान्\u200cजीका भीम�
 
 श्रीहनुमान्‌जीका भीमसेनको आश्वासन और विदा देकर अन्तर्धान होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुनन ध्वजदल्लि नॆलॆसुत्तेनॆ ऎंदु भरवसॆयन्नित्तु हनुमंतनु अंतर्धाननादुदु (1-15). मुंदुवरॆदु भीमनु सौगंधिकावनवन्नु कंडुदु (16-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "151 श्रीहनुमान्\u200cजीका भीम�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Then contracting that huge body of his, which he had assumed at will, the monkey with his arms again embraced Bhimasena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ªÉÊ±वैशंपायननु हेळिदनु: “आग आ कपियु बेकादष्टु बॆळॆसिद्द तन्न देहवन्नु कुग्गिसि, भीमसेननन्नु तन्न बाहुगळिंद अप्पिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And O Bharata, on Bhima being embraced by his brother, his fatigue went off, and all (the powers of body) as also his strength were restored. And having gained great accession of strength, he thought that there was none equal to him in physical power. And with tears in his eyes, the monkey from affection again addressed Bhima in choked utterance, saying, 'O hero, repair to thy own abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अण्णनु हीगॆ अप्पिकॊळ्ळलु भारत भीमन आयासवु नाशवायितु मत्तु पुनः ऎल्लवू ऒळ्ळॆयदॆनिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिष्वक्तस्य तस्याशु भ्रात्रा भीमस्य भारत।  
@@ -89,6 +104,11 @@ And O Bharata, on Bhima being embraced by his brother, his fatigue went off, and
 <details><summary>Ganguli</summary>
 
 May I be incidentally remembered by thee in thy talk!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्णीरु तुंबिद कण्णुगळिंद आ वानरनु पुनः स्नेहभावदिंद, कण्णीरिनिंद कट्टिद कंठदिंद भीमनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +142,17 @@ May I be incidentally remembered by thee in thy talk!
 <details><summary>Ganguli</summary>
 
 O best of Kurus, do not tell any one that I abide here. O thou of great strength, the most excellent of the wives of the gods and Gandharvas resort to this place, and the time of their arrival is nigh. My eyes have been blessed (by seeing thee). And, O Bhima, having felt a human being by coming in contact with thee, I have been put in mind of that son of Raghu, who was Vishnu himself under the name of Rama, and who delighted the heart of the world; and who was as the sun in regard to the lotus face of Sita, and also to that darkness--Ravana. Therefore, O heroic son of Kunti, let not thy meeting with me be fruitless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कुरुश्रेष्ठ! वीर! निन्न मनॆगॆ होगु. नंतरवू नन्नन्नु नॆनपिसिको. आदरॆ नानु इल्लिरुवॆनॆंदु यारिगू हेळबेड.
+
+महाबल! धनद कुबेरन मनॆयिंद देवतॆगळु मत्तु गंधर्वरु हॊरटु बरुव स्थळ मत्तु समयविदु.
+
+नन्न कण्णुगळू सफलवादवु. भीम! निन्नॊंदिगिद्दु, इन्नॊब्ब मनुष्यन देहवन्नु स्पर्षिसि ननगॆ राघवन नॆनपु मरळि बंदितु.
+
+भारत! वीर! कौंतेय! नन्न ई दर्शनवु निनगॆ मंगळवन्नुंटुमाडलि. नन्न भ्रातृत्ववन्नु गौरविसि वरवन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +202,11 @@ O best of Kurus, do not tell any one that I abide here. O thou of great strength
 Do thou with fraternal feeling ask of me a boon, O Bharata. If this be thy wish, that going to Varanavata, I may destroy the insignificant sons of Dhritarashtra--even this will I immediately do. Or if this be thy wish that, that city may be ground by me with rocks, or that I may bind Duryodhana and bring him before thee, even this will I do to-day, O thou of mighty strength.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हस्तिनापुरक्कॆ होगि क्षुद्र धार्तराष्ट्ररन्नु संहरिसबेकॆंदरॆ अदन्नू माडुत्तेनॆ. अथवा बंडॆयिंद आ नगरवन्नु ध्वंसगॊळिसुत्तेनॆ. महाबल! इंदु नीनु बयसिदुदन्नु नानु माडिकॊडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातृत्वं त्वं पुरस्कृत्य वरं वरय भारत।  
@@ -217,6 +253,13 @@ Do thou with fraternal feeling ask of me a boon, O Bharata. If this be thy wish,
 Vaisampayana said, "Hearing those words of that high-souled one, Bhimasena with a cheerful heart answered Hanuman, saying, 'O foremost of monkeys, I take all this as already performed by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मन मातुगळन्नु केळिद भीमसेननु ऒळगिंदॊळगे संतोषगॊंडु हनुमंतनिगॆ उत्तरिसिदनु:
+
+“वानर पुंगव! ननगॆ नीनु ईगागले इल्लवन्नू माडिद्दीयॆ. महाबाहो! निनगॆ मंगळवागलि! नन्नन्नु क्षमिसु. नन्नमेलॆ निन्न करुणॆयिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनस्तु तद् वाक्यं श्रुत्वा तस्य महात्मनः।  
@@ -244,6 +287,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Good happen to thee. O mighty-armed one! I ask of thee this,--be thou well pleased with me. O powerful one, on thy having become our protector, the Pandavas have found help. Even by thy prowess shall we conquer all foes."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नंथ वीरनल्लि अनाथराद पांडवरॆल्लरू नाथनन्नु पडॆदिद्दारॆ. निन्न तेजस्सिनिंदले नावु ऎल्ल शत्रुगळन्नू जयिसुत्तेवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सनाथाः पाण्डवाः सर्वे त्वया नाथेन वीर्यवन्।  
@@ -267,6 +315,11 @@ Good happen to thee. O mighty-armed one! I ask of thee this,--be thou well pleas
 <details><summary>Ganguli</summary>
 
 Thus addressed, Hanuman said unto Bhimasena, 'From fraternal feeling and affection, I will do good unto thee, by diving into the army of thy foes copiously furnished with arrows and javelins. And, O highly powerful one, O hero, when thou shall give leonine roars, then shall I with my own, add force to shouts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेन ई मातुगळिगॆ हनुमंतनु हेळिदनु: “निन्नल्लिरुव भ्रातृत्व मत्तु स्नेहदिंद निनगॊंदु प्रियवादुदन्नु माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +350,13 @@ Thus addressed, Hanuman said unto Bhimasena, 'From fraternal feeling and affecti
 <details><summary>Ganguli</summary>
 
 Remaining on the flagstaff of Arjuna's car will I emit fierce shouts that will damp the energy of thy foes. Thereby ye will slay them easily.' Having said this unto Pandu's son, and also pointed him out the way. Hanuman vanished at that spot."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळ सेनॆयन्नु बाण मत्तु ईटिगळिंद आक्रमण माडिदाग महाबल वीर नीनु सिंहनादवन्नु माडिदाग नानू कूड दॊड्डदागि निन्न कूगिगॆ तक्कुदागि कूगुत्तेनॆ.
+
+विजय अर्जुनन ध्वजदल्लिद्दुकॊंडु निन्न शत्रुगळल्लि भयवन्नुंटुमाडुवंतॆ घर्जिसुत्तेनॆ” ऎंदु हेळि अल्लिये अंतर्धाननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

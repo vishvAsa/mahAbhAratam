@@ -14,6 +14,11 @@ title_full = "217 अग्निका अंगिराको अपना �
 
 अग्निका अंगिराको अपना प्रथम पुत्र स्वीकार करना तथा अंगिरासे बृहस्पतिकी उत्पत्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु केळलु मार्कंडेयनु अग्नि मत्तु स्कंदर कुरितु कथॆयन्नु प्रारंभिसिदुदु (1-8). अग्नियन्नु अंगिरसनु तन्न औरसपुत्रनन्नागि स्वीकरिसिदुदु (9-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "217 अग्निका अंगिराको अपना �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मसंयुक्त ई शुभ कथॆयन्नु केळिद धर्मराजनु आ तपस्विनि ऋषि मार्कंडेयनन्नु पुनः प्रश्निसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "The virtuous king Yudhishthira, having listened to this excellent religious discourse, again addressed himself to the rishi Markandeya saying, 'Why did the fire-god hide himself in water in olden times, and why is it that Angiras of great splendour officiating as fire-god, used to convey oblations during his dissolution.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “याव कारणक्कागि हिंदॆ अग्नियु वनक्कॆ होदनु मत्तु आ महानृषि अंगिरसनु अग्नियिल्लदिरुवाग अग्नियागि हविस्सुगळन्नु कॊंडॊय्युववनादनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -101,6 +116,11 @@ _युधिष्ठिरने पूछा—_ मुने! पूर्�
 There is but one fire, but according to the nature of its action, it is seen to divide itself into many.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु ऒब्बने आगिद्दरू कर्मगळल्लि बहुवागि काणुत्ताने. भगवन्! इदर कुरितु ऎल्लवन्नू तिळियलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निर्यदा त्वेक एव बहुत्वं चास्य कर्मसु।  
@@ -131,6 +151,11 @@ There is but one fire, but according to the nature of its action, it is seen to 
 O worshipful sir, I long to be enlightened on all these points,--How the Kumara was born, how he came to be known as the son of Agni (the fire-god) and how he was begotten by Rudra or Ganga and Krittika.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुमारनु हेगॆ हुट्टिदनु? अवनु रुद्र, गंगॆ मत्तु कृत्तिकॆयरल्लि हुट्टिदरू अग्निय मगनु हेगादनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुमारश्च यथोत्पन्नो यथा चाग्नेः सुतोऽभवत्।  
@@ -155,6 +180,11 @@ O worshipful sir, I long to be enlightened on all these points,--How the Kumara 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भार्गवनंदन! इदन्नु निन्निंद केळलु बयसुत्तेनॆ. महामुने! कुतूहलवुंटागिरुवुदरिंद नडॆदंतॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -190,6 +220,11 @@ O worshipful sir, I long to be enlightened on all these points,--How the Kumara 
 <details><summary>Ganguli</summary>
 
 O noble scion of Bhrigu's race, I desire to learn all this accurately as it happened. O great muni, I am filled with great curiosity.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “हेगॆ सिट्टागि अग्नियु तपस्सन्नु तपिसलु वनक्कॆ तॆरळिदनु, हेगॆ भगवान् अंगिरसनु हळॆय अग्निगिंतलू हॆच्चिन स्वप्रभॆयिंद सुडुत्ता कत्तलॆयन्नु नाशपडिसुत्ता स्वयं अग्नियादनु मत्तु महाभाग हव्यवाहननु आश्रमदल्लिरुवाग अवनंतॆये आगि हेगॆ सर्व जगत्तन्नू प्रकाशिसिदनु ऎन्नुवुदर कुरिताद ई पुरातन इतिहासवन्नु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +309,13 @@ Markandeya replied, 'In this connection this old story is cited by the learned, 
 He was greatly depressed, but did not know what to do.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु तपस्सन्नु आचरिसिदनु. अन्य तपस्विय[^bmr_03_207_207_1] (अंगिरसन) तेजस्सिनिंद तुंबा संतप्तनागि आ तेजस्वियु एनु योचिसबेकॆंदु तिळियदादनु.
+
+[^bmr_03_207_207_1]: हिंदॆ अंगिरस महर्षियु आश्रमस्थनागि उत्तमोत्तम तपस्सन्नाचरिसलु अवनु अग्नियन्नू मीरिसुव तेजोवंतनादनु. अदे समयदल्लि नीरिनल्लि कुळितु तपस्सन्नाचरिसुत्तिद्द अग्नियु तन्न तेजस्सन्नु कळॆदुकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपश्चरंस्तु हुतभुक् संतप्तस्तस्य तेजसा।  
@@ -298,6 +340,11 @@ He was greatly depressed, but did not know what to do.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग भगवान् हव्यवाहननु “ई लोकगळिगॆ ब्रह्मनु अन्य अग्नियन्नु (अंगिरसन रूपदल्लि) कॊट्टिद्दानॆ. नानु तपस्सन्नु तपिसुत्तिरुवाग नन्न अग्नित्ववु नष्टवायितु. नानु हेगॆ पुनः अग्नियागबहुदु” ऎंदु चिंतिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +405,11 @@ Then that adorable god thought within himself, 'Brahma has created another fire-
 As I have been practising austerities, my services as the presiding deity of fire have been dispensed with; and then he considered how he could re-establish himself as the god of fire. He beheld the great muni giving heat to the whole universe like fire, and approached him slowly with fear. But Angiras said to him, 'Do thou quickly re-establish yourself as the fire animating the universe, thou art well-known in the three stable worlds and thou wast first created by Brahma to dispel darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति चिंतॆयल्लिद्द अग्नियु लोकगळन्नु सुडुत्तिद्द महामुनियन्नु निधानवागि भयदिंद काणलु, अंगिरसनु अवनिगॆ ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोपासर्पच्छनैर्भीतस्तमुवाच तदाङ्गिराः ॥ १२ ॥  
@@ -392,6 +444,11 @@ As I have been practising austerities, my services as the presiding deity of fir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अग्नि! लोकभावन! शीघ्रवागि नीनु निन्न हिंदिन अग्नित्ववन्नु पडॆदुको! मूरु लोकगळल्लिरुव स्थावर जंगमगळिगॆ नीनु तिळिदवनागिद्दीयॆ. कत्तलॆयन्नु होगलाडिसलु अग्नि! ब्रह्मनु मॊदलु निन्नन्नु सृष्टिसिदनु. रात्रियन्नु कळॆयुववने! शीघ्रवागि निन्न स्थानवन्नु हिंदॆ पडॆदुको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमग्निः प्रथमं सृष्टो ब्रह्मणा तिमिरापहः।  
@@ -422,6 +479,11 @@ As I have been practising austerities, my services as the presiding deity of fir
 Do thou, O destroyer of darkness, quickly occupy thine own proper place.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “लोकदल्लि नन्न कीर्तियु नष्टवागि नीनु हुताशननागिद्दीयॆ. जनरु निन्नन्ने पावकनॆंदु तिळिदिद्दारॆ. नन्नन्नल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नष्टकीर्तिरहं लोके भवान् जातो हुताशनः।  
@@ -445,6 +507,11 @@ _अग्निदेव बोले—_ मुने! संसारमे�
 <details><summary>Ganguli</summary>
 
 Agni replied, 'My reputation has been injured now in this world. And thou art become the fire-god, and people will know thee, and not me, as fire. I have relinquished my god-hood of fire, do thou become the primeval fire and I shall officiate as the second or Prajapatyaka fire.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु अग्नित्ववन्नु तॊरॆयुत्तेनॆ. नीनु प्रथम अग्नियागु. नानु प्राजापत्यकनॆंब ऎरडनॆय अग्नियागुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -483,6 +550,13 @@ Agni replied, 'My reputation has been injured now in this world. And thou art be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंगिरसनु हेळिदनु: “प्रजॆगळन्नु स्वर्गक्कॆ तॆगॆदुकॊंडु होगुव पुण्यवन्नु नीने माडु. कत्तलॆयन्नु हरिसुव अग्नियू नीने आगु. अग्नि देव! नन्नन्नु निन्न  प्रथम पुत्रनन्नागिसिको[^bmr_03_207_207_2]!””
+
+[^bmr_03_207_207_2]: “निन्न अनुग्रहदिंद ननगॊब्ब मगनागलि. नन्न पुत्रनू नाने आगिरुवुदरिंद नानू निन्न पुत्रनादंतागुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरु पुण्यं प्रजास्वर्ग्यं भवाग्निस्तिमिरापहः।  
@@ -516,6 +590,11 @@ _अङ्गिराने कहा—_ अग्निदेव! आप प�
 <details><summary>Ganguli</summary>
 
 Angiras replied, 'Do thou become the fire-god and the destroyer of darkness and do thou attend to thy sacred duty of clearing people's way to heaven, and do thou, O lord, make me speedily thy first child.' Markandeya continued, 'Hearing these words of Angiras, the fire-god did as desired, and, O king, Angiras had a son named Vrihaspati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “राजन्! अंगिरसन ई मातन्नु केळि जातवेदनु हागॆये माडिदनु. मत्तु अंगिरसनु बृहस्पति ऎंब हॆसरिन मगनन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -555,6 +634,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 Knowing him to be the first son of Angiras by Agni, the gods, O Bharata, came and enquired about the mystery. And thus asked by the gods he then enlightened them, and the gods then accepted the explanation of Angiras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अग्नियिंद अंगिरसन प्रथम मगनु हुट्टिदनॆंदु तिळिद देवतॆगळु अदर कारणवन्नु तिळियलु बंदु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञात्वा प्रथमजं तं तु वह्नेराङ्गिरसं सुतम्।  
@@ -579,6 +663,13 @@ Knowing him to be the first son of Angiras by Agni, the gods, O Bharata, came an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु केळलु अवनु कारणवन्नु हेळिदनु. अंगिरसनु कॊट्ट उत्तरवन्नु देवतॆगळु स्वीकरिसिदरु[^bmr_03_207_207_3].
+
+[^bmr_03_207_207_3]: मत्तु अंगीरसन औरस पुत्र बृहस्पतियन्नु तम्म गुरुवन्नागि अंगीकरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -618,6 +709,11 @@ In this connection, I shall describe to thee religious sorts of fire of great ef
 [^g3_3_216_1_n4]: Portions of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहुसंख्यॆय कर्मगळिगॆ ब्राह्मणगळल्लि गॊत्तुपडिसिद महाप्रभॆगळुळ्ळ नाना विधद अग्निगळ कुरितु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र नानाविधानग्नीन् प्रवक्ष्यामि महाप्रभान्।  
@@ -627,6 +723,11 @@ In this connection, I shall describe to thee religious sorts of fire of great ef
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अब मैं महान् कान्तिमान् विविध अग्नियोंका, जो ब्राह्मणग्रंथोक्त विधि-वाक्योंमें अनेक कर्मोंद्वारा विभिन्न प्रयोजनोंकी सिद्धिके लिये विख्यात हैं, वर्णन करूँगा॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगिरसोपाख्यानदल्लि इन्नूराएळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

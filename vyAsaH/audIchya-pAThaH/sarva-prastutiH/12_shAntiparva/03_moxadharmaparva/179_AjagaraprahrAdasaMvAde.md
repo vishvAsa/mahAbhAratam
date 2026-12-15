@@ -14,6 +14,11 @@ title_full = "179 प्रह्लाद और अवधूतका सं�
 
 प्रह्लाद और अवधूतका संवाद—आजगर-वृत्तिकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रह्राद मत्तु आजगर वृत्तियन्नाचरिसुत्तिद्द मुनिय संवाद (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "179 प्रह्लाद और अवधूतका सं�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O thou that art conversant with the conduct of men, tell me by what conduct a person may succeed in this world, freed from grief. How also should a person act in this world so that he may attain to an excellent end?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सदाचारवन्नु तिळिदिरुव पितामह! मनुष्यनु याव आचार-व्यवहारगळिंद शोकरहितनागि प्रपंचपर्यटन माडबल्लनु मत्तु याव कर्मवन्नु माडुवुदरिंद परम गतियन्नु हॊंदुत्तानॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,13 @@ _राजा युधिष्ठिरने पूछा—_ पिताम
 "Bhishma said, 'In this connection is cited the old story of the discourse between Prahlada and the sage Ajagara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद प्रह्राद[^bmr_12_172_172_1] मत्तु अजगर वृत्तिय मुनिय नडुविन संवादवन्नु उदाहरिसुत्तारॆ.
+
+[^bmr_12_172_172_1]: प्रह्लाद ऎंब पाठांतरविदॆ (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -100,6 +117,13 @@ _भीष्मजी कहते हैं—_ राजन्! इस वि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! प्रपंचपर्यटनॆ माडुत्तिद्द ओर्व सुदृढचित्त दुःख-शोकरहित मत्तु प्राज्ञसम्मत बुद्धिमान् ब्राह्मणनन्नु प्रह्रादनु केळिदनु: [^bmr_12_172_172_2]
+
+[^bmr_12_172_172_2]: कल्पचित्तमनामयम्।   (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -142,6 +166,11 @@ _भीष्मजी कहते हैं—_ राजन्! इस वि
 Once on a time king Prahlada of great intelligence questioned a wandering Brahmana of great intelligence and a cleansed and tranquil soul.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“स्वस्थ, शक्तिवंत, मृदु, दांत, कर्मारंभगळन्नु माडद, अनसूयक, सुंदरवागि मातनाडुव, बहुमत प्राज्ञनाद नीनु बालकनंतॆ लोकदल्लि संचरिसुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वस्थः शक्तो मृदुर्दान्तो निर्विधित्सोऽनसूयकः।  
@@ -179,6 +208,13 @@ _प्रह्लाद बोले—_ ब्रह्मन्! आप स�
 "Prahlada said, 'Freed from desire, with a cleansed soul, possessed of humility and self-restraint, without desire of action, free from malice, agreeable in speech, endued with dignity and intelligence and wisdom, thou livest (in simplicity) like a child. Thou never covetest any kind of gain, and never grievest at any kind of loss. Thou art always contented, O Brahmana, and dost not seem to regard anything in the world. While all other creatures are being borne away in the current of desire and passion, thou art perfectly indifferent to all acts appertaining to Religion, Profit, and Pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! नीनु याव लाभवन्नू बयसुत्तिल्ल मत्तु हानियादाग अदक्कागि शोकिसुवुदू इल्ल. नित्यतृप्तनागिरुव नीनु यावुदन्नू परिगणिसुवुदिल्ल. [^bmr_12_172_172_3]
+
+[^bmr_12_172_172_3]: किंचिदिव मन्यसे।   (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव प्रार्थयसे लाभं नालाभेष्वनुशोचसि।  
@@ -203,6 +239,13 @@ _प्रह्लाद बोले—_ ब्रह्मन्! आप स�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू कामाक्रोधादि प्रवाहदल्लि कॊच्चिकॊंडु होगुत्तिरुवाग नीनु अवुगळल्लि उदासीननंतिद्दु धर्मकामार्थकार्यगळल्लियू कूटस्थनंतॆ[^bmr_12_172_172_4] काणुत्तिरुवॆ.
+
+[^bmr_12_172_172_4]: निर्व्यापारनंतॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -232,6 +275,11 @@ _प्रह्लाद बोले—_ ब्रह्मन्! आप स�
 <details><summary>Ganguli</summary>
 
 Thou seemest to be in a state of quietude (without the possibility of agitation).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु धर्मार्थ संबंधी कार्यगळ अनुष्ठानमाडुत्तिल्ल मत्तु कामदल्लियू निन्न प्रवृत्तियिल्ल. नीनु इंद्रियगळ संपूर्ण विषयगळन्नू उपेक्षिसि साक्षियंतॆ मुक्तरूपदल्लि संचरिसुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +314,11 @@ Disregarding all objects of the senses, thou movest like an emancipated self, on
 "Bhishma continued, 'That intelligent Brahmana who was well-conversant with the duties of the world, thus questioned by Prahlada, answered him in sweet words of grave import. Behold, O Prahlada, the origin of creatures, their growth, decay, and death, are traceable to no (intelligible) cause. It is for this that I do not indulge in either joy or sorrow. All the propensities (for action) that exist in the universe may be seen to flow from the very natures of the creatures (to which they inhere).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! मुने! निन्न प्रज्ञॆयु ऎंथहुदु? नीनु एनन्नु अध्ययनमाडिरुवॆयॆंदु हीगिरुवॆ? निन्न वृत्तियु यावुदु? इल्लि ननगॆ श्रेयस्सन्नुंटुमाडुवुदु यावुदु ऎंदु निन्न मत? बेगने हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का नु प्रज्ञा श्रुतं वा किं वृत्तिर्वा का नु ते मुने।  
@@ -295,6 +348,11 @@ Disregarding all objects of the senses, thou movest like an emancipated self, on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रह्रादनु हीगॆ प्रार्थिसलु लोकधर्मद विधानवन्नु तिळिदिद्द मेधावी मुनियु मधुरवाद अर्थयुक्तवाद ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +391,11 @@ _भीष्मजी कहते हैं—_ राजन्! प्रह�
 All things (in the universe) are depended on their respective natures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रह्राद! नोडु! प्रपंचदल्लि भूतगळ उत्पत्ति, वृत्ति, अवनति मत्तु विनाश – इवुगळॆल्लवू कारणविल्लदॆये नडॆयुत्तवॆ. अदक्कागि नानु हर्षपडुवुदू इल्ल. व्यथॆपडुवुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य प्रह्राद भूतानामुत्पत्तिमनिमित्ततः ।  
@@ -369,6 +432,13 @@ All things (in the universe) are depended on their respective natures.
 Hence, I am not delighted with anything. Behold, O Prahlada, all kinds of union have an aptitude for disunion. All acquisitions are certain to end in destruction. Hence I never set my heart upon the acquisition of any object. All things possessed of attributes are certain to meet with destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वकृत कर्मानुसार उंटागिरुव स्वभावदिंदले प्राणिगळ वर्तमान प्रवृत्तिगळु प्रकटवागुत्तवॆ. आदुदरिंद समस्त प्रजॆगळू स्वभावदल्लिये तत्पररागिरुत्तारॆ. अवरिगॆ बेरॆ याव आश्रयवू इल्ल. ई रहस्यवन्नु तिळिदु मनुष्यनिगॆ यावुदे परिस्थितियल्लियू परितपिसबेकागिल्ल. [^bmr_12_172_172_5]
+
+[^bmr_12_172_172_5]: परितुष्ये (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावादेव संदृश्या वर्तमानाः प्रवृत्तयः।  
@@ -397,6 +467,11 @@ Hence, I am not delighted with anything. Behold, O Prahlada, all kinds of union 
 <details><summary>Ganguli</summary>
 
 What remains there for a person then to do who (like me) is conversant with both the origin and the end of things?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रह्राद! नोडु! संयोगगळु वियोगगळल्लिये कॊनॆगॊळ्ळुत्तवॆ. संचयगळॆल्लवू विनाशदल्लिये अंत्यवागुत्तवॆ. इदन्नु नोडि नन्न मनस्सु संयोग-संचयगळिंद दूरसरिदिदॆ. यावुदरल्लियू प्रवृत्तवागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +505,11 @@ What remains there for a person then to do who (like me) is conversant with both
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्व-रजो-तमोगुणयुक्तवाद भूतगळॆल्लवू अंत्यवागुवुदन्नु नोडुत्तिरुववनिगॆ मत्तु उत्पत्ति-निधनगळन्नु तिळिदिरुववनिगॆ इल्लि माडबेकाद कार्यवादरू एनु उळिदुकॊंडिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तवन्ति च भूतानि गुणयुक्तानि पश्यतः।  
@@ -460,6 +540,11 @@ What remains there for a person then to do who (like me) is conversant with both
 Of all things, large or small, born in the ocean of waters, the end is noticeable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महासागरदल्लि हुट्टि वासिसुत्तिरुव विशाल शरीरगळ तिमिंगिलगळू मत्तु सूक्ष्म क्रिमि-कीटगळू मत्तॆ मत्तॆ विनाशगॊळ्ळुवुदन्नु नानु नोडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलजानामपि ह्यन्तं पर्यायेणोपलक्षये ।  
@@ -488,6 +573,11 @@ Of all things, large or small, born in the ocean of waters, the end is noticeabl
 <details><summary>Ganguli</summary>
 
 I see also the death, which is manifest, O chief of Asuras, of all things, mobile and immobile, belonging to the land.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असुराधिप! भूमिय मेलिरुव स्थावर-जंगम प्राणिगळॆल्लवू मृत्युहॊंदुवुदन्नु नानु स्पष्टवागि नोडुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +612,11 @@ O best of Danavas, death comes in season unto even the strongest of winged creat
 Beholding all created things Possessed of knowledge, to be thus liable to be affected by death, and thinking all things to be possessed of the same nature, I sleep in peace without any anxiety of heart. If I get without trouble a copious repast, I do not scruple to enjoy it. On the other hand, I pass many days, together without eating anything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानवोत्तम! आकाशदल्लि संचरिसुव महाबलशाली पक्षिगळिगू कालानुक्रमवागि मृत्युवु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरिक्षचराणां च दानवोत्तम पक्षिणाम्।  
@@ -547,6 +642,11 @@ Beholding all created things Possessed of knowledge, to be thus liable to be aff
 Sometimes people feed me with costly viands in profusion, sometimes with a small quantity, sometimes with even less, and sometimes I get no food whatever. I sometimes eat only a portion of a grain; sometimes the dry sesame cakes from which the oil has been pressed out, I sometimes eat rice and other food of the richest kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि संचरिसुव चिक्क मत्तु दॊड्ड ज्योतिर्मय नक्षत्रगळू यथाकालदल्लि कॆळक्कॆ बीळुवुदु तोरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवि संचरमाणानि ह्रस्वानि च महान्ति च।  
@@ -566,6 +666,11 @@ Sometimes people feed me with costly viands in profusion, sometimes with a small
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु सर्व भूतगळू मृत्युविनिंद बंधितवागिरुवुदन्नु नोडुत्तेनॆ. इदक्कागिये तत्त्ववन्नु तिळिदु कृतकृत्यनागि ऎल्लदर कुरितु समान भाववन्निट्टुकॊंडु सुखवागि निद्रिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +702,11 @@ Sometimes people feed me with costly viands in profusion, sometimes with a small
 Sometimes I sleep on an elevated bedstead of the best kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैवेच्छॆयिंद आकस्मिकवागि हॆच्चिन आहारवु सिक्किदरॆ अष्टन्नू तिंदुबिडुत्तेनॆ. अदू सिक्कदिद्दरॆ अनेक दिवसगळ वरॆगॆ आहारविल्लदे मलगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमहान्तमपि ग्रासं ग्रसे लब्धं यदृच्छया।  
@@ -621,6 +731,13 @@ Sometimes I sleep on an elevated bedstead of the best kind.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ बहुगुणयुक्त समृद्ध मृष्टान्न भोजनवु दॊरॆयुत्तदॆ. कॆलवॊम्मॆ स्वल्पवे आहारवु दॊरॆयुत्तदॆ. कॆलवॊम्मॆ अत्यल्प आहारवु दॊरकिदरॆ इन्नु कॆलवॊम्मॆ आहारवे दॊरकुवुदिल्ल. [^bmr_12_172_172_6]
+
+[^bmr_12_172_172_6]: अशयंत्यपि (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +767,11 @@ Sometimes I sleep on an elevated bedstead of the best kind.
 <details><summary>Ganguli</summary>
 
 Sometimes I sleep on the bare ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॊम्मॆ काळिन किरुनुच्चन्ने तिन्नुत्तेनॆ. कॆलवॊम्मॆ ऎण्णॆतॆगॆद हिंडियन्ने तिन्नुत्तेनॆ. कॆलवॊम्मॆ शाल्यान्नादिगळन्नु तिन्नुत्तेनॆ. इन्नु कॆलवॊम्मॆ भक्षगळु दॊरकिदाग अवन्नू तिन्नुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,6 +805,11 @@ Sometimes I sleep on the bare ground.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ पर्यंकद मेलॆ मलगुत्तेनॆ. पुनः इन्नॊम्मॆ नॆलद मेलॆ मलगुत्तेनॆ. कॆलवॊम्मॆ मलगलु भवनगळल्लि प्रासादगळू दॊरॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शये कदाचित् पर्यङ्के भूमावपि पुनः शये।  
@@ -706,6 +833,11 @@ Sometimes I sleep on the bare ground.
 <details><summary>Ganguli</summary>
 
 Sometimes my bed is made within a fine palace or mansion. I am sometimes clad in rags, sometimes in sackcloth, sometimes in raiments of fine texture, sometimes in deer-skins, sometimes in robes of the costliest kind. I never reject such enjoyments as are consistent with virtue and as are obtained by me without effort.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारुमडियन्नुडुत्तेनॆ. सॆणबिन बट्टॆगळन्नु धरिसुत्तेनॆ. कॆलवॊम्मॆ रेष्मॆ वस्त्रगळन्नू, कॆलवॊम्मॆ मृगचर्मवन्नू धरिसुत्तेनॆ. कॆलवॊम्मॆ पीतांबरगळन्नू उडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -738,6 +870,11 @@ Sometimes my bed is made within a fine palace or mansion. I am sometimes clad in
 I do not, at the same time, strive for attaining such objects as are difficult of acquisition.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैवेच्छॆयिंद ननगॆ धर्मानुकूलवाद भोग्यपदार्थगळु दॊरकिदरॆ अवन्नु नानु द्वेषिसुवुदिल्ल. उपभोगिसुत्तेनॆ. अंथह भोग्यवस्तुगळन्नु नानु निरीक्षिसुवुदिल्ल. दुर्लभवाद भोग्यवस्तुगळन्नु पडॆदुकॊळ्ळलु ऎंदू बयसुवुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न संनिपतितं धर्म्यमुपभोगं यदृच्छया।  
@@ -768,6 +905,13 @@ I do not, at the same time, strive for attaining such objects as are difficult o
 <details><summary>Ganguli</summary>
 
 The rigid vow I have adopted is called Ajagara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु यावागलू शुचियागिद्दु, सुदृढवाद, अमृतरूपवाद, मंगळकरवाद, शोकरहितवाद, परिशुद्धवाद, अनुपमवाद, विद्वांसर अभिमतक्कॆ अनुगुणवाद, मूढरु अनुमोदिसद, मत्तु आचरिसलु कष्टसाध्यवाद आजगरव्रत[^bmr_12_172_172_7]वन्नु आचरिसुत्तेनॆ.
+
+[^bmr_12_172_172_7]: प्रयत्नवे इल्लदे जीविसुव हॆब्बाविन व्रतवन्नु होलुव व्रत, हॆब्बाविन व्रत. अजगर ऎंदरॆ हॆब्बावु. काडिनल्लि ऎल्लियो मरद कॆळगॆ हॆब्बावु बिद्दुकॊंडिरुत्तदॆ. स्थूलशरीरियाद अदु ऎल्लिगू होगदे यावागलू ऒंदे जागदल्लि मरद कॊरडिनंतॆये बिद्दुकॊंडिरुत्तदॆ. आदरॆ अदर परिसरदल्लि यावुदे प्राणियु सिक्किदरू अदन्नु बिडदे नुंगिबिडुत्तदॆ. आ प्राणियु यावाग बरुत्तदॆ, हेगॆ अदक्कॆ आहारवागुत्तदॆ ऎंब प्रतीक्षेयेनू अदक्किरुवुदिल्ल. अदृष्टायुक्तवागि यावुदादरू प्राणियु यावागलो बंदु आ हाविगॆ आहारवागुत्तदॆ. अदरंतॆ आचरिसुवुदक्कॆ आजगरव्रतवॆंदु हॆसरु (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -806,6 +950,11 @@ That vow can secure immortality. It is auspicious and griefless. It is incompara
 With a pure heart I conduct myself according to it. My mind never swerves from this vow. I have not swerved from the practices of my order. I am abstemious in everything. I know the past and the present. Divested of fear and wrath and cupidity and errors of judgment, I follow this vow with a pure heart. There are no restrictions in respect of food and drink and other objects of enjoyment for one practising this vow. As everything is dependent on destiny, there is no observance of the considerations of time and place for one like us. The vow I follow contributes to true happiness of the heart. It is never observed by those that are wicked. I follow it with a pure heart. Induced by cupidity, men pursue different kinds of wealth. If baffled in the pursuit, they become depressed by sorrow. Reflecting properly upon all this by the aid of my intelligence which has penetrated the truths of things, I follow this vow with a pure heart. I have seen persons in distress seeking, for the acquisition of wealth, the shelter of men, good and bad. Devoted to tranquillity, and with my passions under control, I follow this vow with a pure heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अचलित बुद्धियन्नु हॊंदि, स्वधर्मदिंद च्युतनागदे, प्रापंचिक विषयगळल्लि परिमितवाद व्यवहारवन्नु मात्रवे इट्टुकॊंडु, भय-अनुराग-लोभ मत्तु मोहगळिल्लदवनागि परमश्रेष्ठ परब्रह्मवन्नु तिळिदुकॊंडु परिशुद्धनागि ई आजगरव्रतवन्नु आचरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचलितमतिरच्युतः स्वधर्मात्  
@@ -834,6 +983,11 @@ With a pure heart I conduct myself according to it. My mind never swerves from t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई आजगर व्रतवु नन्न हृदयक्कॆ सुखवन्नु नीडुत्तिदॆ. इदरल्लि भक्ष्य-भोज्य, पेय मत्तु फल मॊदलादवुगळु दॊरॆयलु यावुदे नियत व्यवस्थॆयिरुवुदिल्ल. अनियतरूपदल्लि यावुदु सिक्किदरू अदरिंदले निर्वाहिसबेकागुत्तदॆ. ई व्रतदल्लि प्रारब्धद परिणामवन्नु अनुसरिसि देश मत्तु कालगळ विभागवु नियतवागिरुत्तदॆ. विषयलोलुप नीच मनुष्यनु ई व्रतवन्नु नडॆसलारनु. नानु पवित्र भावदिंद इदे व्रतवन्नु अनुसरिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -877,6 +1031,11 @@ Beholding, by the aid of truth, that happiness and misery, loss and gain, attach
 Divested of fear and attachment and errors of judgment and pride, and endued with wisdom, intelligence, and understanding, and devoted to tranquillity and hearing that large snakes without moving enjoy the fruit that comes to them of itself, I follow their practice with a pure heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु बेकु, अदु बेकु, ऎल्लवू बेकु ऎंदु तृष्णॆयिंद कूडिदवरन्नू, धनवु सिगदे इरुव कारणदिंद निरंतर विषादहॊंदुववर दशॆयन्नू चॆन्नागि नोडि तात्त्विक बुद्धियिंद संपन्ननाद नानु पवित्रभावदिंद ई आजगरव्रतवन्नु आचरिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमिदमिति तृष्णयाभिभूतं  
@@ -905,6 +1064,11 @@ Divested of fear and attachment and errors of judgment and pride, and endued wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धनक्कागि श्रेष्ठ पुरुषरू नीच पुरुषरन्नु आश्रयिसुवुदन्नु नोडि धनदल्लिरुव नन्न रुचियु प्रशांतवागिबिट्टिदॆ. आदुदरिंद नानु नन्न स्वरूपवन्नु पडॆदुकॊंडु सर्वथा शांतनागिबिट्टिद्देनॆ मत्तु पवित्रभावदिंद ई आजगर व्रतवन्नु पालिसुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -946,6 +1110,11 @@ Divested of fear and attachment and errors of judgment and pride, and endued wit
 Without restrictions of any kind in respect of bed and food, endued by my nature with self-restraint, abstemiousness, pure vow, truth, and purity of conduct, and without any desire to store (for future use) the rewards of action, I follow, with a delighted and pure heart, this vow. All causes of sorrow have fled from me in consequence of my having driven off the object of desire. Having received an accession of light, I follow this vow with a pure heart, for controlling my soul which is thirsty and unrestrained but which is capable (under proper culture) of depending upon itself (without the necessity of external objects to keep it engaged). Without paying any heed to the concerns towards which my heart, mind, words would like to lead me, and marking that the happiness which is connected with these is both difficult of acquisition and fleeting in respect of duration, I follow this vow with a pure heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुख-असुख, लाभ-हानि, अनुकूल-प्रतिकूल हागू जीवन-मरण – इवॆल्लवू दैवक्कॆ अधीनवागिवॆ. इदन्नु यथार्थरूपदल्लि तिळिदुकॊंडु नानु शुद्धभावदिंद ई आजगरव्रतवन्नु पालिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखमसुखमलाभमर्थलाभं  
@@ -974,6 +1143,11 @@ Without restrictions of any kind in respect of bed and food, endued by my nature
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न भय, राग, मोह मत्तु अभिमानगळु नष्टवागिबिट्टिवॆ. नानु धृति, मति, मत्तु बुद्धिसंपन्ननागि प्रशांतनागिबिट्टिद्देनॆ. प्रारब्धवश तानागिये नन्न समीप बरुव वस्तुवन्ने उपभोगमाडुववरन्नु नोडि नानु पवित्रभावदिंद ई आजगर व्रतवन्नु पालिसुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1007,6 +1181,11 @@ Without restrictions of any kind in respect of bed and food, endued by my nature
 <details><summary>Ganguli</summary>
 
 Learned men possessed of great intelligence, desirous of proclaiming their own feats, have while establishing their own theories and censuring those of others, said this and that on this topic which is incapable of being settled by disputation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ मलगिकॊळ्ळलु अथवा कुळितुकॊळ्ळलु नियत स्थानव्यावुदू इल्ल. नानु स्वभावतः दम, नियम, व्रत, सत्य मत्तु शौचाचार संपन्ननु. नन्न कर्मफलसंचयवु नाशवागिबिट्टिदॆ. नानु प्रसन्नतापूर्वकवागि पवित्रभावदिंद ई आजगर व्रतवन्नु पालिसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1049,6 +1228,13 @@ Learned men possessed of great intelligence, desirous of proclaiming their own f
 Foolish men fail to understand this vow in a proper light. I, however, see it to be destructive of Ignorance. Regarding it also as fraught with immortality and as a remedy against diverse kinds of evil, I wander among men, having subdued all faults and having freed myself from thirst (after worldly goods)!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखक्कॆ कारणवाद काम्यप्रयोजनगळिंद विरक्तराद आत्मनिष्ठ महापुरुषरन्नु नोडि नानु सुज्ञानवन्नु पडॆदुकॊंडिद्देनॆ. आसॆयिंद बद्धवागिरुव मत्तु चंचलवागिरुव मनस्सन्नु नियंत्रिसलोसुग नानु ई आजगर व्रतवन्नु पालिसुत्तिद्देनॆ. [^bmr_12_172_172_8]
+
+[^bmr_12_172_172_8]: अपगत (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपगतमसुखार्थमीहनार्थै-  
@@ -1089,6 +1275,13 @@ Foolish men fail to understand this vow in a proper light. I, however, see it to
 "Bhishma continued, 'That high-souled person who, having freed himself from attachments and divested himself of fear, cupidity; foolishness, and wrath, follows this Ajagara vow, or indulges in this sport, as it may be called, certainly succeeds in passing his days in great delight.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हृदयवन्नागली मनस्सन्नागली निरोधिसदे प्रियवन्नुंटुमाडुव विषयसुखगळिगागिये हातॊरॆयुववरन्नू मत्तु आ विषयसुखगळु अवरिगॆ लभिसदे इरुवुदन्नू, लभिसिदरू शाश्वतवागि उळियदे इरुवुदन्नू – ई ऎरडन्नु लक्ष्यविट्टु नोडुववनंतॆ नानु अवेक्षिसि इदक्कॆ औषधप्रायवागिरुव ई आजगरव्रतवन्नु पवित्रभावदिंद आचरिसुत्तिद्देनॆ. [^bmr_12_172_172_9]
+
+[^bmr_12_172_172_9]: न हृदयमनुरुध्य वाङ्मनो वा।   (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हृदयमनुरुध्य वाङ्‌मनो वा  
@@ -1124,6 +1317,11 @@ Foolish men fail to understand this vow in a proper light. I, however, see it to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म कीर्तियन्नु विस्तारगॊळिसुव बुद्धिवंतरु तम्म मत्तु इतरर अभिप्रायगळिंद गहनवाद ई व्रतद विषयवागि तर्क-वितर्कगळन्नु माडुत्ता इदु हीगॆये सरि, इदन्नु हीगॆये आचरिसबेकु ऎंदु तम्म विचारगळन्नु अल्लल्लि हेळिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुकथितमिदं हि बुद्धिमद्भिः  
@@ -1152,6 +1350,11 @@ Foolish men fail to understand this vow in a proper light. I, however, see it to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूर्खमनुष्यरु ई व्रतद नियमानुष्ठानगळन्नु केळिये प्रपातदल्लि बिद्दवरंतॆ भयगॊळ्ळुत्तारॆ. महाविद्वांसरु इदर विषयदल्लि बेरॆ अभिप्रायवुळ्ळवरागिद्दारॆ. इदु अज्ञाननाशकवॆंदू समस्त दोषगळिंद पारुमाडुवुदॆंदू नानु तिळिदिद्देनॆ. आदुदरिंद तृष्णादोषदिंद विमुक्तनागि नानु मनुष्यर मध्यॆ संचरिसुत्तेनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1186,6 +1389,11 @@ Foolish men fail to understand this vow in a proper light. I, however, see it to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “याव महापुरुषनु राग, भय, लोभ, मोह मत्तु क्रोधगळन्नु त्यजिसि ई आजगर व्रतवन्नु आचरिसुत्तानो अवनु ई प्रपंचदल्लि आनंददिंद विहरिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजगरचरितं व्रतं महात्मा  
@@ -1201,6 +1409,11 @@ _स खलु सुखी विचरेदिमं विहारम्_  
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ राजन्! जो महापुरुष राग, भय, लोभ, मोह और क्रोधको त्यागकर इस आजगर व्रतका पालन करता है, वह इस लोकमें सानन्द विचरण करता है॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि अजगरप्रह्लादसंवाद ऎन्नुव नूराऎप्पत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

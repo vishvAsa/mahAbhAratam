@@ -15,6 +15,11 @@ title_full = "047 पाण्डवोंके यहाँसे लौटे
 
 पाण्डवोंके यहाँसे लौटे हुए संजयका कौरवसभामें आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुरुसभॆगॆ संजयन आगमन मत्तु विषय प्रस्तावनॆ (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "047 पाण्डवोंके यहाँसे लौटे
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Thus conversing with Sanat-sujata and the learned Vidura, the king passed that night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ सनत्सुजात मत्तु धीमत विदुरनॊंदिगॆ राजनु मातुकथॆयन्नाडुत्तिरलु, रात्रियु कळॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And after the night had passed away, all the princes and chiefs, entered the court-hall with joyous hearts and desirous of seeing that Suta (who had returned).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ रात्रियु कळॆयलु ऎल्ल राजरू सूतनन्नु केळलु संतोषदिंद सभॆयन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यां रजन्यां व्युष्टायां राजानः सर्व एव ते।  
@@ -102,6 +117,11 @@ And after the night had passed away, all the princes and chiefs, entered the cou
 <details><summary>Ganguli</summary>
 
 And anxious to hear the message of Partha's, fraught with virtue and profit, all the kings with Dhritarashtra at their head, went to that beautiful hall. Spotlessly white and spacious, it was adorned with a golden floor. And effulgent as the moon and exceedingly beautiful, it was sprinkled over with sandal-water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थर धर्मार्थसंहित मातुगळन्नु केळलु बयसि ऎल्लरू धृतराष्ट्रनन्नु मुंदिट्टुकॊंडु शुभ राजसभॆयन्नु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +164,11 @@ And anxious to hear the message of Partha's, fraught with virtue and profit, all
 And it was spread over with excellent seats made of gold and wood, and marble and ivory. And all the seats were wrapped with excellent covers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ विस्तीर्ण सभॆगॆ बिळिय बण्णवन्नु बळिदिद्दरु. कनकराजिगळिंद अलंकरिसिद्दरु. चंद्रन प्रभॆयंतॆ सुंदर बॆळकुगळन्निट्टिद्दरु. गंधद नीरन्नु सिंपडिसिद्दरु. बंगारद मत्तु मरद आसनगळन्निरिसिद्दरु. दंत-अश्मसारगळिंद कूडिद वस्त्रगळन्नु हॊदॆसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुचिरैरासनैस्तीर्णां काञ्चनैर्दारवैरपि ।  
@@ -175,6 +200,11 @@ And it was spread over with excellent seats made of gold and wood, and marble an
 <details><summary>Ganguli</summary>
 
 And Bhishma and Drona and Kripa and Salya, and Kritavarman and Jayadratha, and Aswatthaman and Vikarna, and Somadatta and Vahlika and Vidura of great wisdom and Yuyutsu, the great car-warrior,--all these heroic kings in a body, O bull among the Bharatas, having Dhritarashtra at their head, entered that hall of great beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! भीष्म, द्रोण, कृप, शल्य, कृतवर्म, जयद्रथ, अश्वत्थाम, विकर्ण, सोमदत्त, बाह्लीक, महाप्राज्ञ विदुर, महारथि युयुत्सु मत्तु ऎल्ल शूर पार्थिवरू ऒट्टिगॆ धृतराष्ट्रन हिंदॆ शुभ सभॆयन्नु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +245,11 @@ And Bhishma and Drona and Kripa and Salya, and Kritavarman and Jayadratha, and A
 And Dussasana and Chitrasena, and Sakuni, the son of Suvala, and Durmukha and Dussaha, Karna and Uluka and Vivingsati,--these also, with Duryodhana, the wrathful king of the Kurus, at their head, entered that hall, O monarch, like the celestials forming the train of Sakra himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! दुःशासन, चित्रसेन, सौबल शकुनि, दुर्मुख, दुःस्सह, कर्ण, उलूक, विविंशतियरु अमर्षण कुरुराज दुर्योधननन्नु मुंदिट्टुकॊंडु सुररु शक्रसभॆयन्नु हेगो हागॆ सभॆयन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनश्चित्रसेनः शकुनिश्चापि सौबलः ॥ ८ ॥  
@@ -245,6 +280,11 @@ And Dussasana and Chitrasena, and Sakuni, the son of Suvala, and Durmukha and Du
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! परिघदंतॆ बाहुगळन्नुळ्ळ आ शूररु प्रवेशिसलु सभॆयु गिरिगळल्लि सिंहगळिरुव गुहॆयंतॆ शोभिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविशद्भिस्तदा राजञ्शूरैः परिघबाहुभिः ॥ १० ॥  
@@ -274,6 +314,11 @@ And Dussasana and Chitrasena, and Sakuni, the son of Suvala, and Durmukha and Du
 <details><summary>Ganguli</summary>
 
 And filled with these heroes possessed of arms like maces of iron, that hall looked, O king, like a mountain-cave filled with lions. And all these mighty bowmen, endued with great energy and blazing, with solar effulgence, entering the hall, seated themselves on those beautiful seats.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒट्टिगे शोभिसुत्तिद्द आ महेष्वासरु सभॆयन्नु प्रवेशिसि बॆलॆबाळुव आसनगळल्लि सूर्यवर्चसरंतॆ बॆळगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +354,13 @@ And filled with these heroes possessed of arms like maces of iron, that hall loo
 And after all those kings, O Bharata, had taken their seats, the orderly-in-waiting announced the arrival of the Suta's son, saying, 'Yonder cometh the car that was despatched to the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आ सर्व राजरु आसनगळल्लिरलु सूतपुत्रनु बंदिरुवुदन्नु द्वारपालकनु निवेदिसिदनु.
+
+“उत्तम सैंधव कुदुरॆगळन्नु कट्टिद रथदल्लि पांडवर कडॆ होगिद्द दूतनु अवसरदिंद बंदिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसनस्थेषु सर्वेषु तेषु राजसु भारत ॥ १२ ॥  
@@ -342,6 +394,11 @@ And after all those kings, O Bharata, had taken their seats, the orderly-in-wait
 <details><summary>Ganguli</summary>
 
 Our envoy hath returned quickly, by the aid of well-trained steeds of the, Sindhu breed.' And having approached the place with speed and alighted from the car, Sanjaya adorned with ear-rings entered that hall full of high-souled kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुंडलगळन्नु धरिसिद अवनु बेगनॆ रथदिंद इळिदु महात्म महीपालरिंद तुंबिद्द सभॆयन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -385,6 +442,11 @@ Our envoy hath returned quickly, by the aid of well-trained steeds of the, Sindh
 And the Suta said, 'Ye Kauravas, know that having gone to the Pandavas I am just returning from them. The sons of Pandu offer their congratulations to all the Kurus according to the age of each.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “कौरवरे! नानु पांडवर बळि होगि बंदिद्देनॆंदु तिळियिरि. अवरवर वयस्सिन प्रकार कुरुगळॆल्लरिगॆ पांडवरु प्रतिनंदिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तोऽस्मि पाण्डवान् गत्वा तं विजानीत कौरवाः।  
@@ -415,6 +477,11 @@ _संजयने कहा—_ कौरवो! आपको विदित 
 Having offered their respects in return, the sons of Pritha have saluted the aged ones, and those that are equal to them in years, and those also that are younger, just as each should, according to his years, be saluted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृद्धरन्नू, तम्म वयस्सिनवरन्नू वयस्सिगॆ तक्कंतॆ अभिवंदिसुत्तारॆ. सण्ण वयस्सिनवरन्नु वयस्सिगॆ तक्कंतॆ पार्थरु प्रतिपूजिसि अभिवादिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादयन्ति वृद्धांश्च वयस्यांश्च वयस्यवत्।  
@@ -441,6 +508,11 @@ Having offered their respects in return, the sons of Pritha have saluted the age
 Listen, ye kings, to what I, instructed before by Dhritarashtra, said to the Pandavas, having gone to them from this place.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवरे! धृतराष्ट्रन आज्ञॆयंतॆ ई मॊदले इल्लिंद होद नानु पांडुवरल्लिगॆ होगिबंदु एनु हेळलिरुवॆनो अदन्नु केळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाहं धृतराष्ट्रेण शिष्टः पूर्वमितो गतः।  
@@ -451,6 +523,11 @@ Listen, ye kings, to what I, instructed before by Dhritarashtra, said to the Pan
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पहले यहाँसे जाते समय महाराज धृतराष्ट्रने मुझे जैसा उपदेश दिया था, पाण्डवोंके पास जाकर मैंने वैसी ही बातें कही हैं। राजाओ! अब भगवान् श्रीकृष्ण और अर्जुनने जो धर्मके अनुकूल उत्तर दिया है, उसे आपलोग ध्यान देकर सुनें॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि संजयप्रत्यागमनदल्लि नल्वत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

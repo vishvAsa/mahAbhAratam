@@ -34,6 +34,11 @@ title_full = "152 कुरुक्षेत्रमें पाण्डव-
 "Vaisampayana said, 'King Yudhishthira then caused his troops to encamp on a part of the field that was level, cool, and abounding with grass and fuel. Avoiding cemeteries, temples and compounds consecrated to the deities, asylums of sages, shrines, and other sacred plots.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजा युधिष्ठिरनु समप्रदेशदल्लि, सुंदरवाद, साकष्टु नीरु मेवुगळिरुवल्लि, श्मशान, देवालय, महर्षिगळ आश्रम, तीर्थस्थानगळन्नु बिट्टु, तन्न सेनॆयन्नु बीडुबिडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देशे समे स्निग्धे प्रभूतयवसेन्धने।  
@@ -64,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Kunti's high-souled son, Yudhishthira, pitched his camp on a delightful, fertile, open and sacred part of the plain. And rising up, again, after his animals had been given sufficient rest, the king set out joyously surrounded by hundreds and thousands of monarchs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीपति कुंतीपुत्र युधिष्ठिरनु मंगळ, पुण्य, उप्पिल्लद प्रदेशदल्लि तन्न बिडारवन्नु माडिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +118,13 @@ Kunti's high-souled son, Yudhishthira, pitched his camp on a delightful, fertile
 And Kesava accompanied by Partha began to move about, scattering numerous soldiers of Dhritarashtra (kept as outposts).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वाहनगळु विश्रांतिपडॆदु सुखिगळाद नंतर, पुनः अल्लिंद हॊरटु नूरारु सहस्रारु पृथिवीपालरिंद आवृतनागि पुनः प्रयाणिसिदनु.
+
+पार्थनॊंदिगॆ केशवनु सुत्तु हाकि धार्तराष्ट्रन नूरारु गुप्तचारि सैनिक तुकडिगळन्नु ओडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्च पुनरुत्थाय सुखी विश्रान्तवाहनः।  
@@ -138,6 +155,11 @@ And Kesava accompanied by Partha began to move about, scattering numerous soldie
 <details><summary>Ganguli</summary>
 
 And Dhrishtadyumna of Prishata's race and that mighty car-warrior of great energy, viz., Yuyudhana, otherwise called Satyaki, measured the ground for the encampment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्षत धृष्टद्युम्ननु रथोदार प्रतापवान् युयुधान सात्यकियॊडनॆ शिबिरवन्नु कुरुक्षेत्रदल्लि सूपतीर्थ, शुद्ध नीरिन, कल्लु-कॆसरुगळिंद वर्जितवाद पुण्य हिरण्वती नदियवरॆगॆ अळॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +197,11 @@ And Dhrishtadyumna of Prishata's race and that mighty car-warrior of great energ
 And arrived, O Bharata, at the holy Hiranwati which flows through Kurukshetra, which was filled with sacred water, and whose bed was divested of pointed pebbles and mire, and which was regarded as an excellent tirtha, Kesava caused a moat to be excavated there, and for its protection stationed a sufficient number of troops with proper instructions. And the rules that were observed in respect of the tents of the high-souled Pandavas, were followed by Kesava in the matter of the tents he caused to be set up for the kings (that came as their allies).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि केशवनु ऒंदु कोडियन्नु तोडिसि, गुप्त उद्देशगळन्नु तिळिसि हेळि बलवॊंदन्नु इरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसाद्य सरितं पुण्यां कुरुक्षेत्रे हिरण्वतीम्।  
@@ -208,6 +235,13 @@ And arrived, O Bharata, at the holy Hiranwati which flows through Kurukshetra, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म पांडवर शिबिरगळिद्द हागॆ इतर नरेंद्ररिगू कूड केशवनु हेरळवागि नीरु-कट्टिगॆगळन्नू, कडुरक्षणॆगळन्नू, भक्ष्य-भोज्यादिगळन्नु ऒदगिसि नूरारु सहस्रारु शिबिरगळन्नु माडिसिदनु.
+
+राजेंद्र! अल्लल्लि प्रत्येक प्रत्येकवागि निर्मिसल्पट्टिद्द आ वैभवोपेत शिबिरगळु महीतलक्कॆ बंदिळिद विमानगळंतॆ शोभिसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभूततरकाष्ठानि दुराधर्षतराणि च ।  
@@ -238,6 +272,11 @@ And arrived, O Bharata, at the holy Hiranwati which flows through Kurukshetra, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नूरारु, वेतनगळन्नु पडॆद, प्राज्ञ शिल्पिगळिद्दरु. सविशारद, सर्वोपकरणयुक्त वैद्यरिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रासन् शिल्पिनः प्राज्ञाः शतशो दत्तवेतनाः।  
@@ -257,6 +296,11 @@ And arrived, O Bharata, at the holy Hiranwati which flows through Kurukshetra, w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिबिर शिबिरगळिगू राज युधिष्ठिरनु बेकादष्टु धनुस्सु-बाणगळन्नु, कवच-अस्त्रगळन्नु, जेनु-तुप्पगळन्नु, पर्वतगळंतॆ तोरुव राशिगट्टलॆ आहार पदार्थगळन्नु, साकष्टु नीरु, उत्तम हुल्लु, इद्दिलु-कट्टिगॆगळन्नु, महायंत्रगळन्नु, कब्बिणद बाण-तोमर-ईटि-कॊडलिगळन्नु, धनुस्सु-कवचादिगळन्नु, मनुष्यर ऎदॆगळन्नु सिंगरिसुव कवचगळन्नु कॊडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +367,11 @@ And, O monarch, costly tents, incapable of being attacked, apart from one anothe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मॊळॆगळिंद कूडिद लोहद हॊदिकॆगळन्नु हॊदिसिद, पर्वतगळंतॆ तोरुत्तिद्द, नूरारु सहस्रारु योधरॊंदिगॆ होराडबल्ल आनॆगळु अल्लि कंडुबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गजाः कण्टकसंनाहा लोहवर्मोत्तरच्छदाः ।  
@@ -351,6 +400,11 @@ And, O monarch, costly tents, incapable of being attacked, apart from one anothe
 <details><summary>Ganguli</summary>
 
 And learning that the Pandavas had encamped on that field, their allies, O Bharata, with their forces and animals, began to march thither.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पांडवरु अल्लि बीडुबिट्टिद्दारॆ ऎंदु तिळिदु अवर मित्ररु सेनॆगळॊंदिगॆ, वाहनगळॊंदिगॆ आ प्रदेशदल्लि बंदु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +437,11 @@ And learning that the Pandavas had encamped on that field, their allies, O Bhara
 And many kings who had practised Brahmacharya vows, drunk (consecrated) Soma and had made large presents to Brahmanas at sacrifices, came there for the success of the sons of Pandu.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचर्यवन्नु आचरिसिद, सोमवन्नु कुडिद, भूरिदक्षिणॆगळन्नित्त, महीक्षितरु पांडुपुत्रर जयक्कागि बंदु सेरिकॊंडरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरितब्रह्मचर्यास्ते सोमपा भूरिदक्षिणाः ।  
@@ -392,6 +451,11 @@ And many kings who had practised Brahmacharya vows, drunk (consecrated) Soma and
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जिन्होंने यथासमय ब्रह्मचर्यव्रतका पालन, यज्ञोंमें सोमरसका पान तथा प्रचुर दक्षिणाओंका दान किया था, ऐसे भूपालगण पाण्डवोंकी विजयके लिये कुरुक्षेत्रमें पधारे॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि सेनानिर्याण पर्वदल्लि कुरुक्षेत्रप्रवेशदल्लि नूरानल्वत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

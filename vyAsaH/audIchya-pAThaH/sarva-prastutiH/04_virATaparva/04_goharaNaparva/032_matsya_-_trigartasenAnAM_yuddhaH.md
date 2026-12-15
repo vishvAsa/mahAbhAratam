@@ -14,6 +14,11 @@ title_full = "032 मत्स्य तथा त्रिगर्तदेश
 
 मत्स्य तथा त्रिगर्तदेशीय सेनाओंका परस्पर युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विराट मत्तु सुशर्म सेनॆगळ नडुवॆ नडॆद युद्ध (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "032 मत्स्य तथा त्रिगर्तदेश
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Marching out of the city, those heroic smiters the Matsyas, arrayed in order of battle, overtook the Trigartas when the sun had passed the meridian.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “मत्स्यदेशद शूर योधरु नगरदिंद हॊरटु सैन्यव्यूहवन्नु रचिसिकॊंडु, हॊत्तु इळिदाग त्रिगर्तरन्नु तागिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And both excited to fury and both desirous of having the king, the mighty Trigartas and the Matsyas, irrepressible in battle, sent up loud roars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोपोद्रिक्तरू, गोवुगळ मेलॆ आशॆयुळ्ळवरू, युद्धोन्मत्तरू, महाबलरू आद आ त्रिगर्तरु मत्तु मत्स्यरु परस्पर गर्जनॆ माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते त्रिगर्ताश्च मत्स्याश्च संरब्धा युद्धदुर्मदाः।  
@@ -89,6 +104,11 @@ And both excited to fury and both desirous of having the king, the mighty Trigar
 <details><summary>Ganguli</summary>
 
 And then the terrible and infuriate elephants ridden over by the skilful combatants of both sides were urged on with spiked clubs and hooks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सैन्य विभाग प्रमुखरू कुशल गजारोहकरू एरि कुळित भयंकर मदगजगळु तोमरगळिंदलू अंकुशगळिंदलू प्रचोदितगॊंडवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +145,11 @@ And then the terrible and infuriate elephants ridden over by the skilful combata
 And the encounter, O king, that took place when the sun was low in the horizon, between the infantry and cavalry and chariots and elephants of both parties, was like unto that of old between the gods and the Asuras, terrible and fierce and sufficient for making one's hair stand on end and calculated to increase the population of Yama's kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! हॊत्तु इळियुव समयदल्लि अवर घोर मत्तु रोमांचकारि तुमुलयुद्धवु देवासुरर युद्धक्कॆ समानवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवासुरसमो राजन्नासीत् सूर्येऽवलम्बति ।  
@@ -150,6 +175,11 @@ And the encounter, O king, that took place when the sun was low in the horizon, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नॆलद धूळु मेलॆद्दितु; अदरिंदागि एनॊंदू गॊत्तागुत्तिरलिल्ल. सैन्यद धूळु कविद पक्षिगळु नॆलक्कॆ बिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यमभ्यापततां निघ्नतां चेतरेतरम् ।  
@@ -169,6 +199,11 @@ And the encounter, O king, that took place when the sun was low in the horizon, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रयोगिसुत्तिद्द बाणगळिंद सूर्यनु कण्मरॆयादनु. आकाशवु मिंचु हुळुगळिंद कूडिदंतॆ विराजिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -202,6 +237,13 @@ And the encounter, O king, that took place when the sun was low in the horizon, 
 And as the combatants rushed against one another, smiting and slashing, thick clouds of dust began to rise, so that nothing could be discovered. And covered with the dust raised by the contending armies, birds began to drop down on the earth. And the sun himself disappeared behind the thick cloud of arrows shot, and the firmament looked bright as if with myriads of the fireflies. And shifting their bows, the staves of which were decked with gold, from one hand to another, those heroes began to strike each other down, discharging their arrows right and left.
 
 And cars encountered cars, and foot-soldiers fought with foot-soldiers, and horse-men with horsemen, and elephants with mighty elephants. And they furiously encountered one another with swords and axes, bearded darts and javelins, and iron clubs. And although, O king, those mighty-armed warriors furiously assailed one another in that conflict, yet neither party succeeded in prevailing over the other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बलगै, ऎडगैगळिंद बाण बिडुत्तिद्द लोकप्रसिद्ध वीर बिल्गाररु बिद्दाग, चिन्नद हिंबागवुळ्ळ अवर बिल्लुगळु परस्पर तॊडरिकॊळ्ळुत्तिद्दवु.
+
+रथगळु रथगळन्नू, पदातिगळु पदातिगळन्नू, मावुतरु मावुतरन्नू, गजगळु महागजगळन्नू ऎदुरिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +283,13 @@ And cars encountered cars, and foot-soldiers fought with foot-soldiers, and hors
 And severed heads, some with beautiful noses, some with upper lips deeply gashed, some decked with ear-rings, and some divided with wounds about the well-trimmed hair were seen rolling on the ground covered with dust.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! कृद्धराद आ योधरु कत्तिगळिंदलू, पट्टिश, भर्जि, शक्ति, तोमरगळिंदलू युद्धदल्लि ऒब्बरन्नॊब्बरु हॊडॆदरु.
+
+परिघदंथह तोळुगळन्नुळ्ळ आ शूररु युद्धदल्लि कुपितरागि परस्पर हॊडॆदाडुत्तिद्दरू ऒंदु पक्षद शूररु मत्तॊंदु पक्षद शूररन्नु विमुखरागुवंतॆ माडलु समर्थरागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सादिनः सादिभिश्चैव गजैश्चापि महागजाः।  
@@ -271,6 +320,11 @@ And severed heads, some with beautiful noses, some with upper lips deeply gashed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मेल्दुटि हरिदुहोद, सुस्थितवाद मूगिन, अलंकृतवाद कूदलु कत्तरिसिहोद, कुंडल सहितवागि धूळु मुच्चिद रुंडगळु अल्लि कंडु बरुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +357,11 @@ And severed heads, some with beautiful noses, some with upper lips deeply gashed
 And soon the field of battle was overspread with the limbs of Kshatriya warriors, cut off by means of arrows and lying like trunks of Sala trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महायुद्धदल्लि बाणगळिंद तुंडुतुंडागि कत्तरिसिहोद क्षत्रियर देहगळु शालवृक्षद कांडगळंतॆ काणुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदृश्यंस्तत्र गात्राणि शरैश्छिन्नानि भागशः ॥ १३ ॥  
@@ -332,6 +391,11 @@ And soon the field of battle was overspread with the limbs of Kshatriya warriors
 <details><summary>Ganguli</summary>
 
 And scattered over with heads decked in ear-rings, and sandal-besmeared arms looking like the bodies of snakes, the field of battle became exceedingly beautiful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हाविन हॆडॆगळिगॆ समान चंदन लेपित बाहुगळिंदलू, कुंडलसहित तलॆगळिंदलू आ रणभूमियु तुंबिहोगित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +461,11 @@ And scattered over with heads decked in ear-rings, and sandal-besmeared arms loo
 <details><summary>Ganguli</summary>
 
 And as cars encountered cars, and horsemen encountered horsemen, and foot-soldiers fought with foot-soldiers, and elephants met with elephants, the frightful dust soon became drenched with torrents of blood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हरियुत्तिद्द रक्तदल्लि नॆलद धूळु अडगिहोयितु. अदरिंद घोरवू अपरिमितवू आद कॆसरुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +591,11 @@ But although those strong-armed combatants furiously fought with one another, ye
 And Satanika having slain a full hundred of the enemy and Visalaksha full four hundred, both those mighty warriors penetrated into the heart of the great Trigarta host. And having entered into the thick of the Trigarta host, those famous and mighty heroes began to deprive their antagonists of their senses by causing a closer conflict to set in--a conflict, in which the combatants seized one another by the hair and tore one another with their nails.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शतानीकनु नूरुमंदि शत्रुगळन्नू, विशालाक्षनु नानूरुमंदियन्नू कॊंदु आ इब्बरु महारथरु त्रिगर्तर महासेनॆयन्नु हॊक्करु. बहु रोषावेशदिंद केशाकेशियागि नखानखियागि शत्रुगळॊडनॆ कादाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतानीकः शतं हत्वा विशालाक्षश्चतुःशतम्।  
@@ -583,6 +657,11 @@ And Satanika having slain a full hundred of the enemy and Visalaksha full four h
 And eyeing the point where the cars of the Trigartas had been mustered in strong numbers, those heroes at last directed their attack towards it. And that foremost of car-warriors, king Virata also, with Suryadatta in his van and Madiraksha in his rear, having destroyed in that conflict five hundred cars, eight hundred horses, and five warriors on great cars, displayed various skilful manoeuvres on his car on that field of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु त्रिगर्तर रथसमूहवन्नु लक्षिसि नुग्गिदरु; अवर हिंदॆ सूर्यदत्तनू मदिराश्वनू होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लक्षयित्वा त्रिगर्तानां तौ प्रविष्टौ रथव्रजम्।  
@@ -615,6 +694,11 @@ And eyeing the point where the cars of the Trigartas had been mustered in strong
 And at last the king came upon the ruler of the Trigartas mounted on a golden chariot.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथ सेनानि विराटनु रथदल्लि कुळितु विविध मार्गगळल्लि संचरिसुत्त आ रणदल्लि ऐनूरु रथगळन्नु नाशमाडि, नूरु कुदरॆगळन्नू, ऐवरु महारथरन्नू कॊंदु, त्रिगर्तर राज सुशर्मन सुवर्णरथवन्नु ऎदुरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटस्तत्र संग्रामे हत्वा पञ्चशतान् रथान्।  
@@ -640,6 +724,11 @@ And at last the king came upon the ruler of the Trigartas mounted on a golden ch
 <details><summary>Ganguli</summary>
 
 And those high-souled and powerful warriors, desirous of fighting, rushed roaring against each like two bulls in a cow-pen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि महात्मरू, महाबलरू आद अवरिब्बरू होराडुत्ता, कॊट्टिगॆयल्लि ऎरडु गूळिगळु गर्जिसुवंतॆ परस्पर गर्जनॆ माडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -698,6 +787,11 @@ Then that bull among men, irrepressible in battle, Susarman, the king of the Tri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक आ रथिकरु रथगळल्लि कुळितु सुत्तलू तिरुगुत्त, मोडगळु मळॆय धारॆयन्नु करॆयुवंतॆ शीघ्र बाणगळन्नु सुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रथाभ्यां रथिनौ व्यतीयतुरमर्षणौ।  
@@ -721,6 +815,11 @@ Then that bull among men, irrepressible in battle, Susarman, the king of the Tri
 <details><summary>Ganguli</summary>
 
 Then those warriors excited to fury rushed against each other on their cars and began to shower their arrows upon each other like clouds pouring torrents of rain. And enraged with each other, those fierce warriors, both skilled in weapons, both wielding swords and darts and maces, then moved about (on the field of battle) assailing each other with whetted arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परस्पर अति कोपाविष्टरू असहनॆयुळ्ळवरू आद, खड्ग, शक्ति, गदॆगळन्नु धरिसिद अ अस्त्र विशारदरु हरित बाणगळन्नु प्रयोगिसुत्ता चलिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -748,6 +847,11 @@ Then those warriors excited to fury rushed against each other on their cars and 
 Then king Virata pierced Susarman with ten shafts and each of his four horses also with five shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर विराटराजनु सुशर्मनन्नु हत्तु बाणगळिंद घातिसिदनु; अवन नाल्कु कुदुरॆगळन्नु ऐदैदु बाणगळिंद भेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा सुशर्माणं विव्याध दशभिः शरैः।  
@@ -771,6 +875,11 @@ Then king Virata pierced Susarman with ten shafts and each of his four horses al
 <details><summary>Ganguli</summary>
 
 And Susarman also, irresistible in battle and conversant with fatal weapons, pierced king of Matsya with fifty whetted shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये, युद्धोन्मत्तनू, परमास्त्रविदनू आद सुशर्मनु मत्स्यराजनन्नु ऐवत्तु निशित बाणगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -804,6 +913,11 @@ And Susarman also, irresistible in battle and conversant with fatal weapons, pie
 And then, O mighty monarch, in consequence of the dust on the field of battle, the soldiers of both Susarman and Matsya's king could not distinguish one another.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धूळु मुसुकिद संजॆयल्लि मत्स्यराज सुशर्मर सेनॆगळु ऒंदन्नॊंदु आवरिसिकॊंडु परस्पर गुरुतिसलागुत्तिरलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सैन्यं महाराज मत्स्यराजसुशर्मणोः।  
@@ -813,6 +927,11 @@ And then, O mighty monarch, in consequence of the dust on the field of battle, t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! तदनन्तर सैनिकोंके पैरोंसे इतनी धूल उड़ी कि मत्स्यनरेश तथा सुशर्मा दोनोंकी सेनाएँ उससे आच्छादित हो गयीं और एक-दूसरेके विषयमें यह भी न जान सकीं कि कौन कहाँ क्या कर रहा है?॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि दक्षिणगोग्रहदल्लि विराटसुशर्मयुद्धदल्लि मूवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

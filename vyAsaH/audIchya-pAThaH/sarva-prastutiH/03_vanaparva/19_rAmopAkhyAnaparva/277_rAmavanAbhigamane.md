@@ -14,6 +14,11 @@ title_full = "277 श्रीरामके राज्याभिषेक�
 
 श्रीरामके राज्याभिषेककी तैयारी, रामवनगमन, भरतकी चित्रकूटयात्रा, रामके द्वारा खर-दूषण आदि राक्षसोंका नाश तथा रावणका मारीचके पास जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मरुदिनद उत्तम मुहूर्तदल्लि रामनिगॆ पट्टाभिषेक माडलु दशरथनु निर्धरिसि, राज्यदल्लि सिद्धतॆगळु नडॆयुवुदु (1-15). मंथरॆयिंद प्रचोदितळागि कैकेयियु हिंदॆ भरवसॆ नीडिद्द वरगळिगॆ दशरथनिंद रामनिगॆ हदिनाल्कु वर्षगळ वनवासवन्नू, भरतनिगॆ पट्टाभिषेकवन्नू केळिदुदु (16-25). रामनु तन्नन्नु अनुसरिसि बंद पत्नि सीतॆ मत्तु तम्म लक्ष्मणनॊडनॆ वनवासक्कॆ तॆरळिदुदु; पुत्रशोकदिंद दशरथन मरण; विषयवन्नु तिळिद भरतन क्रोध; अण्णनन्नु करॆतरलु अवनिद्दल्लिगॆ होगुवुदु; रामनु ऒप्पदिरलु नंदीग्रामदल्लि तपस्वियागिद्दु रामन परवागि राज्यभारवन्नु माडिदुदु (26-38). दंडकारण्यदल्लि शूर्पणखिय कारणदिंदागि रामनु खरनन्नू अवन हदिनाल्कु साविर राक्षस सेनॆयन्नू नाशगॊळिसिदुदु; विरूपगॊंड शूर्पणखियु रावणनल्लिगॆ होगि विषयवन्नु तिळिसलु सेडन्नु योचिसि रावणनु, हिंदॆ तन्न अमात्यनाद्द, रामन भयदिंदले जीविसुत्तिद्द मारीचनन्नु काणलु होदुदु (39-55).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "277 श्रीरामके राज्याभिषेक�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O adorable one, thou hast described to me in detail the history of the birth of Rama and others. I wish to learn the cause of their exile. Do thou, O Brahmana, relate why the sons of Dasaratha--the brothers Rama and Lakshmana--went to the forest with famous princess of Mithila.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नीनु ऒब्बॊब्बरागि रामादिगळ जन्मद कुरितु हेळिदॆ. ब्रह्म! अवनु वनक्कॆ प्रस्थानमाडलु कारणवेनॆंदु हेळुवुदन्नु केळबयसुत्तेनॆ.
+
+ब्रह्मन्! दशरथन मक्कळाद वीर अण्णतम्मंदिरु राम लक्ष्मणरु मत्तु यशस्विनी मैथिलियू याव कारणक्कागि काडिगॆ होदरु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +85,11 @@ _युधिष्ठिरने पूछा—_ ब्रह्मन्! �
 "Markandeya said, 'The pious king Dasaratha, ever mindful of the old and assiduous in religious ceremonies, was greatly pleased when these sons were born. And his sons gradually grew up in might and they became conversant with the Vedas together with all their mysteries, and with the science of arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “क्रियारति, धर्मपर मत्तु सततवू वृद्धर सेवॆयल्लि निरतनागिद्द नृप दशरथनु पुत्ररु हुट्टिदरॆंदु संतोषगॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातपुत्रो दशरथः प्रीतिमानभवन्नृप ।  
@@ -100,6 +117,13 @@ _मार्कण्डेयजीने कहा—_ राजन्! अ�
 And when after having gone through the Brahmacharyya vows the princes were married, king Dasaratha became happy and highly pleased.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महौजस पुत्ररु क्रमेणवागि बॆळॆदरु मत्तु अवुगळ रहस्यगळॊंदिगॆ वेदगळ मत्तु धनुर्वेदगळल्लि पारंगतरादरु.
+
+पार्थिव! ब्रह्मचर्यॆयन्नु आचरिसिद अवरु विवाहितरादरु. हीगादाग दशरथनु प्रीतिवंतनू सुखियू आदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रमेण चास्य ते पुत्रा व्यवर्धन्त महौजसः।  
@@ -125,6 +149,11 @@ And when after having gone through the Brahmacharyya vows the princes were marri
 <details><summary>Ganguli</summary>
 
 And the intelligent Rama, the eldest of them all, became the favourite of his father, and greatly pleased the people with his charming ways.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिरियवनु राम; अवनु प्रजॆगळन्नु रंजिसुत्तिदुदरिंद रामनॆंदादनु. आ धीमंतनु तन्न मनोहरत्वदिंद तंदॆय हृदयवन्नु तृप्तिपडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +185,11 @@ And the intelligent Rama, the eldest of them all, became the favourite of his fa
 <details><summary>Ganguli</summary>
 
 And then, O Bharata, the wise king, considering himself old in years took counsel with his virtuous ministers and spiritual adviser for installing Rama as regent of the kingdom. And all those great ministers were agreed that it was time to do so.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तनगॆ वयस्सागिदॆयॆंदु तिळिदु आ मतिवंत राजनु सचिवरु, धर्मज्ञरु, मत्तु पुरोहितरॊंदिगॆ मंत्रालोचनॆ माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +231,19 @@ And then, O Bharata, the wise king, considering himself old in years took counse
 <details><summary>Ganguli</summary>
 
 And, O scion of Kuru's race, king Dasaratha was greatly pleased to behold his son,--that enhancer of Kausalya's delight--possessed of eyes that were red, and arms that were sinewy. And his steps were like those of a wild elephant. And he had long arms and high shoulders and black and curly hair. And he was valiant, and glowing with splendour, and not inferior to Indra himself in battle. And he was well-versed in holy writ and was equal to Vrihaspati in wisdom. An object of love with all the people, he was skilled in every science. And with senses under complete control, his very enemies were pleased to behold him. And he was terror of the wicked and the protector of the virtuous. And possessed of intelligence and incapable of being baffled, he was victorious over all and never vanquished by any. And, O descendant of Kurus, beholding his son--that enhancer of Kausalya's joy--king Dasaratha became highly pleased. And reflecting on Rama's virtues, the powerful and mighty king cheerfully addressed the family priest, saying, 'Blessed be thou, O Brahmana!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ ऎल्ल मंत्रिसत्तमरू रामन अभिषेकद कालवु प्राप्तवागिदॆ ऎंदु अभिप्रायपट्टरु.
+
+आ लोहिताक्ष, महाबाहु, मत्तिनल्लिद्द आनॆय नडुगॆय, दीर्घबाहु, विशाल ऎदॆय, कप्पु गुंगुरु कूदलिन, श्रीयिंद बॆळगुत्तिद्दनु. वीर्य-बलगळल्लि शक्रन समननागिद्दु, मतियल्लि बृहस्पतिय समनागिद्दु, सर्वधर्मगळल्लि पारंगतनागिद्दनु.
+
+ऎल्ल प्रजॆगळू अवनल्लि अनुरक्तरागिद्दरु मत्तु अवनु सर्व विद्यॆगळ विशारदनागिद्दनु. जितेंद्रियनागिद्द अवनु शत्रुगळिगू कूड नोडलु मनोहरनागिद्दनु.
+
+कॆट्टवरन्नु नियंत्रिसुत्तिद्दनु, धर्मचारिगळन्नु रक्षिसुत्तिद्दनु, धृतिमंतनू अनाधृषनू आगिद्दनु मत्तु सोलन्नॆंदू पडॆयद विजयियागिद्दनु.
+
+कुरुनंदन! अंथह कौसल्यॆय आनंदवन्नु हॆच्चिसुत्तिद्द आ पुत्रनन्नु नोडि राजा दशरथनु अत्यंत संतोषपडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +305,13 @@ And, O scion of Kuru's race, king Dasaratha was greatly pleased to behold his so
 This night of the Pushya constellation will bring in a very auspicious conjunction. Let, therefore, materials be collected and let Rama also be invited. This Pushya constellation will last till tomorrow. And Rama, therefore, should be invested by me and my ministers as prince-regent of all my subjects!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामन गुणगळ कुरितु योचिसि आनंदिसुत्ता आ महातेजस्वि वीर्यवाननु पुरोहितरिगॆ हेळिदनु: “निमगॆ मंगळवागलि!
+
+ई रात्रि पुष्यवु पुण्ययोगदल्लिदॆ. संग्रहगळन्नु ऒंदुगूडिसि मत्तु रामनन्नु आमंत्रिसि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयंश्च महातेजा गुणान् रामस्य वीर्यवान्।  
@@ -290,6 +344,11 @@ This night of the Pushya constellation will bring in a very auspicious conjuncti
 "Meanwhile Manthara (the maid of Kaikeyi), hearing these words of the king, went to her mistress, and spoke unto her as was suited to the occasion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन ई मातुगळन्नु केळिद मंथरॆयु अदे समयदल्लि कैकेयिय बळिहोगि हीगॆंदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तद् राजवचनं प्रतिश्रुत्याथ मन्थरा।  
@@ -313,6 +372,11 @@ This night of the Pushya constellation will bring in a very auspicious conjuncti
 <details><summary>Ganguli</summary>
 
 And she said, 'Thy great ill-luck, O Kaikeyi, hath this day been proclaimed by the king! O unlucky one, mayst thou be bitten by a fierce and enraged snake of virulent poison!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कैकेयी! इंदु राजनु निनगॊंदु महा दौर्भाग्यवन्नु घोषिसिद्दानॆ. दुर्भगे! अती घोर विषसर्पवॊंदु सिट्टिनिंद निन्नन्नु कच्चुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +406,11 @@ Kausalya, indeed, is fortunate, as it is her son that is going to be installed o
 "Hearing these words of her maid, the slender-waisted and beautiful Kaikeyi put on all her ornaments, and sought her husband in a secluded place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार मगन पट्टाभिषेकवागलिदॆयो आ कौसल्यॆये सुभगॆ! यार मगनिगॆ राज्यदल्लि याव भागवू इल्लवो अंतह नीनु हेगॆ तानॆ सौभाग्यॆयागिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुभगा खलु कौसल्या यस्याःपुत्रोऽभिषेक्ष्यते।  
@@ -367,6 +436,11 @@ Kausalya, indeed, is fortunate, as it is her son that is going to be installed o
 <details><summary>Ganguli</summary>
 
 And with a joyous heart, and smiling pleasantly, she addressed these words to him with all the blandishments of love, 'O king, thou art always true to thy promises.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मातुगळन्नु अर्थमाडिकॊंड वेदियंतॆ सण्ण सॊंटद आ शुचिस्मितॆयु सर्वाभरणभूषितॆयागि उत्तम रूपदिंद बॆळगुत्ता एकांतदल्लि पतिय बळिसारि नगुत्ता प्रणयवन्नु नटिसुत्ता ई मधुर वाक्यगळन्नु हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +478,11 @@ And with a joyous heart, and smiling pleasantly, she addressed these words to hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“सत्यप्रतिज्ञनाद नीनु ऒम्मॆ नानु बयसिदुदन्नु कॊडुत्तेनॆ ऎंदु मातुकॊट्टिद्दॆ. राजन्! ईग अदन्नु माडि आ संकटदिंद बिडुगडॆ हॊंदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यप्रतिज्ञ यन्मे त्वं काममेकं निसृष्टवान्।  
@@ -435,6 +514,11 @@ And with a joyous heart, and smiling pleasantly, she addressed these words to hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “हेळु. निनगॆ वरवन्नु नीडुत्तेनॆ. नीनु बयसिदुदन्नु पडॆयुवॆ. याव अवध्यनन्नु वधिसबेकु? इंदु याव वधिसलर्हनादवनन्नु बिडुगडॆ माडबेकु? इंदु यारिगॆ धनवन्नु नीडुबेकु? अथवा यारिंद अदन्नु कसिदुकॊळ्ळबेकु? ब्राह्मणरद्दन्नु बिट्टु भूमियल्लिरुव ऎल्लवू नन्नदे संपत्तु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +562,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “अवन मातुगळन्नु केळि अवळु नराधिपनन्नु अप्पिकॊंडु, तन्न बलवन्नु अर्थमाडिकॊंडु अवनिगॆ हीगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तद्वचनमाज्ञाय परिगृह्य नराधिपम्।  
@@ -497,6 +586,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“रामनिगॆंदु कल्पिसिरुव पट्टाभिषेकवन्नु भरतनिगॆ दॊरॆयुवंतागलि. राघवनु वनक्कॆ होगलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +612,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! ई विप्रय दारुण मातन्नु केळि राजनु दुःखार्तनागि एनन्नू उत्तरिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद् राजा वचः श्रुत्वा विप्रियं दारुणोदयम्।  
@@ -537,6 +636,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न तंदॆयु मातुकॊट्टिद्दुदन्नु तिळिद वीर्यवान् रामनु धर्मात्म राजनु सत्यवंतनागिरलॆंदु वनक्कॆ तॆरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +667,11 @@ _राजाने कहा—_ प्रिये! यह तो बड़े
 Thou didst promise before to grant me an object of my desire. Do thou fulfil that promise now and save thyself from the sin of unredeemed pledge!' The king replied, saying, 'I will grant thee a boon. Ask thou whatever thou wishest! What man undeserving of death shall be slain today and who that deserves death is to be set at liberty? Upon whom shall I bestow wealth to-day, or whose wealth shall be confiscated? Whatever wealth there is in this world, save what belongeth to Brahmanas, is mine! I am the king of kings in this world, and the protector of all the four classes!
 
 Tell me quickly, O blessed lady, what that object is upon which thou hast set thy heart!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीमंत धनुष्मान् लक्षण मत्तु हागॆये पत्नि वैदेहि जनकात्मजॆ सीतॆयू कूड अवनन्नु अनुसरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +710,11 @@ Tell me quickly, O blessed lady, what that object is upon which thou hast set th
 Hearing these words of the king, and tying him fast to his pledge, and conscious also of her power over him, she addressed him in these words, 'I desire that Bharata be the recipient of that investiture which thou hast designed for Rama, and let Rama go into exile living in the forest of Dandaka for fourteen years as an ascetic with matted locks on head and robed in rags and deer-skins!' Hearing these disagreeable words of cruel import, the king, O chief of the Bharata race, was sorely afflicted and became utterly speechless! But the mighty and virtuous Rama, learning that his father had been thus solicited, went into the forest so that the king's truth might remain inviolate.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु वनक्कॆ होदनंतर राजा दशरथनु देहद कालपर्याय धर्मवन्नु अनुसरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वनं गते रामे राजा दशरथस्तदा।  
@@ -631,6 +745,11 @@ Hearing these words of the king, and tying him fast to his pledge, and conscious
 And, blessed be thou, he was followed by the auspicious Lakshmana--that foremost of bowmen and his wife Sita, the princess of Videha and daughter of Janaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु होदुदन्नु मत्तु राजनू कूड तीरिकॊंडिद्दुदन्नु तिळिसि भरतनन्नु करॆयिसि देवी कैकेयियु हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामं तु गतमाज्ञाय राजानं च तथागतम्।  
@@ -658,6 +777,11 @@ And after Rama had gone into the forest, king Dasaratha took leave of his body, 
 Thereupon the virtuous Bharata replied unto her saying, 'Thou hast done a wicked deed, having slain thy husband and exterminated this family from lust of wealth alone!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“दशरथनु स्वर्गस्थनागिद्दानॆ मत्तु राम लक्ष्मणरु वनदल्लिद्दारॆ. स्पर्धिगळिल्लदे क्षेमवाद ई विपुल राज्यवन्नु स्वीकरिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतो दशरथः स्वर्गं वनस्थौ रामलक्ष्मणौ।  
@@ -679,6 +803,13 @@ Thereupon the virtuous Bharata replied unto her saying, 'Thou hast done a wicked
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ धर्मात्मनु अवळिगॆ हेळिदनु: “निनगॆ धिक्कार! धनद आसॆयिंद नीनु पतियन्नु कॊंदु कुलवन्ने कित्तॊगॆदु क्रूर कार्यवन्नु माडिद्दीयॆ!
+
+कुलपांसनी! मात! नन्न तलॆयमेलॆ अपकीर्तियन्नु तंदु निन्न आसॆयन्नु तीरिसिकॊंडॆ!” ऎंदु हेळि तुंबा रोदिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -705,6 +836,11 @@ Thereupon the virtuous Bharata replied unto her saying, 'Thou hast done a wicked
 <details><summary>Ganguli</summary>
 
 Heaping infamy on my head, O accursed woman of our race, thou hast, O mother, attained this, thy object!' And having said these words, the prince wept aloud. And having proved his innocence before all the subjects of that realm he set out in the wake of Rama, desiring to bring him back.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल पुरजनर सान्निध्यदल्लि तन्न चारित्र्यवु शुद्धवादुदॆंदु प्रकटिसि, अवनन्नु हिंदॆ करॆतरुव आसॆयिंद तन्न अण्णन हिंदॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -735,6 +871,11 @@ Heaping infamy on my head, O accursed woman of our race, thou hast, O mother, at
 <details><summary>Ganguli</summary>
 
 And placing Kausalya and Sumitra and Kaikeyi in the vehicles at the van of his train, he proceeded with a heavy heart, in company with Satrughna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रामनन्नु हिंदॆ करॆतरुव आसॆयन्निट्टुकॊंडु सुदुःखितनागि कौसल्यॆ, सुमित्रा, मत्तु कैकेयियरन्नु यानगळल्लिरिसिकॊंडु शत्रुघ्नन सहित, वसिष्ठ-वामदेवरु, सहस्रारु विप्ररु मत्तु पौर-जानपदरॊंदिगॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -787,6 +928,11 @@ And he was accompanied by Vasishtha and Vamadeva, and other Brahmanas by thousan
 And he saw Rama with Lakshmana, living on the mountains of Chitrakuta with bow in hand and decked with the ornaments of ascetics. Bharata, however, was dismissed by Rama, who was determined to act according to the words, of his father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चित्रकूटदल्लि लक्ष्मणनॊंदिगिद्द तापसर अलंकारवन्नु धरिसिद्द धनुर्धर रामनन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददर्श चित्रकूटस्थं स रामं सहलक्ष्मणम्।  
@@ -816,6 +962,11 @@ And he saw Rama with Lakshmana, living on the mountains of Chitrakuta with bow i
 <details><summary>Ganguli</summary>
 
 And returning, Bharata ruled at Nandigrama, keeping before him, his brother's wooden sandals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय मातन्नु कारणवन्नागिट्टुकॊंड रामनिंद विसर्जिसल्पट्टु अवनु अवन पादुकॆगळन्नु मुंदिट्टुकॊंडु नंदिग्रामदल्लि राज्यभारवन्नु माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -850,6 +1001,11 @@ _उस समय श्रीरामचन्द्रजीने कहा�
 And Rama fearing a repetition of intrusion by the people of Ayodhya, entered into the great forest towards the asylum of Sarabhanga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पौरजानपदरु पुनः बरबहुदॆंदु शंकिसि रामनु शरभंगाश्रमद बळियिरुव महारण्यवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रामस्तु पुनराशङ्क्य पौरजानपदागमम् ।  
@@ -873,6 +1029,11 @@ And Rama fearing a repetition of intrusion by the people of Ayodhya, entered int
 <details><summary>Ganguli</summary>
 
 And having paid his respects to Sarabhanga, he entered the forest of Dandaka and took up his abode on the banks of beautiful river Godavari.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरभंगनन्नु सत्करिसि अवनु दंडकारण्यवन्नु सेरि, अल्लि रम्य गोदावरी नदी तीरदल्लि नॆलॆमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -900,6 +1061,11 @@ And having paid his respects to Sarabhanga, he entered the forest of Dandaka and
 And while living there, Rama was inveigled into hostilities with Khara, then dwelling in Janasthana, on account of Surpanakha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु अल्लि वासिसुत्तिरलु शूर्पणखिय मूलक जनस्थानदल्लि वासिसुत्तिद्द खरनॊंदिगॆ महा वैरवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसतस्तस्य रामस्य ततः शूर्पणखाकृतम्।  
@@ -925,6 +1091,13 @@ And while living there, Rama was inveigled into hostilities with Khara, then dwe
 <details><summary>Ganguli</summary>
 
 And for the protection of the ascetics the virtuous scion of Raghu's race slew fourteen thousand Rakshasas on earth, and having slain those mighty Rakshasas, Khara and Dushana, the wise descendant of Raghu once more made that sacred forest free from danger.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तापसरन्नु रक्षिसलॆंदु धर्मवत्सल राघवनु भुवियल्लिद्द हदिनाल्कु साविर राक्षसरन्नु संहरिसिदनु.
+
+महाबलशालिगळागिद्द दूषण मत्तु खररन्नु कूड संहरिसि धीमंत राघवनु आ धर्मारण्यक्कॆ क्षेमवन्नु मरळि तंदित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,6 +1130,11 @@ And for the protection of the ascetics the virtuous scion of Raghu's race slew f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ राक्षसरु हतरागलु, तुंडरिसिद मूगु तुटिगळ शूर्पणखियु पुनः तन्न अण्णन निवेशन लंकॆगॆ होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतेषु तेषु रक्षःसु ततः शूर्पणखा पुनः।  
@@ -976,6 +1154,11 @@ And for the protection of the ascetics the virtuous scion of Raghu's race slew f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुखद मेलॆल्ला ऒणगिद रक्तवुळ्ळ आ राक्षसियु दुःखमूर्छितळागि रावणन बळि सारि अण्णन पादगळ मेलॆ बिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1003,6 +1186,11 @@ And for the protection of the ascetics the virtuous scion of Raghu's race slew f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु हागॆ विकृतळादुदन्नु नोडिद रावणनु क्रोधमूर्छितनागि क्रोधदिंद हल्लुगळन्नु कडॆयुत्ता आसनदिंद मेलॆ हारि ऎद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां तथा विकृतां दृष्ट्‌वा रावणः क्रोधमूर्च्छितः।  
@@ -1022,6 +1210,11 @@ And for the protection of the ascetics the virtuous scion of Raghu's race slew f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आस्थानदिंद अमात्यरन्नु विसर्जिसि, एकांतदल्लि अवळिगॆ हेळिदनु: “भद्रे! नन्न कुरितु योचिसदे इद्द नन्नन्नु अवमानिसुव नन्न कुरितु योचिसदे इद्द यारिंद निनगॆ हीगायितु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1043,6 +1236,11 @@ And for the protection of the ascetics the virtuous scion of Raghu's race slew f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारु ताने तीक्ष्णवाद शूलवन्नु हिडिदु देहद ऎल्ल भागगळल्लि चुच्चिकॊंडिद्दानॆ? यारु ताने तन्न तलॆय हत्तिर बॆंकियन्नु हाकि विश्वासदिंद सुखनिद्रॆयन्नु माडुत्तिद्दानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कः शूलं तीक्ष्णमासाद्य सर्वगात्रैर्निषेवते।  
@@ -1062,6 +1260,11 @@ And for the protection of the ascetics the virtuous scion of Raghu's race slew f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु ताने अतीव विषद घोरतर हावन्नु कालिनिंद मुट्टिद्दानॆ? यारुतानॆ केसरि सिंहद कोरॆदाडॆगळन्नु हिडिदु निंतिद्दानॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1087,6 +1290,11 @@ And for the protection of the ascetics the virtuous scion of Raghu's race slew f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळुत्तिरुवाग रात्रि हॊत्तु ऒंदु पॊळ्ळु मरद ऒळगिनिंद बरुवंतॆ अवन देहद ऎल्ल रंध्रगळिंद बॆंकिय ज्वालॆगळु हॊरहॊम्मिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1116,6 +1324,11 @@ And for the protection of the ascetics the virtuous scion of Raghu's race slew f
 <details><summary>Ganguli</summary>
 
 "And after these Rakshasas had been slain, Surpanakha with mutilated nose and lips, repaired to Lanka--the abode of her brother (Ravana). And when that Rakshasa woman, senseless with grief and with dry blood-stains on her face, appeared before Ravana, she fell down at his feet. And beholding her so horribly mutilated, Ravana became senseless with wrath and grinding his teeth sprung up from his seat. And dismissing his ministers, he enquired of her in private, saying, 'Blessed sister, who hath made thee so, forgetting and disregarding me? Who is he that having got a sharp-pointed spear hath rubbed his body with it? Who is he that sleepeth in happiness and security, after placing a fire close to his head? Who is he that hath trodden upon a revengeful snake of virulent poison? Who indeed, is that person who standeth with his hand thrust into the mouth of the maned lion!' Then flames of wrath burst forth from his body, like those that are emitted at night from the hollows of a tree on fire. His sister then related unto him the prowess of Rama and the defeat of the Rakshasas with Khara and Dushana at their head. Informed of the slaughter of his relatives, Ravana, impelled by Fate, remembered Maricha for slaying Rama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनिगॆ अवन तंगियु रामन पराक्रम, खरदूषणरन्नू सेरि राक्षसर पराभव ऎल्लवन्नू हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1148,6 +1361,11 @@ And for the protection of the ascetics the virtuous scion of Raghu's race slew f
 And resolving upon the course he was to follow and having made arrangements for the government of his capital, he consoled his sister, and set out on an aerial voyage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एनु माडबेकॆंदु निर्धरिसि अवनु तन्न तंगियन्नु समाधानपडिसिदनु. नगरदल्लि व्यवस्थॆयन्नु विधिसि राजनु आकाशदल्लि नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निश्चित्य ततः कृत्यं स्वसारमुपसान्त्व्य च।  
@@ -1176,6 +1394,11 @@ And resolving upon the course he was to follow and having made arrangements for 
 <details><summary>Ganguli</summary>
 
 And crossing the Trikuta and the Kala mountains, he beheld the vast receptacle of deep waters--the abode of the Makaras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रिकूटवन्नू काल पर्वतवन्नू दाटि अवनु मकरगळु वासिसुत्तिद्द गंभीर महा सागरवन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1208,6 +1431,11 @@ And crossing the Trikuta and the Kala mountains, he beheld the vast receptacle o
 Then crossing the Ocean, the Ten headed Ravana reached Gokarna--the favourite resort of the illustrious god armed with the trident.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दशानननु अदन्नु दाटि महात्म शूलपाणिगॆ प्रियवाद अव्यग्र गोकर्ण स्थानक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमतीत्याथ गोकर्णमभ्यगच्छद् दशाननः ।  
@@ -1233,6 +1461,11 @@ Then crossing the Ocean, the Ten headed Ravana reached Gokarna--the favourite re
 And there Ravana met with his old friend Maricha who, from fear of Rama himself, had adopted an ascetic mode of life.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दशानननु हिंदॆ तन्न अमात्यनागिद्द, रामन भयदिंदले तापसियागि अल्लि वासिसुत्तिद्द मारीचन बळिबंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राभ्यगच्छन्मारीचं पूर्वामात्यं दशाननः ।  
@@ -1242,6 +1475,11 @@ And there Ravana met with his old friend Maricha who, from fear of Rama himself,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ रावण अपने भूतपूर्व मन्त्री मारीचसे मिला, जो श्रीरामचन्द्रजीके भयसे ही पहलेसे उस स्थानमें आकर तपस्या करता था॥५६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि रामवनाभिगमनदल्लि इन्नूराअरवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "189 शिखण्डीका विवाह तथा उस�
 
 शिखण्डीका विवाह तथा उसके स्त्री होनेका समाचार पाकर उसके श्वशुर दशार्णराजका महान् कोप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिखंडियु यौवनावस्थॆयन्नु पडॆयलु द्रुपदनिगॆ तन्न मगनॆंदु तिळिदुकॊंडिरुववनु स्त्रीयॆंदु तिळिदु चिंतिसलु, पत्निय सूचनॆयंतॆ अवळिगॆ विवाहयोग्य कन्यॆयन्नु हुडुकि, दाशार्णकन मगळन्नु सॊसॆयन्नागि स्वीकरिसिदुदु (1-11). विवाहद नंतर तानु मदुवॆयाद व्यक्तियु गंडल्ल, हॆण्णु ऎंदु तिळिद दाशार्णकन मगळु तंदॆगॆ विषयवन्न्नु हेळि कळुहिसलु दाशार्णकनु कोपगॊंडु द्रुपदनन्नु निंदिसि युद्धद बॆदरिकॆयन्नु हाकिदुदु (12-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "189 शिखण्डीका विवाह तथा उस�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Drupada, O chastiser of foes, bestowed great attention on everything in connection with that daughter of his, teaching her writing and painting and all the arts. And in arrows and weapons that child became a disciple of Drona. And the child's mother, of superior complexion, then urged the king (her husband) to find, O monarch, a wife for her, as if she were a son. Then Prishata, beholding that daughter of his to have attained the full development of youth and assured of her sex began to consult with his queen. And Drupada said, 'This daughter of mine that so enhanceth my woe, hath attained her youth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजेंद्र! द्रुपदनु तन्न स्वजनरल्लि बहळ सर्व यत्नगळन्नू माडिदनु. आग अवनु चित्रकलॆयल्लि मत्तु शिल्पकलॆयल्लि पारंगतनादनु. अवनु अस्त्रगळन्नु कलियलु द्रोणन शिष्यनू आदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,13 @@ _भीष्म कहते हैं—_ तदनन्तर द्रु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवन तायि वरवर्णिनियु राजनल्लि तन्न पुत्रनंतिद्द कन्यॆगॆ पत्नियन्नु हुडुकलु ऒत्तायिसिदळु.
+
+आग तन्न कन्यॆयु यौवनवन्नु पडॆदुदन्नु नोडि पार्षतनु आग अवळन्नु स्त्रीयॆंदु तिळिदु तन्न पत्नियॊंदिगॆ चिंतिसतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +116,11 @@ _भीष्म कहते हैं—_ तदनन्तर द्रु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “नन्न मगळु यौवनवन्नु पडॆदु नन्न शोकवन्नु हॆच्चिसिद्दाळॆ. शूलपाणिय वचनदंतॆ नानु इवळन्नु अडगिसिट्टॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कन्या ममेयं सम्प्राप्ता यौवनं शोकवर्धिनी।  
@@ -136,6 +158,13 @@ _द्रुपद बोले—_ देवि! मेरी यह कन्
 Concealed, however, she hath hitherto been by me at the words of the trident-bearing deity!' The queen replied, 'That, O great king, can never be untrue! Why, indeed, would the Lord of the three worlds say that would not occur? If it pleases thee, O king, I will speak, and listen to my words, and, O son of Prishata's race, having listened to me, follow thy own inclination!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज्ञि! अदु ऎंदू सुळ्ळागुवुदिल्ल! हेगॆ ताने त्रैलोक्यकर्तनु सुळ्ळु हेळियानु?”
+
+भार्यॆयु हेळिदळु: “राजन्! इष्टवादरॆ नानु हेळुवुदन्नु केळु. पृषतात्मज! नन्न मातन्नु केळि निन्न कार्यवन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तन्मिथ्या महाराज भविष्यति कथंचन।  
@@ -157,6 +186,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपते! इवनिगॆ विधिवत्तागि पत्नियन्नु पडॆयुव कार्यवन्नु माडोण. आग शिवन मातु सत्यवागुत्तदॆ ऎंदु नन्न बुद्धियु निश्चयिसिदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +215,11 @@ _रानीने कहा—_ महाराज! भगवान् शि�
 <details><summary>Ganguli</summary>
 
 Let the wedding of this child with a wife be caused to be performed carefully. The words of that god will be true. This is my certain belief!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ आ कार्यद कुरितु निश्चय माडिद दंपतिगळु दशार्णाधिपतिय मगळन्नु कन्यॆयन्नागि आरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +255,14 @@ Let the wedding of this child with a wife be caused to be performed carefully. T
 Then that royal couple, having settled their resolution of that affair, chose the daughter of the king of the Dasarnakas as their son's wife. After this, the royal Drupada, that lion among kings, having enquired about the purity of descent, of all the rulers of the earth, selected the daughter of the king of Dasarnakas for wife to Sikhandin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वान्राज्ञाः कुलतः संनिशाम्य।
+
+शिखंडिने वरयामास दारान्।।  
+आग राजा राजसिंह द्रुपदनु ऎल्ल राजकुलगळन्नु विचारिसि दाशार्णक नृपन तनुजॆयन्नु शिखंडिय पत्नियन्नागि वरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजा द्रुपदो राजसिंहः  
@@ -249,6 +296,11 @@ Then that royal couple, having settled their resolution of that affair, chose th
 He, who was called the king of the Dasarnakas was named Hiranyavarman; and he gave away his daughter to Sikhandin. And Hiranyavarman, the king of the Dasarnakas, was a powerful monarch, incapable of being easily vanquished. Incapable of being resisted, that high-souled monarch possessed a large army. And sometimes after the wedding, the daughter of Hiranyavarman, O best of monarchs, attained her youth while the daughter of Drupada also had attained hers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशार्णक नृपनु हिरण्यवर्मनॆंदु ख्यातनागिद्दनु. आ महीपालनु तन्न कन्यॆयन्नु शिखंडिगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यवर्मेति नृपो योऽसौ दाशार्णकः स्मृतः।  
@@ -268,6 +320,11 @@ He, who was called the king of the Dasarnakas was named Hiranyavarman; and he ga
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ राजनु दशार्णरिगॆ महा महीपतियागिद्दनु. हिरण्यवर्मनु दुर्धर्षनू, महासेननू, महामनस्वियू आगिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +353,13 @@ He, who was called the king of the Dasarnakas was named Hiranyavarman; and he ga
 And Sikhandin, after marriage, came back to Kampilya. And the former soon came to know that the latter was a woman like herself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! विवाहवु मुगिदनंतर आ कन्यॆयु कन्यॆ शिखंडिनियंतॆ यौवनवन्नु पडॆदळु.
+
+पत्नियन्नु माडिकॊंडु शिखंडियु कांपिल्य नगरक्कॆ हिंदिरुगिदनु. आदरॆ कॆल समय आ कन्यॆयु अवनु स्त्रीयॆंदु तिळियले इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृते विवाहे तु तदा सा कन्या राजसत्तम।  
@@ -322,6 +386,11 @@ And Sikhandin, after marriage, came back to Kampilya. And the former soon came t
 <details><summary>Ganguli</summary>
 
 And the daughter of Hiranyavarman, having ascertained that Sikhandin was really a woman, bashfully represented unto her nurses and companions everything about the so-called son of the king of the Panchalas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिखंडिनिय कुरितु गॊत्ताद नंतर हिरण्यवर्मन कन्यॆयु नाचिकॊळ्ळुत्ता शिखंडिनियु पंचालराजन मगळॆंदु तन्न दासियरिगू सखिगळिगू हेळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +430,11 @@ And the daughter of Hiranyavarman, having ascertained that Sikhandin was really 
 Then, O tiger among kings, those nurses of the Dasarnakas country were filled with great grief and sent emissaries unto their king. And those emissaries represented unto the king of the Dasarnakas everything about the imposture that had taken place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! आग दाशार्णिक दासियरु परम दुःखितरागि आर्तरागि विषयवन्नु अल्लिगॆ हेळिकळुहिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ता राजशार्दूल धात्र्यो दाशार्णिकास्तदा।  
@@ -398,6 +472,11 @@ Then, O tiger among kings, those nurses of the Dasarnakas country were filled wi
 And, thereupon, the king of the Dasarnakas was filled with wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कळुहिसिदवरु ऎल्लवन्नु – मोसवु हेगॆ नडॆयितो हागॆ - निवेदिसिदरु. आग पार्थिवनु कुपितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दशार्णाधिपतेः प्रेष्याः सर्वा न्यवेदयन्।  
@@ -423,6 +502,11 @@ And, thereupon, the king of the Dasarnakas was filled with wrath.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आदरॆ शिखंडियु पुरुषनंतॆये राजकुलदल्लि स्त्रीत्ववन्नु उल्लंघिसि संतोषदिंद ओडाडिकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिखण्ड्यपि महाराज पुंवद् राजकुले तदा।  
@@ -446,6 +530,11 @@ And, thereupon, the king of the Dasarnakas was filled with wrath.
 <details><summary>Ganguli</summary>
 
 Indeed, O bull of the Bharata race, Hiranyavarman, hearing the news after the expiry of a few days was much afflicted with wrath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! इदन्नु केळिद राजेंद्र हिरण्यवर्मनु रोषदिंद आर्तनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +562,11 @@ Indeed, O bull of the Bharata race, Hiranyavarman, hearing the news after the ex
 The ruler of the Dasarnakas then, filled with fierce wrath, sent a messenger to Drupada's abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तीव्रकोपसमन्वितनाद राजा दाशार्णकनु द्रुपदन निवेशनक्कॆ दूतनन्नु कळुहिसिकॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दाशार्णको राजा तीव्रकोपसमन्वितः।  
@@ -496,6 +590,11 @@ The ruler of the Dasarnakas then, filled with fierce wrath, sent a messenger to 
 <details><summary>Ganguli</summary>
 
 And the messenger of king Hiranyavarman, having alone approached Drupada, took him aside and said unto him in private, 'The king of the Dasarnakas, O monarch, deceived by thee and enraged, O sinless one, at the insult thou hast offered him, hath said these words unto thee,--Thou hast humiliated me!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिरण्यवर्मन दूतनु द्रुपदन बळि बंदु, ऒब्बनन्ने एकांतदल्लि करॆदु रहस्यदल्लि ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -529,6 +628,11 @@ And the messenger of king Hiranyavarman, having alone approached Drupada, took h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! अनघ! निन्निंद मोसगॊंडु, अपमानितनागि दाशार्णराजनु निनगॆ ई मातन्नु हेळिकळुहिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दाशार्णराजो राजंस्त्वामिदं वचनमब्रवीत् ।  
@@ -561,6 +665,13 @@ And the messenger of king Hiranyavarman, having alone approached Drupada, took h
 Without doubt it was not wisely done by thee! Thou hadst, from folly, solicited my daughter for thy daughter! O wicked one, reap now the consequence of that act of deception' I will now slay thee with all thy relatives and advisers! Wait a little!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नृपते! नन्नन्नु नीनु अपमानगॊळिसिद्दीयॆ. नीनु कॆट्ट सलहॆगळन्नु कॊट्टिद्दीयॆ. नन्न कन्यॆयन्नु निन्न कन्यॆगोस्कर मोसगॊळिसि तॆगॆदुकॊंडिद्दीयॆ.
+
+दुर्मते! इंदु आ मोसद फलवन्नु नीनु पडॆयुत्तीयॆ! निन्नन्नु निन्न जनरु अमात्यरॊंदिगॆ मुगिसिबिडुत्तेनॆ. स्थिरनागु!”””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवमन्यसे मां नृपते नूनं दुर्मन्त्रितं तव।  
@@ -572,6 +683,11 @@ Without doubt it was not wisely done by thee! Thou hadst, from folly, solicited 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘नरेश्वर! तुमने जो मेरा अपमान किया है, वह निश्चय ही तुम्हारे खोटे विचारका परिचय है। तुमने मोहवश अपनी पुत्रीके लिये मेरी पुत्रीका वरण किया था। दुर्मते! उस ठगी और वंचनाका फल अब तुम्हें शीघ्र ही प्राप्त होगा, धीरज रखो। मैं अभी सेवकों और मन्त्रियोंसहित तुम्हें जड़मूलसहित उखाड़ फेकता हूँ’॥२२-२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि हिरण्यवर्मदूतागमनदल्लि नूरातॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

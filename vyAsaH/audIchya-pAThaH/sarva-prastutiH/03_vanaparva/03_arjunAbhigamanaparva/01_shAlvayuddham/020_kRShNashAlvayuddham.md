@@ -20,6 +20,11 @@ title_full = "020 श्रीकृष्ण और शाल्वका भ�
 
 श्रीकृष्ण और शाल्वका भीषण युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हस्तिनापुरदिंद मरळिद कृष्णनु शाल्वनन्नु वधिसलु हॊरटिदुदु (1-13). कृष्ण-शाल्वर माया युद्ध (14-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "020 श्रीकृष्ण और शाल्वका भ�
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'When Salwa had left the city of the Anarttas, I returned to it, O king, on the completion of thy great Rajasuya sacrifice!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “नृपते! अनार्तनगरवु मुक्तवाद नंतर, निन्न महाक्रतु राजसूयदिंद नानु अल्लिगॆ हिंदिरुगि बंदॆ. महाराज! आग नानु सत्ववन्नु कळॆदुकॊंडिद्द द्वारकॆयन्नु, अदर स्वाध्याय वषट्कारगळु निंतिरुवुदन्नू, आभरणगळन्नु धरिसदे इद्द वरस्त्रीयरन्नू नोडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +110,11 @@ On my arrival I found Dwaraka shorn of its splendour, and, O great monarch, ther
 And alarmed by the aspect, I asked the son of Hridika saying, 'Why is it that the men and women of the city of the Vrishnis are so woe-begone, O tiger among men?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वारकॆय उपवनगळु गुरुतिसलागदंतिरुवुदन्नु नोडि शंकॆगॊळगागि नानु हृदिकात्मजनन्नु (कृतवर्मनन्नु) केळिदॆनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनभिज्ञेयरूपाणि द्वारकोपवनानि च ।  
@@ -125,6 +140,11 @@ And alarmed by the aspect, I asked the son of Hridika saying, 'Why is it that th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“वृष्णिपुरद नरनारियरु तुंबा अस्वस्थरागिरुवरंतॆ तोरुत्तिद्दारॆ! नरशार्दूल! इदु एकॆ ऎंदु केळलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्वस्थनरनारीकमिदं वृष्णिकुलं भृशम् ।  
@@ -144,6 +164,11 @@ And alarmed by the aspect, I asked the son of Hridika saying, 'Why is it that th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! नानु हीगॆ केळलु आ हार्दिक्यनु शाल्वनु पुरवन्नु मुत्तिगॆ हाकिदुदर मत्तु अवनिंद बिडुगडॆहॊंदिदुदर कुरितु विस्तारवागि हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +193,11 @@ And alarmed by the aspect, I asked the son of Hridika saying, 'Why is it that th
 <details><summary>Ganguli</summary>
 
 O thou best of kings thus asked the son of Hridika (Kritavarman) relate to me in detail the invasion of the city by Salwa, and his subsequent departure from it. And, O thou foremost of Bharatas, hearing all, even then I made up my mind to slay Salwa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवश्रेष्ठ! अदॆल्लवन्नू नानु संपूर्णवागि केळि, शाल्वराजन विनाशद कुरितु मनस्सु माडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +225,11 @@ O thou best of kings thus asked the son of Hridika (Kritavarman) relate to me in
 <details><summary>Ganguli</summary>
 
 And encouraging the citizens, O best of Bharatas, I cheerfully addressed king Ahuka, and Anakdundhuvi, and the chief heroes of the Vrishni race, saying, 'Do ye, O bulls among the Yadavas, stay in the city, taking every care, and know that I go to slay Salwa!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! अनंतर नानु पुरजनरन्नु मत्तु राज आहुकनन्नु, हागॆये अनकदुंदुभियन्नु, सर्व वृष्णिप्रवीररन्नु समाधानपडिसि संतोषदिंद हेळिदॆनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +267,11 @@ And encouraging the citizens, O best of Bharatas, I cheerfully addressed king Ah
 I return not to the city of Dwaravati without slaying him. I will again come to ye having compassed the destruction of Salwa together with his car of precious metals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“यादवर्षभरे! सदा नगरद रक्षणॆयल्लिये निरतरागिरि. शाल्वराजन विनाशक्कागि नानु हॊरडुत्तिद्देनॆ. अवनन्नु कॊल्लदॆये नानु द्वारवती नगरक्कॆ हिंदिरुगुवुदिल्ल ऎंदु तिळियिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाल्वराजविनाशाय प्रयातं मां निबोधत।  
@@ -255,6 +295,11 @@ I return not to the city of Dwaravati without slaying him. I will again come to 
 <details><summary>Ganguli</summary>
 
 Do ye strike up the sharp and middle and flat notes of the Dundhuvi so dreadful to foes!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शाल्वनॊंदिगॆ सौभनगरवन्नू नाशपडिसिये नानु निम्मन्नु पुनः नोडुत्तेनॆ. मूरू सामगळल्लि शत्रुभीषण दुंदुभियन्नु मॊळगिसि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +332,11 @@ Do ye strike up the sharp and middle and flat notes of the Dundhuvi so dreadful 
 And O thou bull of the Bharata race, thus adequately encouraged by me, those heroes cheerfully said unto me, 'Go and slay the enemies!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! नन्निंद यथावत्तागि आश्वासितराद आ वीररु ऎल्लरू संतोषदिंद “हॊरडु! शत्रुवन्नु कत्तरिसिहाकु!” ऎंदु ननगॆ कूगि हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते मयाऽऽश्वासिता वीरा यथावद् भरतर्षभ।  
@@ -314,6 +364,11 @@ And O thou bull of the Bharata race, thus adequately encouraged by me, those her
 <details><summary>Ganguli</summary>
 
 And thus receiving the benedictions of those warriors with glad hearts, and causing the Brahmanas to utter auspicious words and bowing down to the best of the regenerate ones, and to Siva also, I set out on my car unto which were yoked the horses Saivya, and Sugriva, filling all sides with the clatter (of my wheels) and blowing that best of conchs, the Panchajanya!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! नरव्याघ्र! आ प्रहृष्ट वीररिंद आशीर्वाद अभिनंदनॆगळन्नु पडॆदु, द्विजश्रेष्ठरु वाचनमाडिद नंतर, आहुकनिगॆ शिरसा प्रणमिसि, सैन्य-सुग्रीवरिंद कूडिद रथवन्नेरि, अदर शब्धवु दिक्कुगळल्लि मॊळगुत्तिरलु नन्न श्रेष्ठ शंख पांचजन्यवन्नु मॊळगिसुत्ता, विजयवन्ने गुरियन्नागिट्टुकॊंड, चतुरंग बलद महा सेनॆयिंद सुत्तुवरॆयल्पट्टु हॊरटॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +424,11 @@ And thus receiving the benedictions of those warriors with glad hearts, and caus
 And, O king, O tiger among men, accompanied by my redoubted and victorious army consisting of the four kinds of the forces so persevering in battle, I set out. And leaving many countries, and mountains, crowned with trees, and pieces of water, and streams, I at last arrived at the country of Matrikavarta.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळष्टु देशगळन्नू, गिरिगळन्नू, वनगळन्नू, सरोवरगळन्नू, झरिगळन्नू दाटि मार्त्तिकावतवन्नु तलुपिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समतीत्य बहुन् देशान् गिरींश्च बहुपादपान्।  
@@ -405,6 +465,11 @@ And, O king, O tiger among men, accompanied by my redoubted and victorious army 
 It is there, O thou tiger among men, that I heard that Salwa was coursing on his car of precious metals near the ocean, and I followed in his pursuit. And, O thou slayer of thy foes, having reached the main, Salwa on his car of costly metals was in the midst of the deep heaving with billows!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! अल्लि ननगॆ शाल्वनु नगरवन्नु बिट्टु, सौभवन्नेरि हत्तिरदल्लिये होगिद्दानॆ ऎंदु तिळियितु मत्तु नानु अवनन्नु हुडुकिकॊंडु हिंबालिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राश्रौषं नरव्याघ्र शाल्वं सागरमन्तिकात्।  
@@ -429,6 +494,11 @@ It is there, O thou tiger among men, that I heard that Salwa was coursing on his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुहन्! सागरतीरवन्नु सेरि, समुद्रद मध्यदल्लि महा अलॆगळिंद आवृत द्वीपदल्लि सौभवन्नेरि शाल्वनु इद्दानॆ ऎंदु तिळियितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +530,11 @@ It is there, O thou tiger among men, that I heard that Salwa was coursing on his
 And on seeing me from a distance, O Yudhishthira, that one of wicked soul himself challenged me repeatedly to the fight. And many arrows capable of piercing to the quick, discharged from my bow reached not his car. And at this I was wroth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! नानु बरुत्तिरुवुदन्नु दूरदिंदले नोडिद आ दुष्टनु मुगुळ्नगुत्ता मत्तॆ मत्तॆ युद्धक्कॆ आह्वानिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स समालोक्य दूरान्मां स्मयन्निव युधिष्ठिर।  
@@ -479,6 +554,11 @@ And on seeing me from a distance, O Yudhishthira, that one of wicked soul himsel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न शांङ्रधनुस्सिनिंद प्रयोगिसिद बाणगळु अवन पुरवन्नु तलुपुवुदरॊळगे कत्तरिसि बीळलु ननगॆ अत्यंत रोषवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -514,6 +594,11 @@ And on seeing me from a distance, O Yudhishthira, that one of wicked soul himsel
 <details><summary>Ganguli</summary>
 
 And, O king, that essentially sinful wretch of a Daitya's son of irrepressible energy, on his part began to shoot thousand upon thousands of arrows in torrents!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नृप! आ पापप्रकृतिय दैत्यनु ऒंदे समनॆ नन्न मेलॆ, नन्न सैनिकर मेलॆ, सूत मत्तु कुदुरॆगळ मेलॆ सहस्रारु दुर्धर्ष शरगळ मळॆयन्ने सुरिसिदनु. आ शरगळ कुरितु योचनॆ माडदे नानु युद्धदल्लि मुंदुवरिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +655,11 @@ And, O Bharata, he rained shafts upon my soldiers and upon my charioteer and upo
 <details><summary>Ganguli</summary>
 
 Then the warriors following Salwa poured on me straight arrows by thousands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शाल्वनन्नु अनुसरिसि होराडुत्तिद्द वीर असुररु नूरारु साविरारु नुणुपाद, मर्मभेदि बाणगळन्नु नन्न मेलॆ, नन्न कुदुरॆगळ मेलॆ, रथद मेलॆ मत्तु दारुकन मेलॆ प्रयोगिसिदरु. वीर! नन्न कुदुरॆगळागली, रथवागली, दारुकनागली अथवा सैनिकरागली आ शरगळ दट्ट मुसुकिनल्लि ननगॆ काणुत्तिरलिल्ल. कौरव्य! नानू कूड नन्न दिव्य धनुस्सिनिंद बहळष्टु रीतिय बाणगळन्नु अभिमंत्रिसि प्रयोगिसिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -682,6 +772,11 @@ And, O son of Kunti, superhumanly skilled in weapons, I also let fly from my bow
 But as that car of costly metals was in the sky, full two miles off, it could not, O Bharata, be seen by my troops.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आदरॆ ननगागली नन्न सैन्यक्कागली गुरिये इरलिल्ल. याकॆंदरॆ अवनु क्रोशमात्रदल्लि सौभदल्लि आकाशदल्लि तिरुगाडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्र विषयस्त्वासीन्मम सैन्यस्य भारत।  
@@ -712,6 +807,11 @@ But as that car of costly metals was in the sky, full two miles off, it could no
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि सुत्तुवरॆदु निंतिद्द प्रेक्षकरॆल्लरू हर्षितरागि सिंहनाद मत्तु चप्पाळॆगळिंद नन्नन्नु हुरिदुंबिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -744,6 +844,11 @@ But as that car of costly metals was in the sky, full two miles off, it could no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महारणदल्लि नन्न धनुस्सिनिंद हॊरट बाणगळु रक्तदाहिगळाद कीटगळंतॆ हारि दानवर अंगगळन्नु चुच्चिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्कराग्रविनिर्मुक्ता दानवानां शरास्तथा ।  
@@ -772,6 +877,11 @@ But as that car of costly metals was in the sky, full two miles off, it could no
 <details><summary>Ganguli</summary>
 
 They could therefore only remaining on the field of battle look on like spectators in a place of amusement, cheering me on by shouts loud as the roar of the lion, and also by the sound of their clapping.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौभद मध्यदल्लि हाहाकार शब्धवु हॆच्चायितु मत्तु तीक्ष्ण बाणगळिंद सत्तवरु महासागरदल्लि बिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -811,6 +921,11 @@ And the tinted arrows shot by the fore-part of hand penetrated into the bodies o
 And as they fell they were devoured by animals living in the waters of the ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भुजगळिंद कत्तरिसल्पट्ट बाहुगळ कदंबाकृतियल्लि काणुत्तिद्द दानवरु भैरव कूगन्नु कूगुत्ता ऒंदे समनॆ बीळुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते निकृत्तभुजस्कन्धाः कबन्धाकृतिदर्शनाः ।  
@@ -840,6 +955,15 @@ And as they fell they were devoured by animals living in the waters of the ocean
 <details><summary>Ganguli</summary>
 
 And then I powerfully blew the Panchajanya obtained from the waters and graceful as the lotus-stalk and white as milk or the Kunda flower or the moon or silver. And seeing his soldiers fall, Salwa the possessor of the car of precious metals, began to fight with the help of illusion. And then he began to ceaselessly hurl at me maces, and ploughshares, and winged darts and lances, and javelins, and battle-axes, and swords and arrows blazing like javelins and thunderbolts, and nooses, and broad swords, and bullets from barrels, and shafts, and axes, and rockets. And permitting them to come towards me, I soon destroyed them all by counter-illusion. And on this illusion being rendered ineffectual, he began the contest with mountain peaks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग गोविन हालिन, मल्लिगॆय, चंद्रन, तावरॆय मत्तु बॆळ्ळिय प्रभॆयुळ्ळ जलज पांचजन्यक्कॆ नन्न उसिरन्नु तुंबिसि मॊळगिसिदॆनु.
+
+रणरंगदल्लि अवरु बीळुत्तिरुवुदन्नु नोडिद सौभपति शाल्वनु नन्नॊंदिगॆ महा मायायुद्धवन्नु प्रारंभिसिदनु.
+
+अवनु ऒंदे समनॆ नन्न मेलॆ हुडहुडा, प्रास, शक्ति, शूल, परशु, पट्टिष, मत्तु भुशुंडगळन्नु ऎसॆयतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -887,6 +1011,11 @@ And then I powerfully blew the Panchajanya obtained from the waters and graceful
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळन्नु नानु नन्नदे मायॆयिंद हिडिदु नाशपडिसिदॆनु. अवन मायॆयन्नु नाशपडिसिद नंतर अवनु नन्नॊडनॆ गिरिशृंगगळिंद युद्ध माडतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामहं माययैवाशु प्रतिगृह्य व्यनाशयम्।  
@@ -914,6 +1043,11 @@ And then I powerfully blew the Panchajanya obtained from the waters and graceful
 And, O Bharata, then there was darkness and light alternately, and the day was now fair, and now gloomy, and now hot, and now cold. And there was a perfect shower of coals, and ashes, and weapons. And creating such illusion the enemy fought with me. And ascertaining it I destroyed his illusion by counter-illusion. And in the due time I showered arrows all round.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ऒंदु क्षणदल्लि रात्रियागुत्तित्तु, इन्नॊंदु क्षणदल्लि बॆळगागुत्तित्तु. दुर्दिनवागुत्तित्तु, सुदिनवॆनिसुत्तित्तु, छळियागुत्तित्तु, मत्तु सॆखॆयागुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभवत् तम इव प्रकाश इव चाभवत्।  
@@ -935,6 +1069,11 @@ And, O Bharata, then there was darkness and light alternately, and the day was n
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति आ शत्रुवु नन्नॊडनॆ मायॆयिंद मोसगॊळिसि युद्धमाडिदनु. अदन्नु तिळिद नानु स्वल्प समयदल्लिये मायायुद्धद बाणगळिंद ऎल्लवन्नू ऎल्लकडॆयू नाशपडिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -961,6 +1100,11 @@ And, O Bharata, then there was darkness and light alternately, and the day was n
 And then, O mighty king, the dome of heaven blazed as with a hundred suns, and, O son of Kunti with one hundred moons, and thousands and ten thousands of stars! And then none could ascertain whether it was day or night, or distinguish the points of the horizon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! कौंतेय! आकाशदल्लि शतसूर्यगळिरुवंतॆ, शतचंद्रगळिरुवंतॆ मत्तु सहस्र नक्षत्रगळिरुवंतॆ तोरितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो व्योम महाराज शतसूर्यमिवाभवत्।  
@@ -984,6 +1128,11 @@ And then, O mighty king, the dome of heaven blazed as with a hundred suns, and, 
 <details><summary>Ganguli</summary>
 
 And, becoming bewildered, I fixed on my bowstring the weapon called Pragnastra. And, O son of Kunti, the weapon went like unto flakes of pure cotton blown away by the winds!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग हगलागली, रात्रियागली, दिक्कुगळागली गॊत्तागुत्तिरलिल्ल. मोहवाच्छादिसिद नानु आग प्रज्ञास्त्रवन्नु हूडिदॆनु मत्तु अदु अवन अस्त्रगळन्नु हत्तिय ऎसळुगळंतॆ हारिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1017,6 +1166,11 @@ And, becoming bewildered, I fixed on my bowstring the weapon called Pragnastra. 
 And a great fight took place, calculated to make the down on one's body stand on end. And O best of monarchs, having regained, light, I again fought with the enemy!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! शत्रुवन्नू मत्तु इतर दृश्यगळन्नू काणलु शक्तनाद नंतर पुनः मैनविरेळिसुव तुमुल युद्धवु नडॆयितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तदस्त्रं कौन्तेय धूतं तूलमिवानिलैः।  
@@ -1027,6 +1181,11 @@ And a great fight took place, calculated to make the down on one's body stand on
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुन्तीकुमार! तब उस अस्त्रने उस सारी मायाको उसी प्रकार उड़ा दिया, जैसे हवा रूईको उड़ा देती है। इसके बाद शाल्वके साथ हमलोगोंका अत्यन्त भयंकर तथा रोमांचकारी युद्ध होने लगा। राजेन्द्र! सब ओर प्रकाश हो जानेपर मैंने पुनः शत्रुसे युद्ध प्रारम्भ कर दिया॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि सौभवधोपाख्यानदल्लि इप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

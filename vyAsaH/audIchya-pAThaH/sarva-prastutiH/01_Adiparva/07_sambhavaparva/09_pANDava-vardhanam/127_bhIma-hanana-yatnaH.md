@@ -30,6 +30,11 @@ title_full = "127 पाण्डवों तथा धृतराष्ट्
 
 पाण्डवों तथा धृतराष्ट्रपुत्रोंकी बालक्रीड़ा, दुर्योधनका भीमसेनको विष खिलाना तथा गंगामें ढकेलना और भीमका नागलोकमें पहुँचकर आठ कुण्डोंके दिव्य रसका पान करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासन सलहॆयंतॆ सत्यवतियु सॊसॆयरॊंदिगॆ वनवन्नु सेरिदुदु (1-13). कौरव-पांडवर मध्यॆ स्पर्धा मत्तु द्रोहभावगळु बॆळॆदुदु (14-25). प्रमाणकोटियल्लि दुर्योधनादिगळु भीमनिगॆ विषवन्नु उण्णिसिदुदु (26-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -50,6 +55,11 @@ title_full = "127 पाण्डवों तथा धृतराष्ट्
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Then Bhishma and Kunti with their friends celebrated the Sraddha of the deceased monarch, and offered the Pinda.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर क्षत्त, राज मत्तु भीष्मरु तम्म बंधु सहित पांडुविगॆ स्वाधामृतमय श्राद्धवन्नु नीडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -82,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And they feasted the Kauravas and thousands of Brahmanas unto whom they also gave gems and lands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु कुरुगळिगॆ मत्तु विप्रमुख्यरिगॆ भोजनगळन्नित्तरु. श्रेष्ठ ग्रामगळन्नु रत्नद राशिगळन्नु द्विजप्रमुखरिगॆ दानवित्तरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरूंश्च विप्रमुख्यांश्च भोजयित्वा सहस्रशः।  
@@ -105,6 +120,11 @@ And they feasted the Kauravas and thousands of Brahmanas unto whom they also gav
 <details><summary>Ganguli</summary>
 
 Then the citizens returned to Hastinapura with the sons of Pandu, now that they had been cleansed from the impurity incident to the demise of their father. All then fell to weeping for the departed king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पौरजनरु शुचिर्भूत भरतर्षभ पांडवरन्नु करॆदुकॊंडु वारणसाह्वय पुरवन्नु प्रवेशिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -132,6 +152,11 @@ Then the citizens returned to Hastinapura with the sons of Pandu, now that they 
 It seemed as if they had lost one of their own kin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नगर मत्तु ग्रामीण प्रदेशद जनरॆल्लरू आ भरतर्षभनिगागि मृतनादवनु तम्मदे बंधुवेनो ऎन्नुवंतॆ सतत शोकिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सततं स्मानुशोचन्तस्तमेव भरतर्षभम् ।  
@@ -157,6 +182,11 @@ It seemed as if they had lost one of their own kin.
 "When the Sraddha had been celebrated in the manner mentioned above, the venerable Vyasa, seeing all the subjects sunk in grief, said one day to his mother Satyavati, 'Mother, our days of happiness have gone by and days of calamity have succeeded. Sin beginneth to increase day by day. The world hath got old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्राद्ध कर्मगळु समाप्तियाद नंतर दुःखित जनरन्नु नोडिद व्यासनु सम्मूढळागिद्द दुःखशोकार्त तायिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्राद्धावसाने तु तदा दृष्ट्वा तं दुःखितं जनम्।  
@@ -176,6 +206,11 @@ It seemed as if they had lost one of their own kin.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सुखद कालगळु कळॆदुहोदवु. दारुण कालगळु मुंदॆ बरलिवॆ. यौवनवन्नु कळॆदुकॊळ्ळुत्तिरुव ई पृथ्वियल्लि मुंदिन ऒंदॊंदु दिनवू हिंदिन दिनक्किंथ पापियागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -207,6 +242,11 @@ It seemed as if they had lost one of their own kin.
 The empire of the Kauravas will no longer endure because of wrong and oppression.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहुमायॆयिंद समाकीर्णगॊंडु नानातरहद दोषगळन्नॊडगूडि धर्मक्रियाचारगळन्नु कळॆदुकॊंड घोर कालवु बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुमायासमाकीर्णो नानादोषसमाकुलः ।  
@@ -230,6 +270,11 @@ The empire of the Kauravas will no longer endure because of wrong and oppression
 <details><summary>Ganguli</summary>
 
 Go thou then into the forest, and devote thyself to contemplation through Yoga. Henceforth society will be filled with deceit and wrong. Good work will cease.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवन्नू त्यजिसि हॊरटुहोगु. तपोवनदल्लि वासिसु. ई कुलद घोर संक्षयवन्नु नीनु नोडुवुदु सरियल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +332,11 @@ Do not witness the annihilation of thy race, in thy old age.'
 "Acquiescing in the words of Vyasa, Satyavati entered the inner apartments and addressed her daughter-in-law, saying, 'O Ambika, I hear that in consequence of the deeds of your grandsons, this Bharata dynasty and its subjects will perish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि” ऎंदु ऒप्पिकॊंडु अवळु सॊसॆय अंतःपुरवन्नु प्रवेशिसि हेळिदळु: “अंबिका! निन्न पुत्रन दुर्नीतियिंद भारतरॆल्लरू अवर मॊम्मक्कळु मत्तु अनुयायिगळ सहित विनाशहॊंदुत्तारॆ ऎंदु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्बिके तव पौत्रस्य दुर्नयात् किल भारताः।  
@@ -310,6 +360,11 @@ Do not witness the annihilation of thy race, in thy old age.'
 <details><summary>Ganguli</summary>
 
 If thou permit, I would go to the forest with Kausalya, so grieved at the loss of her son.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद, निन्न ऒप्पिगॆयिद्दरॆ, नानु पुत्रशोक पीडितॆ कौसल्यॆयन्नु करॆदुकॊंडु वनवन्नु सेरुत्तेनॆ. निनगॆ मंगळवागलि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +398,11 @@ If thou permit, I would go to the forest with Kausalya, so grieved at the loss o
 O king, saying this the queen, taking the permission of Bhishma also, went to the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अंबिकॆयु अनुमोदिसलु भीष्मनन्नु बीळ्कॊंडु आ सुव्रतॆ सत्यवतियु तन्न इब्बरू सॊसॆयरॊंदिगॆ वनवन्नु सेरिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्ता त्वम्बिकया भीष्ममामन्त्र्य सुव्रता।  
@@ -362,6 +422,11 @@ O king, saying this the queen, taking the permission of Bhishma also, went to th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! महाराज! आ देवियरु अतिघोर तपस्सु माडि देहवन्नु त्यजिसि महायात्रॆयन्नु कैगॊंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -393,6 +458,11 @@ O king, saying this the queen, taking the permission of Bhishma also, went to th
 And arriving there with her two daughters-in-law, she became engaged in profound contemplation, and in good time leaving her body ascended to heaven.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरु वेदोक्त संस्कारगळन्नु पडॆदु तंदॆय मनॆयल्लि सुखवन्नु अनुभविसुत्ता बॆळॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाप्तवन्तो वेदोक्तान् संस्कारान् पाण्डवास्तदा।  
@@ -418,6 +488,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 "Vaisampayana continued, 'Then the sons of king Pandu, having gone through all the purifying rites prescribed in the Vedas, began to grow up in princely style in the home of their father. Whenever they were engaged in play with the sons of Dhritarashtra, their superiority of strength became marked.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म तंदॆय मनॆयल्लि ऒट्टिगॆ अडुत्तिरुवाग ऎल्ल बालक्रीडॆगळल्लियू पांडवरु धृतराष्ट्रन मक्कळिगिंत विशिष्टरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रैश्च सहिताः क्रीडन्तो मुदिताः सुखम्।  
@@ -441,6 +516,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 In speed, in striking the objects aimed at, in consuming articles of food, and scattering dust, Bhimasena beat all the sons of Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ओडुवुदरल्लि, गुरियन्नु हॊडॆयुवुदरल्लि, ऊटमाडुवुदरल्लि मत्तु ऎळॆदाडुवुदरल्लि भीमसेननु धृतराष्ट्रन ऎल्ल मक्कळन्नू मीरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +551,15 @@ In speed, in striking the objects aimed at, in consuming articles of food, and s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवनु आडुत्तिरुवाग खुशियल्लि अवर कूदलन्नु हिडिदु मेलॆत्ति परस्परर तलॆगळु हॊडॆदाडुवंतॆ माडुत्तिद्दनु.
+
+नूरा ऒंदु महौजस कुमाररन्नू वृकोदरनु ऒब्बने स्वल्पवू कष्टविल्लदे काडुत्तिद्दनु.
+
+अवर कालुगळन्नु हिडिदु जोरागि नॆलद धूळिनल्लि बीळिसि अवर तलॆ तॊडॆगळु नोवागि कूगुववरॆगॆ आ बलियु अवर मेलॆ बिद्दु उरुळुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -516,6 +605,11 @@ In speed, in striking the objects aimed at, in consuming articles of food, and s
 The son of the Wind-god pulled them by the hair and made them fight with one another, laughing all the while.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिनल्लि आडुत्तिरुवाग तन्न भुजदिंद हत्तु बालकरन्नु हिडिदु नीरिनल्लि मुळुगिसि अवरु इन्नेनु मुळुगिहोगुत्तारॆ ऎन्नुवाग मेलॆ ऎत्तुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दश बालाञ्जले क्रीडन् भुजाभ्यां परिगृह्य सः।  
@@ -535,6 +629,11 @@ The son of the Wind-god pulled them by the hair and made them fight with one ano
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु हण्णुगळन्नु कीळलु मर एरिरुवाग भीमनु कालिनिंद मरवन्नु ऒदॆदु अलुगाडिसिसुत्तिद्दनु. हॊडॆतद बलक्कॆ अलुगाडिद मरदिंद हण्णुगळ जॊतॆगॆ कुमाररू कॆळगॆ बीळुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +686,11 @@ The son of the Wind-god pulled them by the hair and made them fight with one ano
 And Vrikodara easily defeated those hundred and one children of great energy as if they were one instead of being a hundred and one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊडॆदाटदल्लियागली ओटदल्लियागली अथवा योगदल्लियागली स्पर्धिसुत्तिरुव कुमाररु वृकोदरनन्नु ऎंदू मीरिसलिक्कागुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते नियुद्धे न जवे न योग्यासु कदाचन।  
@@ -617,6 +721,11 @@ And Vrikodara easily defeated those hundred and one children of great energy as 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति स्पर्धिसुत्तिरुव - बाल्यतनदिंद द्रोहभावदिंदल्ल - वृकोदरनु धार्तराष्ट्ररिगॆ बहळ अप्रियनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स धार्तराष्ट्रांश्च स्पर्धमानो वृकोदरः।  
@@ -640,6 +749,11 @@ And Vrikodara easily defeated those hundred and one children of great energy as 
 <details><summary>Ganguli</summary>
 
 The second Pandava used to seize them by the hair, and throwing them down, to drag them along the earth. By this, some had their knees broken, some their heads, and some their shoulders. That youth, sometimes holding ten of them, drowned them in water, till they were nearly dead. When the sons of Dhritarashtra got up to the boughs of a tree for plucking fruits, Bhima used to shake that tree, by striking it with his foot, so that down came the fruits and the fruitpluckers at the same time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन अतिख्यात बलवन्नु तिळिद प्रतापि धार्तराष्ट्रनु तन्न दुष्टभाववन्नु तोरिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +781,11 @@ The second Pandava used to seize them by the hair, and throwing them down, to dr
 In fact, those princes were no match for Bhima in pugilistic encounters, in speed, or in skill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु निर्लक्षिसि पाप माडुवुदन्ने नोडुत्तिद्द आ ऐश्वर्य लोभ मोहितन मनस्सिनल्लि कॆट्ट विचारगळु हुट्टिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य धर्मादपेतस्य पापानि परिपश्यतः।  
@@ -686,6 +805,11 @@ In fact, those princes were no match for Bhima in pugilistic encounters, in spee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“बलवंतरल्लि श्रेष्ठ, पांडुपुत्रर मध्यम ई  कुंतिपुत्र वृकोदरन्नु मोसदिंद मात्र कॊल्लबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -758,6 +882,13 @@ Bhima used to make a display of his strength by thus tormenting them in childish
 "On arriving at the place, the princes dismissed their attendants, and surveying the beauty of the gardens and the groves, entered the palace, like lions entering their mountain caves. On entering they saw that the architects had handsomely plastered the walls and the ceilings and that painters had painted them beautifully. The windows looked very graceful, and the artificial fountains were splendid. Here and there were tanks of pellucid water in which bloomed forests of lotuses. The banks were decked with various flowers whose fragrance filled the atmosphere. The Kauravas and the Pandavas sat down and began to enjoy the things provided for them. They became engaged in play and began to exchange morsels of food with one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर अवन तम्मंदिरन्नु मत्तु ज्येष्ठ युधिष्ठिरनन्नु बंधनदल्लि बंधिसि ई वसुंधरॆय प्रशासन माडुत्तेनॆ.”
+
+ई रीति पाप निश्चय माडिद दुर्योधननु महात्म भीमनन्नु पडॆयलु नित्यवू कायुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तु सुप्तं पुरोद्याने गङ्गायां प्रक्षिपामहे।  
@@ -786,6 +917,11 @@ Bhima used to make a display of his strength by thus tormenting them in childish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! जलविहारार्थवागि प्रमाणकोटिय बळि नीरिन बळियल्लिये बण्ण बण्णद कंबळिय अति दॊड्ड डेरॆयन्नु निर्मिसिदनु. आटवाडि ऎल्लरू शुभ्रवस्त्रगळन्नु धरिसि अलंकृतरागि सर्वकाम समृद्ध भोजनवन्नु सवियुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1166,6 +1302,11 @@ Then the sons of Dhritarashtra and Pandu together became cheerfully engaged in s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रियागुत्तिद्दंतॆ परिश्रांत वीर कुरुकुमाररु डेरॆय हॊरगॆ मलगलु बयसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रीडावसाने ते सर्वे शुचिवस्त्राः स्वलंकृताः।  
@@ -1192,6 +1333,11 @@ Then the sons of Dhritarashtra and Pandu together became cheerfully engaged in s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुमाररन्नु नीरिनल्लि हॊत्तु आडिसिदुदर अधिक व्यायामदिंद बळलिद बलवान् भीमनु पुण्यकोटिय दडवन्नु सेरि, मलगलु ऒंदु स्थळवन्नु आरिसि अल्लिये निद्रिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1222,6 +1368,11 @@ Then the sons of Dhritarashtra and Pandu together became cheerfully engaged in s
 <details><summary>Ganguli</summary>
 
 He was weary and under the influence of the poison.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! बिळिय वस्त्रवन्नु हॊदॆदु बळलिद्द आ पांडवनु स्वल्पवू अलुगाडदे मृतशरीरदंतॆ मलगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1255,6 +1406,13 @@ He was weary and under the influence of the poison.
 And the cool air served to spread the poison over all his frame, so that he lost his senses at once. Seeing this Duryodhana bound him with chords of shrubs, and threw him into the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दुर्योधननु अवनन्नु बळ्ळिगळिंद माडिद हग्गदिंद निधानवागि कट्टि दडदिंद वेग मत्तु गंभीरवागि हरियुत्तिद्द नीरिगॆ मॆल्लनॆ उरुळिसिदनु.
+
+होराटगाररल्ले श्रेष्ठ कौंतेय भीमनु ऎल्ल कट्टुगळन्नू हरिदु नीरिनिंद मेलॆद्दु बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बद्ध्वा लतापाशैर्भीमं दुर्योधनः स्वयम्।  
@@ -1280,6 +1438,11 @@ And the cool air served to spread the poison over all his frame, so that he lost
 <details><summary>Ganguli</summary>
 
 The insensible son of Pandu sank down till he reached the Naga kingdom. Nagas, furnished with fangs containing virulent venom, bit him by thousands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊम्मॆ मलगिद्दाग महा विषद तीक्ष हल्लुगळ सर्पगळिंद अवन मर्मांगगळल्लि कच्चिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1342,6 +1505,11 @@ The insensible son of Pandu sank down till he reached the Naga kingdom. Nagas, f
 <details><summary>Ganguli</summary>
 
 The vegetable poison, mingled in the blood of the son of the Wind god, was neutralised by the snake-poison. The serpents had bitten all over his frame, except his chest, the skin of which was so tough that their fangs could not penetrate it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आ सर्पगळ तीक्ष्ण दंष्ट्रगळु अवन मर्मस्थानगळन्नु कच्चुत्तिद्दरू आ पृथुवक्षसन चर्मवन्नू हरिदु ऒळगॆ होगलु आगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

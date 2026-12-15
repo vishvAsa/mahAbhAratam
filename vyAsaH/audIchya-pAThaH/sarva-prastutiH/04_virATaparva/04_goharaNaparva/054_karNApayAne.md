@@ -14,6 +14,11 @@ title_full = "054 अर्जुनका कर्णपर आक्रमण
 
 अर्जुनका कर्णपर आक्रमण, विकर्णकी पराजय, शत्रुंतप और संग्रामजित्‌का वध, कर्ण और अर्जुनका युद्ध तथा कर्णका पलायन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुरुसेनॆय मध्य प्रवेशिसि अर्जुननु ध्वंसगॊळिसुत्ता, कर्णनन्नु पलायनगैयुवंतॆ माडिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "054 अर्जुनका कर्णपर आक्रमण
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having disorganised the hostile host by force and having recovered the kine, that foremost of bowmen, desirous of fighting again, proceeded towards Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धनुर्धररल्लि श्रेष्ठ आ अर्जुननु शत्रुसैन्यवन्नु कूडलॆ चॆल्लापिल्लिमाडि आ गोवुगळन्नु गॆद्दु अनंतर मत्तॆ युद्धदल्लि प्रियवादुदन्नु माडबयसि, दुर्योधननत्त हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And beholding the kine running wild towards the city of the Matsyas, the foremost warriors of the Kurus regarded Kiritin to have already achieved success. And all of a sudden they fell upon Arjuna who was advancing towards Duryodhana. And beholding their countless divisions firmly arrayed in order of battle with countless banners waving over them, that slayer of foes, addressing the son of the king of the Matsyas, said, 'Urge on, to the best of their speed by this road, these white steeds decked with golden bridles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु वेगवागि मत्स्यनगरदत्त होगुत्तिरलु अर्जुननु कृतकृत्यनादनॆंदु तिळिदु कुरुवीररु दुर्योधननत्त होगुत्तिद्द अवन मेलॆ थट्टनॆ ऎरगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोषु प्रयातासु जवेन मत्स्यान्  
@@ -93,6 +108,11 @@ And beholding the kine running wild towards the city of the Matsyas, the foremos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग दट्टवागि व्यूहगॊंडिद्द बहळ बावुटगळिंद कूडिद्द अवर बहुसेनॆयन्नु नोडि शत्रुनाशक अर्जुननु मत्स्यराज विराटन मगनन्नु कुरितु हीगॆंदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,13 @@ And beholding the kine running wild towards the city of the Matsyas, the foremos
 <details><summary>Ganguli</summary>
 
 Strive thou well, for I would approach this crowd of Kuru lions. Like an elephant desiring an encounter with another, the Suta's son of wicked soul eagerly desireth a battle with me. Take me, O prince, to him who hath grown so proud under the patronage of Duryodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“चिन्नद कडिवाणगळन्नु बिगिद ई कुदुरॆगळन्नु इदे मार्गदल्लि वेगवागि ओडिसु. सर्व वेगदिंदलू प्रयत्निसु. आ रथिकसिंह समूहवन्नु हिडि.
+
+राजपुत्र! आनॆयु आनॆयॊडनॆ होराडबयसुवंतॆ नन्नॊडनॆ होराडबयसुव, दुर्योधनन आश्रयदिंद दर्पिष्ठनागिरुव, आ दुरात्म कर्णनल्लिगे नन्नन्नु करॆदॊय्यि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +192,11 @@ Strive thou well, for I would approach this crowd of Kuru lions. Like an elephan
 Thus addressed, the son of Virata by means of those large steeds endued with the speed of the wind and furnished with golden armour, broke that array of cars and took the Pandava into the midst of the battle-field.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराटपुत्रनु गाळिय वेगवन्नुळ्ळ, चिन्नद जीनुगळन्नु हॊदिसिद दॊड्ड कुदुरॆगळिंद आ रथिकर सेनॆयन्नु ध्वंसमाडि आमेलॆ अर्जुननन्नु रणरंगद मध्यक्कॆ ऒय्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैर्हयैर्वातजवैर्बृहद्‌भिः  
@@ -199,6 +231,11 @@ Thus addressed, the son of Virata by means of those large steeds endued with the
 And seeing this those mighty car-warriors, Chitrasena and Sangramajit and Satrusaha and Jaya, desirous of aiding Karna, rushed with arrows and long shafts, towards the advancing hero of Bharata's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चित्रसेन, संग्रामजित्, शत्रुसह, जय - ई महारथरु कर्णनिगॆ नॆरवाग बयसि मेलॆ बीळुत्तिद्द अर्जुननत्त विशिख विपाठगळॆंब बाणगळन्नु हिडिदु धाविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चित्रसेनो विशिखैर्विपाठैः  
@@ -231,6 +268,11 @@ And seeing this those mighty car-warriors, Chitrasena and Sangramajit and Satrus
 <details><summary>Ganguli</summary>
 
 Then that foremost of men, inflamed with wrath, began to consume by means of fiery arrows shot from his bow, that array of cars belonging to those bulls among the Kurus, like a tremendous conflagration consuming a forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषश्रेष्ठनु कोपगॊंडु बिल्लॆंब बॆंकियिंदलू शरवेगवॆंब तापदिंदलू कूडिदवनागि अग्नियु वनवन्नु सुडुवंतॆ कुरुश्रेष्ठर रथसमूहवन्नु सुट्टुहाकिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +315,11 @@ Then that foremost of men, inflamed with wrath, began to consume by means of fie
 Then, when the battle began to rage furiously, the Kuru hero, Vikarna, mounted on his car, approached that foremost of car-warriors, Partha, the younger brother of Bhima,--showering upon him terrible shafts thick and long.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर तुमुल युद्धवु मॊदलागलु कुरुवीर विकर्णनु रथद मेलॆ कुळितु भयंकर कवलुबाणगळ मळॆगरॆयुत्त अतिरथ अर्जुननन्नु समीपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तु युद्धे तुमुले प्रवृत्ते  
@@ -305,6 +352,11 @@ Then, when the battle began to rage furiously, the Kuru hero, Vikarna, mounted o
 <details><summary>Ganguli</summary>
 
 Then cutting Vikarna's bow furnished with a tough string and horns overlaid with gold, Arjuna cut off his flagstaff.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुननु दृढ हॆदॆयिंदलू चिन्नद तुदिगळिंदलू कूडिद विकर्णन बिल्लन्नु सॆळॆदुकॊंडु अवन बावुटवन्नु चिंदिमाडि बीळिसिदनु. बावुटवु चिंदियागलु आ विकर्णनु वेगवागि पलायनमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +399,11 @@ Then cutting Vikarna's bow furnished with a tough string and horns overlaid with
 And Vikarna, beholding his flagstaff cut off, speedily took to flight. And after Vikarna's flight, Satruntapa, unable to repress his ire, began to afflict Partha, that obstructer of foes and achiever of super-human feats, by means of a perfect shower of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमेलॆ शत्रुंतपनु कोपवन्नु तडॆयलारदॆ शत्रुगणबाधक अतिमानुष कार्यगळन्नु माडिद आ पार्थन मेलॆ कूर्मनख बाणगळन्नु प्रयोगिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं शात्रवाणां गणबाधितारं  
@@ -381,6 +438,11 @@ And Vikarna, beholding his flagstaff cut off, speedily took to flight. And after
 And drowned, as it were, in the midst of the Kuru-array, Arjuna, pierced by that mighty car-warrior,--king Satruntapa--pierced the latter in return with five and then slew his car-driver with ten shafts, and pierced by that bull of the Bharata race with an arrow capable of cleaving the thickest coat of mail, Satruntapa fell dead on the field of battle, like a tree from a mountain-top torn up by the wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अतिरथ राजनिंद हॊडॆयल्पट्टु, कुरुसैन्यदल्लि मुळुगिहोद अर्जुननु शत्रुंतपनन्नु बेग ऐदु बाणगळिंद भेदिसि अनंतर अवन सारथियन्नु हत्तु बाणगळिंद कॊंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन राज्ञातिरथेन विद्धो  
@@ -410,6 +472,11 @@ And drowned, as it were, in the midst of the Kuru-array, Arjuna, pierced by that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग भरतश्रेष्ठ अर्जुननु कवचवन्नु भेदिसबल्ल बाणदिंद आ विकर्णनन्नु हॊडॆयलु बिरुगाळियिंद मुरिदु बॆट्टद तुदियिंद उरुळुव मरदंतॆ अवनु रणरंगदल्लि नॆलद मेलॆ सत्तुबिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -445,6 +512,11 @@ And drowned, as it were, in the midst of the Kuru-array, Arjuna, pierced by that
 And those brave bulls among men, mangled in battle by that braver bull among men, began to waver and tremble like mighty forests shaken by the violence of the wind that blows at the time of the universal dissolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ रथिकश्रेष्ठ वीररु आ रथिकश्रेष्ठ वीरतरनिंद युद्धदल्लि भग्नरागि प्रळय कालद बिरुगाळिगॆ सिक्कि कंपिसुव महा वनगळंतॆ कंपिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरर्षभास्तेन नरर्षभेण  
@@ -472,6 +544,11 @@ And those brave bulls among men, mangled in battle by that braver bull among men
 <details><summary>Ganguli</summary>
 
 And struck in battle by Partha, the son of Vasava, those well-dressed heroes among men--those givers of wealth endued with the energy of Vasava--defeated and deprived of life, began to measure their lengths on the ground, like full-grown Himalayan elephants clad in mails of black steel decked with gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऐश्वर्यवन्नु कॊडतक्कवरू, देवेंद्रसमान वीर्यवुळ्ळवरू, सुवर्णखचित उक्किन कवचगळन्नु तॊट्टवरू, ऒळ्ळॆय वस्त्रधरिसिदवरू, वीरश्रेष्ठरू आद आ तरुणरु देवेंद्रपुत्र पार्थनिंद युद्धदल्लि पराजितरू हतरू आगि हिमालयद दॊड्ड आनॆगळंतॆ नॆलद मेलॊरगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +587,11 @@ And struck in battle by Partha, the son of Vasava, those well-dressed heroes amo
 And like unto a raging fire consuming a forest at the close of summer, that foremost of men, wielding the Gandiva, ranged the field in all directions, slaying his foes in battle thus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ आ गांडीवधनुर्धारि वीरश्रेष्ठ अर्जुननु युद्धदल्लि शत्रुगळन्नु कॊल्लुत्त बेसगॆय कडॆयल्लि वनवन्नु सुडुव बॆंकियंतॆ रणरंगदल्लि दिक्कु दिक्कुगळल्लियू संचरिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवर्णकार्ष्णायसवर्मनद्धा  
@@ -545,6 +627,11 @@ And like unto a raging fire consuming a forest at the close of summer, that fore
 <details><summary>Ganguli</summary>
 
 And as the wind rangeth at will, scattering masses of clouds and fallen leaves in the season of spring, so did that foremost of car-warriors--Kiritin--ranged in that battle, scattering all his foes before him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसंतदल्लि बिरुगाळियु उदुरिद ऎलॆगळन्नु आगसक्कॆ हारिसि चदुरिसुवंतॆ आ अतिरथ अर्जुननु रथदल्लि कुळितु शत्रुगळन्नु चॆल्लापिल्लि माडुत्ता रणरंगदल्लि संचरिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -585,6 +672,11 @@ And as the wind rangeth at will, scattering masses of clouds and fallen leaves i
 <details><summary>Ganguli</summary>
 
 And soon slaying the red steeds yoked unto the car of Sangramajit, the brother of Vikatana's son, that hero decked in diadem and endued with great vigour then cut off his antagonist's head by a crescent-shaped arrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महासत्व किरीटधारि अर्जुननु कर्णन सोदर संग्रामजित्तिन कॆंपु रथक्कॆ कट्टिद कुदुरॆगळन्नु कॊंदु, अनंतर अवन तलॆयन्नु ऒंदे बाणदिंद हारिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +720,11 @@ And soon slaying the red steeds yoked unto the car of Sangramajit, the brother o
 And when his brother was slain, Vikartana's son of the Suta caste, mustering all his prowess, rushed at Arjuna, like a huge elephant with out-stretched tusks, or like a tiger at a mighty bull.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न आ सोदरनु हतनागलु सूर्यपुत्र कर्णनु तन्न बलवन्नु ऒग्गूडिसिकॊंडु दंतगळन्नु मुंचाचि नुग्गुव गजराजनंतॆ, दॊड्ड गूळियत्त धाविसुव हुलियंतॆ अर्जुननत्त धाविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् हते भ्रातरि सूतपुत्रो  
@@ -660,6 +757,11 @@ And when his brother was slain, Vikartana's son of the Suta caste, mustering all
 <details><summary>Ganguli</summary>
 
 And the son of Vikarna quickly pierced the son of Pandu with twelve shafts and all his steeds also in every part of their bodies and Virata's son too in his hand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु अर्जुननन्नु हन्नॆरडु बाणगळिंद शीघ्रवागि हॊडॆदनु. ऎल्ल कुदुरॆगळ शरीरगळिगू बाणगळिंद हॊडॆदनु. उत्तरनन्नू बाणगळिंद घातिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1127,6 +1229,11 @@ And the diadem-decked Arjuna also covered Karna with a thick down-pour of keen-e
 And like a lion attacked by an elephant, Arjuna, taking some keen crescent-shaped arrows from out of his quiver and drawing his bow to his ear, pierced the Suta's son on every part of his body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु सामान्य आनॆयिंद पॆट्टुतिंद गजेंद्रनंतॆ बत्तळिकॆयिंद हरित भल्लवॆंब बाणगळन्नु तॆगॆदु किवियवरॆगू बिल्लन्नॆळॆदु कर्णनन्नु आ बाणगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हस्तिनेवाभिहतो गजेन्द्रः  
@@ -1150,6 +1257,11 @@ And like a lion attacked by an elephant, Arjuna, taking some keen crescent-shape
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ शत्रुनाशकनु युद्धदल्लि सिडिलिन कांतिय बाणगळन्नु गांडीवदिंद बिट्टु रणदल्लिद्द कर्णन तोळु, तॊडॆ, तलॆ, हणॆ, कॊरळुगळन्नू, रथद चक्रगळन्नू भेदिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1180,6 +1292,11 @@ And like a lion attacked by an elephant, Arjuna, taking some keen crescent-shape
 And that grinder of foes pierced Karna's arms and thighs and head and forehead and neck and other principal parts of his body with whetted shafts endued with the impetuosity of the thunderbolt and shot from the Gandiva in battle. And mangled and afflicted by the arrows shot by Partha the son of Pandu, Vikartana's son, quitted the van of battle, and quickly took to flight, like one elephant vanquished by another.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थनु बिट्ट बाणगळिंद अल्लाडिहोद, पांडव बाणतप्त कर्णनु आनॆगॆ सोतुहोद आनॆयंतॆ युद्धद मंचूणियन्नु तॊरॆदु बेग हॊरटुहोदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पार्थमुक्तैरिषुभिः प्रणुन्नो  
@@ -1191,6 +1308,11 @@ And that grinder of foes pierced Karna's arms and thighs and head and forehead a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनके छोड़े हुए बाणोंकी चोट खाकर सूर्यपुत्र कर्ण तिलमिला उठा और एक हाथीसे पराजित हुए दूसरे वेगशाली हाथीकी भाँति वह पाण्डुनन्दन अर्जुनके बाणोंसे संतप्त हो युद्धका मुहाना छोड़कर भाग निकला॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि कर्णापयानदल्लि नल्वत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

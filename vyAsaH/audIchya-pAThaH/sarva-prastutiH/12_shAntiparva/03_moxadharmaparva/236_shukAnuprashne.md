@@ -14,6 +14,11 @@ title_full = "236 ध्यानके सहायक योग, उनके 
 
 ध्यानके सहायक योग, उनके फल और सात प्रकारकी धारणाओंका वर्णन तथा सांख्य एवं योगके अनुसार ज्ञानद्वारा मोक्षकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ध्यानयोगद वर्णनॆ; योगदिंद मोक्षप्राप्ति (1-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "236 ध्यानके सहायक योग, उनके 
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'If Emancipation be desirable, then knowledge should be acquired. For a person who is borne now up and now down along the stream of Time or life, knowledge is the raft by which he can reach the shore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “मुळुगुत्ता एळुत्ता प्रवाहद जॊतॆ होगुवुदु बेडवॆंदिद्दवनु ज्ञानद दोणियन्ने बळसबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _व्यासजी कहते हैं—_ वत्स! मनुष्�
 Those wise men who have arrived at certain conclusions (regarding the character of the soul and that which is called life) by the aid of wisdom, are able to assist the ignorant in crossing the stream of time or life with the raft of knowledge. They, however, that are ignorant, are unable save either themselves or others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रज्ञॆयिंद निर्मितराद धीररु अज्ञानिगळन्नू संसारसागरदिंद नौकारूपदल्लि पारुमाडुत्तारॆ. आदरॆ अज्ञानिगळु तम्मन्नागली बेरॆयवरन्नागली ऎंदू पारुमाडिकॊळ्ळलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रज्ञया निश्चिता धीरास्तारयन्त्यबुधान् प्लवैः।  
@@ -83,6 +98,13 @@ Those wise men who have arrived at certain conclusions (regarding the character 
 <details><summary>Ganguli</summary>
 
 He who has freed himself from desire and all other faults, and who has emancipated himself from all attachments, should attend to, these two and ten requirements of yoga, viz., place, acts, affection, objects, means, destruction, certainty, eyes, food, suppression, mind and survey. He who wishes to obtain superior Knowledge, should, by the aid of his understanding, restrain both speech and mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योगयुक्त मुनिगळु दोषगळन्नु कडिदुकॊळ्ळुत्तारॆ. अवरु सुखवन्नु तरुव दशकर्मगळल्लि तॊडगुत्तारॆ मत्तु उपाय-अनुपायगळन्नु बळसुत्तारॆ[^bmr_12_228_228_1].
+
+[^bmr_12_228_228_1]: द्वादश योगगळ विवरणॆ: (1) देशयोग: ध्यानयोगक्कॆ ऎंतह स्थळदल्लि कुळितुकॊळ्ळबेकु ऎंबुदक्कॆ श्वेताश्वतरोपनिषत्तिनल्लि हीगिदॆ: समे शुचौ शर्करवह्नि वालुकाविवर्जिते शदजलाश्रयादिभिः।   मनोऽनुकूले न तु चक्षु पीडने गुहानिवाताश्रयणे प्रयोजयेत्।।   अर्थात् नॆलवु समनागिरबेकु. पवित्रवागिरबेकु. कल्लु, बॆंकि, मळलु – इवुगळिरबारदु. गलाटॆयू इरबारदु. मनस्सिगॆ अनुकूलवागिरबेकु. कण्णिगॆ तॊंदरॆयागदंतिरबेकु. हॆच्चु गाळियिरबारदु. अंतह एकांतवागिरुव गुहॆयु ध्यानक्कॆ प्रशस्तवादुदु. भगवद्गीतॆयल्लियू हीगिदॆ: शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः।   नात्युच्छ्रितं नातिनीचं चैलाजिन कुशोत्तरम्।   (2) कर्मयोग: युक्ताहार विहारस्य युक्तचेष्टस्य कर्मसु।   युक्तस्वप्नावबोधस्य योगो भवति दुःखहा।।   ऎंदु गीतॆयल्लि हेळिरुवंतॆ आहार, विहार, चेष्टॆ, निद्रॆ, मत्तु जागरणॆ इवुगळु परिमितवागिरबेकु मत्तु नियमानुकूलवागिरबेकु. (3) अनुरागयोग: परमात्मनल्लि अनुरागवू मत्तु अवनन्नु हॊंदुवुदरल्लि कातरतॆयू इरबेकु. (4) अर्थयोग: अवश्यक वस्तुगळन्नु मात्रवे इट्टुकॊंडिरबेकु. (5) उपाययोग: ध्यानक्कॆ योग्यवाद आसनदल्लि कुळितुकॊळ्ळबेकु. (6) अपाययोग: संसारद विषयदल्लियू बंधुजनर विषयदल्लियू आसक्तियन्नु बिडुवुदु. (7) निश्चययोग: गुरुगळल्लियू वेद-शास्त्रगळ वाक्यगळल्लियू विश्वासवन्निडुवुदु. (8) चक्षुर्योग: कण्णुगळन्नु मूगिन तुदियल्लि स्थिरीकरिसुवुदु: संप्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन्।   (9) आहारयोग: शुद्धवाद मत्तु सात्त्विक आहारवन्नु सेविसुवुदु. (10) संहारयोग: विषयगळ कडॆ स्वाभाविकवागिये होगुव स्वभाववुळ्ळ मनस्सन्नू इंद्रियगळन्नू तडॆयुवुदु (11) मनोयोग: मनस्सन्नु संकल्प-विकल्प रहितवन्नागि माडि परमात्मनल्लिये एकाग्रगॊळिसुवुदु. (12) दर्शनयोग: जरा-मरण-रोगादिगळु संभविसिदाग उंटागुव दुःखवन्नु वैराग्यद दृष्टियिंद नोडुवुदु. (भारत दर्शन) There are thus twelve requirements and there is interpretation involved. These twelve are: (1) a clean place where yoga must be performed (2) pure acts (3) attachment towards other who are devoted to yoga (4) sacred objects (5) the methods used (6) destruction of desire and attachment (7) certainty of belief about yoga (8) restraint of the senses (9) purity in food (10) suppression of attachment towards material objects (11) regulation of the mind, or not resorting to bad practices (anupaya) and (12) contemplation or strategy (upaya). (Bibek Debroy)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -117,6 +139,11 @@ He who has freed himself from desire and all other faults, and who has emancipat
 <details><summary>Ganguli</summary>
 
 He who wishes to have tranquillity, should, by the aid of his knowledge, restrain his soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञरु मनस्सिन दर्शनवन्नु तम्म कण्णुगळु मत्तु नडतॆयन्नु नियंत्रिसलु बयसुत्तारॆ. उत्तम ज्ञानवन्नु बयसुववनु बुद्धिय मूलक मनस्सन्नू मातन्नू नियंत्रिसिकॊळ्ळबेकु. आत्मशांतियन्नु बयसुववनु हागॆ पडॆदुकॊंड ज्ञानदिंद बुद्धियन्नु नियंत्रिसि आत्मनल्लि विलीनगॊळिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +182,11 @@ Whether he becomes compassionate or cruel, whether he becomes conversant with al
 Without speaking of the results of the attainment of Brahma by yoga, it may be said that he who sets himself to only enquiring after the Soul transcends the necessity of observing the acts laid down in the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु अनुसरिसुववनु दारुण पुरुषने आगिरबहुदु, अथवा सर्ववेदज्ञनागिरबहुदु, अथवा सुळ्ळुहेळुववनागिरबहुदु, अथवा धार्मिकनागि यज्ञगळन्नु माडुववनागिरबहुदु, अथवा पापकर्मियागिरबहुदु, अथवा पुरुषव्याघ्रनागिरबहुदु, अथवा षंडरंतिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेषां चेदनुद्रष्टा पुरुषोऽपि सुदारुणः ॥ ५ ॥  
@@ -188,6 +220,11 @@ Without speaking of the results of the attainment of Brahma by yoga, it may be s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु अनुसरिसुववनु महा दुर्गमवागिरुव जरामरणसागरवन्नु दाटुत्तानॆ. आदुदरिंदले एकमनस्कनागि योगदल्लि तॊडगबेकु. हीगॆ जिज्ञासॆमाडुववनु शब्दब्रह्मनन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ह्येतेन योगेन युञ्जानो ह्येवमन्ततः।  
@@ -217,6 +254,11 @@ Without speaking of the results of the attainment of Brahma by yoga, it may be s
 <details><summary>Ganguli</summary>
 
 The body with jiva within it is an excellent car. When sacrifices and religious rites are made its upastha, shame its varutha, Upaya and Apaya its kuvara, the breath called Apana its aksha, the breath called Prana its yuga, knowledge and the allotted period of existence its points for tying the steeds, heedfulness its handsome vandhura, the assumption of good behaviour its nemi, vision, touch, scent, and hearing its four steeds, wisdom its nabhi, all the scriptures its pratoda, certain knowledge of the scriptural declarations its driver, the soul its firmly-seated rider, faith and self-restraint its fore-runners, renunciation its inseparable companion following behind and bent upon doing it good, purity the path along which it goes, meditation (or union with Brahma) its goal, then may that car reach Brahma and shine there in effulgence. I shall now tell thee the speedy means that should be adopted by the person who would equip his car in such a fashion for passing through this wilderness of the world in order to reach the goal constituted by Brahma that is above decrepitude and destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ध्यानयोगवॆंब रथदल्लि धर्मवे कुळितुकॊळ्ळुव स्थान. लज्जॆयु अदर आवरण. उपाय-अपायगळु अदर मूकिगळु. अपानवायुवु अदर अच्चुमर. प्राणवायुवु नॊग. प्रज्ञॆयु आयुवु. जीववु बंधन. चैतन्यवु नॊगद कॆळगिन मूकिकंब. सदाचारवु नेमिचक्र. दर्शन-स्पर्शन-घ्राण-श्रवणगळन्नु इदु हॊत्तुकॊंडिदॆ. प्रज्ञॆयु अदर नाभियु. संपूर्णशास्त्रगळु अदर चावटि. ज्ञानवे अदर सारथि. क्षेत्रज्ञनु रथवन्नेरिरुव धीरनु. अवनु श्रद्धॆ मत्तु दमगळिंद रथवन्नु मुंदॆ मुंदॆ कॊंडॊय्युत्तानॆ. त्यागवु क्षेमदिंद अदन्नु हिंबालिसि होगुत्तदॆ. शौचवु अदर मार्ग मत्तु ध्यानवु अदर गोचर. जीवयुक्तवाद ई दिव्य रथवु ब्रह्मलोकदल्लि विराजिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -264,6 +306,11 @@ To set the mind upon one thing at a time is called Dharana. The Yogin observing 
 There are, again, as many kinds of Dharanas arising out of these, upon subjects that are near or remote.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रथवन्नु त्वरॆमाडि अक्षर ब्रह्मनल्लिगॆ होगलु बयसुववनिगॆ रथद वेगवन्नु हॆच्चिसलिरुव विधियन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ संत्वरमाणस्य रथमेवं युयुक्षतः।  
@@ -283,6 +330,13 @@ There are, again, as many kinds of Dharanas arising out of these, upon subjects 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसनु ऒट्टु एळु धारणॆगळन्नु[^bmr_12_228_228_2] सिद्धिमाडिकॊळ्ळुत्तानॆ. हिंदॆ, मुंदॆ, अक्कपक्कगळल्लि मत्तु ऎल्लॆल्लियू ई धारणॆगळिरुत्तवॆ.
+
+[^bmr_12_228_228_2]: भूमि, नीरु, तेजस्सु, वायु, आकाश, बुद्धि मत्तु अहंकार (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -316,6 +370,11 @@ There are, again, as many kinds of Dharanas arising out of these, upon subjects 
 Through these the Yogin gradually acquires mastery over Earth, Wind, Space, Water, Fire, Consciousness, and Understanding. After this he gradually acquires mastery over the Unmanifest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साधकनु क्रमेणवागि भूमि, नीरु, तेजस्सु, वायु, आकाश, अहंकार मत्तु बुद्धिगळ मेलॆ अधिकारवन्नु पडॆदु ऐश्वर्यवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रमशः पार्थिवं यच्च वायव्यं खं तथा पयः।  
@@ -344,6 +403,11 @@ Through these the Yogin gradually acquires mastery over Earth, Wind, Space, Wate
 I shall now describe to thee the conceptions in their order that are realised by particular individuals amongst those that are engaged in yoga according to the rules and ordinances that have been laid down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु क्रमेणवागि अव्यक्त तत्त्वद ऐश्वर्यवन्नु पडॆदुकॊळ्ळुत्तानॆ. योगयुक्तनादंतॆ अवनु इवुगळ मेलॆ तन्न विक्रमवन्नू पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विक्रमाश्चापि यस्यैते तथा युक्तेषु योगतः।  
@@ -363,6 +427,11 @@ I shall now describe to thee the conceptions in their order that are realised by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्ने मुंदुवरॆदु होद योगयुक्तनु सिद्धियन्नु पडॆदु आत्मनन्ने काणुत्तानॆ. ध्यानासक्तनाद अवनिगॆ ई सूक्ष्म रूपगळु काणतॊडगुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -389,6 +458,11 @@ I shall now describe to thee the conceptions in their order that are realised by
 I shall tell thee also of the nature of the success that attaches to yoga commenced (according to rules) by him who looks within his own self. The Yogin, that abandons his gross body, following the instructions of his preceptor, beholds his soul displaying the following forms in consequence of its subtility. To him in the first stage, the welkin seems to be filled with a subtile substance like foggy vapour. Of the Soul which has been freed from the body, even such becomes the form. When this fog disappears, a second (or new) form becomes visible. For, then, the Yogin beholds within himself, in the firmament of his heart, the form of Water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिशिरकालद सूक्ष्म इब्बनियु हॊगॆयंतॆ आकाशवन्नु आवरिसिरुवंतॆ काणुत्तदॆ मत्तु देहदिंद हॊरबंदु पुनः हिंदिन रूपवन्नु पडॆदुकॊंडंतॆ आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा देहाद् विमुक्तस्य पूर्वं रूपं भवत्युत।  
@@ -409,6 +483,11 @@ I shall tell thee also of the nature of the success that attaches to yoga commen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशवन्नु मुच्चिरुव धूमवु हॊरटुहोगि नंतर ऎरडनॆय रूपवु काणिसिकॊळ्ळुत्तदॆ. आकाशवु जलरूपवागिरुवंतॆ मत्तु तन्न आत्मवू जलरूपवागिरुवंतॆ नोडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलरूपमिवाकाशे तथैवात्मनि पश्यति ।  
@@ -428,6 +507,11 @@ I shall tell thee also of the nature of the success that attaches to yoga commen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीरु हॊरटुहोगलु अग्निरूपवु काणिसिकॊळ्ळुत्तदॆ. अदू हॊरटु होदमेलॆ हळदि वस्त्रवन्नु धरिसि उण्णॆयंतिरुव सुवर्णवर्णद वायुरूपवु काणिसिकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +542,11 @@ I shall tell thee also of the nature of the success that attaches to yoga commen
 <details><summary>Ganguli</summary>
 
 After the disappearance of water, the form of Fire displays itself. When this disappears, the form that becomes perceivable is that of Wind as effulgent as a well-tempered weapon of high polish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हळदी बण्णवु बिळियागि वायुविन सूक्ष्मरूपवु काणिसुत्तदॆ. आग चेतनवु बिळियू सूक्ष्मवू आगुत्तदॆ. अदे अव्यक्त ब्रह्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -493,6 +582,11 @@ Gradually, the form displayed by Wind becomes like that of the thinnest gossamer
 Then having acquired whiteness, and also, the subtlety of air, the Brahman's soul is said to attain the supreme whiteness and subtlety of Ether. Listen to me as I tell thee the consequences of these diverse conditions when they occur. That Yogin who has been able to achieve the conquest of the earth-element, attains by such lordship to the power of Creation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लक्षणगळु काणिसिकॊंड नंतर याव फलगळु उंटागुत्तवॆ ऎन्नुवुदन्नु केळु. पृथ्वीतत्त्ववन्नु वशपडिसिकॊंड नंतर सृष्टिसुव शक्तियुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेष्वपि हि जातेषु फलजातानि मे शृणु।  
@@ -517,6 +611,11 @@ Then having acquired whiteness, and also, the subtlety of air, the Brahman's sou
 <details><summary>Ganguli</summary>
 
 Like a second Prajapati endued with a nature that is perfectly imperturbable, he can from his own body create all kinds of creatures. With only his toe, or with his hand or feet, that person can singly cause the whole Earth to tremble who has achieved the lordship of the Wind. Even this is the attribute of the Wind as declared in the Sruti. The Yogin, who has achieved the lordship of Space, can exist brightly in Space in consequence of his having attained to uniformity with that element, and can also disappear at will. By lordship over Water, one can (like Agastya) drink up rivers, lakes, and oceans. By lordship over Fire, the Yogin becomes so effulgent that his form cannot be looked at. He becomes visible only when he extinguishes his consciousness of individuality,--these five elements come within his sway.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजापतियंतॆ क्षोभरहितनागि अवनु तन्न शरीरदिंदले प्रजॆगळन्नु सृष्टिसुत्तानॆ. वायुतत्त्वद सिद्धियन्नु पडॆदवनु यार सहायवू इल्लदे एकाकियागि बॆरळिनिंदागली, हॆब्बॆरळिनिंदागली, कैयिंदागली अथवा कालिनिंदागली भूमियन्ने अल्लाडिसलु समर्थनागुत्तानॆ ऎंदु हेळिद्दारॆ. आकाशतत्त्वद सिद्धियन्नु पडॆदवनु आकाशदंतॆये आगि आकाश मत्तु तन्न वर्णवु ऒंदे आगि अंतर्धाननागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -577,6 +676,11 @@ Like a second Prajapati endued with a nature that is perfectly imperturbable, he
 When the Understanding, which is the soul of the five elements and of the consciousness of individuality, is conquered the Yogin attains to Omnipotence, and perfect Knowledge (or perception freed from doubt and uncertainty with respect to all things), comes to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जलतत्त्वद सिद्धियन्नु पडॆदवनु स्व-इच्छॆयिंद जलाशयगळन्ने कुडियबल्लनु. अग्नितत्त्वद सिद्धियन्नु पडॆदवन तेजो रूपवन्नु नोडलिक्कू आगुवुदिल्ल. अदन्नु उपशमगॊळिसलू साध्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चास्य तेजसा रूपं दृश्यते शाम्यते तथा।  
@@ -609,6 +713,11 @@ When the Understanding, which is the soul of the five elements and of the consci
 In consequence of this, the Manifest becomes merged into the Unmanifest or Supreme Soul from which the world emanates and becomes what is called Manifest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहंकारवन्नु जहिसिदवनिगॆ ई ऐदु महाभूतगळू साधकन अधीनवागि अवनु संकल्पिसिदंतॆ नडॆदुकॊळ्ळुत्तवॆ. आरनॆय बुद्धियन्नू गॆद्दरॆ अवनु आत्मस्वरूपनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षण्णामात्मनि बुद्धौ च जितायां प्रभवत्यथ।  
@@ -632,6 +741,11 @@ In consequence of this, the Manifest becomes merged into the Unmanifest or Supre
 <details><summary>Ganguli</summary>
 
 Listen now to me in detail as I expound the science of the Unmanifest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु निर्दोषवाद सर्व प्रतिभॆगळन्नु पडॆदुकॊळ्ळुत्तानॆ. आग व्यक्तवु अव्यक्तदल्लि सेरिकॊळ्ळुत्तदॆ मत्तु अव्यक्तद अनुभववागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -659,6 +773,11 @@ Listen now to me in detail as I expound the science of the Unmanifest.
 But first of all listen to me about all that is Manifest as expounded in the Sankhya system of philosophy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवू आ अव्यक्तदिंद हॊरसूसुत्तदॆ मत्तु व्यक्तसंज्ञकवाद ई लोकवागुत्तदॆ. ईग अव्यक्तदिंद व्यक्तवु हेगॆ उंटागुत्तदॆ ऎन्नुवुदन्नु विस्तारवागि केळु. व्यक्तद कुरितु सांख्यदल्लि मॊदले हेळलागिदॆ. नन्नन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राव्यक्तमयीं विद्यां शृणु त्वं विस्तरेण मे।  
@@ -682,6 +801,11 @@ But first of all listen to me about all that is Manifest as expounded in the San
 <details><summary>Ganguli</summary>
 
 In both the Yoga and the Sankhya, systems, five and twenty topics of knowledge have been treated in nearly the same way.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+योग मत्तु सांख्य ऎरडरल्लियू समनागि इप्पत्तैदु तत्त्वगळ कुरितु हेळिद्दारॆ. अवुगळ विशेषगळन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +835,11 @@ In both the Yoga and the Sankhya, systems, five and twenty topics of knowledge h
 Listen to me as I mention their chief features. That has been said to be Manifest which is possessed of these four attributes, viz., birth, growth, decay, and death. That which is not possessed of these attributes is said to be Unmanifest. Two souls are mentioned in the Vedas and the sciences that are based upon them. The first (which is called Jivatman) is endued with the four attributes already mentioned, and has a longing for the four objects or purposes (viz., Religion, Wealth, Pleasure and Emancipation). This soul is called Manifest, and it is born of the Unmanifest (Supreme Soul).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यक्तवागिरुवुदॆल्लवू हुट्टुत्तदॆ, बॆळॆयुत्तदॆ, जीर्णवागुत्तदॆ मत्तु नाशवागुत्तदॆ ऎंदु हेळिद्दारॆ. इवु व्यक्तद नाल्कु लक्षणगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रोक्तं तद् व्यक्तमित्येव जायते वर्धते च यत्।  
@@ -734,6 +863,11 @@ Listen to me as I mention their chief features. That has been said to be Manifes
 <details><summary>Ganguli</summary>
 
 It is both Intelligent and non-Intelligent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळिगॆ विपरीतवागिरुव अंदरॆ यावुदक्कॆ हुट्टु, बॆळवणिगॆ, क्षीणतॆ मत्तु नाशवु इल्लवो अदक्कॆ अव्यक्त ऎंदु हेळिद्दारॆ. वेदगळल्लियू सिद्धांतगळल्लियू ऎरडु आत्मगळ कुरितु हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -770,6 +904,15 @@ That person who cherishes no desire for earthly objects, who is not unwilling to
 I have thus discoursed to thee on those topics (viz., Emancipation according to the Sankhya system and that according to the Yoga system) which are dissimilar if the speaker be disposed to treat them as such (but which in reality, are one and the same).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु आ नाल्कु लक्षणगळिंद कूडिदॆ मत्तु इन्नॊंदक्कॆ नाल्कु वर्गगळन्नु[^bmr_12_228_228_3] हेळिद्दारॆ. व्यक्तवु अव्यक्तदिंद हुट्टिकॊंडिरुत्तदॆ मत्तु अदक्कॆ बुद्धियिरबहुदु अथवा इल्लदे इरबहुदु. ननगॆ उपदेशवादंतॆ नानु सत्त्व (व्यक्त) मत्तु क्षेत्रज्ञ (अव्यक्त) गळ कुरितु हेळिद्देनॆ.
+
+[^bmr_12_228_228_3]: धर्म, अर्थ, काम, मोक्ष.
+
+ई ऎरडू आत्मगळू विषय बंधनगळिगॊळगागुत्तवॆ ऎंदु वेदगळु हेळुत्तवॆ. सांख्यद प्रकार विषयगळिंद हिंदॆसरियुवुदे सिद्धिय लक्षणवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्लक्षणजं त्वाद्यं चतुर्वर्गं प्रचक्षते।  
@@ -804,6 +947,11 @@ I have thus discoursed to thee on those topics (viz., Emancipation according to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु मत्तु नन्नदु ऎंब अहंकार-ममकारगळन्नु तॊरॆद, निर्द्वंद्वनू, संशयरहितनू आगिरुव, कोपगॊळ्ळदिरुव, द्वेषिसद, सुळ्ळुमातन्नु आडद, बैयल्पट्टरू हॊडॆयल्पट्टरू मित्रत्वदिंद अशुभवन्नु योचिसदिरुव, मातु-मनस्सु-कर्मगळ मूलक यारिगू कष्टवन्नु कॊडद, मत्तु सर्वभूतगळल्लियू समभावदिंदिरुववनु ब्रह्मभाववन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -846,6 +994,11 @@ I have thus discoursed to thee on those topics (viz., Emancipation according to 
 Thus can one transcend all pairs of opposites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इच्छॆयन्नागली अनिच्छॆयन्नागली तोरिसदिरुव, जीवन यात्रॆगॆ बेकादष्टे व्यवस्थॆयन्नु माडिकॊंडिरुव, लोभरहितनाद, व्यथॆयिल्लद, इंद्रियगळन्नु निग्रहिसिकॊंडिरुव, माडुववनू माडदे इरुववनू आगिरुव, इंद्रियगळु मत्तु मनस्सु एकाग्रवागिरुव, मनोरथगळन्नु पूर्णगॊळिसिरुव, सर्वभूतगळिगू अहिंसकनागिरुव सांख्ययोगियु मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवेच्छति न चानिच्छो यात्रामात्रव्यवस्थितः ॥ ३६ ॥  
@@ -883,6 +1036,11 @@ Thus can one transcend all pairs of opposites.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याव कारणगळिंद योगियु मुक्तनागुत्तानॆ ऎन्नुवुदन्नु केळु. योगदिंद पडॆदुकॊंड ऐश्वर्यगळन्नू अतिक्रमिसि मुंदॆ होगुववनु मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा योगाद् विमुच्यन्ते कारणैर्यैर्निबोध तत्।  
@@ -914,6 +1072,11 @@ Thus can one transcend all pairs of opposites.
 Thus can one attain to Brahma.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ भावशुद्धियिंद हुट्टुव बुद्धिय कुरितु हेळिद्देनॆ. इदरिंद साधकनु निर्द्वंद्वनागि ब्रह्मवस्तुवन्नु हॊंदुत्तानॆ. इदरल्लि संशयविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येषा भावजा बुद्धिः कथिता ते न संशयः।  
@@ -923,6 +1086,11 @@ Thus can one attain to Brahma.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 बेटा! यह तुम्हारे निकट मैंने भावशुद्धिसे प्राप्त होनेवाली बुद्धिका वर्णन किया है। जो उपर्युक्तरूपसे साधना करके द्वन्द्वोंसे रहित हो जाता है, वही ब्रह्मभावको प्राप्त होता है, इसमें कोई संशय नहीं है॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूराइप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

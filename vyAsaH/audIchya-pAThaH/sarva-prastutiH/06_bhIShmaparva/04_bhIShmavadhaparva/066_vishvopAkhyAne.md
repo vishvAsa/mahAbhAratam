@@ -14,6 +14,11 @@ title_full = "066 नारायणावतार श्रीकृष्ण 
 
 नारायणावतार श्रीकृष्ण एवं नरावतार अर्जुनकी महिमाका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परम विस्मितराद देवर्षि-गंधर्वरु “भगवंतनाद नीनु यारिगॆ विनयदिंद वरिष्ठ स्तुति मत्तु मातुगळिंद नमस्करिसिदॆ?” ऎंदु ब्रह्मनन्नु केळलु अवनु “मानुषलोकदल्लि वासुदेवनॆंदु करॆयल्पट्टु असुरर वधॆगागि महीतलल्लि संभविसु.” ऎंदु नारायणनल्लि केळिदॆनॆंदु हेळि, वासुदेवनन्नु केवल मनुष्यनॆंदु तिळियुववरु तामसरु ऎंदुदु (1-25). “गोविंद-धनंजयरन्नु द्वेषिसुत्तिरुवुदन्नु नोडिदरॆ नीनु तमस्सिनिंद आवृतनागिरुव क्रूर राक्षसनॆंदु नानु भाविसुत्तेनॆ” ऎंदु भीष्मनु दुर्योधननिगॆ हेळिदुदु (26-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "066 नारायणावतार श्रीकृष्ण 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “लोकगळ परमेश्वर भगवान् देवनु स्निग्ध गंभीर स्वरदल्लि ब्रह्मनिगॆ हीगॆ उत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -57,6 +67,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Then that illustrious Deity, the Lord of the worlds, replied unto Brahma in a soft deep voice, saying,--'Through Yoga, O sire, all that is wished by thee is known to me. It will be even as thou wishest,--And saying this, he disappeared then and there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मगू! नन्न योगदिंद नीनु बयसिदुदु ननगॆ तिळिदिदॆ. हागॆये आगुत्तदॆ.” ऎंदु हेळि अल्लिये अंतर्धाननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -90,6 +105,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! त�
 Then the gods, Rishis, and Gandharvas, filled with great wonder and curiosity all asked the Grandsire, saying,--'Who is that one, O Lord, that was worshipped by thy illustrious self with such humility and praised in such high words?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवर्षिगंधर्वरु परम विस्मितरादरु. कौतूहलपरराद ऎल्लरू पितामहनिगॆ हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवर्षिगन्धर्वा विस्मयं परमं गताः।  
@@ -109,6 +129,11 @@ Then the gods, Rishis, and Gandharvas, filled with great wonder and curiosity al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“विभो! भगवंतनाद नीनु यारिगॆ विनयदिंद वरिष्ठ स्तुति मत्तु मातुगळिंद नमस्करिसिदॆ? अदन्नु नावु केळलु बयसुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +158,11 @@ Then the gods, Rishis, and Gandharvas, filled with great wonder and curiosity al
 <details><summary>Ganguli</summary>
 
 We desire to hear,--Thus addressed, the illustrious Grandsire replied unto all the Gods, the regenerate Rishis, and the Gandharvas, in sweet words saying,--He who is called TAT, He who is Supreme, He who is existent at present and who will be for all time, He who is the highest Self, He who is the Soul of beings, and who is the great Lord, I was talking even with His ever-cheerful self, ye bulls among gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ केळलु भगवान् पितामहनु देव-ब्रह्मर्षि-गंधर्वरॆल्लरिगॆ मधुर ध्वनियल्लि उत्तरिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +192,13 @@ We desire to hear,--Thus addressed, the illustrious Grandsire replied unto all t
 <details><summary>Ganguli</summary>
 
 The Lord of the Universe was solicited by me, for the good of the Universe, to take his birth among mankind in the family of Vasudeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ऎल्लक्किंतलू अतीतनाद, भविष्य-भवितव्यगळिगू अतीतनाद, भूतात्म, प्रभु, ब्रह्म, परम पद प्रसन्ननॊंदिगॆ नानु मातनाडिदॆ. सुरर्षभरे! जगत्तिन अनुग्रहार्थवागि नानु आ जगत्पतियल्लि याचिसिदॆ.
+
+“मानुषलोकदल्लि वासुदेवनॆंदु करॆयल्पट्टु असुरर वधॆगागि महीतलल्लि संभविसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -203,6 +240,11 @@ The Lord of the Universe was solicited by me, for the good of the Universe, to t
 I said unto him,--For the slaughter of the Asuras take thy birth in the world of men!--Those Daityas and Rakshasas, of fierce form and great strength, that were slain in battle, have been born among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निम्मिंद संग्रामदल्लि हतराद दैत्य-दानव-राक्षसरु मानवरल्लि घोररूपी महाबलरागि संभविसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संग्रामे निहता ये ते दैत्यदानवराक्षसाः।  
@@ -222,6 +264,11 @@ I said unto him,--For the slaughter of the Asuras take thy birth in the world of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर वधॆगोस्कर विश्ववन्ने वशदल्लिट्टुकॊंडिरुव भगवाननु नरन सहित मनुष्य योनियन्नु पडॆदु महीतलदल्लि संचरिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +301,11 @@ I said unto him,--For the slaughter of the Asuras take thy birth in the world of
 Indeed, the illustrious and mighty Lord, taking birth in the human womb, will live on the Earth, accompanied by Nara. Those ancient and best of Rishis, viz., Nara and Narayana, are incapable of defeat in battle by even all the celestials united together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुराण ऋषिसत्तमराद अमितद्युती नर-नारायणरु ऒट्टिगे मनुष्य लोकदल्लि अवतरिसुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरनारायणौ यौ तौ पुराणावृषिसत्तमौ।  
@@ -277,6 +329,11 @@ Indeed, the illustrious and mighty Lord, taking birth in the human womb, will li
 <details><summary>Ganguli</summary>
 
 Of immeasurable effulgence, those Rishis viz., Nara and Narayana, when born together in the world of men, will not be known (as such) by fools.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमररिंदलू अजेयराद अवरिब्बरन्नु मूडरु मात्र नर-नारायण ऋषिगळॆंदु गुरुतिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -304,6 +361,11 @@ Of immeasurable effulgence, those Rishis viz., Nara and Narayana, when born toge
 He, from whose Self, I, Brahman, the Lord of the whole Universe, have sprung that Vasudeva, that Supreme God of all the worlds, is worthy of your adoration. Endued with great energy, and bearing the conch, the discus, and the mace, he should never be disregarded as a man, ye best of deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन आत्मज ब्रह्मनु नानु. सर्व जगत्पतियाद सर्वलोकमहेश्वरनाद आ वासुदेवनु नमगॆ अर्चनीयनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याहमग्रजः पुत्रः सर्वस्य जगतः प्रभुः।  
@@ -323,6 +385,11 @@ He, from whose Self, I, Brahman, the Lord of the whole Universe, have sprung tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरसत्तमरे! शंखचक्रगदाधर महावीर्यनु मनुष्यमात्रदवनु ऎंदु यावागलू याव कारणदिंदलू अनादरिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -348,6 +415,11 @@ He, from whose Self, I, Brahman, the Lord of the whole Universe, have sprung tha
 <details><summary>Ganguli</summary>
 
 He is the Supreme Mystery, the Supreme refuge, the Supreme Brahma, and the Supreme glory. He is without decay, Unmanifest, and Eternal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु परम गुह्यवादुदु. इदु परम पद. इदे परम ब्रह्म. इदे परम यशस्सु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +453,13 @@ He is the Supreme Mystery, the Supreme refuge, the Supreme Brahma, and the Supre
 <details><summary>Ganguli</summary>
 
 He it is who hath been sung as Purusha, though none can comprehend him. The divine Artificer hath sung of him as the Supreme Energy, the Supreme Felicity, and the Supreme Truth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु अक्षर, अव्यक्त. इदु शाश्वतवाद महत्. इदे पुरुषनॆंदु तिळियल्पट्टिरुवुदु. इदन्नु स्तुतिसबहुदे हॊरतु तिळिदुकॊळ्ळलागुवुदिल्ल.
+
+इदे परम तेजस्सु. इदे परम सुख. इदे विश्वर्कर्मनु किर्तनॆ माडुव परम सत्य.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +496,11 @@ He it is who hath been sung as Purusha, though none can comprehend him. The divi
 Therefore, the Lord Vasudeva of immeasurable prowess should never be disregarded as a man by all the Asuras and the gods with Indra at their head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद इंद्रनॊंदिगॆ ऎल्ल देवतॆगळू लोकगळ प्रजॆगळू ई अमितविक्रमि प्रभु वासुदेवनन्नु मनुष्यनॆंदु अनादरिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सेन्द्रैः सुरैः सर्वैर्लोकैश्चामितविक्रमः।  
@@ -440,6 +524,11 @@ Therefore, the Lord Vasudeva of immeasurable prowess should never be disregarded
 <details><summary>Ganguli</summary>
 
 That person of foolish understanding is called a wretch, who, from disregard, speaketh of Hrishikesa as only a man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वेंद्रियगळिगॆ स्वामियाद ई हृषीकेशनन्नु केवल मनुष्यनॆंदु हेळुववनु अती मंदबुद्धिये सरि. अंतह अवज्ञातनन्नु पुरुषाधमनॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -467,6 +556,11 @@ That person of foolish understanding is called a wretch, who, from disregard, sp
 People speak of him as one labouring under darkness who disregardeth Vasudeva, that Yogin of illustrious soul, for his entering into a human form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यन देहवन्नु प्रवेशिसिरुव आ योगि, महात्म, वासुदेवनन्नु अपमानिसुव जनरु तामसरॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगिनं तं महात्मानं प्रविष्टं मानुषीं तनुम्।  
@@ -490,6 +584,11 @@ People speak of him as one labouring under darkness who disregardeth Vasudeva, t
 <details><summary>Ganguli</summary>
 
 People speak of him as one labouring under darkness who knoweth not that Divine personage, that Soul of the mobile and the immobile creation, that one bearing the auspicious wheel (on his breast), that one of dazzling effulgence, that one from whose navel hath sprung the (primeval) lotus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ देव, चराचरात्म, श्रीवत्सांक, सुवर्चस, पद्मनाभनन्नु गुरुतिसलारद जनरन्नु तामसरॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +622,11 @@ People speak of him as one labouring under darkness who knoweth not that Divine 
 He who disregardeth that wearer of the diadem and the Kaustuva gem, that dispeller of fears of his friends, that high-souled one, sinketh in thick darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ किरीट-कौस्तुभधर, मित्ररिगॆ अभयवन्नुंटुमाडुव महात्मनन्नु तिळियदवरु घोर कत्तलॆयल्लि मुळुगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किरीटकौस्तुभधरं मित्राणामभयंकरम् ।  
@@ -546,6 +650,11 @@ He who disregardeth that wearer of the diadem and the Kaustuva gem, that dispell
 <details><summary>Ganguli</summary>
 
 Having known all these truths duly, that Lord of the worlds, viz., Vasudeva, should be adored by every one, ye best of gods.'--
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुरोत्तमरे! ई रीतियागि तत्त्वार्थवन्नु तिळिदुकॊंडु लोकगळ ईश्वरनिगू ईश्वरनाद वासुदेवनिगॆ सर्वलोकगळू नमस्करिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -584,6 +693,11 @@ Having known all these truths duly, that Lord of the worlds, viz., Vasudeva, sho
 "Bhishma continued,--Having said these words unto those gods and Rishis in days of yore, the illustrious Grandsire, dismissing them all, repaired to his own abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि सर्वलोकात्म भगवाननु हिंदॆ सर्वदेवगणगळन्नु कळुहिसिकॊट्टु तन्न भवनक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स भगवान् देवान् सर्षिगणान् पुरा।  
@@ -607,6 +721,11 @@ _भीष्मजी कहते हैं—_ दुर्योधन! द�
 <details><summary>Ganguli</summary>
 
 And the gods and the Gandharvas, and the Munis and the Apsaras also, having listened to those words spoken by Brahman, were filled with delight and repaired to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन आ गीतॆयन्नु केळि प्रीतरागि गंधर्वरॊडनॆ देवतॆगळु, मुनिगळु मत्तु अप्सरॆयरू कूड दिवक्कॆ तॆरळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -634,6 +753,11 @@ And the gods and the Gandharvas, and the Munis and the Apsaras also, having list
 Even this was heard by me, O sire, from Rishis of cultured soul talking in their assembly, of Vasudeva, that ancient one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! भावितात्म ऋषिगळु पुरातन वासुदेवन कुरितु मातनाडिकॊळ्ळुत्तिरुवाग नानु इदन्नु केळिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुतं मया तात ऋषीणां भावितात्मनाम्।  
@@ -657,6 +781,11 @@ Even this was heard by me, O sire, from Rishis of cultured soul talking in their
 <details><summary>Ganguli</summary>
 
 And O thou that art well-versed in scriptures, I heard this from Rama, the son of Jamadagni, and Markandeya of great wisdom, and Vyasa and Narada also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु जामदग्नि रामनिंद, धीमत मार्कंडेयनिंद मत्तु श्रुतविशारद व्यास-नारदरिंदलू केळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +820,11 @@ And O thou that art well-versed in scriptures, I heard this from Rama, the son o
 Having learnt all this and heard of the illustrious Vasudeva as the Eternal Lord, the Supreme God of all the worlds, and the great Master, from whom hath sprung Brahman himself, the Father of the Universe, why should not that Vasudeva be adored and worshipped by men? Forbidden wert thou before, O sire, by sages of cultured souls, (who said unto thee)--Never go to war with that Vasudeva armed with bow as also with the Pandavas,--This, from folly, thou couldst not apprehend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु महात्मनू, लोकगळ ईश्वरर ईश्वरनॆंदू, प्रभु, अव्ययनॆंदु अर्थमाडिकॊंडिद्देनॆ. केळिद्देनॆ कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतमर्थं च विज्ञाय श्रुत्वा च प्रभुमव्ययम्।  
@@ -718,6 +852,11 @@ Having learnt all this and heard of the illustrious Vasudeva as the Eternal Lord
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व जगत्तिन पित ब्रह्मनु यार मगनो आ वासुदेवनु मानवरिगॆ हेगॆ अर्चनीयनागुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य चैवात्मजो ब्रह्मा सर्वस्य जगतः पिता।  
@@ -743,6 +882,11 @@ Having learnt all this and heard of the illustrious Vasudeva as the Eternal Lord
 <details><summary>Ganguli</summary>
 
 I regard thee therefore, as a wicked Rakshsa. Thou art, besides, enveloped in darkness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! धीमत वासुदेवनॊंदिगॆ मत्तु पांडवरॊंदिगॆ  युद्धक्कॆ होगबेडवॆंदु हिंदॆ वेदपारग मुनिगळु निन्नन्नु तडॆदिद्दरु. मोहपरवशनागि नीनु अदन्नु अर्थमाडिकॊळ्ळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -780,6 +924,11 @@ I regard thee therefore, as a wicked Rakshsa. Thou art, besides, enveloped in da
 It is for this that thou hatest Govinda and Dhananjaya the son of Pandu, for who else among men would hate the divine Nara and Narayana? It is for this, O king, that I say unto thee that this one is Eternal and Unfading, pervading the whole Universe, Unchanging, the Ruler, Creator and Upholder of all, and the truly Existent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंदनन्नु मत्तु पांडव धनंजयनन्नु द्वेषिसुत्तिरुवुदन्नु नोडिदरॆ नीनु तमस्सिनिंद आवृतनागिरुव क्रूर राक्षसनॆंदु नानु भाविसुत्तेनॆ. एकॆंदरॆ बेरॆ याव मनुष्यनू देवराद ई नर-नारायणरन्नु द्वेषिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्माद् द्विषसि गोविन्दं पाण्डवं तं धनंजयम्।  
@@ -799,6 +948,11 @@ It is for this that thou hatest Govinda and Dhananjaya the son of Pandu, for who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदुदरिंद निनगॆ हेळुत्तिद्देनॆ. इवनु शाश्वत, अव्यय, सर्वलोकमय, नित्य, शास्ता, धाता, धर मत्तु ध्रुव.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -825,6 +979,11 @@ It is for this that thou hatest Govinda and Dhananjaya the son of Pandu, for who
 He it is who upholdeth the three worlds. He is the Supreme Lord of all mobile and immobile creatures, and He is the great Master, He is warrior, He is Victory, He is Victor, and He is the Lord of all nature. O king, He is full of goodness and divested of all the qualities of Darkness and Passion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु लोकगळन्नु धरिसिरुववनु. मूरू लोकगळ चराचरगळ गुरु. प्रभु. योद्धनू अवने, जयवू अवनू, गॆल्लुववनू अवने. सर्व प्रकृतिगळिगॆ ईश्वरनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो धारयति लोकांस्त्रींश्चराचरगुरुः प्रभुः।  
@@ -844,6 +1003,11 @@ He it is who upholdeth the three worlds. He is the Supreme Lord of all mobile an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवनु सत्त्वमय. तमोरागविवर्जित. ऎल्लि कृष्णनिरुवनो अल्लि धर्म; ऎल्लि धर्मविदॆयो अल्लि जय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -868,6 +1032,11 @@ He it is who upholdeth the three worlds. He is the Supreme Lord of all mobile an
 <details><summary>Ganguli</summary>
 
 There, where Krishna is, there righteousness is; and there is victory where righteousness is. It is by the Yoga of his Supreme Excellence, and the Yoga of his Self, that the sons of Pandu, O king, are supported. Victory, therefore, will surely be theirs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन महात्मॆ, योग मत्तु आत्म योगगळिंदागि धृतराद पांडवरु इदरल्लि जयिगळे आगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -895,6 +1064,11 @@ There, where Krishna is, there righteousness is; and there is victory where righ
 He it is that always imparteth to the Pandavas and understanding endued with righteousness, and strength in battle; and He it is that always protecteth them from danger. He is the Eternal God, pervading all beings, and ever blessed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु पांडवरिगॆ सदा श्रेययुक्तवाद बुद्धियन्नु नीडुवनो अवने नित्यवू रणदल्लि अवरन्नू अवर सेनॆयन्नू भयदिंद रक्षिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेयोयुक्तां सदा बुद्धिं पाण्डवानां दधाति यः।  
@@ -920,6 +1094,11 @@ He it is that always imparteth to the Pandavas and understanding endued with rig
 He, of whom thou hadst asked me, is known by the name of Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नन्नन्नु केळिदरॆ ई वासुदेवने शाश्वत देवनॆंदू सर्वगुह्यमय शिवनॆंदू तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष शाश्वतो देवः सर्वगुह्यमयः शिवः।  
@@ -943,6 +1122,11 @@ He, of whom thou hadst asked me, is known by the name of Vasudeva.
 <details><summary>Ganguli</summary>
 
 He it is whom Brahmanas and Kshatriyas and Vaisyas and Sudras, having distinctive features of their own, humbly serve and worship with restrained hearts and performing their own duties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू तम्म तम्म कर्मगळल्लि निरतरागि कृतलक्षणरागिरुव ब्राह्मण-क्षत्रिय-वैश्य-शूद्ररू कूड इवनन्नु सेविसुत्तारॆ. पूजिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -974,6 +1158,11 @@ He it is whom Brahmanas and Kshatriyas and Vaisyas and Sudras, having distinctiv
 <details><summary>Ganguli</summary>
 
 He it is who, towards the close of the Dwapara Yuga and the beginning of the Kali Yuga, is sung of with Sankarshana, by believers with devotion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वापरद युगांत्यदल्लि मत्तु कलियुगद आदियल्लि संकर्षणनु सात्वत विधियन्नु बळसि ई गीतॆयन्नु हाडिद्दानॆ:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1015,6 +1204,11 @@ He it is who, towards the close of the Dwapara Yuga and the beginning of the Kal
 It is that Vasudeva that createth, Yuga after Yuga, the worlds of the gods and the mortals, all cities girt by the sea, and the region of human habitation.--"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई वासुदेवनु युगयुगदल्लियू देवलोक-मर्त्यलोकगळन्नु, समुद्रकक्षॆ अंतरिक्षगळन्नू, पुरिगळन्नू सृष्टिसुत्तानॆ मत्तु मनुष्य लोकदल्लि अवतरिसुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष सर्वं सुरमर्त्यलोकं  
@@ -1026,6 +1220,11 @@ It is that Vasudeva that createth, Yuga after Yuga, the worlds of the gods and t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ये भगवान् वासुदेव ही युग-युगमें देवलोक, मर्त्यलोक तथा समुद्रसे घिरी हुई द्वारिका नगरीका निर्माण करते हैं और ये ही बारंबार मनुष्यलोकमें अवतार ग्रहण करते हैं॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भीष्मवध पर्वदल्लि विश्वोपाख्यान ऎन्नुव अरवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "112 ऋष्यशृंगका पिताको अपनी
 
 ऋष्यशृंगका पिताको अपनी चिन्ताका कारण बताते हुए ब्रह्मचारीरूपधारी वेश्याके स्वरूप और आचरणका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऋष्यशृंगनु तंदॆगॆ आ दिन तानु भेटियाद व्यक्तिय वर्णनॆयन्नु माडि अवनॊंदिगॆ होगलु बयसुत्तेनॆंदु हेळुवुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "112 ऋष्यशृंगका पिताको अपनी
 <details><summary>Ganguli</summary>
 
 'Rishyasringa said, 'Here came to-day a religious student with a mass of hair on his head. And he was neither short nor tall. And he was of a spirited look and a golden complexion, and endued with eye large as lotuses; and he was shining and graceful as a god.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋष्यशृंगनु हेळिदनु: “इल्लिगॆ ऒब्ब जडॆहाकिद ब्रह्मचारियु बंदिद्द. अवनु कुळ्ळगू इरलिल्ल मत्तु अतियागि ऎत्तरवू इरलिल्ल. तुंबा उत्साहियागिद्द. बंगारद बण्णवन्नु हॊंदिद्द अवन कण्णुगळु कमलद ऎसळुगळंतिद्दवु. सुरर मगनंतॆ शोभिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _ऋष्यशृंगने कहा—_ पिताजी! यहाँ �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन समृद्ध देहवु सूर्यनंतॆ बॆळगुत्तित्तु. अवन कण्णुगळु चकोरगळंतॆ बिळि मत्तु कप्पागिद्दवु. अवन जडॆयु नीलवागि, नोडलु सुंदरवागि, सुगंधितवागित्तु. अदु नीळवागिद्दु बंगारद दारदिंद कट्टल्पट्टित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समृद्धरूपः सवितेव दीप्तः  
@@ -105,6 +120,11 @@ _ऋष्यशृंगने कहा—_ पिताजी! यहाँ �
 <details><summary>Ganguli</summary>
 
 And rich was his beauty blazing like the Sun; and he was exceedingly fair with eyes graceful and black.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन कंठदल्लि अंतरिक्षदल्लि बॆळगुव मिंचिनंतॆ हॊळॆयुव लोटगळिंतिरुववुगळन्नु धरिसिद्दनु. अवन कंठद कॆळगॆ रोमगळे इल्लद अति सुंदर ऎरडु गोलगळिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -147,6 +167,11 @@ And rich was his beauty blazing like the Sun; and he was exceedingly fair with e
 And his twisted hair was blue-black and neat and long and of a fragrant scent and tied up with strings of gold. A beautiful ornament was shining on his neck which looked like lightning in the sky. And under the throat he had two balls of flesh without a single hair upon them and of an exceedingly beautiful form. And his waist was slender to a degree and his navel neat; and smooth also was the region about his ribs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन हॊक्कळु प्रदेशदल्लि चुच्चलागित्तु. अवन सॊंटवू दॊड्डदागित्तु. अवन पोषाकिन कॆळगि ननगिद्दहागॆ पट्टियित्तु – आदरॆ अदु बंगारद्दागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विलग्नमध्यश्च स नाभिदेशे  
@@ -181,6 +206,11 @@ And his twisted hair was blue-black and neat and long and of a fragrant scent an
 Then again there shone a golden string from under his cloth, just like this waist-string of mine. And there was something on his feet of a wonderful shape which give forth a jingling sound.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नू अनेक अद्भुतगळु अवनल्लि कंडुबंदवु. अवन कालुगळल्लि ध्वनिमाडुव गॆज्जॆगळिद्दवु. कैगळल्लियू कूड अंतहदे, नन्न रुद्राक्षदंतिरुव दारवन्नु कट्टिद्दनु. आदरॆ अदु झण झण शब्धमाडुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यच्च तस्याद्भुतदर्शनीयं  
@@ -210,6 +240,11 @@ Then again there shone a golden string from under his cloth, just like this wais
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हंदाडिदागलॆल्ल अवुगळु सरोवरदल्लि मत्तेरिद हंसगळंतॆ शब्धमाडुत्तिद्दवु. अवन उडुपु नोडलु अद्भुतवागित्तु. अवु नन्न उडुपिन हागिरदे, तुंबा सुंदरवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचेष्टमानस्य च तस्य तानि  
@@ -237,6 +272,11 @@ Then again there shone a golden string from under his cloth, just like this wais
 <details><summary>Ganguli</summary>
 
 Upon his wrists likewise was tied a pair of ornaments that made a similar sound and looked just like this rosary here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन मुखवू नोडलु अद्भुतवागित्तु. अवन मातु हृदयक्कॆ संतसवन्नु नीडुत्तित्तु. अवन मातु कोगिलॆय हाडिनंतित्तु. अवनन्नु केळिदागलॆल्ल नन्न अंतरात्मवु व्यथितगॊळ्ळुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +308,11 @@ Upon his wrists likewise was tied a pair of ornaments that made a similar sound 
 And when he walked, his ornaments uttered a jingling sound like those uttered by delighted ganders upon a sheet of water. And he had on his person garments of a wonderful make; these clothes of mine are by no means beautiful like those. And his face was wonderful to behold; and his voice was calculated to gladden the heart; and his speech was pleasant like the song of the male blackbird. And while listening to the same I felt touched to my inmost soul. And as a forest in the midst of the vernal season, assumes a grace only when it is swept over by the breeze, so, O father! he of an excellent and pure smell looks beautiful when fanned by the air. And his mass of hair is neatly tied up and remains adhering to the head and forehead evenly sundered in two.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव मासद मध्यॆ वनदल्लि गाळियु परिमळवन्नु हॊत्तु तरुवंतॆ अवनू कूड गाळियु अवन मेलॆ बिद्दागलॆल्ल उत्तम पुण्य सुगंधवन्नु सूसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वनं माधवमासि मध्ये  
@@ -297,6 +342,11 @@ And when he walked, his ornaments uttered a jingling sound like those uttered by
 And his two eyes seemed to be covered with wonderful Chakravaka birds of an exceedingly beautiful form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नॆत्तियमेलॆ समनागि ऎरडु भागगळन्नागिसि चॆन्नागि जडॆकट्टिद्दनु. सरियाद दुंडागि कूदलुगळु गुंगुरागि अवन किविगळन्नु सुंदरवागि मुच्चिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुसंयताश्चापि जटा विषक्ता  
@@ -324,6 +374,11 @@ And his two eyes seemed to be covered with wonderful Chakravaka birds of an exce
 <details><summary>Ganguli</summary>
 
 And he carried upon his right palm a wonderful globur fruit, which reaches the ground and again and again leaps up to the sky in a strange way. And he beats it and turns himself round and whirls like a tree moved by the breeze. And when I looked at him, O father! he seemed to be a son of the celestials, and my joy was extreme, and my pleasure unbounded. And he clasped my body, took hold of my matted hair, and bent down my mouth, and, mingling his mouth with my own, uttered a sound that was exceedingly pleasant. And he doth not care for water for washing his feet, nor for those fruits offered by me; and he told me that such was the religious observance practised by him. And he gave unto me a number of fruits. Those fruits were tasteful unto me: these here are not equal to them in taste. They have not got any rind nor any stone within them, like these. And he of a noble form gave me to drink water of an exceedingly fine flavour; and having drunk it, I experienced great pleasu e; and the ground seemed to be moving under my feet. And these are the garlands beautiful and fragrant and twined with silken threads that belong to him. And he, bright with fervent piety, having scattered these garlands here, went back to his own hermitage. His departure hath saddened my heart; and my frame seems to be in a burning sensation! And my desire is to go to him as soon as I can, and to have him every day walk about here.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन बलगैनल्लि हण्णिनंतॆ गोलाकारद बण्णबण्णद वस्तुवॊंदन्नु हिडिदिद्दनु. अदु भूमियन्नु मुट्टिद कूडलॆ पुनः पुनः मेलॆ अद्भुतवागि पुटियुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -358,6 +413,11 @@ And he carried upon his right palm a wonderful globur fruit, which reaches the g
 <details><summary>Ganguli</summary>
 
 O father, let me this very moment go to him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु हॊडॆदु अवनु तन्न देहवन्नु गाळिगॆ सिक्क मरदंतॆ तिरुगिसुत्तिद्दनु. अप्पा! अमरर मगनंतिरुव अवनन्नु नोडिदागलॆल्ल नन्न अत्यंत प्रीति मत्तु संतोषवु हुट्टुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +455,11 @@ O father, let me this very moment go to him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु नन्न शरीरवन्नु पुनः पुनः अप्पि हिडिदु नन्न कूदलन्नु ऎळॆदु नन्न मुखवन्नु कॆळमाडि बायिय मेलॆ बायियन्निट्टु शब्धमाडिदनु. अदरिंद नन्नल्लि अत्यंत संतोषवु हुट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मे समाश्लिष्य पुनः शरीरं  
@@ -425,6 +490,11 @@ O father, let me this very moment go to him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु पाद्यक्कॆ हॆच्चु गमनकॊडलिल्ल. नानु कॊट्ट हण्णुगळन्नू स्वीकरिसलिल्ल. इदे नन्न व्रत ऎंदु ननगॆ हेळिदनु मत्तु ननगॆ बेरॆ हॊस हण्णुगळन्नु कॊट्ट.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चापि पाद्यं बहु मन्यतेऽसौ  
@@ -449,6 +519,11 @@ O father, let me this very moment go to him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ऎल्ल हण्णुगळन्नू नानु तिंदॆ. अवुगळ रुचियु ई हण्णुगळंतॆ इरले इल्ल. ई हण्णुगळिगिरुवंतॆ अवुगळल्लि तॊगटॆयू इरलिल्ल मत्तु नम्म हण्णुगळल्लिरुवंतॆ अवुगळल्लि कल्लुगळिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयोपयुक्तानि फलानि यानि  
@@ -472,6 +547,11 @@ O father, let me this very moment go to him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ उदाररूपियु ननगॆ ई अति रुचियागुळ्ळ पानीयवन्नु नीडिदनु. अदन्नु कुडियुत्तले अतीव संतसवु नन्नन्नु सॆरॆहिडियितु मत्तु भूमिये ओलाडुवंतॆ आयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -502,6 +582,11 @@ O father, let me this very moment go to him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवु रंगुरंगिन सुगंधयुक्त, अवने कट्टिद मालॆगळु. ई मालॆगळन्नु इल्लि चॆल्लि अवनु बॆळगुत्ता तन्न आश्रमक्कॆ तपस्सिगॆंदु हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमानि चित्राणि च गन्धवन्ति  
@@ -531,6 +616,11 @@ O father, let me this very moment go to him.
 Pray, what is that religious observance which is being practised by him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बिट्टुहोदद्दु नन्नन्नु मनस्सु कळॆदुकॊंडवनंतॆ माडिदॆ. नन्न देहवु ज्वरबंदवरंतॆ बिसियागिदॆ. नेरवागि अवनिरुवल्लिगॆ होग बयसुत्तेनॆ मत्तु प्रतिदिन अवनु इल्लिगॆ बरुवंतॆ माडबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतेन तेनास्मि कृतो विचेता  
@@ -554,6 +644,11 @@ Pray, what is that religious observance which is being practised by him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अप्पा! अवनिरुवल्लि तिरुगि होगुत्तिद्देनॆ. अवन व्रतचर्यद हॆसरेनु? अवनॊंदिगॆ अवन हागॆ इरलु मत्तु आ उग्रतपस्सन्नु आचरिसलु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +686,11 @@ As he of a noble piety is practising penances, so I am desirous to live the same
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वैसा ही तप करनेकी इच्छा मेरे हृदयमें भी है। यदि उसे नहीं देखूँगा तो मेरा यह चित्त संतप्त होता रहेगा॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि ऋष्यशृंगोपाख्यानदल्लि नूराहन्नॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

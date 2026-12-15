@@ -26,6 +26,11 @@ title_full = "134 भीमसेन, दुर्योधन तथा अर�
 
 भीमसेन, दुर्योधन तथा अर्जुनके द्वारा अस्त्र-कौशलका प्रदर्शन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुनन प्रतिभा प्रदर्शन (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "134 भीमसेन, दुर्योधन तथा अर�
 (Sambhava Parva continued)
 
 "Vaisampayana continued, 'Upon the Kuru king and Bhima, the foremost of all endued with strength, having entered the arena, the spectators were divided into two parties in consequence of the partiality swaying their affections.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “रंगस्थ कुरुराज मत्तु बलिगळल्लिये श्रेष्ठ भीमनन्नु नोडिद जनरल्लि तमगिष्टविद्दवर मेलॆ पक्षपात माडुव ऎरडु पंगडगळायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Some cried, 'Behold the heroic king of the Kurus!'--some--'Behold Bhima!'--And on account of these cries, there was, all on a sudden, a loud uproar.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हा वीर कुरुराज! हा भीम!” ऎंदु कूगुत्तिरुव जनर कूगु तक्षणवे मॊळगिबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +129,11 @@ Some cried, 'Behold the heroic king of the Kurus!'--some--'Behold Bhima!'--And o
 And seeing the place become like a troubled ocean, the intelligent Bharadwaja said unto his dear son, Aswatthaman, 'Restrain both these mighty warriors so proficient in arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति क्षुब्ध सागरदंतॆ तोरुत्तिद्द रंगवन्नु नोडिद बुद्धिवंत भारद्वाजनु तन्न प्रिय पुत्र अश्वत्थामनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्षुब्धार्णवनिभं रंगमालोक्य बुद्धिमान्।  
@@ -142,6 +162,11 @@ And seeing the place become like a troubled ocean, the intelligent Bharadwaja sa
 <details><summary>Ganguli</summary>
 
 Let not the ire of the assembly be provoked by this combat of Bhima and Duryodhana.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“चॆन्नागिये तरबेतियन्नु हॊंदिद ई महावीररिब्बरन्नू निल्लिसु. इल्लवादरॆ भीम-दुर्योधनरन्नु कुरितु रंगदल्लि दंगॆयुंटागबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +207,11 @@ _द्रोण बोले—_ वत्स! ये दोनों महा
 "Vaisampayana continued, 'Then the son of the preceptor of the princes restrained those combatants with their maces uplifted and resembling two swollen oceans agitated by the winds that blow at the universal dissolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग युगांतकालद भिरुगाळियिंद महा क्षोभणॆगॊळगाद ऎरडु समुद्रगळंतॆ परस्पररन्नु ऎदुरिसि निंतिरुव अवरीर्वरन्नु गुरुपुत्रनु तडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (तत उत्थाय वेगेन अश्वत्थामा न्यवारयत्।  
@@ -212,6 +242,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रंगांगणदल्लि इळिदु द्रोणनु महामेघनिभस्वनवन्नुंटुमाडुत्तिद्द वाद्यवृंदवन्नु निल्लिसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रङ्गाङ्गणगतो द्रोणो वचनमब्रवीत्।  
@@ -235,6 +270,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And Drona himself entering the yard of the arena commanded the musicians to stop, and with a voice deep as that of the clouds addressed these words, 'Behold ye now that Partha who is dearer to me than my own son, the master of all arms, the son of Indra himself, and like unto the younger brother of Indra, (Vishnu)!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ईग सर्वास्त्रविदुषरल्लिये श्रेष्ठ इंद्रानुजसम, ननगॆ नन्न पुत्रनिगिंतलू प्रियकरनाद ऐंद्रि पार्थनन्नु नोडि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -267,6 +307,11 @@ And Drona himself entering the yard of the arena commanded the musicians to stop
 <details><summary>Ganguli</summary>
 
 And having performed the propitiatory rites, the youthful Phalguna, equipped with the finger protector (gauntlet) and his quiver full of shafts and bow in hand, donning his golden mail, appeared in the lists even like an evening cloud reflecting the rays of the setting sun and illumined by the hues of the rainbow and flashes of lightning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आचार्यन वचनगळिंद बरमाडिकॊंड आ युवक फल्गुननु गोधांगुलित्राणगळन्नु कट्टिकॊंडु, पूर्ण तूर्णनागि हॊळॆयुत्तिरुव कांचनद कवचवन्नु धरिसि, मळॆयन्नु तरुव मिंचुगळिंदॊडगूडिद मोडदॊंदिगॆ बॆळगुत्तिरुव बंगारद बण्णद सूर्यनंतॆ तोरुत्ता प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +356,11 @@ And having performed the propitiatory rites, the youthful Phalguna, equipped wit
 "On seeing Arjuna, the whole assembly were delighted and conchs began to be blown all around with other musical instruments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग रंगदल्लि ऎल्लॆडॆयल्लियू महा गद्दलवायितु मत्तु शंखगळॊंदिगॆ वाद्यगळु ऎल्लॆडॆयू मॊळगतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वस्य रङ्गस्य समुत्पिञ्जलकोऽभवत्।  
@@ -349,6 +399,15 @@ And having performed the propitiatory rites, the youthful Phalguna, equipped wit
 <details><summary>Ganguli</summary>
 
 And there arose a great uproar in consequence of the spectators' exclaiming,--'This is the graceful son of Kunti!'--'This is the middle (third) Pandava!'--'This is the son of the mighty Indra!'--'This is the protector of the Kurus'--'This is the foremost of those versed in arms!'--'This is the foremost of all cherishers of virtue!'--'This is the foremost of the persons of correct behaviour, the great repository of the knowledge of manners!' At those exclamations, the tears of Kunti, mixing with the milk of her breast, wetted her bosom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इवने कुंतीसुत! इवने श्रीमान् पांडुविन मध्यम! इवने कुरुगळन्नु रक्षिसुवववनु! महेंद्रन पुत्र!
+
+इवने अस्त्रविदुषरल्लि श्रेष्ठनादवनु! इवने धर्मभृतरल्लि श्रेष्ठनादवनु! इवनु शीलवंतनू, शीलज्ञाननिधियू, श्रेष्ठनू आगिद्दानॆ.”
+
+प्रेक्षकरिंद ई रीति अतुल मातुगळु केळिबरुत्तिरुवाग कुंतिय स्तनगळु कण्णीरु मत्तु हालु इवॆरडर मिश्रणदिंद तोय्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +454,11 @@ And there arose a great uproar in consequence of the spectators' exclaiming,--'T
 And his ears being filled with that uproar, that first of men, Dhritarashtra, asked Vidura in delight, 'O Kshatri, what is this great uproar for, like unto that of the troubled ocean, arising all on a sudden and rending the very heavens?' Vidura replied, 'O mighty monarch, the son of Pandu and Pritha, Phalguna, clad in mail hath entered the lists.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातुगळु अवन किविगळन्नु तुंबलागि हृष्टमनस्क नरश्रेष्ठ धृतराष्ट्रनु विदुरनल्लि केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन शब्देन महता पूर्णश्रुतिरथाब्रवीत्।  
@@ -414,6 +478,11 @@ And his ears being filled with that uproar, that first of men, Dhritarashtra, as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“क्षत्त! क्षुब्ध सागरदंतॆ, नभस्तलवन्ने सीळुवंतॆ रंगदिंद केळिबरुत्तिरुव आ सुमहास्वनवेनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +508,11 @@ And his ears being filled with that uproar, that first of men, Dhritarashtra, as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “महाराज! पांडुनंदन पल्गुन पार्थनु कवचवन्नु धरिसि रंगक्किळिदिद्दानॆ. अदर कुरितागि ई सुमहास्वनवु केळि बरुत्तिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +551,11 @@ _विदुरने कहा—_ महाराज! ये पाण्ड�
 And hence this uproar!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “महामते! पृथळंथह अरणियिंद पांडवनंथह वह्नियल्लि उद्भववाद ई मूवरिंद नानु धन्यनागिद्देनॆ! नानु अनुगृहीतनागिद्देनॆ! रक्षितनागिद्देनॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्योऽस्म्यनुगृहीतोऽस्मि रक्षितोऽस्मि महामते ।  
@@ -509,6 +588,11 @@ _धृतराष्ट्र बोले—_ महामते! कुन�
 Dhritarashtra said, 'O thou of soul so great, by the three fires sprung from Pritha who is even like the sacred fuel, I have, indeed, been blessed, favoured and protected!'
 
 "Vaisampayana continued, 'When the spectators, excited with delight, had somewhat regained their equanimity, Vibhatsu began to display his lightness in the use of weapons. By the Agneya weapon, he created fire, and by the Varuna weapon he created water, by the Vayavya weapon, he created air, and by the Parjanya weapon he created clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “उल्भणगॊंड आ रंगवु हेगो शांतवागुत्तिद्दंतॆये बीभत्सुवु आचार्यनिंद कलित तन्न अस्त्र कुशलतॆयन्नु तोरिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +631,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And by the Bhauma weapon, he created land, and by the Parvatya weapon, he brought mountains into being. By the Antardhana weapon all these were made to disappear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नेयदिंद वह्नियन्नु सृष्टिदनु. वारुणदिंद नीरन्नु सृष्टिसिदनु. वायुव्यदिंद वायुवन्नु सृष्टिसिदनु. पर्जन्यदिंद मोडगळन्नु सृष्टिसिदनु. भौमदिंद भूमियन्नु प्रवेशिसिदनु. पर्वतदिंद गिरिगळन्नु सृष्टिसिदनु. अंतर्धानास्त्रदिंद अवॆल्लवन्नू अंतर्धानगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भौमेन प्राविशद् भूमिं पार्वतेनासृजद् गिरीन्।  
@@ -572,6 +661,11 @@ And by the Bhauma weapon, he created land, and by the Parvatya weapon, he brough
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु क्षणदल्लि ऎत्तरवागि निंतनु. इन्नॊंदु क्षणदल्लि सण्णवनागि कंडनु. ऒंदु क्षण रथद मुंदॆ काणिसिकॊंडरॆ मत्तॊंदु क्षणदल्लि रथद मध्यदल्लि कुळितिद्दनु मत्तु इन्नॊंदु क्षणदल्लि नॆलद मेलॆ हारि निंतिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +696,11 @@ And by the Bhauma weapon, he created land, and by the Parvatya weapon, he brough
 <details><summary>Ganguli</summary>
 
 Now the beloved one of his preceptor (Arjuna) appeared tall and now short; now he was seen on the yoke of his car, and now on the car itself; and the next moment he was on the ground.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ गुरुप्रिय सुकुमारनु विविध शरगळिंद सूक्ष्म मत्तु दॊड्ड गुरिगळन्नु अत्यंत कौशल्यदिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -635,6 +734,11 @@ Now the beloved one of his preceptor (Arjuna) appeared tall and now short; now h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोहद ऒंदु वराहवन्नु ऎदुरिगॆ तंदाग अदर बायियल्लि ऐदु बाणगळन्नु ऒंदे बाणवन्ने बिट्टिद्दानो ऎंदु भ्रमिसुव हागॆ अतिवेगदल्लि बिट्टु तुंबिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रमतश्च वराहस्य लोहस्य प्रमुखे समम्।  
@@ -664,6 +768,11 @@ Now the beloved one of his preceptor (Arjuna) appeared tall and now short; now h
 <details><summary>Ganguli</summary>
 
 And the hero favoured by his practised dexterity, hit with his various butts--some tender, some fine and some of thick composition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु हग्गदिंद नेताडुत्तिरुव गोविन कॊंबिनॊळगॆ इप्पत्तॊंदु बाणगळन्नु तुंबिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -697,6 +806,11 @@ And the hero favoured by his practised dexterity, hit with his various butts--so
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदे रीति मत्तु इन्नू हलवारु रीतिगळल्लि अवनु बिल्लुबाणगळल्लि, खड्गदल्लि मत्तु गदॆयल्लि तन्नल्लिद्द कौशल्यतॆयन्नु प्रदर्शिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमादि सुमहत् खड्गे धनुषि चानघ।  
@@ -722,6 +836,11 @@ And the hero favoured by his practised dexterity, hit with his various butts--so
 <details><summary>Ganguli</summary>
 
 And like one shaft, he let fly at a time into the mouth of a moving iron-boar five shafts together from his bow-string.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ प्रदर्शनवु मुगियुत्ता बंदंतॆ मत्तु जनसंदणियु कडिमॆयागुत्ता बंदंतॆ द्वारदल्लि वज्रवे बिद्दहागॆ, अदन्नुंटुमाडिदवन महात्मतॆ मत्तु बलद सूचकवाद महा स्वरवॊंदु केळिबंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -753,6 +872,11 @@ And that hero of mighty energy discharged one and twenty arrows into the hollow 
 "And, O Bharata, when the exhibition had well-nigh ended, the excitement of the spectators had cooled, and the sounds of instruments had died out there was heard proceeding from the gate, the slapping of arms, betokening might and strength, and even like unto the roar of the thunder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गिरिगळु कॆळगुरुळुत्तिवॆये? भूमियु बिरियुत्तिदॆये? जलभारगॊंड मोडगळिंद आकाशवु तुंबिकॊंडिदॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्यन्ते किं नु गिरयः किंस्विद् भूमिर्विदीर्यते।  
@@ -778,6 +902,11 @@ And that hero of mighty energy discharged one and twenty arrows into the hollow 
 And, O king, as soon as this sound was heard, the assembled multitude instantly thought, 'Are the mountains splitting or is the earth itself rending asunder, or is the welkin resounding with the roar of gathering clouds?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसुधाधिप! ई रीति रंगदल्लिरुववरु ऒंदु क्षण योचिसिदरु. प्रेक्षकरॆल्लरू द्वारद कडॆ नोडतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रङ्गस्यैवं मतिरभूत् क्षणेन वसुधाधिप।  
@@ -801,6 +930,11 @@ And, O king, as soon as this sound was heard, the assembled multitude instantly 
 <details><summary>Ganguli</summary>
 
 And then all the spectators turned their eyes towards the gate. And Drona stood, surrounded by the five brothers, the sons of Pritha, and looked like the moon in conjunction with the five-starred constellation Hasta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऐवरु पार्थ भ्रातृगळिंद परिवृत द्रोणनु ऐदु तारॆगळिंद कूडिद सावित्रियल्लिद्द चंद्रमनंतॆ कंगॊळिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -843,6 +977,13 @@ And then all the spectators turned their eyes towards the gate. And Drona stood,
 And Duryodhana, that slayer of foes, stood up in haste and was surrounded by his century of haughty brothers with Aswatthaman amongst them. And that prince, mace in hand, thus surrounded by his hundred brothers with uplifted weapons appeared like Purandara in days of yore, encircled by the celestial host on the occasion of the battle with the Danavas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वत्थामनन्नू सेरि ऒंदु नूरु भ्रातृगळु ऎद्दु निंत अमित्रघ्न दुर्योधननन्नु सुत्तुवरॆदिद्दरु.
+
+गदापाणियाद अवनु हिंदॆ दानवर नाशकालदल्लि पुरंदरनु देवतॆगळिंद हेगो हागॆ आयुधगळन्नु हिडिदु सिद्धरागिद्द भ्रातृगळिंद सुत्तुवरॆयल्पट्टिद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थाम्ना च सहितं भ्रातॄणां शतमूर्जितम्।  
@@ -856,6 +997,11 @@ And Duryodhana, that slayer of foes, stood up in haste and was surrounded by his
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शत्रुहन्ता बलवान् दुर्योधन भी उठकर खड़ा हो गया। अश्वत्थामासहित उसके सौ भाइयोंने आकर उसे चारों ओरसे घेर लिया। हाथोंमें आयुध उठाये खड़े हुए अपने भाइयोंसे घिरा हुआ गदाधारी दुर्योधन पूर्वकालमें दानवसंहारके समय देवताओंसे घिरे देवराज इन्द्रके समान शोभा पाने लगा॥३१-३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि अस्त्रदर्शन ऎन्नुव नूरा इप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "127 श्रीकृष्णको दुर्योधनक�
 
 श्रीकृष्णको दुर्योधनका उत्तर, उसका पाण्डवोंको राज्य न देनेका निश्चय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आग दुर्योधननु कृष्णनिगॆ “सरियागि विवरिसदे केवल नन्नन्ने नीनु विशेषवागि निंदिसुत्तिद्दीयॆ...नानु नन्नल्लि यावुदे व्यभिचारवन्नु काणुवुदिल्ल...पांडवरु संतोषदिंद द्यूतक्कॆ ऒप्पिकॊंडरु. शकुनियु राज्यवन्नु गॆद्दनु. अदरल्लि नन्न दुष्कृतवादरू ऎनिदॆ?...पांडवरिंद एनॆल्ल गॆद्दिद्दॆवो अवन्नु हिंतॆगॆदु कॊंडु होगलु अल्लिये अवरिगॆ अनुमतियन्नित्तॆ...आदरू अवरु जूजिनल्लि सोतु वनक्कॆ तॆरळिदुदरल्लि नन्न अपराधवेनू इल्लवल्ल!...याव अपराधद सेडन्नु तीरिसलु पांडवरु सृंजयरन्नु सेरिकॊंडु धार्तराष्ट्ररन्नु कॊल्ललु बरुत्तिद्दारॆ?...यावुदे उग्र कर्मदिंदागली अथवा मातिनिंदागली नम्मन्नु नडुगिसलिक्कागुवुदिल्ल...क्षत्रधर्मवन्नु अनुसरिसि नम्मन्नु युद्धदल्लि जयिसबल्ल यारू ननगॆ काणुवुदिल्ल...नानु जीवंतवागिरुवाग हिंदॆ नन्न तंदॆयु कॊट्टिद्द राज्यांशवु अवरिगॆ पुनः दॊरॆयुवुदिल्ल...सूजिय मॊनॆयु ऊरुवष्टु भूमियन्नू नानु पांडवरिगॆ बिट्टुकॊडुवुदिल्ल!” ऎन्नुवुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "127 श्रीकृष्णको दुर्योधनक�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Hearing in that assembly of the Kurus these words that were disagreeable to him, Duryodhana replied unto the mighty-armed Kesava of great fame, saying.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कुरुसंसदियल्लि ई अप्रिय मातुगळन्नु केळि दुर्योधननु महाबाहु यशस्वि वासुदेवनिगॆ उत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 'It behoveth thee, O Kesava, to speak after reflecting on all circumstances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“केशव! इदन्नु हेळुवुदक्कॆ मॊदलु नीनु योचिसबेकु. सरियागि विवरिसदे केवल नन्नन्ने नीनु विशेषवागि निंदिसुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसमीक्ष्य भवानेतद् वक्तुमर्हति केशव।  
@@ -94,6 +109,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Indeed, uttering such harsh words, thou, without any reason, findest fault with me alone, addressed regardfully as thou always art by the sons of Pritha, O slayer of Madhu. But dost thou censure me, having surveyed the strength and weakness (of both sides)?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ मधुसूदन! पार्थरल्लि निनगॆ भक्तियिदॆ. आदरॆ नीनु नम्म बलाबलगळन्नु परिशीलिसि नम्मन्नु दूषिसुत्तिरुवॆयो हेगॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्तिवादेन पार्थानामकस्मान्मधुसूदन ।  
@@ -119,6 +139,11 @@ Indeed, uttering such harsh words, thou, without any reason, findest fault with 
 Indeed, thyself and Kshattri, the King, the Preceptor, and the Grandsire, all reproach me alone and not any other monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु, क्षत्त, राज, आचार्य अथवा पितामहरु नन्नन्ने दूषिसुत्तीरि. ऎंदू अन्य पार्थिवरन्नल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवान् क्षत्ता च राजा वाप्याचार्यो वा पितामहः।  
@@ -142,6 +167,11 @@ Indeed, thyself and Kshattri, the King, the Preceptor, and the Grandsire, all re
 <details><summary>Ganguli</summary>
 
 I, however, do not find the least fault in myself. Yet all of you, including the (old) king himself, hate me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु नन्नल्लि यावुदे व्यभिचारवन्नु काणुवुदिल्ल. आदरू राजरॊंदिगॆ नीवॆल्लरू नन्नन्ने द्वेषिसुत्तीरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +204,11 @@ I, however, do not find the least fault in myself. Yet all of you, including the
 O repressor of foes, I do not, even after reflection, behold any grave fault in me, or even O Kesava, any fault however minute.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! केशव! आलोचिसिदरॆ नानु याव महा अपराधवन्नू, सूक्ष्मवादुदन्नू माडिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाहं कंचिदत्यर्थमपराधमरिंदम ।  
@@ -197,6 +232,11 @@ O repressor of foes, I do not, even after reflection, behold any grave fault in 
 <details><summary>Ganguli</summary>
 
 In the game at dice, O slayer of Madhu, that was joyfully accepted by them, the Pandavas were vanquished and their kingdom was won by Sakuni. What blame can be mine as regards that? On the other hand, O slayer of Madhu, the wealth that was won from the Pandavas then, was ordered by me, to be returned unto them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! पांडवरु संतोषदिंद द्यूतक्कॆ ऒप्पिकॊंडरु. शकुनियु राज्यवन्नु गॆद्दनु. अदरल्लि नन्न दुष्कृतवादरू ऎनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +269,11 @@ In the game at dice, O slayer of Madhu, that was joyfully accepted by them, the 
 It cannot, again, O foremost of victors, be any fault of ours that the invincible Pandavas, were defeated once again at dice and had to go to the Woods. Imputing what fault to us, do they regard us as their enemies?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! पांडवरिंद एनॆल्ल गॆद्दिद्दॆवो अवन्नु हिंतॆगॆदु कॊंडु होगलु अल्लिये अवरिगॆ अनुमतियन्नित्तॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् पुनर्द्रविणं किंचित् तत्राजीयन्त पाण्डवाः।  
@@ -248,6 +293,11 @@ It cannot, again, O foremost of victors, be any fault of ours that the invincibl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अजेय! जयिसुववरल्लि श्रेष्ठ पार्थरु जूजिनल्लि सोतु वनक्कॆ तॆरळिदुदरल्लि नन्न अपराधवेनू इल्लवल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +328,11 @@ It cannot, again, O foremost of victors, be any fault of ours that the invincibl
 <details><summary>Ganguli</summary>
 
 And, O Krishna, though (really) weak, why do the Pandavas yet so cheerfully seek a quarrel with us, as if they were strong? What have we done to them?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदू अल्लदे कृष्ण! ईग याव अपवादक्कॆंदु अशक्त पांडवरु संतोषदिंद नावु अरिगळो ऎन्नुवंतॆ जगळवाडुत्तिद्दारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +366,11 @@ And, O Krishna, though (really) weak, why do the Pandavas yet so cheerfully seek
 For what injury (done to them) do the sons of Pandu, along with the Srinjayas, seek to slaughter the sons of Dhritarashtra? We shall not in consequence of any fierce deed, or (alarming) word (of theirs), bow down to them in fear, deprived of our senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावु अवरिगॆ एनु माडिद्देवॆ? याव अपराधद सेडन्नु तीरिसलु पांडवरु सृंजयरन्नु सेरिकॊंडु धार्तराष्ट्ररन्नु कॊल्ललु बरुत्तिद्दारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमस्माभिः कृतं तेषां कस्मिन् वा पुनरागसि।  
@@ -334,6 +394,11 @@ For what injury (done to them) do the sons of Pandu, along with the Srinjayas, s
 <details><summary>Ganguli</summary>
 
 We cannot bow down to Indra himself, let alone the sons of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदे उग्र कर्मदिंदागली अथवा मातिनिंदागली नम्मन्नु नडुगिसलिक्कागुवुदिल्ल. अदु शतक्रतुविनिंद बंद भयवादरू सरि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -361,6 +426,11 @@ We cannot bow down to Indra himself, let alone the sons of Pandu.
 I do not, O Krishna, see the man, observant of Kshatriya virtues, who can, O slayer of foes, venture to conquer us in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! शत्रुनिबर्हण! क्षत्रधर्मवन्नु अनुसरिसि नम्मन्नु युद्धदल्लि जयिसबल्ल यारू ननगॆ काणुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च तं कृष्ण पश्यामि क्षत्रधर्ममनुष्ठितम्।  
@@ -380,6 +450,11 @@ I do not, O Krishna, see the man, observant of Kshatriya virtues, who can, O sla
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! एकॆंदरॆ गणगळॊंदिरुव भीष्म, द्रोण, कृपरन्नु युद्धदल्लि देवतॆगळू जयिसलु शक्यरिल्ल. पांडवरु ऎल्लिंद?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +479,11 @@ I do not, O Krishna, see the man, observant of Kshatriya virtues, who can, O sla
 <details><summary>Ganguli</summary>
 
 Let alone the Pandavas, O slayer of Madhu, the very gods are not competent to vanquish Bhishma, Kripa, Drona and Karna, in battle. If, O Madhava, we are, in the observance of the practices of our order, cut off with weapons in battle, when our end comes, even that will lead us to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! स्वधर्मवन्नु अनुसरिसि ऒंदुवेळॆ कालवु बंदु युद्धदल्लि शस्त्रदिंद निधनरादरू नावु स्वर्गवन्ने सेरुत्तेवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -431,6 +511,11 @@ Let alone the Pandavas, O slayer of Madhu, the very gods are not competent to va
 Even this, O Janardana, is our highest duty as Kshatriyas, viz., that we should lay ourselves down on the field of battle on a bed of arrows. If, without bowing to our enemies, ours be the bed of arrows in battle, that, O Madhava, will never grieve us. Who is there, born in a noble race and conforming to Kshatriya practices, that would from fear bow to an enemy, desirous only of saving his life? Those Kshatriyas that desire their own good, accept regardfully this saying of Matanga, viz., that (as regards a Kshatriya), one should always keep himself erect, and never bow down, for exertion alone is manliness; one should rather break at the knots than bend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! संग्रामदल्लि नावु शरतल्पदल्लि मलगुवुदन्नु इच्छिसुवुदे नम्मंतह क्षत्रियर मुख्य धर्म!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुख्यश्चैवैष नो धर्मः क्षत्रियाणां जनार्दन।  
@@ -451,6 +536,11 @@ Even this, O Janardana, is our highest duty as Kshatriyas, viz., that we should 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! शत्रुगळिगॆ तलॆबागदे ऒंदुवेळॆ नावु रणदल्लि वीरशयनवन्नु हॊंदबेकागि बंदरॆ अदु नमगॆ अतृप्तियन्नु नीडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं वीरशयनं प्राप्स्यामो यदि संयुगे।  
@@ -470,6 +560,11 @@ Even this, O Janardana, is our highest duty as Kshatriyas, viz., that we should 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुलदल्लि हुट्टि, क्षत्रधर्मदल्लि नडॆदुकॊंडु बंद यारु ताने भयदिंद तन्न प्राणद कुरितु चिंतिसि यारिगादरू तलॆबागिद्दिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -494,6 +589,11 @@ Even this, O Janardana, is our highest duty as Kshatriyas, viz., that we should 
 <details><summary>Ganguli</summary>
 
 A person like me should only bow down to the Brahmanas for the sake of piety, without regarding anybody else.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु तानु मेलित्तिकॊळ्ळबेकु. कॆळगॆ तळ्ळिकॊळ्ळबारदु. उद्यमवे पौरुष. मुरियबेके हॊरतु बागबारदु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +626,11 @@ A person like me should only bow down to the Brahmanas for the sake of piety, wi
 (As regards persons other than Brahmanas), one should, as long as one lives, act according to Matanga's saying.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातंगन वचनवु एळिगॆयन्नु बयसिदवरिगिरुवुदु. नन्नंथवनु केवल धर्मक्कॆ मत्तु ब्राह्मणरिगॆ मणियुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति मातङ्गवचनं परीप्सन्ति हितेप्सवः।  
@@ -556,6 +661,11 @@ A person like me should only bow down to the Brahmanas for the sake of piety, wi
 Even this is the duty of Kshatriyas; even this is ever my opinion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बेरॆ यार कुरितू चिंतिसदे हेगॆ बेको हागॆ नडॆदुकॊळ्ळबेकु. इदु क्षत्रियर धर्म. इदे सदा नन्न मतवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्तयन् कंचिदन्यं यावज्जीवं तथाऽऽचरेत्।  
@@ -579,6 +689,11 @@ Even this is the duty of Kshatriyas; even this is ever my opinion.
 <details><summary>Ganguli</summary>
 
 That share in the kingdom which was formerly given them by my father shall never again, O Kesava, be obtainable by them as long as I live.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशव! नानु जीवंतवागिरुवाग हिंदॆ नन्न तंदॆयु कॊट्टिद्द राज्यांशवु अवरिगॆ पुनः दॊरॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -607,6 +722,15 @@ That share in the kingdom which was formerly given them by my father shall never
 <details><summary>Ganguli</summary>
 
 As long, O Janardana, as king Dhritarashtra liveth, both ourselves and they, sheathing our weapons, O Madhava, should live in dependence on him. Given away formerly from ignorance or fear, when I was a child and dependent on others, the kingdom, O Janardana, incapable of being given away again, shall not, O delighter of Vrishni's race, be obtainable by the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! माधव! राज धृतराष्ट्रनु जीविसिरुववरॆगॆ नावागली अवरागली शस्त्रगळन्नु ऎत्तदे उपजीवनवन्नु माडबेकु.
+
+जनार्दन! हिंदॆ ई राज्यवन्नु नानु बालकनागिरुवाग अज्ञानदिंद अथवा भयदिंद अवरिगॆ कॊट्टिरबहुदु.
+
+आदरॆ वृष्णिनंदन! महाबाहो! केशव! इंदु नानु जीवंतवागिरुवाग अदु पांडवरिगॆ पुनः दॊरॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -652,6 +776,11 @@ As long, O Janardana, as king Dhritarashtra liveth, both ourselves and they, she
 At present, O Kesava of mighty arms, as long as I live, even that much of our land which may be covered by the point of a sharp needle shall not, O Madhava, be given by us unto the Pandavas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! सूजिय मॊनॆयु ऊरुवष्टु भूमियन्नू नानु पांडवरिगॆ बिट्टुकॊडुवुदिल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्रियमाणे महाबाहौ मयि सम्प्रति केशव।  
@@ -662,6 +791,11 @@ At present, O Kesava of mighty arms, as long as I live, even that much of our la
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘केशव! इस समय मुझ महाबाहु दुर्योधनके जीते-जी पाण्डवोंको भूमिका उतना अंश भी नहीं दिया जा सकता, जितना कि एक बारीक सूईकी नोकसे छिद सकता है॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि दुर्योधनवाक्यदल्लि नूराइप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

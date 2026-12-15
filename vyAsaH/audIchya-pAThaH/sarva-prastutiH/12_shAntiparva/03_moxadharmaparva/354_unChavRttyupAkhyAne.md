@@ -14,6 +14,11 @@ title_full = "354 अतिथिद्वारा स्वर्गके व
 
 अतिथिद्वारा स्वर्गके विभिन्न मार्गोंका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणनु अतिथियल्लि प्रश्नॆगळन्नु केळिदुदु (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "354 अतिथिद्वारा स्वर्गके व
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In an excellent town called by the name of Mahapadma which was situate on the southern side of the river Ganga, there lived, O, best of men, a Brahmana of concentrated soul. Born in the race of Atri, he was endued with amiability. All his doubts had been dispelled (by faith and contemplation) and he was well conversant with the path he was to follow. Ever observant of the religious duties, he had his anger under perfect control.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “अनघ! निन्न मधुर मातुगळन्नु केळि इन्नू कॆलवु विषयगळन्नु हेळबेकॆंब मनस्सागिदॆ. नीनु मित्रत्ववन्नु हॊंदिरुवॆ. निन्नॊडनॆ कॆलवु विषयगळन्नु हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,11 @@ _ब्राह्मण बोला—_ निष्पाप! आपकी �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“विप्रेंद्र! द्विज! गृहस्थधर्मवन्नु मक्कळिगॆ वहिसिकॊट्टु नानु परम धर्मवन्नु आचरिसबेकॆंदिद्देनॆ. अदक्कॆ यावुदादरू मार्गविदॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थधर्मं विप्रेन्द्र कृत्वा पुत्रगतं त्वहम्।  
@@ -86,6 +101,11 @@ _ब्राह्मण बोला—_ निष्पाप! आपकी �
 Always contented, he was the, complete master of his senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकांगियागिद्दु आत्मनल्लिये यावागलू इरुविकॆयन्नु कल्पिसिकॊळ्ळबेकॆंदु बयसुत्तिद्देनॆ. आदरॆ साधारण गुणगळिंद बद्धनागिरुव नानु ऒडनॆये इवुगळॆल्लवन्नू बिट्टुबिडलू इच्छॆपडुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमात्मानमास्थाय एक एवात्मनि स्थितिम्।  
@@ -106,6 +126,11 @@ Always contented, he was the, complete master of his senses.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रफलवन्ने आश्रयिसिद्द इदूवरॆगिन नन्न आयुष्यवॆल्लवू कळॆदे होयितु. इन्नादरू परलौकिक मार्गवन्नु अनुसरिसलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावदेतदतीतं मे वयः पुत्रफलाश्रितम्।  
@@ -125,6 +150,11 @@ Always contented, he was the, complete master of his senses.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकसंतानगळ मध्यदल्लिरुव मत्तु ई संसारसागरवन्नु दाटबेकॆंदु इच्छिसिरुव ननगॆ धर्ममय दोणियु ऎल्लि दॊरकबहुदु ऎंब जिज्ञासॆयुंटागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +193,13 @@ Devoted to penances and study of the Vedas, he was honoured by all good men. He 
 "The Brahmana said, 'O sinless one, I have become exceedingly attached to thee in consequence of the sweetness of thy conversation. Thou hast become my friend. Listen to me, for I wish to say something unto thee. O foremost of Brahmanas, after making over the duties of a householder to my son, I wish to discharge the highest duties of man. What, O regenerate one, should be my path? Relying upon the Jiva soul, I wish to achieve existence in the one (supreme) soul. Alas, bound up in the ties of attachment, I have not the heart to actually set myself to the accomplishment of that task. And since the best portion of my life has passed away in the observance of domesticity, I desire to devote the remnant of my life in earning the means of defraying the expenses of my journey in respect of the time to come. The desire has arisen in my mind of crossing the ocean of the world. Alas, whence shall I get the raft of religion (with which to accomplish my purposes)? Hearing that even the very deities are persecuted and made to endure the fruits of their acts, and beholding the rows of Yama's standards and flags floating over the heads of all creatures, my heart fails to derive pleasure from the diverse objects of pleasure with which it comes into contact. Beholding also that the Yatis depend for their sustenance upon alms obtained in course of their rounds of mendicancy, I have no respect for the religion of the Yatis as well.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि सात्विकरू कूड विध-विधद यातनॆगळिंद पीडितरागुवुदन्नु नोडुत्तिद्देनॆ. जनर मेलॆ धर्मध्वजगळ मालॆगळु हाराडुत्तिरुवुदन्नू नोडुत्तिद्देनॆ.
+
+भोगकालदल्लि नन्न मनस्सु रमिसुवुदिल्ल. पररन्नु प्रार्थिसुव यतिगळन्नु नोडि विरक्त संन्यासधर्मदल्लियू आसक्तियिल्ल. अतिथे! आदुदरिंद नीनु निन्न धर्मार्थतत्त्वयुक्त बुद्धिबलद आश्रयदिंद नन्नन्नु धर्ममार्गदल्लि तॊडगिसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयुज्यमानानि निशम्य लोके  
@@ -189,6 +226,11 @@ Devoted to penances and study of the Vedas, he was honoured by all good men. He 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “धर्मवन्नु अभिलाशिसि मातनाडिद अवनन्नु केळि अतिथियु मृदु वचनवन्नु मधुरवाणियल्लि उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽतिथिर्वचनं तस्य श्रुत्वा धर्माभिभाषिणः।  
@@ -213,6 +255,11 @@ Devoted to penances and study of the Vedas, he was honoured by all good men. He 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“त्रिविष्टपक्कॆ अनेक द्वारगळिरुवाग इदे मनोरथवुळ्ळ नानू कूड ई विषयदल्लि गॊंदलक्कीडागिद्देनॆ. यावुदॆंदु निर्णयक्कॆ बरलारदवनागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -243,6 +290,11 @@ O my reverend guest, do thou, aided by that religion which is founded upon the b
 [^g12_12_354_2_n2]: Sattwikani implies the deities and others that are endued with the attribute of Sattwa. Samyujyamanani refers to their births and deaths as deities and men in consequence of the fruits reaped of acts done. Niryyatyamanani is distressed or afflicted in consequence of such birth and deaths'. The rows of Yama's standards and flags refer to the diverse diseases that afflict all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु मोक्षवन्नु प्रशंसिसुत्तारॆ. कॆलवु द्विजरु यज्ञफलवन्नु प्रशंसिसुत्तारॆ. कॆलवरु वानप्रस्थाश्रमवन्नु आश्रयिसिदरॆ इन्नु कॆलवरु गृहस्थाश्रमवन्नु आश्रयिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केचिन्मोक्षं प्रशंसन्ति केचिद् यज्ञफलं द्विजाः।  
@@ -262,6 +314,11 @@ O my reverend guest, do thou, aided by that religion which is founded upon the b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु राजधर्मवन्नु आश्रयिसुत्तारॆ. कॆलवरु आत्मफलवन्नु आश्रयिसुत्तारॆ. कॆलवरु गुरुसेवॆयन्नु आश्रयिसिदरॆ इन्नु कॆलवरु मौनव्रतवन्नु आश्रयिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +347,11 @@ O my reverend guest, do thou, aided by that religion which is founded upon the b
 "The guest said, 'I myself also am confounded with respect to this topic. The same thought occupies my mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माता-पितृगळ सेवॆयन्नु माडि कॆलवरु स्वर्गक्कॆ होगिरुत्तारॆ. इतररु अहिंसाधर्मवन्नु आश्रयिसि मत्तु इन्नु कॆलवरु सत्यदिंद स्वर्गक्कॆ होगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातरं पितरं केचिच्छुश्रूषन्तो दिवं गताः।  
@@ -309,6 +371,11 @@ O my reverend guest, do thou, aided by that religion which is founded upon the b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु शत्रुगळिगॆ अभिमुखवागि निंतु युद्धदल्लि हतरागि दिवक्कॆ होगिद्दारॆ. कॆलवरु उंछवृत्तियन्नु आश्रयिसि सिद्धियन्नु पडॆदु स्वर्गक्कॆ होगिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -333,6 +400,11 @@ O my reverend guest, do thou, aided by that religion which is founded upon the b
 <details><summary>Ganguli</summary>
 
 I am unable to arrive at definite conclusions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु बुद्धिवंतरु वेदाध्ययदल्लिये युक्तरागि, वेदव्रतपरायणरागि, शुभ तृप्तात्मरू जितेंद्रियरू आगि स्वर्गक्कॆ होगिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -360,6 +432,11 @@ I am unable to arrive at definite conclusions.
 Heaven has many doors. There are some that applaud Emancipation. Some regenerate persons praise the fruits attainable by the performance of sacrifices. Some there are that take refuge in the forest mode of life. Some, again, betake themselves to the domestic mode of life. Some rely upon the merits attainable by an observance of the duties of kings. Some rely upon the fruits of that culture which consists in restraining the soul. Some think that the merits resulting from a dutiful obedience to preceptors and seniors are efficacious. Some betake themselves to restraints imposed on speech. Some by waiting dutifully upon their mothers and fathers, have gone to heaven. Some have ascended to heaven by practising the duty of compassion, and some by practising Truth. Some rush to battle, and after laying down their lives, have attained to heaven. Some, again, attaining to success by practising the vow called Unccha, have betaken themselves to the path of heaven. Some have devoted themselves to the study of the Vedas. Endued with auspiciousness and wedded to such study, these men, possessed of intelligence, with tranquil souls, and having their senses under complete control, attain to heaven. Others characterised by simplicity and truth, have been slain by men of wickedness. Endued with pure souls, such men of truth and simplicity, have become honoured denizens of heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु शुद्धात्म सरळजीविगळु ऋजुमार्गदल्लिये इरुत्तिद्दु रुजुमार्गविल्लद वंचकरिंद कॊल्लल्पट्टु स्वर्गदल्लि प्रतिष्ठितरागिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्जवेनापरे युक्ता निहतानार्जवैर्जनैः ।  
@@ -385,6 +462,11 @@ Heaven has many doors. There are some that applaud Emancipation. Some regenerate
 In this world, it is seen, that men betake themselves to heaven, through a thousand doors of duty, all standing wide open. My understanding has been troubled by thy question, like a fleecy cloud before the wind.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ लोकदल्लि बहुविधद धर्मद्वारगळु तॆरॆदिरुवाग यावुदन्नु अनुसरिसबेकु ऎंदु नानू कूड – गाळियिंद चदुरिसल्पट्ट मोडगळ सालिनंतॆ – उद्विग्ननागिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधैर्लोकैर्धर्मद्वारैरनावृतैः ।  
@@ -394,6 +476,11 @@ In this world, it is seen, that men betake themselves to heaven, through a thous
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार लोकमें धर्मके विविध एवं बहुत-से दरवाजे खुले हुए हैं, उनसे मेरी बुद्धि भी उसी प्रकार उद्विग्न एवं चंचल हो उठी है, जैसे वायुसे मेघोंकी घटा॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूरानल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

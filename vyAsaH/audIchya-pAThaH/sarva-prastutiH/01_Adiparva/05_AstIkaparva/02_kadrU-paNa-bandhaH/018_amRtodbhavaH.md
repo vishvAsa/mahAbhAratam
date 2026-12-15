@@ -18,6 +18,11 @@ title_full = "018 देवताओं और दैत्योंद्वा
 
 देवताओं और दैत्योंद्वारा अमृतके लिये समुद्रका मन्थन, अनेक रत्नोंके साथ अमृतकी उत्पत्ति और भगवान्‌का मोहिनीरूप धारण करके दैत्योंके हाथसे अमृत ले लेना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अनंतनु मंदरवन्नु कित्तु समुद्रमथनक्कॆ कडॆगोलन्नागिसलु कॊट्टिद्दुदु (1-10). कूर्मवु मंदरवन्नु हॊत्तिकॊंडिदुदु, देवासुररिंद समुद्र मथन (11-15). समुद्रमथनदिंदुंटाद अल्लोल कल्लोलगळु (15-25). बळलिद देवतॆगळिगॆ नारायणनु शक्तियन्नु नीडुवुदु (26-30). समुद्रदिंद नाना जीव-वस्तुगळ उत्पत्ति (31-37). अमृतद उत्पत्ति, नारायणन मोहिनी रूप (38-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,21 @@ title_full = "018 देवताओं और दैत्योंद्वा
 (Astika Parva continued)
 
 "Sauti said, 'There is a mountain called Mandara adorned with cloud-like peaks. It is the best of mountains, and is covered all over with intertwining herbs. There countless birds pour forth their melodies, and beasts of prey roam about. The gods, the Apsaras and the Kinnaras visit the place. Upwards it rises eleven thousand yojanas, and descends downwards as much.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “मोडगळे शिखराकारवागिरुव, गिरिशृंगगळिंद अलंकृत, लताजाल समावृत, पर्वतश्रेष्ठवे मंदर[^bmr_01_016_16_1].
+
+[^bmr_01_016_16_1]: मेरु पर्वतद ऐदु शिखरगळल्लि मंदरपर्वतवु पूर्वदिक्किन शिखर.
+
+अल्लि नानापक्षिगळ संकुलगळु निनादगैयुत्तवॆ मत्तु नाना क्रूर मृगसंकुलगळिवॆ. अल्लि किन्नर, अप्सर मत्तु देवतॆगळु विहरिसुत्तिरुत्तारॆ.
+
+अदु भूमियिंद मेलॆ हन्नॊंदु साविर योजन[^bmr_01_016_16_2] मत्तु कॆळगॆ हन्नॊंदु साविर योजन आळदल्लि इदॆ.
+
+[^bmr_01_016_16_2]: योजनॆयु वेदकालदल्लि बळसुत्तिद्द दूरद अळतॆ. ऒंदु योजनॆयु 12-15 किलोमीटरुगळु ऎन्नबहुदु (4 कोशगळु=1 योजनॆ; 1 कोश=2-3.5 किलो मीटर् गळु).
+
+अदन्नु कीळलु अशक्तराद सर्व देवगणगळू ब्रह्मनॊंदिगॆ आसीननागिद्द विष्णुविन बळि बंदु हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -80,6 +100,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 <details><summary>Ganguli</summary>
 
 The gods wanted to tear it up and use it as a churning rod but failing to do so same to Vishnu and Brahman who were sitting together, and said unto them, 'Devise some efficient scheme, consider, ye gods, how Mandara may be dislodged for our good.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मंदरवन्नु ऎत्तुव कुरितु एनादरू उपायवन्नु योचिसिरि.” भार्गव! “हागॆये आगलि” ऎंदु विष्णु-ब्रह्मरु हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +163,13 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 "Sauti continued, 'O son of Bhrigu! Vishnu with Brahman assented to it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्म मत्तु नारायणरिंद परिचोदित कर्मवीर्यवान् अनंत[^bmr_01_016_16_3]नु अदन्नु ऎत्ति हिडिदनु.
+
+[^bmr_01_016_16_3]: अनंतनिगॆ शेष, शेषनाग मत्तु आदिशेष ऎन्नुव हॆसरुगळू इवॆ. इवनु कद्रु मत्तु कश्यपर मग, नाग. अवनिगॆ सहस्र हॆडॆगळिद्दु, अवन प्रति बायियिंदलू विष्णुविन नामस्मरणॆ माडुत्ता तन्न तलॆय मेलॆ सूर्य-ग्रह-नक्षत्रगळिंद कूडिद भूमंडलवन्नु हॊत्तिरुवनु ऎंदु पुराणगळु हेळुत्तवॆ. आदिशेषनु तन्न सुरळियन्नु बिच्चिदाग कालवु मुंदुवरॆदु सृष्टियागुत्तदॆयॆंदू पुनः सुरळिकॊंडाग काल मत्तु सृष्टिगळु इल्लवागुत्तदॆयॆंदू हेळुत्तारॆ. विष्णुवु तन्न योगनिद्रॆयल्लि शेषन मेलॆ मलगिरुत्तानॆ. शेष अनंतन ऎरडु अवतारगळु प्रसिद्धवागिवॆ – रामन तम्म लक्ष्मणनागि मत्तु कृष्णन अण्ण बलरामनागि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽनन्तः समुत्थाय ब्रह्मणा परिचोदितः।  
@@ -168,6 +200,11 @@ _उग्रश्रवाजी कहते हैं—_ भृगुनन
 And the lotus-eyed one (Vishnu) laid the hard task on the mighty Ananta, the prince of snakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! आ महाबल अनंतनु बलवन्नु उपयोगिसि वन मत्तु वृक्षगळ सहित आ पर्वतराजनन्नु ऎळॆदु कित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पर्वतराजानं तमनन्तो महाबलः।  
@@ -195,6 +232,15 @@ And the lotus-eyed one (Vishnu) laid the hard task on the mighty Ananta, the pri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर सुररॆल्लरू समुद्रतटदल्लि सेरि हेळिदरु: “समुद्र! अमृतक्कागि निन्नन्नु मथिसलु नावॆल्ल इल्लि सेरिद्देवॆ.”
+
+आग अपांपति[^bmr_01_016_16_4]यु उत्तरिसिदनु: “अदरल्लि ऒंदु भागवन्नु ननगू कॊडि. मंदरवु कडॆयुवुदरिंद उंटागुव विपुल अल्लोल कल्लोलवन्नु नानु तडॆयबल्लॆ.”
+
+[^bmr_01_016_16_4]: समुद्रराज .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तेन सुराः सार्धं समुद्रमुपतस्थिरे।  
@@ -221,6 +267,13 @@ And the lotus-eyed one (Vishnu) laid the hard task on the mighty Ananta, the pri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरासुररॆल्लरू कूर्मराज अकूपार[^bmr_01_016_16_5]नल्लिगॆ होगि “निन्न बॆन्न मेलॆ ई पर्वतवन्नु ऎत्ति हिडिदुकॊळ्ळबेकु” ऎंदु केळिकॊंडरु.
+
+[^bmr_01_016_16_5]: पुराणगळ प्रकार अकूपारनु विष्णुविन अवतार. ई आमॆय मेलॆ इडी विश्ववन्ने हॊत्तिरुव दिग्गजगळु इवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +304,11 @@ And the lotus-eyed one (Vishnu) laid the hard task on the mighty Ananta, the pri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि” ऎंदु आ आमॆयु हेळलु अदर बॆन्न मेलॆ इंद्रनु ऒंदु यंत्रद सहायदिंद आ पर्वतवन्नु ऎत्ति निल्लिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +351,13 @@ The powerful Ananta, directed thereto both by Brahman and Narayana, O Brahmana, 
 "And the gods and the Asuras made of Mandara a churning staff and Vasuki the cord, and set about churning the deep for amrita. The Asuras held Vasuki by the hood and the gods held him by the tail. And Ananta, who was on the side of the gods, at intervals raised the snake's hood and suddenly lowered it. And in consequence of the stretch Vasuki received at the hands of the gods and the Asuras, black vapours with flames issued from his mouth. These, turned into clouds charged with lightning, poured showers that refreshed the tired gods. And flowers that also fell on all sides of the celestials from the trees on the whirling Mandara, refreshed them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! मंदरवन्नु कडगोलन्नागि मत्तु वासुकियन्नु हग्गवन्नागि माडिकॊंडु देवतॆगळु दैत्य दानवरॊडगूडि नीरे निधियागिद्द समुद्रवन्नु अमृतक्कोस्कर कडॆयतॊडगिदरु.
+
+ऒंदुकडॆ नागराजन हॆडॆयन्नु महा असुररु हिडिदु इन्नॊंदॆडॆ अदर बालवन्नु सर्व देवतॆगळु हिडिदु निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्थानं मन्दरं कृत्वा तथा नेत्रं च वासुकिम्।  
@@ -331,6 +396,11 @@ The powerful Ananta, directed thereto both by Brahman and Narayana, O Brahmana, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् अनंतनु नारायण देवनिद्दल्लिये निंतु इब्बरू नाग वासुकिय शिरवन्नु पुनः पुनः मेलॆत्ति कॆळगिळिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तो भगवान् देवो यतो नारायणस्ततः।  
@@ -368,6 +438,11 @@ The powerful Ananta, directed thereto both by Brahman and Narayana, O Brahmana, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुररिंद जोरागि ऎळॆदाडल्पट्ट नाग वासुकिय बायियिंद धूम मत्तु ज्वालॆयिंदॊडगूडिद हवॆयु हॊरहॊम्मितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासुकेरथ नागस्य सहसाऽऽक्षिप्यतः सुरैः।  
@@ -393,6 +468,11 @@ The powerful Ananta, directed thereto both by Brahman and Narayana, O Brahmana, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ हवॆयु विंचिनिंदॊडगूडिद मेघगळागि, श्रमसंतापदिंद बळलिद सुरगणगळ मेलॆ मळॆयन्नु सुरिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते धूमसङ्घाः सम्भूता मेघसङ्घाः सविद्युतः।  
@@ -412,6 +492,11 @@ The powerful Ananta, directed thereto both by Brahman and Narayana, O Brahmana, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ गिरिकूटद कणिवॆगळल्लिरुव मरगळिंद उदुरुत्तिद्द पुष्प मालॆगळु सरासुरगणगळॆल्लर आयासवन्नु परिहरिसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +523,11 @@ The powerful Ananta, directed thereto both by Brahman and Narayana, O Brahmana, 
 "Then, O Brahmana, out of the deep came a tremendous roar like unto the roar of the clouds at the Universal Dissolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरासुररिंद कडॆयल्पडुत्तिद्द मंदरदिंद महामेघघर्जनॆयंथह महा घोषवु केळिबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूवात्र महानादो महामेघरवोपमः ।  
@@ -457,6 +547,13 @@ The powerful Ananta, directed thereto both by Brahman and Narayana, O Brahmana, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द नाना जलचरगळु महाद्रियिंद पुडियागि नूरारु संख्यॆयल्लि आ लवणांभसि[^bmr_01_016_16_6]यल्लि लयवादवु.
+
+[^bmr_01_016_16_6]: समुद्र .
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +583,11 @@ The powerful Ananta, directed thereto both by Brahman and Narayana, O Brahmana, 
 <details><summary>Ganguli</summary>
 
 Diverse aquatic animals being crushed by the great mountain gave up the ghost in the salt waters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वरुण लोकद विविध जीविगळु मत्तु पातालतलवासिगळु ई घर्षणॆयल्लि लयवन्नु हॊंदिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +625,13 @@ Diverse aquatic animals being crushed by the great mountain gave up the ghost in
 And many denizens of the lower regions and the world of Varuna were killed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तिरुगुत्तिरुव पर्वतद मेलिरुव महाद्रुमगळु[^bmr_01_016_16_7] परस्पर संघर्षिसि गूडुकट्टिद पक्षिगळॊंदिगॆ सागरक्कॆ उरुळिदवु.
+
+[^bmr_01_016_16_7]: दॊड्द दॊड्ड मरगळु
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंश्च भ्राम्यमाणेऽद्रौ संघृष्यन्तः परस्परम्।  
@@ -553,6 +662,11 @@ And many denizens of the lower regions and the world of Varuna were killed.
 Large trees with birds on the whirling Mandara were torn up by the roots and fell into the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवुगळ संघर्षदिंदागि अनेक बॆंकिगळ भुगिलॆद्दु आ मंदर गिरियु मिंचिनिंदॊडगूडिद कप्पु मोडदंतॆ काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां संघर्षजश्चाग्निरर्चिर्भिः प्रज्वलन् मुहुः।  
@@ -572,6 +686,11 @@ Large trees with birds on the whirling Mandara were torn up by the roots and fel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि वासिसुत्तिरुव विविध पक्षि-प्राणिगळु, आनॆगळु मत्तु सिंहगळु ऎल्लवू अदरल्लि सुट्टु होदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -600,6 +719,11 @@ The mutual friction of those trees also produced fires that blazed up frequently
 "After the churning, O Brahmana, had gone on for some time, gummy exudations of various trees and herbs vested with the properties of amrita mingled with the waters of the Ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अमरश्रेष्ठ इंद्रनु भारी मळॆयन्नु सुरिसि उरियुत्तिरुव अग्नियन्नु शांतगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमग्निममरश्रेष्ठः प्रदहन्तमितस्ततः ।  
@@ -619,6 +743,11 @@ The mutual friction of those trees also produced fires that blazed up frequently
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाद्रुमगळल्लिरुव अंटु, स्राव मत्तु औषधि रसगळु सागरद नीरिनॊंदिगॆ कलसि करगिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -643,6 +772,11 @@ The mutual friction of those trees also produced fires that blazed up frequently
 <details><summary>Ganguli</summary>
 
 And the celestials attained to immortality by drinking of the water mixed with those gums and with the liquid extract of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमृतत्ववन्नु पडॆद आ मरगळ अंटु मत्तु कांचनद रसवन्नु कुडिदु सुररु अमरत्ववन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -678,6 +812,11 @@ And the celestials attained to immortality by drinking of the water mixed with t
 <details><summary>Ganguli</summary>
 
 By degrees, the milky water of the agitated deep turned into clarified butter by virtue of those gums and juices. But nectar did not appear even then.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हाले नीरागिद्द आ समुद्रदिंद उत्तम रसमिश्रित तुप्पवु उत्वन्नवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -722,6 +861,13 @@ The gods came before the boon-granting Brahman seated on his seat and said, 'Sir
 "Then Narayana agreeing to grant their various prayers, said, 'Ye wise ones, I grant you sufficient strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवतॆगळॆल्लरू वरवन्नीयुव ब्रह्मनु उपस्थितनिद्दल्लिगॆ बंदु हेळिदरु: "ब्रह्म! नावु अयासदिंद बळलिद्देवॆ. इन्नू अमृतवु दॊरॆयलिल्ल.
+
+नारायण देवनन्नु बिट्टु बेरॆ याव दैत्य-नागोत्तमरिंदलू ई सागर मंथनवन्नु मुंदुवरॆसलु साध्यवागुत्तिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ब्रह्माणमासीनं देवा वरदमब्रुवन्।  
@@ -757,6 +903,11 @@ The gods came before the boon-granting Brahman seated on his seat and said, 'Sir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग ब्रह्मनु नारायण देवनल्लि केळिकॊंडनु: “विष्णु! निन्न परायणराद इवरिगॆ बलवन्नु करुणिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नारायणं देवं ब्रह्मा वचनमब्रवीत्।  
@@ -785,6 +936,11 @@ The gods came before the boon-granting Brahman seated on his seat and said, 'Sir
 <details><summary>Ganguli</summary>
 
 Go, put the mountain in position again and churn the water.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु हेळिदनु: “ई कर्मदल्लि तॊडगिरुव सर्वरिगू बलवन्नु कॊडुत्तिद्देनॆ. मंदरवन्नु मुळुगिसि सर्वरू कडॆयलु प्रारंभिसि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -822,6 +978,11 @@ _श्रीविष्णु बोले—_ जो लोग इस का�
 'Re-established thus in strength, the gods recommenced churning. After a while, the mild Moon of a thousand rays emerged from the Ocean. Thereafter sprung forth Lakshmi dressed in white, then Soma, then the White Steed, and then the celestial gem Kaustubha which graces the breast of Narayana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “नारायणन मातुगळन्नु केळि हॊस शक्तियन्नु पडॆद अवरु पर्वतवन्नु बळसि पुनः कडॆयलु प्रारंभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारायणवचः श्रुत्वा बलिनस्ते महोदधेः।  
@@ -852,6 +1013,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 <details><summary>Ganguli</summary>
 
 Then Lakshmi, Soma and the Steed, fleet as the mind, all came before the gods on high.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर, शतसहस्रांशु समान, प्रसन्न प्रखरवन्नु हॊंदिद, बॆळगुत्तिद्द शीतांशु सोम[^bmr_01_016_16_8]नु सागरदिंद उत्पन्ननादनु.
+
+[^bmr_01_016_16_8]: चंद्र. समुद्रमथन कालदल्लि हुट्टिद चंद्रनन्नु शिवनु तन्न शिरदल्लि धरिसिदनु (विष्णुपुराण, अंश 1, अध्याय 9).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -889,6 +1057,15 @@ Then Lakshmi, Soma and the Steed, fleet as the mind, all came before the gods on
 Then arose the divine Dhanwantari himself with the white vessel of nectar in his hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर घृतदिंद पांडुरवासिनी श्री[^bmr_01_016_16_9]यु उत्पन्नळादळु. नंतर सुरादेवि मत्तु श्वेततुरग[^bmr_01_016_16_10]गळु उत्पन्नरादरु.
+
+[^bmr_01_016_16_9]: श्री अथवा लक्ष्मियु हुट्टिदाग ऋषिगळु “हिरण्यवर्णां हरिणीं” ऎन्नुव हदिनैदु मंत्रगळिंद कूडिद श्री सूक्तदिंद अवळन्नु स्तुतिसिदरु (विष्णुपुराण, अंश 1, अध्याय 9).
+
+[^bmr_01_016_16_10]: उच्छैश्रव .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीरनन्तरमुत्पन्ना घृतात् पाण्डुरवासिनी ।  
@@ -913,6 +1090,11 @@ Then arose the divine Dhanwantari himself with the white vessel of nectar in his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीमन्नारायणन ऎदॆयमेलॆ विराजिसुव दिव्य कौस्तुभ मणियू कूड अमृतदॊंदिगॆ उत्पन्नवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -944,6 +1126,13 @@ Then arose the divine Dhanwantari himself with the white vessel of nectar in his
 <details><summary>Ganguli</summary>
 
 And seeing him, the Asuras set up a loud cry, saying, 'It be ours.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदित्यन निर्देशनदंतॆ श्री, सुरा, सोम मत्तु तुरगगळु मनोवेगदल्लि देवतॆगळ बळि सेरिदरु. [^bmr_01_016_16_11]
+
+[^bmr_01_016_16_11]: पारिजातश्च तत्रैव सुरभिश्च महामुने। जज्ञाते तौ तदा ब्रह्मन्सर्वकामफलप्रदौ।। अर्थात्: महामुने! ब्रह्मन्! अल्लिये सर्वकामफलगळन्नू नीडुव पारिजात मत्तु सुरभिगळु हुट्टिदवु ऎंदु दक्षिणात्य पाठ कुंभकोणप्रतियल्लिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -979,6 +1168,11 @@ And seeing him, the Asuras set up a loud cry, saying, 'It be ours.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर, देव धन्वंतरियु अमृतदिंद तुंबिद श्वेत कमंडलुवन्नु हिडिदु ऎद्दु निंतनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धन्वन्तरिस्ततो देवो वपुष्मानुदतिष्ठत ।  
@@ -998,6 +1192,11 @@ And seeing him, the Asuras set up a loud cry, saying, 'It be ours.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई अत्यद्भुतवन्नु नोडि दानवरु अमृतक्कागि “इदु नम्मदु” ऎंदु महा नादगैदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1189,6 +1388,13 @@ Seeing all these wondrous things, the Asuras were filled with despair, and got t
 Thereupon Narayana called his bewitching Maya (illusive power) to his aid, and assuming the form of an enticing female, coquetted with the Danavas. The Danavas and the Daityas charmed with her exquisite beauty and grace lost their reason and unanimously placed the Amrita in the hands of that fair damsel.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग प्रभु नारायणनु मायॆयिंद अद्भुत मोहिनी स्त्रीरूपवन्नु धरिसि दानवरन्नु मरुळुमाडिदनु. [^bmr_01_016_16_12]
+
+[^bmr_01_016_16_12]: इदक्कॆ मॊदलु नीलकंठीयदल्लि ई श्लोकगळिवॆ: श्वेतैर्दंतैश्चतुर्भिस्तु महाकायस्ततः परं। ऐरावतो महानागोऽभवद्वज्रभृता धृतः।। अतिनिर्मथनादेव कालकूटस्ततः परः। जगदावृत्य सहसा सधूमेऽग्निरिव ज्वलन्।। त्रैलोक्यं मोहितं यस्य गंधमाघ्राय तद्विषं। प्राग्रसल्लोकरक्षार्थं ब्रह्मणो वचनाश्चिवः।। दधार भगवान्कंठे मंत्रमूर्तिर्महेश्वरः। तदाब्रभृति तेवंतु नीलकंठ इति शृतः।। एतत्तदद्भुतं दृष्ट्वा निराशा दानवाः स्थिताः। अमृतार्थे च लक्ष्म्यर्थे महांतं वैरमाश्रिताः।। अर्थात्: अनंतर नाल्कु बिळिय दंतगळिद्द, महाकाय श्रेष्ठ ऐरावतवॆंब आनॆयु समुद्रदिंद हुट्टितु. अदन्नु वज्रपाणि इंद्रनु पडॆदुकॊंडनु. देव-दानवरु पुनः पुनः अतिवेगदिंद कडॆयुत्तले इद्दुदरिंद कालकूटवॆंब विषवु हुट्टितु. हुट्टिदॊडनॆये अदु हॊगॆयिंद कूडिद अग्नियंतॆ प्रज्वलिसुत्ता सर्वजगत्तन्नू क्षणमात्रदल्लि आवरिसिबिट्टितु. अदर वासनॆयन्नु आघ्राणिसिदुदरिंदले प्रपंचद ऎल्ल प्राणिगळू मूर्छॆगॊंडवु. ऒडनॆये ब्रह्मनु लोककल्याणार्थवागि कालकूट विषवन्नु प्राशनमाडुवंतॆ परशिवनन्नु प्रार्थिसिदनु. अदरंतॆ शिवनु विषवन्नु नुंगिबिट्टनु. मंत्रमूर्ति भगवान् महेश्वरनु कालकूटविषवन्नु तन्न कंठदल्लि धरिसिकॊंडनु. अदरिंदले अवनिगॆ नीलकंठनॆंब हॆसरायितु. शिवनु कुडियुवाग चॆल्लिद विषवन्नु नागगळु नॆक्किदुदरिंद अवु विषमयवादवु (विष्णुपुराण, अंश 1, अध्याय 9). आ परमाद्भुतवन्नु नोडि दानवरु निराशॆहॊंदिदरु. अमृतवन्नू लक्ष्मियन्नू पडॆदुकॊळ्ळबेकॆंदु अवरु तुंबा आशिसिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो नारायणो मायां मोहिनीं समुपाश्रितः।  
@@ -1213,6 +1419,13 @@ Thereupon Narayana called his bewitching Maya (illusive power) to his aid, and a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूढचेतस दानव दॆत्यरॆल्लरू अवळल्लिये मनस्सन्निट्टुकॊंडु, अमृतवन्नु आ स्त्रीय कैगळल्लिट्टरु.”[^bmr_01_016_16_13]
+
+[^bmr_01_016_16_13]: इदर नंतर दाक्षिणात्य कुंभकोणद प्रतियल्लि ई श्लोकविदॆ: सा तु नारायणी मायाधारयंती कमंडलुं। आस्यमानेषु दैत्येषु पंक्त्या च प्रति दानवैः। देवानपाययद्देवी न दैत्यांस्ते च चुक्रुषुः।। अर्थात्: मायॆय आ नारायणियु कमंडलुवन्नु हिडिदु पंक्तिगळल्लि कुळितिद्द दैत्य-दानव-देवतॆगळिगॆ अमृतवन्नु बडिसलु तॊडगिदळु. आदरॆ दैत्यरिगॆ वंचिसि अवळु देवतॆगळिगॆ मात्र अमृतवन्नु नीडिदळु. आग दैत्यरु कोलाहलवन्नुंटुमाडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1255,6 +1468,11 @@ So ends the eighteenth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवान् नारायणकी वह मूर्तिमती माया हाथमें कलश लिये अमृत परोसने लगी। उस समय दानवोंसहित दैत्य पंगत लगाकर बैठे ही रह गये, परंतु उस देवीने देवताओंको ही अमृत पिलाया; दैत्योंको नहीं दिया, इससे उन्होंने बड़ा कोलाहल मचाया।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि अमृतमंथनदल्लि हदिनारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

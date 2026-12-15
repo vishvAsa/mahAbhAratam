@@ -14,6 +14,11 @@ title_full = "096 इल्वल और वातापिका वर्ण�
 
 इल्वल और वातापिका वर्णन, महर्षि अगस्त्यका पितरोंके उद्धारके लिये विवाह करनेका विचार तथा विदर्भराजका महर्षि अगस्त्यसे एक कन्या पाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अगस्त्याश्रमक्कॆ होदुदु; लोमशनु अगस्त्योपाख्यानवन्नु प्रारंभिसिदुदु (1-3). दैत्य सहोदरराद वातापि-इल्वलरु ब्राह्मणरन्नु पीडिसुत्तिरुवुदु (4-10). अगस्त्यनु तन्न पितृगळिगॆ संतानवन्नु पडॆयुत्तेनॆंदु भरवसॆयन्नु नीडुवुदु (11-15). तन्न संतानवन्नु हडॆयबल्ल याव स्त्रीयन्नू काणदे अगस्त्यनु बेरॆ बेरॆ प्राणिगळिंद अनुत्तम अंगगळन्नु ऒट्टुगूडिसि ओर्व स्त्रीयन्नु निर्मिसि, मक्कळन्नु बयसिद्द विदर्भराजनिगॆ केळिदाग कॊडु ऎंदु ऒप्पिसुवुदु; कन्यॆगॆ लोपामुद्र ऎंब हॆसरु (16-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "096 इल्वल और वातापिका वर्ण�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "After this the royal son of Kunti who was ever distinguished for his profuse gifts unto Brahmanas, proceeded to the asylum of Agastya and took up his abode in Durjaya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर भूरिदक्षिण राज कौंतेयनु अल्लिंद हॊरटु अगस्त्याश्रमवन्नु तलुपि दुर्जयदल्लि तंगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 It was here that that foremost of speakers, king Yudhishthira asked Lomasa as to why Agastya had slain Vatapi there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि मातनाडुवरल्लि श्रेष्ठ राजनु लोमशनिगॆ केळिदनु: “याव कारणक्कागि अगस्त्यनु वातापियन्नु संहरिसिदनु मत्तु आ मानवांतक दैत्यन प्रभाववादरू एनित्तु? याव विषयवु महात्म अगस्त्यनिगॆ सिट्टुबरुवंतॆ माडितु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +134,11 @@ And the king also enquired after the extent of that man-destroying Daitya's prow
 "Thus questioned, Lomasa said, 'O son of Kuru race, there was in the city called Manimati, in days of yore, a Daitya named Ilwala, whose younger brother was Vatapi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “कौरवनंदन! हिंदॆ मणिमति पुरदल्लि इल्वल ऎंब हॆसरिन दैत्यनिद्दनु. वातापियु अवन अनुज.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इल्वलो नाम दैतेय आसीत् कौरवनन्दन।  
@@ -155,6 +175,13 @@ _लोमशजीने कहा—_ कौरवनन्दन! पूर�
 <details><summary>Ganguli</summary>
 
 One day that son of Diti addressed the Brahmana endued with ascetic merit, saying, 'O holy one, grant me a son equal unto Indra.' The Brahmana, however, did not grant the Asura a son like Indra. And at this, the Asura was inflamed with wrath against the Brahmana. And from that day, O king, the Asura Ilwala became a destroyer of Brahmanas. And endued with power of illusion the angry Asura transformed his brother into a ram.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दितिनंदननु ऒम्मॆ तपोयुक्तनाद ओर्व ब्राह्मणनल्लि केळिकॊंडनु: “भगवन्! ननगॆ इंद्रनिगॆ समान पुत्रनोर्वनन्नु परिपालिसु.”
+
+वासवन समनाद पुत्रनन्नु अवनिगॆ आ ब्राह्मणनु कॊडदे इरलु आ असुरनु ब्राह्मणन मेलॆ अत्यंत कोपगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +229,11 @@ One day that son of Diti addressed the Brahmana endued with ascetic merit, sayin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु वैवस्वतक्षयक्कॆ होगिद्द यारन्नु करॆदरू अवनु पुनः देहवन्नु धरिसि जीवंतनागि बंदु काणिसिकॊळ्ळुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चाह्वयति यं वाचा गतं वैवस्वतक्षयम्।  
@@ -237,6 +269,11 @@ One day that son of Diti addressed the Brahmana endued with ascetic merit, sayin
 And Vatapi also capable of assuming any form at will, would immediately assume the shape of a ram. And the flesh of that ram, after being properly dressed, was offered to Brahmanas as food. And after they had eaten of it, they were slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु असुर वातापियन्नु आडन्नागि माडि, अदन्ने रुचियागि बेयिसि आ ब्राह्मणनिगॆ तिन्निसि पुनः अवनन्नु कूगि करॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वातापिमसुरं छागं कृत्वा सुसंस्कृतम्।  
@@ -262,6 +299,11 @@ And Vatapi also capable of assuming any form at will, would immediately assume t
 <details><summary>Ganguli</summary>
 
 For whomsoever Ilwala summoned with his voice, he would come back to Ilwala even if he had gone to the abode of Yama, in re-embodied form endued with life, and show himself to Ilwala. And so having transformed the Asura Vatapi into a ram and properly cooked his flesh and feeding Brahmanas therewith, he would summon Vatapi. And the mighty Asura Vatapi, that foe of Brahmanas, endued with great strength and power of illusion, hearing, O king, those sounds uttered with a loud voice by Ilwala, and ripping open the flanks of the Brahmana would come laughingly out, O lord of earth! And it was thus, O monarch, that the wicked-hearted Daitya Ilwala, having fed Brahmanas, frequently took away their lives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! विशांपते! आग आ महासुर वातापियु ब्राह्मणन पार्श्ववन्नु सीळि नगुत्ता हॊरबंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +336,11 @@ For whomsoever Ilwala summoned with his voice, he would come back to Ilwala even
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई रीतियल्लि आ दुष्टचेतन दैत्य इल्वलनु ब्राह्मणरिगॆ पुनः पुनः भोजनवन्नित्तु हिंसिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स ब्राह्मणान् राजन् भोजयित्वा पुनः पुनः।  
@@ -325,6 +372,11 @@ For whomsoever Ilwala summoned with his voice, he would come back to Ilwala even
 "Meanwhile, the illustrious Agastya beheld his deceased ancestors hanging in a pit with heads downwards.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे समयदल्लि भगवान् अगस्त्यनु ऒंदु बावियल्लि तलॆकॆळगागि नेताडुत्तिरुव तन्न पितृगळन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगस्त्यश्चापि भगवानेतस्मिन् काल एव तु।  
@@ -345,6 +397,11 @@ For whomsoever Ilwala summoned with his voice, he would come back to Ilwala even
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ रीतियागि नेताडुत्तिरुव अवरन्नु केळिदनु: “निम्म तॊंदरॆयेनु?” आग आ ब्रह्मवादिगळु “संतान!” ऎंदु हेळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +445,11 @@ For whomsoever Ilwala summoned with his voice, he would come back to Ilwala even
 And he asked those personages thus suspended in that hole, saying, 'What is the matter with you?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ हेळिदरु: “नावु निन्न स्वंत पितृगळु. प्रसवार्थिगळाद नावु ई कूपदल्लि नेताडुव परिस्थितिगॆ बंदिळिदिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तस्मै कथयामासुर्वयं ते पितरः स्वकाः।  
@@ -418,6 +480,11 @@ And he asked those personages thus suspended in that hole, saying, 'What is the 
 Thus questioned those utterers of Brahma replied, 'It is even for offspring.' And they also told him, 'We are your ancestors. It is even for offspring that we stay suspended in this pit. If O Agastya, thou canst beget us a good son, we may then be saved from this hell and thou also wilt obtain thy blessed state of those having offspring.' Endued with great energy and observant of truth and morality Agastya replied, saying, 'Ye Pitris, I will accomplish your desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्य! नीनु उत्तम मक्कळन्नेनादरू पडॆदरॆ नावु ई नरकदिंद मोक्षहॊंदुत्तेवॆ मत्तु पुत्ररिंद नीनू कूड गतियन्नु हॊंदुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि नो जनयेथास्त्वमगस्त्यापत्यमुत्तमम् ।  
@@ -437,6 +504,11 @@ Thus questioned those utterers of Brahma replied, 'It is even for offspring.' An
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ तेजस्वी सत्यधर्मपरायणनु अवरिगॆ हेळिदनु: “पितृगळे! निम्म इच्छॆयंतॆये माडुत्तेनॆ. निम्म मनस्सिन ज्वरवन्नु तॊरॆयिरि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +538,11 @@ Thus questioned those utterers of Brahma replied, 'It is even for offspring.' An
 <details><summary>Ganguli</summary>
 
 Let this anxiety of yours be dispelled.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग प्रसव संतानद कुरितु चिंतिसुत्ता आ भगवान् ऋषियु तन्न मगुवन्नु हडॆयबल्लंथ याव स्त्रीयन्नू काणलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +580,11 @@ Let this anxiety of yours be dispelled.'
 And the illustrious Rishi then began to think of perpetuating his race. But he saw not a wife worthy of him on whom he himself could take his birth in the form of a son. The Rishi accordingly, taking those parts that were regarded as highly beautiful, from creatures possessing them, created therewith an excellent woman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु बेरॆ बेरॆ प्राणिगळिंद अनुत्तमवाद बेरॆ    बेरॆ अंगगळन्नु ऒट्टुहाकि, आ अंगगळिंद ऒंदु उत्तम स्त्रीयन्नु निर्मिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्य तस्य सत्त्वस्य तत् तदङ्गमनुत्तमम्।  
@@ -533,6 +615,11 @@ And the illustrious Rishi then began to think of perpetuating his race. But he s
 And the Muni, endued with great ascetic merit, thereupon gave that girl created for himself to the king of the Vidharbhas who was then undergoing ascetic penances for obtaining offspring. And that blessed girl of sweet face (thus disposed of) then took her birth (in Vidarbha's royal line) and, beautiful as the effulgent lightning, her limbs began to grow day by day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ महातपस्वि मुनियु अवळन्नु तनगागि सुरक्षितवागि इट्टुकॊळ्ळुवंतॆ पुत्ररन्नु बयसुत्तिद्द विदर्भराजनिगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तां विदर्भराजस्य पुत्रार्थं तप्यतस्तपः।  
@@ -558,6 +645,11 @@ And the Muni, endued with great ascetic merit, thereupon gave that girl created 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ सुभगॆ विद्युत्तिन मालॆयु जनिसिदळु मत्तु आ शुभाननॆयु विभ्राजिसुव सौंदर्यदिंद वृद्धिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +681,11 @@ And the Muni, endued with great ascetic merit, thereupon gave that girl created 
 And as soon as that lord of earth--the ruler of the Vidarbhas--saw her ushered into life, he joyfully communicated the intelligence, O Bharata, unto the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवळु हुट्टिदॊडनॆये आ पृथ्वीपति वैदर्भनु संतोषदिंद द्विजरिगॆ अवळन्नु निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमात्रां च तां दृष्ट्वा वैदर्भः पृथिवीपतिः।  
@@ -612,6 +709,11 @@ And as soon as that lord of earth--the ruler of the Vidarbhas--saw her ushered i
 <details><summary>Ganguli</summary>
 
 And the Brahmanas thereupon, O lord of earth, blessed the girl and they bestowed upon her the name Lopamudra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसुधाधिप! सर्व ब्राह्मणरू अवळन्नु स्वागतिसिदरु मत्तु आ द्विजरु अवळिगॆ लोपामुद्र ऎन्नुव हॆसरन्नु इट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -639,6 +741,11 @@ And the Brahmanas thereupon, O lord of earth, blessed the girl and they bestowed
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अवळु अनुत्तम रूपवंतळागि कांतियुक्तळागि, नीरिनल्लि तावरॆयंतॆ अथवा शुभ अग्निय शिखॆयंतॆ बेगनॆ बॆळॆदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ववृधे सा महाराज बिभ्रती रूपमुत्तमम्।  
@@ -662,6 +769,11 @@ And the Brahmanas thereupon, O lord of earth, blessed the girl and they bestowed
 <details><summary>Ganguli</summary>
 
 And possessed of great beauty, she began, O monarch, to grow quickly like unto a lotus in the midst of water or the effulgent flame of a fire. And when the girl grew and attained to puberty, a hundred virgins decked in ornaments and a hundred maids waited in obedience upon her blessed self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवळिगॆ यौवनप्राप्तियादाग स्वलंकृतराद नूरु कन्यॆयरु मत्तु नूरु दासियरु आ कल्याणिय बेकुबेडगळन्नु नोडिकॊळ्ळुत्ता सेविसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -689,6 +801,11 @@ And possessed of great beauty, she began, O monarch, to grow quickly like unto a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! सुत्तुवरॆद नूरु दासियर मत्तु नूरु कन्यॆयर मध्यॆ आ कन्यॆयु आकाशदल्लि रोहिणियंतॆ बॆळगुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा स्म दासीशतवृता मध्ये कन्याशतस्य च।  
@@ -712,6 +829,11 @@ And possessed of great beauty, she began, O monarch, to grow quickly like unto a
 <details><summary>Ganguli</summary>
 
 And surrounded by those hundred maids and virgins, she shone in their midst, endued as she was with bright effulgence, like Rohini in the firmament amid an inferior multitude of stars. And possessed as she was of good behaviour and excellent manners, none dared ask for her hand even when she attained to puberty, through fear of her father, the king of the Vidharbhas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यौवनस्थॆयागिद्दरू, शीलाचार समन्वितळागिद्दरू कूड आ महात्मन भयदिंद याव पुरुषनू अवळन्नु वरिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -739,6 +861,11 @@ And surrounded by those hundred maids and virgins, she shone in their midst, end
 And Lopamudra, devoted to truth, surpassing the Apsaras even in beauty, gratified her father and relatives by means of her conduct.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू रूपदल्लि अप्सरॆयरन्नू मीरिसिद्द आ सत्यवति कन्यॆयु तन्न शीलदिंद तंदॆ मत्तु स्वजनरिगॆ संतोषवन्नु तंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तु सत्यवती कन्या रूपेणाप्सरसोऽप्यति।  
@@ -764,6 +891,11 @@ And Lopamudra, devoted to truth, surpassing the Apsaras even in beauty, gratifie
 And her father, beholding his daughter-the princess of Vidharbha-attain to puberty, began to reflect in his mind, saying, 'To whom should I give this daughter of mine?'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वैदर्भियु हीगॆ युवतियागिद्दुदन्नु नॊडिद अवळ तंदॆयु ई नन्न मगळन्नु यारिगॆ कॊडलि? ऎंदु मनस्सिनल्लिये चिंतिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैदर्भीं तु तथायुक्तां युवतीं प्रेक्ष्य वै पिता।  
@@ -773,6 +905,11 @@ And her father, beholding his daughter-the princess of Vidharbha-attain to puber
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पिता विदर्भराजकुमारीको युवावस्थामें प्रविष्ट हुई देख मन-ही-मन यह विचार करने लगे कि ‘इस कन्याका किसके साथ विवाह करूँ’॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अगस्त्योपाख्यानदल्लि तॊंभत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

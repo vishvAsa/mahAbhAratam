@@ -20,6 +20,11 @@ title_full = "136 भीमसेनके द्वारा कर्णका
 
 भीमसेनके द्वारा कर्णका तिरस्कार और दुर्योधनद्वारा उसका सम्मान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णन तंदॆ वृद्ध सूत अधिरथनु रंगवन्नु प्रवेशिसलु भीमनु सूतपुत्रनॆंदु कर्णनन्नु अवहेळन माडुवुदु (1-7). अदक्कॆ दुर्योधननु कर्णन परवागि मातनाडि भीमनन्नु निंदिसिदुदु (8-17). सूर्यनु मुळुगलु, प्रदर्शनवु मुक्तायगॊंडिदुदु (18-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "136 भीमसेनके द्वारा कर्णका
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'After this, with his sheet loosely hanging down, Adhiratha entered the lists, perspiring and trembling, and supporting himself on a staff.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग उत्तरपटवन्नु कॆळगॆ बीळिसुत्ता बॆवरि नडगुत्ता कोलन्नु हिडिदु दुर्बल कालुगळन्नॆळॆयुत्ता अधिरथनु रंगवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडि, धनुस्सन्नु कॆळगिट्टु, पितृगौरवान्वित कर्णनु अभिषेकदिंद इन्नू ऒद्दॆयागिये इद्द शिरदिंद अवनन्नु वंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमालोक्य धनुस्त्यक्त्वा पितृगौरवयन्त्रितः ।  
@@ -86,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभ्रांतिगॊंड आ रथसारथियु तन्न पंचॆय अंचिनिंद कालुगळन्नु मुच्चिकॊळ्ळुत्ता परिपूर्णार्थनादवनिगॆ “हा पुत्र!” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +133,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्नेहभावदिंद कंपितनागि अवनन्नु बिगिदप्पि नॆत्तिगॆ मुत्तन्निट्टनु, मत्तु अंगराज्याभिषेकदिंद इन्नू ऒद्दॆयागिद्द अवन तलॆगॆ तन्न कण्णीरिनिंद पुनः सिंचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिष्वज्य च तस्याथ मूर्धानं स्नेहविक्लवः।  
@@ -133,6 +158,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडिद पांडव भीमनु इवनु सूतपुत्रनॆंदु निश्चयिसि नगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा सूतपुत्रोऽयमिति संचिन्त्य पाण्डवः।  
@@ -152,6 +182,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सूतपुत्र! रणदल्लि नीनु पार्थनिंद वधिसल्पडलु अर्हनल्ल. निन्न कुलक्कॆ सदृशवाद बारिकोलन्ने हिडियुवुदु सरि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +213,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधम! हेगॆ नायिगॆ अध्वरदल्लि हुताशनन समीपद हविस्सिन अर्हतॆ इल्लवो हागॆ अंगराज्यवन्नु उपभोगिसुव अर्हतॆ निनगिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अङ्गराज्यं च नार्हस्त्वमुपभोक्तुं नराधम।  
@@ -198,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद कर्णन कॆळतुटियु नडुगतॊडगितु. निट्टुसिरु बिडुत्ता आकाशदल्लिरुव सूर्यनन्नु तलॆयॆत्ति नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः कर्णः किंचित्प्रस्फुरिताधरः ।  
@@ -217,6 +262,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाबलि दुर्योधननु कोपगॊंडु कमलद सरोवरदिंद मत्तगजवॊंदु मेलेळुवंतॆ तन्न सहोदरर मध्यदिंद मेलॆद्दु भीमकर्मणि भीमसेननिगॆ हेळिदनु: “वृकोदर! ई रीति मातनाडुवुदु निनगॆ युक्तवल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +318,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Might is the cardinal virtue of a Kshatriya, and even a Kshatriya of inferior birth deserveth to be fought with. The lineage of heroes, like the sources of a lordly river, is ever unknown. The fire that covereth the whole world riseth from the waters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियरिगॆ बलवे दॊड्डदु. क्षत्रबंधुविनॊंदिगॆ युद्ध माडले बेकु. शूरर मत्तु नदिगळ हुट्टु निजवागियू तिळियदंथाद्दु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाणां बलं ज्येष्ठं योद्धव्यं क्षत्रबन्धुना।  
@@ -304,6 +359,11 @@ Might is the cardinal virtue of a Kshatriya, and even a Kshatriya of inferior bi
 The thunder that slayeth the Danavas was made of a bone of (a mortal named) Dadhichi. The illustrious deity Guha, who combines in his composition the portions of all the other deities is of a lineage unknown.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चराचरगळन्नु व्यापिसिरुव वह्नियु नीरिनिंद हुट्टिद्दुदु. दानवरन्नु संहरिसुव वज्रवु दधीचिय अस्तिगळिंद माडल्पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सलिलादुत्थितो वह्निर्येन व्याप्तं चराचरम्।  
@@ -329,6 +389,11 @@ The thunder that slayeth the Danavas was made of a bone of (a mortal named) Dadh
 Some call him the offspring of Agni; some, of Krittika, some, of Rudra, and some of Ganga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् देव गुहनु संपूर्णवागि गुह्य ऎंदु केळिद्देवॆ; अवनु आग्नेयनिरबहुदु, कृत्तिका पुत्रनिरबहुदु, रुद्रन मगनिरबहुदु अथवा गंगॆय मगनिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आग्नेयः कृत्तिकापुत्रो रौद्रो गाङ्गेय इत्यपि।  
@@ -352,6 +417,11 @@ Some call him the offspring of Agni; some, of Krittika, some, of Rudra, and some
 <details><summary>Ganguli</summary>
 
 It hath been heard by us that persons born in the Kashatriya order have become Brahmanas. Viswamitra and others (born Kshatriyas) have obtained the eternal Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियरल्लि हुट्टिदवरु ब्राह्मणरादरॆंदू केळिद्देवॆ. आचार्यनु कलशदल्लि मत्तु गुरु कृपनु शरस्तंभदल्लि जनिसिदरु. निम्मॆल्लर जन्मवू हेगायितॆंदु ऎल्ल नृपरिगू तिळिदिद्दुदे.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -410,6 +480,11 @@ The foremost of all wielders of weapons, the preceptor Drona hath been born in a
 Your own births, ye Pandava princes, are known to me. Can a she-deer bring forth a tiger (like Karna), of the splendour of the Sun, and endued with every auspicious mark, and born also with a natural mail and ear-rings?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंडल-कवचगळॊंदिगे हुट्टिरुव दिव्य लक्षण लक्षित, आदित्य संकाश ई हुलिगॆ हेगॆ तानॆ ऒंदु जिंकॆयु जन्म नीडबल्लदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवतां च यथा जन्म तदप्यागमितं मया।  
@@ -441,6 +516,11 @@ Your own births, ye Pandava princes, are known to me. Can a she-deer bring forth
 <details><summary>Ganguli</summary>
 
 This prince among men deserveth the sovereignty of the world, not of Anga only, in consequence of the might of his arm and my swearing to obey him in everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न ई बाहुवीर्यदिंद मत्तु अवन अनुज्ञॆयंतॆ नडॆदुकॊळ्ळुव नन्निंद ई नरेश्वरनु केवल अंगराज्य मात्रवल्ल इडी पृथ्वियन्ने आळुव अर्हतॆयन्नु हॊंदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +556,11 @@ This prince among men deserveth the sovereignty of the world, not of Anga only, 
 If there be anybody here to whom all that I have done unto Karna hath become intolerable, let him ascend his chariot and bend his bow with the help of his feet.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु माडिदुदु यारिगॆ ऒप्पिगॆयिल्लवो आ मनुष्यनु रथवन्नेरियागली अथवा पदातियागली इदन्नु प्रतिभटिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य वा मनुजस्येदं न क्षान्तं मद्विचेष्टितम्।  
@@ -506,6 +591,11 @@ If there be anybody here to whom all that I have done unto Karna hath become int
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रंगद ऎल्लॆडॆयल्लियू जोरागि “साधु! साधु!” ऎंब हाहाकारवॆद्दितु. अष्टरल्लि सूर्यनु मुळुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सर्वस्य रङ्गस्य हाहाकारो महानभूत्।  
@@ -531,6 +621,11 @@ If there be anybody here to whom all that I have done unto Karna hath become int
 "Vaisampayana continued, 'Then there arose a confused murmur amongst the spectators approving of Duryodhana's speech. The sun, however, went down, but prince Duryodhana taking Karna's hand led him out of the arena lighted with countless lamps.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दुर्योधननु नृप कर्णन कैयन्नु हिडिदुकॊंडु दीवटिकॆगळ बॆंकिय बॆळकिनल्लि आ रंगदिंद निर्गमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनः कर्णमालम्ब्याग्रकरे नृपः।  
@@ -550,6 +645,11 @@ If there be anybody here to whom all that I have done unto Karna hath become int
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! पांडवरु द्रोण, कृप मत्तु भीष्मरॊंदिगॆ मत्तु ऎल्लरू तम्म तम्म निवेशनगळिगॆ तॆरळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -576,6 +676,11 @@ If there be anybody here to whom all that I have done unto Karna hath become int
 And, O king, the Pandavas also, accompanied by Drona and Kripa and Bhishma, returned to their abodes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारियल्लि कॆलवु जनरु “अर्जुन!”ऎंदू कॆलवरु “कर्ण!” ऎंदू इन्नु कॆलवरु “दुर्योधन!” ऎंदू घोषिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेति जनः कश्चित् कश्चित् कर्णेति भारत।  
@@ -595,6 +700,11 @@ And, O king, the Pandavas also, accompanied by Drona and Kripa and Bhishma, retu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुंतियु अंगेश्वरन दिव्यलक्षणगळन्नु नोडि अवनु तन्न पुत्रनॆंदु गुरुतिसिदळु मत्तु अवन कुरितु अडगिसिट्टिद्द स्नेह प्रीति भावगळु अवळल्लि हॆच्चादवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -621,6 +731,11 @@ And, O king, the Pandavas also, accompanied by Drona and Kripa and Bhishma, retu
 And the people, too, came away, some naming Arjuna, some Karna, and some Duryodhana (as the victor of the day). And Kunti, recognising her son in Karna by the various auspicious marks on his person and beholding him installed in the sovereignty of Anga, was from motherly affection, very pleased. And Duryodhana, O monarch, having obtained Karna (in this way), banished his fears arising out of Arjuna's proficiency in arms. And the heroic Karna, accomplished in arms, began to gratify Duryodhana by sweet speeches, while Yudhishthira was impressed with the belief that there was no warrior on earth like unto Karna.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! कर्णनन्नु पडॆद दुर्योधननु अर्जुननिंद तन्नल्लुंटागिद्द भयवन्नु कळॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनस्यापि तदा कर्णमासाद्य पार्थिव।  
@@ -643,6 +758,11 @@ And the people, too, came away, some naming Arjuna, some Karna, and some Duryodh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न श्रमदिंद अस्त्रगळन्नु तन्नदागिसिकॊंड आ वीरनादरो सुयोधननन्नु अत्यंत ऒळ्ळॆय मातुगळिंद हॊगळिदनु. आ वेळॆयल्लि युधिष्ठिरनू कूड “कर्णनिगॆ समान धनुर्धरनु भूमियल्ले यारू इल्ल!” ऎंदु योचिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चापि वीरः कृतशस्त्रनिश्रमः  
@@ -654,6 +774,11 @@ And the people, too, came away, some naming Arjuna, some Karna, and some Duryodh
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वीरवर कर्णने शस्त्रोंके अभ्यासमें बड़ा परिश्रम किया था, वह भी दुर्योधनके साथ परम स्नेह और सान्त्वनापूर्ण बातें करने लगा। उस समय युधिष्ठिरको भी यह विश्वास हो गया कि इस पृथ्वीपर कर्णके समान धनुर्धर कोई नहीं है॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि अस्त्रदर्शनदल्लि नूरा इप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

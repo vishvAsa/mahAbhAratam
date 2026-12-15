@@ -14,6 +14,11 @@ title_full = "114 हिंसा और मांसभक्षणकी घ�
 
 हिंसा और मांसभक्षणकी घोर निन्दा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हिंसॆ मत्तु मांसभक्षणद निंदॆ (1-16).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "114 हिंसा और मांसभक्षणकी घ�
 "Vaisampayana said, 'After this, king Yudhishthira, endued with great energy, and the foremost of eloquent men, addressed his grandsire lying on his bed of arrows, in the following words.'
 
 "Yudhishthira said, 'O thou of great intelligence, the Rishis and Brahmanas and the deities, led by the authority of the Vedas, all applaud that religion which has compassion for its indication.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर महातेजस्वी राजा युधिष्ठिरनु शरतल्पदल्लिद्द मातनाडुववरल्लि श्रेष्ठ पितामहनल्लि पुनः केळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महामते! ऋषिगळु, ब्राह्मणरु मत्तु देवतॆगळु वेदप्रामाण्यवन्ने आधारवागिट्टुकॊंडु धर्मद अहिंसालक्षणवन्नु प्रशंसिसुत्तारॆ.
+
+पार्थिवसत्तम! वाचा, मनसा मत्तु कर्मगळिंद हिंसॆयन्नु माडुव मनुष्यनु आ दुःखदिंद हेगॆ मुक्तनागुत्तानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयो ब्राह्मणा देवाः प्रशंसन्ति महामते।  
@@ -100,6 +117,13 @@ _युधिष्ठिरने पूछा—_ महामते! दे�
 But, O king, whet I ask thee is this: how does a man, who has perpetrated acts of injury to others in word, thought and deed, succeed in cleansing himself from misery?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अरिसूदन! ब्रह्मवादिगळु नाल्कु विधद[^bmr_13_115_115_1] अहिंसॆयन्नु निर्देशिसिद्दारॆ. ई नाल्करल्लि ऒंदरिंद भ्रष्टनादरू अदु अहिंसॆयॆनिसिकॊळ्ळुवुदिल्ल.
+
+[^bmr_13_115_115_1]: मनस्सु, मातु मत्तु कर्मगळ मूलक यावुदे प्राणियन्नु हिंसिसदिरुवुदु मत्तु मांसवन्नु तिन्नदे इरुवुदु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्विधेयं निर्दिष्टा ह्यहिंसा ब्रह्मवादिभिः।  
@@ -130,6 +154,11 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 "Bhishma said, 'Utterers of Brahma have said that there are four kinds of compassion or abstention from injury.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कु कालुगळिरुव पशुवु मूरे कालुगळिंद हेगॆ निंतुकॊळ्ळुवुदिल्लवो हागॆ मूरे प्रकारगळिंद पालिसिद अहिंसाव्रतवू पूर्णवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा सर्वश्चतुष्पाद् वै त्रिभिः पादैर्न तिष्ठति।  
@@ -155,6 +184,13 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆयु हॆज्जॆयन्निट्ट स्थळदल्लि इतर प्राणिगळु हॆज्जॆयन्निट्टरॆ आनॆय हॆज्जॆयॊळगे इतर प्राणिगळ हॆज्जॆगळू ऐक्यवागि होगुवंतॆ इतर ऎल्ल धर्मगळू अहिंसॆयल्लिये अडकवागिवॆ ऎंदु हेळिद्दारॆ. [^bmr_13_115_115_2]
+
+[^bmr_13_115_115_2]: पुरा (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +230,13 @@ _भीष्मजीने कहा—_ शत्रुसूदन! ब्�
 If even one of those four kinds be not observed, the religion of compassion, it is said, is not observed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनसा, वाचा मत्तु कर्मगळिंद जंतुवु हिंसॆय दोषदिंद लिप्तवागुत्तदॆ. मॊदलु मनस्सिनिंद हिंसॆयन्नु त्यजिसबेकु. नंतर मातु मत्तु कर्मगळिंद हिंसॆयन्नु त्यजिसबेकु. [^bmr_13_115_115_3]
+
+[^bmr_13_115_115_3]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: न भक्षयति यो मांसं त्रिविधं स विमुच्यते।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा लिप्यते जन्तुर्वाचा च मनसापि च ॥ ७ ॥  
@@ -228,6 +271,11 @@ If even one of those four kinds be not observed, the religion of compassion, it 
 As all four-footed animals are incapable of standing on three legs, even so the religion of compassion cannot stand if any of those four divisions or parts be wanting. As the footprints of all other animals are engulfed in those of the elephant, even so all other religions are said to be comprehended in that of compassion. A person becomes guilty of injury through acts, words and thoughts. Discarding it mentally at the outset, one should next discard in word and thought.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मवादिगळु हिंसादोषक्कॆ प्रधानवाद मूरु कारणगळन्नु हेळुत्तारॆ. मांसवन्नु तिन्नलु बयसुव मनस्सु, मांसवन्नु तिन्नबेकॆंब मातु, हागू मांसवन्नु आस्वादिसुवुदु – इवुगळ मेलॆये दोषवु प्रतिष्ठितगॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रिकारणं तु निर्दिष्टं श्रूयते ब्रह्मवादिभिः।  
@@ -247,6 +295,13 @@ As all four-footed animals are incapable of standing on three legs, even so the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद तपोयुक्त मनीषिणरु मांसवन्नु तिन्नुवुदिल्ल. राजन्! तन्न मगन मांसक्कू इतर प्राणिगळ मांसक्कू याव व्यत्यासवू इल्लवॆंदु तिळिदू विचेतननादवनु माडुव मांसभक्षणद दोषगळन्नु नन्निंद केळु. [^bmr_13_115_115_4]
+
+[^bmr_13_115_115_4]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: मांसं मोहसमायुक्तः पुरुषः सोऽधमः स्मृतः।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +378,13 @@ He who, according to this rule, abstains from eating meat is said to be cleansed
 It is heard that utterers of Brahma ascribe to three causes (the sin of eating meat).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातापितृगळ संयोगदिंद पुत्रनु हेगॆ हुट्टिकॊळ्ळुत्तानो अदे रीति रसवु नालिगॆयन्नु मुट्टिदाग रुचिय ज्ञानवुंटागुत्तदॆ. विषयगळ आस्वादनॆयिंद अवुगळल्लिय आसक्तियु हॆच्चुवुदॆंदु शास्त्रगळु हेळुत्तवॆ. [^bmr_13_115_115_5]
+
+[^bmr_13_115_115_5]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: हिंसां कृत्वावशः पापो भूयिष्ठं जायते तथा।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रसं च प्रतिजिह्वाया ज्ञानं प्रज्ञायते यथा।  
@@ -348,6 +410,11 @@ It is heard that utterers of Brahma ascribe to three causes (the sin of eating m
 That sin may attach to the mind, to words, and to acts. It is for this reason that men of wisdom who are endued with penances refrain from eating meat. Listen to me, O king, as I tell thee what the faults are that attach to the eating of meat. The meat of other animals is like the flesh of one's son. That foolish person, stupefied by folly, who eats meat is regarded as the vilest of human beings. The union of father and mother produces an offspring. After the same manner, the cruelty that a helpless and sinful wretch commits, produces its progeny of repeated rebirths fraught with great misery. As the tongue is the cause of the knowledge or sensation of taste, so the scriptures declare, attachment proceeds from taste.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि तयारिसिल्लद मत्तु चॆन्नागि तयारिसिद, उप्पिल्लद मत्तु उप्पिरुव मांसद रुचियन्नु मनस्सु तिळिदुकॊंडिरुत्तदॆ. अदरिंदले चित्तवु इवुगळिगॆ बंधितवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्कृतासंस्कृताः पक्वा लवणालवणास्तथा ।  
@@ -367,6 +434,11 @@ That sin may attach to the mind, to words, and to acts. It is for this reason th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूढ मांसभक्षकरु स्वर्गदल्लि केळिबरुव भेरी-मृदंग शब्दगळन्नू पुष्कल वीणावादनगळन्नू हेगॆ ताने केळबल्लरु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -418,6 +490,11 @@ Well-dressed, cooked with salt or without salt, meat, in whatever form one may t
 They who eat meat applaud it highly, suffering themselves to be stupefied by its taste which they pronounce to be something inconceivable, undescribable, and unimaginable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांसद रुचिय मेलिन प्रीतियिंद आविष्टरागि अभीष्टफल मांसदल्लिये आसक्तरागि अदर गुणगळन्ने प्रशंसिसुववरिगॆ प्राप्तवागुव अधोगतियन्नु ऊहिसलू साध्यवागुवुदिल्ल. मांसवन्नु प्रशंसॆमाडुवुदू कूड दोषकर्मद फलवन्नु कॊडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अचिन्तितमनिर्दिष्टमसंकल्पितमेव च ।  
@@ -465,6 +542,11 @@ They who eat meat applaud it highly, suffering themselves to be stupefied by its
 Such praise even of meat is fraught with demerit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक सत्पुरुषरु बेरॆयवर मांसवन्नु रक्षिसुव सलुवागि तम्म मांसगळन्ने कॊट्टु जीववन्नु परित्यजिसि स्वर्गक्कॆ होगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जीवितं हि परित्यज्य बहवः साधवो जनाः।  
@@ -506,6 +588,11 @@ In former days, many righteous men, by giving the flesh of their own bodies, pro
 [^g13_13_114_3_n2]: i.e. by eating meat, one feels the desire for meat increasing. A taste or predilection for meat is thus created. Hence, the best course is total abstinence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! हीगॆ नानु नाल्कु उपायगळिंद साधिसबहुदाद सर्वधर्मार्थसंहितॆ अहिंसॆय कुरितु हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेषा महाराज चतुर्भिः कारणैर्वृता।  
@@ -515,6 +602,11 @@ In former days, many righteous men, by giving the flesh of their own bodies, pro
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! इस प्रकार चार उपायोंसे जिसका पालन होता है, उस अहिंसा-धर्मका तुम्हारे लिये प्रतिपादन किया गया। यह सम्पूर्ण धर्मोंमें ओतप्रोत है॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि मांसवर्जनकथन ऎन्नुव नूराहदिनैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

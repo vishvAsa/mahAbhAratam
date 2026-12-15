@@ -18,6 +18,11 @@ title_full = "044 अर्जुनको अस्त्र और संग�
 
 अर्जुनको अस्त्र और संगीतकी शिक्षा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडवनु अस्त्रगळन्नू, गंधर्व चित्रसेननिंद संगीत वाद्यगळन्नू कलितुकॊंडिदुदु (1-8). महर्षि लोमशनु इंद्रनॊंदिगॆ सिंहासनदल्लि कुळितिद्द अर्जुननन्नु नोडि विस्मितनादुदु (9-14). अर्जुननु यारॆंदु इंद्रनु लोमशनिगॆ परिचयिसिदुदु (15-32). लोमशनु भूमिगॆ होगि युधिष्ठिरनन्नु तीर्थयात्रॆगॆ करॆदुकॊंडु होगबेकॆंदु इंद्रनु हेळिदुदु (33-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "044 अर्जुनको अस्त्र और संग�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "The gods and the Gandharvas then, understanding the wishes of India, procured an excellent Arghya and reverenced the son of Pritha in a hurry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “शक्रन इंगितवन्नु तिळिद गंधर्वरू कूडि देवतॆगळु उत्तम अर्घ्यवन्नु सिद्धपडिसि पार्थनन्नु यथावत्तागि अर्चिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And giving water to wash both his feet and face, they caused the prince to enter the palace of Indra. And thus worshipped, Jishnu continued to live in the abode of his father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपतात्मजनिगॆ पाद्य आचमनीयगळन्नु नीडि पुरंदरन अरमनॆयन्नु प्रवेशिसलु सहायमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाद्यमाचमनीयं च प्रतिग्राह्य नृपात्मजम्।  
@@ -93,6 +108,11 @@ And giving water to wash both his feet and face, they caused the prince to enter
 And the son of Pandu continued all the while to acquire celestial weapons, together with the means of withdrawing them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति संपूजितनागि तन्न तंदॆय अरमनॆयल्लि ऎल्ल महास्त्रगळन्नू अवुगळन्नु हिंतॆगॆदुकॊळ्ळुव विधानगळ जॊतॆगॆ कलियुत्ता जिष्णुवु वासिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सम्पूजितो जिष्णुरुवास भवने पितुः।  
@@ -116,6 +136,11 @@ And the son of Pandu continued all the while to acquire celestial weapons, toget
 <details><summary>Ganguli</summary>
 
 And he received from the hands of Sakra his favourite weapon of irresistible force, viz., the thunder-bolt and those other weapons also, of tremendous roar, viz., the lightnings of heaven, whose flashes are inferable from the appearance of clouds and (the dancing of) peacocks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रन कैयिंद अवनिगॆ प्रियवाद दुरुत्सह वज्रास्त्रवन्नू, अकालदल्लियू महानादवन्नुंटुमाडुव सिडिलुगळन्नू, नविलु नृत्यवाडलु प्रचोदिसुव मेघगळ निर्माण मत्तु निवारण विद्यॆगळन्नू कलितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +175,11 @@ And the son of Pandu, after he had obtained those weapons, recollected his broth
 "After some time, when Arjuna had obtained all the weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अस्त्रगळन्नु कलितुकॊंड नंतर कौंतेय पांडवनु तन्न सहोदररन्नु नॆनपिसिकॊंदनु. आदरू पुरंदरन नियोगदंतॆ अल्लि अवनु सुखियागि ऐदु वर्षगळु वासिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहीतास्त्रस्तु कौन्तेयो भ्रातॄन् सस्मार पाण्डवः।  
@@ -178,6 +208,11 @@ And the son of Pandu, after he had obtained those weapons, recollected his broth
 <details><summary>Ganguli</summary>
 
 Indra addressed him in due time, saying, 'O son of Kunti, learn thou music and dancing from Chitrasena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनु अस्त्रगळन्नु कलितुकॊंड नंतर, समय बंदाग, शक्रनु हेळिदनु: “कौंतेय! चित्रसेननिंद नृत्य गीतगळन्नु मत्तु मर्त्यलोकदल्लि तिळियदे इद्द देवतॆगळ वाद्यसंगीतगळन्नु कलितुको. कौंतेय! इदन्नु पडॆदरॆ निनगॆ मुंदॆ श्रेयस्सुंटागुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +269,13 @@ Learn the instrumental music that is current among the celestials and which exis
 <details><summary>Ganguli</summary>
 
 And Purandara gave Chitrasena as a friend unto Arjuna. And the son of Pritha lived happily in peace with Chitrasena. And Chitrasena instructed Arjuna all the while in music; vocal and instrumental and in dancing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरंदरनु चित्रसेननन्नु अवनिगॆ सखनागि कॊट्टनु मत्तु पार्थनु अवनन्नु भेटियागि निरामयनागि रमिसिदनु. [^bmr_03_045_45_1]
+
+[^bmr_03_045_45_1]: गोरखपुर संपुटदल्लि ई श्लोकद नंतर ऒट्टु 82 श्लोकगळल्लि अर्जुननिगॆ ऊर्वशियिंदाद शापद वर्णनॆयिदॆ. पुणॆय संपुटदल्लिरद ई श्लोकगळन्नु अनुबंधदल्लि नीडलागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

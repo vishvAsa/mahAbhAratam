@@ -15,6 +15,11 @@ title_full = "041 विदुरजीके द्वारा स्मरण
 
 विदुरजीके द्वारा स्मरण करनेपर आये हुए सनत्सुजात ऋषिसे धृतराष्ट्रको उपदेश देनेके लिये उनकी प्रार्थना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शूद्रनाद तानु इदक्किंतलू हॆच्चिनदन्नु हेळुवुदिल्ल आदरॆ मृत्युविल्लवॆंदु हेळिद सनत्सुजातनु गुह्यवागिरुव ऎल्लदर मेलॆ बॆळकु चॆल्लुत्तानॆ ऎंदु विदुरनु सनत्सुजातनन्नु स्मरिसि करॆयिसिकॊळ्ळुवुदु (1-8). धृतराष्ट्रन मनस्सिनल्लिरुव संशयगळन्नु होगलाडिसबेकॆंदु सनत्सुजातनल्लि विदुरनु प्रार्थिसिकॊंडिदुदु (9-11).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -29,6 +34,11 @@ title_full = "041 विदुरजीके द्वारा स्मरण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “विदुर! इन्नू एनन्नादरू हेळुवुदिद्दरॆ हेळु. नानु केळलु सिद्धनिद्देनॆ. निन्न मातु स्वारस्यवागिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -71,6 +81,11 @@ _धृतराष्ट्र बोले—_ विदुर! यदि त�
 "Dhritarashtra said, 'Dost thou not know what that immortal Rishi will say unto me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “धृतराष्ट्र! भारत! पुराणनू सनातननू आद कुमार सनत्सुजातनु मृत्युविल्लवॆंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्र कुमारो वै यः पुराणः सनातनः।  
@@ -102,6 +117,11 @@ _विदुरने कहा—_ भरतवंशी धृतराष्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! सर्वबुद्धिमतरल्लि श्रेष्ठनाद अवनु निनगॆ गुह्यवागिरुव ऎल्लदर मेलॆ बॆळकन्नु बीरि निन्न हृदयदल्लि नॆलॆसुवंतॆ हेळुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,11 @@ O Vidura, do thou say it, if indeed, thou hast that degree of wisdom.'
 "Vidura said, 'I am born in the Sudra order and, therefore, do not venture to say more than what I have already said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “आ सनातन ऋषियु ननगॆ एनन्नु हेळलिद्दानॆयो अदु निनगॆ तिळिदिल्लवे? विदुर! अदन्नु नीने हेळु. अष्टक्कॆ निन्नल्लि प्रज्ञॆयिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं त्वं न वेद तद् भूयो यन्मे ब्रूयात् सनातनः।  
@@ -171,6 +196,11 @@ _धृतराष्ट्रने कहा—_ विदुर! क्य�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “नानु शूद्रयोनियल्लि हुट्टिद्दुदरिंद नानु इष्टरवरगॆ हेळिदुदक्किंत हॆच्चु हेळुवुदिल्ल. आ कुमारनल्लिरुव वेदगळ कुरिताद ज्ञानवु शाश्वतवॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रयोनावहं जातो नातोऽन्यद् वक्तुमुत्सहे।  
@@ -194,6 +224,11 @@ _विदुर बोले—_ राजन्! मेरा जन्म श
 <details><summary>Ganguli</summary>
 
 The understanding, however, of that Rishi leading a life of celibacy, is regarded by me to be infinite. He that is a Brahmana by birth, by discoursing on even the profoundest mysteries, never incureth the censure of the gods. It is for this alone that I do not discourse to thee, upon the subject.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण योनियल्लि जनिसिद अवनु तुंबा गुह्यवादुदन्नू तिळिदिद्दानॆ. देवतॆगळु अवनन्नु निंदिसुवुदिल्ल. आदुदरिंद इदन्नु निनगॆ हेळुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +255,11 @@ The understanding, however, of that Rishi leading a life of celibacy, is regarde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “विदुर! ई देहदल्लिद्दुकॊंडु नानु हेगॆ आ पुराण सनातननन्नु संदर्शिसबल्लॆ हेळु!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +298,11 @@ _धृतराष्ट्रने कहा—_ विदुर! उन प�
 "Vaisampayana said, 'Then Vidura began to think of that Rishi of rigid vows. And knowing that he was thought of, the Rishi, O Bharata, showed himself there. Vidura then received him with the rites prescribed by ordinance. And when, having rested a while, the Rishi was seated at his ease, Vidura addressed him, saying, 'O illustrious one, there is a doubt in Dhritarashtra's mind which is incapable of being explained away by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! आग विदुरनु आ संशितव्रत ऋषिय कुरितु चिंतिसिदनु. अवनु चिंतिसुत्तिरुवुदन्नु तिळिदु ऋषियु अल्लि काणिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिन्तयामास विदुरस्तमृषिं शंसितव्रतम् ।  
@@ -277,6 +322,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनन्नु विधिवत्तागि बरमाडिकॊंडु, सुखवागि कुळितुकॊंडु, स्वल्प विश्रांतियन्नु पडॆयलु विदुरनु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +356,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 It behoveth thee, therefore, to expound it, so that listening to thy discourse, this chief of men may tide over all this sorrows, and to that gain and loss, what is agreeable and what disagreeable, decrepitude and death, fright and jealously, hunger and thirst, pride and prosperity, dislike, sleep, lust and wrath, and decrease and increase may all be borne by him!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! धृतराष्ट्रन मनस्सिनल्लि कॆलवु संशयगळिवॆ. ननगॆ शक्यवादष्टन्नु नानु हेळिद्देनॆ. यावुदन्नु केळि ई मनुष्येंद्रनु सुख-दुःखगळन्नू, लाभालाभगळन्नू, प्रीति-द्वेषगळन्नू, मुप्पु-मृत्युगळन्नू, भय-मात्सर्यगळन्नू, हसिवु-बायारिकॆगळन्नू, मद मत्तु वैभव, अरति, आलस्य, काम-क्रोध मत्तु क्षय-उदयगळन्नु दाटबहुदो अदन्नु नीनू अवनिगॆ हेळबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -341,6 +396,13 @@ It behoveth thee, therefore, to expound it, so that listening to thy discourse, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जिसे सुनकर ये नरेश सब दुःखोंसे पार हो जायँ और लाभ-हानि, प्रिय-अप्रिय, जरा-मृत्यु, भय-अमर्ष, भूख-प्यास, मद-ऐश्वर्य, चिन्ता-आलस्य, काम-क्रोध तथा अवनति-उन्नति—ये इन्हें कष्ट न पहुँचा सकें॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि प्रजागर पर्वदल्लि विदुरकृतसनत्सुजातप्रार्थनदल्लि नल्वत्तॊंदनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि प्रजागर पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-4/18, उपपर्वगळु-58/100, अध्यायगळु-704/1995, श्लोकगळु-23138/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "005 कर्णके बल और पराक्रमका �
 
 कर्णके बल और पराक्रमका वर्णन, उसके द्वारा जरासंधकी पराजय और जरासंधका कर्णको अंगदेशमें मालिनी नगरीका राज्य प्रदान करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कर्णनु जरासंधनॊडनॆ युद्धमाडि मालिनी नगरवन्नु बहुमानवन्नागि पडॆदुदु (1-7). देवेंद्रनिगॆ तन्न सहजवागिद्द कवच-कुंडलगळन्नित्तु अर्जुननिंद कर्णनु हतनादुदु (8-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "005 कर्णके बल और पराक्रमका �
 <details><summary>Ganguli</summary>
 
 "Narada said, 'Hearing of the fame of Karna's might, the ruler of the Magadhas, king Jarasandha, challenged him to a single combat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “सर्वत्र ख्यातवागिद्द कर्णन बलवन्नु केळि मगध देशद राज महीपति जरासंधनु अवनन्नु द्वैरथयुद्धक्कॆ आह्वानिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 Both conversant with the celestial weapons, a fierce battle took place between them in which they struck each other with diverse kinds of arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिव्यास्त्रगळल्लि परिणितरागिद्द अवरिब्बर नडुवॆ युद्धवु प्रारंभवायितु. युद्धदल्लि नाना प्रहारगळिंद अन्योन्यरन्नु तोयिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोः समभवद् युद्धं दिव्यास्त्रविदुषोर्द्वयोः।  
@@ -96,6 +111,11 @@ Both conversant with the celestial weapons, a fierce battle took place between t
 At last when their arrows were exhausted and bows and swords were broken and they both became carless, they began, possessed of might as they were, to fight with bare arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाणगळु मुगिदुहोगलु, धनुस्सू इल्लवागलु, मत्तु खड्गगळु तुंडागलु आ इब्बरु बलान्वितरू नॆलद मेलॆ निंतु बाहुयुद्धदल्लि तॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीणबाणौ विधनुषौ भग्नखड्‌गौ महीं गतौ।  
@@ -119,6 +139,13 @@ At last when their arrows were exhausted and bows and swords were broken and the
 <details><summary>Ganguli</summary>
 
 While engaged with him in mortal combat with bare arms, Karna was about to sever the two portions of his antagonist's body that had been united together by Jara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाहुकंटक[^bmr_12_005_5_1] युद्धदल्लि तॊडगिद्द कर्णनु जरॆयु जोडिसिद्द जरासंधन संधिबंधवन्नु भेदिसतॊडगिदनु.
+
+[^bmr_12_005_5_1]: बाहुकंटक युद्धवन्नु ई रीति वर्णिसिद्दारॆ: एकां जंघां पदाक्रम्य परामुद्यम्य पाट्यते| केतकीपत्रवच्चत्रोर्युद्धं तद्बाहुकंटकं|| अर्थात् केदगॆय गरियन्नु ऎरडागि सीळुवंतॆ शत्रुविन ऒंदु मॊणकालन्नु मॆट्टिकॊंडु मत्तॊंदु मॊणकालन्नु मेलक्कॆत्ति सीळुवुदक्कॆ बाहुकंटकयुद्धवॆंदु हॆसरु. (भारत दर्शन/गीता प्रॆस्)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +183,11 @@ While engaged with him in mortal combat with bare arms, Karna was about to sever
 The king (of Magadha), then after feeling himself very much pained, cast off all desire of hostility and addressed Karna, saying, 'I am gratified.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तन्न शरीरवु विकारवागुत्तिरुवन्नु नोडि आ नृपतियु वैरवन्नु तॊरॆदु “निन्निंद नानु प्रीतनागिद्देनॆ!” ऎंदु कर्णनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विकारं शरीरस्य दृष्ट्वा नृपतिरात्मनः।  
@@ -188,6 +220,13 @@ The king (of Magadha), then after feeling himself very much pained, cast off all
 From friendship he then gave unto Karna the town Malini. Before this, that tiger among men and subjugator of all foes (viz., Karna) had been king of the Angas only, but from that time the grinder of hostile forces began to rule over Champa also, agreeably to the wishes of Duryodhana, as thou knowest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु प्रीतियिंद कर्णनिगॆ मालिनी नगरवन्नु कॊट्टनु. नरशार्दूल! शत्रुविजयि अंगद राजनु अदन्नु आळिदनु.
+
+परबलार्दन कर्णनु दुर्योधनन अनुमतियंतॆ चंपापुरवन्नू आळुत्तिद्दनु. अदु निनगॆ तिळिदे इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीत्या ददौ स कर्णाय मालिनीं नगरीमथ।  
@@ -215,6 +254,11 @@ From friendship he then gave unto Karna the town Malini. Before this, that tiger
 Thus Karna became famous on earth for the valour of his arms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ शस्त्रप्रतापदिंद अवनु भूमियल्लि ख्यातनादनु. निन्न हितक्कागि सुरेंद्रनु अवन कवच-कुंडलगळन्नु भिक्षॆयागि बेडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शस्त्रप्रतापेन प्रथितः सोऽभवत् क्षितौ।  
@@ -238,6 +282,11 @@ Thus Karna became famous on earth for the valour of his arms.
 <details><summary>Ganguli</summary>
 
 When, for thy good, the Lord of the celestials begged of him his (natural) coat of mail and ear-rings, stupefied by celestial illusion, he gave away those precious possessions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवमायॆयिंद मोहितनाद अवनु हुट्टुवागले इद्दिद्द कुंडलगळन्नू हुट्टुवागले इद्दिद्द कवचवन्नू इंद्रनिगॆ कॊट्टुबिट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -265,6 +314,11 @@ When, for thy good, the Lord of the celestials begged of him his (natural) coat 
 Deprived of his car-rings and divested of his natural armour, he was slain by Arjuna in Vasudeva's presence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहज कवच-कुंडलगळिंद विहीननागिद्द अवनन्नु विजय अर्जुननु वासुदेवन समक्षमदल्लिये संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुक्तः कुण्डलाभ्यां च सहजेन च वर्मणा।  
@@ -290,6 +344,11 @@ Deprived of his car-rings and divested of his natural armour, he was slain by Ar
 <details><summary>Ganguli</summary>
 
 In consequence of a Brahmana's curse, as also of the curse of the illustrious Rama, of the boon granted to Kunti and the illusion practised on him by Indra, of his depreciation by Bhishma as only half a car-warrior, at the tale of Rathas and Atirathas, of the destruction of his energy caused by Salya (with his keen speeches), of Vasudeva's policy, and, lastly of the celestial weapons obtained by Arjuna from Rudra and Indra and Yama and Varuna and Kuvera and Drona and the illustrious Kripa, the wielder of Gandiva succeeded in slaying Vikartana's son Karna of effulgence like that of Surya himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणन मत्तु महात्म रामन शापदिंद, कुंतिय मत्तु शतुक्रतुविगॆ मोसहोगि नीडिद वरदिंद, रथाथिरथरन्नु ऎणिसुवाग भीष्मनु अवनन्नु अर्धरथनॆंदु हेळिदुदरिंद, शल्यन तेजोवधॆयिंद, वासुदेवन नीति, मत्तु रुद्र-देवराज-यम-वरुण-कुबेर-द्रोण मत्तु महात्मकृपरिंद दिव्यास्त्रगळन्नु पडॆदिद्द गांडीव धन्वि - इवॆल्ल कारणगळिंद दिवाकर समान कांतियिद्द वैकर्तन कर्णनु युद्धदल्लि हतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -356,6 +415,11 @@ In consequence of a Brahmana's curse, as also of the curse of the illustrious Ra
 Even thus had thy brother been cursed and beguiled by many. As, however, he has fallen in battle, thou shouldst not grieve for that tiger among men!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अनेकरिंद शापग्रस्तनागि मत्तु अनेकरिंद वंचितनागि निन्न अण्ण नरव्याघ्रनु युद्धदल्लि निधनहॊंदिदनु. अवनिगागि शोकिसबेड!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं शप्तस्तव भ्राता बहुभिश्चापि वञ्चितः।  
@@ -365,6 +429,11 @@ Even thus had thy brother been cursed and beguiled by many. As, however, he has 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पुरुषसिंह युधिष्ठिर! इस प्रकार तुम्हारे भाई कर्णको शाप तो मिला ही था, बहुत लोगोंने उसे ठग भी लिया था, तथापि वह युद्धमें मारा गया है, इसलिये शोक करनेके योग्य नहीं है॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि कर्णवीर्यकथनवॆन्नुव ऐदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

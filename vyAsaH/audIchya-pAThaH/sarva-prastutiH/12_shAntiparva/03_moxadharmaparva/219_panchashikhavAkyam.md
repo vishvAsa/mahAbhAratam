@@ -14,6 +14,11 @@ title_full = "219 पंचशिखके द्वारा मोक्ष-�
 
 पंचशिखके द्वारा मोक्षतत्त्वका विवेचन एवं भगवान् विष्णुद्वारा मिथिलानरेश जनकवंशी जनदेवकी परीक्षा और उनके लिये वरप्रदान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पंचशिखनु मिथिलनरेशनिगॆ मोक्षतत्त्ववन्नु उपदेशिसिदुदु (1-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "219 पंचशिखके द्वारा मोक्ष-�
 "Bhishma said, 'Janadeva of the race of Janaka, thus instructed by the great Rishi Panchasikha, once more asked him about the topic of existence or nonexistence after death.'
 
 "Janadeva said, 'O illustrious one, if no person retains any knowledge after departing from this state of being, if, indeed, this is true, where then is the difference between Ignorance and Knowledge?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “परमऋषियु हागॆ उपदेशिसलु जनक जनदेवनु मरणानंतर इरुविकॆ मत्तु इल्लदिरुविकॆय कुरितु पुनः प्रश्निसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _भीष्मजी कहते हैं—_ राजन्! महर्�
 What do we gain then by knowledge and what do we lose by ignorance? Behold, O foremost of regenerate persons, that if Emancipation be: such, then all religious acts and vows end only in annihilation. Of what avail would then the distinction be between heedfulness and heedlessness?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! मरणानंतर यारिगू यावुदे रीतिय संज्ञॆगळे इल्लदिरुवाग ज्ञान अथवा अज्ञानवादरो एनु ताने माडबल्लवु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् यदि न प्रेत्य संज्ञा भवति कस्यचित्।  
@@ -98,6 +113,11 @@ _जनकने पूछा—_ भगवन्! यदि मृत्यु�
 If Emancipation means dissociation from all objects of pleasurable enjoyment or an association with objects that are not lasting, for what then would men cherish a desire for action, or, having set themselves to action, continue to devise the necessary means for the accomplishment of desired ends?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! साविनॊंदिगॆ ऎल्ल सत्कर्मगळू नाशवागिहोगुत्तवॆ ऎंदु गमनिसिदरॆ अप्रमत्तनागियू प्रमत्तनागियू इरुवुदरल्लि याव व्यत्यासविदॆयॆंदायितु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमुच्छेदनिष्ठं स्यात् पश्य चैतद् द्विजोत्तम।  
@@ -121,6 +141,11 @@ If Emancipation means dissociation from all objects of pleasurable enjoyment or 
 <details><summary>Ganguli</summary>
 
 What then is the truth (in connection with this topic)?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जीवगळिगॆ संसर्गविद्दिरलि अथवा संसर्गविल्लदिद्दिरलि, ऎल्लवू नाशवागुत्तवॆ. हागिरुवाग यारु एकॆ कर्मगळन्नु माडबेकु? संकल्प-निश्चयगळन्नु एकॆ माडबेकु? इदर कुरिताद सत्यवेनु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -153,6 +178,11 @@ What then is the truth (in connection with this topic)?'
 "Bhishma continued, 'Beholding the king enveloped in thick darkness, stupefied by error, and become helpless, the learned Panchasikha tranquillised him by once more addressing him in the following words, 'In this (Emancipation) the consummation is not Extinction. Nor is that consummation any kind of Existence (that one can readily conceive). This that we see is a union of body, senses, and mind. Existing independently as also controlling one another, these go on acting. The materials that constitute the body are water, space, wind, heat, and earth. These exist together (forming the body) according to their own nature. They disunite again according to their own nature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ञानद अंधकारदिंद आच्छादितनागि भ्रांतनू व्याकुलनू आगिद्द अवनिगॆ कवि पंचशिखनु पुनः ई मातुगळिंद समाधानपडिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमसा हि प्रतिच्छन्नं विभ्रान्तमिव चातुरम्।  
@@ -179,6 +209,11 @@ _भीष्मजी कहते हैं—_ राजन्! राजा 
 Space and wind and heat and water and earth,--these five objects in a state of union constitute the body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मरणदॊंदिगॆ साधनॆगळु नष्टवागुवुदिल्ल. अवुगळल्लिन भावनिष्ठॆयू इरुवुदिल्ल. इदु शरीर, इंद्रिय मत्तु चेतनगळ ऒक्कूटवु. इवुगळु प्रत्येकवागिरुवंतॆ कंडुबंदरू अन्योन्याश्रयदिंद कर्मगळल्लि प्रवृत्तवागिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उच्छेदनिष्ठा नेहास्ति भावनिष्ठा न विद्यते।  
@@ -203,6 +238,11 @@ Space and wind and heat and water and earth,--these five objects in a state of u
 <details><summary>Ganguli</summary>
 
 The body is not one element.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आकाश, वायु, तेजस्सु, जल मत्तु पृथ्विगळॆंब धातुगळु पंचशाखॆगळु. अवु तम्मदे स्वभावदिंद सेरुत्तवॆ मत्तु तम्मदे स्वभावदिंद बेरॆयागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +276,11 @@ The body is not one element.
 Intelligence, stomachic heat, and the vital breaths, called Prana, etc., that are all wind,--these three are said to be organs of action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाश, वायु, उष्णतॆ, तेव मत्तु भूमि – ई ऐदु सेरि ऒंदादाग शरीरवॆंदागुत्तवॆ. ज्ञान (बुद्धि), उष्णतॆ (जठराग्नि) मत्तु वायु (प्राणवायु) – ई मूरु सेरि ऎल्ल कर्मगळिगॆ कारणगळागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकाशोवायुरूष्मा च स्नेहो यश्चापि पार्थिवः।  
@@ -260,6 +305,11 @@ Intelligence, stomachic heat, and the vital breaths, called Prana, etc., that ar
 <details><summary>Ganguli</summary>
 
 The senses, the objects of the senses (viz., sound, form, etc.), the power (dwelling in those objects) in consequence of which they become capable of being perceived, the faculties (dwelling in the senses) in consequence of which they succeed in perceiving them, the mind, the vital breaths called Prana, Apana and the rest, and the various juices and humours that are the results of the digestive organs, flow from the three organs already named.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळिंदले इंद्रियगळु, इंद्रियविषयगळु, स्वभाव, चैतन्य, मनस्सु, प्राण, अपान, विकारगळु मत्तु धातुगळु प्रकटवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -295,6 +345,13 @@ The senses, the objects of the senses (viz., sound, form, etc.), the power (dwel
 Hearing, touch, taste, vision, and scent,--these are the five senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किविगळु, चर्म, नालिगॆ, कण्णु, मत्तु मूगु – ई ऐदु ज्ञानेंद्रियगळु. शब्दादि गुणगळु मनस्सिनॊडनॆ बॆरॆतु[^bmr_12_212_212_1] इंद्रियगळिगॆ विषयगळागुत्तवॆ.
+
+[^bmr_12_212_212_1]: चित्तदॊडनॆ कलॆतु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रवणं स्पर्शनं जिह्वा दृष्टिर्नासा तथैव च।  
@@ -320,6 +377,13 @@ Hearing, touch, taste, vision, and scent,--these are the five senses.
 They have derived their attributes from the mind which, indeed, is their cause. The mind, existing as an attribute of Chit has three states, viz., pleasure, pain, and absence of both pleasure and pain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु बुद्धियॊडनॆ सेरिदाग मूरु रीतिय वेदनॆगळुंटागुवुदु निश्चित ऎंदु हेळुत्तारॆ: सुख, दुःख मत्तु सुख-दुःखगळॆरडू आगदे इरुवुदु[^bmr_12_212_212_2].
+
+[^bmr_12_212_212_2]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: विज्ञानयुक्तवाद शाश्वतवाद चेतनवु अदुःख, असुख मत्तु सुख-दुःख ऎंदु मुरु प्रकारवागिरुवुदॆंदु हेळुत्तारॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र विज्ञानसंयुक्ता त्रिविधा चेतना ध्रुवा।  
@@ -339,6 +403,13 @@ They have derived their attributes from the mind which, indeed, is their cause. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शब्द, स्पर्ष, रूप, रस मत्तु गंध – ई ऐदु मरणदवरॆगू इरुत्तवॆ. आरनॆय बुद्धियॊंदिगॆ सेरि इवु ऎल्ल अनुभवगळन्नू उंटुमाडुत्तवॆ[^bmr_12_212_212_3].
+
+[^bmr_12_212_212_3]: शब्द, स्पर्श, रूप, रस, गंध, मत्तु रूपाश्रयद्रव्यगळॆंब आरु गुणगळु आमरणांतवागि जीवनिगॆ इंद्रियजन्य ज्ञानक्कॆ साधकगळागिरुत्तवॆ. (भारत दर्शन)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +434,13 @@ They have derived their attributes from the mind which, indeed, is their cause. 
 <details><summary>Ganguli</summary>
 
 Sound, touch, form, taste, scent, and the objects to which they inhere,--these till the moment of one's death are causes for the production of one's knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्मसंन्यासवू सर्वतत्त्वार्थनिश्चयवू इवुगळ मेलॆये अवलंबिसिवॆ. आदुदरिंद बुद्धियन्नु परम बीजवॆंदू, अव्ययवॆंदू, महत्तॆंदू करॆयुत्तारॆ[^bmr_12_212_212_4].
+
+[^bmr_12_212_212_4]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: श्रोत्रादि इंद्रियगळल्लि अवुगळ विषयगळन्नु विसर्जन अथवा त्याग माडुवुदरिंद संपूर्ण तत्त्वगळ यथार्थ निश्चयरूप मोक्षद प्राप्तियागुत्तदॆ. आ तत्त्वनिश्चयवन्नु अत्यंत निर्मल, उत्तम ज्ञान मत्तु अविनाशी महान् ब्रह्मपदवॆंदु करॆयुत्तारॆ. (गीता प्रॆस्/भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +468,11 @@ Sound, touch, form, taste, scent, and the objects to which they inhere,--these t
 Upon the senses rest all acts (that lead to heaven), as also renunciation (leading to the attainment of Brahma), and also the ascertainment of truth in respect of all topics of enquiry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई गुणगळ समूहवाद शरीरवन्ने आत्मनॆंदु तिळिदरॆ अदु सरियाद ज्ञानवल्ल मत्तु अंथवन अनंत दुःखवु नाशवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं गुणसमाहारमात्मभावेन पश्यतः ।  
@@ -413,6 +496,11 @@ Upon the senses rest all acts (that lead to heaven), as also renunciation (leadi
 <details><summary>Ganguli</summary>
 
 The learned say that ascertainment (of truth) is the highest object of existence, and that it is the seed or root of Emancipation; and with respect to Intelligence, they say that leads to Emancipation and Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळु आत्मवॆल्लवॆंदु नोडुववनिगॆ ममत्ववु इरुवुदिल्ल. हीगॆ इरुववनन्नु दुःखसंततिगळु हेगॆ तानॆ अंटिकॊळ्ळुत्तवॆ? ऎल्लि नॆलॆगॊळ्ळुत्तवॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -441,6 +529,13 @@ The learned say that ascertainment (of truth) is the highest object of existence
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई विषयदल्लि सम्यङ्मन ऎंब हॆसरिन अनुत्तम त्यागशास्त्रविदॆ. नानु हेळुव अदन्नु केळु. अदु निन्न मोक्षक्कॆ कारणवागुत्तदॆ. [^bmr_12_212_212_5]
+
+[^bmr_12_212_212_5]: सम्यग्वधो (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र सम्यग्वधो नाम त्यागशास्त्रमनुत्तमम्।  
@@ -466,6 +561,13 @@ The learned say that ascertainment (of truth) is the highest object of existence
 That person who regards this union of perishable attributes (called the body and the objects of the senses) as the Soul, feels, in consequence of such imperfection of knowledge, much misery that proves again to be unending.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्मगळिंद मुक्तरागलु बयसुव इल्लरिगू त्यागवन्ने हेळुत्तारॆ. अदरॆ मिथ्यामतगळन्नु अनुसरिसुववरु नित्यवू क्लेश-दुःखगळन्नु अनुभविसबेकागुत्तदॆ. [^bmr_12_212_212_6]
+
+[^bmr_12_212_212_6]: सर्वेषां युक्तानामपि (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्याग एव हि सर्वेषां युक्तानामपि कर्मणाम्।  
@@ -485,6 +587,13 @@ That person who regards this union of perishable attributes (called the body and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्रव्यत्यागक्कॆ कर्मगळिवॆ. भोगत्यागक्कॆ व्रतगळिवॆ. सुखत्यागक्कॆ तपोयोगविदॆ. इदरल्लि ऎल्ल त्यागगळू समाप्तवागुत्तवॆ[^bmr_12_212_212_7].
+
+[^bmr_12_212_212_7]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: शास्त्रदल्लि द्रव्यत्यागक्कागि यज्ञादिकर्मगळन्नू, भोगत्यागक्कागि कृच्छ्र-चांद्रायणादि व्रतगळनू, दैहिकसुखत्यागक्कागि तपस्सन्नू, सर्वत्यागक्कागि योगानुष्ठानवन्नू हेळिद्दारॆ. हागॆ सर्ववन्नू त्यागमाडिदरॆ मुक्तियु दॊरॆयुत्तदॆ. (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +618,11 @@ That person who regards this union of perishable attributes (called the body and
 <details><summary>Ganguli</summary>
 
 Those persons, on the other hand, who regard all worldly objects as not-Soul, and who on that account cease to have any affection or attachment for them, have never to suffer any sorrow for sorrow, in their case stands in need of some foundation upon which to rest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसरु तोरिसिकॊट्ट सर्वत्यागद मार्गवन्नु वर्णिसुत्तेनॆ. इदरिंद दुःखवु नाशवागुत्तदॆ. अन्यथा दुर्गतियुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -536,6 +650,15 @@ Those persons, on the other hand, who regard all worldly objects as not-Soul, an
 In this connection there exists the unrivalled branch of knowledge which treats of Renunciation. It is called Samyagradha. I shall discourse to thee upon it. Listen to it for the sake of thy Emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चेतनदल्लिरुव पंचज्ञानेंद्रियगळु मत्तु आरनॆय मनस्सिन कुरितु इदागले हेळिद्देनॆ. ईग आरनॆय मनस्सु मत्तु ऐदु कर्मेंद्रियगळ कुरितु हेळुत्तेनॆ[^bmr_12_212_212_9]. [^bmr_12_212_212_8]
+
+[^bmr_12_212_212_9]: बुद्धियल्लिरुव मनस्सिनिंद युक्तवाद ऐदु ज्ञानेंद्रियगळ विषयवन्नु हेळिद नंतर ऐदु कर्मेंद्रियगळ विषयवन्नू हेळुत्तेनॆ. अदरॊडनॆ आरनॆय प्राणशक्तिय विषयवन्नू हेळुत्तेनॆ (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_212_212_8]: बलषष्ठानि (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चज्ञानेन्द्रियाण्युक्त्वा मनःषष्ठानि चेतसि ।  
@@ -559,6 +682,11 @@ In this connection there exists the unrivalled branch of knowledge which treats 
 <details><summary>Ganguli</summary>
 
 Renunciation of acts is (laid down) for all persons who strive earnestly for Emancipation. They, however, who have not been taught correctly (and who on that account think that tranquillity may be attained without renunciation) have to bear a heavy burthen of sorrow. Vedic sacrifices and other rites exist for renunciation of wealth and other possessions. For renunciation of all enjoyments exist vows and fasts of diverse kinds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडु कैगळु कार्यमाडुव कर्मेंद्रियगळु. ऎरडु पादगळु चलिसलिरुव कर्मेंद्रियगळु. लिंगवु संतानोत्पत्तिगॆ मत्तु आनंदवन्नुंटुमाडलिरुव कर्मेंद्रियगळु. गुदवु मलवन्नु हॊरहाकुव कर्मेंद्रिय ऎंदु तिळिदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -592,6 +720,15 @@ Renunciation of acts is (laid down) for all persons who strive earnestly for Ema
 For renunciation of pleasure and happiness, exist penances and yoga. Renunciation, however, of everything, is the highest kind of renunciation. This that I shall presently tell thee is the one path pointed out by the learned for that renunciation of everything. They that betake themselves to that path succeed in driving off all sorrow. They, however, that deviate from it reap distress and misery.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातु विशेषवागि शब्दगळ उच्चारगळिगिदॆ. ई ऐदरल्लियू गतियिदॆ ऎन्नुवुदन्नु तिळिदुको. मनस्सन्नू सेरिद ई हन्नॊंदन्नु बुद्धिय मूलक त्यजिसबेकु. [^bmr_12_212_212_10] [^bmr_12_212_212_11]
+
+[^bmr_12_212_212_10]: वाक्च शब्दविशेषार्थमिति पंचान्वितं विदुः।   (गीता प्रॆस्/भारत दर्शन).
+
+[^bmr_12_212_212_11]: बुध्याऽऽशु विसृजेन्मनः।   (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक् च शब्दविशेषार्थमिति पञ्चान्वितं विदुः।  
@@ -615,6 +752,11 @@ For renunciation of pleasure and happiness, exist penances and yoga. Renunciatio
 <details><summary>Ganguli</summary>
 
 First speaking of the five organs of knowledge having the mind for the sixth, and all of which dwell in the understanding, I shall tell thee of the five organs of action having strength for their sixth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+किविगळु, शब्द मत्तु चित्त ई मूरु केळुव क्रियॆगॆ बेकादवुगळु. हागॆये स्पर्श, रूप, रस, मत्तु गंधगळ क्रियॆगू मूरर– ज्ञानेंद्रिय, इंद्रियविषय मत्तु चित्त –अवश्यकतॆयिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +784,13 @@ First speaking of the five organs of knowledge having the mind for the sixth, an
 The two hands constitute two organs ok action. The two legs are the two organs for moving from one place to another. The sexual organ exists for both pleasure and the continuation of the species. The lower duct, leading from the stomach downwards, is the organ for expulsion of all used-up matter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ मूरर ऐदु समुदायगळिंद शब्दादि विषयगळ ग्रहणवागुत्तदॆ. ई क्रियॆयल्लि पर्यायवागि मूरु विधद भावगळु उपस्थितवागुत्तवॆ[^bmr_12_212_212_12].
+
+[^bmr_12_212_212_12]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: हीगॆ मूरु-मूररंतॆ ऐदु समुदायगळिवॆ. इदक्कॆ गुणगळॆन्नुत्तारॆ. ई गुणगळिंद शब्दादि विषयगळ ग्रहणवागुत्तदॆ. अनुभववन्नु तिळियपडिसुव कारणदिंद इदु कर्ता, कर्म मत्तु करणगळॆंब मूरु विधवाद भाववन्नु हॊंदिदॆ. अवु पर्यायवागि उपस्थितवागुत्तवॆ. (भारत दर्शन/ गीता प्रॆस्)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पञ्चत्रिका ह्येते गुणास्तदुपलब्धये।  
@@ -667,6 +816,11 @@ The two hands constitute two organs ok action. The two legs are the two organs f
 The organs of utterance exist for the expression of sounds. Know that these five organs of action appertain or belong to the mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मूरु सात्त्विक, राजस मत्तु तामसगळु. सर्वसाधनगळल्लियू इवु मूरु विधद वेदनॆगळन्नु हुट्टिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्त्विको राजसश्चापि तामसश्चापि ते त्रयः।  
@@ -686,6 +840,11 @@ The organs of utterance exist for the expression of sounds. Know that these five
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हर्ष, प्रीति, आनंद, सुख मत्तु शांतचित्त इवु ऎल्लिंदले बंदिरलि अथवा यावुदरिंदले उंटागिरलि इवुगळु सात्त्विक गुणगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +871,11 @@ The organs of utterance exist for the expression of sounds. Know that these five
 These are the eleven organs of knowledge and of action (counting the mind).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कारणविद्दु अथवा कारणविल्लदे कंडुबंद असंतोष, परिताप, शोक, लोभ, अक्षमॆ इवुगळु रजस्सिन गुणगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतुष्टिः परितापश्च शोको लोभस्तथाऽक्षमा।  
@@ -735,6 +899,11 @@ These are the eleven organs of knowledge and of action (counting the mind).
 <details><summary>Ganguli</summary>
 
 One should quickly cast off the mind with the understanding.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अविवेक, मोह, प्रमाद, स्वप्न मत्तु आलस्य इवुगळु हेगे उंटागलि अवु तामसद गुणगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -768,6 +937,11 @@ One should quickly cast off the mind with the understanding.
 In the act of hearing, three causes must exist together, viz., two ears, sound, and the mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीर अथवा मनस्सिनल्लि प्रीतिसंयुक्त भाववुंटादरॆ अदु सात्त्विकभाव ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र यत् प्रीतिसंयुक्तं काये मनसि वा भवेत्।  
@@ -791,6 +965,11 @@ In the act of hearing, three causes must exist together, viz., two ears, sound, 
 <details><summary>Ganguli</summary>
 
 The same is the case with the perception of touch; the same with that of form; the same with that of taste and smell. These fifteen accidents or attributes are needed for the several kinds of perception indicated. Every man, in consequence of them, becomes conscious of three separate things in respect of those perceptions (viz., a material organ, its particular function, and the mind upon which that function acts). There are again (in respect of all perceptions of the mind) three classes, viz., those that appertain to Goodness, those that appertain to Passion, and those that appertain to Darkness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संतापयुक्तवाद मत्तु मनस्सिगॆ अप्रीतिकरवाद भाववुंटादरॆ अदु रजस्सिन भाव ऎंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -818,6 +997,11 @@ The same is the case with the perception of touch; the same with that of form; t
 Into them run, three kinds of consciousness, including all feelings and emotions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीरदल्लि अथवा मनस्सिनल्लि मोहसंयुक्तवाद भाववु – अदु तिळिदिद्दरू अथवा तिळियदिद्दरू – उंटादरॆ अदु तमस्सिनिंद उंटागिदॆ ऎंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यन्मोहसंयुक्तं काये मनसि वा भवेत्।  
@@ -843,6 +1027,13 @@ Into them run, three kinds of consciousness, including all feelings and emotions
 Raptures, satisfaction, joy, happiness, and tranquillity, arising in the mind from any Perceptible cause or in the absence of any apparent cause, belong to the attribute of Goodness. Discontent, regret, grief, cupidity, and vindictiveness, causeless or occasioned by any perceptible cause, are the indications of the attribute known as Passion. Wrong judgment, stupefaction, heedlessness, dreams, and sleepiness, however caused, belong to the attribute of Darkness.
 
 Whatever state of consciousness exists, with respect to either the body or the mind, united with joy or satisfaction, should be regarded as due to the quality of Goodness. Whatever state of consciousness exists united with any feeling of discontent or cheerlessness should be regarded as occasioned by an accession of the attribute of Passion into the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शब्ददिंद केळुवुदुंटागुत्तदॆ. किविगळु शब्दवन्नु केळुवुदरिंद शब्दद ग्रहिकॆयुंटागुत्तदॆ. आदरॆ इवॆरडू परस्पररन्नु अरितुकॊंडिरुवुदिल्ल. इवॆरडन्नू तिळिदुकॊळ्ळुवुदु बेरॆयदे इदॆ. [^bmr_12_212_212_13]
+
+[^bmr_12_212_212_13]: श्रोत्रं व्योमाश्रितं भूतं (भारत दर्शन/ गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -873,6 +1064,11 @@ Whatever state of consciousness exists, with respect to either the body or the m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ इंद्रिय विषयगळाद स्पर्श, रूप, रस, गंधगळन्नु इंद्रियगळाद चर्म, कण्णुगळु, नालिगॆ, मत्तु मूगु इवु परस्पररन्नु अरितिरुवुदिल्ल. मनस्सु अवॆल्लवन्नू अरितुकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं त्वक्चक्षुषी जिह्वा नासिका चेति पञ्चमी।  
@@ -896,6 +1092,11 @@ Whatever state of consciousness exists, with respect to either the body or the m
 <details><summary>Ganguli</summary>
 
 Whatever state, as regards either the body or the mind, exists with error or heedlessness, should be known as indicative of Darkness which is incomprehensible and inexplicable. The organ of hearing rests on space; it is space itself (under limitations); (Sound has that organ for its refuge). (Sound, therefore, is a modification of space). In perceiving sound, one may not immediately acquire a knowledge of the organ of hearing and of space. But when sound is perceived, the organ of hearing and space do not long remain unknown. (By destroying the ear, sound and space, may be destroyed; and, lastly, by destroying the mind all may be destroyed).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तु इंद्रियगळु तम्म तम्म कॆलसगळन्नु प्रत्येक प्रत्येकवागि मत्तु ऒट्टागि माडुत्तिरुत्तवॆ. मनस्सु हन्नॊंदनॆयदु ऎंदु तिळि. बुद्धियु हन्नॆरडनॆयदागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -923,6 +1124,13 @@ Whatever state, as regards either the body or the mind, exists with error or hee
 The same is the case with the skin, the eyes, the tongue, and the nose constituting the fifth. They exist in touch, form, taste, and smell. They constitute the faculty of perception and they are the mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवु ऒट्टागि कॆलसमाडुत्तिरुव वरॆगॆ तामसवन्नु नाशगॊळिसलागुवुदिल्ल. अवरु ऒट्टागि कॆलसमाडुवुदन्ने लौकिक व्यवहारवॆंदु तिळियुत्तेवॆ[^bmr_12_212_212_14].
+
+[^bmr_12_212_212_14]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: तमोगुण जनितवाद सुषुप्तिकालदल्लि इंद्रियगळॆल्लवू मनस्सिनल्लि लीनवागिरुवुदरिंद विषयगळन्नु ग्रहिसुवुदिल्ल. आदरॆ आ समदल्लि अवुगळ नाशवागुवुदिल्ल. इंद्रियगळु विषयगळन्नु एककालदल्लि ग्रहणमाडुत्तवॆयॆंबुदु लौकिक व्यवहारदल्लिये कंडुबरुत्तदॆ. सुषुप्ति कालदल्लि मात्र अवु हागॆ माडलारवु. (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामयुगपद्भाव उच्छेदो नास्ति तामसे।  
@@ -942,6 +1150,15 @@ The same is the case with the skin, the eyes, the tongue, and the nose constitut
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रुति-आगमगळु हिंदॆये इंद्रियगळ कार्यगळ कुरितु मत्तु त्रिगुणगळ कुरितु आलोचिसि निर्धरिसिवॆ[^bmr_12_212_212_16]. [^bmr_12_212_212_15]
+
+[^bmr_12_212_212_16]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: जाग्रदवस्थॆयल्लि श्रवण-दर्शनादिगळ मूलक शब्दादि विषयगळ प्राप्तियुंटागुवुदरिंद स्वप्नावस्थॆयल्लियू पुरुषनु सूक्ष्मवाद इंद्रियगळन्नु नोडि विषयसंगदल्लि आसक्तियन्नु हॊंदि सत्त्वादि मूरु गुणगळिंद युक्तनागि शरीरदल्लि तिरुगुत्तिरुत्तानॆ (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_212_212_15]: इंद्रियाण्यपि सूक्ष्माणि (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -970,6 +1187,13 @@ Each employed in its own particular function, all the five organs of action and 
 If it be said that these twelve do not exist together, then the consequence that would result would be death in dreamless slumber. But as there is no death in dreamless slumber, it must be conceded that these twelve exist together as regards themselves but separately from the Soul. The co-existence of those twelve with the Soul that is referred to in common speech is only a common form of speech with the vulgar for ordinary purposes of the world. The dreamer, in consequence of the appearance of past sensual impressions, becomes conscious of his senses in their subtile forms, and endued as he already is with the three attributes (of goodness, passion, and darkness), he regards his senses as existing with their respective objects and, therefore, acts and moves about with an imaginary body after the manner of his own self while awake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोहपरवशवाद चित्तवु चंचलवागिरुवुदर सुत्त मुत्त तिरुगुत्तिरुत्तदॆ. हागॆ माडुवुदरिंद स्वल्प काल परम सुखवन्नु कंडरू अदन्नु तामस सुखवॆंदु हेळुत्तारॆ[^bmr_12_212_212_17].
+
+[^bmr_12_212_212_17]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: सुषुप्ति कालदल्लि मनस्सु तमोगुणदिंद कूडि तन्न प्रकृति-प्रकाश-स्वभावगळन्नु शीघ्रवागि उपसंहरिसि स्वल्प हॊत्तु इंद्रियव्यापारगळन्नू निल्लिसिरुत्तदॆ. आ समयदल्लि शरीरक्कॆ उंटागुव सुखवन्नु विद्वांसरु तामससुखवॆन्नुत्तारॆ. (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तमोपहतं चित्तमाशु संहारमध्रुवम्।  
@@ -989,6 +1213,15 @@ If it be said that these twelve do not exist together, then the consequence that
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शास्त्र-आगमगळल्लि हेळिरुवंतॆ ऎल्लवन्नू माडदे इद्दरॆ अवनु तमस्सिनिंद मुसुकल्पडुत्तानॆ मत्तु व्यक्तवू अनृतवू आदुदन्नु सेविसुत्तिरुत्तानॆ[^bmr_12_212_212_19]. [^bmr_12_212_212_18]
+
+[^bmr_12_212_212_19]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: स्वप्नवन्नु काणुव मनुष्यनु कनसिनल्लि कष्टगळन्नु काणुवंतॆ सुषुप्तावस्थॆयल्लिरुववनु कष्टगळन्नु काणुवुदिल्ल. आदुदरिंद सुषुप्तियल्लियू तमोगुणयुक्तवाद मिथ्यासुखवन्नु जीवनु अनुभविसुत्तानॆ. (भारत दर्शन/गीता प्रॆस्)
+
+[^bmr_12_212_212_18]: न कृच्छ्रमनुपश्यति (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1017,6 +1250,13 @@ That dissociation of the Soul from the understanding and i the mind with the sen
 Over the felicity of Emancipation also, the felicity, viz., which is awakened by the inspired teaching of the Vedas and in which no one sees the slightest tincture of sorrow,--the same indescribable and truth concealing darkness seems to spread itself (but in reality the felicity of Emancipation is unstained by darkness). Like again to what occurs in dreamless slumber, in Emancipation also, subjective and objective existences (from Consciousness to objects of the senses, all included), which have their origin in one's acts, are all discarded. In some, that are overwhelmed by Avidya, these exist, firmly grafted with them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणगळन्नु अवलंबिसि स्वकर्मगळु हेगॆ उंटागुत्तवॆ ऎन्नुवुदर कुरिताद आलोचनॆगळु. कॆलवरु इदन्नु संपूर्णवागि अनुसरिसुत्तारॆ. इन्नु कॆलवरु इदन्नु अनुसरिसुवुदे इल्ल[^bmr_12_212_212_20].
+
+[^bmr_12_212_212_20]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: हीगॆ कर्मानुसारवागि गुणवु प्राप्तवागुवुदॆंब विषयवन्नु हेळियायितु. कॆलवरल्लि (अज्ञानिगळल्लि) ई तमो गुणवु बृहद्रूपदल्लिरुत्तदॆ. कॆलवरिंद (ज्ञानिगळिंद) इदु दूरवागिरुत्तदॆ. (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेष प्रसंख्यातः स्वकर्मप्रत्ययो गुणः।  
@@ -1042,6 +1282,13 @@ Over the felicity of Emancipation also, the felicity, viz., which is awakened by
 Unto others who have transcended Avidya and have won knowledge, they never come at any time. They that are conversant with speculations about the character of Soul and not-Soul, say that this sum total (of the senses, etc.) is body (kshetra). That existent thing which rests upon the mind is called Soul (kshetrajna).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरीर मत्तु इंद्रियगळ ऒक्कूटवन्ने क्षेत्र ऎंदु आध्यात्मचिंतकरु हेळुत्तारॆ. मनस्सिनल्लि स्थितवागिरुव चिद्भाववन्नु क्षेत्रज्ञ ऎंदु करॆयुत्तारॆ.[^bmr_12_212_212_21]
+
+[^bmr_12_212_212_21]: There are those who have thought about adhyatma. They speak of this accumulation as kshetra and what exists in the mind as kshetrajna. (Bibek Debroy)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदाहुः समाहारं क्षेत्रमध्यात्मचिन्तकाः ।  
@@ -1061,6 +1308,13 @@ Unto others who have transcended Avidya and have won knowledge, they never come 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगिरुवाग यावुदु नाशवागुत्तदॆ? अथवा यावुदु शाश्वतवागिरुत्तदॆ? सर्वभूतगळू ई कारणगळिंद मत्तु स्वभावगळिंद नडॆदुकॊळ्ळुत्तवॆ[^bmr_12_212_212_22].
+
+[^bmr_12_212_212_22]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: हीगिरुवाग आत्मन विनाशवु हेगागुत्तदॆ? अथवा हेतुपूर्वकवाद प्रकृतिगॆ अनुसारवागि प्रवृत्तवागुव पंचमहाभूतगळॊडनॆ आत्मद संसर्गवु हेगॆ ताने शाश्वतवागिरुत्तदॆ? (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1082,6 +1336,15 @@ Unto others who have transcended Avidya and have won knowledge, they never come 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्रवन्नु सेरिद नदिगळु हेगॆ तम्म व्यक्तित्व मत्तु हॆसरुगळन्नु कळॆदुकॊळ्ळुत्तवॆयो हागॆ जीववु होगलु अदु तन्न व्यक्तित्ववन्नु कळॆदुकॊळ्ळुत्तदॆ[^bmr_12_212_212_24]. [^bmr_12_212_212_23]
+
+[^bmr_12_212_212_24]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: सत्त्वगळु तम्म मूलकारणदल्लि सेरि तम्म व्यक्तित्वगळन्नू, हॆसरुगळन्नू कळॆदुकॊळ्ळुत्तवॆ मत्तु मूलकारणवु अवुगळन्नु तन्नल्लि संग्रहिसिकॊळ्ळुत्तदॆ (भारत दर्शन/गीता प्रॆस्).
+
+[^bmr_12_212_212_23]: नदाश्च ता नियच्छंति (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथार्णवगता नद्यो व्यक्तीर्जहति नाम च।  
@@ -1101,6 +1364,13 @@ Unto others who have transcended Avidya and have won knowledge, they never come 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगिरुवाग मरणानंतर जीववु सम्मिश्रवागि मध्यदल्लि एनागुत्तदॆयॆंदु तिळियदिरुवाग पुनः संज्ञॆयु ऎल्लिंद बरुत्तदॆ?[^bmr_12_212_212_25]
+
+[^bmr_12_212_212_25]: ई श्लोकक्कॆ इन्नॊंदु अनुवादविदॆ: हीगॆ मरणानंतर आ जीवद नामरूपगळन्नु पुनः यावुदे कारणदिंदलू गुरुतिसलु साध्यवागुवुदिल्ल. हीगिरुवाग मरणानंतर जीवक्कॆ संज्ञॆयु हेगॆ तानॆ इरुत्तदॆ? (भारत दर्शन/गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1129,6 +1399,11 @@ Unto others who have transcended Avidya and have won knowledge, they never come 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोक्षबुद्धियिरुव मत्तु मोक्षवन्नु तिळिदिरुववनु अप्रमत्तनागि आत्मतत्त्ववन्नु अनुसंधान माडुत्तानॆ. अंथवनु तावरॆय ऎलॆयु नीरिनिंद हेगॆ ऒद्दॆयागुवुदिल्लवो हागॆ अनिष्ट कर्मफलगळिंद लिप्तनागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1159,6 +1434,11 @@ Unto others who have transcended Avidya and have won knowledge, they never come 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु संतान अथवा दैवनिमित्त दृढ बंधनगळिंद विमुक्तनागुत्तानॆ. यावाग अवनु सुखदुःखगळन्नु त्यजिसुत्तानो आग अवनु अलिंगनागि सर्वश्रेष्ठ मुक्तियन्नु पडॆयुत्तानॆ. श्रुति-आगमगळ प्रमाणदल्लिरुव मंगल कर्मगळिंद अवनु मुप्पु-मृत्यु-भयगळिंद दूरनागि सुखवागि निद्रिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1192,6 +1472,11 @@ Unto others who have transcended Avidya and have won knowledge, they never come 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यवु क्षीणिसलु मत्तु पापवु हॊरटु होगलु अवुगळिंद उंटागुव फलगळू नाशवागलु निर्लिप्तनू, प्रकाशस्वरूपनू, लिंगरहितनू आद परमात्मनल्लिये मनस्सन्नु स्थापिसि अवन साक्षात्कारवन्नु पडॆदुकॊळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतिप्रमाणागममङ्गलैश्च  
@@ -1221,6 +1506,13 @@ Unto others who have transcended Avidya and have won knowledge, they never come 
 <details><summary>Ganguli</summary>
 
 When such is the case, and when all creatures, in consequence of the well-known cause (which consists of ignorance, desire, and acts whose beginning cannot be conceived), exist, due also to their primary nature (which is a state of union between Soul and body), (of these two) which then is destructible, and how can that (viz., the Soul), which is said to be eternal, suffer destruction?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जेडर हुळवु हेगॆ सुत्तलू तिरुगुत्ता बलॆयन्नु नेय्दुकॊंडु आ तंतुमय मनॆय मध्यदल्लि कुळितुकॊळ्ळुत्तदॆयो हागॆ अविद्यावश जीवनु कर्मतंतुमय मनॆयल्लि कुळितिरुत्तानॆ. कल्लिन मेलॆ अप्पळिसिद मण्णुहॆंटॆयु हेगॆ पुडिपुडियागुवुदो हागॆ कर्मतंतुमयवाद आ मनॆयु नाशवादॊडनॆये अवन ऎल्ल दुःखगळू नाशवागुत्तवॆ.[^bmr_12_212_212_26]
+
+[^bmr_12_212_212_26]: When the strands are severed, a spider that has been stationed there, falls down. Like that, he is freed from his miseries, which are crushed like rocks on a mountain. (Bibek Debroy)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1253,6 +1545,11 @@ When such is the case, and when all creatures, in consequence of the well-known 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रुरु मृगवु हेगॆ तन्न हळताद कोडुगळन्नु कळॆदुकॊळ्ळुत्तदॆयो मत्तु सर्पवु हेगॆ तन्न पॊरॆयन्नु कळचिकॊळ्ळुत्तदॆयो हागॆ ममतॆ-अभिमानगळन्नु तॊरॆदवनु मुक्तनागि दुःखवन्नु कळॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा रुरुः शृङ्गमथो पुराणं  
@@ -1280,6 +1577,11 @@ When such is the case, and when all creatures, in consequence of the well-known 
 <details><summary>Ganguli</summary>
 
 As small rivers falling into larger ones lose their forms and names, and the larger ones (thus enlarged) rolling into the ocean, lose their forms and names too, after the same manner occurs that form of extinction of life called Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मरवु नीरिनल्लि बीळुत्तिरुवाग अदरल्लि वासिसुत्तिद्द पक्षियु हेगॆ अदन्नु तॊरॆदु हारिहोगुवुदो हागॆ मुक्त पुरुषनु सुख-दुःखगळन्नु त्यजिसि शरीरवन्नु बिट्टु श्रेष्ठतम गतियन्नु हॊंदुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1321,6 +1623,15 @@ As small rivers falling into larger ones lose their forms and names, and the lar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मिथिल राजन कुरितागि ऒंदु गीतॆये इदॆ: नगरवु सुट्टुहोगुत्तिरुवाग मिथिलॆय भूमिपालनु नगुत्ता “नन्नदु यावुदू सुट्टु होगलिल्ल!” ऎन्नलिल्लवे? [^bmr_12_212_212_27]
+
+[^bmr_12_212_212_27]: इल्लि भीष्म उवाच।   ऎंदिदॆ (भारत दर्शन/गीता प्रॆस्).
+
+स्वयं पंचशिखनु हेळिद ई अमृतपद मातुगळन्नु केळि विदेहराजनु ऎल्लवन्नू चॆन्नागि समीक्षिसि अर्थवन्नु निश्चयिसि शोकवन्नु कळॆदुकॊंडु परमसुखियागि विहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि च भवति मैथिलेन गीतं  
@@ -1352,6 +1663,13 @@ _भीष्मजी कहते हैं—_ राजन्! स्वय�
 <details><summary>Ganguli</summary>
 
 This being the case, when jiva which is characterised by attributes, is received into the Universal Soul, and when all its attributes disappear, how can it be the object of mention by differentiation?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मोक्षनिश्चयवन्नु यारु ओदुत्तारो मत्तु इदर कुरितु सततवू चिंतनॆमाडुत्तारो अवरु उपद्रवगळन्नु अनुभविसि दुःखितरागुवुदिल्ल. मत्तु कापिलनन्नु भेटिमाडिद मिथिलाधिपनु हेगो हागॆ मुक्तरागुत्तारॆ.” [^bmr_12_212_212_28]
+
+[^bmr_12_212_212_28]: दक्षिणात्य पाठदल्लि इदर नंतर, मिथिलानगरियु एकॆ सुट्टुहोयितु ऎन्नुवुदर कुरिताद ई 10 अधिक श्लोकगळिवॆ: श्रूयतां नृपशार्दूल यदर्थं दीपिता पुरा।   वह्निना दीपिता सा तु तन्मे शृणु महामते।।   जनको जनदेवस्तु कर्माण्याधाय चात्मनि।   सर्वभावमनुप्राप्य भावेन विचचार सः।।   यजन् ददंस्तथा जुह्वन् पालयन् पृथिवीमिमाम्।   अध्यात्मविन्महाप्राज्ञस्तन्मयत्वेन निष्ठितः।।   स तस्य हृदि संकल्प्यं ज्ञातुमैच्छत्स्वयं प्रभुः।   सर्वलोकाधिपस्तत्र द्विजरूपेण संयुतः।।   मिथिलायां महाबुद्धिर्वलीकं किंचिदाचरन्।   स गृहीत्वा द्विजश्रेष्ठैर्नृपाय प्रतिवेदितः।।   अपराधं समुद्धिश्य तं राजा प्रत्यभाषत।   जनक उवाच।   न त्वां ब्राह्मण दंडेन नियोक्ष्यामि कथंचन।   मम राजाद्विनिर्गच्छ यावत् सीमा भुवो मम।।   इत्युक्तः स तथा तेन मैथिलेन द्विजोत्तमः।   अब्रवीत्तं महात्मानं राजानं मंत्रिभिर्वृतम्।।   त्वमेवं पद्मनाभस्य नित्यं पक्षपदाहितः।   अहो सिद्धार्थरूपोऽसि स्वस्ति तेऽस्तु वै।।   इत्युक्त्वा प्रययौ विप्रस्तंजिज्ञासुर्द्विजोत्तमः।   अदहच्चाग्निना तस्य मिथिलां भगवान् स्वयम्।।   प्रदीप्यमानां मिथिलां दृष्ट्वा राज न कंपितः।   जनैः स परिपृष्ठस्तु वाक्यमेतदुवाच ह।।   अनंतं बत मे वित्तं भाव्यं मे नास्ति किंचन।   मिथिलायां प्रदीप्तायां न मे किंचन दह्यते।।   तदस्य भाषमाणस्य शृत्वा शृत्वा हृदि स्थितम्।   पुनः संजीवयामास मिथिलां तां द्विजोत्तमः।।   आत्मानं दर्शयामास वरं चास्मै ददौ पुनः।   धर्मे तिष्ठतु सद्भावो बुद्धिस्तेऽर्थे नराधिप।।   सत्ये तिष्ठस्व निर्विण्णः स्वस्ति तेऽस्तु व्रजाम्यहम्।   इत्युक्त्वा भगवांश्चैनं तत्रैवांतरधीयत।   एतत्ते कथितं राजन् किं भूयः श्रोतुमिच्छसि।।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1686,6 +2004,11 @@ King Janadeva, having listened to these words capable of yielding immortality an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उनसे ऐसा कहकर भगवान् श्रीहरि वहीं अन्तर्धान हो गये। राजन्! यह प्रसंग तुम्हें सुना दिया। अब और क्या सुनना चाहते हो?॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि पंचशिखवाक्य ऎन्नुव इन्नूराहन्नॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

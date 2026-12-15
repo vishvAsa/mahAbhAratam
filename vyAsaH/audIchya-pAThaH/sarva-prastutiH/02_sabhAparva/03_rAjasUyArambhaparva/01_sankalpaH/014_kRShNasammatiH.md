@@ -26,6 +26,11 @@ title_full = "014 श्रीकृष्णकी राजसूययज्�
 
 श्रीकृष्णकी राजसूययज्ञके लिये सम्मति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भारत वर्षदल्लिरुव राजर मत्तु शत्रु-मित्रर कुरितु, श्रीकृष्णनु विश्लेषणॆ नीडिदुदु (1-46). मगधद जरासंधन वर्णनॆ; अवनन्नु वधिसि बंधनदल्लिरुव राजरन्नु बिडुगडॆमाडिदरॆ राजसूयवन्नु प्रारंभिसबहुदॆंदु कृष्णन सलहॆ (47-68).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "014 श्रीकृष्णकी राजसूययज्�
 (Rajasuyarambha Parva)
 
 "Krishna said,--'O great king, thou art a worthy possessor of all the qualities essential for the performance of the Rajasuya sacrifice. Thou knowest everything, O Bharata. I shall, however, still tell thee something.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीकृष्णनु हेळिदनु: “महाराज! निन्न सर्वगुणगळिंदागि नीनु राजसूयवन्नु माडलु अर्हनागिद्दीयॆ. भारत! आदरॆ, निनगॆ इदॆल्ल तिळिदिद्दरू कॆलवु विषयगळन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +88,11 @@ _श्रीकृष्णने कहा—_ महाराज! आपम�
 Those persons in the world that now go by the name of Kshatriyas are inferior (in everything) to those Kshatriyas that Rama, the son of Jamadagnya, exterminated.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग क्षत्रियरॆंदु यारु तिळियल्पट्टिद्दारो अवरॆल्लरू जामदग्नि रामनु उळिसिद क्षत्रियरिंदले हुट्टिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जामदग्न्येन रामेण क्षत्रं यदवशेषितम्।  
@@ -106,6 +121,11 @@ Those persons in the world that now go by the name of Kshatriyas are inferior (i
 <details><summary>Ganguli</summary>
 
 O lord of the earth, O bull of the Bharata race, thou knowest what form of rule these Kshatriyas, guided by the instructions traditionally handed down from generation to generation, have established amongst their own order, and how far they are competent to perform the Rajasuya sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! वसुधाधिप! ईगिन क्षत्रियरु तम्म कुलसंकल्पगळन्नु अवरवर मातिन अधिकारदंतॆ माडिकॊंडिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +164,11 @@ O lord of the earth, O bull of the Bharata race, thou knowest what form of rule 
 The numerous royal lines and other ordinary Kshatriyas all represent themselves to be the descendants of Aila and Ikshwaku. The descendants of Aila, O king, as, indeed, the kings of Ikshwaku's race, are, know O bull of the Bharata race, each divided into a hundred separate dynasties. The descendants of Yayati and the Bhojas are great, both in extent (number) and accomplishments. O king, these last are to-day scattered all over the earth. And all the Kshatriyas worship the prosperity of those monarchs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई भुवियल्लिरुव राजरुगळ मत्तु इतर श्रेणिबद्ध क्षत्रियरु इल मत्तु इक्ष्वाकु वंशगळिंद बंदिद्दवॆंदु परिगणिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऐलस्येक्ष्वाकुवंशस्य प्रकृतिं परिचक्षते ।  
@@ -168,6 +193,11 @@ The numerous royal lines and other ordinary Kshatriyas all represent themselves 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भरतर्षभ! इल मत्तु इक्ष्वाकु वंशद नृपर नूरा ऒंदु कुलगळिवॆ ऎंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -194,6 +224,11 @@ The numerous royal lines and other ordinary Kshatriyas all represent themselves 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ययाति मत्तु भोजर ऎरडु महा कवलुगळु नाल्कू दिशॆयल्लि हरडिवॆ. महाराज! हीगॆ ऎल्ल क्षत्रियरू अवरवर कुलवन्नु गौरविसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +297,11 @@ The numerous royal lines and other ordinary Kshatriyas all represent themselves 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मध्य भूमियन्नाळिद नूराऒंदनॆय कुलदल्लि हुट्टिद चतुर्य ऎन्नुव ओर्व राजनु इदरल्लि मिथभेदवन्नु तंदनु. आ साम्राज्यवन्नु तन्न हुट्टिनिंद जरासंधनु पडॆदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽवनिं मध्यमां भुक्त्वा मिथोभेदममन्यत।  
@@ -301,6 +341,11 @@ At present, however, O monarch, king Jarasandha, overcoming that prosperity enjo
 And Jarasandha, enjoying the sovereignty over the middle portion of the earth (Mathura), resolved to create a disunion amongst ourselves. O monarch, the king who is the lord paramount of all kings, and in whom alone the dominion of the universe is centered, properly deserves to be called an emperor. And, O monarch, king Sisupala endued with great energy, hath placed himself under his protection and hath become the generalissimo of his forces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इन्नॊब्ब प्रतापि शिशुपालनु संपूर्णवागि अवनॊंदिगॆ सेरिकॊंडिद्दानॆ मत्तु अति बुद्धिवंतिकॆयिंद अवन सेनापतियागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स साम्राज्यं महाराज प्राप्तो भवति योगतः।  
@@ -327,6 +372,11 @@ And Jarasandha, enjoying the sovereignty over the middle portion of the earth (M
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! करूषाधिपति मायायोद्ध महाबल वक्रनु शिष्यनंतॆ अवनन्नु सेरिकॊंडिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +409,11 @@ And Jarasandha, enjoying the sovereignty over the middle portion of the earth (M
 And, O great king, the mighty Vaka, the king of the Karushas, capable of fighting by putting forth his powers of illusion, waiteth, upon Jarasandha, as his disciple. There are two others, Hansa and Dimvaka, of great energy and great soul, who have sought the shelter of the mighty Jarasandha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हंस मत्तु डिंबकरॆंब इब्बरु इतर महावीर महात्मरु आ महावीर जरासंधनन्नु सेरिकॊंडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरौ च महावीर्यौ महात्मानौ समाश्रितौ ॥ १२ ॥  
@@ -388,6 +443,11 @@ And, O great king, the mighty Vaka, the king of the Karushas, capable of fightin
 <details><summary>Ganguli</summary>
 
 There are others also viz., Dantavakra, Karusha, Karava, Meghavahana, that wait upon Jarasandha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे रीति दंतवक्त्र, करूष, कलभ, मेघवाहनरू अवनन्नु सेरिद्दारॆ. भूतमणियॆंदु हॆसराद हॊळॆयुत्तिरुव दिव्य मणियन्नु तलॆय मेलॆ हॊत्त, यवनाधिपराद मुर मत्तु नरकरन्नु शिक्षिसिद, वरुणनंतॆ अतीव बलदिंद पश्चिम देशगळन्नु आळुत्तिरुव, निन्न तंदॆय सख वृद्ध भगदत्तनु अवनिगॆ मातु मत्तु कर्मगळ मूलक नमिसुत्तानॆ. आदरॆ निन्न तंदॆय स्नेहदिंदागि मनस्सिनल्लि निन्न बॆंबलिगनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -467,6 +527,11 @@ He also that beareth on his head that gem which is known as the most wonderful o
 O king, that lord of the earth who hath his dominions on the west and the south, who is thy maternal uncle and who is called Purujit, that brave perpetuator of the Kunti race, that slayer of all foes, is the single king that regardeth thee from affection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिय दक्षिण-पश्चिम भागदल्लिरुव निन्न सोदर माव, कुंतिवर्धन, शत्रुतापन शूर पुरुजितुवु मात्र निन्नन्नु स्नेहदिंद काणुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतीच्यां दक्षिणं चान्तं पृथिव्याः प्रति यो नृपः ॥ १६ ॥  
@@ -510,6 +575,11 @@ O king, that lord of the earth who hath his dominions on the west and the south,
 He whom I did not formerly slay, that wicked wretch amongst the Chedis, who represented himself in this world as a divine personage and who hath become known also as such, and who always beareth, from foolishness, the signs that distinguish me that king of Vanga Pundra and the Kiratas, endowed with great strength, and who is known on earth by the names of Paundraka and Vasudeva hath also espoused the side of Jarasandha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नन्निंद हतनागद, पुरुषोत्तमनॆंदु विज्ञातनाद, चेदियल्लिरुव दुर्मतियु ई लोकदल्लि पुरुषोत्तमनु ताने ऎंदु तिळिदु मोहदिंद नन्न बिरुदन्नु इट्टुकॊंडिरुव वंग, पुंड्र मत्तु किरातर राज बलसमन्वित वासुदेवनॆंदु ई लोकदल्लि विश्रुत पौंड्रकनू कूड जरासंधन कडॆ होगिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जरासंधं गतस्त्वेव पुरा यो न मया हतः।  
@@ -544,6 +614,11 @@ He whom I did not formerly slay, that wicked wretch amongst the Chedis, who repr
 <details><summary>Ganguli</summary>
 
 And, O king of kings, Bhishmaka, the mighty king of the Bhojas--the friend of Indra--the slayer of hostile heroes--who governs a fourth part of the world, who by his learning conquered the Pandyas and the Kratha-Kausikas, whose brother the brave Akriti was like Rama, the son of Jamdagni, hath become a servitor to the king of Magadha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! युद्धदल्लि जामदग्नि परशुरामनंतॆ शूरनाद आहृतिय सोदर, तन्न विद्याबलदिंद पांड्य, क्रथ मत्तु कैशिकरन्नु सोलिसिद, इंद्रसख बली भोज चतुर्यु भीष्मकनु राज मागधन भक्त. आ परवीरहनु संबंधिगळाद नम्मल्लि यावागलू प्रीतियिंद नडॆदुकॊळ्ळलिल्ल. नावु अवनन्नु ऒळ्ळॆयदागि कंडरू अवनु नम्मन्नु कॆट्टुदागि नोडुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -606,6 +681,11 @@ And, O king of kings, Bhishmaka, the mighty king of the Bhojas--the friend of In
 We are his relatives and are, therefore, engaged everyday in doing what is agreeable unto him. But although we regard him much, still he regardeth us not and is engaged in doing us ill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! तन्न कुल मत्तु बलगळन्नु गमनिसदे बॆळगुत्तिरुव यशस्सन्नु नोडि अवनु जरासंधन आसरॆयल्लिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न कुलं स बलं राजन्नभ्यजानात् तथाऽऽत्मनः।  
@@ -634,6 +714,11 @@ We are his relatives and are, therefore, engaged everyday in doing what is agree
 <details><summary>Ganguli</summary>
 
 And, O king, without knowing his own strength and the dignity of the race to which he belongeth, he hath placed himself under Jarasandha's shelter at sight of the latter's blazing fame alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! जरासंधनिंद भयगॊंडु उत्तरद भोजरू मत्तु इतर हदिनॆंटु कुलगळू पश्चिमद कडॆ पलायन माडिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -665,6 +750,13 @@ And, O king, without knowing his own strength and the dignity of the race to whi
 And, O exalted one, the eighteen tribes of the Bhojas, from fear of Jarasandha, have all fled towards the west; so also have the Surasenas, the Bhadrakas, the Vodhas, the Salwas, the Patachchavas, the Susthalas, the Mukuttas, and the Kulindas, along with the Kuntis. And the king of the Salwayana tribe with their brethren and followers; and the southern Panchalas and the eastern Kosalas have all fled to the country of the Kuntis. So also the Matsyas and the Sannyastapadas, overcome with fear, leaving their dominions in the north, have fled into the southern country.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरंतॆ शूरसेनरु, भद्रकाररु, बोधरु, शाल्वरु, पटचररु, सुस्थररु, सुकुट्टरु, कुणिंदरु, कुंतरु, मत्तु तम्म रक्तसंबंधिगळॊडनॆ शाल्वेय राजरु, दक्षिण पांचालरु मत्तु पूर्व कुंतळद कोशलरु पलायन माडिद्दारॆ.
+
+भयार्दितरागि मत्स्यरू मत्तु संन्यस्तपादरू उत्तरदिशॆयन्नु तॊरॆदु दक्षिण दिक्किनल्लि वासिसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूरसेना भद्रकारा बोधाः शाल्वाः पटच्चराः।  
@@ -694,6 +786,11 @@ And, O exalted one, the eighteen tribes of the Bhojas, from fear of Jarasandha, 
 And so all the Panchalas, alarmed at the power of Jarasandha, have left their own kingdom and fled in all directions. Some time before, the foolish Kansa, having persecuted the Yadavas, married two of the daughters of Jarasandha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे रीति सर्व पांचालरू जरासंधन भयार्दितरागि तम्म राष्ट्रगळन्नु संपूर्णवागि तॊरॆदु ऎल्ल दिक्कुगळल्लि चदुरि होगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव सर्वपञ्चाला जरासंधभयार्दिताः ।  
@@ -719,6 +816,11 @@ And so all the Panchalas, alarmed at the power of Jarasandha, have left their ow
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवे समयद हिंदॆ तन्न बांधवरन्ने तुळिद कंसनु बार्हद्रथ जरासंधन इब्बरु पुत्रियरन्नु, अंदरॆ सहदेवन सहोदरियराद अस्ति मत्तु प्राप्तियरन्नु मदुवॆयागिद्द. आ वृथामतियु तन्नवरन्ने बलत्कारदिंद वशदल्लिरिसिकॊंडिद्द.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -773,6 +875,11 @@ They are called Asti and Prapti and are the sister of Sahadeva. Strengthened by 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ दुरात्मनु भोजराज वृद्धरन्नु अतियागि पीडिसुत्तिद्दाग अवरु, तम्मन्नु उळिसिकॊळ्ळुवुदक्कोस्कर नम्मॊंदिगॆ ऒंदु ऒप्पंद माडिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोजराजन्यवृद्धैश्च पीड्यमानैर्दुरात्मना ॥ ३२ ॥  
@@ -803,6 +910,11 @@ They are called Asti and Prapti and are the sister of Sahadeva. Strengthened by 
 <details><summary>Ganguli</summary>
 
 Having bestowed upon Akrura the handsome daughter of Ahuka, with Sankarshana as my second I did a service to my relatives, for both Kansa and Sunaman were slain by me assisted by Rama.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आहुकन मगळु सुतनुवन्नु अक्रूरनिगित्तु, संकर्षण रामनॊडनॆ अवन बॆंबलदिंद नानु कंस मत्तु सुनामरन्नु कॊंदु नम्मवर कष्टगळन्नु कडॆगाणिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -841,6 +953,11 @@ But after the immediate cause of fear was removed (by the death of Kansa), Jaras
 Ourselves consisting of the eighteen younger branches of the Yadavas arrived at the conclusion that even if we struck our enemies continually with excellent weapons capable of taking the lives of the foes, we should still be unable to do anything unto him even in three hundred years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ भयदिंद विमुक्तराद ई हदिनॆंटु कुलगळु जरासंधन विरुद्ध बंडायक्कॆंदु तम्मॊळगे मंत्रालोचनॆ माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भये तु समतिक्रान्ते जरासंधे समुद्यते।  
@@ -869,6 +986,11 @@ Ourselves consisting of the eighteen younger branches of the Yadavas arrived at 
 <details><summary>Ganguli</summary>
 
 He hath two friends that are like unto the immortals, and in point of strength the foremost of all men endued with might.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे एटिगॆ नूररन्नु ऒम्मॆले कॊल्लबहुदाद महास्त्रगळिंद, मुन्नूरु वर्षगळु सततवागि विश्रांतियिल्लदे होराडिदरू नावु अवनन्नु संहरिसलारॆवु ऎंब निर्धारक्कॆ बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -907,6 +1029,11 @@ He hath two friends that are like unto the immortals, and in point of strength t
 They are called Hansa and Dimvaka who are both incapable of being slain by weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ अवन जॊतॆ बलशालिगळल्लिये बलशालि श्रेष्ठराद हंस मत्तु डिभकरॆंब हॆसरिन अमरसम योधसत्तमरिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य ह्यमरसंकाशौ बलेन बलिनां वरौ।  
@@ -930,6 +1057,11 @@ They are called Hansa and Dimvaka who are both incapable of being slain by weapo
 <details><summary>Ganguli</summary>
 
 The mighty Jarasandha, being united with them, becomes incapable, I think, of being vanquished by even the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु वीररू मत्तु वीर्यवान् जरासंधनू सेरि ई मूवरू मूरुलोकगळिगू साकु ऎन्नुवुदु नन्न मत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,6 +1089,11 @@ The mighty Jarasandha, being united with them, becomes incapable, I think, of be
 O thou foremost of all intelligent men, this is not our opinion alone but all other kings also are of the same mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतरल्लि श्रेष्ठ! इदु केवल नम्म नंबिकॆ मात्रवल्ल. ईग ऎष्टुमंदि राजरिद्दारो अवरॆल्लर अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि केवलमस्माकं यावन्तोऽन्ये च पार्थिवाः।  
@@ -980,6 +1117,11 @@ O thou foremost of all intelligent men, this is not our opinion alone but all ot
 <details><summary>Ganguli</summary>
 
 There lived, O monarch, a king of the name of Hansa, who was slain by Rama (Valadeva) after a battle of eighteen days.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग ऒम्मॆ हंसनॆंदु ख्यात महानृपनु अन्यरसहित आ हदिनॆंटु कुलगळमेलॆ धाळियिट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1010,6 +1152,11 @@ There lived, O monarch, a king of the name of Hansa, who was slain by Rama (Vala
 <details><summary>Ganguli</summary>
 
 But, O Bharata, hearing people say that Hansa had been killed, Dimvaka, O king, thought that he could not live without Hansa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! यारो हंसनु हतनादनॆंब सुळ्ळन्नु हरडिसिदरु मत्तु अदन्नु केळिद डिभकनु यमुना नदियल्लि मुळुगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1043,6 +1190,11 @@ But, O Bharata, hearing people say that Hansa had been killed, Dimvaka, O king, 
 He accordingly jumped into the waters of the Yamuna and killed himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हंसन हॊरतागि ई लोकदल्लि जीविसुव बयकॆयिल्ल ऎंदु निर्धरिसि डिभकनु सावन्नप्पिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विना हंसेन लोकेऽस्मिन् नाहं जीवितुमुत्सहे।  
@@ -1072,6 +1224,11 @@ He accordingly jumped into the waters of the Yamuna and killed himself.
 <details><summary>Ganguli</summary>
 
 Afterwards when Hansa, the subjugator of hostile heroes, heard that Dimvaka, had killed himself, he went to the Yamuna and jumped into its waters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+डिभकन कुरितु केळि परपुरंजय हंसनू कूड यमुनॆयन्नु तलुपि अल्लि मुळुगि सत्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1105,6 +1262,11 @@ Afterwards when Hansa, the subjugator of hostile heroes, heard that Dimvaka, had
 Then, O bull of the Bharata race, king Jarasandha, hearing that both Hansa and Dimvaka had been killed, returned to his kingdom with an empty heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अवरिब्बरू निधन हॊंदिदरु ऎन्नुवुदन्नु केळिद राजा जरासंधनु शूरसेनन कडॆयिंद तन्न पुरक्कॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ स राजा जरासंधः श्रुत्वा च निधनं गतौ।  
@@ -1130,6 +1292,11 @@ Then, O bull of the Bharata race, king Jarasandha, hearing that both Hansa and D
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमित्रघ्न! आ राजनु हिंदिरुगिद नंतर नावॆल्लरू पुनः संतोषदिंद मथुरॆयल्लि वासिसुत्तिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1166,6 +1333,11 @@ After Jarasandha had returned, O slayer of all foes, we were filled with pleasur
 Then the widow of Hansa and the daughter of Jarasandha, that handsome woman with eyes like lotus-petals, grieved at the death of her lord, went unto her father, and repeatedly urged, O Monarch, the king of Magadha, saying,--O slayer of all foes, kill thou the slayer of my husband.--Then, O great king, remembering the conclusion to which we had come of old we became exceedingly cheerless and fled from Mathura. Dividing our large wealth into small portions so as to make each portion easily portable, we fled from fear of Jarasandha, with our cousins and relatives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! राजेंद्र! नंतर राजीवलोचनॆ कंसन पत्नि मत्तु जरासंधन मगळु तन्न पतियन्नु कळॆदुकॊंड दुःखदल्लि तंदॆ मगध नृपतियल्लिगॆ होगि अवळ गंडनन्नु कॊंदवनन्नु कॊल्लुव प्रतिज्ञॆगैयुवंतॆ प्रचोदिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा त्वभ्येत्य पितरं सा वै राजीवलोचना।  
@@ -1200,6 +1372,11 @@ Then the widow of Hansa and the daughter of Jarasandha, that handsome woman with
 Reflecting upon everything, we fled towards the west.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! नराधिप! आग नावु हिंदॆ माडिद मंत्रालोचनॆयन्नु नॆनपिसिकॊंडु विमनस्करागि हिंदॆ सरिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वयं महाराज तं मन्त्रं पूर्वमन्त्रितम् ॥ ४७ ॥  
@@ -1226,6 +1403,11 @@ Reflecting upon everything, we fled towards the west.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवन भयदिंद नम्म महा संपत्तन्नु दोचिकॊंडु धन मत्तु बांधवरॊडगूडि चदुरि पलायन माडिदॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1261,6 +1443,11 @@ Reflecting upon everything, we fled towards the west.
 There is a delightful town towards the west called Kusasthali, adorned by the mountains of Raivata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू आलोचनॆ माडि पश्चिम दिक्किनल्लि रैवत शोभित रम्य कुशस्थली पुरदल्लि नॆलॆ माडिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशस्थलीं पुरीं रम्यां रैवतेनोपशोभिताम्।  
@@ -1284,6 +1471,11 @@ There is a delightful town towards the west called Kusasthali, adorned by the mo
 <details><summary>Ganguli</summary>
 
 In that city, O monarch, we took up our abode. We rebuilt its fort and made it so strong that it has become impregnable even to the Gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! अल्लि नावु देवतॆगळिगू असाध्य कोटॆगळन्नु कट्टि पुनर्वसति माडिदॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1310,6 +1502,11 @@ In that city, O monarch, we took up our abode. We rebuilt its fort and made it s
 <details><summary>Ganguli</summary>
 
 And from within it even the women might fight the foe, what to speak of the Yadava heroes without fear of any kind? O slayer of all foes, we are now living in that city.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि स्त्रीयरू युद्धमाडबल्लरु. इन्नु वृष्णिपुंगवरेनु! अमित्रघ्न! कुरुशार्दूल! माधवीतीर्थद मुख्य पर्वतवन्नु नोडुत्तिरुव आ प्रदेशदल्लि नावु यारद्दू भयविल्लदे वासिसुत्तिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1344,6 +1541,11 @@ And from within it even the women might fight the foe, what to speak of the Yada
 And, O tiger of the Kuru race, considering the inaccessibility of that first of mountains and regarding themselves as having already crossed the fear of Jarasandha, the descendants of Madhu have become exceedingly glad. Thus, O king, though possessed of strength and energy, yet from the oppressions of Jarasandha we have been obliged to repair to the mountains of Gomanta, measuring three Yojanas in length.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति जरासंधनिंद सतत किरुकुळक्कॊळपट्टु नावु सामर्थ्यवंतरू संबंधिगळू आद निम्म आश्रयदल्लि इद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वयं जरासंधादभितः कृतकिल्बिषाः ॥ ५३ ॥  
@@ -1374,6 +1576,11 @@ And, O tiger of the Kuru race, considering the inaccessibility of that first of 
 <details><summary>Ganguli</summary>
 
 Within each yojana have been established one and twenty posts of armed men. And at intervals of each yojana are hundred gates with arches which are defended by valourous heroes engaged in guarding them. And innumerable Kshatriyas invincible in war, belonging to the eighteen younger branches of the Yadavas, are employed in defending these works.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदॊंदु योजनॆय अंतरदल्लियू गोडॆगळिंद आवृतवागि नम्म स्थळवु मूरु योजनॆ आळदल्लिदॆ. ऒंदॊंदु योजनॆय अंतरदल्लियू सेनॆयन्निरिसलागिदॆ मत्तु मध्यदल्लि नूरु बागिलुगळ कोटॆ मत्तु निरीक्षणा गोपुरगळन्नु निर्मिसलागिदॆ. इवॆल्लवू हदिनॆंटु कुलगळ युद्धदुर्मद क्षत्रियरिंद रक्षिसल्पट्टिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1408,6 +1615,11 @@ Within each yojana have been established one and twenty posts of armed men. And 
 <details><summary>Ganguli</summary>
 
 In our race, O king, there are full eighteen thousand brothers and cousins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म कुलदल्लि हदिनॆंटु साविर सेनॆगळिवॆ. आहुकनिगॆ नूरु मक्कळिद्दारॆ. प्रतियॊब्बरल्लियू मूरुनूरु जनरिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1445,6 +1657,11 @@ In our race, O king, there are full eighteen thousand brothers and cousins.
 Ahuka hath had a hundred sons, each of whom is almost like a god (in prowess), Charudeshna with his brother Chakradeva, Satyaki, myself, Valadeva the son of Rohini, and my son Samva who is equal unto me in battle--these seven, O king are Atirathas. Besides these, there are others, O king, whom I shall presently name. They are Kritavarman, Anadhrishti, Samika, Samitinjaya, Kanka, Sanku and Kunti. These seven are Maharathas. There are also two sons of Andhakabhoja, and the old king himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहोदरनॊंदिगॆ चारुदेष्ण, चक्रदेव, सात्यकि, नानु, रौहिणेय, युद्धदल्लि शौरिय सम सांब - इवरॆल्लरू एळु रथिगळु. इन्नु इतरर कुरितु नन्नन्नु केळु राजन्! कृतवर्म, अनाधृष्टि, समीक, समितिंजय, कह्व, शंकु, निदांत इवरु अन्य एळु महारथिगळु मत्तु भोज अंधकन ईर्वरु पुत्ररु मत्तु वृद्ध राजनू सेरि हत्तु महारथिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चारुदेष्णः सह भ्रात्रा चक्रदेवोऽथ सात्यकिः।  
@@ -1478,6 +1695,11 @@ Ahuka hath had a hundred sons, each of whom is almost like a god (in prowess), C
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकगळन्ने नाशपडिसबल्ल ई वीर्यवंत वीर महाबलरु मध्यम देशवन्नु नॆनपिसिकॊडुत्ता वृष्णिगळ मध्यदल्लि व्यथॆयन्नु कळॆदुकॊंडु वासिसुत्तिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1539,6 +1761,11 @@ Endued with great energy these are all heroes, each mighty as the thunderbolt.
 These Maharathas, choosing the middle country, are now living amongst the Vrishnis. O thou best of the Bharata line, thou alone art worthy of being an emperor. It behoveth thee, O Bharata, to establish thy empire over all the Kshatriyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! भरतसत्तम! सदा संग्रामगुणयुक्त नीनु क्षत्रियरल्लि निन्नन्नु साम्राटनन्नागि माडिकॊळ्ळलु अर्हनागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं सम्राड्‌गुणैर्युक्तः सदा भरतसत्तम।  
@@ -1596,6 +1823,11 @@ These Maharathas, choosing the middle country, are now living amongst the Vrishn
 But this is my judgment, O king, that thou wilt not be able to celebrate the Rajasuya sacrifice as long as the mighty Jarasandha liveth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदरॆ महाबल जरासंधनु जीवितवागिरुववरॆगॆ राजसूयवन्नु माडलु निन्निंद शक्यविल्ल ऎंदु नन्न अनिसिकॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु शक्यं जरासंधे जीवमाने महाबले।  
@@ -1615,6 +1847,11 @@ But this is my judgment, O king, that thou wilt not be able to celebrate the Raj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महा आनॆगळन्नु सिंहवु हिमालयद कंदरगळल्लि अडगिसिट्टुकॊळ्ळुवंतॆ सर्व राजरुगळन्नू गॆद्दु अवनु गिरिव्रजदल्लि सॆरॆहिडिदिट्टिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1643,6 +1880,11 @@ But this is my judgment, O king, that thou wilt not be able to celebrate the Raj
 By him have been immured in his hillfort numerous monarchs, like a lion that hath deposited the slain bodies of mighty elephants within a cave of the king of mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महादेवनन्नु आराधिसलॆंदे आ पार्थिवरन्नु गॆद्द राज जरासंधनु वसुधाधिपरन्नु बलिकॊडलु बयसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि राजा जरासंधो यियक्षुर्वसुधाधिपैः।  
@@ -1664,6 +1906,11 @@ By him have been immured in his hillfort numerous monarchs, like a lion that hat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवरन्नु सोलिसिदागलॆल्ल अवनु तन्न पुरक्कॆ करॆदुकॊंडु होगि बंधिसि सेनॆय कावलिनल्लिरिसिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1688,6 +1935,11 @@ By him have been immured in his hillfort numerous monarchs, like a lion that hat
 <details><summary>Ganguli</summary>
 
 O slayer of all enemies, king Jarasandha, desirous of offering in sacrifice hundred monarchs, adored for his fierce ascetic penances the illustrious god of gods, the lord of Uma. It is by this means that the kings of the earth have been vanquished by Jarasandha. And, O best of monarchs, he hath by that means been able to fulfil the vow he had made relative to his sacrifice. By defeating the kings with their troops and bringing all of them as captives into this city, he had swelled its crowds enormously. We also, O king, from fear of Jarasandha, at one time had to leave Mathura and fly to the city of Dwaravati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! नावू कूड जरासंधन भयदिंद मथुरॆयन्नु तॊरॆदु द्वारवती पुरक्कॆ होगबेकायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1721,6 +1973,11 @@ O slayer of all enemies, king Jarasandha, desirous of offering in sacrifice hund
 If, O great king, thou desirest to perform this sacrifice, strive to release the kings confined by Jarasandha, as also to compass his death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! ऒंदु वेळॆ नीनु यज्ञवन्नु नॆरवेरिसलु इच्छिसुवॆयादरॆ जरासंधनन्नु वधिसि अवरन्नु बिडुगडॆमाडलु प्रयत्निसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वेनं महाराज यज्ञं प्राप्तुमभीप्ससि।  
@@ -1744,6 +2001,11 @@ If, O great king, thou desirest to perform this sacrifice, strive to release the
 <details><summary>Ganguli</summary>
 
 O son of the Kuru race, otherwise this undertaking of thine can never be completed. O thou foremost of intelligent men if the Rajasuya is to be performed by thee, you must do this in this way and not otherwise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! मतिवंतरल्लि श्रेष्ठ! हीगॆये राजसूयद सूक्त आरंभवु साध्य. बेरॆ यावुदरिंदलू अल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1797,6 +2059,11 @@ O son of the Kuru race, otherwise this undertaking of thine can never be complet
 This, O king, is my view (on the matter). Do, O sinless one, as thou thinkest. Under these circumstances, O king, having reflected upon everything, taking note of causes, tell us what thou thyself thinkest proper."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनघ! इदु नन्न अभिप्राय. अथवा नीनु बेरॆ एनन्नादरू योचिसुत्तिद्दीया? इदु हीगिरलु स्वयं नीने नन्न अभिप्रायगळ कुरितु निर्धरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येषा मे मती राजन् यथा वा मन्यसेऽनघ।  
@@ -1806,6 +2073,11 @@ This, O king, is my view (on the matter). Do, O sinless one, as thou thinkest. U
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 निष्पाप नरेश! मेरा मत तो यही है, फिर आप जैसा उचित समझें, करें। ऐसी दशामें स्वयं हेतु और युक्तियोंद्वारा कुछ निश्चय करके मुझे बताइये॥७०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि मंत्रपर्वदल्लि कृष्णवाक्य ऎन्नुव हदिमूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

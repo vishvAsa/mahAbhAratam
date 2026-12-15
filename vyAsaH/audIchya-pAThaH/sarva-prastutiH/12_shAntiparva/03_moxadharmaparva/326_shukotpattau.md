@@ -14,6 +14,11 @@ title_full = "326 राजा जनकके द्वारा शुकद�
 
 राजा जनकके द्वारा शुकदेवजीका पूजन तथा उनके प्रश्नका समाधान करते हुए ब्रह्मचर्याश्रममें परमात्माकी प्राप्ति होनेके बाद अन्य तीनों आश्रमोंकी अनावश्यकताका प्रतिपादन करना तथा मुक्त पुरुषके लक्षणोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजा जनकनु शुकनन्नु सत्करिसिदुदु (1-9). जनकनु शुकन प्रश्नॆगॆ उत्तरिसुत्ता ब्रह्मचर्याश्रमदल्लि परमात्मप्राप्तियाद बळिक उळिद मूरु आश्रमगळ अवश्यकतॆयिल्लवॆंदु प्रतिपादिसि मुक्तपुरुषन लक्षणगळन्नु तिळिसिदुदु (10-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "326 राजा जनकके द्वारा शुकद�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'Thinking of Emancipation, Suka approached his sire and possessed as he was of humility and desirous of achieving his highest good, he saluted his great preceptor and said,--Thou art well versed in the religion of Emancipation. Do thou O illustrious one, discourse to me upon it, so that supreme tranquillity of mind, O puissant one, may be mine!--Hearing these words of his son, the great Rishi said unto him,--Do thou study, O son, the religion of Emancipation and all the diverse duties of life!--At the command of his sire, Suka, that foremost of all righteous men, mastered all the treatises on Yoga, O Bharata. as also the science promulgated by Kapila. When Vyasa behind his son to be possessed of the resplendence of the Vedas, endued with the energy of Brahma, and fully conversant with the religion of Emancipation, he addressed him, saying,--Go thou to Janaka the ruler of Mithila.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! अनंतर राजा जनकनु मंत्रिगळॊंदिगॆ पुरोहितनन्नु मुंदॆ माडिकॊंडु, ऎल्ल अंतःपुरद स्त्रीयरॊंदिगॆ आसन मत्तु विविध रत्नगळन्नु तॆगॆदुकॊंडु तलॆयमेलॆ अर्घ्यवन्नु हॊत्तुकॊंडु, बहु रत्नविभूषित बहुमूल्य वस्त्रगळिंद आच्छादितवागि परिपूर्णवागिद्द सर्वतोभद्रवॆंब पूजार्ह आसनवन्नु तॆगॆदुकॊंडु गुरुपुत्रन बळि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 The king of Mithila will tell thee everything for thy Emancipation.--Bearing the command of his sire, O king, Suka proceeded to Mithila for enquiring of its king about the truth of duties and the Refuge of Emancipation. Before he set out, his sire further told him,--Do thou go thither by that path which ordinary human beings take.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कैयल्लिये हिडिदुकॊंडु बंदिद्द पुरोधसवन्नु पार्थिवनु गुरुपुत्र शुकनिगॆ नीडि अवनन्नु अर्चिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तदाऽऽसनमादाय बहुरत्नविभूषितम् ।  
@@ -96,6 +111,13 @@ The king of Mithila will tell thee everything for thy Emancipation.--Bearing the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कुळितिद्द कार्ष्णि[^bmr_12_313_313_1]यन्नु शास्त्रतः पूजिसिदनु. प्रथमवागि पाद्यवन्नित्तु अर्घ्यवन्नू गोवन्नू निवेदिसिदनु. अवनु आ मंत्रवत्ताद पूजॆयन्नु यथाविधियागि स्वीकरिसिदनु.
+
+[^bmr_12_313_313_1]: कृष्ण(द्वैपायन)न मग कार्ष्णि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रोपविष्टं तं कार्ष्णिं शास्त्रतः प्रत्यपूजयत्।  
@@ -117,6 +139,11 @@ The king of Mithila will tell thee everything for thy Emancipation.--Bearing the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनकनिंद आ पूजॆयन्नु स्वीकरिसि द्विजसत्तमनु गोवन्नु बिट्टुबिडलु हेळि राजनन्नू गौरविसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -154,6 +181,15 @@ The king of Mithila will tell thee everything for thy Emancipation.--Bearing the
 <details><summary>Ganguli</summary>
 
 Do not have recourse to thy Yoga-puissance for proceeding through the skies--At this Suka was not at all surprised (for he was humble by nature).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आ महातेजस्वि शुकनु राजन कुशल मत्तु अवन अनुचरर आरोग्यद कुरितु केळिदनु.
+
+शुकनिंद अनुज्ञातनाद उदारसत्त्व सत्कुल प्रसूत राजनु अंजली बद्धनागि अनुगरॊंदिगॆ अल्लिये कुळितुकॊंडनु.
+
+नृपनु शुकन अव्यय कुशलवन्नु केळि विचारिसिदनु. पार्थिवनु अवन आगमनक्कॆ कारणवन्नू केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +231,13 @@ Do not have recourse to thy Yoga-puissance for proceeding through the skies--At 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुकनु हेळिदनु: “निनगॆ मंगळवागलि! “नन्न याज्य विदेहराज जनकनॆंब हॆसरिनिंद विश्रुतनागिरुव विदेहराजनु मोक्षधर्मार्थकोविदनु” ऎंदु नन्न तंदॆयु हेळिद्दानॆ.
+
+“प्रवृत्ति अथवा निवृत्ति मार्गगळ विषयदल्लि निन्न हृदयदल्लि संशयविद्दरॆ बेगने अवनल्लिगॆ होगु. अवनु निन्न संशयवन्नु दूरमाडुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पित्राहमुक्तो भद्रं ते मोक्षधर्मार्थकोविदः।  
@@ -222,6 +265,11 @@ _शुकदेवजीने कहा—_ राजन्! आपका क�
 He was further told that he should proceed thither with simplicity and not from desire of pleasure.--Along your way do not seek for friends and spouses, since friends and spouses are causes of attachment to the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय नियोगदंतॆ नानु निन्निंद केळलु इल्लिगॆ बंदिद्देनॆ. धर्मभृतरल्लि श्रेष्ठ! यथावत्तागि हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं पितुर्नियोगात् त्वामुपप्रष्टुमिहागतः ।  
@@ -247,6 +295,11 @@ He was further told that he should proceed thither with simplicity and not from 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इल्लि ब्राह्मणन कर्तव्यवेनु? मोक्षवु ऎंथहुदु? मोक्षवन्नु पडॆदुकॊळ्ळुवुदु हेगॆ? ज्ञानदिंदलो अथवा तपस्सिनिंदलो?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +329,11 @@ He was further told that he should proceed thither with simplicity and not from 
 <details><summary>Ganguli</summary>
 
 Although the ruler of Mithila is one in whose sacrifices we officiate, still thou shouldst not indulge in any feeling of superiority while living with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनकनु हेळिदनु: “जन्मप्रभृति ब्राह्मणन कर्तव्यगळेनु ऎन्नुवुदन्नु केळु. अय्या! उपनयन माडिसिकॊंडु ब्राह्मणनु वेदपरायणनागिरबेकु. विभो! तपस्सु, गुरुसेवॆ, ब्रह्मचर्यॆगळिंद देव-पितृगळ ऋणवन्नु तीरिसबेकु. यारकुरितु असूयॆपडॆयदे संयमियागिद्दुकॊंडु वेदाध्ययन माडबेकु. नंतर गुरुदक्षिणॆयन्नित्तु समावर्तनॆयाद नंतर गुरुविन अनुमतियन्नु पडॆदु मनॆगॆ हिंदिरुगबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +385,11 @@ Thou shouldst live under his direction and in obedience to him. Even he will dis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समावर्तनॆय नंतर गृहस्थनागि पत्नियॊडनॆ नियतनागि वासिसबेकु. मत्तॊब्बरल्लि दोषवन्नॆणिसदे इतरॊडनॆ यथान्यायवागि व्यवहरिसबेकु. संस्कृतगॊंड अग्नियुळ्ळवनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समावृत्तश्च गार्हस्थ्ये स्वदारनिरतो वसेत्।  
@@ -352,6 +415,11 @@ Thou shouldst live under his direction and in obedience to him. Even he will dis
 In obedience to the commands of his sire and bearing them constantly in his mind, he gradually passed along his way on the Earth like a bird passing through the air.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र-पौत्ररन्नु पडॆदु वनद आश्रमपददल्लि वासिसबेकु. अदे अग्नियन्नु यथाशास्त्रवागि अर्चिसबेकु. अतिथिप्रियनागिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पाद्य पुत्रपौत्रं तु वन्याश्रमपदे वसेत्।  
@@ -375,6 +443,11 @@ In obedience to the commands of his sire and bearing them constantly in his mind
 <details><summary>Ganguli</summary>
 
 Passing through many delightful towns and populous cities, he saw diverse kinds of wealth without waiting to observe them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि आ अग्नियन्नु यथान्यायवागि आत्मसमारोपणॆ माडिकॊंडु धर्मविदुवु निर्द्वंद्वनागि अनासक्तनागि संन्यासाश्रमदल्लि वासिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +480,11 @@ Passing through many delightful towns and populous cities, he saw diverse kinds 
 On his way he passed through many delightful gardens and planes and many sacred waters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुकनु हेळिदनु: “हृदयदल्लि शाश्वत ज्ञानविज्ञानवु प्रत्यक्षवागि उत्पन्नवादरॆ ग्रहस्थाश्रम, वानप्रस्थाश्रम मॊदलादवुगळ अवश्यकतॆयादरू एनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पन्ने ज्ञानविज्ञाने निर्द्वन्द्वे हृदि शाश्वते।  
@@ -430,6 +508,11 @@ _शुकदेवजीने पूछा—_ राजन्! यदि क�
 <details><summary>Ganguli</summary>
 
 Before much time had passed he reached the country of the Videhas that was protected by the virtuous and high-souled Janaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु निन्नल्लि केळुत्तिद्देनॆ. नीनु हेळबेकु. जनाधिप! वेदार्थतत्त्वदॊंदिगॆ नीनु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +540,11 @@ Before much time had passed he reached the country of the Videhas that was prote
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनकनु हेळिदनु: “ज्ञानविज्ञानद विनह मोक्षवन्नु पडॆयुवुदिक्कागुवुदिल्ल. मत्तु गुरुसंबंधद विनह ज्ञानवन्नु पडॆयुवुदिक्कागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न विना ज्ञानविज्ञाने मोक्षस्याधिगमो भवेत्।  
@@ -482,6 +570,11 @@ _जनकने कहा—_ ब्रह्मन्! जैसे ज्ञ�
 There he beheld many populous villages, and many kinds of food and drink and viands and habitations of cowherds swelling with men and many herds of cattle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आचार्यनु नाविक मत्तु ज्ञानवे नावॆ ऎंदु हेळुत्तारॆ. इदन्नु तिळिदु संसारसागरवन्नु दाटिदनंतर इवॆरडन्नू त्यजिसिबिडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरुः प्लावयिता तस्य ज्ञानं प्लव इहोच्यते।  
@@ -502,6 +595,13 @@ There he beheld many populous villages, and many kinds of food and drink and via
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकगळु निरंतरवागिरलु मत्तु कर्मगळु निरंतरवागिरलु मॊदलिनिंदलू नाल्कु आश्रमधर्मगळन्नु आचरणॆगॆ तरलायितु. [^bmr_12_313_313_2]
+
+[^bmr_12_313_313_2]: संकटः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुच्छेदाय लोकानामनुच्छेदाय कर्मणाम् ।  
@@ -521,6 +621,15 @@ There he beheld many populous villages, and many kinds of food and drink and via
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई क्रमयोग[^bmr_12_313_313_4]द प्रकार शुभाशुभकर्मगळन्नु माडिद अनेक जन्मगळ नंतर इल्लिये मोक्षवु दॊरॆयुत्तदॆ. [^bmr_12_313_313_3]
+
+[^bmr_12_313_313_4]: आश्रमधर्मगळन्नु अनुक्रमवागि अंदरॆ ऒंदाद मेलॊंदरंतॆ अनुसरिसुवुदु क्रम योग.
+
+[^bmr_12_313_313_3]: हित्वा (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -545,6 +654,11 @@ There he beheld many populous villages, and many kinds of food and drink and via
 <details><summary>Ganguli</summary>
 
 He beheld many fields abounding with paddy and barley and other grain, and many lakes and waters inhabited by swans and cranes and adorned with beautiful lotuses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनेक संसारयोनिगळल्लि हुट्टि कर्मगळिंद शुद्धात्मनादवनु मॊदलनॆय ब्रह्मचर्याश्रमदल्लिये मोक्षवन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -572,6 +686,11 @@ He beheld many fields abounding with paddy and barley and other grain, and many 
 Passing through the Videha country teeming with well-to-do people, he arrived at the delightful gardens of Mithila rich with many species of trees. Abounding with elephants and horses and cars, and peopled by men and women, he passed through them without waiting to observe any of the things that were presented to his eye.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मचर्याश्रमदल्लिये उद्देशवन्नु साधिसिकॊंड मुक्तनिगॆ उळिद मूरु आश्रमगळ अवश्यकतॆयादरू एनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमासाद्य तु मुक्तस्य दृष्टार्थस्य विपश्चितः।  
@@ -591,6 +710,11 @@ Passing through the Videha country teeming with well-to-do people, he arrived at
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू राजस तामस दोषगळन्नु वर्जिसबेकु. सात्त्विक मार्गवन्नु हिडिदु आत्मनल्लि आत्मनन्नु काणबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +739,11 @@ Passing through the Videha country teeming with well-to-do people, he arrived at
 <details><summary>Ganguli</summary>
 
 Bearing that burthen in his mind and ceaselessly dwelling upon it (viz., the desire of mastering the religion of Emancipation), Suka of cheerful soul and taking delight in internal survey only, reached Mithila at last. Arrived at the gate, he sent word through the keepers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इरुव ऎल्लवुगळल्लि तन्नन्नू मत्तु तन्नल्लि ऎल्लवन्नू काणुववनु जलचर प्राणियु नीरिगॆ अंटिकॊंडिरदंतॆ संसारदल्लिद्दरू अदक्कॆ अंटिकॊंडिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +771,11 @@ Bearing that burthen in his mind and ceaselessly dwelling upon it (viz., the des
 Endued with tranquillity of mind, devoted to contemplation and Yoga, he entered the city, having obtained permission.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गूडन्नु बिट्टु मेलक्कॆ हारुव पक्षियंतॆ द्वंद्वगळिल्लद मत्तु शांतनाद मुक्तनु देहवन्नु त्यजिसि ऊर्ध्वमुखनागि होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पक्षिवत् प्रवणादूर्ध्वममुत्रानन्त्यमश्नुते ।  
@@ -661,6 +795,11 @@ Endued with tranquillity of mind, devoted to contemplation and Yoga, he entered 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! इदर कुरितु मोक्षशास्त्रविशारद द्विजरु तिळिदुकॊंडिरुव राज ययातिय ई पुरातन गीतॆयन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -687,6 +826,13 @@ Endued with tranquillity of mind, devoted to contemplation and Yoga, he entered 
 Proceeding along the principal street abounding with well-to-do men, he reached the king's palace and entered it without any scruples.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्योतियु तन्न शरीरदल्लिये इदॆ. देहद हॊरगॆ बेरॆ ऎल्लियू इल्ल. समाहित चेतननु स्वयं ताने आ ज्योतियन्नु नोडलु शक्यनु. [^bmr_12_313_313_5]
+
+[^bmr_12_313_313_5]: सर्वजंतुषु तत्समम्।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतिरात्मनि नान्यत्र सर्वजन्तुषु तत् समम्।  
@@ -706,6 +852,11 @@ Proceeding along the principal street abounding with well-to-do men, he reached 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारकुरितु इतररु भयपडुवुदिल्लवो, यारु इतररिंद भयगॊळ्ळुवुदिल्लवो मत्तु यारु ऎनन्नू इच्छिसुवुदिल्लवो मत्तु एनन्नू द्वेषिसुवुदिल्लवो अवनु आग ब्रह्मभाववन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,6 +883,11 @@ Proceeding along the principal street abounding with well-to-do men, he reached 
 The porters forbade him with rough words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळ विषयदल्लि कर्म, मनस्सु मत्तु मातुगळिम्द पापभाववन्नु हॊंददे इरुवाग मनुष्यनु ब्रह्मभाववन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा भावं न कुरुते सर्वभूतेषु पापकम्।  
@@ -752,6 +908,13 @@ The porters forbade him with rough words.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईर्षॆ, मोह, काम लोभगळन्नु त्यजिसि तपस्सिनिंद आत्मनन्नु संयोजिसिदाग ब्रह्मत्ववन्नु पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_313_313_6]
+
+[^bmr_12_313_313_6]: मनसा (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयोज्य मनसाऽऽत्मानमीर्ष्यामुत्सृज्य मोहनीम् ।  
@@ -771,6 +934,11 @@ The porters forbade him with rough words.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केळुवुदरल्लि, नोडुवुदरल्लि मत्तु सर्वभूतगळल्लि समभावदिंद निर्द्वंद्वनागि इद्दाग ब्रह्मभाववन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -801,6 +969,11 @@ Thereat, Suka, without any anger, stopped and waited. Neither the sun nor the lo
 Ordering those damsels to give the ascetic a seat, the minister left him there. Those well-dressed damsels were of beautiful features, possessed of excellent hips, young in years, clad in red robes of fine texture, and decked with many ornaments of burnished gold. They were well-skilled in agreeable conversation and maddening revelry, and thorough mistresses of the arts of dance and singing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्तुति मत्तु निंदनॆगळल्लि, हागॆये, चिन्न-कब्बिणगळल्लि, सुख-दुःखगळल्लि, हागॆये चळि-सॆखॆगळल्लि, अर्थानर्थगळल्लि, प्रिय-अप्रियगळल्लि मत्तु जनन-मरणगळल्लि समत्ववन्ने कंडाग ब्रह्मभाववन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स्तुतिं च निन्दां च समत्वेनैव पश्यति।  
@@ -828,6 +1001,11 @@ Ordering those damsels to give the ascetic a seat, the minister left him there. 
 Always opening their lips with smiles, they were equal to the very Apsaras in beauty. Well-skilled in all the acts of dalliance, competent to read the thoughts of men upon whom they wait, possessed of every accomplishment, fifty damsels, of a very superior order and of easy virtue, surrounded the ascetic. Presenting him with water for washing his feet, and worshipping him respectfully with the offer of the usual articles, they gratified him with excellent viands agreeable to the season. After he had eaten, those damsels then, one after another, singly led him through the grounds, showing him every object of interest, O Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमॆयु तन्न अंगगळन्नु हॊरचाचि पुनः ऒळक्कॆ सॆळॆदुकॊळ्ळुवंतॆ संन्यासियु इंद्रियगळन्नु मनस्सिन मुलक ऒळगॆ सॆळॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसार्येह यथाङ्गानि कूर्मः संहरते पुनः।  
@@ -847,6 +1025,11 @@ Always opening their lips with smiles, they were equal to the very Apsaras in be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कत्तलॆयिद्द मनॆयल्लि दीपवन्नु बॆळगिसुवुदरिंद हेगॆ काणुत्तदॆयो हागॆये बुद्धियॆंब दीपदिंद आत्मनन्नु नोडलु साध्यवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -868,6 +1051,11 @@ Always opening their lips with smiles, they were equal to the very Apsaras in be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिवंतरल्लि श्रेष्ठ! ई ऎल्ल गुणगळन्नू निन्नल्लि काणुत्तिद्देनॆ. तिळिदुकॊळ्ळलु बेरॆ यावुदे इद्दरू अदन्नू कूड नीनु तिळिदुकॊंडिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सर्वं च पश्यामि त्वयि बुद्धिमतां वर।  
@@ -887,6 +1075,11 @@ Always opening their lips with smiles, they were equal to the very Apsaras in be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षे! निन्न गुरुविन कृपॆयिंद मत्तु अवनु नीडिद शिक्षणदिंद नीनु विषयसुखगळिंद दूरनागिरुवॆयिंदु तिळियुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -913,6 +1106,11 @@ Always opening their lips with smiles, they were equal to the very Apsaras in be
 Sporting and laughing and singing, those damsels, conversant with the thoughts of all men, entertained that auspicious ascetic of noble soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महामुने! अवनदे कृपॆयिंद नन्नल्लियू कूड दिव्य ज्ञानवु हुट्टिकॊंडिदॆ. अदरिंदले नानु निन्न निजस्वरूपवन्नु तिळिदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैव च प्रसादेन प्रादुर्भूतं महामुने।  
@@ -932,6 +1130,11 @@ Sporting and laughing and singing, those damsels, conversant with the thoughts o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न विज्ञानवू अधिकवादुदु. निन्न गतियू अधिकवादुदु. निन्न योगैश्वर्यवू अधिकवादुदु. आदरॆ इदर अरिवॆयु निनगिल्लवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -958,6 +1161,11 @@ Sporting and laughing and singing, those damsels, conversant with the thoughts o
 The pure-souled ascetic born in the fire-sticks, observant without scruples of any kind of his duties, having all his senses under complete control, and a thorough master of his wrath, was neither pleased nor angered at all this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विज्ञानवु उत्पन्नवागिद्दरू बालतनदिंद अथवा संशयदिंद अथवा मोक्षवु लभिसुवुदिल्लवॆंब भयदिंद अवनु मोक्षद गतियन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाल्याद् वा संशयाद् वापि भयाद् वाप्यविमोक्षजात्।  
@@ -977,6 +1185,11 @@ The pure-souled ascetic born in the fire-sticks, observant without scruples of a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नंतॆ संशयगळन्नु कळॆदुकॊंडवनु शुद्ध प्रयत्नदिंद हृदयद गंटुगळन्नु कळचिकॊंडु मोक्षगतियन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1001,6 +1214,11 @@ The pure-souled ascetic born in the fire-sticks, observant without scruples of a
 <details><summary>Ganguli</summary>
 
 Then those foremost of beautiful women gave him an excellent seat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! निन्नल्लि विज्ञानद उदयवागिदॆ. निन्न बुद्धियु स्थिरवागिदॆ. निनगॆ विषय लोलुपतॆयु स्वल्पवू इल्ल. आदरॆ प्रयत्नपडदे आ परम ब्रह्मभाववन्नु पडॆयलु साध्यवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1028,6 +1246,11 @@ Then those foremost of beautiful women gave him an excellent seat.
 Washing his feet and other limbs, Suka said his evening prayers, sat on that excellent seat, and began to think of the object for which he had come there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ सुख-दुःखगळल्लि व्यत्यासवे इल्ल. विषय लोलुपतॆ इल्ल. नृत्य-गीतगळल्लि उत्साहविल्ल. निन्नल्लि रागवॆंबुदे हुट्टुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नास्ति ते सुखदुःखेषु विशेषो नासि लोलुपः।  
@@ -1051,6 +1274,11 @@ Washing his feet and other limbs, Suka said his evening prayers, sat on that exc
 <details><summary>Ganguli</summary>
 
 In the first part of the night, he devoted himself to Yoga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग! निनगॆ बंधुगळ निबंधनविल्ल. भयद सन्निवेशगळल्लियू निनगॆ भयवागुवुदिल्ल. निनगॆ कल्लु, मण्णु मत्तु सुवर्णगळु सम ऎन्नुवुदन्नु नानु काणुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1078,6 +1306,11 @@ In the first part of the night, he devoted himself to Yoga.
 The puissant ascetic, passed the middle portion of the night in sleep. Very soon waking up from his slumber, he went through the necessary rites of cleansing his body, and though surrounded by those beautiful women, he once again devoted himself to Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु आ अनामय अक्षय परम मार्गदल्लि तॊडगिरुवॆ ऎन्नुवुदन्नु नानू मत्तु अन्य मनीषिणरू काणुत्तिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं त्वामनुपश्यामि ये चाप्यन्ये मनीषिणः।  
@@ -1103,6 +1336,11 @@ The puissant ascetic, passed the middle portion of the night in sleep. Very soon
 It was in this way, O Bharata, that the son of the Island-born Krishna passed the latter part of that day and the whole of that night in the palace of king Janaka.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र! ब्राह्मणनिगॆ इल्लि फलवागिरुव मत्तु उद्देशवागिरुव आ मोक्षवन्नु नीनु हॊंदिरुवॆ. अदरंतले नीनु वर्तिसुत्तिरुवॆ. बेरॆ याव विषयद कुरितु नन्नल्लि प्रश्निसबेकॆंदिरुवॆ?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् फलं ब्राह्मणस्येह मोक्षार्थश्च यदात्मकः।  
@@ -1112,6 +1350,11 @@ It was in this way, O Bharata, that the son of the Island-born Krishna passed th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मन्! इस जगत्‌में ब्राह्मण होनेका जो फल है और मोक्षका जो स्वरूप है, उसीमें आपकी स्थिति है। अब और क्या पूछना चाहते हैं?॥५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि शुकोत्पत्ति ऎन्नुव मुन्नूराहदिमूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

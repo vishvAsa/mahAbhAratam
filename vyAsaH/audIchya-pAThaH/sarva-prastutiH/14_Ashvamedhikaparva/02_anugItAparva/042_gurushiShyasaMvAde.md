@@ -14,6 +14,11 @@ title_full = "042 अहंकारसे पंच महाभूतों �
 
 अहंकारसे पञ्च महाभूतों और इन्द्रियोंकी सृष्टि, अध्यात्म, अधिभूत और अधिदैवतका वर्णन तथा निवृत्तिमार्गका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-62).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "042 अहंकारसे पंच महाभूतों �
 <details><summary>Ganguli</summary>
 
 'Brahmana said, From Egoism were verily born the five great elements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “अहंकारदिंदले पृथ्वि, वायु, आकाश, आप, मत्तु ऐदनॆयदाद ज्योति ई पंचमहाभूतगळु हुट्टिकॊंडिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळिंद हुट्टिद ऎल्लवू ई ऐदु महाभूतगळ क्रियॆगळल्लि  – शब्ध, स्पर्श, रूप, रस मत्तु गंधक्रियॆगळल्लि – मुळुगिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,11 @@ _ब्रह्माजीने कहा—_ महर्षिगण! अ�
 They are earth, air, ether, water, and light numbering the fifth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभूतगळु विनाशवागुव प्रलयवु समीपवादाग सर्वप्राणभृतरिगू महाभयवुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाभूतविनाशान्ते प्रलये प्रत्युपस्थिते ।  
@@ -113,6 +133,15 @@ They are earth, air, ether, water, and light numbering the fifth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव भूतदिंद यावुदु हुट्टितो अदरल्लिये अदु विलीनवागुत्तदॆ. इवुगळु अनुलोमक्रमदिंद[^bmr_14_042_42_1] ऒंदादमेलॊंदु हुट्टुत्तवॆ. विलोमक्रमदिंद तम्म तम्म कारणगळल्लि लयवन्नु हॊंदुत्तवॆ[^bmr_14_042_42_2].
+
+[^bmr_14_042_42_1]: आकाशाद्वायुः।   वायोरग्निः।   अग्नेरापः।   अद्भ्यः पृथिवी।   हीगॆ आकाशदिंद वायुवू, वायुविनिंद अग्नियू, अग्नियिंद नीरू, नीरिनिंद भूमियू हुट्टुत्तवॆ.
+
+[^bmr_14_042_42_2]: विलोमक्रमदिंद लीनवागुवुदॆंदरॆ – पृथ्वियु जलदल्लियू, जलवु अग्नियल्लियू, अग्नियु वायुविनल्लियू, वायुवु आकाशदल्लियू लीनवागुवुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +173,11 @@ They are earth, air, ether, water, and light numbering the fifth.
 In these five great elements, in the matter of the sound, touch, colour, taste, and smell, all creatures become deluded. When at the close of the destruction of the great elements, the dissolution of the universe approaches, ye that are possessed of wisdom, a great fear comes upon all living creatures. Every existent object is dissolved into that from which it is produced. The dissolution takes place in an order that is the reverse of that in which creation takes place. Indeed, as regards birth, they are born from one another. Then, when all existent objects, mobile and immobile, become dissolved, wise men endued with powerful memory never dissolve. Sound, touch, colour, taste, and smell numbering the fifth, are effects. They are, however, inconstant, and called by the name of delusion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ इरुव स्थावर-जंगमगळॆल्लवू लीनवागिहोदरू स्मृतिमंतराद धीररु ऎंदू लीनरागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रलीने सर्वस्मिन् भूते स्थावरजङ्गमे।  
@@ -168,6 +202,11 @@ In these five great elements, in the matter of the sound, touch, colour, taste, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शब्ध, स्पर्श, रूप, रस मत्तु ऐदनॆय गंध ई क्रियाकारणगळु अनित्यवादवुगळादुदरिंद “मोह” ऎंदू करॆयल्पट्टिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -198,6 +237,11 @@ In these five great elements, in the matter of the sound, touch, colour, taste, 
 <details><summary>Ganguli</summary>
 
 Caused by the production of cupidity, not different from one another, without reality, connected with flesh and blood, and depending upon one another, existing outside the soul, these are all helpless and powerless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोभ मत्तु स्त्री-पुरुषर संयोगदिंद हुट्टिरुव रक्त-मांसगळ समूहगळ शरीरवु स्वल्पवू व्यत्यासविल्लदे समनागिरुत्तदॆ मत्तु अन्योन्यवन्नु अवलंबिसि बॆळॆयुत्तदॆ. इदु आत्मन हॊरगडॆ बॆळॆयुत्तदॆ. आदुदरिंद शरीरदल्लिरुव ई रक्त-मांसगळ समूहगळन्नु दीनरॆंदू कृपणजीविगळॆंदू करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +284,11 @@ Prana and Apana, and Udana and Samana and Vyana,--these five winds are always cl
 He whose skin, nose, ear, eyes, tongue, and speech are restrained, whose mind is pure, and whose understanding deviates not (from the right path), and whose mind is never burnt by those eight fires, succeeds in attaining to that auspicious Brahman to which nothing superior exists.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्राण, अपान, उदान, समान मत्तु व्यान ई पंचवायुगळु अंतरात्मनल्लि वासमाडिकॊंडिरुत्तवॆ. मनस्सु, बुद्धि, मत्तु वाक् इवुगळू सेरि ई जगत्तु अष्टात्मकवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणापानावुदानश्च समानो व्यान एव च ॥ ८ ॥  
@@ -277,6 +326,13 @@ He whose skin, nose, ear, eyes, tongue, and speech are restrained, whose mind is
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चर्म, मूगु, किवि, कण्णु, नालिगॆ मत्तु मातु – ई इंद्रियगळु यावन वशदल्लिरुत्तवॆयो, यार मनस्सु विशुद्धवागिरुत्तदॆयो, यार बुद्धियु व्यभिचारियागिरुवुदिल्लवो, यार मनस्सन्नु ऎंटु अग्निगळु[^bmr_14_042_42_3] संतापगॊळिसुवुदिल्लवो अंथवनु शुभ ब्रह्मनन्नु हॊंदुत्तानॆ. ब्रह्मक्किंतलू अधिकवादुदु बेरॆ यावुदू इल्ल.
+
+[^bmr_14_042_42_3]: चर्म, ऎरडु कण्णुगळु, ऎरडु किविगळु, मूगिन ऎरडु हॊळ्ळॆगळु मत्तु नालिगॆ इवे ऎंटु अग्निगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +374,11 @@ He whose skin, nose, ear, eyes, tongue, and speech are restrained, whose mind is
 Those which have been called the eleven organs and which have sprung from Egoism, I shall now, ye regenerate ones, mention particularly. They are the ear, the skin, the two eyes, the tongue, the nose numbering the fifth, the two feet, the lower duct, the organ of generation, the two hands, and speech forming the tenth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजरे! अहंकारदिंद हुट्टिद हन्नॊंदु इंद्रियगळ विशेष लक्षणगळन्नु निमगॆ हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकादश च यान्याहुरिन्द्रियाणि विशेषतः।  
@@ -350,6 +411,11 @@ Those which have been called the eleven organs and which have sprung from Egoism
 These constitute the group of organs, with mind numbering as the eleventh. One should first subdue this group. Then will Brahman shine forth (in him). Five amongst these are called organs of knowledge, and five, organs of action. The five beginning with the ear are truly said to be connected with knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किवि, चर्म, कण्णु, नालिगॆ, ऐदनॆयदागि मूगु, कालुगळु, कैगळु, गुद, जननेंद्रिय मत्तु मातु ई हत्तु मत्तु हन्नॊंदनॆयदाद मनस्सु इवुगळन्नु इंद्रियग्रामगळॆंदु हेळुत्तारॆ. मॊदलु ई इंद्रियग्रामगळन्नु जयिसबेकु. अनंतर ब्रह्मन साक्षात्कारवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोत्रं त्वक् चक्षुषी जिह्वा नासिका चैव पञ्चमी।  
@@ -379,6 +445,15 @@ These constitute the group of organs, with mind numbering as the eleventh. One s
 The rest, however, that are connected with action, are without distinction. The mind should be regarded as belonging to both. The understanding is the twelfth in the top. Thus have been enumerated the eleven organs in due order. Learned men, having understood these, think they have accomplished everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई हत्तु इंद्रियगळल्लि ऐदु ज्ञानेंद्रियगळु[^bmr_14_042_42_4] मत्तु ऐदु कर्मेंद्रियगळु[^bmr_14_042_42_5]. श्रोत्रादि ज्ञानेंद्रियगळु बुद्धिगॆ जोडिसिकॊंडिवॆ. उळिद अन्य इंद्रियगळु कर्मेंद्रियगळु. ई ऎरडरल्लू मनस्सु ऒळगॊंडिदॆ. बुद्धियु हन्नॆरडनॆय इंद्रियवॆनिसिकॊळ्ळुत्तदॆ.
+
+[^bmr_14_042_42_4]: किवि, चर्म, कण्णु, नालिगॆ मत्तु मूगु – ई ऐदन्नु ज्ञानेंद्रियगळॆन्नुत्तारॆ.
+
+[^bmr_14_042_42_5]: कालुगळु, कैगळु, गुद, जननेंद्रिय मत्तु मातु – ई ऐदन्नु कर्मेंद्रियगळॆन्नुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धीन्द्रियाणि पञ्चाहुः पञ्च कर्मेन्द्रियाणि च।  
@@ -405,6 +480,25 @@ The rest, however, that are connected with action, are without distinction. The 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ क्रमवागि हन्नॊंदु इंद्रियगळ कुरितु हेळिद्दायितु. इवुगळ तत्त्ववन्नु तिळिद पंडितरु कृतकृत्यरादॆवॆंदु भाविसुत्तारॆ.
+
+प्राणिगळु वासमाडलु इरुव मूरु स्थानगळॆंदरॆ – भूमि, नीरु मत्तु आकाश. नाल्कनॆय जागवे इल्ल. प्राणिगळ जन्मवु नाल्कु विधगळल्लागुत्तवॆ.
+
+प्राणिगळिगॆ अंडज (मॊट्टॆयिंद हुट्टुवुदु), उद्भिज्ज (नॆलवन्नु सीळिकॊंडु हुट्टुवुदु), स्वेदज (बॆवरिनिंद हुट्टुवुदु), जरायुज (गर्भाशयदिंद हुट्टुवुदु) ऎंब नाल्कु विधद जन्मविदॆ. प्राणिगळिगॆ इवे नाल्कु विधद जन्मगळु कंडुबरुत्तवॆ.
+
+कालुगळिल्लद प्राणिगळु, पक्षिगळु मत्तु ऎल्ल सरीसृपगळू अंडजगळॆंदु तिळियबेकु.
+
+क्रिमिगळु मत्तु जंतुगळन्नु स्वेदजगळॆंदु हेळुत्तारॆ. क्रिमिजन्मक्किंतलू जंतुजन्मवु अतिनीचवादुदु ऎंदु हेळुत्तारॆ.
+
+द्विजसत्तमरे! कालवुरुळिदंतॆ भूमियन्नु सीळि हुट्टुव सस्य भूतगळन्नु उद्भिज्जगळॆंदु हेळुत्तारॆ.
+
+सत्तमरे! ऎरडु कालिन, अनेक कालिन मत्तु वक्रनडुगॆयुळ्ळ, वक्र मतियुळ्ळ प्राणिगळु जरायुजगळॆंदु तिळियबेकु.
+
+ब्रह्मयोनियल्लि हुट्टलु सनातनवाद ऎरडु कारणगळॆंदु तिळियबेकु: तपस्सु मत्तु पुण्य कर्मगळु. इवॆरडरिंद ब्राह्मणत्ववु प्राप्तवागुत्तदॆ ऎंदु विद्वांसर निश्चय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -439,6 +533,11 @@ I shall, after this, enumerate all the various organs. Space (or Ether) is the f
 As connected with the soul, it is known as the skin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशवु मॊदलनॆय भूत. श्रोतृवन्नु इदर अध्यात्मवॆंदु हेळुत्तारॆ. हागॆये शब्धवु इदर अधिभूत मत्तु दिक्कुगळु इदर अधिदैवत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतः परं प्रवक्ष्यामि सर्वं विविधमिन्द्रियम्।  
@@ -471,6 +570,11 @@ As connected with the soul, it is known as the skin.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मारुतवु ऎरडनॆय भूत. चर्मवु इदर अध्यात्मवॆंदु केळिद्देवॆ. स्पर्शवु इदर अधिभूत मत्तु विद्युत्तु इदर अधिदैवत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वितीयं मारुतो भूत त्वगध्यात्मं च विश्रुता ॥ १९ ॥  
@@ -500,6 +604,11 @@ As connected with the soul, it is known as the skin.
 <details><summary>Ganguli</summary>
 
 As connected with objects, it is known as objects of touch; and the presiding deity there is touch. The third is said to be Light. As connected with the soul, it is known as the eye. As connected with objects, it is colour; and the sun is its deity. The fourth (entity) should be known as Water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरनॆयदु ज्योतियॆंदु हेळुत्तारॆ. कण्णुगळु इदर अध्यात्मवॆंदु हेळल्पट्टिवॆ. रूपवु इदर अधिभूत. सूर्यनु इदर अधिदैवत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -533,6 +642,11 @@ As connected with objects, it is known as objects of touch; and the presiding de
 As connected with the soul, it is said to be the tongue. As connected with objects, it is taste, and the presiding deity there is Soma. The fifth entity is Earth. As connected with the soul, it is said to be the nose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाल्कनॆयदु नीरु ऎंदु तिळियबेकु. नालिगॆयु इदर अध्यात्मवॆनिसिकॊळ्ळुत्तदॆ. रसवु इदर अधिभूत. सोमनु इदर अधिदैवत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्थमापो विज्ञेयं जिह्वा चाध्यात्ममुच्यते ॥ २१ ॥  
@@ -558,6 +672,11 @@ As connected with the soul, it is said to be the tongue. As connected with objec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियु ऐदनॆय भूत. घ्राणवु इदर अध्यात्म. गंधवु इदर अधिभूत मत्तु वायुवु इदर अधिदैवत.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +706,15 @@ As connected with the soul, it is said to be the tongue. As connected with objec
 <details><summary>Ganguli</summary>
 
 As connected with objects, it is scent; and the presiding deity there is the wind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऐदु भूतगळिगॆ नाल्कु[^bmr_14_042_42_9] विधिगळिवॆ ऎंदु हेळुत्तारॆ. इदर नंतर नानु इंद्रियगळ मूरु विधिगळ कुरितु ऎल्लवन्नू हेळुत्तेनॆ. [^bmr_14_042_42_8]
+
+[^bmr_14_042_42_9]: हिंदिन श्लोकगळल्लि अध्यात्म, अधिभूत मत्तु अधिदैवतगळॆंब मूरे विधिगळन्नु हेळिरुवुदरिंद, पाठांतरदल्लिरुव श्लोकवे सरियॆंदु तोरुत्तदॆ.
+
+[^bmr_14_042_42_8]: एषु पंचसु भूतेषु त्रिषु यश्च विधिः स्मृतः।   ऎंब पाठांतरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -623,6 +751,11 @@ As connected with objects, it is scent; and the presiding deity there is the win
 <details><summary>Ganguli</summary>
 
 Thus has the manner been declared of how the five entities are divided into sets of three. After this I shall declare everything about the diverse (other) organs. Brahmanas conversant with the truth say that the two feet are mentioned as connected with the soul. As connected with objects, it is motion; and Vishnu is there the presiding deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तत्त्वदर्शी ब्राह्मणरु पादगळन्नु अध्यात्मवॆंदु हेळुत्तारॆ. होगबेकाद स्थानवे अल्लि अधिभूत मत्तु विष्णुवु अधिदैवत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -662,6 +795,11 @@ Thus has the manner been declared of how the five entities are divided into sets
 The Apana wind, whose motion is downward, as connected with the soul, is called the lower duct. As connected with objects, it is the excreta that is ejected; and the presiding deity there is Mitra. As connected with the soul, the organ of generation is mentioned, the producer of all beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆळमुखवागि संचरिसुव अपान मत्तु गुदवन्नु अध्यात्मवॆन्नुत्तारॆ. विसर्गवु अधिभूत मत्तु मित्रनु इदर अधिदैवत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाग्गतिरपानश्च पायुरध्यात्ममुच्यते ॥ २५ ॥  
@@ -693,6 +831,11 @@ The Apana wind, whose motion is downward, as connected with the soul, is called 
 As connected with objects, it is the vital seed; and the presiding deity is Prajapati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळ प्रजननक्कॆ कारणवाद जननेंद्रियगळु अध्यात्मवॆंदु हेळुत्तारॆ. वीर्यवु अदर अधिभूत मत्तु प्रजापतियु अदर दैवत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजनः सर्वभूतानामुपस्थोऽध्यात्ममुच्यते ॥ २६ ॥  
@@ -718,6 +861,11 @@ As connected with objects, it is the vital seed; and the presiding deity is Praj
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अध्यात्मवन्नु तिळिद जनरु कैगळन्नु अध्यात्मवॆन्नुत्तारॆ. कर्मगळु अदर अधिभूत मत्तु शक्रनु अधिदैवत.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +898,11 @@ As connected with objects, it is the vital seed; and the presiding deity is Praj
 The two hands are mentioned as connected with the soul by persons conversant with the relations of the soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ वैश्वदेवियॆनिसिकॊंडिद्द वाक्कन्नु अध्यात्मवॆंदु हेळुत्तारॆ. हेळल्पडुवुदु इदर अधिभूत मत्तु वह्नियु इदर अधिदैवत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैश्वदेवी ततः पूर्वा वागध्यात्ममिहोच्यते ॥ २८ ॥  
@@ -779,6 +932,13 @@ The two hands are mentioned as connected with the soul by persons conversant wit
 <details><summary>Ganguli</summary>
 
 As connected with objects, it is actions; and the presiding deity there is Indra. Next, connected with the soul is speech which relates to all the gods. As connected with objects, it is what is spoken. The presiding deity there is Agni. As connected with the soul, the mind is mentioned, which moves within the soul of the five elements. As connected with objects, it is the mental operation; and the presiding deity is Chandramas (moon). As connected with the soul is Egoism, which is the cause of the whole course of worldly life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंचभूतगळन्नु संचलिसुव मनस्सन्नु अध्यात्मवॆन्नुत्तारॆ. योचिसुवुदे इदर अधिभूत मत्तु चंद्रनु इदर अधिदैवत. [^bmr_14_042_42_10]
+
+[^bmr_14_042_42_10]: अधिभूतं च संकल्पश्चंद्रमाश्चाधिदैवतम्।   ऎंब पाठांतरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -837,6 +997,13 @@ As connected with objects, it is consciousness of self; and the presiding deity 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आरु इंद्रियगळन्नू तिळिदिरुव बुद्धियन्नु अध्यात्मवॆंदु करॆयुत्तारॆ. तिळियल्पडुवुदे अधिभूत मत्तु ब्रह्मनु इदर अधिदैवत. [^bmr_14_042_42_11]
+
+[^bmr_14_042_42_11]: इदर मॊदलु – अहंकारस्तथाध्यात्मं सर्वसंसारकारकम्।   अभिमानोऽधिभूतं च रुद्रस्तत्राधिदैवतम्।।   अर्थात् सकल संसार कारकवाद अहंकारवु अध्यात्म. अभिमानवु अधिभूत मत्तु रुद्रनु अदर अधिदैवत – ऎन्नुव श्लोकविदॆ (भारतदर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1177,6 +1344,11 @@ Know also that such a man becomes freed too from all his sins.
 I have thus declared to you duly the doctrine of Adhyatma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु अध्यात्मविधिगळन्नु निमगॆ हेळिद्देनॆ. धर्मज्ञरे! बुद्धिमतरिगॆ इदर ज्ञानवु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथावदध्यात्मविधिरेष वः कीर्तितो मया ॥ ४१ ॥  
@@ -1206,6 +1378,11 @@ I have thus declared to you duly the doctrine of Adhyatma.
 <details><summary>Ganguli</summary>
 
 Ye Rishis conversant with all duties, a knowledge of this is acquired by those who are regarded as persons of knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळन्नू, इंद्रियार्थगळन्नू मत्तु पंचमहाभूतगळन्नू ऎल्लवन्नू ऒंदागिसि मनस्सिनल्लि चॆन्नागि धारणॆमाडिकॊळ्ळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1240,6 +1417,11 @@ Ye Rishis conversant with all duties, a knowledge of this is acquired by those w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळॆल्लवू क्षीणवाद मनस्सिनल्लि जन्मसुखवु उंटागुवुदिल्ल. मनस्सन्नु इंद्रिय विषयगळिंद हिंदक्कॆ तॆगॆदुकॊंडु ज्ञानसंपन्न सात्विकरु अनुभविसुवुदन्ने सुखवॆंदु विद्वांसर मतवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीणे मनसि सर्वस्मिन् न जन्मसुखमिष्यते।  
@@ -1268,6 +1450,11 @@ Ye Rishis conversant with all duties, a knowledge of this is acquired by those w
 <details><summary>Ganguli</summary>
 
 Uniting all these together, viz., the senses, the objects of the senses, and the five great entities, one should hold them in the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु मुंदॆ सर्वभूतगळल्लियू मृदुवागि अथवा दारुणवागिरुव सूक्ष्मभाववन्नुंटुमाडुव मंगळकर निवृत्तिय कुरितु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1300,6 +1487,11 @@ Uniting all these together, viz., the senses, the objects of the senses, and the
 When everything is attenuated (by absorption) in the mind, one no longer esteems the pleasures of life. Learned men, whose understandings are furnished with knowledge, regard that as true happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणगळिद्दरू गुणगळिल्लदवनंतॆ निरहंकारनागिरुवुदु, निस्संगनागिरुवुदु, यावुदरल्लियू भेदभावगळन्नु ताळदे इरुवुदन्नु ब्राह्मण वर्तनॆयॆंदु हेळुत्तारॆ. इदु सुखक्कॆ एकमात्र मार्गवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणागुणमनासङ्गमेकचर्यमनन्तरम् ।  
@@ -1324,6 +1516,11 @@ When everything is attenuated (by absorption) in the mind, one no longer esteems
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आमॆयु तन्न अवयवगळन्नु बॆन्नुचिप्पिन ऒळक्कॆ ऎळॆदुकॊळ्ळुवंतॆ याव विद्वांसनु इंद्रियकामनॆगळॆल्लवन्नू हिंदक्कॆ सॆळॆदुकॊंडु संकोचगॊळिसि रजोगुणरहितनागिरुवनो अवनु ऎल्ल प्रकारद बंधनगळिंद मुक्तनागि सदा सुखियागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1356,6 +1553,11 @@ When everything is attenuated (by absorption) in the mind, one no longer esteems
 I shall after this, tell thee of renunciation with respect to all entities by means, gentle and hard, which produces attachment to subtle topics and which is fraught with auspiciousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामनॆगळन्नु आत्मनल्लि लीनगॊळिसि आशारहितनागि, समाहितनागि सर्वभूतगळिगू स्नेहितनागिरुववनु ब्रह्मस्थानक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामानात्मनि संयम्य क्षीणतृष्णः समाहितः।  
@@ -1379,6 +1581,11 @@ I shall after this, tell thee of renunciation with respect to all entities by me
 <details><summary>Ganguli</summary>
 
 That conduct which consists in treating the qualities is not qualities, which is free from attachment, which is living alone, which does not recognise distinctions, and which is full of Brahman, is the source of all happiness. The learned man who absorbs all desires into himself from all sides like the tortoise withdrawing all its limbs, who is devoid of passion, and who is released from everything, becomes always happy. Restraining all desires within the soul, destroying his thirst, concentrated in meditation, and becoming the friend of good heart towards all creatures, he succeeds in becoming fit for assimilation with Brahman. Through repression of all the senses which always hanker after their objects, and abandonment of inhabited places, the Adhyatma fire blazes forth in the man of contemplation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विषयगळन्नु बयसुव ऎल्ल इंद्रियगळन्नू मनस्सिन मूलक निरोधिसि जनपदवन्नु त्यजिसि एकांतदल्लिरुव मुनियल्लि आध्यात्मद अग्नियु हॊत्ति उरियुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1411,6 +1618,13 @@ That conduct which consists in treating the qualities is not qualities, which is
 As a fire, fed with fuel, becomes bright in consequence of the blazing flames it puts forth, even so, in consequence of the repression of the senses, the great soul puts forth its effulgence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कट्टिगॆगळिंद उरियल्पट्ट अग्नियु हेगॆ महाज्योतियागि प्रकाशिसुवुदो हागॆ इंद्रिय निरोधदिंद[^bmr_14_042_42_12] महान् आत्मवु प्रकाशिसुत्तदॆ.
+
+[^bmr_14_042_42_12]: इंद्रियगळन्नु मनस्सिन मूलक ऒळगॆ ऎळॆदुकॊंडु आत्मक्कॆ इंधनवन्नागि बळसुवुदरिंद आत्मनु प्रकाशिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाग्निरिन्धनैरिद्धो महाज्योतिः प्रकाशते ।  
@@ -1435,6 +1649,11 @@ As a fire, fed with fuel, becomes bright in consequence of the blazing flames it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रसन्नात्मनागि तन्न हृदयदल्लिरुव स्वयं ज्योतियन्नु ऎल्ल भूतगळल्लियू यावाग काणुत्तानो आग अवनु सूक्ष्मक्कू सूक्ष्मनाद अनुत्तम परमात्मनन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1474,6 +1693,11 @@ As a fire, fed with fuel, becomes bright in consequence of the blazing flames it
 <details><summary>Ganguli</summary>
 
 When one with a tranquil soul beholds all entities in one's own heart, then, lighted by one's own effulgence, one attains to that which is subtler than the subtle and which is unrivalled in excellence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निये रूपवागिरुव, आपवे स्रोतवागिरुव, वायुवे स्पर्शवागिरुव, पृथ्विये घोर मांसास्थिगळागिरुव, आकाशवे श्रवणवागिरुव, राग-शोक समाविष्टवाद, प्रवाहरूपद ऐदु इंद्रियगळिंद समावृतवागिरुव, पंचभूतगळिंद कूडिरुव, नवद्वारगळन्नू ऎरडु अधिदेवतॆगळन्नू हॊंदिरुव, रजोगुणमयवाद, विनाशहॊंदुव, मूरुगुणगळिंद मत्तु मूरु धातुगळिंद कूडिरुव, हॊरगिन विषयगळॊंदिगॆ संसर्गहॊंदुवुदरल्लिये आसक्तियन्निट्टुकॊंडिरुव ई जड वस्तुवन्नु शरीरवॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1524,6 +1748,13 @@ When one with a tranquil soul beholds all entities in one's own heart, then, lig
 It is settled that the body has fire for colour, water for blood and other liquids, wind for sense of touch, earth for the hideous holder of mind (viz., flesh and bones, etc.), space (or ether) for sound; that it is pervaded by disease and sorrow; that it is overwhelmed by five currents; that it is made up of the five elements; that it has nine doors and two deities; that it is full of passion; that it is unfit to be seen (owing to its unholy character); that it is made up of three qualities; that it has three constituent elements, (viz., wind, bile and phelgm); that it is delighted with attachments of every kind, that it is full of delusions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवे सत्त्वगळन्नु आश्रयिसि ई शरीरवु जीवलोकदल्लि कष्टकरवागि कालकळॆयुत्तदॆ. ई रीति शरीरवु लोकदल्लि कालचक्रवन्नु तिरुगिसुत्तिरुत्तदॆ[^bmr_14_042_42_13].
+
+[^bmr_14_042_42_13]: शरीरक्कॆ मात्र कालचक्रक्कनुगुणवाद परिवर्तनॆगळागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुश्चरं सर्वलोकेऽस्मिन् सत्त्वं प्रति समाश्रितम्।  
@@ -1549,6 +1780,11 @@ It is settled that the body has fire for colour, water for blood and other liqui
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मोहवॆंदु करॆयल्पडुव ई कालचक्रवु अगाधवाद घोर महासमुद्रदंतिदॆ. इदु अमररॊंदिगिन जगत्तन्नु सृष्टिसुत्तदॆ, संक्षिप्तगॊळिसुत्तदॆ मत्तु जागृतगॊळिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतन्महार्णवं घोरमगाधं मोहसंज्ञितम् ।  
@@ -1573,6 +1809,11 @@ It is settled that the body has fire for colour, water for blood and other liqui
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळन्नु निरोधिसुवुद मूलक त्यजिसलु कष्टकरवागिरुव काम-क्रोधगळु, भय, मोह, द्रोह, असत्यगळन्नु त्यजिसबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1612,6 +1853,11 @@ It is difficult of being moved in this mortal world, and it rests on the underst
 Crossing the river, that has the five senses for its steep banks, the mental inclinations for its mighty waters, and delusion for its lake, one should subjugate both lust and wrath. Such a man freed from all faults, then beholds the Highest, concentrating the mind within the mind and seeing self in self. Understanding all things, he sees his self, with self, in all creatures, sometimes as one and sometimes as diverse, changing form from time to time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि यारु त्रिगुणात्मकवाद मत्तु पंचधातुगळिंद कूडिरुव शरीरवन्नु गॆल्लुत्तानो अवनु ऎत्तरदल्लि अनंतवाद परमस्थानवन्नु काणुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यैते निर्जिता लोके त्रिगुणाः पञ्चधातवः।  
@@ -1637,6 +1883,13 @@ Crossing the river, that has the five senses for its steep banks, the mental inc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कामवॆंब दॊड्ड तीरगळिरुव, भयवन्नुंटुमाडुव मनस्सॆंब प्रवाहविरुव, दाटलसाद्यवाद नदियन्नु दाटलु काम-क्रोधगळॆरडन्नू जयिसबेकु.
+
+मनस्सन्नु मनस्सिनल्लि संधानगॊळिसि आत्मनल्लि आत्मनन्नु काणुववनु सर्वदोषगळिंद विमुक्तनागि परमात्मनन्नु काणुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1671,6 +1924,11 @@ Crossing the river, that has the five senses for its steep banks, the mental inc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒब्बने अनेकरूपगळल्लिद्दुकॊंडु अल्लल्लि ऎल्लवन्नू माडुववनंतॆ सर्वभूतगळल्लियू तन्न आत्मवन्नु काणुववने सर्वविदुवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1708,6 +1966,11 @@ Crossing the river, that has the five senses for its steep banks, the mental inc
 Without doubt he can perceive numerous bodies like a hundred lights from one light.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे दीपदिंद नूरारु दीपगळन्नु हॊत्तिसलु साध्यवागुवंतॆ अदॊंदे विष्णु, मित्र, वरुण, अग्नि मत्तु प्रजापतिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकधा बहुधा चैव विकुर्वाणस्ततस्ततः ॥ ६० ॥  
@@ -1732,6 +1995,11 @@ Without doubt he can perceive numerous bodies like a hundred lights from one lig
 <details><summary>Ganguli</summary>
 
 Verily he is Vishnu, and Mitra, and Varuna, and Agni, and Prajapati. He is the Creator and the ordainer: he is the Lord possessed of puissance, with faces turned in all directions. In him, the heart of all creatures, the great soul, becomes resplendent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे धाता, विधात, मत्तु सर्वतोमुखनागिरुव प्रभु. अदे महान् आत्मवु सर्वभूतगळ हृदयगळन्नु प्रकाशिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1777,6 +2045,11 @@ Verily he is Vishnu, and Mitra, and Varuna, and Agni, and Prajapati. He is the C
 Him all conclaves of learned Brahmanas, deities and Asuras, and Yakshas, and Pisachas, the Pitris, and birds, and bands of Rakshasas, and bands of ghostly beings, and all the great Rishis, praise.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्ने विप्रसंघगळु, सुरासुररु, यक्षरु, पिशाचिगळु, पितृगळु, वसुगळु, राक्षसगणगळु, भूतगणगळु मत्तु सर्व महर्षिगळू सदा स्तुतिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं विप्रसंघाश्च सुरासुराश्च  
@@ -1788,6 +2061,11 @@ Him all conclaves of learned Brahmanas, deities and Asuras, and Yakshas, and Pis
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणसमुदाय, देवता, असुर, यक्ष, पिशाच, पितर, पक्षी, राक्षस, भूत और सम्पूर्ण महर्षि भी सदा उस परमात्माकी स्तुति करते हैं॥६३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव नल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

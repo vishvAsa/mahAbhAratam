@@ -14,6 +14,11 @@ title_full = "021 देवस्थान मुनिके द्वारा
 
 देवस्थान मुनिके द्वारा युधिष्ठिरके प्रति उत्तम धर्मका और यज्ञादि करनेका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मुनि देवस्थाननु युधिष्ठिरनिगॆ उत्तम धर्म मत्तु यज्ञादिगळन्नु माडलु उपदेशिसिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "021 देवस्थान मुनिके द्वारा
 <details><summary>Ganguli</summary>
 
 "Devasthana said, 'In this connection is cited an old history, viz., the discourse that Vrihaspati, asked by Indra, delivered unto him. Vrihaspati said, 'Contentment is the highest heaven, contentment is the highest bliss.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवस्थाननु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवॊंदन्नु उदाहरिसुत्तारॆ. आग इंद्रनु केळिदाग बृहस्पतियु इदन्नु हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _देवस्थान कहते हैं—_ राजन्! इस व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संतोषवे स्वर्गक्कॆ समानवादुदु. संतोषवे परम सुखकरवादुदु. संतोषवु नॆलॆगॊंडितॆंदरॆ आ तृप्तिगिंत हॆच्चिनदु बेरॆ यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संतोषो वै स्वर्गतमः संतोषः परमं सुखम्।  
@@ -83,6 +98,11 @@ _देवस्थान कहते हैं—_ राजन्! इस व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आमॆयु तन्न ऎल्ल अवयवगळन्नू चिप्पिनॊळगॆ संकोचिसिकॊळ्ळुवंतॆ कामगळॆल्लवन्नू ऒळसॆळॆदुकॊंडाग ज्योतिस्वरूपनाद अंतरात्मनु अंतःकरणदल्लि काणिसिकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +129,11 @@ _देवस्थान कहते हैं—_ राजन्! इस व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदक्कू भयपडदिद्दाग, यावुदू भयवन्नुंटुमाडदिद्दाग, मत्तु काम-द्वेषगळन्नु जयिसिदाग परमात्मनु काणिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न बिभेति यदा चायं यदा चास्मान्न बिभ्यति।  
@@ -133,6 +158,11 @@ _देवस्थान कहते हैं—_ राजन्! इस व
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यावाग कार्यदिंदागली, मनस्सिनिंदागली अथवा मातिनिंदागली सर्वभूतगळिगू द्रोहवन्नॆसगुवुदिल्लवो मत्तु इन्नॊब्बरिंद द्रोहवागलॆंदु बयसुवुदिल्लवो आग ब्रह्मन अरिवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -164,6 +194,11 @@ _देवस्थान कहते हैं—_ राजन्! इस व
 There is nothing higher than contentment. Contentment stands as the highest. When one draws away all his desires like a tortoise drawing in all it limbs, then the natural resplendence of his soul soon manifests itself. When one does not fear any creature, nor any creature is frightened at one, when one conquers one's desire and aversion, then is one said to behold one's soul. When one, indeed, in word and thought, seeks to injure nobody and cherishes no desire, one is said to attain to Brahma. Thus, O son of Kunti, whatever religion is followed by creatures, they obtain corresponding fruits. Awaken thyself by this consideration, O Bharata! Some praise Peacefulness, some praise Exertion; some there are that praise Contemplation; and some praise both Peacefulness and Exertion. Some praise sacrifice; others, renunciation. Some praise gifts; others, acceptance. Some, abandoning everything, live in silent meditation. Some praise sovereignty and the cherishing, of subjects, after slaving, cutting and piercing (foes). Some are for passing their days in retirement. Observing all this, the conclusion of the learned is that that religion which consists in not injuring any creature is worthy of the approbation of the righteous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! हीगॆ इरुववु तम्म तम्म धर्मगळन्नु आगाग अनुसरिसिकॊंडु आगाग ब्रह्मनन्नु काणुत्तिरुत्तवॆ. भारत! अदन्नु तिळिदुको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं कौन्तेय भूतानि तं तं धर्मं तथा तथा।  
@@ -188,6 +223,11 @@ There is nothing higher than contentment. Contentment stands as the highest. Whe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु शांतियन्नु प्रशंसिसुत्तारॆ. इन्नु कॆलवरु व्यायामवन्नु प्रशंसिसुत्तारॆ. ऒंदन्नु प्रशंसिसुववरु इन्नॊंदन्नु प्रशंसिसुवुदिल्ल. कॆलवरु मात्र इवॆरडन्नू प्रशंसिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +265,11 @@ There is nothing higher than contentment. Contentment stands as the highest. Whe
 Abstention from injury, truthfulness of speech, justice, compassion, self-restraint, procreation (of offspring) upon one's own wives, amiability, modesty, patience,--the practice of these is the best of a religions as said by the self-create Manu himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बनु यज्ञवन्नु प्रशंसिसिदरॆ इतर जनरु संन्यासवन्नु प्रशंसिसुत्तारॆ. ऒब्बरु दानवन्नु प्रशंसिसिदरॆ इतररु दानस्वीकरणॆयन्ने प्रशंसिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञमेव प्रशंसन्ति संन्यासमपरे जनाः।  
@@ -250,6 +295,11 @@ Abstention from injury, truthfulness of speech, justice, compassion, self-restra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरादरो ऎल्लवन्नु परित्यजिसि सुम्मनागि ध्यानदल्लि कुळितुकॊंडुबिडुत्तारॆ. कॆलवरु कॊंदागली, तुंडरिसियागली, कसिदुकॊंडागली राज्यवन्नु पडॆदु ऎल्लर परिपालनॆयन्नु प्रशंसिसुत्तारॆ. इन्नु कॆलवरु एकांतदल्लिरुवुदन्नु प्रशंसिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -288,6 +338,11 @@ Abstention from injury, truthfulness of speech, justice, compassion, self-restra
 Therefore, O son of Kunti, do thou observe this religion with care.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवन्नू चॆन्नागि अवलोकिसि विद्वांसरु ई निर्णयक्कॆ बंदिरुत्तारॆ. इरुव यावुदर कुरितू द्रोहवन्नॆसगदिरुवुदे धर्मवॆंदु सत्यवंतर अभिप्रायवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सर्वं समालोक्य बुधानामेष निश्चयः ॥ १० ॥  
@@ -319,6 +374,15 @@ Therefore, O son of Kunti, do thou observe this religion with care.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारिगू द्रोहमाडदिरुवुदु, सत्यवन्ने हेळुवुदु, ऎल्लवक्कू यथायोग्यवाद भागगळन्नु नीडुवुदु, दयॆ, क्षमॆ, तन्न पत्नियरल्लि मक्कळन्नु पडॆयुवुदु, मृदुस्वभाव, नाचिकॆ मत्तु चापल्यगळन्नु[^bmr_12_021_21_1] तॊरॆदिरुवुदु इवे धर्म.
+
+[^bmr_12_021_21_1]: जिह्वा चापल्य, दृष्टि चापल्य, श्रवणचापल्य, स्पर्शचापल्य
+
+धनवे धर्मक्कॆ प्रधानवादुदु ऎंदु स्वायंभु मनुवे हेळिद्दानॆ. कौंतेय! आदुदरिंद नीनु अदन्ने परिपालिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -367,6 +431,11 @@ Therefore, O son of Kunti, do thou observe this religion with care.
 That Kshatriya, who, conversant with the truths or royal duties, takes sovereignty upon himself, restraining his soul at all times, equally regarding that which is dear and that which is not, and subsisting upon the remains of sacrificial feasts, who is engaged in restraining the wicked and cherishing the righteous, who obliges his subjects to tread in the path of virtue and who himself treads in that path, who at last transmits his crown to his son and betakes himself to the woods, there to live on the products of the wilderness and act according to the ordinances or the Vedas after having cast off all idleness, that Kshatriya who conducts himself thus, conforming in everything to the well-known duties of kings, is sure to obtain excellent fruits in both this world and the next. That final emancipation, of which thou speakest, is exceedingly difficult to obtain, and its pursuit is attended with many impediments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यसिंहासनारूढनागि याव राजनु इंद्रियगळन्नु वशपडिसिकॊंडु, प्रिय-अप्रियगळन्नु समानवागि काणुत्ता, यज्ञगळन्नु याजिसि विघसगळन्नु भुंजिसुत्ता, राजनीतिय अर्थवन्नु तत्त्वशः तिळिदुकॊंडु, दुष्टरन्नु शिक्षिसुवुदरल्लियू शिष्टरन्नु रक्षिसुवुदरल्लियू निरतनागिद्दुकॊंडु, तानू धर्मदल्लि नडॆदुकॊंडिद्दु प्रजॆगळन्नू धर्मविदरन्नागिसि धर्मदल्लि नडॆदुकॊळ्ळुवंतॆ माडि, मुप्पिनल्लि संपत्तन्नु पुत्रनिगित्तु वनदल्लि वानप्रस्थाश्रमदल्लि इद्दु, अरण्यदल्लियू विधिवत्तागि शास्त्रगळ श्रवण मत्तु कर्मगळन्नु माडुत्तिरुवुदु – ई रीति नडॆदुकॊळ्ळुववनन्नु राजधर्मदल्लिरुववनु ऎंदु निश्चयिसिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादेतत् प्रयत्नेन कौन्तेय प्रतिपालय।  
@@ -405,6 +474,11 @@ That Kshatriya, who, conversant with the truths or royal duties, takes sovereign
 They that adopt such duties and practise charity and ascetic penances, that are possessed of the quality of compassion and are freed from desire and wrath, that are engaged in ruling their subjects with righteousness and fighting for the sake of kine and Brahmanas, attain hereafter to a high end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! इंथवनिगॆ इह-परगळॆरडरल्लू शुभ फलगळे दॊरकुत्तवॆ. संन्यासवु बहळ कष्टकरवादुदु मत्तु बहु विघ्नगळिंद कूडिदुदु ऎंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यायं च परश्चैव लोकः स्यात् सफलोदयः।  
@@ -426,6 +500,11 @@ They that adopt such duties and practise charity and ascetic penances, that are 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ धर्मानुसरणॆयन्नु माडुव, सत्यनिष्ठराद, दानशीलराद, तपोनिरतराद, दयॆये मुंताद सद्गुणगळिंद परिपूर्णराद, काम-क्रोधगळन्नु संपूर्णवागि वर्जिसि प्रजॆगळ पालनॆयल्लिये निरतराद, श्रेष्ठ धर्मवन्नाश्रयिसिरुव राजरु गो-ब्राह्मणर सलुवागिये युद्धमाडुत्ता अवसानानंतरदल्लि सद्गतियन्नु हॊंदुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -459,6 +538,11 @@ For the Rudras with the Vasus and the Adityas, O scorcher of foes, and the Sadhy
 [^g12_12_21_1_n2]: Naikam na chapare is explained by Nilakantha thus. Literally, this means that it is not that others do not (praise) ekam or contemplation," i.e., some there are that praise contemplation or meditation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! रुद्ररू, वसुगळू, आदित्यरू, साध्यरू, अनेक राजर्षिगळू अप्रमत्तरागि इदे धर्मवन्नाश्रयिसि तम्म तम्म पुण्य कर्मगळिंद स्वर्गलोकवन्नु पडॆदुकॊंडिरुवरु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं रुद्राः सवसवस्तथाऽऽदित्याः परंतप।  
@@ -469,6 +553,11 @@ For the Rudras with the Vasus and the Adityas, O scorcher of foes, and the Sadhy
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शत्रुओंको संताप देनेवाले युधिष्ठिर! इसी प्रकार रुद्र, वसु, आदित्य, साध्यगण तथा राजर्षिसमूहोंने सावधान होकर इस धर्मका आश्रय लिया है। फिर उन्होंने अपने पुण्यकर्मोंद्वारा स्वर्गलोक प्राप्त किया है॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि देवस्थानवाक्य ऎन्नुव इप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "116 हर्यश्वका दो सौ श्यामक�
 
 हर्यश्वका दो सौ श्यामकर्ण घोड़े देकर ययातिकन्याके गर्भसे वसुमना नामक पुत्र उत्पन्न करना और गालवका इस कन्याके साथ वहाँसे प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+माधवियन्नु बयसि शुल्कवेनॆंदु तिळिद हर्यश्वनु तन्नल्लि गालवनिगॆ बेकादंतह केवल 200 कुदुरॆगळिवॆयॆंदू, माधवियल्लि ऒंदे मगनन्नु पडॆदु अवळन्नु हिंदिरुगिसुत्तेनॆंदू सूचिसिदुदु (1-9). आग माधवियु हॆरिगॆयाद नंतरवू पुनः कन्यॆयागुवंतॆ तनगिरुव वरवन्नु तिळिसि, अवळु नाल्कु राजरिगॆ मक्कळन्नित्तु 200-200 रंतॆ 800 कुदुरॆगळन्नु संपादिसबल्लॆवॆंदु गालवनिगॆ हेळिदुदु (10-13). हर्यश्वनु माधवियल्लि वसुमननॆंब मगनन्नु पडॆयलु गालवनु कुदुरॆगळन्नू माधवियन्नू स्वीकरिसि, अवळॊंदिगॆ काशिराज दिवोदासनल्लिगॆ होदुदु (14-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "116 हर्यश्वका दो सौ श्यामक�
 <details><summary>Ganguli</summary>
 
 "Narada said, 'That best of monarchs, king Haryyaswa, after reflecting for a long while and breathing a long and hot sigh about the birth of a son, at last said, 'Those six limbs that ought to be high are high in this maiden.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “बहळष्टु चिंतॆमाडि, दीर्घ, बिसियाद, निट्टुसिरन्नु बिडुत्ता, मक्कळन्नु पडॆयलोसुग, आ नृपोत्तम राजा हर्यश्वनु हेळिदनु:
+
+“उन्नतवागिरबेकाद आ आरू इवळल्लि उन्नतवागिवॆ. सूक्ष्मवागिरबेकाद एळू सूक्ष्मवागिवॆ. गंभीरवागिरबेकाद मूरू गंभीरवागिवॆ मत्तु ऐदु कॆंपागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -108,6 +120,11 @@ Those seven, again, that ought to be slender are slender in her. Those three, ag
 It seems that she is worth being looked at by even the gods and the Asuras, and is accomplished in all the arts and sciences.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवळु देवासुरलोकदवरिगू गंधर्वरिगू सुंदरियागि काणुत्ताळॆ. बहुलक्षण संपन्नॆयागिद्दाळॆ. बहळ मक्कळन्नू हडॆयुवंतिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुदेवासुरालोका बहुगन्धर्वदर्शना ।  
@@ -132,6 +149,11 @@ It seems that she is worth being looked at by even the gods and the Asuras, and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवळु नन्निंद हुट्टुव चक्रवर्तिगॆ जन्मनीडलु समर्थळागिद्दाळॆ. द्विजश्रेष्ठ! नन्न संपत्तन्नु नोडिकॊंडु शुल्कवेनॆंदु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +185,13 @@ It seems that she is worth being looked at by even the gods and the Asuras, and 
 <details><summary>Ganguli</summary>
 
 Possessed of all auspicious signs, she will certainly bring forth many children. She is even capable of bringing forth a son who may become an emperor. Having regard to my wealth, tell me, O foremost of Brahmanas, what should be her dower.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गालवनु हेळिदनु: “ऒंदे किवियु कप्पागिरुव, चंद्रनंतॆ बिळियागिरुव, उत्तम प्रदेशदल्लि हुट्टिद सुंदर ऎंटुनूरु कुदुरॆगळन्नु ननगॆ कॊडु.
+
+आग हुताशनन योनि अरणियंतिरुव ई आयतलोचनॆ शुभॆयु निन्न पुत्रर जननियागुत्ताळॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +230,11 @@ Galava said, 'Give me eight hundred steeds, born in a good country, of lunar whi
 "Narada continued, 'Hearing these words, that royal sage, king Haryyaswa, filled with sorrow, but blinded by lust, addressed Galava, that foremost of Rishis, saying, 'I have only two hundred steeds about me of the kind wanted by thee, although of other kinds all worthy of sacrifice, I have many thousand moving about (in my dominions), O Galava, I desire to beget only one son upon this damsel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “ई मातुगळन्नु केळिद काममोहित राजर्षि राजा हर्यश्वनु दीननागि गालवनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचो राजा हर्यश्वः काममोहितः।  
@@ -224,6 +258,11 @@ _नारदजी कहते हैं—_ यह वचन सुनकर 
 <details><summary>Ganguli</summary>
 
 Kindly grant this request of mine.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नीनु बयसुवंतह ऎरडे नूरु कुदुरॆगळु नन्न हत्तिर इवॆ. इष्टिगळल्लि बळसबहुदाद इतर इन्नू नूरारु कुदुरॆगळु नन्न बळि ओडाडुत्तिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -251,6 +290,11 @@ Kindly grant this request of mine.'
 Hearing these words of the king, that damsel said unto Galava, 'A reciter of Brahma granted me a boon that I would after each delivery, be a maiden again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गालव! नानु इवळल्लि ऒब्बने मगनन्नु हुट्टिसुत्तेनॆ. ननगॆ ई वरवन्नु नीडलु नीनु मनस्सुमाडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमेकमपत्यं वै जनयिष्यामि गालव।  
@@ -272,6 +316,13 @@ Hearing these words of the king, that damsel said unto Galava, 'A reciter of Bra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद आ कन्यॆयु गालवनिगॆ हेळिदळु: “ऒम्मॆ ननगॆ यारो ऒब्ब ब्रह्मवादियु वरवन्नु नीडिद्दनु.
+
+“प्रति हॆरिगॆय नंतर नीनु कन्यॆयागिये उळियुत्तीयॆ!” ऎंदु. आदुदरिंद नन्नन्नु ई राजनिगॆ कॊट्टु नीनु आ उत्तम कुदुरॆगळन्नु पडॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +359,11 @@ Hearing these words of the king, that damsel said unto Galava, 'A reciter of Bra
 Give me away, therefore, to this king, accepting his excellent steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नाल्वरु नृपरिंद संपूर्णवागि ऎंटुनूरु कुदुरॆगळन्नु पडॆयबहुदु. ननगू कूड नाल्वरु मक्कळादंतॆ आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृपेभ्यो हि चतुर्भ्यस्ते पूर्णान्यष्टौ शतानि मे।  
@@ -327,6 +383,11 @@ Give me away, therefore, to this king, accepting his excellent steeds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! हीगॆ नन्नन्नु बळसि निन्न गुरुविगॆ बेकादुदन्नु संग्रहिसिदंतागुत्तदॆ. हीगॆ माडबहुदॆंदु ननगन्निसुत्तदॆ. आदरॆ द्विज! निनगॆ अन्निसिद हागॆ माडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +414,11 @@ Give me away, therefore, to this king, accepting his excellent steeds.
 In this way, full eight hundred steeds may be obtained by thee from four kings in succession, and I also may have four sons. Collect thou the wealth intended for thy preceptor, in this way. Even this is what I think. It depends, however, oil thee, O Brahmana, as to how thou shouldst act.' Thus addressed by that maiden, the Muni Galava said these words unto king Haryyaswa, 'O Haryyaswa, O best of men, accept this damsel for a fourth part of the dower that I have settled, and beget only one son upon her.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कन्यॆयु ई रीति हेळलु मुनि गालवनु पृथिवीपाल हर्यश्वनिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु स मुनिः कन्यया गालवस्तदा।  
@@ -372,6 +438,11 @@ In this way, full eight hundred steeds may be obtained by thee from four kings i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नरश्रेष्ठ! हर्यश्व! शुल्कद नाल्कनॆय ऒंदु भागवन्नु कॊट्टु इवळन्नु स्वीकरिसु. इवळिंद ऒब्बने मगनन्नु हुट्टिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -396,6 +467,11 @@ In this way, full eight hundred steeds may be obtained by thee from four kings i
 <details><summary>Ganguli</summary>
 
 Taking then that maiden and worshipping Galava, the king in due time and place had by her a son of the kind wished for.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गालवनन्नु पूजिसि, आ कन्यॆयन्नु स्वीकरिसि, अवनु देशकालदल्लि ऒप्पंददंतॆ तनगिष्टनाद मगनन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -423,6 +499,11 @@ Taking then that maiden and worshipping Galava, the king in due time and place h
 And the son so born came to be called by the name of Vasumanas. Richer than all the wealthy kings of the earth, and resembling one of the Vasus themselves he became a king and giver of great wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संपत्तिरुववरल्लॆल्ल अधिक संपत्तुळ्ळवनागि, वसुविनंतॆ तोरुव अवनु वसुमना ऎंब हॆसरिन, संपत्तन्नु नीडुव, नरपतियादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वसुमना नाम वसुभ्यो वसुमत्तरः।  
@@ -446,6 +527,11 @@ And the son so born came to be called by the name of Vasumanas. Richer than all 
 <details><summary>Ganguli</summary>
 
 'After some time, intelligent Galava came back and approaching the delighted Haryyaswa, said unto him, 'Thou hast, O king obtained a son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर कालांतरदल्लि धीमान् गालवनु मरळि बंदनु. संतोषदिंदिद्द हर्यश्वनन्नु भेटिमाडि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +559,11 @@ And the son so born came to be called by the name of Vasumanas. Richer than all 
 Indeed, this child is like the sun himself in splendour. The time hath come, O foremost of men, for me to go to some other king for alms.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नृप! निनगॆ ई भास्कर सन्निभ मगनु जनिसिद्दानॆ. नरश्रेष्ठ! बेरॆ नृपरल्लिगॆ भिक्षॆगॆ होगुव समयवु बंदिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातो नृप सुतस्तेऽयं बालो भास्करसंनिभः।  
@@ -498,6 +589,11 @@ Indeed, this child is like the sun himself in splendour. The time hath come, O f
 Hearing these words, Haryyaswa who was even truthful in speech and steady in acts of manliness, and remembering that the balance of six hundred steeds could not be made up by him, gave Madhavi back to Galava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवचनदल्लि स्थितनागिद्द, पौरुषदल्लि निंतिद्द हर्यश्वनु संपूर्ण शुल्कवु तन्नल्लि दुर्लभवॆंदु माधवियन्नु मरळि कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हर्यश्वः सत्यवचने स्थितः स्थित्वा च पौरुषे।  
@@ -521,6 +617,11 @@ Hearing these words, Haryyaswa who was even truthful in speech and steady in act
 <details><summary>Ganguli</summary>
 
 And Madhavi also, abandoning that blazing, kingly prosperity, and once more becoming a maiden, followed the footsteps of Galava.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधवियादरो आ नृपन बॆळगुत्तिद्द श्रीयन्नु परित्यजिसि पुनः कामिसुव कुमारियागि गालवनन्नु हिंबालिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -553,6 +654,11 @@ And Madhavi also, abandoning that blazing, kingly prosperity, and once more beco
 And Galava too, saying, 'Let the steeds remain with thee' then went, accompanied by the maiden, to king Divodasa.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई कुदुरॆगळु निन्नल्लिये इरलि!” ऎंदु हेळि द्विजनु कन्यॆयॊडनॆ प्रजेश्वर दिवोदासनल्लिगॆ प्रयाणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वय्येव तावत् तिष्ठन्तु हया इत्युक्तवान् द्विजः।  
@@ -562,6 +668,11 @@ And Galava too, saying, 'Let the steeds remain with thee' then went, accompanied
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जाते समय ब्राह्मणने राजा हर्यश्वसे कहा—‘महाराज! आपके दिये हुए दो सौ श्यामकर्ण घोड़े अभी आपके ही पास धरोहरके रूपमें रहें।’ ऐसा कहकर गालव मुनि उस राजकन्याके साथ राजा दिवोदासके यहाँ गये॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूराहदिनाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

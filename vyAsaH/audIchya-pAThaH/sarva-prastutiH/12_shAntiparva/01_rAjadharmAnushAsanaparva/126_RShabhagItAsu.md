@@ -34,6 +34,11 @@ title_full = "126 राजा सुमित्रका मृगकी ख�
 "Bhishma said, 'The king, having entered that large forest, came upon an asylum of ascetics. Fatigued with the toil he had undergone, he sat himself down for rest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तापसर आश्रमवागिद्द आ महारण्यवन्नु प्रवेशिसि बळलिद्द राजनु विश्रांतिगागि अल्लिये कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रविश्य स महारण्यं तापसानामथाश्रमम्।  
@@ -69,6 +74,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 Beholding him armed with bow, worn out with toil, and hungry, the ascetics approached him and honoured him in due form. Accepting the honours offered by the Rishis, the king enquired of them about the progress and advancement of their penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बळलिद्द मत्तु हसिदिद्द आ कार्मुकधरनन्नु नोडि ऋषिगळु ऒंदागि यथाविधियागि अवन पूजॆगैदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -136,6 +146,11 @@ Having duly answered the enquiries of the king, those Rishis endued with wealth 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु आ राजशार्दूलनन्नु बंद कारणवन्नु केळिदरु: “भद्र! नरेश्वर! याव कारणक्कागि धनुर्बाणगळन्नु हिडिदु खड्गवन्नु सॊंटक्कॆ धरिसि ई तपोवनवन्नु तलुपिरुवॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन भद्र सुखार्थेन सम्प्राप्तोऽसि तपोवनम्।  
@@ -164,6 +179,11 @@ Having duly answered the enquiries of the king, those Rishis endued with wealth 
 <details><summary>Ganguli</summary>
 
 Tell us also in what race thou art born and what thy name is.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मानद! नीनु ऎल्लिंद बंदिद्दीयॆ ऎंदु तिळिय बयसुत्तेवॆ. नीनु याव कुलदल्लि जनिसिद्दीयॆ मत्तु निन्न हॆसरेनु ऎन्नुवुदन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +217,11 @@ Tell us also in what race thou art born and what thy name is.'
 Thus addressed, O bull among men, the king proceeded to duly give unto all those Brahmanas an account of himself, O Bharata, saying, 'I am born in the race of the Haihayas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! भारत! आग आ राजनु सर्व दिजरिगू यथान्यायवागि तन्न परिचयवन्नु हेळिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स राजा सर्वेभ्यो द्विजेभ्यः पुरुषर्षभ।  
@@ -222,6 +247,11 @@ Thus addressed, O bull among men, the king proceeded to duly give unto all those
 By name I am Sumitra, and I am the son of Mitra. I chase herds of deer, slaying them in thousands with my arrows. Accompanied by a large force and my ministers and the ladies of my household, I came out on a hunting expedition. I pierced a deer with an arrow, but the animal with the shaft sticking to his body ran with great speed. In chasing it I have, without a set purpose, arrived at this forest and find myself in your presence, shorn of splendour, toil-worn, and with hope disappointed. What can be more pitiable than this, viz., that I have arrived at this asylum, spent with fatigue, shorn of the signs of royalty, and disappointed of my hopes. I am not at all sorry, ye ascetics, at my being now shorn of the signs of royalty or at my being now at a distance from my capital. I feel, however, a poignant grief in consequence of my hope having been disappointed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हैहयर कुलदल्लि हुट्टिद्देनॆ. मित्रनंदननाद सुमित्रनु नानु. सहस्रारु बाणगळिंद मृगगळ हिंडुगळन्नु संहरिसुत्ता महा सेनॆयिंद रक्षितनागि अमात्यरु मत्तु अंतःपुरद स्त्रीयरॊडनॆ बेटॆगॆंदु बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हैहयानां कुले जातः सुमित्रो मित्रनन्दनः।  
@@ -245,6 +275,11 @@ By name I am Sumitra, and I am the son of Mitra. I chase herds of deer, slaying 
 <details><summary>Ganguli</summary>
 
 The prince of mountains, viz., Himavat, and that vast receptacle of waters, viz., the ocean, cannot, for its vastness, measure the extent of the firmament. Ye ascetics, similarly, I also cannot discern the limit of hope. Ye that are endued with wealth of penances are omniscient.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु मृगवु नन्न बाणदिंद गायगॊंडु बाणदॊंदिगॆ ओडि होयितु. ओडुत्तिद्द अदन्नु हिंबालिसि बंदु, राज्यश्रीयन्नु कळॆदुकॊंडु हताशनागि बळलि निम्म ई वनवन्नु तलुपिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -292,6 +327,11 @@ The prince of mountains, viz., Himavat, and that vast receptacle of waters, viz.
 There is nothing unknown to you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निम्म ई आश्रमक्कॆ इंदु श्रमकर्शितनागि हताशनू राजन लक्षणगळन्नु कळॆदुकॊंडू बंदिरुवॆनॆंदरॆ इदक्किंतलू दुःखमयवादुदु ननगॆ बेरेनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु दुःखमतोऽन्यद् वै यदहं श्रमकर्शितः।  
@@ -311,6 +351,11 @@ There is nothing unknown to you.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधनरे! राजलक्षणद त्यागवागली, पट्टणद त्यागवागली ननगीग अष्टॊंदु दुःखवन्निट्टुमाडुत्तिल्ल. आदरॆ नन्न भग्नवाद आशॆयु ननगॆ अति तीव्रवाद दुःखवन्नुंटुमाडिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -344,6 +389,11 @@ There is nothing unknown to you.
 You are also highly blessed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाशैल हिमालयवू, महोदधि समुद्रवू, ऎत्तर मत्तु महत्तरद दृष्टिगळल्लि सर्वथा आसॆगॆ समनादवुगळल्ल. अवुगळिगिंतलू आसॆये हॆच्चु दॊड्डदु. हागॆये आकाशप्रदेशवू आशॆगिंत दॊड्डदल्ल. तपःश्रेष्ठरे! आदुदरिंद आशॆय कॊनॆयन्नु नानु मुट्टिल्ल. तपोधनरु सर्वज्ञरे आगिरुत्तारॆ. निमगॆ ऎल्लवू तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिमवान् वा महाशैलः समुद्रो वा महोदधिः।  
@@ -372,6 +422,11 @@ You are also highly blessed.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीवु सुमहाभागरॆंदु निम्मल्लि नन्न ई संशयवन्नु केळुत्तिद्देनॆ. पुरुषन आशॆ मत्तु अंतरिक्ष इवुगळल्लि यावुदु लोकदल्लि महत्तरवादुदु ऎंदु निमगॆ हॊळॆयुत्तदॆ? इदन्नु तत्त्वतः केळलु बयसुत्तेनॆ. इल्लि दुर्लभवादुदु यावुदिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -413,6 +468,11 @@ You are also highly blessed.
 I therefore, solicit you for resolving my doubt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपोनित्यरे! ऒंदुवेळॆ ई विषयवु गुह्यवल्लदिद्दरॆ बेगने अदन्नु ननगॆ हेळि. द्विजपुंगवरे! गुह्यवाद विषयगळन्नु निम्मिंद केळलु इच्छिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि गुह्यं न वो नित्यं तदा प्रब्रूत मा चिरम्।  
@@ -440,6 +500,13 @@ I therefore, solicit you for resolving my doubt.
 Hope as cherished by man, and the wide firmament, which of these two appears vaster to you? I desire to hear in detail what is so unconquerable to hope. If the topic be one upon which it is not improper for ye to discourse, then tell me all about it without delay. I do not wish, ye foremost of regenerate ones, to hear anything from You that may be a mystery improper to discourse upon. If again the discourse be injurious to your penances, I would not wish you to speak. If the question asked by me be a worthy topic of discourse, I would then wish to hear the cause in detail. Devoted to penances as ye are, do ye all instruct me on the subject.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निम्म तपस्सिगॆ नन्निंद तॊडकुंटागुत्तदॆयादरॆ नानु विरमिसुत्तेनॆ. निम्मॊडनॆ मातनाडलु अवकाशविद्दरॆ नानु केळिद प्रश्नॆगॆ उत्तरिसि.
+
+आशॆय कारण मत्तु सामाग्रिगळन्नु तत्वतः केळलु बयसुत्तेनॆ. नीवॆल्लरू तपोनित्यरागिद्दीरि. नीवॆल्लरू सेरि ननगॆ हेळिरि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवत् तपोविघातो वा यदि स्याद् विरमे ततः।  
@@ -451,6 +518,11 @@ Hope as cherished by man, and the wide firmament, which of these two appears vas
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘यदि मेरे इस प्रश्नसे आपलोगोंकी तपस्यामें विघ्न पड़ रहा हो तो मैं इससे विराम लेता हूँ और यदि आपके पास बातचीतका समय हो तो जो प्रश्न मैंने उपस्थित किया है, इसका आप समाधान करें। मैं इस आशाके कारण और सामर्थ्यके विषयमें ठीक-ठीक सुनना चाहता हूँ। आपलोग भी सदा तपमें संलग्न रहनेवाले हैं; अतः एकत्र होकर इस प्रश्नका विवेचन करें’॥१८-१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि ऋषभगीता ऎन्नुव नूराइप्पत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

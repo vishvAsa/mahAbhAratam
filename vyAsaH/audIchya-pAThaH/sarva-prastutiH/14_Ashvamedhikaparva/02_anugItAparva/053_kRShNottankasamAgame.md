@@ -14,6 +14,11 @@ title_full = "053 मार्गमें श्रीकृष्णसे क
 
 मार्गमें श्रीकृष्णसे कौरवोंके विनाशकी बात सुनकर उत्तङ्ग मुनिका कुपित होना और श्रीकृष्णका उन्हें शान्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मार्गदल्लि दॊरकिद मुनि उत्तंकनु कुरु-पांडवर नडुवॆ संधियु यशस्वियायिते ऎंदु कृष्णनल्लि केळुवुदु (1-14). कृष्णनु युद्धदल्लि सर्व धार्तराष्ट्ररू नाशवादुदन्नु हेळलु उत्तंकनु अवनिगॆ शापवन्नु कॊडलु मुंदादुदु (15-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "053 मार्गमें श्रीकृष्णसे क
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'As he of Vrishni's race was proceeding to Dwaraka, those foremost princes of Bharata's race, those chastisers of foes embraced him and fell back with their attendants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ वार्ष्णेयनु द्वारकॆगॆ हॊरडुवाग परंतप भरतर्षभरु अवनन्नु गाढवागि आलंगिसि बीळ्कॊट्टु सेवकरॊडनॆ हिंदिरुगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Phalguna repeatedly embraced the Vrishni hero, and as long as he was within the range of vision, he repeatedly turned his eyes towards him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+फल्गुननु वार्ष्णेयनन्नु पुनः पुनः तब्बिकॊंडनु. अवनु काणुववरॆगॆ पुनः पुनः अवन कडॆ नोडुत्तले इद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनः पुनश्च वार्ष्णेयं पर्यष्वजत फाल्गुनः।  
@@ -96,6 +111,11 @@ Phalguna repeatedly embraced the Vrishni hero, and as long as he was within the 
 With great difficulty, the son of Pritha withdrew his gaze that had fallen on Govinda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंदनन्ने नोडुत्तिद्द पार्थनु अवनु काणदंतादाग कष्टदिंदले तन्न दृष्टियन्नु हिंदॆ तॆगॆदुकॊंडनु. अपराजित कृष्णनू कूड हागॆये माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृच्छ्रेणैव तु तां पार्थो गोविन्दे विनिवेशिताम्।  
@@ -116,6 +136,11 @@ With great difficulty, the son of Pritha withdrew his gaze that had fallen on Go
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनु प्रयाणिसुवाग अनेक अद्भुत निमित्तगळु कंडुबंदवु. अवुगळ कुरितु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य प्रयाणे यान्यासन् निमित्तानि महात्मनः।  
@@ -135,6 +160,11 @@ With great difficulty, the son of Pritha withdrew his gaze that had fallen on Go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भिरुगाळियु वेगदिंद रथद मुंदॆ बीसि मार्गदल्लि कल्लु, धूळु मत्तु मुळ्ळुगळु इरदंतॆ माडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +189,11 @@ With great difficulty, the son of Pritha withdrew his gaze that had fallen on Go
 <details><summary>Ganguli</summary>
 
 The unvanquished Krishna also (did the same). The indications that were manifested on the occasion of that high-souled one's departure, I shall now detail. Do thou listen to me. The wind blew with great speed before the car, clearing the path of sand-grains and dust and thorns. Vasava rained pure and fragrant showers and celestial flowers before the wielder of Saranga. As the mighty-armed hero proceeded, he came upon the desert ill supplied with water. There he beheld that foremost of ascetics, named Utanka, of immeasurable energy. The hero of large eyes and great energy worshipped that ascetic. He was then worshipped by the ascetic in return.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रनू कूड शांङ्रधन्विय ऎदिरु शुभ्रवू सुगंधयुक्तवू आद मळॆयन्नू दिव्य पुष्पगळन्नू सुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +221,11 @@ The unvanquished Krishna also (did the same). The indications that were manifest
 Vasudeva then enquired after his welfare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवु समप्रदेशगळल्लि मत्तु मरुभूमिगळल्लि प्रयाणिसुत्तिद्दाग अल्लि अमितौजस मुनिश्रेष्ठ उत्तंकनन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स प्रयातो महाबाहुः समेषु मरुधन्वसु।  
@@ -205,6 +245,11 @@ Vasudeva then enquired after his welfare.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशालाक्षनु आ तेजस्वी मुनियन्नु पूजिसिदनु. अवनिंद प्रतिपूजॆयन्नु पडॆदु कृष्णनु अवन योगक्षेमवन्नु विचारिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -237,6 +282,11 @@ Vasudeva then enquired after his welfare.
 That foremost of Brahmanas, viz., Utanka, politely accosted by Madhava, honoured him duly and then addressed him in these words.--'O Saurin, having repaired to the mansions of the Kurus and the Pandavas, hast thou succeeded in establishing a durable understanding between them such as should exist between brothers?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुशल प्रश्नॆयन्नु केळिद मधुसूदननन्नु पूजिसि ब्राह्मणश्रेष्ठ उत्तंकनु माधवनन्नु प्रश्निसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पृष्टः कुशलं तेन सम्पूज्य मधुसूदनम्।  
@@ -260,6 +310,11 @@ That foremost of Brahmanas, viz., Utanka, politely accosted by Madhava, honoured
 <details><summary>Ganguli</summary>
 
 It behoves thee to tell me everything.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“शौरे! नीनु कुरु-पांडवर सदनगळिगॆ होगि ऎरडू पंगडगळल्लि उत्तम भ्रातृभाववन्नु उंटुमाडिसि बंदॆया? अदर कुरितु नीनु ननगॆ हेळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -287,6 +342,11 @@ It behoves thee to tell me everything.
 Dost thou come, O Kesava, after having united them in peace,--them that are thy relatives and that are ever dear to thee, O foremost one of Vrishni's race?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! वृष्णिपुंगव! सततवू निन्न संबंधिगळू प्रीतिपात्ररू आद आ वीरर नडुवॆ संधियन्नु नडॆसिकॊट्टु बंदॆया?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि संधाय तान् वीरानुपावृत्तोऽसि केशव।  
@@ -310,6 +370,11 @@ Dost thou come, O Kesava, after having united them in peace,--them that are thy 
 <details><summary>Ganguli</summary>
 
 Will the five sons of Pandu, and the children of Dhritarashtra, O scorcher of foes, sport in the world in joy with thee?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! ऐवरु पांडुसुतरु मत्तु धृतराष्ट्रन मक्कळु निन्नॊडनॆ लोकगळल्लि विहरिसुत्तिद्दारॆ ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +402,11 @@ Will the five sons of Pandu, and the children of Dhritarashtra, O scorcher of fo
 Will all the kings enjoy happiness in their respective kingdoms, in consequence of the pacification of the Kauravas brought about by thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! नाथनाद नीनु कौरवरल्लि शांतियन्नु एर्पडिसिद नंतर राजरु तम्म तम्म राष्ट्रगळल्लि सुखदिंद इरुवरु ताने?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वराष्ट्रे ते च राजानः कच्चित् प्राप्स्यन्ति वै सुखम्।  
@@ -356,6 +426,11 @@ Will all the kings enjoy happiness in their respective kingdoms, in consequence 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! मगू! नीनु हागॆये माडुत्तीयॆ ऎंदु ननगॆ संपूर्णवाद भरवसॆयिद्दितु. एकॆंदरॆ भारतर प्रति निनगिरुव प्रीतियिंदागि संधियु सफलवागले बेकित्तु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -388,6 +463,11 @@ Will all the kings enjoy happiness in their respective kingdoms, in consequence 
 Has that trust, O son, which I had always reposed on thee, borne fruit with regard to the Kauravas?'
 
 "The blessed and holy one said, 'I strove my best at first, for bringing about a good understanding, in regard to the Kauravas. When I could not by any means succeed in establishing them on peace, it happened that all of them, with their relatives and kinsmen, met with death. It is impossible to transgress destiny by either intelligence or might. O great Rishi, O sinless one, this also cannot be unknown to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “ब्रह्मन्! कौरवरल्लि परस्पर सौभ्रातृत्ववन्नुंटुमाडलु नानु प्रयत्निसिदॆ. आदरॆ अधर्मदल्लिये आसक्तराद अवरु संधिमाडिकॊळ्ळुवंतॆ माडलु ननगॆ शक्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +509,13 @@ _श्रीभगवान्‌ने कहा—_ महर्षे! म�
 They (the Kauravas) transgressed the counsels which Bhishma and Vidura gave them referring to me. Encountering one another they then became guests of Yama's abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवरॆल्लरू मक्कळु-बांधवरॊंदिगॆ निधनहॊंदिदरु. बुद्धि अथवा बलगळिंद दैववन्नु अतिक्रमिसलु शक्यविल्ल. महर्षे! अनघ! इवॆल्लवू निनगॆ तिळिदिद्दे आगिवॆ!
+
+महामति भीष्म मत्तु विदुरर सलहॆगळन्नु अतिक्रमिसि अवरु परस्परररॊडनॆ होराडि यमक्षयक्कॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दिष्टमप्यतिक्रान्तुं शक्यं बुद्ध्या बलेन वा ॥ १६ ॥  
@@ -464,6 +551,11 @@ They (the Kauravas) transgressed the counsels which Bhishma and Vidura gave them
 Only the five Pandavas constitute the remnant of the unslain, all their friends and all their children having been slaughtered. All the sons of Dhritarashtra also with their children and kinsmen, have been slain.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मक्कळन्नू मित्ररन्नु कळॆदुकॊंड ऐवरु पांडवरु मात्र उळिदुकॊंडिद्दारॆ. धार्तराष्ट्ररॆल्लरू मक्कळु-बांधवरॊडनॆ हतरागिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो यमक्षयं जग्मुः समासाद्येतरेतरम्।  
@@ -494,6 +586,11 @@ When Krishna had said these words, Utanka, filled with wrath, and with eyes expa
 "Utanka said,--'Since, though able, O Krishna, thou didst not rescue those foremost ones of Kuru's race, who were thy relatives and, therefore, dear to thee, I shall, without doubt, curse thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हीगॆ हेळलु उत्तंकनु अत्यंत क्रोधसमन्वितनादनु. रोषदिंद कण्णुगळन्नु अरळिसिकॊंडु अवनु ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवचने कृष्णे भृशं क्रोधसमन्वितः।  
@@ -519,6 +616,11 @@ When Krishna had said these words, Utanka, filled with wrath, and with eyes expa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कृष्ण! शक्तनागिद्दरू संबंधिगळू प्रियरू आगिद्द कुरु-पांडवरन्नु नीनु रक्षिसलिल्ल. आदुदरिंद निन्नन्नीग शपिसुत्तेनॆ. इदरल्लि संशयवे इल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्माच्छक्तेन ते कृष्ण न त्राताः कुरुपुङ्गवाः।  
@@ -542,6 +644,11 @@ _उत्तंक बोले—_ श्रीकृष्ण! कौरव �
 <details><summary>Ganguli</summary>
 
 Since thou didst not forcibly compel them to forbear, therefore, O slayer of Madhu, I shall, filled with wrath, denounce a curse on thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! बलवन्नु प्रयोगिसियादरू नीनु अवरन्नु तडॆयबहुदागित्तु. विनाशदिंद पारुमाडबहुदागित्तु. आदरॆ नीनु हागॆ माडलिल्ल. इदरिंद कुपितनागि नानु निन्नन्नु शपिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +676,11 @@ Since thou didst not forcibly compel them to forbear, therefore, O slayer of Mad
 It seems, O Madhava, that though fully able (to save them), thou wert indifferent to these foremost of Kurus who, overwhelmed by insincerity and hypocrisy have all met with destruction.'
 
 "Vasudeva said, 'O scion of Bhrigu's race, listen to what I say in detail. Do thou accept my apologies also. O thou of Bhrigu's race, thou art an ascetic.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! तडॆयलु शक्तनागिद्दरू नीनु परस्पररन्नु नाशगॊळिसिद कुरुश्रेष्ठरन्नु मिथ्याचारदिंद उपेक्षिसिदॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +724,11 @@ It seems, O Madhava, that though fully able (to save them), thou wert indifferen
 After having heard my words relating to the soul, thou mayst then utter thy curse. No man is able, by a little ascetic merit, to put me down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “भृगुनंदन! भार्गव! नीनु तपस्वियागिरुवॆ! कोपगॊळ्ळबेड! नानु हेळुवुदन्नु समग्रवागि केळि नन्न प्रार्थनॆयन्नु अंगीकरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु मे विस्तरेणेदं यद् वक्ष्ये भृगुनन्दन।  
@@ -641,6 +758,11 @@ _श्रीकृष्णने कहा—_ भृगुनन्दन! �
 <details><summary>Ganguli</summary>
 
 O foremost of ascetics, I do not wish to see the destruction of all thy penances. Thou hast a large measure of blazing penances. Thou hast gratified thy preceptors and seniors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्निंद आध्यात्मतत्त्ववन्नु केळिदनंतर नीनु ननगॆ शापवन्नु कॊडबहुदु. अल्प तपस्सिनिंद याव पुरुषनू नन्नन्नु तिरस्करिसलारनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,6 +805,13 @@ O foremost of regenerate ones, I know that thou hast observed the rules of Brahm
 [^g14_14_53_4_n1]: An ascetic loses his penances by cursing another rightly or wrongly. Hence, forgiveness was always practised by the Brahmanas who were ascetics. A Brahmana's strength consisted in forgiveness. The more forgiving he was, the more powerful he became.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जपिगळल्लि श्रेष्ठने! निन्न तपस्सु नाशवागुवुदन्नु नानु बयसुवुदिल्ल. गुरुवन्नु तृप्तिगॊळिसुरुव निन्न तपस्सु महा दीप्तवादुदु.
+
+द्विजसत्तम! बाल्यदिंदले नीनु ब्रह्मचर्यवन्नु पालिसुत्तिरुवॆ ऎंदु तिळिदिद्देनॆ. आदुदरिंद कष्टदिंद संपादिसिद निन्न ई तपस्सन्नु व्ययगॊळिसलु नानु इष्टपडुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपस्ते सुमहद्दीप्तं गुरवश्चापि तोषिताः ॥ २५ ॥  
@@ -693,6 +822,11 @@ O foremost of regenerate ones, I know that thou hast observed the rules of Brahm
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आपका तप और तेज बहुत बढ़ा हुआ है। आपने गुरुजनोंको भी सेवासे संतुष्ट किया है। द्विजश्रेष्ठ! आपने बाल्यावस्थासे ही ब्रह्मचर्यका पालन किया है। ये सारी बातें मुझे अच्छी तरह ज्ञात हैं। इसलिये अत्यन्त कष्ट सहकर संचित किये हुए आपके तपका मैं नाश कराना नहीं चाहता हूँ॥२५-२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि उत्तंकोपाख्याने कृष्णोत्तंकसमागम ऎन्नुव ऐवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

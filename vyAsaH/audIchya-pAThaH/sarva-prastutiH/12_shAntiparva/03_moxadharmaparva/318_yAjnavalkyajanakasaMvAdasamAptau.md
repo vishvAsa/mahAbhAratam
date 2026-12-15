@@ -14,6 +14,11 @@ title_full = "318 याज्ञवल्क्यद्वारा अपन�
 
 याज्ञवल्क्यद्वारा अपनेको सूर्यसे वेदज्ञानकी प्राप्तिका प्रसंग सुनाना, विश्वावसुको जीवात्मा और परमात्माकी एकताके ज्ञानका उपदेश देकर उसका फल मुक्ति बताना तथा जनकको उपदेश देकर विदा होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+याज्ञवल्क्यनु सूर्यनिंद वेदगळन्नु पडॆदुकॊंडिदुदन्नु जनकनिगॆ हेळिदुदु (1-25); विश्वावसुविगॆ जीवात्म-परमात्मर एकत्वद उपदेश (26-108).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "318 याज्ञवल्क्यद्वारा अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याज्ञवल्क्यनु हेळिदनु: “नराधिप! अव्यक्त परब्रह्मन कुरितु नीनु केळिद प्रश्नॆयु परम गुह्यवादुदु. नृप! एकाग्रचित्तनागि केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 'Yajnavalkya said, Listen now to me, with attention, O king, as to what the places are to which those who die have to go.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मिथिलाधिप! आर्ष विधिगळिंद विनम्रनागि नडॆदुकॊंडु नानु आदित्यनिंद यजुर्वेदवन्नु हेगॆ पडॆदुकॊंडॆ ऎन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथाऽऽर्षेणेह विधिना चरताऽवनतेन ह।  
@@ -73,6 +88,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! महा तपस्सिनिंद देव तपिष्ठनन्नु नानु सेविसिदॆ. अदरिंद प्रीतनाद विभु सूर्यनु ननगॆ हीगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -94,6 +114,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“विप्रर्षे! वरवन्नु केळु. ऎष्टे दुर्लभवागिद्दरू निनगिष्टवादुदन्नु प्रीतात्मनाद नानु निनगॆ नीडुत्तेनॆ. दुर्लभवागिद्दरू नन्न प्रसाददिंद अदु दॊरॆयुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरं वृणीष्व विप्रर्षे यदिष्टं ते सुदुर्लभम्।  
@@ -113,6 +138,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु शिरसा वंदिसि तपन श्रेष्ठनिगॆ हेळिदॆनु: “इदूवरॆगू यारू उपयोगिसिरद यजुस्सुगळन्नु क्षिप्रवागि तिळियबयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +166,13 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग भगवंतनु ननगॆ हेळिदनु: “द्विज! निनगॆ नीडुत्तेनॆ. इदो. सरस्वतियु वाग्भूतळागि निन्न शरीरवन्नु प्रवेशिसुत्ताळॆ.”
+
+आग भगवंतनु ननगॆ बायियन्नु कळॆयलु हेळिदनु. नानु बायिकळॆयलु सरस्वतियु अदन्नु प्रवेशिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मां भगवानाह वितरिष्यामि ते द्विज।  
@@ -157,6 +194,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! आग दहिसुत्तिद्द नानु, भास्करन महात्मॆयन्नु तिळियदिद्द मत्तु असहनशीलनागिद्द नानु, नीरन्नु प्रवेशिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +223,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 <details><summary>Ganguli (vv. 9–16)</summary>
 
 If the Jiva-soul escapes through the feet, it is said that the man goes to the region of the Vishnu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुडुत्तिरुव ननगॆ भगवान् रवियु हेळिदनु: “मुहूर्तकाल ई दाहवन्नु सहिसिको. नंतर शीतलनागुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -209,6 +256,11 @@ If the Jiva-soul escapes through the feet, it is said that the man goes to the r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु तण्णगादुदन्नु नोडि भगवान् भास्करनु हेळिदनु: “द्विज! खिलगळिंदलू उपनिषत्तुगळिंदलू सहितवाद संपूर्ण वेदवु निन्नल्लि प्रतिष्ठितवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीतीभूतं च मां दृष्ट्वा भगवानाह भास्करः।  
@@ -228,6 +280,11 @@ If the Jiva-soul escapes through the feet, it is said that the man goes to the r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजर्षभ! नीनु संपूर्णवाद शतपथ ब्राह्मणवन्नु रचिसिद नंतर निन्न बुद्धियु मोक्षमार्गदल्लिये स्थिरवागुवुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +306,11 @@ If the Jiva-soul escapes through the feet, it is said that the man goes to the r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सांख्ययोगिगळिगॆ इष्टवागिरुव परम पदवन्नु नीनू पडॆदुकॊळ्ळुत्तीयॆ.” हीगॆ हेळि भगवाननु अल्लिये अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्स्यसे च यदिष्टं तत् सांख्ययोगेप्सितं पदम्।  
@@ -268,6 +330,11 @@ If the Jiva-soul escapes through the feet, it is said that the man goes to the r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ देव विभावसुवु अंतर्हृतनागलु अवनु हेळिदुदन्नु केळि संहृष्टनागि मनॆगॆ बंदु सरस्वतिय कुरिते चिंतिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +356,11 @@ If the Jiva-soul escapes through the feet, it is said that the man goes to the r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग अतिशुभ स्वरव्यंजन विभूषित ॐकारवन्नु उच्चरिसुत्ता देवी सरस्वतियु नन्न मुंदॆ निंतळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रवृत्तातिशुभा स्वरव्यञ्जनभूषिता ।  
@@ -308,6 +380,11 @@ If the Jiva-soul escapes through the feet, it is said that the man goes to the r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु विधिवत्तागि सरस्वतिगू तपनरल्लि श्रेष्ठ सूर्यनिगू अर्घ्यगळन्नित्तु अवरन्ने ध्यानिसुत्ता कुळितॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -334,6 +411,11 @@ If the Jiva-soul escapes through the feet, it is said that the man goes to the r
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु परम हर्षदिंद रहस्य-संग्रह-परिशिष्टगळिंद कूडिद संपूर्ण शतपथ ब्राह्मणवन्नु रचिसिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +444,11 @@ If the Jiva-soul escapes through the feet, it is said that the man goes to the r
 If through the calves, it has been heard by us, that the man repairs to the regions of the Vasus. if through the knees, he attains to the companionship of those deities that are called Sadhyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर नानु नूरु उत्तम शिष्यरिगॆ अदन्नु अध्ययन माडिसिदॆ. महाराज! बळिक नानु शिष्यसहितनागिद्द महात्म नन्न सोदरमाव वैशंपायननिगॆ प्रतीकार माडुव सलुवागि किरणगळिंद कूडिद सूर्यनंतॆ शिष्यरिंदॊडगूडि नानु निन्न महात्म तंदॆयन्नु यज्ञदल्लि तॊडगिसिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा चाध्ययनं तेषां शिष्याणां शतमुत्तमम्।  
@@ -383,6 +470,11 @@ If through the calves, it has been heard by us, that the man repairs to the regi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग मावन आग्रहद मेरॆगॆ देवलनु नोडुत्तिद्दंतॆये वेद दक्षिणॆय अर्धवन्नु अवनिगॆ कॊट्टॆ मत्तु अर्धवन्नु नाने तॆगॆदुकॊंडॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +507,11 @@ If through the calves, it has been heard by us, that the man repairs to the regi
 If through the lower duct, the man attains to the regions of Mitra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सुमंतु, पैल, जैमिनि, निन्न तंदॆ मत्तु अन्य मुनिगळु नन्नन्नु सत्करिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमन्तुनाथ पैलेन तथा जैमिनिना च वै।  
@@ -434,6 +531,11 @@ If through the lower duct, the man attains to the regions of Mitra.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! हीगॆ अर्कनिंद नानु शुक्लयजुर्वेदद हदिनैदु शाखॆगळन्नु पडॆदुकॊंडॆनु. हागॆये लोमहर्षणनिंद पुराणगळन्नु कलितुकॊंडॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +562,11 @@ If through the lower duct, the man attains to the regions of Mitra.
 <details><summary>Ganguli</summary>
 
 If through the posteriors, the man returns to the Earth, and if through the thighs to the region of Prajapati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अनंतर नानु बीजरूप प्रणव मत्तु सरस्वती देवियन्नु ऎदुरिट्टुकॊंडु भगवान् सूर्यन कृपॆयिंद शतपथद रचनॆयन्नु आरंभिसिदॆ मत्तु ई अपूर्व ग्रंथवन्नु पूर्णगॊळिसिदॆ. मत्तु नन्न अभिलाषॆय मोक्षमार्गवन्नू कंडुकॊंडॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +596,11 @@ If through the posteriors, the man returns to the Earth, and if through the thig
 If through the flanks, the man attains to the regions of the Maruts, and if through the nostrils, to the region of Chandramas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर नानु शिष्यरिगॆ आ ऎल्ल ग्रंथ रहस्यगळन्नू संग्रहसहित कलिसिदॆनु मत्तु अवर मनॆगळिगॆ तॆरळलु अनुमतियन्नित्तॆनु. आग आ ऎल्ल शुचि शिष्यरू परम हर्षितरागि तम्म मनॆगळिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्याणामखिलं कृत्स्नमनुज्ञातं ससंग्रहम् ।  
@@ -508,6 +620,11 @@ If through the flanks, the man attains to the regions of the Maruts, and if thro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भास्करनु तोरिसिकॊट्ट ई शुक्लयजुर्वेदद हदिनैदु शाखॆगळ ज्ञानवन्नु पडॆदुकॊंडु नानु इच्छानुसार वेद्यतत्त्वद कुरितु चिंतिसिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -533,6 +650,11 @@ If through the flanks, the man attains to the regions of the Maruts, and if thro
 <details><summary>Ganguli (vv. 26–28)</summary>
 
 If through arms, the man goes to the region of Indra, and if through the chest, to that of Rudra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒम्मॆ वेदांतज्ञान कुशल विश्वावसु ऎंब हॆसरिन गंधर्वनु नन्न बळिबंदु “ब्राह्मण जातिगॆ हितकरवादुदु यावुदु? सत्य मत्तु तिळियलु सर्वोत्तमवाद वस्तु यावुदु?” ऎंदु केळतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +684,11 @@ If through arms, the man goes to the region of Indra, and if through the chest, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अनंतर अवनु वेदद कुरिताद इप्पत्नाल्कु प्रश्नॆगळन्नु केळिदनु. अनंतर आन्वीक्षिकी विद्यॆय कुरिताद इप्पत्तैदनॆय प्रश्नॆयन्नु मुंदिट्टनु. आ इप्पत्नाल्कु प्रश्नॆगळु ई रीति इद्दवु: (१) विश्ववु एनु? (२) अविश्ववु एनु? (३) अश्वावु एनु? (४) अश्ववु एनु? (५) मित्रवु एनु? (६) वरुणवु एनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -597,6 +724,11 @@ If through arms, the man goes to the region of Indra, and if through the chest, 
 If through the neck, the man repairs to the excellent region of that foremost of ascetics known by the name of Nara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+(७) ज्ञानवु एनु? (८) ज्येयवादद्दु यावुदु? (९) ज्ञातनु यारु? (१०) अज्ञवु यावुदु? (११) क यारु? (१२) तपस्वियु यारु? (१३) अतपस्वियु यारु? (१४) सूर्यनु यारु? (१५) अतिसूर्यनु यारु? (१६) विद्यॆयु यावुदु? (१७) अविद्यॆयु यावुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानं ज्ञेयं तथा ज्ञोऽज्ञः कस्तपा अतपास्तथा।  
@@ -622,6 +754,11 @@ If through the neck, the man repairs to the excellent region of that foremost of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+(१८) वेद्यवु यावुदु? (१९) अवेद्यवु यावुदु? (२०) चल ऎंदरॆ यावुदु? (२१) अचल ऎंदरॆ यावुदु? (२२) अपूर्ववु यावुदु? (२३) अक्षयवु यावुदु? (२४) विनाशशीलवु यावुदु? राजन्! इवे अवन परम उत्तम प्रश्नॆगळागिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -650,6 +787,11 @@ If through the neck, the man repairs to the excellent region of that foremost of
 If through the mouth, the man attains to the region of the Viswadevas and if through the ears, to the region of the deities of the several points of the horizon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदक्कॆ नानु राजा गंधर्वसत्तमनिगॆ हेळिदॆनु: “नीनु क्रमशः अति उत्तम प्रश्नॆगळन्ने इट्टिद्दीयॆ. नीनु अर्थवन्नु तिळिदुकॊंडिरुवॆ. स्वल्प हॊत्तु निल्लु. अष्टरल्लि नानु निन्न ई प्रश्नॆगळ कुरितु विचारिसुत्तेनॆ.” आग हागॆये आगलॆंदु गंधर्वराजनु सुम्मने कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोक्तश्च महाराज राजा गन्धर्वसत्तमः।  
@@ -671,6 +813,11 @@ If through the mouth, the man attains to the region of the Viswadevas and if thr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग नानु पुनः देवी सरस्वतियन्नु स्मरिसिदॆनु. मॊसरिनिंद तुप्पवु मेलेळुवंतॆ नन्न मनस्सिनल्लि आ प्रश्नॆगळिगॆ उत्तरगळु काणिसिकॊंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -703,6 +850,11 @@ If through the mouth, the man attains to the region of the Viswadevas and if thr
 If through the nose, the man attains to the region of the Windgod; and if through the eyes, to the region of Agni.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! पार्थिव! अल्लि नानु उपनिषत्, अदर परिशिष्ट भाग, मत्तु परम अन्वीक्षिकी विद्यॆगळन्नु कंडु मनस्सिनल्लिये अवुगळ मंथन माडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रोपनिषदं चैव परिशेषं च पार्थिव।  
@@ -723,6 +875,13 @@ If through the nose, the man attains to the region of the Windgod; and if throug
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! ई अन्वीक्षिकी विद्यॆयन्नु नाल्कनॆय[^bmr_12_306_306_1] विद्यॆ ऎंदु हेळुत्तारॆ. इदु मोक्ष सहायकवागिदॆ. इप्पत्तैदने तत्त्वरूप पुरुषनिंद अधिष्ठित आ विद्यॆयन्नु निनगॆ ई मॊदले हेळिद्देनॆ.
+
+[^bmr_12_306_306_1]: त्रयी, वार्ता मत्तु दंडनीति इवु उळिद मूरु विद्यॆगळु (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुर्थी राजशार्दूल विद्यैषा साम्परायिकी।  
@@ -742,6 +901,11 @@ If through the nose, the man attains to the region of the Windgod; and if throug
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग नानु राजा विश्वावसुविगॆ हेळिदॆनु: “नीनु केळिद प्रश्नॆगळिगॆ उत्तरगळन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -768,6 +932,11 @@ If through the nose, the man attains to the region of the Windgod; and if throug
 If through the brows, the man goes to the region of the Aswins; and if through the forehead, to that of Pitris.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वेंद्र! विश्व-अविश्व ऎंदु नीनेनु प्रश्निसिदॆयो अवुगळल्लि विश्वा ऎन्नुवुदु अव्यक्त प्रकृतिय हॆसरु. संसारबंधनदल्लि तॊडगिसुव कारणदिंद अदु भूत, भविष्य मत्तु वर्तमान – ई मूरू कालगळल्लियू भयंकरवागिरुत्तदॆ. इदन्नु चॆन्नागि तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वाविश्वेति यदिदं गन्धर्वेन्द्रानुपृच्छसि ।  
@@ -787,6 +956,11 @@ If through the brows, the man goes to the region of the Aswins; and if through t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वा अथवा अव्यक्त प्रकृतियु त्रिगुणमयियु. एकॆंदरॆ अदु त्रिगुणात्मक जगत्तिन उत्पत्तिकारकवु. अदक्किंतलू भिन्नवाद निष्कल अंदरॆ कलॆगळिल्लद आत्मवन्ने अविश्व ऎंदु हेळुत्तारॆ. अश्व मत्तु अश्वागळ जोडियन्नू हीगॆये वर्णिसिद्दारॆ. अर्थात् अश्वा अव्यक्त प्रकृति मत्तु अश्व पुरुष.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -819,6 +993,11 @@ If through the brows, the man goes to the region of the Aswins; and if through t
 If through the crown of the head, the man attains to the region of the puissant Brahman, that foremost of the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रकृतियन्नु सगुणवॆंदू पुरुषनन्नु निर्गुणनॆंदू हेळिद्दारॆ. इदे रीति वरुणनन्नु प्रकृतियॆंदू मित्रनन्नु पुरुषनॆंदू अर्थमाडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तं प्रकृतिं प्राहुः पुरुषेति च निर्गुणम्।  
@@ -844,6 +1023,11 @@ If through the crown of the head, the man attains to the region of the puissant 
 I have thus told thee, O ruler of Mithila, the several places to which men repair according to the manner in which their Jiva-souls escape from their bodies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानवु प्रकृति मत्तु ज्ञेयवु निष्कल पुरुष आत्म ऎंदु हेळुत्तारॆ. हीगॆये अज्ञवु प्रकृति मत्तु निष्कल पुरुषनु ज्ञाता ऎंदु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानं तु प्रकृतिं प्राहुर्ज्ञेयं निष्कलमेव च।  
@@ -863,6 +1047,11 @@ I have thus told thee, O ruler of Mithila, the several places to which men repai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क, तपा मत्तु अतपा इवुगळ कुरितु केळिद्दीयॆ. पुरुषने क ऎंदु हेळिद्दारॆ. प्रकृतियु तपा मत्तु निष्कल पुरुषनु अतपा ऎंदु हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -904,6 +1093,13 @@ I have thus told thee, O ruler of Mithila, the several places to which men repai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆये अव्यक्त प्रकृतियन्नु अवेद्य ऎंदू पुरुषनन्नु वेद्य ऎंदू हेळिद्दारॆ. चल मत्तु अचल इवुगळ कुरितु नीनु केळिद्दीयॆ. अवुगळ कुरितू केळु. [^bmr_12_306_306_2]
+
+[^bmr_12_306_306_2]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: स्ऊर्यमव्यक्तमित्युक्तमतिसूर्यस्तु निष्कलः।   अविद्या प्रकृतिज्ञेया विद्या पुरुष उच्यते।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैवावेद्यमव्यक्तं वेद्यः पुरुष उच्यते।  
@@ -923,6 +1119,11 @@ I have thus told thee, O ruler of Mithila, the several places to which men repai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सृष्टि मत्तु संहारगळ कारणीभूत प्रकृतियन्नु चला ऎन्नुत्तारॆ मत्तु सृष्टि-प्रलयगळ कर्ता पुरुषने निश्चल पुरुषनॆंदु हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -950,6 +1151,15 @@ I have thus told thee, O ruler of Mithila, the several places to which men repai
 I shall now tell thee the premonitory indication, as laid down by the wise of those who have but one year to live.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आध्यात्मगतिनिश्चयिगळु प्रकृति मत्तु पुरुष ऎरडू अज्ञगळु. ऎरडू निश्चलवादवुगळु मत्तु ऎरडू अक्षय, अजन्म मत्तु नित्यवादवुगळु ऎंदु हेळुत्तारॆ. [^bmr_12_306_306_3] [^bmr_12_306_306_4]
+
+[^bmr_12_306_306_3]: इदक्कॆ मॊदलु ई अधिक श्लोकार्धविदॆ: तथैव वेद्यमव्यक्तमवेद्यः पुरुषस्तथा।   (गीता प्रॆस्).
+
+[^bmr_12_306_306_4]: अज्ञावुभौ धृवौ चैव (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव वेद्यमव्यक्तमवेद्यः पुरुषस्तथा ।  
@@ -970,6 +1180,11 @@ I shall now tell thee the premonitory indication, as laid down by the wise of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जन्मवन्नु स्वीकरिसिदरू क्षयरहितनागिरुवुदरिंद पुरुषनु अजन्म, अविनाशी मत्तु अक्षयनॆंदु हेळिद्दारॆ. एकॆंदरॆ ऎंदू अदर क्षयवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -997,6 +1212,11 @@ I shall now tell thee the premonitory indication, as laid down by the wise of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गुणगळ क्षयवागुव कारणदिंद प्रकृतियु क्षयशील ऎंदू मत्तु अदर प्रेरकवागिरुवुदरिंद पुरुषनु अक्षयनॆंदू विद्वानरु हेळिद्दारॆ. ईग निनगॆ हेळिदुदे मोक्षक्कॆ सहायकवागुव नाल्कनॆय अन्वीक्षिकी विद्यॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणक्षयत्वात् प्रकृतिः कर्तृत्वादक्षयं बुधाः।  
@@ -1016,6 +1236,11 @@ I shall now tell thee the premonitory indication, as laid down by the wise of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वावसो! ई अन्वीक्षिकी विद्यॆयॊडनॆ वेदविद्यारूपी धनवन्नु गळिसि नित्यकर्मदल्लि तॊडगिकॊंडिरबेकु. ऎल्ल वेदगळू एकांतदर्शनगळॆंदु हेळिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1037,6 +1262,11 @@ I shall now tell thee the premonitory indication, as laid down by the wise of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वसत्तम! ऎल्लवू यावुदरिंद उत्पन्नवागिदॆयो, यावुदरल्लि स्थितवागिदॆयो मत्तु यावुदरल्लि लीनवागुवुदो आ वेदार्थ वेद्य परमात्मनन्नु अरियदे इरुववरु अदरिंद च्युतरागि पुनः पुनः हुट्टुत्तारॆ मत्तु सायुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जायन्ते च म्रियन्ते च यस्मिन्नेते यतश्च्युताः।  
@@ -1057,6 +1287,13 @@ I shall now tell thee the premonitory indication, as laid down by the wise of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सांगोपांगवाद पंच वेदगळन्नु पडॆदुकॊंडू वेदवेद्यनाद परमात्मनन्नु अरितुकॊळ्ळदवरु केवल वेदगळ भारवन्नु हॊरुत्तारॆ. [^bmr_12_306_306_5]
+
+[^bmr_12_306_306_5]: यश्च (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साङ्गोपाङ्गानपि यदि यश्च वेदानधीयते।  
@@ -1076,6 +1313,11 @@ I shall now tell thee the premonitory indication, as laid down by the wise of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वसत्तम! तुप्पवन्नु बयसिदवनु ऒडॆद हालन्नु कडॆदरॆ अवनिगॆ अदरल्लि मलवु दॊरकुवुदे हॊरतु बॆण्णॆयागली तुप्पवागली दॊरकुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1102,6 +1344,11 @@ I shall now tell thee the premonitory indication, as laid down by the wise of th
 One, who having previously seen the fixed star called Arandhati, fails to see it, or that other star called Dhruva, or one that sees the full Moon or the flame of a burning lamp to be broken towards the south, has but one year to live.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये वेदाध्ययन माडिद्दरू वेद्य मत्तु अवेद्यगळ तत्त्ववन्नु अरियद मूढ बुद्धि मानवनु केवल ज्ञानद हॊरॆयन्नु हॊरववनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा वेद्यमवेद्यं च वेदविद्यो न विन्दति।  
@@ -1121,6 +1368,11 @@ One, who having previously seen the fixed star called Arandhati, fails to see it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू अंतरात्मन मूलक प्रकृति मत्तु पुरुषर ज्ञानवन्नु पडॆदुकॊळ्ळबेकु. अदरिंद अवनु पुनः पुनः जन्म-निधनगळ चक्रदल्लि सिलुकुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1142,6 +1394,11 @@ One, who having previously seen the fixed star called Arandhati, fails to see it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संसारदल्लि जन्म-निधनगळु निरंतरवागि नडॆयुत्तवॆ ऎंदु योचिसि वैदिक कर्मकांडगळल्लि हेळिरुव ऎल्ल कर्मगळू मत्तु अवुगळ फलगळू विनाशशील ऎंदु तिळिदु अवुगळन्नु परित्यजिसि मनुष्यनु इल्लि अक्षय धर्मवन्नु आश्रयिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजस्रं जन्मनिधनं चिन्तयित्वा त्रयीमिमाम्।  
@@ -1161,6 +1418,11 @@ One, who having previously seen the fixed star called Arandhati, fails to see it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काश्यप! प्रतिदिन परमात्मन स्वरूपद कुरितु चिंतनॆयन्नु माडुव साधकनिगॆ प्रकृतिय संसर्ग रहितनाद इप्पत्तारने तत्त्वरूप परमेश्वरनु प्राप्तनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1187,6 +1449,13 @@ One, who having previously seen the fixed star called Arandhati, fails to see it
 <details><summary>Ganguli (vv. 56–69)</summary>
 
 Those men, O king, who can no longer see images of themselves reflected in the eyes of others, have but one year to live.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्यरु आत्मन कुरितु द्वैतभाववन्नु ताळि “सनातन अव्यक्त परमात्मनु बेरॆ मत्तु इप्पत्तैदने तत्त्वरूप जीवात्मनु बेरॆ ऎंदु हेळुत्तारॆ. आदरॆ साधुगळु इवॆरडू ऒंदे ऎंदु हेळुत्तारॆ. [^bmr_12_306_306_6]
+
+[^bmr_12_306_306_6]: शाश्वतोऽव्यक्तस्तथान्यः (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1220,6 +1489,11 @@ _______
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जन्म-मृत्युगळ भयरहितराद परम पदवन्नु पडॆयलिच्छिसुव सांख्य योगिगळु जीवात्मा मत्तु परमात्मरु परस्पररिंद भिन्नरल्लरॆंदे अभिप्रायपडुत्तारॆ. आदरू अवरु जीव मत्तु ईश्वररन्नु भिन्नरॆंदु काणुव दर्शनवन्नू अभिनंदिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते नैतन्नाभिनन्दन्ति पञ्चविंशकमच्युतम् ।  
@@ -1244,6 +1518,11 @@ _______
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वावसुवु हेळिदनु: “ब्राह्मणसत्तम! नीनु हेळिद ई इप्पत्तैदनॆय तत्त्वरूप, परमात्मनिगिंत भिन्नवागिल्लद, जीवात्मद कुरितु ननगॊंदु संदेहविदॆ. जीवात्मनु परमात्मनिगिंत अभिन्नवो अथवा अल्लवो? इदर कुरितु ननगॆ हेळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1276,6 +1555,13 @@ _विश्वावसुने कहा—_ ब्राह्मणशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जैगीषव्य, असित, देवल, विप्रर्षि पराशर, धीमत वार्षगण्य, भिक्षु पंचशिख, कपिल, शुक, गौतम, आर्ष्टिषेण, महात्मा गर्ग, नारद, आसुरि, धीमत पुलस्त्य, सनत्कुमार, महात्मा शुक्र मत्तु तंदॆ कश्यप इवरिंदलू कूड हिंदॆ नानु ई विषयद कुरितु केळिद्दॆ. [^bmr_12_306_306_7]
+
+[^bmr_12_306_306_7]: भृगोः (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1313,6 +1599,11 @@ _विश्वावसुने कहा—_ ब्राह्मणशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तदनंतर रुद्र, धीमत विश्वरूप, अन्य देवतॆगळु, पितृगळु मत्तु दैत्यरिंदलू कूड अल्लल्लिंद नानु संपूर्ण ज्ञानवन्नु पडॆदुकॊंडॆनु. अवरॆल्लरू वेद्यवादुदन्नु पूर्ण मत्तु नित्य ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तरं च रुद्रस्य विश्वरूपस्य धीमतः ॥ ६२ ॥  
@@ -1342,6 +1633,11 @@ _विश्वावसुने कहा—_ ब्राह्मणशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! ईग नानु ई विषयदल्लि निन्न बुद्धिय निर्णयवन्नु केळ बयसुत्तेनॆ. एकॆंदरॆ नीनु विद्वानरल्लि श्रेष्ठनु. शास्त्रगळ प्रगल्भ पंडितनु मत्तु अत्यंत बुद्धिवंतनू हौदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात्‌ तद्‌ वै भवद्‌बुद्ध्या श्रोतुमिच्छामि ब्राह्मण।  
@@ -1361,6 +1657,11 @@ _विश्वावसुने कहा—_ ब्राह्मणशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण! निनगॆ तिळियदे इरुव विषयव्यावुदू इल्ल. निन्नन्नु वैदिक ज्ञानद भंडारवॆंदु तिळियुत्तारॆ. देवलोक मत्तु पितृलोकगळल्लियू निन्न ख्यातियिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1382,6 +1683,11 @@ _विश्वावसुने कहा—_ ब्राह्मणशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मलोकक्कॆ होगिरुव महर्षिगळू निन्न कुरितु हेळुत्तारॆ. तपतर पति आदित्यनु निनगॆ वेदगळन्नु उपदेशिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मलोकगताश्चैव कथयन्ति महर्षयः ।  
@@ -1402,6 +1708,11 @@ _विश्वावसुने कहा—_ ब्राह्मणशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! याज्ञवल्क्य! नीनु संपूर्ण सांख्य मत्तु योग शास्त्रद विशेष ज्ञानियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्यज्ञानं त्वया ब्रह्मन्नवाप्तं कृत्स्नमेव च।  
@@ -1421,6 +1732,11 @@ _विश्वावसुने कहा—_ ब्राह्मणशि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु प्रबुद्धनु ऎन्नुवुदरल्लि संदिग्धतॆये इल्ल. चराचरगळन्नू नीनु तिळिदुकॊंडिद्दीयॆ. बॆण्णॆयिंद कूडिद तुप्पदंतिरुव आ ज्ञानवन्नु केळबयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1447,6 +1763,11 @@ _विश्वावसुने कहा—_ ब्राह्मणशि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याज्ञवल्क्यनु हेळिदनु: “गंधर्व सत्तम! राजन्! नीनु संपूर्ण ज्ञानवन्नू धरिसबल्लॆ ऎंदु तिळियुत्तेनॆ. नीनु संपूर्ण ज्ञानियागिद्दरू नन्न मतवन्नु केळि तिळियलु बयसुत्तिरुवॆ. आदुदरिंद नानु केळिदुदन्नु नीनु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्स्नधारिणमेव त्वां मन्ये गन्धर्वसत्तम।  
@@ -1472,6 +1793,11 @@ _याज्ञवल्क्यजीने कहा—_ अर्थात�
 One, who, being endued with lustre loses it, or being endued with wisdom loses it,--indeed, one whose inward and outward nature is thus changed,--has but six months more to live.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्व! जडवाद प्रकृतियन्नु इप्पत्तैदनॆय तत्त्व जीवात्मनु अरितुकॊंडिद्दानॆ, आदरॆ प्रकृतिगॆ जीवात्मन अरिविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अबुध्यमानां प्रकृतिं बुध्यते पञ्चविंशकः।  
@@ -1491,6 +1817,11 @@ One, who, being endued with lustre loses it, or being endued with wisdom loses i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सांख्ययोगद तत्त्वज्ञरु शृतिय निदर्शनदंतॆ नीरिनल्लि प्रतिबिंबितगॊळ्ळुव चंद्रमनंतॆ प्रकृतियल्लि ज्ञानस्वरूप जीवात्मकन अरिवु उंटागुवुदरिंद प्रकृतियन्नु प्रधान ऎंदु करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1515,6 +1846,11 @@ One, who, being endued with lustre loses it, or being endued with wisdom loses i
 <details><summary>Ganguli (vv. 72–79)</summary>
 
 He, who disregards the deities, or quarrels with the Brahmanas, or one, who, being naturally of a dark complexion becomes pale of hue, has but six months more to live.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! जीवात्मनु जाग्रतादि अवस्थॆगळल्लि ऎल्लवन्नू नोडुत्तानॆ. सुषुप्ति मत्तु समाधि अवस्थॆगळल्लि एनन्नू नोडुवुदिल्ल. हागॆये परमात्मनु सदा इप्पत्तारनॆय तत्त्वरूप अंदरॆ तन्नन्नु तानु, इप्पत्तैदनॆय तत्त्वरूप जीवात्मक मत्तु इप्पत्नाल्कनॆय तत्त्वरूप प्रकृति – इवुगळन्नु नोडुत्तिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1543,6 +1879,13 @@ He, who disregards the deities, or quarrels with the Brahmanas, or one, who, bei
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परमात्मनु अदन्नु निरंतरवागि नोडुत्तिद्दरू जीवात्मवु तनगिंत हॆच्चिन बेरॆयावुदू इल्ल ऎंदु अभिमान पट्टरॆ अदु बुद्धियिद्दरू तिळुवळिकॆयिल्लद हागॆ. [^bmr_12_306_306_8]
+
+[^bmr_12_306_306_8]: परतो (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु पश्यति पश्यंस्तु यश्चैनमनुपश्यति।  
@@ -1562,6 +1905,11 @@ He, who disregards the deities, or quarrels with the Brahmanas, or one, who, bei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानदर्शी मनुष्यरु इप्पत्नाल्कनॆय तत्त्वरूप प्रकृतियन्नु आत्मभावदिंद ग्रहिसबारदु. मीनु नीरिनल्लि ओडाडुत्तिद्दरू तन्नन्नु हेगॆ नीरिगिंत भिन्न ऎंदु तिळिदुकॊंडिरुत्तदॆयो हागॆ मनुष्यनु तन्न प्रकृतियंतॆ नडॆदुकॊळ्ळुत्तिद्दरू प्रकृतिये तन्न स्वरूपवॆंदु तिळिदुकॊळ्ळबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1585,6 +1933,11 @@ He, who disregards the deities, or quarrels with the Brahmanas, or one, who, bei
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मीनु नीरिनल्लिद्दुकॊंडू हेगॆ नीरन्नु तनगिंत भिन्न ऎंदु तिळियुत्तदॆयो हागॆ जीवात्मनु प्राकृत शरीरदल्लि इद्दुकॊंडू तानु प्रकृतिगिंत भिन्न ऎंदु तिळिदुकॊळ्ळुत्तानॆ. आदरू अवनु शरीरद मेलिन स्नेह, सहवास मत्तु अभिमानद कारणदिंद परमात्मनॊंदिगॆ तन्न एकतॆयन्नु अनुभविसदे इरुवुदरिंद कालद समुद्रदल्लि मुळुगिहोगुत्तानॆ.  समत्वबुद्धियिंद तन्न मत्तु परमात्मन एकतॆयन्नु अरितुकॊंडाग आ कालसमुद्रदिंद अवन उद्धारवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव बुध्यते मत्स्यस्तथैषोऽप्यनुबुध्यते ।  
@@ -1607,6 +1960,11 @@ He, who disregards the deities, or quarrels with the Brahmanas, or one, who, bei
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजनु यावाग तानु अन्य मत्तु ई प्राकृत शरीर अथवा अन्नात्म जगत्तु तनगिंत सर्वथा भिन्नवागिदॆ ऎंदु तिळिदुकॊळ्ळुत्तानो आग अवनु प्रकृतिय संसर्ग रहितनागि इप्पत्तारनॆय तत्त्व परमात्मनन्नु साक्षात्करिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा तु मन्यतेऽन्योऽहमन्य एष इति द्विजः।  
@@ -1628,6 +1986,11 @@ He, who disregards the deities, or quarrels with the Brahmanas, or one, who, bei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! परमात्मनु भिन्न मत्तु जीवात्मनु भिन्न. एकॆंदरॆ परमात्मनु जीवात्मक्कॆ आश्रयनु. आदरॆ ज्ञानी संत महात्मरु इवॆरडन्नू ऒंदे ऎंदु नोडुत्तारॆ मत्तु तिळियुत्तारॆ कूड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1664,6 +2027,11 @@ _____________
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+काश्यप! जन्म-मृत्युगळ भयदिंद भीतराद सांख्य मत्तु योग साधकरु जीवात्म मत्तु परमात्म ऎरडू ऒंदे ऎंदु काणुत्तारॆ मत्तु आ अभेद-दर्शनवन्नु अभिनंदिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते नैतन्नाभिनन्दन्ति पञ्चविंशकमच्युतम् ।  
@@ -1692,6 +2060,11 @@ _____________
 One, who sees the lunar disc to have many holes like a spider's web, or one, who sees the solar disc to have similar holes has but one week more to live.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग जीवात्मवु प्रकृतिय संसर्गदिंद हॊरबंदु परमात्मन साक्षात्कार माडिकॊळ्ळुत्तदॆयो आग अवनु सर्वज्ञनागि ई संसारदल्लि पुनर्जन्मवन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स केवलीभूतः षड्विंशमनुपश्यति।  
@@ -1712,6 +2085,11 @@ One, who sees the lunar disc to have many holes like a spider's web, or one, who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! हीगॆ नानु निनगॆ जड प्रकृति, चेतन जीवात्मा मत्तु बोधस्वरूप परमात्मरन्नु श्रुतिय अनुसारवागि यथावत्तागि निरूपिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमप्रतिबुद्धश्च बुध्यमानश्च तेऽनघ ।  
@@ -1731,6 +2109,15 @@ One, who sees the lunar disc to have many holes like a spider's web, or one, who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काश्यप! जीवात्म मत्तु प्रकृतिगळु बेरॆयॆंदु तिळियद मनुष्यनु मंगलकारी तत्त्वद मेलॆ दृष्टियन्नु हायिसुवुदिल्ल. आग अवनु केवल[^bmr_12_306_306_9] मत्तु अकेवल[^bmr_12_306_306_10], सर्वक्कॆ आदिकारण परमात्मनन्नु यथार्थरूपदल्लि तिळियुवुदिल्ल.”
+
+[^bmr_12_306_306_9]: प्रकृतिय संसर्ग रहित (गीता प्रॆस्).
+
+[^bmr_12_306_306_10]: प्रकृतिय संसर्गयुक्त (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1765,6 +2152,13 @@ One, who sees the lunar disc to have many holes like a spider's web, or one, who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विश्वावसुवु हेळिदनु: “विभो! देवतॆगळ आदिकारण ब्रह्मन विषयदल्लि नीनु यथावत्तागि वर्णिसिदुदु सत्य, शुभ, सुंदर मत्तु परम मंगलकारियागिदॆ. निन्न मनस्सु सदा हीगॆ ज्ञानदल्लि स्थितवागिरलि मत्तु निनगॆ नित्यवू अक्षय कल्याणवागलि! नमस्कार!” [^bmr_12_306_306_11]
+
+[^bmr_12_306_306_11]: मनस्ते (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथ्यं शुभं चैतदुक्तं त्वया विभो  
@@ -1794,6 +2188,11 @@ _विश्वावसुने कहा—_ प्रभो! आपने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+याज्जवल्क्यनु हेळिदनु: “राजन्! हीगॆ हेळि महात्मा गंधर्वराजनु तन्न कांतियुक्त दर्शनदिंद प्रकाशितनागि नन्नन्नु प्रदक्षिणॆ माडि नमस्करिसि स्वर्गलोकक्कॆ हॊरटुहोदनु. आग नानू कूड अत्यंत संतोषदिंद अवन कडॆ नोडुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा सम्प्रयातो दिवं स  
@@ -1817,6 +2216,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! आकाशदल्लि संचरिसुव ब्रह्मादि देवतॆगळु, भूमिय मेलॆ वासिसुव मनुष्यरु, मत्तु भूमिय कॆळगिन लोकगळल्लिरुववरल्लि मोक्षमार्गद आश्रयवन्नु पडॆदिरुव ऎल्लरिगू अवरिद्दल्लिगे होगि विश्वावसुवु नानु हेळिद आ सत्यदर्शनद उपदेशवन्नु नीडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1842,6 +2246,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सांख्यधर्मरत सर्व सांख्यरिगू, योगधर्मरत सर्व योगिगळिगू मत्तु अन्य मोक्षकामी मनुष्यरिगू ई उपदेशवु ज्ञानद प्रत्यक्ष फलवन्नु नीडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्याः सर्वे सांख्यधर्मे रताश्च  
@@ -1866,6 +2275,13 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! ज्ञानदिंदले मोक्षवुंटागुत्तदॆ. अज्ञानदिंदल्ल. इदन्नु विद्वांसरु हेळुत्तारॆ. आदुदरिंद तन्नन्नु तानु जन्म-मृत्युविन बंधनदिंद बिडिसिकॊळ्ळबहुदाद यथार्थ ज्ञानवन्नु अन्वेषिसबेकु. [^bmr_12_306_306_12]
+
+[^bmr_12_306_306_12]: राजसिंह (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानान्मोक्षो जायते राजसिंह  
@@ -1889,6 +2305,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मण, क्षत्रिय, वैश्य, शूद्र अथवा नीच वर्णगळल्लि जनिसिद पुरुषरिंदलू ज्ञानवु दॊरॆयुवुदादरॆ अवरिंद ज्ञानवन्नु पडॆदुकॊंडु श्रद्धालु मनुष्यनु सदा अदरल्लि श्रद्धॆयन्निडबेकु. यारल्लि श्रद्धॆयिदॆयो अवनल्लि जन्म-मृत्युविन प्रवेशवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1919,6 +2340,11 @@ _याज्ञवल्क्यजी कहते हैं—_ राजन
 One, who, when smelling fragrant scents in place of worship, perceives them to be as offensive as the scent of corpses, has but one week more to live. The depression of the nose or of the ears, the discolour of the teeth or of the eye, the loss of all consciousness, and the loss also of all animal heat, are symptoms indicating death that very day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनिंद हुट्टिद कारणदिंद सर्ववर्णदवरू ब्राह्मणरे. ऎल्लरू सदा ब्रह्मन उच्चारणॆयन्ने माडुत्तारॆ. नानु ब्रह्मबुद्धियिंदले यथार्थ शास्त्रद सिद्धांतवन्नु हेळुत्तिद्देनॆ. ई संपूर्ण जगत्तु, ई ऎल्ल दृश्यप्रपंचवू ब्रह्मवे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वर्णा ब्राह्मणा ब्रह्मजाश्च  
@@ -1942,6 +2368,11 @@ One, who, when smelling fragrant scents in place of worship, perceives them to b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन मुखदिंद ब्राह्मणरु हुट्टिदरु. अवन बाहुगळिंद क्षत्रियरु हुट्टिदरु. नाभियिंद वैश्यरु मत्तु पादगळिंद शूद्ररु हुट्टिदरु. आदुदरिंद सर्व वर्णदवरू ब्रह्मरूपिगळु. अन्यथा तिळिदुकॊळ्ळबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1972,6 +2403,11 @@ One, who, when smelling fragrant scents in place of worship, perceives them to b
 If, without any perceptible cause a stream of tears suddenly flows from one's left eye, and if vapours be seen to issue from one's head, that is a sure indication that the man will die before that day expires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अज्ञानद कारणदिंद मनुष्यनु कर्मगळ फलवागि बेरॆ बेरॆ योनिगळल्लि जन्मवॆत्तुत्तानॆ मत्तु सायुत्तानॆ. ज्ञानहीन मनुष्यनु तन्न भयंकर अज्ञानद कारणदिंदले नाना प्रकारद प्राकृत योनिगळल्लि बीळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञानतः कर्मयोनिं भजन्ते  
@@ -1995,6 +2431,11 @@ If, without any perceptible cause a stream of tears suddenly flows from one's le
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद ऎल्लकडॆगळिंदलू ज्ञानप्राप्तिगॆ प्रयत्निसबेकु. नानु निनगॆ मॊदले हेळिदंतॆ ऎल्लवर्णदवरू तम्म तम्म आश्रमगळल्लिद्दुकॊंडे ज्ञान प्राप्तियन्नु माडिकॊळ्ळबहुदु. आदुदरिंद ज्ञानदल्लि स्थितनागिरुव ब्राह्मण अथव इतर वर्णदवरिगू नित्य मोक्षप्राप्तिय कुरितु हेळलागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2031,6 +2472,11 @@ If, without any perceptible cause a stream of tears suddenly flows from one's le
 Knowing all these premonitory symptoms, the man of cleansed soul should day and night unite his soul with the Supreme Soul (in Samadhi). Thus should he go on till the day-comes for his dissolution.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनु केळिदुदक्कॆ नानु निनगॆ यथातथ्य उपदेशवन्नु नीडिद्देनॆ. ईग नीनु शोकरहितनागु मत्तु ई तत्त्वज्ञानदल्लि पारंगतनागु. नानु निनगॆ ज्ञानद उत्तम उपदेशवन्नु नीडिद्देनॆ. निनगॆ नित्यवू मंगळवागलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् ते पृष्टं तन्मया चोपदिष्टं  
@@ -2063,6 +2509,11 @@ Knowing all these premonitory symptoms, the man of cleansed soul should day and 
 If, however, instead of wishing to die he desires to live in this world, he casts off all enjoyments,--all scents and tastes,--O king, and lives on in abstinence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “धीमत याज्ञवल्क्यन ई रीतिय उपदेशदिंद मिथिलाधिपति राजा जनकनु अत्यंत प्रसन्ननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमनुशास्तस्तु याज्ञवल्क्येन धीमता।  
@@ -2085,6 +2536,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ मुनिवरनिगॆ प्रदक्षिणॆ नमस्कारगैयलु अवनु हॊरटु होदनु. आग मोक्षविदु देवरातनंदन राजा जनकनु कुळितल्लिंदले कोटि गोवुगळन्नु स्पर्शिसि ब्राह्मणरिगॆ दानमाडिदनु मत्तु प्रत्येक ब्राह्मणनिगॆ ऒंदॊंदु बॊगसॆ रत्न मत्तु सुवर्णगळन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गते मुनिवरे तस्मिन् कृते चापि प्रदक्षिणम्।  
@@ -2106,6 +2562,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर मिथिलाधिपनु विदेह राज्यवन्नु तन्न मगनल्लि प्रतिष्ठापिसि यतिधर्मवन्नु पालिसुत्ता इरतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2134,6 +2595,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 He thus conquers death by fixing his soul on the Supreme Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! नराधिप! अवनु संपूर्ण सांख्य, ज्ञान मत्तु योगशास्त्रगळन्नु स्वाध्यायगैदु प्राकृत धर्म मत्तु अधर्मगळन्नु त्याज्यवॆंदु परिगणिसि “नानु अनंत” ऎन्नुव निश्चयक्कॆ बंदनु. धर्म-अधर्म, पाप-पुण्य, सत्य-असत्य मत्तु जन्म-मृत्युगळु व्यक्त मत्तु अव्यक्तगळ कार्यवॆंदु तिळिदु, ऎल्लवू प्रकृतिजन्य मिथ्यवॆंदु तिळिदु प्रकृतिसंसर्ग रहित तन्न शुद्ध मत्तु नित्य स्वरूपद चिंतनॆयल्लि तॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2165,6 +2631,11 @@ He thus conquers death by fixing his soul on the Supreme Soul.
 Indeed, the man, who is blessed with knowledge of the Soul, O monarch, practises the course of life recommended by the Sankhyas and conquers death by uniting his soul with the Supreme Soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सांख्य मत्तु योग विद्वांसरु तम्म तम्म शास्त्रगळल्लि वर्णित लक्षणगळ अनुसार ब्रह्मनु इष्ट मत्तु अनिष्टगळिंद मुक्तनु, अचल भावदिंदिरुववनु मत्तु परात्परनु ऎंदु काणुत्तारॆ मत्तु तिळिदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यन्ति योगाः सांख्याश्च स्वशास्त्रकृतलक्षणाः।  
@@ -2186,6 +2657,11 @@ Indeed, the man, who is blessed with knowledge of the Soul, O monarch, practises
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वांसरु आ ब्रह्मनन्नु नित्य मत्तु पवित्र ऎंदु हेळुत्तारॆ. अदन्नु तिळिदुकॊंडु नीनू कूड पवित्रनागु. नरश्रेष्ठ! कॊट्टिद्दुदु, स्वीकरिसिदवनु, कॊडुववनु, दानक्कॆ अनुमोदिसिदवनु ऎल्लरू आ अव्यक्त परमात्मने हौदु. परमात्मने ई ऎल्लवन्नू कॊडुत्तानॆ मत्तु तॆगॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2217,6 +2693,11 @@ Indeed, the man, who is blessed with knowledge of the Soul, O monarch, practises
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परमात्मनॊब्बने आत्मीयनु. अवनिगिंत हॆच्चिन अत्मीयनु बेरॆ यारागलु साध्य? सदा नीनु इदन्ने स्वीकरिसु; अन्यथा योचिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मा ह्येवात्मनो ह्येकः कोऽन्यस्तस्मात्परो भवेत्।  
@@ -2237,6 +2718,11 @@ Indeed, the man, who is blessed with knowledge of the Soul, O monarch, practises
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रकृतिय ज्ञानवागिरद मत्तु सगुण-निर्गुण परमात्मन अरिवागिरद विद्वाननु तीर्थयात्रॆ मत्तु यज्ञगळ अनुष्ठान माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्याव्यक्तं न विदितं सगुणं निर्गुणं पुनः।  
@@ -2256,6 +2742,13 @@ Indeed, the man, who is blessed with knowledge of the Soul, O monarch, practises
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! महीपते! स्वाध्याय, तपस्सु अथवा यज्ञगळिंद मोक्ष अथवा परमात्मपदवु प्राप्तवागुवुदिल्ल. इवुगळ मुखांतर मनुष्यनु परमात्मन स्पष्ट ज्ञानवन्नु पडॆदुकॊळ्ळबहुदु. [^bmr_12_306_306_13]
+
+[^bmr_12_306_306_13]: महीयते (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2282,6 +2775,11 @@ Indeed, the man, who is blessed with knowledge of the Soul, O monarch, practises
 At last, he attains to what is entirely indestructible, which is without birth, which is auspicious, and immutable, and eternal, and stable, and which is incapable of being attained to by men of uncleansed souls.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये महत्तत्त्व मत्तु अहंकारगळन्नु उपासनॆमाडुववनु अहंकारवन्नु पडॆदुकॊळ्ळुत्तानॆ. आदरॆ अवरु महत्तत्त्व मत्तु अहंकारक्किंतलू श्रेष्ठवाद स्थानवन्नु पडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव महतः स्थानमाहङ्कारिकमेव च।  
@@ -2301,6 +2799,11 @@ At last, he attains to what is entirely indestructible, which is without birth, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शास्त्रगळ स्वाध्यायदल्लि तत्पररागिरुववरु प्रकृतिय आचॆयिरुव नित्य, जन्म-मृत्यु रहित, मुक्त मत्तु सदसत्स्वरूप परमात्मन ज्ञानवन्नु पडॆदुकॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2331,6 +2834,11 @@ At last, he attains to what is entirely indestructible, which is without birth, 
 [^g12_12_318_1_n1]: The pole-star.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई ज्ञानवु ननगॆ हिंदॆ जनकनिंदले दॊरकित्तु मत्तु जनकनिगॆ अदु याज्ञवल्क्यनिंद प्राप्तवागित्तु. ज्ञानवु ऎल्लक्किंतलू उत्तम साधनवु. यज्ञवु इदर समनागलारदु. ज्ञानदिंदले मनुष्यनु ई दुर्गम संसार सागरदिंद पारागबल्लनु. यज्ञदिंद अल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतन्मयाऽऽप्तं जनकात् पुरस्तात्  
@@ -2354,6 +2862,11 @@ At last, he attains to what is entirely indestructible, which is without birth, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भौतिक जन्म-मृत्युगळन्नु दाटुवुदु अत्यंत कठिणवॆंदु ज्ञानविदरु हेळुत्तारॆ. यज्ञादिगळिंदलू आ दुर्गम संकटदिंद पारागलु साध्यविल्ल. यज्ञ, तपस्सु, नियम मत्तु व्रतगळ मूलक जनरु स्वर्गलोकक्कॆ होगुत्तारॆ मत्तु पुण्य क्षीणवागलु पुनः ई भूमिगॆ बीळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2385,6 +2898,11 @@ At last, he attains to what is entirely indestructible, which is without birth, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नीनु पर, महत्, पवित्र, कल्याणमय, निर्मल, शुद्ध मत्तु मोक्षस्वरूप ब्रह्मनन्नु उपासिसु. पार्थिव! क्षेत्रवन्नु तिळिदुकॊंडु मत्तु ज्ञानयज्ञवन्नु आश्रयिसि नीनु निश्चयवागियू तत्त्वज्ञानी ऋषियागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादुपासस्व परं महच्छुचि  
@@ -2409,6 +2927,11 @@ At last, he attains to what is entirely indestructible, which is without birth, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ याज्ञवल्क्यनु राजा जनकनिगॆ याव उपनिषत्तिन उपदेशवन्नित्तिद्दनो अदन्नु मनन माडुवुदरिंद मनुष्यनु हिंदॆ हेळिद सनातन अविनाशी शुभ अमृतमय मत्तु शोकरहित परब्रह्म परमात्मनन्नु सेरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदुपनिषदमुपाकरोत् तथासौ  
@@ -2420,6 +2943,11 @@ At last, he attains to what is entirely indestructible, which is without birth, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पूर्वकालमें याज्ञवल्क्य मुनिने राजा जनकको जिस उपनिषद् (ज्ञान) का उपदेश दिया था, उसका मनन करनेसे मनुष्य पूर्वकथित सनातन अविनाशी, शुभ, अमृतमय तथा शोकरहित परब्रह्म परमात्माको प्राप्त हो जाता है॥११२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि याज्ञवल्क्यजनकसंवादसमाप्ति ऎन्नुव मुन्नूराआरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

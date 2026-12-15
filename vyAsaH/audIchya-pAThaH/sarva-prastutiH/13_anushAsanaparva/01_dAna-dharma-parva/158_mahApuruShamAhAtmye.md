@@ -14,6 +14,11 @@ title_full = "158 भीष्मजीके द्वारा भगवान
 
 भीष्मजीके द्वारा भगवान् श्रीकृष्णकी महिमाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनु श्रीकृष्णन महात्मॆयन्नु हेळि, तानु बळलिरुवनॆंदू उळिद धर्मगळन्नु कृष्णनिंद केळि तिळियबेकॆंदू युधिष्ठिरनिगॆ हेळिदुदु (1-44).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "158 भीष्मजीके द्वारा भगवान
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou always worshippest, O king, Brahmanas of praiseworthy, vows. Whatever, however is that fruit seeing which thou worshippest them, O king? O thou of high vows, beholding what prosperity attaching to the worship of the Brahmanas dost thou worship them?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! नराधिप! नीनु सततवू संशितव्रत ब्राह्मणरन्नु अर्चिसुत्तीयॆ. नीनु याव कर्मोदयवन्नु नोडि अवरन्नु अर्चिसुत्तीयॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _युधिष्ठिरने पूछा—_ राजन्! आप स�
 <details><summary>Ganguli</summary>
 
 Tell me all this, O thou of mighty arms!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाव्रत! महाबाहो! याव फलसमृद्धियन्नु नीरीक्षिसि अवरन्नु सत्करिसुत्तीयॆ? ऎल्लवन्नू ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +115,11 @@ Tell me all this, O thou of mighty arms!
 "Bhishma said, 'Here is Kesava endued with great intelligence. He will tell thee everything. Of high vows and endued with prosperity, even he will tell you what the prosperity is that attaches to the worship of Brahmanas. My strength, ears, speech, mind, eyes, and that clear understanding of mine (are all clouded today). I think, the time is not distant when I shall have to cast off my body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ब्राह्मणपूजॆयिंद लभिसुव फलसमृद्धियन्नु कंडिरुव ई महामति महाव्रत केशवनु ऎल्लवन्नू हेळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष ते केशवः सर्वमाख्यास्यति महामतिः।  
@@ -131,6 +151,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! ये �
 <details><summary>Ganguli</summary>
 
 The sun seems to me to go very slowly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु नन्न बल, किविगळु, मातु, मनस्सु, कण्णुगळु मत्तु ज्ञान इवु शुद्धवागिल्ल. ऎल्लवू मसुकागिवॆ. देहन्यासक्कॆ हॆच्चु समयविल्लवॆंदु भाविसुत्तेनॆ. सूर्यनू मंदगतियल्लि चलिसुत्तिरुवंतॆ भासवागुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +192,13 @@ The sun seems to me to go very slowly.
 Those high duties, O king, that are mentioned in the Puranas as observed by Brahmanas and Kshatriyas and Vaisyas and Sudras, have all been recited by me. Do thou, O son of Pritha, learn from Krishna what little remains to be learnt on that head. I know Krishna truly. I know who he is and what his ancient might is.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुराणगळल्लिरुव ब्राह्मणर, क्षत्रियर, वैश्यर महा धर्मगळ कुरितु हागू दंडवन्नु बळसुवुदर कुरितू हेळिद्देनॆ. पार्थ! उळिदुदन्नु कृष्णनिंद तिळिदुको. [^bmr_13_143_143_1]
+
+[^bmr_13_143_143_1]: उक्ता धर्मा ये पुराणे महांतो राजन्विप्राणां क्षत्रियाणां विशां च।   तथा शूद्राणां धर्ममुपासते च शेषं कृष्णादुपशिक्षस्व पार्थ।।   (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्ता धर्मा ये पुराणे महान्तो  
@@ -196,6 +228,11 @@ Those high duties, O king, that are mentioned in the Puranas as observed by Brah
 O chief of the Kauravas, Kesava is of immeasurable soul. Whenever doubts arise, it is he who upholds Righteousness then. It is Krishna who created the earth, and sky, and the heavens. Indeed, the earth has sprung from Krishna's body. Of terrible prowess and existing from the beginning of time, it is Krishna who became the mighty Boar and raised the submerged Earth. It is He who created all the points of the compass, together with all the mountains. Below Him are the welkin, heaven, the four cardinal points, and the four subsidiary points. It is from him that the entire creation has flowed. It is He who has created this ancient universe. In His navel appeared a Lotus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरवेंद्र! कृष्णनन्नु नानु यथावत्तागि तिळिदिद्देनॆ. पुराणपुरुषनाद इवन बलवन्नू तिळिदिद्देनॆ. अमेयात्मनाद ई केशवनु धर्मसंशयगळन्नु निवारिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ह्येनं वेद्मि तत्त्वेन कृष्णं  
@@ -219,6 +256,13 @@ O chief of the Kauravas, Kesava is of immeasurable soul. Whenever doubts arise, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु ई पृथ्वि, आकाश मत्तु स्वर्गगळन्नु सृष्टिसिदनु. इवने पुराणपुरुष भीमबल वराहनु. पाताळलोक अंतरिक्ष, स्वर्ग, दिक्कुगळु मत्तु उपदिक्कुगळु इवनद्दे आगिवॆ. इवनिंदले सृष्टिय परंपरॆयु नडॆयुत्ता बंदिदॆ. पुरातन ई विश्ववन्नु इवने निर्मिसिद्दानॆ. [^bmr_13_143_143_2]
+
+[^bmr_13_143_143_2]: इदक्कॆ मॊदलु कृष्णस्य देहान्मेदिनी संभभूव।   ऎंदू नंतर स पर्वतान्व्यसृजद्वै दिशश्च।   ऎंदू इदॆ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +333,11 @@ Within that Lotus sprang Brahma himself of immeasurable energy.
 It was Brahma, O son of Pritha, who rent that darkness which existed surpassing the very ocean (in depth and extent).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! सृष्टिय आदियल्लि इवन नाभियिंद कमलवु हुट्टितु. अदरल्लि महातेजस्वी ब्रह्मनु ताने तानागि प्रकटगॊंडनु. घोरवागिद्द समुद्रदंतॆ अगाधवागिद्द आ भयोत्पादक कत्तलॆयन्नु इवने होगलाडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्य नाभ्यां पुष्करं सम्प्रसूतं  
@@ -329,6 +378,11 @@ It was Brahma, O son of Pritha, who rent that darkness which existed surpassing 
 In the Treta age, O Partha, Krishna existed (on the earth), in the form of Righteousness. In the Treta age, he existed in the form of Knowledge. In the Dwapara age, he existed in the form of might. In the Kali age he came to the earth in the form of unrighteousness. It is He who in days of yore slew the Daityas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! कृतयुगदल्लि कृष्णनु समग्र धर्मनागिद्दनु. त्रेतायुगदल्लि पूर्णज्ञानस्वरूपनागिद्दनु. द्वापरदल्लि बलरूपनागिद्दनु. मुंदॆ बरुव कलियुगदल्लि अधर्मवे भूमिगिळियुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृते युगे धर्म आसीत् समग्र-  
@@ -364,6 +418,13 @@ In the Treta age, O Partha, Krishna existed (on the earth), in the form of Right
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दैत्यरन्नु संहरिसिद पूर्वदेवनु अवनु. सम्राटनाद पूर्वदेवने अवनु. इरुववुगळ भूत, भविष्यत् मत्तु वर्तमानगळु अवने. अवनु ई विश्वद जगत्तिन रक्षकनु. [^bmr_13_143_143_3]
+
+[^bmr_13_143_143_3]: स एव पूर्वं निजघान दैत्यान् (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एव पूर्वं निजघान दैत्यान्  
@@ -398,6 +459,13 @@ In the Treta age, O Partha, Krishna existed (on the earth), in the form of Right
 It is He who is the Ancient God.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मक्कॆ मत्तु सुररिगॆ हानियुंटादाग कृष्णनु मनुष्यरल्लि हुट्टुत्तानॆ. भावितात्मनाद इवनु धर्ममार्गदल्लिये इरुत्ता परापरलोकगळन्नु रक्षिसुत्तानॆ. [^bmr_13_143_143_4]
+
+[^bmr_13_143_143_4]: यदा धर्मो ग्लाति वंशे सुराणाम् (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा धर्मो ग्लाति वंशे सुराणां  
@@ -430,6 +498,13 @@ It is He who is the Ancient God.
 <details><summary>Ganguli</summary>
 
 It is He who ruled the Asuras in the form of their Emperor (Valin). It is He who is the Creator of all beings. It is He who is also the future of all created Beings. It is He who is also the protector of this universe fraught with the seed of destruction. When the cause of Righteousness languishes, this Krishna takes birth in the race of either the gods or among men. Staying on Righteousness, this Krishna of cleansed soul (on such occasion) protects both the higher and the lower worlds. Sparing those that deserve to be spared, Krishna sets himself to the slaughter of the Asura, O Partha! It is he who is all acts proper and improper and it is he who is the cause. It is Krishna who is the act done, the act to be done, and the act that is being done. Know that that illustrious one is Rahu and Soma and Sakra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! असुरर वधॆगागि त्याज्यवादवुगळन्नु त्यजिसि इवनु कार्य, अकार्य मत्तु कारणगळागिद्दानॆ. हिंदॆ माडिद, ईग माडुत्तिरुव मत्तु भविष्यदल्लि माडुव ऎल्लवक्कू इवने देवनु. इवने इंद्र मत्तु सोमनॆंदु तिळि. [^bmr_13_143_143_5]
+
+[^bmr_13_143_143_5]: राहुं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +543,11 @@ It is he that is Viswakarma. It is he that is of universal form. He is the destr
 All creatures sing his praises, for he is known by his acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णने विश्वकर्मनु. अवने विश्वरूपनु. विश्वभुजनू, विश्वसृजनू, विश्वजितुवू अवने. ऒंदु कैयल्लि शूलवन्नू मत्तॊंदु कैयल्लि रक्तविरुव कपालवन्नू हिडिदु इवनु काराळरूपियागुत्तानॆ. अद्भुतकर्मियाद इवनन्नु ऎल्लरू स्तुतिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विश्वकर्मा स हि विश्वरूपः  
@@ -500,6 +580,11 @@ All creatures sing his praises, for he is known by his acts.
 <details><summary>Ganguli</summary>
 
 Hundreds of Gandharvas and Apsaras and deities always accompany him. The very Rakshasas hymn his praise. He is the Enhancer of Wealth; He is the one victorious Being in the universe. In Sacrifices, eloquent men hymn His praises.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नूरारु गंधर्वरू, अप्सरॆयरू, देवतॆगळू नित्यवू अवन सेवॆयल्लि निरतरागिरुत्तारॆ. राक्षसरू अवन कुरितु ऒळ्ळॆय मातुगळन्ने आडुत्तारॆ. अवनॊब्बने ऐश्वर्यद रक्षकनू विजयाभिलाषियू आगिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +627,11 @@ Hundreds of Gandharvas and Apsaras and deities always accompany him. The very Ra
 The singers of Samans praise Him by reciting the Rathantaras. The Brahmanas praise Him with Vedic Mantras. It is unto Him that the sacrificial priests pour their libations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अध्वरगळल्लि अवनन्नु ऋक्कुगळिंद स्तुतिसुत्तारॆ. सामगरु रथंतर सामदल्लि स्तुतिसुत्तारॆ. ब्राह्मणरु वेदमंत्रगळिंद स्तुतिसुत्तारॆ. अध्वर्युगळु इवनिगॆ हविस्सन्नु कल्पिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमध्वरे शंसितारः स्तुवन्ति  
@@ -569,6 +659,11 @@ The singers of Samans praise Him by reciting the Rathantaras. The Brahmanas prai
 <details><summary>Ganguli</summary>
 
 The deities with Indra at their head hymned His praise when He lifted up the Gobardhana mountains for protecting the cow-herds of Brindavana against the incessant showers that Indra poured in rage. He is, O Bharata, the one Blessing unto all creatures. He, O Bharata, having entered the old Brahma cave, beheld from that place the original cover of the world in the beginning of Time. Agitating all the Danavas and the Asuras, this Krishna of foremost feats rescued the earth. It is unto Him that people dedicate diverse kinds of food. It is unto Him that the warriors dedicate all kinds of their vehicles at the time of war. He is eternal, and it is under that illustrious one that the welkin, earth, heaven, all things exist and stay. He it is who has caused the vital seed of the gods Mitra and Varuna to fall within a jar, whence sprang the Rishi known by the name of Vasishtha. It is Krishna who is the god of wind; it is He who is the puissant Aswins; it is He who is that first of gods, viz., the sun possessed of a thousand rays.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु पुरातन ब्रह्मगुहॆयन्नु प्रवेशिसि प्रळयकालदल्लि भूमियु नीरिनिंद मुच्चिहोगुवुदन्नु अदु आगुव मॊदले कंडुकॊंडनु. सृष्टिकर्तनाद इवने दैत्य-दानव-उरगरन्नु क्षोभॆगॊळिसि भूमियन्नु पाताळदिंद मेलॆत्तिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +694,15 @@ The deities with Indra at their head hymned His praise when He lifted up the Gob
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भक्तरु इवनिगॆ नानविधद भक्ष्यगळन्नु नैवेद्य माडुत्तारॆ. अवनिगे कुदुरॆगळु मत्तु वाहनगळन्नु समर्पिसुत्तारॆ[^bmr_13_143_143_7]. अंतरिक्ष, पृथ्वी मत्तु स्वर्ग ऎल्लवू शाश्वतवागि इवन वशदल्लिये इवॆ. [^bmr_13_143_143_6]
+
+[^bmr_13_143_143_7]: इवनन्ने जनरु युद्धदल्लि जयप्रापकनॆंदु तिळियुत्तारॆ (भारत दर्शन).
+
+[^bmr_13_143_143_6]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: तं घोषार्थे गीर्भिरिंद्राः स्तुवंति स चापीशो भारतैकः पशूनाम्।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +772,11 @@ It is He by whom the Asuras have been subjugated. It is He who covered the three
 Innumerable rays of light emanate from Him upwards and downwards and transversely and illumine the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळाद मित्रावरुणर रेतस्सन्नु कुंभदल्लिरिसि इवनु सृष्टिसिद महापुरुषनन्ने ऋषि वसिष्ठ ऎंदु हेळुत्तारॆ. सर्वत्र व्यापियागिरुव वायुवू इवने. इवनु तीव्रगामि अश्व. रश्मिमान् सवितनू इदे आदिदेवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मातरिश्वा विभुरश्ववाजी  
@@ -696,6 +805,11 @@ Innumerable rays of light emanate from Him upwards and downwards and transversel
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवनिंदले ऎल्ल असुररू पराजितरादरु. तन्न मूरु पादगळिंद मूरु लोकगळन्नू अळॆदु विश्ववन्ने गॆद्दनु. इवने देवतॆगळिगू, मनुष्यरिगू मत्तु पितृगळिगू आत्मस्वरूपनु. यज्ञविदरिगॆ छावणियॆंदु इवनन्नु करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -729,6 +843,11 @@ Innumerable rays of light emanate from Him upwards and downwards and transversel
 <details><summary>Ganguli</summary>
 
 Brahmanas conversant with the Vedas adore Him. Taking a portion of His rays the sun shines in the firmament. Month after month, the sacrificer ordains Him as a sacrifice. Regenerate persons conversant with the Vedas sing His praises in sacrifices of all kinds. He it is that constitutes the wheel of the year, having three naves and seven horses to drag it. It is in this way that He supports the triple mansion (of the seasons), Endued with great energy, pervading all things, the foremost of all creatures, it is Krishna who alone upholds all the worlds. He is the sun, the dispeller of all darkness. He is the Creator of all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवने कालगळन्नु विभजिसुत्तानॆ. सूर्यनागि उदयिसुत्तानॆ. इवनिगॆ उत्तरायण मत्तु दक्षिणायणगळॆंब ऎरडु मार्गगळिवॆ. इवन जाज्वल्यमान किरणगळु भूमियन्नु प्रकाशगॊळिसुत्ता मेलक्कू, कॆळक्कू, अक्क-पक्कगळिगू पसरिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -765,6 +884,11 @@ Brahmanas conversant with the Vedas adore Him. Taking a portion of His rays the 
 Do thou, O hero, approach that Krishna!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदविद ब्राह्मणरु इवन सेवॆयल्लिये निरतरागिरुत्तारॆ. आदित्यनु इवनन्नु आश्रयिसिये बॆळगुत्तानॆ. यज्ञकर्तृवाद कृष्णनु प्रतिमासदल्लियू यज्ञगळन्नु माडुत्तिरुत्तानॆ. आ यज्ञगळल्लि वेदविदुगळु इवनन्ने स्तुतिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मासि मास्यध्वरकृद् विधत्ते  
@@ -797,6 +921,19 @@ Do thou, O hero, approach that Krishna!
 <details><summary>Ganguli</summary>
 
 Once on a time, the high-souled and puissant Krishna dwelt, for a while, in the form of Agni in the forest of Khandava among some straw or dry grass. Soon was He gratified (for he consumed all the medicinal herbs in that forest).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूरु नाभिगळिरुव[^bmr_13_143_143_9], मूरु धामगळिरुव[^bmr_13_143_143_10] मत्तु एळु कुदुरॆगळिरुव ई संवत्सर चक्रवन्नु इवने धारणॆमाडिद्दानॆ[^bmr_13_143_143_11]. महातेजस्वी सर्वग सर्वसिंह कृष्णने एकाकियागि लोकगळन्नु धरिसिद्दानॆ. पार्थ! अवने आहार मत्तु तिन्नुववनू अवने. अवने धीर. सदा कृष्णने कर्तारनॆंदु तिळि. [^bmr_13_143_143_8]
+
+[^bmr_13_143_143_9]: शीतोष्ण, वृष्टि मत्तु कालगर्भगळु (भारत दर्शन).
+
+[^bmr_13_143_143_10]: वर्ष, वातोष्णप्रकारगळु (भारत दर्शन).
+
+[^bmr_13_143_143_11]: He is like a single wheel with three naves, borne by seven horses in the three worlds. The single wheel is clearly the year and the seven hourses are yoked to the sun’s chariot. The three naves is probably a pun on Vishnu’s name of Trinabha, meaning someone whose navel supports the three worlds. (Bibek Debroy)
+
+[^bmr_13_143_143_8]: हंसं तमोघ्नं च तमेव वीर (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -833,6 +970,11 @@ Once on a time, the high-souled and puissant Krishna dwelt, for a while, in the 
 Capable of going everywhere at will, it was Krishna who, having subjugated the Rakshasas and Uragas, poured them as libations upon the blazing fire. It is Krishna who gave unto Arjuna a number of white steeds. It is He who is the creator of all steeds. This world (or, human life) represents his car. He it is that yokes that car for setting it in motion. That car has three wheels (viz., the three attributes of Sattwa, Rajas, and Tamas). It has three kinds of motion (for it goes upwards or downwards or transversely, implying superior, inferior, and intermediate birth as brought about by acts). It has four horses yoked to it (viz., Time, Predestiny, the will of the deities, and one's own will).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महात्म विभुवु ऒम्मॆ अग्निय रूपवन्नु हॊंदि खांडववनवन्नु सुट्टु तृप्तनादनु. सर्वत्र होगबल्ल इवने राक्षस, उरगळन्नु जयिसि ऎल्लरन्नू अग्नियल्लि होममाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एकदा कक्षगतो महात्मा  
@@ -856,6 +998,15 @@ Capable of going everywhere at will, it was Krishna who, having subjugated the R
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवने अर्जुननिगॆ श्वेतकुदुरॆगळन्नु नीडिदनु. अवने ऎल्ल अश्वगळन्नू निर्मिसिदनु. संसारवॆंब रथक्कॆ इवने मूकिकंबवागिद्दानॆ. सत्त्व-रजस्सु-तमस्सुगळॆंब अदर मूरु चक्रगळू इवने. ई रथद मूरु मार्गगळू (मेलॆ, मध्यॆ मत्तु कॆळगॆ) इवने. ई रथक्कॆ कट्टिरुव काल, अदृष्ट इच्छॆ मत्तु संकल्प ई नाल्कू कुदुरॆगळू इवने. [^bmr_13_143_143_12] [^bmr_13_143_143_13]
+
+[^bmr_13_143_143_12]: स एव पार्थाय श्वेतमश्वं प्रायच्च (भारत दर्शन).
+
+[^bmr_13_143_143_13]: स बंधुरस्तस्य रथस्त्रिचक्रस्त्रिवृच्छिराश्चतुरश्वस्त्रिनाभिः।।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1042,11 @@ Capable of going everywhere at will, it was Krishna who, having subjugated the R
 It has three naves (white, black, and mixed, implying good acts, evil acts and acts that are of a mixed character). It is this Krishna who is the refuge of the five original elements with the sky among them. It is He who created the earth and heaven and the space between. Indeed, it is this Krishna of immeasurable and blazing energy who has created the forests and the mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचभूतगळिगू आश्रयनाद इवने आकाशवन्नु सृष्टिसिदनु. भूम्यांतरिक्षगळन्नू स्वर्गवन्नू सृष्टिसिदनु. अमितदीपाग्नितेजस्वी हृषीकेशने रम्य पर्वतगळन्नू सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विहायो व्यदधात् पञ्चनाभिः  
@@ -923,6 +1079,11 @@ It has three naves (white, black, and mixed, implying good acts, evil acts and a
 <details><summary>Ganguli</summary>
 
 It is this Krishna who, desirous of chastising Sakra who was about to hurl his thunder at him, crossed the rivers and once paralysed him. He is the one great Indra that is adored by the Brahmanas in great sacrifices with the aid of a thousand old Riks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वज्रवन्नु प्रहरिसुत्तिद्द इंद्रनन्नु कॊल्ललु अनेक नदिगळन्नु दाटि बंदिद्द वृत्रासुरनन्नु इवने कॊंदनु. आदुदरिंद इवनु महेंद्रनादनु. महाध्वरगळल्लि विप्ररु पुरातन साविरारु ऋक्कुगळिंद इवनॊब्बनन्ने स्तुतिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -967,6 +1128,11 @@ It was this Krishna, O king, who alone was able to keep the Rishi Durvasa of gre
 He is said to be the one ancient Rishi. He is the Creator of the universe. Indeed, He creates everything from His own nature. Superior to all two deities it is He who teaches all the deities. He scrupulously observes all ancient ordinances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनन्नु बिट्टु बेरॆ यारू महौजसनाद दुर्वासनन्नु तन्न मनॆयल्लिट्टुकॊंडु उपचरिसलाररु. इवनन्नु अद्वितीय पुराण ऋषियॆंदु हेळुत्तारॆ. इवने विश्ववन्नु सृष्टिसिदवनु. तन्न स्वरूपदिंदले अनेकवस्तुगळन्नु सृष्टिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्वासा वै तेन नान्येन शक्यो  
@@ -994,6 +1160,11 @@ He is said to be the one ancient Rishi. He is the Creator of the universe. Indee
 <details><summary>Ganguli</summary>
 
 Know, O king, that this Krishna, who is called Vishwaksena, is the fruit of all acts that relate to pleasure, of all acts that are founded on the Vedas, and of all acts that appertain to the world. He is the white rays of light that are seen in all the worlds. He is the three worlds. He is the three Regents of all the worlds. He is the three sacrificial fires.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगू देवनागिद्दरू कृष्णनु वेदगळ अध्ययन माडुत्तानॆ. पुराण विधिनियमगळन्नु आश्रयिसुत्तानॆ. लौकिक-वैदिक कर्मगळिगिरुव फलगळॆल्लवू विष्वक्सेनने ऎंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1036,6 +1207,11 @@ Know, O king, that this Krishna, who is called Vishwaksena, is the fruit of all 
 He is the three Vyahritis; indeed, this son of Devaki is all the gods together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वलोकगळल्लि शुक्ल ज्योतिगळागिरुववनु, मूरु लोकगळु, मूरु लोकपालकरु, मूरु अग्निगळु, मूरु व्याहृतिगळु मत्तु सर्व देवतॆगळू देवकीपुत्रने आगिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतींषि शुक्लानि हि सर्वलोके  
@@ -1065,6 +1241,11 @@ He is the three Vyahritis; indeed, this son of Devaki is all the gods together.
 He is the year; He is the Seasons; He is the Fortnights; He is the Day and the Night; He is those divisions of time which are called Kalas, and Kashthas, and Matras, and Muhurtas, and Lavas, and Kshanas. Know that this Vishwaksena is all these.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवने संवत्सर. अवने ऋतु. अवने पक्ष. अवने हगलु-रात्रिगळु. अवने कला मत्तु अवने काष्ठा. मात्र, मुहूर्त, लव, क्षणगळु ऎल्लवू ई विष्वक्सेन ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वत्सरः स ऋतुः सोऽर्धमासः  
@@ -1092,6 +1273,11 @@ He is the year; He is the Seasons; He is the Fortnights; He is the Day and the N
 <details><summary>Ganguli</summary>
 
 The Moon and the Sun, the Planets, the Constellations, and the Stars, all the Parva days, including the day of the full moon, the conjunctions of the constellations and the seasons, have, O son of Pritha, flowed from this Krishna who is Vishwaksena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! चंद्र, सूर्य, ग्रहगळु, नक्षत्र-तारॆगळु, ऎल्ल अमवास्यॆगळु, पूर्णिमॆगळु, नक्षत्रयोगगळु, ऋतुगळु ऎल्लवू ई विष्वक्सेननिंदले हुट्टिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1125,6 +1311,13 @@ The Rudras, the Adityas, the Vasus, the Aswins, the Sadhyas, the Viswedevas, the
 Of Universal form, He becomes Fire that burns all things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुद्ररु, आदित्यरु, वसुगळु, अश्विनियरु, साध्यरु, विश्वेदेवरु, मरुत्तर षड्गणगळु, प्रजापति कश्यप, देवमातॆ अदिति मत्तु सप्तर्षिगळु ऎल्लरू कृष्णनिंदले हुट्टिदवरु. [^bmr_13_143_143_14]
+
+[^bmr_13_143_143_14]: साध्याश्च विश्वे मरुतां गणाश्च (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रादित्या वसवोऽथाश्विनौ च  
@@ -1154,6 +1347,11 @@ Of Universal form, He becomes Fire that burns all things.
 Changing Himself into Water, He drenches and submerges all, and assuming the form of Brahman, He creates all the diverse tribes of animate and inanimate creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई विश्वरूपनु प्रळयकालदल्लि वायुवागि विश्ववन्नु क्षोभॆगॊळिसुत्तानॆ. अग्नियागि दहिसुत्तानॆ. नीरागि ऎल्लवन्नू मुळुगिसुत्तानॆ. मत्तु ब्रह्मनागि विश्वसंघगळन्नु पुनः सृष्टिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वायुर्भूत्वा विक्षिपते च विश्व-  
@@ -1181,6 +1379,11 @@ Changing Himself into Water, He drenches and submerges all, and assuming the for
 <details><summary>Ganguli</summary>
 
 He is Himself the Veda, yet he learns all the Vedas. He is Himself all the ordinances, yet He observes all the ordinances that have been laid down in matters connected with Righteousness and the Vedas and that force or might which rules the world. Indeed, know, O Yudhishthira, that this Kesava is all the mobile and immobile universe. He is of the form of the most resplendent light. Of universal form, this Krishna is displayed in that blazing effulgence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ताने वेद्यनागिद्दरू वेदगळन्नु तिळिदिद्दानॆ. ताने विधियागिद्दरू विधिगळन्नु अनुसरिसुत्तानॆ. धर्मदल्लियू, वेददल्लियू, बलदल्लियू मत्तु सर्व चराचरगळल्लियू केशवने इद्दानॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1217,6 +1420,11 @@ He is Himself the Veda, yet he learns all the Vedas. He is Himself all the ordin
 The original cause of the soul of all existent creatures, He at first created the waters. Afterwards He created this universe. Know that this Krishna is Vishnu. Know that He is the soul of the universe. Know that He is all the seasons; He is these diverse wonderful vegetations of Nature which we see; He is the clouds that pour rain and the lightening that flashes in the sky.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवन प्रभॆयिंदले परम ज्योतियागि विश्वरूप सूर्यनु पूर्वदल्लि प्रकाशिसुत्तानॆ. ई आत्मभू मत्तु आत्मयोनियु मॊदलु नीरन्नु सृष्टिसि नंतर इडी विश्ववन्नु रचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्योतिर्भूतः परमोऽसौ पुरस्तात्  
@@ -1244,6 +1452,11 @@ The original cause of the soul of all existent creatures, He at first created th
 <details><summary>Ganguli</summary>
 
 He is the elephant Airavata. In fact, He is all the immobile and mobile universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋतुगळु, विविध अद्भुत उत्पातगळु, मेघगळु, विद्युत्, ऐरावत ऎल्लवू, स्थावर-जंगमगळॆल्लवू कृष्णनिंदले हुट्टिवॆ. इवनु विश्वरूप विष्णुवॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1281,6 +1494,11 @@ He is the elephant Airavata. In fact, He is all the immobile and mobile universe
 The abode of the universe and transcending all attributes, this Krishna is Vasudeva. When He becomes Jiva He comes to be called Sankarshana. Next, He transforms Himself into Pradyumna and then into Aniruddha. In this way, the high-souled Krishna, who has Himself for His origin divides (or displays) Himself in fourfold form.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निर्गुणनाद इवनु विश्वक्के निवासस्थाननु. इवनन्नु वासुदेव, जीवभूत संकर्षण, प्रद्युम्न मत्तु नाल्कनॆयदागि अनिरुद्ध ऎंदु करॆयुत्तारॆ. ई महात्मा आत्मयोनियु विश्वक्के आज्ञॆमाडुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वावासं निर्गुणं वासुदेवं  
@@ -1313,6 +1531,11 @@ The abode of the universe and transcending all attributes, this Krishna is Vasud
 <details><summary>Ganguli</summary>
 
 Desirous of creating this universe which consists of the fivefold primal elements. He sets himself to his task, and causes it to go on in the fivefold form of animate existence consisting of deities and Asuras and human beings and beasts and birds. He it is that then creates the Earth and the Wind, the Sky, Light, and also Water, O son of Pritha! Having created this universe of immobile and mobile objects distributed into four orders of being (viz., viviparous, oviparous, vegetable and filth-born), he then created the earth with her fivefold seed. He then created the firmament for pouring copious showers of water on the earth. Without doubt, O king, it is this Krishna who has created this universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! कृष्णनु देवतॆगळु, असुररु, मनुष्यरु, पितृगळु मत्तु तिर्यग्जंतु ई ऐदु विधद जीविगळिंद कूडिद विश्ववन्नु सृष्टिसलु बयसि पृथ्वी, जल, तेजस्सु, वायु, मत्तु आकाश ई पंचभूतगळन्नु मॊदलु सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1355,6 +1578,11 @@ Desirous of creating this universe which consists of the fivefold primal element
 His origin is in his own self; it is He who causes all things to exist through his own puissance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु चतुर्विधद स्थावर-जंगमगळ ई लोकवन्नु रचिसलु संकल्पिसि चतुर्विध प्राणिगळु मत्तु कर्म ई ऐदक्कॆ बीजरूपवाद भूमियन्नु सृष्टिसिदनु. इवने आकाशस्वरूपनागि भूमिय मेलॆ समृद्ध मळॆयन्नु सुरिसुत्तानॆ. राजन्! इवनिंदले ई विश्ववु निर्मितवागिदॆ ऎंदु तिळि. ई आत्मयोनियु तन्न आत्मदिंदले ऎल्ल प्राणिगळू जीविसिरुवंतॆ माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स स्थावरं जङ्गमं चैवमेत-  
@@ -1391,6 +1619,11 @@ His origin is in his own self; it is He who causes all things to exist through h
 He it is that has created the deities, the Asuras, the human beings, the world, the Rishis, the Pitris, and all creatures. Desirous of creating, that Lord of all creatures duly created the whole universe of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळन्नू, असुररन्नू, मनुष्यरन्नू, लोकगळन्नू, ऋषिगळन्नू, पितृगळन्नू, प्रजॆगळन्नू मत्तु संक्षेपवागि हेळुवुदादरॆ विविध प्राणिलोकगळन्नू ई भूतपतियु सर्वकालदल्लियू सृष्टिमाडलु बयसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन विश्वं कृतमेतद्धि राजन्  
@@ -1424,6 +1657,11 @@ Know that good and evil, mobile and immobile, have all flowed from this One who 
 Whatever is noble and meritorious in the universe, indeed, whatever of good and of evil exists, all that is Kesava who is inconceivable. Hence, it is absurd to think of anything that is superior to Kesava. Kesava is even such.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुभाशुभ स्थावर जंगमगळु ऎल्लवू विष्वक्सेननिंदले हुट्टिवॆयॆंदु तिळि. भूत, भविष्य मत्तु वर्तमान ई मूरु केशवन रूपगळे आगिवॆ ऎंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभाशुभं स्थावरं जङ्गमं च  
@@ -1447,6 +1685,11 @@ Whatever is noble and meritorious in the universe, indeed, whatever of good and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणिगळ अंत्यकालदल्लि धर्मरक्षक शाश्वत साक्षात् कृष्णने मृत्युरूपनागुत्तानॆ. इल्लि हिंदॆ एनायितॆंदु नमगॆ तिळियदु. आदरॆ ऎल्लवू ई विष्वक्सेननिंदले आयितॆंदु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1475,6 +1718,11 @@ Whatever is noble and meritorious in the universe, indeed, whatever of good and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकगळल्लि प्रशस्तवागिरुव पुण्यवॆनिसिरुव शुभाशुभगळॆल्लवू केशवने आगिद्दानॆ. अवनिगिंतलू बेरॆयादुदु इदॆयॆंदु तिळियुवुदे विपरीत बुद्धियागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1508,6 +1756,13 @@ Whatever is noble and meritorious in the universe, indeed, whatever of good and 
 More than this, He is Narayana, the highest of the high, immutable and unfading. He is the eternal and immutable cause of the entire mobile and immobile universe with its beginning, middle, and end, as also of all creatures whose birth follows their wish.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशवनु इंतह अपारमहिमॆयुळ्ळवनु. इवनु स्वयंभु मत्तु अव्यय परम पुरुष नारायणनु. इवने जगत्तिन आदि, मध्य मत्तु अंत्य. सर्वभूतगळ उत्पत्ति-अंत्यगळिगॆ कारणनु.” [^bmr_13_143_143_15]
+
+[^bmr_13_143_143_15]: एतादृशः एशवोऽतश्च भूयो (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतादृशः केशवोऽतश्च भूयो  
@@ -1519,6 +1774,11 @@ More than this, He is Narayana, the highest of the high, immutable and unfading.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवान् श्रीकृष्णकी ऐसी ही महिमा है। बल्कि ये इससे भी अधिक प्रभावशाली हैं। ये ही परम पुरुष अविनाशी नारायण हैं। ये ही स्थावर-जंगमरूप जगत्‌के आदि, मध्य और अन्त हैं तथा संसारमें जन्म लेनेकी इच्छावाले प्राणियोंकी उत्पत्तिके कारण भी ये ही हैं। इन्हींको अविकारी परमात्मा कहते हैं॥४६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि महापुरुषमाहात्म्यॆ ऎन्नुव नूरानल्वत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

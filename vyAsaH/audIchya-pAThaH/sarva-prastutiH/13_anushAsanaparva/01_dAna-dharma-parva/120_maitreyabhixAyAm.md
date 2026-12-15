@@ -14,6 +14,11 @@ title_full = "120 व्यास और मैत्रेयका संव�
 
 व्यास और मैत्रेयका संवाद—दानकी प्रशंसा और कर्मका रहस्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दानद विशिष्टतॆयन्नु प्रतिपादिसुव व्यास-मैत्रेयर संवाद (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "120 व्यास और मैत्रेयका संव�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Which amongst these three is superior, viz., knowledge, penances, and gifts? I ask thee, O foremost of righteous persons! Do tell me this, O grandsire!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! विद्यॆ, तपस्सु, मत्तु दान इवुगळल्लि यावुदु विशिष्टवादुदु? संतरल्लि श्रेष्ठ! निन्नन्नु केळुत्तिद्देनॆ. हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +85,11 @@ _युधिष्ठिरने पूछा—_ सत्पुरुषो�
 "Bhishma said, 'In this connection is cited the old narrative of the conversation between Maitreya and the Island-born Krishna. Once on a time, the Island-born Krishna, O king, while wandering over the world in disguise, proceeded to Baranasi and waited upon Maitreya who belonged by birth to a race of Munis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद मैत्रेय मत्तु कृष्णद्वैपायनर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -98,6 +113,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 <details><summary>Ganguli</summary>
 
 Seeing Vyasa arrive, that foremost of Rishis, viz., Maitreya, gave him a seat and after worshipping him with due rites, fed him with excellent food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कृष्णद्वैपायननु अज्ञातवागि संचरिसुत्ता वाराणसियन्नु तलुपि अल्लि स्वैरिणीकुलद मैत्रेयनन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +144,11 @@ Seeing Vyasa arrive, that foremost of Rishis, viz., Maitreya, gave him a seat an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ आगमिसि कुळितिद्द आ मुनिसत्तमनन्नु तिळिदुकॊंडु मैत्रेयनु अवनन्नु अर्चिसि उत्तम अन्नदिंद भोजन माडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -156,6 +181,11 @@ Seeing Vyasa arrive, that foremost of Rishis, viz., Maitreya, gave him a seat an
 Having eaten that good food which was very wholesome and which produced every kind of gratification, the high-souled Krishna became exceedingly delighted and as he sat there, he even laughed aloud.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सार्वकामिकवाद गुणवत्ताद आ उत्तम अन्नवन्नु भुंजिसि प्रीतनाद महामनस्वी कृष्णनु हॊरडुवाग मुगुळ्नक्कनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदन्नमुत्तमं भुक्त्वा गुणवत् सार्वकामिकम्।  
@@ -186,6 +216,13 @@ Having eaten that good food which was very wholesome and which produced every ki
 <details><summary>Ganguli</summary>
 
 Seeing Krishna laugh, Maitreya addressed him, saying, 'Tell me, O righteous-souled one, what the reason is of thy laughter! Thou art an ascetic, endued with capacity to control thy emotions. Great joy, it seems, has come over thee! Saluting thee, and worshipping thee with bent head, I ask thee this, viz., what the puissance is of my penances and what the high blessedness is that is thine!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन मुगुळ्नगॆयन्नु नोडि मैत्रेयनु कृष्णनिगॆ केळिदनु: “धर्मात्म! निन्न ई मुगुळ्नगॆगॆ कारणवन्नु हेळु. तपस्वियू धृतमतनू आगिरुव निनगॆ ऎल्लिंद ई प्रमोदवुंटागिदॆ?
+
+विद्वन्! नानु निन्नन्नु अभिवादिसि नमस्करिसि इदन्नु केळुत्तिद्देनॆ. नानु नन्नल्लि तपोभाग्य मत्तु महाभाग्यवन्नु कंडिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +277,11 @@ The acts I do are different from those which thou doest. Thou art already emanci
 "Vyasa said, 'This wonder that has filled me hath arisen from an ordinance that looks like a hyperbole, and from its paradoxical statement for the comprehension of the people.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जीवात्मा मत्तु परमात्मरल्लि स्वल्पवे अंतरवन्नु काणुत्तेनॆ. सर्वपदार्थगळॊंदिगॆ परमात्मन संबंधविदॆ. एकॆंदरॆ अवनु सर्वव्यापियु. ई कारणदिंद नानु परमात्मनु जीवात्मनिगिंत श्रेष्ठ ऎंदू भाविसुत्तेनॆ. नीनू कूड जीवात्म-परमात्मरु अभिन्न ऎंदु तिळिदवनागिद्दीयॆ. आदरू निन्न आचरणॆयु भिन्नवागिदॆ. निनगॆ स्वल्प विस्मयवागिदॆ मत्तु ननगॆ विस्मयवागुत्तिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनश्च तपोभाग्यं महाभाग्यं तवेह च।  
@@ -282,6 +324,15 @@ The acts I do are different from those which thou doest. Thou art already emanci
 The declaration of the Vedas seems to be untrue. But why should the Vedas say an untruth? It has been said that there are three tracks which constitute the best vows of a man One should never injure; one should always tell the truth; and one should make gifts. The Rishis of old announced this, following the declarations of the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “ननगॆ इल्लि अतिच्छंद[^bmr_13_121_121_1] मत्तु अतिवाद[^bmr_13_121_121_2] इवॆरडू प्राप्तवागिदॆ. ई कारणदिंदले नन्नल्लि विस्मय मत्तु हर्षोल्लासवु प्रकटवायितु. वेदवाक्यवु ऎंदू सुळ्ळागुवुदिल्ल. वेदवन्नु यारु असत्य ऎंदु हेळुत्तारॆ?
+
+[^bmr_13_121_121_1]: अतिथिगॆ अत्यंत गौरववन्नित्तु अवन इच्छानुसार सत्कारमाडुवुदक्कॆ “अतिच्छंद” ऎंदु हेळुत्तारॆ (भारत दर्शन).
+
+[^bmr_13_121_121_2]: मातिनिंद अतिथियन्नु गौरविसुवुदन्नु “अतिवाद” ऎन्नुत्तारॆ (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिच्छन्दातिवादाभ्यां स्मयोऽयं समुपागतः ।  
@@ -313,6 +364,13 @@ _व्यासजीने कहा—_ ब्रह्मन्! अति�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषन उत्तम व्रतगळु मूरु ऎंदु वेदवु हेळुत्तदॆ: यारिगू द्रोहवन्नॆसगदे इरुवुदु, दाननीडुवुदु मत्तु इतररिगॆ सदा सत्यवन्ने हेळुवुदु. नावु इदन्नु बहळ हिंदॆये केळिद्देवॆ मत्तु ई समयदल्लि कूड वेदद ई आज्ञॆयन्नु पालिसुवुदु नम्म कर्तव्यवागिदॆ. [^bmr_13_121_121_3]
+
+[^bmr_13_121_121_3]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: इति वेदोक्तमृषिभिः पुरस्तात् परिकल्पितम्।   (गीता प्रॆस्)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +427,11 @@ These injunctions were heard in days of old,--they should certainly be followed 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॊट्ट दानवु अल्पवादरू महाफलवन्नु नीडुत्तदॆ ऎंदु हेळुत्तारॆ. नीनु  हसिदिद्द मत्तु बायारिद्द अतिथिगॆ असूयारहितनागि हृदयपूर्वकवागि अन्न-जलद दानवन्नु नीडिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पोऽपि तादृशो दायो भवत्युत महाफलः।  
@@ -393,6 +456,11 @@ These injunctions were heard in days of old,--they should certainly be followed 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! नानु हसिदिद्दॆ मत्तु बायारिद्दॆ. नीनु अन्न-जलगळन्नित्तु नन्न हसिवु-बायारिकॆगळन्नु तृप्तिपडिसिदॆ. ई पुण्यद प्रभावदिंद नीनु महा यज्ञगळिंद प्राप्तवागुव महान् लोकगळन्नु जयिसिद्दीयॆ. इदु ननगॆ प्रत्यक्ष काणुत्तिदॆ. ई पवित्र दान मत्तु तपस्सिनिंद नानु प्रीतनागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +528,13 @@ Thyself thirsty and hungry, thou hast, by giving me such food, conquered many hi
 I am exceedingly delighted with thy very sacred gift, as also with thy penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न गंधवु पुण्यवादुदु. निन्न दर्शनवू पुण्यवादुदु. निन्निंद बरुव ई पुण्य सुगंधवु निन्न कर्मविधानगळ अनुष्ठानदिंदुंटागिदॆ ऎंदु ननगॆ अनिसुत्तदॆ. [^bmr_13_121_121_4]
+
+[^bmr_13_121_121_4]: सत्त्वं (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यस्यैवाभिगन्धस्ते मन्ये कर्मविधानजम् ।  
@@ -490,6 +565,13 @@ I am exceedingly delighted with thy very sacred gift, as also with thy penances.
 Thy puissance is that of Righteousness: Thy appearance is that of Righteousness. The fragrance of Righteousness is about thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! दानवु तीर्थस्नान मत्तु वैदिकव्रतवन्नु पूरैसुवुदक्किंतलू अधिकवादुदु. ऎल्ल पवित्र कर्मगळिगिंतलू दानवे परम शुभवादुदु. [^bmr_13_121_121_5]
+
+[^bmr_13_121_121_5]: इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: नो चेत् सर्वपवित्रेभ्यो दानमेव परं भवेत्।   (गीता प्रॆस्)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभं सर्वपवित्रेभ्यो दानमेव परं द्विज।  
@@ -513,6 +595,11 @@ Thy puissance is that of Righteousness: Thy appearance is that of Righteousness.
 <details><summary>Ganguli</summary>
 
 I think that all thy acts are performed agreeably to the ordinance, O son, superior to ablutions in sacred waters superior to the accomplishment of all Vedic vows, is gift. Indeed, O Brahmana, gift is more auspicious than all sacred acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदोक्तवाद याव याव उत्तम कर्मगळन्नु प्रशंसिसुत्तीयो अवॆल्लवुगळल्लि दानवे श्रेष्ठवादुदु. ननगॆ अदरल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,6 +627,11 @@ I think that all thy acts are performed agreeably to the ordinance, O son, super
 If it be not more meritorious than all sacred acts, there can be no question about its superiority.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानिगळु माडिकॊट्ट मार्गदल्लिये मनीषिणरु होगुत्तारॆ. दानमाडुववनन्नु प्राणदातनॆंदु परिगणिसुत्तारॆ. अवनल्लिये धर्मवु प्रतिष्ठितगॊंडिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानकृद्भिः कृतः पन्था येन यान्ति मनीषिणः।  
@@ -565,6 +657,11 @@ If it be not more meritorious than all sacred acts, there can be no question abo
 All those rites laid down in the Vedas which thou applaudest do not come up to gift, for gift without doubt, is as I hold, fraught with very superior merit. The track that has been made by those men who make gifts is the track that is trodden by the wise. They who make gifts are regarded as givers of even the life-breaths. The duties that constitute Righteousness are established in them. As the Vedas when well-studied, as the restraining of the senses, as a life of universal Renunciation, even so is gift which is fraught with very superior merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ वेद-स्वाध्याय, इंद्रियसंयम मत्तु सर्वत्यागवु उत्तमवो हागॆ दानवू अत्यंत उत्तमवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वेदाः स्वधीताश्च यथा चेन्द्रियसंयमः।  
@@ -584,6 +681,13 @@ All those rites laid down in the Vedas which thou applaudest do not come up to g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! ई दानद कारणदिंद नीनु सुखक्किंतलू उत्तम सुखवन्नु पडॆदुकॊळ्ळुत्तीयॆ. मतिमान् नरनु दानदिंद उत्तरोत्तर सुखवन्नु पडॆदुकॊळ्ळुत्तानॆ. [^bmr_13_121_121_6]
+
+[^bmr_13_121_121_6]: महाबुद्धे (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -610,6 +714,11 @@ All those rites laid down in the Vedas which thou applaudest do not come up to g
 Thou, O son, wilt rise from joy to greater joy in consequence of thy having betaken thyself to the duty of making gifts The man of intelligence (who practises this duty) certainly rises from joy to greater joy. We have without doubt, met with many direct instances of this. Men endued with prosperity succeed in acquiring wealth, making gifts, performing sacrifices, and earning happiness as the result thereof. It is always observed, O thou of great wisdom, to happen naturally that happiness is followed by misery and misery is followed by happiness. Men of wisdom nave said that human beings in this world have three kinds of conduct. Some are righteous, some are sinful: and some are neither righteous nor sinful. The conduct of the person who is devoted to Brahma is not regarded either way. His sins are never regarded as sins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु नम्म मुंदॆ प्रत्यक्षवागिदॆ. निःसंदेहवागि इदन्नु नावु तिळिदुकॊळ्ळबेकु. निन्नंतह श्रीसंपन्ननु अर्थवन्नु पडॆदुकॊंडु अदरिंद दान, यज्ञ मत्तु सुखवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तन्नः प्रत्यक्षमेवेदमुपलभ्यमसंशयम् ।  
@@ -629,6 +738,11 @@ Thou, O son, wilt rise from joy to greater joy in consequence of thy having beta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विषयसुखगळल्लि आसक्तरागिरुववरु सुखदिंदले परम दुःखवन्नु पडॆदुकॊळ्ळुत्तारॆ. मत्तु तपस्सिनिंद दुःखवन्नु सहिसिकॊळ्ळुववरु दुःखदिंदले सुखवन्नु पडॆदुकॊळ्ळुत्तारॆ. महाप्राज्ञ! सुख-दुःखगळु मनुष्यन स्वभावक्कनुगुणवागि नियतवागिरुत्तवॆ ऎन्नुवुदु काणुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -653,6 +767,11 @@ Thou, O son, wilt rise from joy to greater joy in consequence of thy having beta
 <details><summary>Ganguli</summary>
 
 So also the man who is devoted to the duties laid down for him is regarded as neither righteous nor sinful (for the observance of those duties).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनीषिगळु मनुष्यन मूरु प्रकारद आचरणॆगळ कुरितु हेळिद्दारॆ: पुण्यमय, पापमय मत्तु पुण्य-पापगळिंद रहितवाद आचरणॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -680,6 +799,11 @@ So also the man who is devoted to the duties laid down for him is regarded as ne
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनिष्ठ पुरुषनु कर्तारनॆंब अभिमान रहितनागिरुत्तानॆ. आदुदरिंद अवनु माडिद कर्मगळु पुण्य अथवा पापवॆंदु परिगणिसल्पडुवुदिल्ल. अवनिगॆ अवन कर्मजनित पुण्य अथवा पापगळु प्राप्तवागुवुदे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +890,13 @@ All other acts that men do are indifferent, being regarded as neither righteous 
 [^g13_13_120_3_n2]: The sense is that those who pursue carnal pleasures meet with misery as the end, and those who practise austerities meet with felicity as their reward.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु आनंदपूर्वकवागि स्वधर्म पालनॆयल्लि निरतनागिरु. निरंतरवागि निन्न उन्नतियागलि. नीनु प्रसन्ननागिरु. दाननीडु मत्तु यज्ञमाडु. विद्वांसरु मत्तु तपस्विगळु निन्नन्नु पराभवगॊळिसलाररु.”” [^bmr_13_121_121_7]
+
+[^bmr_13_121_121_7]: इदक्कॆ मॊदलु ई ऎरडु अधिक श्लोकगळिवॆ: यज्ञदानतपःशीला नरा वै पुण्यकर्मिणः।   येऽभिद्रुह्यंति भूतानि ते वै पापकृतो जनाः।।   द्रव्याण्याददते चैव दुःखं यांति पतंति च।   ततोऽन्यत्कर्म यत्किंचिन्न पुण्यं न च पातकम्।।   (गीता प्रॆस्)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रमस्वैधस्व मोदस्व देहि चैव यजस्व च।  
@@ -775,6 +906,13 @@ All other acts that men do are indifferent, being regarded as neither righteous 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महर्षे! तुम आनन्दपूर्वक स्वधर्म-पालनमें रत रहो, तुम्हारी निरन्तर उन्नति हो, तुम प्रसन्न रहो, दान दो और यज्ञ करो। विद्वान् और तपस्वी तुम्हारा पराभव नहीं कर सकेंगे॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि इति श्रीमहाभारते अनुशासन पर्वणि दानधर्म पर्वणि मैत्रेयभिक्षायां एकविंशत्यधिकशततमोऽध्यायः।।  
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि मैत्रेयभिक्ष ऎन्नुव नूराइप्पत्तॊंदने अध्यायवु.  
+ऎन्नुव नूराइप्पत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

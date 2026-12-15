@@ -14,6 +14,11 @@ title_full = "077 नाना प्रकारके अशुभसूचक
 
 नाना प्रकारके अशुभसूचक उत्पात, कौरव-सेनामें भय और श्रीकृष्णका अपनी बहिन सुभद्राको आश्वासन देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दारुण उत्पात दर्शन (1-8). श्रीकृष्णनु सुभद्रॆयन्नु संतविसिद्दुदु (9-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "077 नाना प्रकारके अशुभसूचक
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Both Vasudeva and Dhananjaya, afflicted with sorrow and grief and frequently sighing like two snakes, got no sleep that night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “वासुदेव-धनंजयरु दुःखशोकार्तरागि सर्पगळंतॆ निट्टुसिरु बिडुत्ता निद्रॆयन्नु पडॆयलारदे होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय कहते हैं—_ राजन्! दुःख और �
 Understanding that both Nara and Narayana were in rage, the gods with Vasava became very anxious thinking, 'What will come of it?' Fierce winds, that were again dry and foreboded danger, began to blow. And a headless trunk and a mace appeared on the disc of the sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नर-नारायणरु क्रुद्धरागिद्दारॆ ऎन्नुवुदन्नु तिळिदु वासवनॊंदिगॆ देवतॆगळु व्यथितरागि मुंदेनु नडॆयलिदॆ? ऎंदु चिंतिसतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नरनारायणौ क्रुद्धौ ज्ञात्वा देवाः सवासवाः।  
@@ -83,6 +98,11 @@ Understanding that both Nara and Narayana were in rage, the gods with Vasava bec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भयसूचकवाद दारुण क्रूर गाळियु बीसतॊडगितु. सूर्यन सुत्तलू दुंडाद परिधियु कबंधदॊडनॆ काणिसिकॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -115,6 +135,11 @@ Understanding that both Nara and Narayana were in rage, the gods with Vasava bec
 And although it was cloudless, frequent thunders were heard, of loud report, mixed with flashes of lightning. The earth with her mountains and waters and forests, shook.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मिंचिनॊडनॆ गर्जिसुत्ता ऒण सिडिलुगळु सिडिदवु. शैल-वन-काननगळॊंदिगॆ भूमियु नडुगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुष्काशन्यश्च निष्पेतुः सनिर्घाताः सविद्युतः।  
@@ -138,6 +163,11 @@ And although it was cloudless, frequent thunders were heard, of loud report, mix
 <details><summary>Ganguli</summary>
 
 The seas, those habitation of Makaras, swelled O king, in agitation. The rivers ran in directions opposite to their usual course. The nether and upper lips of car-warriors and steeds and men and elephants began to tremble.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! मकरालय सागरगळु अल्लोलकल्लोलगॊंडवु. समुद्रद कडॆ हरियुत्तिद्द नदिगळु हिंदिरुगि अवु हुट्टिद कडॆ हरियतॊडगिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +201,11 @@ The seas, those habitation of Makaras, swelled O king, in agitation. The rivers 
 And as if for gladdening the cannibals, on that occasion foreboding a great accession of population to the domain of Yama, the animals (on the field) began to eject urine and excreta, and utter loud cries of woe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यमन राष्ट्रन वृद्धिगागि मत्तु क्रव्यादगळ संतोषार्थवागि अश्व-गज-रथ-पदाति सैनिकर ऎरडु तुटिगळू अदुरतॊडगिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथाश्वनरनागानां प्रवृत्तमधरोत्तरम् ।  
@@ -196,6 +231,13 @@ And as if for gladdening the cannibals, on that occasion foreboding a great acce
 <details><summary>Ganguli</summary>
 
 Beholding these fierce omens that made the hair stand on end, and hearing also of the fierce vow of the mighty Arjuna, all thy warriors, O bull of Bharata's race became exceedingly agitated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऎल्ल रोमांचकारी दारुण उत्पातगळन्नु नोडि वाहनगळु रोदिसिदवु मत्तु मलमूत्रगळन्नु विसर्जिसिदवु.
+
+भरतर्षभ! निन्न सेनॆयवरॆल्लरू महाबल सव्यसाचिय उग्र प्रतिज्ञॆयन्नु केळि व्यथितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +277,13 @@ Beholding these fierce omens that made the hair stand on end, and hearing also o
 Then the mighty-armed son of Pakasasana said unto Krishna. 'Go, and comfort thy sister Subhadra with her daughter-in-law. And, O Madhava, let also that daughter-in-law, and her companions, be comforted by thee; O lord, comfort them with soothing words that are again fraught with truth.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहु पाकशासनियु कृष्णनिगॆ हेळिदनु: “सॊसॆयॊंदिगिरुव निन्न तंगि सुभद्रॆयन्नु संतविसु!
+
+माधव! प्रभो! सॊसॆय मत्तु अवळ सखियर शोकवन्नु सांत्वनद मत्तु सत्यदिंद कूडिद मातुगळिंद दूरमाडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कृष्णं महाबाहुरब्रवीत् पाकशासनिः।  
@@ -262,6 +311,11 @@ Then the mighty-armed son of Pakasasana said unto Krishna. 'Go, and comfort thy 
 Thus addressed, Vasudeva, with a cheerless heart, wending to Arjuna's abode, began to comfort his sorrowing sister afflicted with grief on account of the death of her son.'
 
 "Vasudeva said, 'O lady of Vrishni's race, do not grieve, with thy daughter-in-law, for thy son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वासुदेवनु दुःखदिंद अर्जुनन मनॆगॆ होगि पुत्रशोकदिंद आर्तळागि दुःखितळागिद्द तंगियन्नु संतविसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +348,11 @@ Thus addressed, Vasudeva, with a cheerless heart, wending to Arjuna's abode, beg
 G timid one, all creatures have but one end ordained by Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वार्ष्णेयी! सॊसॆयॊंदिगॆ कुमारनिगागि शोकिसबेड! भीरु! प्राणिगळॆल्लवू कालनिर्मितवाद ई परिस्थितिगॆ बंदे बरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा शोकं कुरु वार्ष्णेयि कुमारं प्रति सस्नुषा।  
@@ -319,6 +378,11 @@ _भगवान् श्रीकृष्ण बोले—_ वृष्ण
 The end thy son hath met with-that becometh a hero of proud lineage, especially who is a Kshatriya. Do not, therefore, grieve. By good luck it is that mighty car-warrior of great wisdom, of prowess equal to that of his father, hath, after the Kshatriya custom, met with an end that is coveted by heroes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशेषवागि वीर क्षत्रियर कुलदल्लि हुट्टिद ई निन्न पुत्रन मरणवु अवनिगॆ तक्कुदागिदॆ. शोकिसबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुले जातस्य धीरस्य क्षत्रियस्य विशेषतः।  
@@ -338,6 +402,11 @@ The end thy son hath met with-that becometh a hero of proud lineage, especially 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदृष्टदिंद तन्न तंदॆय पराक्रमक्कॆ समनाद वीर महारथनु क्षात्र वीररु बयसुव गतियन्नु विधिवत्तागिये पडॆदिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +431,11 @@ The end thy son hath met with-that becometh a hero of proud lineage, especially 
 <details><summary>Ganguli</summary>
 
 Having vanquished numberless foes and despatched them unto Yama's presence, he hath himself repaired to those eternal regions, that grant the fruition of every wish, and that are for the righteous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळष्टु शत्रुगळन्नु गॆद्दु, मृत्युलोकगळिगू कळुहिसि अवनु सर्वकामगळन्नू पूरैसबल्ल पुण्यकृतर अक्षय लोकगळिगॆ होगिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -389,6 +463,11 @@ Having vanquished numberless foes and despatched them unto Yama's presence, he h
 Thy son hath attained that end which the righteous attain by penance, by Brahmacharya, by knowledge of the scriptures, and by wisdom. The mother of a hero, the wife of a hero, the daughter of a hero, and a kinsman of heroes, O amiable one, grieve not thou for thy son who hath obtained the supreme end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्सु, ब्रह्मचर्य, शास्त्रज्ञान मत्तु प्रज्ञॆय मूलक संतरु याव गतियन्नु बयसुत्तारो आ गतियन्ने निन्न मगनु पडॆदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा ब्रह्मचर्येण श्रुतेन प्रज्ञयापि च।  
@@ -412,6 +491,11 @@ Thy son hath attained that end which the righteous attain by penance, by Brahmac
 <details><summary>Ganguli</summary>
 
 The wretched ruler of the Sindhus, O beautiful lady, that murderer of a child, that perpetrator of a sinful act, shall, with his friends and kinsmen, obtain the fruit of this arrogance of his on the expiry of this night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भद्रे! वीरमातॆयाद, वीरन पत्नियाद, वीरपुत्रियाद, वीररन्ने बांधवरन्नागि पडॆदिरुव नीनु मगन कुरितु शोकिसबेड. अवनु परम गतियन्नु पडॆदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -439,6 +523,13 @@ The wretched ruler of the Sindhus, O beautiful lady, that murderer of a child, t
 <details><summary>Ganguli</summary>
 
 Even if he enters the abode of Indra himself he will not escape from the hands of Partha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षुद्र बालघातक सैंधवनु तन्न सुहृद्गण-बांधवरॊंदिगॆ ई पापद फलवन्नु पडॆयुत्तानॆ.
+
+वरारोहे! ई रात्रि कळॆदरॆ आ पापकर्मियु अमरावतियल्लि हॊक्किकॊंडरू पार्थनिंद बिडुगडॆ हॊंदलार!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -481,6 +572,11 @@ Even if he enters the abode of Indra himself he will not escape from the hands o
 Tomorrow thou shalt hear that the head of the Sindhus hath, in battle, been cut off from his trunk to roll on the outskirts of Samantapanchaka!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सैंधवन शिरस्सु रणदल्लि हारिहोगि समंतपंचकद हॊरगॆ बिद्दितु ऎन्नुवुदन्नु नीनु नाळॆये केळुवॆ. शोकरहितळागिरु. रोदिसबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वः शिरः श्रोष्यसे तस्य सैन्धवस्य रणे हृतम्।  
@@ -500,6 +596,11 @@ Tomorrow thou shalt hear that the head of the Sindhus hath, in battle, been cut 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्षत्रधर्मवन्नु आदरिसि अवनु शूर संतर गतियन्नु पडॆदिद्दानॆ. नावु मत्तु अन्य शस्त्रजीविगळू कूड इदे गतियन्नु पडॆयुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +627,11 @@ Tomorrow thou shalt hear that the head of the Sindhus hath, in battle, been cut 
 Dispel thy sorrow, and do not grieve.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरारोहे! विशाल हॆगलिन, युद्धदल्लि बॆन्नुतोरिसद, शत्रुगळन्नु गॆद्द निन्न मग आ महाबाहुवु स्वर्गक्कॆ होगिद्दानॆ. परितपिसुवुदन्नु बिडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढोरस्को महाबाहुरनिवर्ती रथप्रणुत् ।  
@@ -545,6 +651,11 @@ Dispel thy sorrow, and do not grieve.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ शूर महारथ वीर्यवाननु तंदॆ मत्तु तायिय कुलगळन्नु अनुसरिसि सहस्रारु शत्रुगळन्नु संहरिसि हतनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -569,6 +680,11 @@ Dispel thy sorrow, and do not grieve.
 <details><summary>Ganguli</summary>
 
 Keeping the duties of a Kshatriya before him, thy brave son hath attained the end of the righteous, that end, viz., which we here expect to obtain as also others that bear arms as a profession. Of broad chest, mighty arms, unreturning, a crusher of car-warriors, thy son, O beautiful lady, hath gone to heaven. Drive away this fever (of thy heart). Obedient to his sires and maternal relations, that heroic and mighty car-warriors of great prowess hath fallen a prey to death, after having slain thousands of foes comfort thy-daughter-in-law, O queen! Do not grieve too much, O Kshatriya lady! Drive away thy grief, O daughter, as thou shalt hear such agreeable news on the morrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राणि! क्षत्रिये! निन्न सॊसॆयन्नु संतविसु. तुंबा दुःखिसबेड. नंदिनि! नाळॆये नीनु अत्यंत प्रियवार्तॆयन्नु केळुवॆ. विशोकळागु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +718,11 @@ Keeping the duties of a Kshatriya before him, thy brave son hath attained the en
 That which Partha hath vowed must be accomplished. It cannot be otherwise. That which is sought to be done by thy husband can never remain unaccomplished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थनु प्रतिज्ञॆमाडिदंतॆये नडॆयुत्तदॆ. अन्यथा अल्ल. निन्न गंडनु बयसिदुदु ऎंदू निष्फलवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् पार्थेन प्रतिज्ञातं तत् तथा न तदन्यथा।  
@@ -629,6 +750,11 @@ That which Partha hath vowed must be accomplished. It cannot be otherwise. That 
 Even if all human beings and snakes and Pisachas and all the wanderers of the night and birds, and all the gods and the Asuras, help the ruler of the Sindhus on the field of battle; he shall still, with them, cease to exist tomorrow.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ मनुष्यरु, पन्नगरु, पिशाचिगळु, रजनीचररु, पक्षिगळु, सुरासुररू कूड रणरंगदल्लि सेरि सिंधुराजनन्नु रक्षिसलु बंदरू बॆळिग्गॆ अवरॆल्लरॊडनॆयू अवनु उळियुवुदिल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि च मनुजपन्नगाः पिशाचा  
@@ -640,6 +766,11 @@ Even if all human beings and snakes and Pisachas and all the wanderers of the ni
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यदि मनुष्य, नाग, पिशाच, निशाचर, पक्षी, देवता और असुर भी रणक्षेत्रमें आये हुए सिंधुराज जयद्रथकी सहायताके लिये आ जायँ तो भी वह कल उन सहायकोंके साथ ही जीवनसे हाथ धो बैठेगा॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि प्रतिज्ञा पर्वदल्लि सुभद्राश्वासन ऎन्नुव ऐवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

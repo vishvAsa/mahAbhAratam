@@ -18,6 +18,11 @@ title_full = "017 मेरुपर्वतपर अमृतके लिय
 
 मेरुपर्वतपर अमृतके लिये विचार करनेवाले देवताओंको भगवान् नारायणका समुद्रमन्थनके लिये आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मेरु पर्वतदल्लि देवतॆगळ समालोचनॆ (1-10). नारायुणनु समुद्रवन्नु मथिसलु सूचिसुवुदु (11-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "017 मेरुपर्वतपर अमृतके लिय
 (Astika Parva continued)
 
 "Sauti said, 'O ascetic, about this time the two sisters saw approaching near, that steed of complacent appearance named Uchchaihsravas who was worshipped by the gods, that gem of steeds, who arose at the churning of the Ocean for nectar.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “तपोधन! इदे समयदल्लि ऒम्मॆ आ तंगियरिब्बरू अमृत मथन समयदल्लि हुट्टिद्द, सर्व देवगण पूजित, हृष्टरूपि, अनुत्तम अश्वरत्न, दिव्य, सर्वलक्षणलक्षित, श्रीमंत, सदा यौवनि, अश्वगळल्ले उत्तम, श्रेष्ठ, महौघबलशालि उच्छैश्रववु तम्म कडॆबरुत्तिरुवुदन्नु कंडरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +104,11 @@ _उग्रश्रवाजी कहते हैं—_ तपोधन! �
 Divine, graceful, perpetually young, creation's master-piece, and of irresistible vigour, it was blest with every auspicious mark.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौनकनु हेळिदनु: “हेगॆ मत्तु एकॆ देवतॆगळु अमृतवन्नु मथिसिदरु? महावीर महाद्युति अश्वराजनु ऎल्लि हुट्टिदनु? विवरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं तदमृतं देवैर्मथितं क्व च शंस मे।  
@@ -128,6 +143,15 @@ _शौनकजीने पूछा—_ सूतनन्दन! अब म�
 "Sauti said, 'There is a mountain named Meru, of blazing appearance, and looking like a heap of effulgence. The rays of the Sun falling on its peaks of golden lustre are dispersed by them. Decked with gold and exceedingly beautiful, that mountain is the haunt of the gods and the Gandharvas. It is immeasurable and unapproachable by men of manifold sins. Dreadful beasts of prey wander over its breasts, and it is illuminated by many divine life-giving herbs. It stands kissing the heavens by its height and is the first of mountains. Ordinary people cannot even think of ascending it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “अनुत्तम तेजोराशियागि प्रज्वलिसुत्तिरुव मेरु[^bmr_01_015_15_1] ऎंब पर्वतविदॆ. अदर उज्वल कांचन शृंगद मेलॆ बिद्द सूर्यकिरणगळु अल्लिंद हॊरबीळुत्तिद्दवु.
+
+[^bmr_01_015_15_1]: पुराणगळ प्रकार ऐदु शिखरगळुळ्ळ ई मेरु पर्वतवु भौतिक, पारमार्थिक मत्तु आध्यात्मिक प्रपंचगळ मध्य नाडि. इदु भूमंडल अंदरॆ ग्रह-नक्षत्रगळोपादियागि काणुव मंडलद मध्यदल्लिदॆ मत्तु सूर्य, ग्रह मंडलगळु मत्तु नक्षत्र मंडलगळु मेरु पर्वतवन्नु दिनक्कॊंदु बारि प्रदक्षिणॆ माडुत्तवॆ ऎंदु पुराणगळु तिळिसुत्तवॆ. मेरु पर्वतद शिखरदल्लि ब्रह्म मत्तु इतर देवतॆगळु वासिसुत्तारॆ.
+
+कांचनाभरण भूषित, देवगंधर्वसेवित, अप्रमेयवू अनाधृषवू आद अदु अधर्मिगळिगॆ काणदे इरुवंथहदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्वलन्तमचलं मेरुं तेजोराशिमनुत्तमम् ।  
@@ -158,6 +182,13 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्यौषधिगळिंद बॆळगुत्तिरुव आ महागिरिय उत्तुंग शिखरदल्लि घोर प्राणिगळु संचरिसुत्तिरुत्तवॆ.
+
+मनस्सिगू अगम्यवाद अदु अनेक नदी वृक्षगळन्नु हॊंदिदॆ मत्तु नाना पक्षिगळ सुमनोहर नाददिंद तुंबिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -197,6 +228,19 @@ _उग्रश्रवाजीने कहा—_ शौनकजी! म�
 <details><summary>Ganguli</summary>
 
 It is graced with trees and streams, and resounds with the charming melody of winged choirs. Once the celestials sat on its begemmed peak--in conclave. They who had practised penances and observed excellent vows for amrita now seemed to be eager seekers alter amrita (celestial ambrosia). Seeing the celestial assembly in anxious mood Nara-yana said to Brahman, 'Do thou churn the Ocean with the gods and the Asuras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंत कल्पदिंदलू ऎत्तर निंतिद्द अदर शुभ शिखरद मेलॆ महौजस सुररॆल्लरू सभॆयन्नु रचिसिद्दरु.
+
+अल्लि कुळितुकॊंडु तपोनियम संस्थित दिवौकसरु अमृतवन्नु हेगॆ पडॆयबहुदु ऎंदु परस्पररल्लि विचारिसुत्तिद्दरु[^bmr_01_015_15_2].
+
+[^bmr_01_015_15_2]: शिवांशसंभूत अत्रिपुत्र दुर्वास ऋषियु इंद्रनिगित्त शापवे समुद्रमथनक्कॆ मूलकारण. ऒम्मॆ दुर्वासनु विद्याधरियोर्वळिंद केळि पडॆद मंगळकर हारवॊंदन्नु देवेंद्रनिगॆ कॊडलु अवनु अदन्नु मदिसिद ऐरावतद कुंभस्थळदल्लिट्टनु. मददिंद कुरुडागिद्द ऐरावतवु आ हारवन्नु सॊंडिलिनिंद मूसि नॆलद मेलॆ ऎसॆयितु. अदन्नु नोडि कुपितनाद दुर्वासनु “निन्न त्रैलोक्यद संपत्तॆल्लवू नाशवागुत्तदॆ!” ऎंदु इद्रनिगॆ शपिसिदनु. इंद्रन संपत्तु नाशवागलु दैत्यरु देवतॆगळन्नु जयिसि स्वर्गद अधिकारवन्नु पडॆदुकॊंडरु. तम्म संपत्तु-बलगळन्नु हिंदॆ पडॆयलु श्री विष्णुवन्नु देवतॆगळु केळिकॊळ्ळलु नारायणनु अवरिगॆ क्षीरसागरवन्नु मथिसि अमृतवन्नु पडॆयुव उपायवन्नु सूचिसिदनु (विष्णुपुराण, अंश 1, अध्याय 9).
+
+मंत्रालोचनॆयल्लि तॊडगिद्द सुररॆल्लरन्नू मत्तु ब्रह्मनन्नू उद्देशिसि देव नारायणनु हेळिदनु:
+
+“देवतॆगळू असुररू ऒंदुगूडि महासागरवन्नु कडॆयलि. महा समुद्रवन्नु कडॆयुवाग अल्लि अमृतवु हुट्टुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -251,6 +295,11 @@ By doing so, amrita will be obtained as also all drugs and gems. O ye gods, chum
 So ends the seventeenth section in the Astika Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळे! सागरवन्नु कडॆयुवाग मॊदलु सर्व औषधिगळू, सर्वरत्नगळू मेल्बरुत्तवॆ. कॊनॆयल्लि अमृतवू दॊरॆयुत्तदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वौषधीः समावाप्य सर्वरत्नानि चैव ह।  
@@ -260,6 +309,11 @@ So ends the seventeenth section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘देवताओ! पहले समस्त ओषधियों, फिर सम्पूर्ण रत्नोंको पाकर भी समुद्रका मन्थन जारी रखो। इससे अन्तमें तुमलोगोंको निश्चय ही अमृतकी प्राप्ति होगी’॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि अमृतमंथनदल्लि हदिनैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

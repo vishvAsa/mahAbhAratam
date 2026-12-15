@@ -14,6 +14,11 @@ title_full = "037 दान-पात्रकी परीक्षा"
 
 दानपात्रकी परीक्षा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दानक्कॆ पात्ररादवर कुरितु भीष्मनु युधिष्ठिरनिगॆ तिळिसिदिदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "037 दान-पात्रकी परीक्षा"
 "Yudhishthira said, 'Which amongst these three persons, O grandsire, should be regarded as the best for making gifts unto, viz., one who is a thorough stranger, or one who is living with and who has been known to the giver for a long time, or one who presents himself before the giver, coming from a long distance?'
 
 "Bhishma said, 'All these are equal. The eligibility of some consists in their soliciting alms for performing sacrifices or for paying the preceptor's fee or for maintaining their spouses and children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! मॊदले परिचयविल्लदवनु अथवा बहुकालदिंद परिचयविद्दवनु इवरल्लि यारु दानक्कॆ पात्ररु? अथवा दूरदिंद आगमिसिद अभ्यागतनु दानक्कॆ पात्रने?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _युधिष्ठिरने पूछा—_ पितामह! दा�
 The eligibility of some for receiving gifts, consists in their following the vow of wandering over the earth, never soliciting anything but receiving when given.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “यारु यारु याव-यावुदन्नु केळुत्तारो अवॆल्लवन्नू कॊडुत्तेनॆ ऎंदु कॆलवरु उत्तम रहस्य व्रतवन्नु कैगॊंडिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रिया भवति केषांचिदुपांशुव्रतमुत्तमम् ।  
@@ -99,6 +114,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! कि�
 <details><summary>Ganguli</summary>
 
 We should also give unto one what one seeks. We should, however, make gifts without afflicting those that depend upon us. Even this is what we have heard. By afflicting one's dependants, one afflicts one's own self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ भृत्यवर्गक्कॆ पीडॆयन्नु तरदे दानमाडबेकॆंदु केळिद्देवॆ. भृत्यवर्गवन्नु पीडिसि दानमाडिदरॆ तन्नन्नु तानु अधोगतिगॆ इळिसिकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -134,6 +154,11 @@ The stranger,--one, that is, who has come for the first time,--should be regarde
 [^g13_13_37_2_n1]: I expand this verse. After kriya bhavati patratwam is understood. Kriya includes the diverse objects for which persons solicit alms or gifts. Upansuvratam is maunam parivrajyam.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलिनिंद परिचयविल्लदवनू, बहळ कालदिंद परिचयविद्दवनू, अथवा दूरदिंद आगमिसिद अभ्यागतनू दानक्कॆ पात्ररॆंदु तिळिदवरु तिळिदिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपूर्वं भावयेत् पात्रं यच्चापि स्याच्चिरोषितम्।  
@@ -164,6 +189,11 @@ The stranger,--one, that is, who has come for the first time,--should be regarde
 "Yudhishthira said, 'It is true that we should make gifts unto others without afflicting anyone and without doing violence to the ordinances of the scriptures. One should, however, correctly ascertain who the person is that should be regarded as a proper object for making gifts. He should be such that the gift itself, by being made over to him, may not grieve.' [^g13_13_37_3_n1]
 
 [^g13_13_37_3_n1]: It is said that food or other things, when given to an undeserving person, feels grief. What Yudhishthira asks is who the proper person is unto whom gifts may be made.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भृत्युवर्गदवर धर्मक्कॆ हिंसॆयागद रीतियल्लि दानमाडबेकॆंबुदु सरियागिये इदॆ. आदरॆ यारिगो दानवन्नित्तु संतापपडबारद रीतियल्लि दानक्कॆ पात्ररादवरन्नु तत्त्वतः तिळिदुकॊळ्ळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +231,11 @@ _युधिष्ठिरने पूछा—_ पितामह! कि�
 "Bhishma said, 'If the Ritwik, the Purohita, the preceptor, the Acharya, the disciple, the relative (by marriage), and kinsmen, happen to be possessed of learning and free from malice, then should they be deemed worthy of respect and worship.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ऋत्विजरु, पुरोहितरु, आचार्यरु, शिष्यरु, संबंधिगळु, बांधवरु मत्तु दोषदृष्टियिल्लद विद्वांसरु ऎल्लरू पूज्यरू मान्यरू आगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विक् पुरोहिताचार्याः शिष्यसम्बन्धिबान्धवाः ।  
@@ -231,6 +266,11 @@ _भीष्मजीने कहा—_ बेटा! ऋत्विक्, 
 Those persons that do not possess such qualifications cannot be regarded as worthy of gifts or hospitality. Hence, one should with deliberation examine persons with whom one comes into contact.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्यथा नडॆदुकॊळ्ळुववरु ऎल्लरू सत्क्रियॆगळिगॆ अर्हरल्ल. आदुदरिंद दानकॊडलु पुरुषरन्नु नित्यवू परीक्षिसुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽन्यथा वर्तमानाः सर्वे नार्हन्ति सत्क्रियाम्।  
@@ -258,6 +298,11 @@ Those persons that do not possess such qualifications cannot be regarded as wort
 Absence of wrath, truthfulness of speech, abstention from injury, sincerity, peacefulness of conduct, the absence of pride, modesty, renunciation, self-restraint, and tranquillity or contentment of soul, he in whom these occur by nature, and in whom there are no wicked acts, should be regarded as a proper object. Such a person deserves honours.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अक्रोध, सत्यवचन, अहिंसॆ, दम, आर्जव, अद्रोह, अतिमानविल्लदिरुवुदु, लज्जॆ, सहनॆ, तपस्सु, मनोनिग्रह इवॆल्लवू यारल्लि काणुत्तवॆयो मत्तु यारल्लि धर्मक्कॆ विरुद्धवाद कार्यगळु काणुवुदिल्लवो अंतवनु दानक्कू सत्कारक्कू उत्तम पात्रनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्रोधः सत्यवचनमहिंसा दम आर्जवम्।  
@@ -283,6 +328,11 @@ Absence of wrath, truthfulness of speech, abstention from injury, sincerity, pea
 <details><summary>Ganguli</summary>
 
 Whether the person he one who is well-known and familiar, or one who has come newly, whether he has not been seen before, if he happens to possess these qualifications, he should be regarded as worthy of honours and hospitality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगिरुववनु तुंबा समयदिंद जॊतॆगिरुववनागिद्दरू, आगताने आगमिसिद्दवनागिद्दरू – पूर्वपरिचय इल्लदिद्दरू अथवा पूर्वपरिचयविद्दरू – दानक्कॆ पात्रनॆंदु तिळिदु मन्निसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +363,11 @@ Whether the person he one who is well-known and familiar, or one who has come ne
 <details><summary>Ganguli</summary>
 
 He who denies the authority of the Vedas, or strives to show that the scriptures should be disregarded, or approves of all breaches or restraint in society,--simply brings about his own ruin (and should not be regarded as worthy of gifts).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदगळु प्रमाणवल्लवॆंदु तिळिदु शास्त्रगळन्नु उल्लंघिसि अव्यवस्थॆयिंद व्यवहरिसुवुदु ऎल्लकडॆ आत्मनाशकवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +410,11 @@ He who denies the authority of the Vedas, or strives to show that the scriptures
 That Brahmana who is vain of his learning, who speaks ill of the Vedas or who is devoted to the science of useless disputation, or who is desirous of gaining victory (in disputations) in assemblies of good men by disproving the reasons that exist for morality and religion and ascribing everything to chance, or who indulges in censuring and reproaching others or who reproves Brahmanas, or who is suspicious of all persons, or who is foolish and bereft of judgment, or who is bitter of speech, should be known to be as hateful as a dog. As a dog encounters others, barking the while and seeking to bite, such a person is even so, for he spends his breath in vain and seeks to destroy the authority of all the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नन्ने महापंडितनॆंदु भाविसिकॊंडु व्यर्थ तर्कशास्त्रवन्नाश्रयिसि वेदगळन्नु निंदिसुव, केळिदुदन्नु परीक्षिसिये तिळियबेकॆन्नुव निरर्थक तर्कदल्लि अनुरक्तनागिरुव, कार्य-कारणगळन्नु प्रधानवागिट्टुकॊंडु हेतुवादगळॊंदिगॆ महासभॆयल्लि सत्पुरुषरन्नु जयिसि अपमानिसुव, समंजस युक्तियु सिगदिद्दरॆ गट्टियागि कूगियादरू ऎदुराळियन्नु सोलिसलु बयसुव, ब्राह्मणर विषयदल्लि मर्यादॆयन्नु मीरि मातनाडुव, ऎल्लरल्लियू संदेहपडुव, बालकनंतॆ जवाब्दारियिल्लदे व्यवहरिसुव, कठोरवागि मातनाडुव मूर्खनन्नु नायियंतॆ अस्पृश्यनॆंदे तिळियबेकु. विद्वांसरु हागॆये भाविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवेत् पण्डितमानी यो ब्राह्मणो वेदनिन्दकः।  
@@ -387,6 +447,13 @@ That Brahmana who is vain of his learning, who speaks ill of the Vedas or who is
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॊसबरन्नु कंडॊडनॆये नायियु हेगॆ बॊगळलु मत्तु कच्चलु सिद्धवागुवुदो हागॆ अल्पज्ञानि कुपंडित कुतर्कियु शास्त्रज्ञरन्नु कंडॊडनॆये अवरु तिळिदिरुव ऎल्ल शास्त्रगळन्नू खंडिसलु बयसि वादिसलु सिद्धनागुत्तानॆ.
+
+श्रुति, स्मृति, इतिहास, पुराण मत्तु अरण्यगळन्नु तिळिदिरुव बहुज्ञ साराज्ञ पंडितरन्नु अनुसरिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +491,11 @@ That Brahmana who is vain of his learning, who speaks ill of the Vedas or who is
 Those practices that support society, the duties of righteousness, and all those acts which are productive of benefit to one's own self, should be attended to. A person that lives, attending to these, grows in prosperity for everlasting time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकयात्रॆयल्लि आत्महितवागिरुव धर्मद दृष्टियन्ने तळॆदिरबेकु. हीगॆ वर्तिसुव नरनु शाश्वतवागि अभिवृद्धि हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकयात्रा च द्रष्टव्या धर्मश्चात्महितानि च।  
@@ -458,6 +530,11 @@ By paying off the debt one owes to the deities by performing sacrifices, that to
 [^g13_13_37_4_n1]: All these acts should be performed with purity of intention and according to the ordinances of the scriptures. For example, sacrifices should not be performed with vanity or pride. The Vedas should not be studied without faith. Children should not be procreated from lust, etc.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ, ऋषिगळ, पितृगळ, विप्रर मत्तु ऐदनॆयदागि अतिथिगळ ऋणवन्नु तीरिसि अनुक्रमवागि विशुद्ध विनययुक्त कर्मगळन्नु माडुवुदरिंद गृहस्थनु यावागलू धर्मदिंद भ्रष्टनागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋणमुन्मुच्य देवानामृषीणां च तथैव च।  
@@ -469,6 +546,11 @@ By paying off the debt one owes to the deities by performing sacrifices, that to
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो यज्ञ-यागादि करके देवताओंके ऋणसे, वेदोंका स्वाध्याय करके ऋषियोंके ऋणसे, श्रेष्ठ पुत्रकी उत्पत्ति तथा श्राद्ध करके पितरोंके ऋणसे, दान देकर ब्राह्मणोंके ऋणसे और आतिथ्य सत्कार करके अतिथियोंके ऋणसे मुक्त होता है तथा क्रमशः विशुद्ध और विनययुक्त प्रयत्नसे शास्त्रोक्त कर्मोंका अनुष्ठान करता है, वह गृहस्थ कभी धर्मसे भ्रष्ट नहीं होता॥१७-१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि पात्रपरीक्षा ऎन्नुव मूवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

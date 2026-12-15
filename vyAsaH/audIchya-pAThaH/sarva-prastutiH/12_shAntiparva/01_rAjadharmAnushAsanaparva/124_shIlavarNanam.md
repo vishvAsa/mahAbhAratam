@@ -14,6 +14,11 @@ title_full = "124 इन्द्र और प्रह्लादकी क�
 
 इन्द्र और प्रह्लादकी कथा—शीलका प्रभाव, शीलके अभावमें धर्म, सत्य, सदाचार, बल और लक्ष्मीके न रहनेका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शीलद प्रभाव, शीलद अभावदिंद धर्म, सत्य, सदाचार, बल मत्तु लक्ष्मि – इवु इल्लवागुवुदर वर्णनॆयन्नु तिळिसुव इंद्र मत्तु प्रह्रादर संवाद (1-69).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "124 इन्द्र और प्रह्लादकी क�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'All persons on earth, O foremost of men, applaud virtuous behaviour. I have, however, great doubts with respect to this object of their praise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नरश्रेष्ठ! भुवियल्लि जनरु सदा मॊदलु धर्मद शीलवन्ने प्रशंसिसुत्तारॆ. इदर कुरितु नन्नल्लि महा संशयविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ नरश्रेष्ठ!
 If the topic be capable of being understood by us, O foremost of virtuous men, I desire to hear everything about the way in which virtuous behaviour can be acquired.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मभृतरल्लि श्रेष्ठ! ननगॆ तिळिदुकॊळ्ळलु शक्यविद्दरॆ ई शीलवु हेगॆ उपलब्धवागुत्तदॆ ऎन्नुवुदन्नु संपूर्णवागि केळलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि तच्छक्यमस्माभिर्ज्ञातुं धर्मभृतां वर।  
@@ -87,6 +102,11 @@ If the topic be capable of being understood by us, O foremost of virtuous men, I
 <details><summary>Ganguli</summary>
 
 How indeed, is that behaviour acquired, O Bharata! I desire to hear it. Tell me also, O foremost of speakers, what has been said to be the characteristics of that behaviour.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! मातनाडुववरल्लि श्रेष्ठ! नावु हेगॆ शीलवन्नु पडॆदुकॊळ्ळबहुदु? इदन्नु केळलु इच्छिसुत्तेनॆ. आ शीलद लक्षणवु एनु? ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +151,13 @@ How indeed, is that behaviour acquired, O Bharata! I desire to hear it. Tell me 
 Dhritarashtra said, 'Why dost thou grieve, O son!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मानद! महाराज! भारत! हिंदॆ इंद्रप्रस्थदल्लि सहोदररिंद कूडिद्द निन्न संपत्तन्नु मत्तु सभॆयल्लि नडॆद अपमानवन्नु नोडि संतप्तनाद दुर्योधननु कौरव सभॆयल्लि तन्न मनस्सिन आतंकवन्नु व्यक्तपडिसिदुदन्नु ऎल्लवन्नू केळु.
+
+निन्न सभॆयन्नू अनुत्तम समृद्धियन्नू नोडि दुर्योधननु ऎल्लरॊडनॆ आसीननागिद्द तंदॆगॆ निवेदिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा दुर्योधनेनेह धृतराष्ट्राय मानद।  
@@ -154,6 +181,11 @@ _भीष्मजीने कहा—_ दूसरोंको मान �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनादरो दुर्योधनन वचनवन्नु केळि कर्णसहितनागिद्द दुर्योधननिगॆ ई मातन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -185,6 +217,11 @@ _भीष्मजीने कहा—_ दूसरोंको मान �
 I desire to hear the cause in detail.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुत्र! नीनु याव कारणक्कागि परितपिसुत्तिरुवॆ? अदन्नु तत्त्वतः केळलु इच्छिसुत्तेनॆ. अदन्नु केळि उचितवॆनिसिदरॆ निन्नन्नु समाधानगॊळिसलु प्रयत्निसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं तप्यसे पुत्र श्रोतुमिच्छामि तत्त्वतः।  
@@ -204,6 +241,11 @@ _धृतराष्ट्र बोले—_ बेटा! तुम कि�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परपुरंजय! अवरल्लिरुवंतॆ निन्नल्लियू महदैश्वर्यविदॆ. निन्न ऎल्ल सहोदररू मित्ररू मत्तु संबंधिगळू निनगॆ किंकररागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -236,6 +278,11 @@ _धृतराष्ट्र बोले—_ बेटा! तुम कि�
 If after ascertaining the reason they appear to be adequate, I shall then endeavour to instruct thee. O subjugator of hostile towns, thou too hast obtained great affluence. All thy brothers are ever obedient to thee, as also all thy friends and relatives. Thou coverest thy limbs with the best robes. Thou eatest the richest food. Steeds of the best kind bear thee. Why then hast thou become pale and emaciated?' [^g12_12_124_3_n1]
 
 [^g12_12_124_3_n1]: Pisitaudanam is food mixed with pounded meat; a kind of Pilau, or, perhaps, Kabab.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम वस्त्रगळन्ने तॊडुत्तिरुवॆ. मांसद भोजनवन्ने उण्णुत्तिरुवॆ. श्रेष्ट तळिय आजानेय अश्वगळे निन्न रथवन्नु ऎळॆयुत्तवॆ. नीनु यावुदक्कागि शोकिसुत्तिरुवॆ पुत्र?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +321,11 @@ If after ascertaining the reason they appear to be adequate, I shall then endeav
 Duryodhana said, 'Ten thousands of high-souled Snataka Brahmanas daily eat at Yudhishthira's palace off plates of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “युधिष्ठिरन मनॆयल्लि हत्तु साविर महात्मा स्नातकरु चिन्नद पात्रॆगळल्लि भोजनमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दश तानि सहस्राणि स्नातकानां महात्मनाम्।  
@@ -303,6 +355,11 @@ Beholding his excellent mansion adorned with excellent flowers and fruit, his st
 Dhritarashtra said, 'If thou wishest, O sire, to win prosperity like that of Yudhishthira or that which is even superior to it, do thou then, O son, endeavour to be of virtuous behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानद! दिव्यपुष्पफलगळिंद कूडिद आ दिव्य सभॆयन्नु नोडि, तित्तिरपक्षिगळंतॆ चित्रवर्णद कल्माषजातिय कुदुरॆगळन्नू, विविध रत्नगळन्नू, अमित्र पांडवेयन इंद्रोपम शुभ महा संवृद्धियन्नु नोडि शोकिसुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा च तां सभां दिव्यां दिव्यपुष्पफलान्विताम्।  
@@ -329,6 +386,11 @@ Dhritarashtra said, 'If thou wishest, O sire, to win prosperity like that of Yud
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “मगू! नरव्याघ्र! पुत्रक! युधिष्ठिरनंतह अथवा अदक्किंतलू हॆच्चिन संपत्तन्नु इच्छिसुवॆयादरॆ शीलवंतनागु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +424,11 @@ _धृतराष्ट्रने कहा—_ तात! पुरुष�
 Without doubt, one may, by behaviour alone, conquer the three worlds. There is nothing impossible of attainment by persons of virtuous behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शीलदिंदले मूरू लोकगळन्नू गॆल्ललु शक्य ऎन्नुवुदरल्लि संशयविल्ल. शीलवंतरिगॆ लोकदल्लि यावुदन्नू गॆल्ललु असाध्यवॆनिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीलेन हि त्रयो लोकाः शक्या जेतुं न संशयः।  
@@ -387,6 +454,11 @@ Without doubt, one may, by behaviour alone, conquer the three worlds. There is n
 Mandhatri conquered the whole world in course of only one night, Janamejaya, in course of three; and Nabhaga, in course of seven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांधातनु ऒंदु रात्रियल्लियू, जनमेजयनु मूरु दिनगळल्लियू, नाभागनु एळु रात्रिगळल्लियू ई पृथ्वियन्नु पडॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकरात्रेण मान्धाता त्र्यहेण जनमेजयः।  
@@ -410,6 +482,13 @@ Mandhatri conquered the whole world in course of only one night, Janamejaya, in 
 <details><summary>Ganguli</summary>
 
 All these kings were possessed of compassion and of virtuous behaviour. For this reason the earth came to them of their own accord, won over by their virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई पार्थिवरॆल्लरू शीलवंतरू दमान्वितरू आगिद्दरु. अवर गुणमौल्यगळिंदले क्रयिसल्पट्ट वसुधॆयु तानागिये अवरिगॆ ऒलिदु बंदळु. [^bmr_12_124_124_1]
+
+[^bmr_12_124_124_1]: दयान्विताः (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +556,13 @@ _दुर्योधनने पूछा—_ भारत! जिसके �
 "'Dhritarashtra said, 'In this connection, the following old narrative is cited. It was formerly recited by Narada on the subject of virtuous behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद नारदनु हिंदॆ शीलद कुरितु हेळिदुदन्नु उदाहरिसुत्तारॆ. [^bmr_12_124_124_2]
+
+[^bmr_12_124_124_2]: इदक्कॆ मॊदलु ई ऒंदु श्लोकविदॆ: दुर्योधन उवाच: कथं तत्प्राप्यते शीलं श्रोतुमिच्छामि भारत। येन शीलेन तैः प्राप्ता क्षिप्रमेव वसुंधरा।। धृतराष्ट्र उवाच: (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -500,6 +586,11 @@ _धृतराष्ट्र बोले—_ भरतनन्दन! इ�
 <details><summary>Ganguli</summary>
 
 In days of yore, the Daitya Prahlada, by the merit of his behaviour, snatched from the high-souled Indra his sovereignty and reduced the three worlds to subjection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रह्रादनु महात्म महेंद्रन राज्यवन्नु अपहरिसिदनु. शीलवन्नु आश्रयिसि आ दैत्यनु त्रैलोक्यवन्नू वशीकरिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -533,6 +624,11 @@ In days of yore, the Daitya Prahlada, by the merit of his behaviour, snatched fr
 Sukra then, with joined hands, approached Vrihaspati. Possessed of great wisdom, the chief of the celestials addressed the great preceptor, saying, 'I desire thee to tell me what is the source of felicity. Thus addressed, Vrihaspati said unto him that Knowledge (leading to emancipation) is the source of the highest felicity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शक्रनु कैमुगिदु बृहस्पतिय बळिसारि “महाप्राज्ञ! श्रेयद साधनॆयन्नु तिळियबयसुत्तेनॆ” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बृहस्पतिं शक्रः प्राञ्जलिः समुपस्थितः।  
@@ -556,6 +652,11 @@ Sukra then, with joined hands, approached Vrihaspati. Possessed of great wisdom,
 <details><summary>Ganguli</summary>
 
 Indeed, Vrihaspati indicated Knowledge to be the source of supreme felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! आग बृहस्पतियु अवनिगॆ परम श्रेयस्सिन साधनद कुरितु भगवान् देवेंद्रनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -588,6 +689,11 @@ Indeed, Vrihaspati indicated Knowledge to be the source of supreme felicity.
 Indra, however, once more asked him as to whether there was anything higher than that.
 
 "Vrihaspati said, 'There is something, O son, that is still higher.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“इदे श्रेयस्सिन उपायवु” ऎंदु बृहस्पतियु हेळिदनु. इंद्रनादरो पुनः “इदक्किंतलू हॆच्चिन श्रेयस्सु यावुदरिंद उंटागुत्तदॆ?” ऎंदु प्रश्निसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -625,6 +731,11 @@ Indra, however, once more asked him as to whether there was anything higher than
 The high-souled Bhargava (Usanas) will instruct thee better. Repair to him, blessed be thou, and enquire of him, O chief of the celestials!' Possessed of great ascetic merit and endued with great splendour, the chief of the celestials then repaired to Bhargava and obtained from him with a ratified heart, a knowledge of what was for his great good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतियु हेळिदनु: “अय्या! पुरंदर! इदक्किंतलू विशेष ज्ञानवु महात्म भार्गवनल्लिदॆ. अवनल्लिगॆ होगु. निनगॆ मंगळवागलि””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशेषोऽस्ति महांस्तात भार्गवस्य महात्मनः।  
@@ -648,6 +759,11 @@ _बृहस्पतिने कहा—_ तात! सुरश्रे�
 <details><summary>Ganguli</summary>
 
 Obtaining the permission of the high-souled Bhargava, the performer of a hundred sacrifices once more asked the sage as to whether there was anything higher (as the means for the acquisition of felicity) than what the sage had already told him. The omniscient Bhargava said, 'The high-souled Prahlada has better knowledge.' Learning this, Indra became highly delighted. The chastiser of Paka, possessed of great intelligence, assumed the form of a Brahmana, and repairing to Prahlada, asked him, saying, 'I desire to hear what conduces to felicity. Prahlada answered the Brahmana, saying, 'O chief of regenerate ones, I have no time, being wholly occupied in the task of ruling the three worlds, I cannot, therefore, instruct thee.' The Brahmana said, 'O king, when thou mayst have leisure, I desire to listen to thy instructions about what course of conduct is productive of good. At this answer, king Prahlada. became delighted with that utterer of Brahma. Saying, 'So be it!' he availed of a favourable opportunity for imparting to the Brahmana the truths of knowledge.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “अनंतर तनगॆ श्रेयवागुवुदर कुरित ज्ञानवन्नु पडॆयलु परमद्युति इंद्रनु पुनः भार्गवन बळि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -677,6 +793,11 @@ The Brahma na duly observed towards Prahlada the conduct which a disciple should
 "Prahlada said, 'I do not, O regenerate one, feel any pride in consequence of my being a king, nor do I cherish any hostile feelings towards the Brahmanas. On the other hand, I accept and follow the counsels of policy they declare unto Me based upon the teachings of Sukra. In complete trustfulness they say unto me what they wish to say, and restrain me from courses that are unrighteous or improper. I am ever obedient to the teachings of Sukra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म भार्गवनिंद उपदेशवन्नु पडॆद शतक्रतुवु इन्नू श्रेयस्करवादुदन्नु पुनः केळलु शुक्रनु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनापि समनुज्ञातो भार्गवेण महात्मना।  
@@ -696,6 +817,11 @@ The Brahma na duly observed towards Prahlada the conduct which a disciple should
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ भार्गवनादरो हेळिदनु: “महात्मा प्रह्रादनिगॆ श्रेयस्साधन विषयदल्लि नानु हेळिरुवुदक्किंतलू विशेष ज्ञानविदॆ” ऎंदनु. अदन्नु केळि इंद्रनु हृष्टनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +849,11 @@ _तब सर्वज्ञ शुक्राचार्यने कहा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग पाकशासननु ब्राह्मणनागि प्रह्रादनल्लिगॆ होगि “मेधवी! शेयवादुदन्नु तिळियलु इच्छिसुत्तेनॆ” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ततो ब्राह्मणो भूत्वा प्रह्रादं पाकशासनः।  
@@ -748,6 +879,11 @@ _तब सर्वज्ञ शुक्राचार्यने कहा�
 I wait upon and serve the Brahmanas and my seniors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रह्रादनादरो विप्रनिगॆ “द्विजर्षभ! त्रैलोक्यद राज्यभारदल्लि सत्कनागिरुव ननगॆ निनगॆ उपदेशिसिसलु ऒंदु क्षणवू दॊरॆयुत्तिल्ल” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रह्रादस्त्वब्रवीद् विप्रं क्षणो नास्ति द्विजर्षभ।  
@@ -767,6 +903,11 @@ _प्रह्लादने ब्राह्मणसे कहा—_ ‘
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग ब्राह्मणनु ई मातन्नाडिदनु: “यावाग निनगॆ उपदेशिसलु समयवु सिगुवुदो आवागले निन्निंद उपदेशवन्नु पडॆयलु इच्छिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -798,6 +939,11 @@ _यह सुनकर ब्राह्मणने कहा—_ ‘रा�
 I bear no malice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनाडिदुदक्कॆ प्रीतनाद राजा प्रह्रादनु हागॆये आगलॆंदु शुभ कालदल्लि अवनिगॆ ज्ञानतत्त्ववन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रीतोऽभवद् राजा प्रह्रादो ब्रह्मवादिनः।  
@@ -817,6 +963,11 @@ I bear no malice.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनादरो प्रह्रादन विषयदल्लि यथान्यायवाद अनुत्तम गुरुवृत्तियन्ने इट्टुकॊंडु अवन मनस्सु इच्छिसिदंतॆ सर्वभावदिंद अवन सेवॆयन्नु माडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -844,6 +995,11 @@ I bear no malice.
 I am of righteous soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनेक बारि अवनल्लि “अरिंदम! धर्मज्ञ! निनगॆ त्रैलोक्यराज्यवु दॊरकिदुदर कारणवन्नु ननगॆ तिळिसु” ऎंदु केळुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृष्टश्च तेन बहुशः प्राप्तं कथमनुत्तमम्।  
@@ -869,6 +1025,15 @@ _ब्राह्मणने प्रह्लादसे बारंब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रह्रादनु हेळिदनु: “द्विजश्रेष्ठ! राजनागिद्देनॆंदु नानु ऎंदू अभिमानपडुवुदिल्ल. अय्या! द्विजरु हेळिदुदन्नु संयमदिंद केळुत्तेनॆ मत्तु अदरंतॆ माडुत्तेनॆ. [^bmr_12_124_124_3] [^bmr_12_124_124_4]
+
+[^bmr_12_124_124_3]: द्विजान्विप्र (भारत दर्शन).
+
+[^bmr_12_124_124_4]: काव्यानि (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -902,6 +1067,11 @@ _प्रह्लादने कहा—_ विप्रवर! ‘मै�
 I have conquered wrath. I am self-restrained, and all my senses are under my control.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु नन्नल्लि विश्वासवन्निट्टु मातनाडुत्तारॆ. नन्नन्नु सदा नियंत्रिसुत्तारॆ. शुक्ररु हेळिरुव नीतिशास्त्रानुसारवागि नडॆयुत्तिरुव, ब्राह्मणर शुश्रूषॆयल्लिये निरतरागिरुव, अवर अनुग्रहदिंदले दोषदृष्टियिल्लद, धर्मात्मनाद, क्रोधवन्नु जयिसिरुव, मनस्सन्नू मत्तु इंद्रियगळन्नू वशपडिसिकॊंडिरुव नन्नन्नु नियंतृगळाद ब्राह्मणरु – जेनु हुळुगळु पुष्परसवन्नु तंदु जेनुगूडिनल्लि सिंपडिसुवंतॆ – शास्त्रदिंद उद्धृतवाद वाक्यगळिंद सिंपडिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते विश्रब्धाः प्रभाषन्ते संयच्छन्ति च मां सदा।  
@@ -930,6 +1100,11 @@ I have conquered wrath. I am self-restrained, and all my senses are under my con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु हेळुव श्रेष्ठवाद नीतिविद्यॆगळ रसवन्नु नानु यावागलू आस्वादिसुत्तिरुत्तेनॆ. अदर फलवागिये ननगॆ चंद्रनु नक्षत्रगळन्नु अनुशासनमाडुवंतॆ स्वजातियवरन्नु अनुशासन माडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -961,6 +1136,11 @@ I have conquered wrath. I am self-restrained, and all my senses are under my con
 These regenerate ones that are my instructors pour beneficial instructions upon me like bees dropping honey into the cells of their comb.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणर मुखदिंद हॊरडुव शुक्रनीतिवाक्यगळे ई भूमंदलदल्लि अमृतवागिवॆ. सर्वोत्तम नेत्रगळागिवॆ. शुक्रनीतियन्नु केळि अदक्कनुसारवागि वर्तिसबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् पृथिव्याममृतमेतच्चक्षुरनुत्तमम् ।  
@@ -990,6 +1170,11 @@ I taste the nectar dropped by those learned men, and like the Moon among the con
 "The Brahmana said, 'If, the king, thou hast been gratified with me and if thou wishest to do what is agreeable to me, I desire then to acquire thy behaviour. Even this is the boon that I solicit. At this, though delighted, Prahlada became filled with a great fear. Indeed, when this boon was indicated by the Brahmana, the Daitya chief thought the solicitor could not be a person of ordinary energy. Wondering much, Prahlada at last said, 'Let it be so.' Having, however, granted the boon, the Daitya chief became filled with grief. The Brahmana, having received the boon, went away, but Prahlada, O king, became penetrated by a deep anxiety and knew not what to do. While the Daitya chief sat brooding over the matter, a flame of light issued out of his body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “”इदे श्रेयस्सिन मार्ग” ऎंदु प्रह्रादनु ब्रह्मवादिनिगॆ हेळिदनु. अनंतर तन्न शुश्रूषॆयन्नु माडुत्तिद्दवनिगॆ दैत्येंद्रनु पुनः हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावच्छ्रेय इत्याह प्रह्रादो ब्रह्मवादिनम्।  
@@ -1009,6 +1194,11 @@ I taste the nectar dropped by those learned men, and like the Moon among the con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“द्विजसत्तम! निन्न गुरुशुश्रूषावृत्तियिंद नानु प्रीतनागिद्देनॆ. निनगॆ मंगळवागलि. वरवन्नु केळु. कॊडुत्तेनॆ. अदरल्लि संशयविल्लदिरलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1036,6 +1226,11 @@ I taste the nectar dropped by those learned men, and like the Moon among the con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ द्विजनु “कॊट्टायितु” ऎंदु मात्र हेळिदनु. प्रह्रादनादरो प्रीतनागि “वरवन्नु स्वीकरिसु” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतमित्येव दैत्येन्द्रमुवाच स च वै द्विजः।  
@@ -1061,6 +1256,11 @@ I taste the nectar dropped by those learned men, and like the Moon among the con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “राजन्! ऒंदु वेळॆ नीनु नन्नमेलॆ प्रसन्ननागिद्दरॆ मत्तु नन्न हितवन्नु बयसुवॆयादरॆ नानु निन्न शीलवन्नु पडॆयलु इच्छिसुत्तेनॆ. अदे नन्न वरवु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि राजन् प्रसन्नस्त्वं मम चेदिच्छसि प्रियम्।  
@@ -1080,6 +1280,11 @@ _ब्राह्मण बोला—_ राजन्! यदि आप प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “आग प्रीतनाद दैत्येंद्रनिगॆ महा भयवू उंटायितु. वरवन्नु केळुत्तिरुव विप्रनु अल्पतेजस्वियल्ल ऎंदु तिळिदु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1111,6 +1316,11 @@ _ब्राह्मण बोला—_ राजन्! यदि आप प
 It had a shadowy form of great splendour and huge proportions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विस्मितनाद प्रह्रादनु हागॆये आगलि ऎंदु विप्रनिगॆ वरवन्नित्तु दुःखान्वितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति स प्राह प्रह्रादो विस्मितस्तदा।  
@@ -1131,6 +1341,11 @@ It had a shadowy form of great splendour and huge proportions.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वरवन्नु कॊट्टनंतर विप्रनु हॊरटुहोदनु. आग प्रह्रादनिगॆ महा चिंतॆयुंटायितु. योचिसतॊडगिदनु. आदरॆ आ महाराजनु यावुदे निश्चयक्कू बरलु साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्ते वरे गते विप्रे चिन्ताऽऽसीन्महती तदा।  
@@ -1150,6 +1365,11 @@ It had a shadowy form of great splendour and huge proportions.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! महाद्युते! हागॆ चिंतिसुत्तिरुवाग अवन शरीरदिंद छायारूपदल्लिद्द तेजस्सु मूर्तिमत्तागि रूपगॊंडु हॊरबंदितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1176,6 +1396,11 @@ It had a shadowy form of great splendour and huge proportions.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाकायनन्नु प्रह्रादनु “नीनु यारु?” ऎंदु प्रश्निसिदनु. अदु उत्तरिसितु: “नानु शील. निन्नन्नु त्यजिसि होगुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमपृच्छन्महाकायं प्रह्रादः को भवानिति।  
@@ -1201,6 +1426,11 @@ It had a shadowy form of great splendour and huge proportions.
 Prahlada asked the form, saying, 'Who art thou?' The form answered, saying, 'I am the embodiment of thy Behaviour. Cast off by thee I am going away. I shall henceforth, O king, dwell in that faultless and foremost of Brahmanas who had become thy devoted disciple.' Having said these words, the form disappeared and soon after entered the body of Sakra. After the disappearance of that form, another of similar shape issued out of Prahlada's body. The Daitya chief addressed it, saying, 'Who art thou?' The form answered, saying, 'Know me, O Prahlada, for the embodiment of Righteousness. I shall go there where that foremost of Brahmanas is, for, O chief of the Daityas, I reside there where Behaviour dwells.' Upon the disappearance of Righteousness, a third form, O monarch, blazing with splendour, issued out of the body of the high souled Prahlada. Asked by Prahlada as to who he was, that form possessed of great effulgence answered, saying, 'Know, O chief of the Daityas, that I am Truth. I shall leave thee, following the way of Righteousness.' After Truth had left Prahlada, following in the wake of Righteousness, another great person issued out of Prahlada's body. Asked by the Daityas king, the mighty being answered, 'I am the embodiment of Good deeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लि शिष्यवृत्तियन्नु अवलंबिसि एकाग्रचित्तनागि अनुदिनवू निन्न सेवॆगैयुत्तिद्द निष्कळंक द्विजश्रेष्ठन शरीरदल्लि वासिसुत्तेनॆ.” हीगॆ हेळि अवनु अंतर्हितनागि शक्रनन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् द्विजोत्तमे राजन् वत्स्याम्यहमनिन्दिते।  
@@ -1223,6 +1453,13 @@ Prahlada asked the form, saying, 'Who art thou?' The form answered, saying, 'I a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ तेजस्सु हॊरटु होगलु अंतहुदे रूपद इन्नॊंदु तेजस्सु अवन शरीरदिंद हॊरहॊरटितु. “नीनु यारु” ऎंदु अदक्कू अवनु केळिदनु.
+
+“प्रह्राद! नन्नन्नु धर्मवॆंदु तिळि. आ द्विजसत्तमनु ऎल्लिरुवनो अल्लिगॆ होगुत्तिद्देनॆ. दैत्येंद्र! ऎल्लि शीलविरुवुदो अल्लि नानू इरुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1260,6 +1497,11 @@ Prahlada asked the form, saying, 'Who art thou?' The form answered, saying, 'I a
 Know, O Prahlada, that 1 live there where Truth lives.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग इन्नॊंदु प्ज्वलिसुत्तिरुव तेजस्सु महात्म प्रह्राद शरीरदिंद हॊरहॊरटितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽपरो महाराज प्रज्वलन्निव तेजसा ॥ ५१ ॥  
@@ -1285,6 +1527,11 @@ Know, O Prahlada, that 1 live there where Truth lives.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु यारॆंदु केळलु, आ महाद्युतियु हेळिदनु: “असुरेंद्र! नानु सत्य. धर्मविरुवल्लिगॆ होगुत्तिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1316,6 +1563,11 @@ Know, O Prahlada, that 1 live there where Truth lives.'
 <details><summary>Ganguli</summary>
 
 After this one had left Prahlada, another being came out, uttering loud and deep cries.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु धर्म पुरुषनन्नु अनुसरिसि होद नंतर इन्नॊब्ब पुरुषनु प्रह्रादनिंद हॊरबंदनु. आ महात्मनन्नू केळलु अवनु “प्रह्राद! नन्नन्नु सदाचारनॆंदु तिळि. ऎल्लि सत्यविरुत्तदॆयो अल्लि नानिरुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1352,6 +1604,11 @@ After this one had left Prahlada, another being came out, uttering loud and deep
 Addressed by Prahlada, he answered, 'Know that I am Might. I dwell there where Good deeds are.' 'Having said these words, Might went away to that place whither Good deeds had gone. After this, a goddess of great effulgence issued out of Prahlada's body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अवनु हॊरटुहोद नंतर प्रह्रादन शरीदिंद महाश्वेतनॊब्बनु हॊरबंदनु. अवनन्नु केळलु अवनु “नन्नन्नु बलवॆंदु तिळि. सदाचारविरुवल्लि होगुत्तिद्देनॆ” ऎंदु हेळि अवनु सदाचारविरुवल्लिगॆ हॊरटु होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् गते महाशब्दः शरीरात् तस्य निर्ययौ।  
@@ -1378,6 +1635,13 @@ Addressed by Prahlada, he answered, 'Know that I am Might. I dwell there where G
 <details><summary>Ganguli</summary>
 
 The Daitya chief asked her and she answered him saying that she was the embodiment of Prosperity, adding, 'I dwelt in thee, O hero, O thou of prowess incapable of being baffled!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर प्रभामयियाद देवियु अवन शरीरदिंद हॊरहॊरटळु. दैत्येंद्रनु अवळन्नु केळलु अवळु श्रीयॆंदु हेळिदळु.
+
+“वीर! निन्न सत्यपराक्रमगळल्लि नानु वासिसिकॊंडिद्दॆ. ईग नानु निन्नन्नु त्यजिसि होगुत्तिद्देनॆ. बलवु इरुवल्लि नानू इरुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1418,6 +1682,11 @@ The Daitya chief asked her and she answered him saying that she was the embodime
 Cast off by thee, I shall follow in the wake of Might.' The high-souled Prahlada, penetrated, with great fear, once more asked the goddess, saying, 'Where dost thou go, O goddess, O thou that dwellest amid lotuses? Thou art ever devoted to truth, O goddess, and thou art the first of deities. Who is that foremost of Brahmanas (who was my disciple)? I desire to know the truth.' [^g12_12_124_10_n1]
 
 [^g12_12_124_10_n1]: The asker wishes to rob Prahlada of his conduct.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महात्म प्रह्रादनिगॆ भयवुंटायितु. अवळन्नु पुनः केळिदनु: “कमलालये! नीनु नन्नन्नु बिट्टु ऎल्लिगॆ होगुत्तिरुवॆ? नीनु सत्यव्रतॆ. देवी! नीनु लोकद परमेश्वरियु. आ ब्राह्मणश्रेष्ठनु यारु ऎन्नुवुदन्नु तत्त्ववागि केळबयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1461,6 +1730,11 @@ Cast off by thee, I shall follow in the wake of Might.' The high-souled Prahlada
 The goddess of Prosperity said, 'Devoted to the vow of Brahmacharya, that Brahmana who was instructed by thee was Sukra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीयु हेळिदळु: “प्रभो! नीनु उपदेशवन्नित्त आ ब्रह्मचारियु शक्रनु. त्रैलोक्यगळल्लिरुव ऐश्वर्यवन्नु निन्निंद अपहरिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शक्रो ब्रह्मचारी यस्त्वत्तश्चैवोपशिक्षितः।  
@@ -1480,6 +1754,11 @@ _लक्ष्मीने कहा—_ प्रभो! तुमने ज�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! शीलदिंदले नीनु लोकगळॆल्लवन्नू गॆद्दिद्दॆ. प्रभो! अदन्नु तिळिद महेंद्रनु निन्न शीलवन्नु अपहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1504,6 +1783,11 @@ _लक्ष्मीने कहा—_ प्रभो! तुमने ज�
 <details><summary>Ganguli</summary>
 
 O puissant one, he robbed thee of that sovereignty which thou hadst over the three worlds. O righteous one, it was by thy behaviour that thou hadst reduced the three worlds to subjection. Knowing this, the chief of the celestials robbed thee of thy behaviour. Righteousness and Truth and Good deeds and Might and myself, O thou of great wisdom, all have our root verily in Behaviour.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! धर्म, सत्य, सदाचार, बल मत्तु ननगॆ कूड शीलवे मूलवु. अदरल्लि संशयविल्ल.”””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1540,6 +1824,13 @@ O puissant one, he robbed thee of that sovereignty which thou hadst over the thr
 "Dhritarashtra said, 'Those means were indicated by the high-souled Prahlada while discoursing unto Indra. Listen, however, O ruler of men, as how in brief Behaviour may be acquired. Abstention from injury, by act, thought, and word, in respect of all creatures, compassion, and gift, constitute behaviour that is worthy of praise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “युधिष्ठिर! श्रीयॊंदिगॆ ऎल्लरू प्रह्रादनन्नु बिट्टु हॊरटु होदरु ऎंदु हेळिद तंदॆगॆ दुर्योधननु पुनः हेळिदनु:
+
+“कौरवनंदन! शीलद तत्त्ववन्नु तिळियलु बयसुत्तेनॆ. शीलवन्नु पडॆदुकॊळ्ळुव उपायवन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा गता श्रीस्तु ते च सर्वे युधिष्ठिर।  
@@ -1566,6 +1857,11 @@ _भीष्मजी कहते हैं—_ ‘युधिष्ठिर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “नराधिप! इदर उपायवन्नु हिंदॆये महात्म प्रह्रादनु हेळिद्दनु. शीलवन्नु पडॆदुकॊळ्ळुव उपायवन्नु संक्षिप्तवागि केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1599,6 +1895,11 @@ _धृतराष्ट्रने कहा—_ नरेश्वर! श�
 That act or exertion by which others are not benefited, or that act in consequence of which one has to feel shame, should never be done.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनिंदागली, मातिनिंदागली, कर्मगळिंदागली सर्व भूतगळल्लि द्रोहवन्नॆसगदे इरुवुदु, सर्वभूतगळल्लियू दयापरनागिरुवुदु, मत्तु दान इवन्नु शीलवॆंदु प्रशंसिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्रोहः सर्वभूतेषु कर्मणा मनसा गिरा।  
@@ -1622,6 +1923,11 @@ That act or exertion by which others are not benefited, or that act in consequen
 <details><summary>Ganguli</summary>
 
 That act, on the other hand, should be done in consequence of which o tie may win praise in society.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याव कर्म-पौरुषगळु इतररिगॆ हितवन्नुंटुमाडुवुदिल्लवो मत्तु यावुदन्नु माडुवुदरिंद नाचिकॆपट्टुकॊळ्ळबेकागुवुदो अवुगळन्नु ऎंदू माडबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1649,6 +1955,11 @@ That act, on the other hand, should be done in consequence of which o tie may wi
 O best of the Kurus, I have now told thee in brief as to what Behaviour is.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! यावुदन्नु माडिदरॆ अदन्नु संसदियल्लि श्लाघनीयवागुत्तदॆयो आ कर्मवे शील. इदन्नु संक्षिप्तवागि हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्तु कर्म तथा कुर्याद् येन श्लाघ्येत संसदि।  
@@ -1674,6 +1985,11 @@ O best of the Kurus, I have now told thee in brief as to what Behaviour is.
 If O king, persons of wicked behaviour do ever win prosperity, they do not enjoy it long, O son, and are seen to be exterminated by the root.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःशीलरादवरू कॆलवॊम्मॆ राज्यश्रीयन्नु पडॆदुकॊळ्ळबहुदु. आदरॆ अवरु आ संपत्तन्नु हॆच्चुकाल उपभोगिसुवुदिल्ल. समूलवागि नाशहॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यप्यशीला नृपते प्राप्नुवन्ति श्रियं क्वचित्।  
@@ -1697,6 +2013,11 @@ If O king, persons of wicked behaviour do ever win prosperity, they do not enjoy
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra continued, 'Knowing all this truly, do thou, O son, be of good behaviour, if thou desirest to obtain prosperity greater than that of Yudhishthira.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! इदन्नु तत्त्वतः तिळिदुकॊंडु शीलवंतनागु. आग मगू नीनु बयसुव युधिष्ठिरनक्किंतलू हॆच्चिन संपत्तन्नु पडॆदुकॊळ्ळुत्तीयॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1736,6 +2057,11 @@ If O king, persons of wicked behaviour do ever win prosperity, they do not enjoy
 "Bhishma continued, 'Even this was what king Dhritarashtra said unto his son. Do thou act according, to these instructions, O son of Kunti, and thou wilt then surely obtain their fruit.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नराधिप! कौंतेय! हीगॆ धृतराष्ट्रनु पुत्रनिगॆ हेळिदनु. इदन्नु माडु. अदर फलवन्नु पडॆदुकॊळ्ळुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कथितवान् पुत्रे धृतराष्ट्रो नराधिपः।  
@@ -1745,6 +2071,11 @@ If O king, persons of wicked behaviour do ever win prosperity, they do not enjoy
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ कुन्तीनन्दन! राजा धृतराष्ट्रने अपने पुत्रको यह उपदेश दिया था। तुम भी इसका आचरण करो, इससे तुम्हें भी वही फल प्राप्त होगा॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि शीलवर्णन ऎन्नुव नूराइप्पत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

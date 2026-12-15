@@ -14,6 +14,11 @@ title_full = "051 राजा नहुषका एक गौके मोल�
 
 राजा नहुषका एक गौके मोलपर च्यवन मुनिको खरीदना, मुनिके द्वारा गौओंका माहात्म्य-कथन तथा मत्स्यों और मल्लाहोंकी सद्‌गति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“मीनुगळॊंदिगॆ नन्नन्नु इवरिंद केळि खरीदिसु” ऎंदु च्यवननु नहुषनिगॆ हेळिद्दुदु (1-5). च्यवनन सरियाद मौल्यद कुरितु नहुष-च्यवनर संवाद (6-13). गोविगॆ बॆलॆकट्टलागुवुदिल्लवादुदरिंद गोवे च्यवनन मौल्यवॆंदु ओर्व मुनिय सहायदिंद निर्धरिसि नहुषनु बॆस्तरिगॆ गोवन्नु नीडिदुदु (14-25). च्यवननु गोविन महात्मॆयन्नु तिळिसि, आश्रमक्कॆ तॆरळिदुदु (26-48).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "051 राजा नहुषका एक गौके मोल�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'King Nahusha hearing the pass to which Chyavana was reduced, quickly proceeded to that spot accompanied by his ministers and priest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “च्यवनन आ अवस्थॆयन्नु केळिद नहुषनादरो तन्न अमात्य-पुरोहितरन्नॊडगूडिकॊंडु त्वरॆमाडि अल्लिगॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ Having cleansed himself duly, the king, with joined palms and concentrated atten
 "Chyavana said, 'A thousand coins cannot represent my price.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यथान्यायवागि शुचिमाडिकॊंडु अंजलीबद्धनागि नृपनु महात्म च्यवननिगॆ तन्न परिचय माडिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शौचं कृत्वा यथान्यायं प्राञ्जलिः प्रयतो नृपः।  
@@ -95,6 +110,11 @@ Having cleansed himself duly, the king, with joined palms and concentrated atten
 <details><summary>Ganguli</summary>
 
 The question depends upon your discretion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! राजन पुरोहितनू कूड देवकल्प महाभाग सत्यव्रत च्यवननन्नु अर्चिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +147,11 @@ The question depends upon your discretion.
 Give them a fair value, settling with thy own intelligence what it should be.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नहुषनु हेळिदनु: “भगवन्! निनगॆ प्रियवाद एनन्नु माडबेकु. अदन्नु ननगॆ हेळबेकु. दुष्करवॆनिसिद्दरू अवॆल्लवन्नू माडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करवाणि प्रियं किं ते तन्मे ब्रूहि द्विजोत्तम।  
@@ -151,6 +176,11 @@ _तत्पश्चात् राजा नहुष बोले—_ द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “बहळ श्रमपट्टु ई बॆस्तरु नन्नन्नु मेलक्कॆ ऎळॆदिद्दारॆ. मीनुगळॊंदिगॆ नन्नन्नु इवरिंद केळि खरीदिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -182,6 +212,11 @@ _च्यवनने कहा—_ राजन्! मछलियोंस�
 "Nahusha said, 'Let, O learned Brahmana, a hundred thousand coins be given unto these Nishadas. Shall this be thy price, O holy one, or dost think otherwise?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नहुषनु हेळिदनु: “पुरोहित! भगवान् भृगुनंदननु हेळिदंतॆ इवरन्नु कॊंडुकॊळ्ळलु बॆस्तरिगॆ सहस्र नाण्यगळन्नु कॊडि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रं दीयतां मूल्यं निषादेभ्यः पुरोहित।  
@@ -210,6 +245,11 @@ _तब नहुषने अपने पुरोहितसे कहा—
 <details><summary>Ganguli</summary>
 
 "Chyavana said, 'I should not be purchased for a hundred thousand coins, O best of monarchs! Let a proper price be given unto them. Do thou consult with thy ministers.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “नृप! सहस्र नाण्यगळिगॆ नानु सिगतक्कवनल्ल. नानु अष्टॊंदु कडिमॆ बॆलॆयवनु ऎंदु तिळिदुकॊंडॆया? नन्न सदृशवाद बॆलॆयन्नु कॊडबेकु. स्वबुद्धियिंद निश्चयिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +284,11 @@ _च्यवनने कहा—_ नरेश्वर! मैं एक ह
 "Chyavana said, 'O king, I do not deserve to be purchased for a crore of coins or even more.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नहुषनु हेळिदनु: “ऒंदु लक्ष नाण्यगळन्नु बेगने बॆस्तरिगॆ कॊडि. ई मौल्यवु साकागबहुदे? अथवा बेरॆ हॆच्चिनदन्नु योचिसुत्तिरुविरे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्राणां शतं विप्र निषादेभ्यः प्रदीयताम्।  
@@ -268,6 +313,11 @@ _नहुष बोले—_ विप्रवर! इन निषादो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “पार्थिवर्षभ! ऒंदु नूरु साविरक्कॆ नानु दॊरॆयुववनल्ल. अमात्यरॊंदिगॆ चिंतिसि सदृश मौल्यवन्नु कॊडबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -297,6 +347,11 @@ _च्यवनने कहा—_ नृपश्रेष्ठ! मुझ�
 <details><summary>Ganguli</summary>
 
 Let that price be given unto those men which would be fair or proper.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नहुषनु हेळिदनु: “पुरोहित! निषादरिगॆ कोटि नाण्यगळन्नु नीडिरि. इदू तक्कुदाद मौल्यवागदिद्दरॆ इन्नू हॆच्चु नाण्यगळन्नु कॊडिरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +384,11 @@ _नहुषने कहा—_ पुरोहितजी! आप इन न
 Do thou 'consult with the Brahmanas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “महाद्युते! राजन्! कोटिनाण्यगळिंदलू नानु विनिमयिसल्पडतक्कवनल्ल. अदक्किंतलू हॆच्चिन नाण्यगळिंदलू नन्नन्नु पडॆदुकॊळ्ळलु साध्यविल्ल. ब्राह्मणरॊंदिगॆ समालोचिसि नन्न मौल्यवु ऎष्टॆंदु निश्चयिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् नार्हाम्यहं कोटिं भूयो वापि महाद्युते।  
@@ -359,6 +419,11 @@ _च्यवनने कहा—_ महातेजस्वी नरेश
 "Nahusha said, 'Let half of my kingdom or even the whole be given away unto these Nishadas. I think that would represent thy price.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नहुषनु हेळिदनु: “निषादरिगॆ अर्धराज्य अथवा समग्र राज्यवन्नु नीडिरि. द्विज! इदु निनगॆ सरियाद बॆलॆयॆंदे भाविसुत्तेनॆ. अथवा नीनु अन्यवागि योचिसुत्तिरुवॆया?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्धं राज्यं समग्रं वा निषादेभ्यः प्रदीयताम्।  
@@ -387,6 +452,11 @@ _नहुष बोले—_ ब्रह्मन्! यदि ऐसी ब
 <details><summary>Ganguli</summary>
 
 What, however, dost thou think, O regenerate one?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “पार्थिव! अर्धराज्यवागली पूर्णराज्यवागली नन्न बॆलॆयागुवुदिल्ल. ऋषिगळॊंदिगॆ समालोचिसि नन्न सदृश मौल्यवन्नु कॊडु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +495,11 @@ _च्यवनने कहा—_ पृथ्वीनाथ! आपका �
 "Chyavana said, 'I do not deserve to be purchased with half thy kingdom or even the whole of it, O king! Let thy price which is proper be given unto these men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महर्षिय वचनवन्नु केळि नहुषनु दुःखकर्शितनादनु. आग अवनु अमात्य-पुरोहितरॊडनॆ समालोचिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षेर्वचनं श्रुत्वा नहुषो दुःखकर्शितः।  
@@ -445,6 +520,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि नहुषन बळिगॆ वनगळल्लि संचरिसुत्ता फलमूलगळन्नु सेविसुत्तिद्द गोविनल्लि हुट्टिद्द ओर्व मुनियु आगमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +557,13 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 Do thou consult with the Rishis.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ द्विजसत्तमनु राजनन्नु उद्देशिसि हेळिदनु: “विप्रनु हेगॆ तृप्तनागुवनो हागॆ नानु अवनन्नु तृप्तिगॊळिसुत्तेनॆ.
+
+नानु परिहासक्कू सुळ्ळन्नु हेळुवुदिल्ल. ईग हेगॆ सुळ्ळन्नु हेळलि? नानु हेळुव कार्यवन्नु नीनु निःशंकनागि माडबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -513,6 +600,11 @@ Do thou consult with the Rishis.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नहुषनु हेळिदनु: “भगवन्! भृगु महर्षिय सदृश मौल्यवन्नु हेळि नन्न ई राष्ट्र, कुल मत्तु नन्नन्नू परिपालिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रवीतु भगवान् मूल्यं महर्षेः सदृशं भृगोः।  
@@ -538,6 +630,11 @@ _नहुषने कहा—_ भगवन्! आप मुझे भृग
 "Bhishma continued, 'Hearing these words of the great Rishi, Nahusha became afflicted with great grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई भगवाननु क्रुद्धनादरॆ मूरुलोकगळन्नू भस्ममाडबल्लनु. इन्नु तपोहीननागिरुव मत्तु केवल बाहुवीर्यवन्नु अवलंबिसिरुव नानेनु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्याद्धि भगवान् क्रुद्धस्त्रैलोक्यमपि केवलम्।  
@@ -561,6 +658,11 @@ _नहुषने कहा—_ भगवन्! आप मुझे भृग
 <details><summary>Ganguli</summary>
 
 With his ministers and priest he began to deliberate on the matter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महर्षे! अमात्यरु मत्तु पुरोहितरॊंदिगॆ अगाध शोकसागरदल्लि मुळुगिरुव ननगॆ मौल्यवन्नु निश्चयिसि दोणियंतागु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -593,6 +695,11 @@ With his ministers and priest he began to deliberate on the matter.
 There then came unto king Nahusha an ascetic living in the woods and subsisting upon fruit and roots and born of a cow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नहुषन मातन्नु केळि गोविनल्लि हुट्टिद्द आ प्रतापवाननु हर्षदिंद ऎल्ल अमात्यरु मत्तु पार्थिवनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषस्य वचः श्रुत्वा गविजातः प्रतापवान्।  
@@ -620,6 +727,11 @@ _भीष्मजी कहते हैं—_ राजन्! नहुष�
 That best of regenerate persons, addressing the monarch, O king, said these words, 'I shall soon gratify thee. The Rishi also will be gratified. I shall never speak an untruth.--no, not even in jest, what then need I say of other occasions? Thou shouldst, without any scruple, do what I bid thee.'
 
 "Nahusha said, 'Do thou, O illustrious one, say what the price is of that great Rishi of Bhrigu's race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाराज! पृथिवीपाल! महत्तर वर्णदवराद द्विजरिगू मत्तू गोवुगळिगू बॆलॆकट्टलु साध्यविल्ल. आदुदरिंद इवन मौल्यवु गोवु ऎंदे परिकल्पिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -653,6 +765,11 @@ That best of regenerate persons, addressing the monarch, O king, said these word
 <details><summary>Ganguli</summary>
 
 O, save me from this terrible pass, save my kingdom, and save my race!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! नृपते! महर्षिय वचनवन्नु केळिद नहुषनु महा हर्षदिंद तन्न अमात्य-पुरोहितरन्नॊडगूडि संशितव्रत भृगुविन पुत्र च्यवनन बळिसारि तृप्तिगॊळिसुव मातिनिंद इदन्नु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +828,11 @@ If the holy Chyavana became angry, he would destroy the three worlds: what need 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“विप्रर्षे! भार्गव! धर्मभृतरल्लि श्रेष्ठ! मेलेळु. गोविनिंद निन्नन्नु कॊंडुकॊळ्ळुत्तेनॆ. इदे निन्न मौल्यवॆंदु निर्धरिसिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठोत्तिष्ठ विप्रर्षे गवा क्रीतोऽसि भार्गव।  
@@ -741,6 +863,11 @@ _नहुषने कहा—_ धर्मात्माओंमें श
 'Yes, O king of kings, I do rise up. I have been properly purchased by thee, O sinless one! I do not, O thou of unfading glory, see any wealth that is equal to kine. To speak of kine, to hear others speak of them, to make gifts of kine, and to see kine, O king, are acts that are all applauded, O hero, and that are highly auspicious and sin-cleansing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “राजेंद्र! अनघ! ईग एळुत्तेनॆ. नीनु सरियाद बॆलॆगॆ नन्नन्नु कॊंडुकॊंडिद्दीयॆ. गोविगॆ समनाद धनवन्नु नानु इदूवरॆगॆ नोडिद्दिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तिष्ठाम्येष राजेन्द्र सम्यक् क्रीतोऽस्मि तेऽनघ।  
@@ -760,6 +887,11 @@ _च्यवनने कहा—_ निष्पाप राजेन्द
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! वीर! गोवुगळ कीर्तन, श्रवण, दान मत्तु दर्शन इवुगळु सर्वपापगळन्नू कळॆयुत्तवॆ मत्तु मंगळकरवु ऎंदु प्रशंसिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -784,6 +916,11 @@ _च्यवनने कहा—_ निष्पाप राजेन्द
 <details><summary>Ganguli</summary>
 
 Kine are always the root of prosperity. There is no fault in kine. Kine always afford the best food, in the form of Havi, unto the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु संपत्तिन मूल. गोवुगळल्लि पापवॆंबुदे इल्ल. गोवुगळु सदा अन्नस्वरूपवु. गोवुगळु देवतॆगळ परम हविस्सु कूड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -811,6 +948,11 @@ Kine are always the root of prosperity. There is no fault in kine. Kine always a
 The sacred Mantras, Swaha and Vashat, are always established upon kine. Kine are the chief conductresses of sacrifices. They constitute the mouth of sacrifice. They bear and yield excellent and strength-giving nectar. They receive the worship of all the worlds and are regarded as the source of nectar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वाहाकार-वषट्कारगळु नित्यवू गोवुगळल्लि प्रतिष्ठितवागिवॆ. गोवुगळु यज्ञगळ नायकियरु मत्तु अवु यज्ञगळ मुखगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वाहाकारवषट्‌कारौ गोषु नित्यं प्रतिष्ठितौ।  
@@ -836,6 +978,11 @@ The sacred Mantras, Swaha and Vashat, are always established upon kine. Kine are
 On earth, kine resemble fire in energy and form. Verily, kine represent high energy, and are bestowers of great happiness upon all creatures. That country where kine, established by their owners, breathe fearlessly, shines in beauty. The sins, also of that country are all washed off. Kine constitute the stairs that lead to heaven. Kine are adorned in heaven itself. Kine are goddesses that are competent to give everything and grant every wish.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+करॆदरॆ अक्षयवाद दिव्य अमृतवन्ने सुरिसुत्तवॆ. सर्वलोकनमस्कृत गोवुगळु अमृतक्कॆ वासस्थानगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमृतं ह्यव्ययं दिव्यं क्षरन्ति च वहन्ति च।  
@@ -855,6 +1002,11 @@ On earth, kine resemble fire in energy and form. Verily, kine represent high ene
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तेजस्सु मत्तु कांतियिंद गोवुगळु भुवियल्लि अग्निय समरु. महातेजस्सुळ्ळ गोवुगळु प्राणिगळिगॆ सुखवन्नीयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -879,6 +1031,11 @@ On earth, kine resemble fire in energy and form. Verily, kine represent high ene
 <details><summary>Ganguli</summary>
 
 There is nothing else in the world that is so high or so superior!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु निर्भयदिंद श्वासबिडुव स्थळवु विराजिसुत्तदॆ. अल्लिरुव पापगळन्नु ऎळॆदुकॊळ्ळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -908,6 +1065,11 @@ There is nothing else in the world that is so high or so superior!'
 [^g13_13_51_16_n1]: There is no fault in kine, etc., and kine are like fire etc. The Hindu idea is that kine are cleansing or sanctifying. The Rishis discovered that the magnetism of the cow is something that is possessed of extraordinary virtues. Give the same kind of food to a cow and a horse. The horse-dung emits an unhealthy stench, while the cowdung is an efficacious disinfectant. Western science has not yet turned its attention to the subject, but there can be little doubt that the urine and dung of the cow possess untold virtues.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु स्वर्गद सोपान. गोवुगळु स्वर्गदल्लियू पूजिसल्पडुत्तवॆ. गोवुगळु कामगळन्नु पूरैसुव देवतॆगळु. अवुगळिगिंत श्रेष्ठवादवु बेरॆ यावुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गावः स्वर्गस्य सोपानं गावः स्वर्गेऽपि पूजिताः।  
@@ -931,6 +1093,11 @@ There is nothing else in the world that is so high or so superior!'
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, "Even this is what I say unto thee on the subject of the glory and superiority of kine, O chief of Bharata's race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिवर्षभ! इदो नानु निनगॆ गोवुगळ महात्मॆयन्नु हेळिद्देनॆ. अवुगळल्लिरुव कॆलवे गुणगळन्नु हेळिद्देनॆ. संपूर्णगुणगळन्नु हेळलु शक्यविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -958,6 +1125,11 @@ There is nothing else in the world that is so high or so superior!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निषादरु हेळिदरु: “मुने! संतरॊंदिगॆ एळु हॆज्जॆ नडॆदरू मित्रत्ववुंटागुत्तदॆ. नावु निन्नन्नु नोडिद्देवॆ मत्तु केळिद्देवॆ. प्रभो! नम्म मेलॆ प्रसन्ननागु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दर्शनं कथनं चैव सहास्माभिः कृतं मुने।  
@@ -983,6 +1155,11 @@ _इसके बाद निषादोंने कहा—_ मुने! 
 I am competent to proclaim a part only of the merits that attach to kine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुताशननु हेगॆ सर्व हविस्सुगळन्नू सुट्टु नुंगुत्तानो हागॆ प्रतापवाननाद मत्तु धर्मात्मनाद नीनू कूड पापगळन्नु सुट्टुबिडुव पुरुषाग्नियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हवींषि सर्वाणि यथा ह्युपभुङ्क्ते हुताशनः।  
@@ -1002,6 +1179,11 @@ I am competent to proclaim a part only of the merits that attach to kine.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विद्वन्! तलॆबागि नमस्करिसि निन्नन्नु प्रसन्नगॊळिसुत्तिद्देवॆ. नम्म मेलिन अनुग्रहक्कागि ई गोवन्नु स्वीकरिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1053,6 +1235,11 @@ I have not the ability to exhaust the subject!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+च्यवननु हेळिदनु: “दरिद्र, मुनि मत्तु विषसर्पद कण्णुगळु प्रज्वलिसि हुल्लुमॆदॆयन्नु दहिसुवंतॆ मनुष्यनन्नु सुट्टुहाकुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृपणस्य च यच्चक्षुर्मुनेराशीविषस्य च।  
@@ -1072,6 +1259,11 @@ _च्यवन बोले—_ निषादगण! किसी दीन-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कैवर्तरे! ई गोवन्नु स्वीकरिसुत्तेनॆ. पापगळिंद मुक्तरागिरुविरि. ईगले नीवु नीरिनल्लि हुट्टिद ई मीनुगळॊंदिगॆ स्वर्गक्कॆ होगि!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1103,6 +1295,11 @@ _च्यवन बोले—_ निषादगण! किसी दीन-
 "Then Nishadas said, 'O ascetic, thou hast seen us and hast also spoken with us. It has been said that friendship with those that are good, depends upon only seven words. Do thou then, O lord, show us thy grace. The blazing sacrificial fire eats all the oblations of clarified butter poured upon it. Of righteous soul, and possessed of great energy thou art among men, a blazing fire in energy. We propitiate thee, O thou of great learning! We surrender ourselves to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भावितात्म महर्षिय प्रसन्न मातुगळिंद आ बॆस्तरु मीनुगळॊंदिगॆ स्वर्गक्कॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्य प्रभावात् ते महर्षेर्भावितात्मनः।  
@@ -1128,6 +1325,11 @@ _भीष्मजी कहते हैं—_ भारत! तदनन्�
 Do thou, for showing us favour, take back from us this cow.' [^g13_13_51_18_n1]
 
 [^g13_13_51_18_n1]: Saptopadam mitram means that by speaking only seven words or walking only seven steps together, two persons, if they be good, become friends.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग बॆस्तरू मीनुगळू स्वर्गक्कॆ एरिदुदन्नु नोडिद राजा नहुषनु विस्मितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1157,6 +1359,11 @@ Do thou, for showing us favour, take back from us this cow.' [^g13_13_51_18_n1]
 "Bhishma continued, 'After this, in consequence of the energy of the great Rishi of cleansed soul, those fishermen along with all those fish through virtue of those words that he had uttered, proceeded to heaven. King Nahusha, beholding the fishermen ascending to heaven with those fishes in their company, became filled with wonder, O chief of Bharata's race. After this, the two Rishis, viz., the one born of a cow and the other who was Chyavana of Bhrigu's race, gladdened king Nahusha by granting him many boons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग गोविनल्लि हुट्टिद विप्र मत्तु भृगूद्वह च्यवन इब्बरू आ राजनिगॆ अनुरूप वरगळन्नु नीडलु बयसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ गविजश्चैव च्यवनश्च भृगूद्वहः।  
@@ -1180,6 +1387,11 @@ Do thou, for showing us favour, take back from us this cow.' [^g13_13_51_18_n1]
 <details><summary>Ganguli</summary>
 
 Then king Nahusha of great energy, that lord of all the earth, filled with joy, O best of the Bharatas, said, 'Sufficient!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! आग महावीर्य पृथिवीपति राजा नहुषनु “निम्म प्रीतिये ननगॆ परम वरवागिदॆ” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1207,6 +1419,11 @@ Then king Nahusha of great energy, that lord of all the earth, filled with joy, 
 Like unto a second Indra, the chief of the celestials, he accepted the boon about his own steadiness in virtue. The Rishis having granted him the boon, the delighted king worshipped them both with great reverence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नू ऒत्तायक्कॊळगाद इंद्र सदृश आ नृपनु “धर्मदल्लि स्थितनागिरलि” ऎंब वरवन्नु केळिदनु. “हागॆये आगलि!” ऎंदु प्रीतियिंद हेळलु, राजनु अवरन्नु पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जग्राह धर्मे स स्थितिमिन्द्रनिभो नृपः।  
@@ -1232,6 +1449,11 @@ Like unto a second Indra, the chief of the celestials, he accepted the boon abou
 As regards Chyavana, his vow having been completed, he returned to his own asylum. The Rishi that had taken his birth from the cow, and who was endued with great energy, also proceeded to his own retreat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीक्षॆयन्नु समाप्तगॊळिसिद च्यवननु तन्न आश्रमक्कॆ हॊरटुहोदनु. महातेजस्वि गविजनू कूड तन्न आश्रमपदक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाप्तदीक्षश्च्यवनस्ततोऽगच्छत् स्वमाश्रमम् ।  
@@ -1255,6 +1477,11 @@ As regards Chyavana, his vow having been completed, he returned to his own asylu
 <details><summary>Ganguli</summary>
 
 The Nishadas all ascended to heaven as also the fishes they had caught, O monarch. King Nahusha, too, having obtained those valuable boons, entered his own city. I have thus, O son, told thee everything respecting what thou hadst asked me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! निषादरू मीनुगळू दिवक्कॆ होदरु. नहुषनादरो वरवन्नु पडॆदुकॊंडु स्वपुरवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1284,6 +1511,11 @@ The Nishadas all ascended to heaven as also the fishes they had caught, O monarc
 The affection that is generated by the sight alone of others as also by the fact of living with them, O Yudhishthira, and the high-blessedness of kine too, and the ascertainment of true righteousness, are the topics upon which I have discoursed. Tell me, O hero what else is in thy breast.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! युधिष्ठिर! नीनु ननगॆ केळिदंतॆ नोडुवुदरिंद मत्तु सहवासदिंद हेगॆ स्नेहवुंटागुत्तदॆ ऎन्नुवुदन्नू हागॆये गोवुगळ महाभाग्यद कुरिताद धर्मविनिश्चयवन्नू हेळिद्देनॆ. वीर! निन्न हृदयदल्लि बेरॆ याव प्रश्नॆगळिवॆ? इन्नू एनन्नु हेळबेकु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत्ते कथितं तात यन्मां त्वं परिपृच्छसि।  
@@ -1295,6 +1527,11 @@ The affection that is generated by the sight alone of others as also by the fact
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात युधिष्ठिर! तुम्हारे प्रश्नके अनुसार मैंने यह सारा प्रसंग सुनाया है। दर्शन और सहवाससे कैसा स्नेह होता है? गौओंका माहात्म्य क्या है? तथा इस विषयमें धर्मका निश्चय क्या है? ये सारी बातें इस प्रसंगसे स्पष्ट हो जाती हैं। अब मैं तुम्हें कौन-सी बात बताऊँ? वीर! तुम्हारे मनमें क्या सुननेकी इच्छा है?॥४७-४८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि च्यवनोपाख्यान ऎन्नुव ऐवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

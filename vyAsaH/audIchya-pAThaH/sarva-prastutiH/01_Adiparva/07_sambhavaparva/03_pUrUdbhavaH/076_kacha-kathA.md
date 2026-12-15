@@ -18,6 +18,11 @@ title_full = "076 कचका शिष्यभावसे शुक्रा
 
 कचका शिष्यभावसे शुक्राचार्य और देवयानीकी सेवामें संलग्न होना और अनेक कष्ट सहनेके पश्चात् मृतसंजीवनी विद्या प्राप्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देवतॆगळु कचनन्नु शुक्रनल्लिगॆ संजीवनि विद्यॆयन्नु कलियलु कळुहिसुवुदु (1-15). असुररु कचनन्नु कॊल्ललु, देवयानिय मातिनंतॆ शक्रनु अवनन्नु बदुकिसुवुदु (16-30). असुररु ऎरडनॆ बारि कचनन्नु कॊंदु, सुट्टु भस्मवन्नु शुक्रनिगॆ कुडियलिक्कॆ कॊडलु, मगळ मातिनंतॆ पुनः कचनन्नु बदुकिसलु अवनिगॆ संजीवनि मंत्रवन्नु हेळिकॊडुवुदु (31-58).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "076 कचका शिष्यभावसे शुक्रा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “प्रजापतियिंद हत्तनॆयवनाद नन्न पूर्वज ययातियु परमदुर्लभॆ शुक्रतनयॆयन्नु हेगॆ पडॆदनु?
+
+द्विजोत्तम! इदन्नु नानु विस्तारवागि केळलु बयसुत्तेनॆ. पुरुवंशवन्नु प्रारंभिसिदवर कुरितु पुनः मॊदलिनिंद हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -86,6 +98,11 @@ _जनमेजयने पूछा—_ तपोधन! हमारे प�
 "Vaisampayana said, 'The monarch Yayati was in splendour like unto Indra himself. I will tell thee, in reply to thy question, O Janamejaya, how both Sukra and Vrishaparvan bestowed upon him, with due rites, their daughters, and how his union took place with Devayani in special.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ययातियु देवराज समद्युति मत्तु राजर्षियागिद्दनु. जनमेजय! नीनु केळिकॊंडंतॆ शुक्र मत्तु वृषपर्वरु ययातिगॆ तम्म पुत्रियरन्नु हेगॆ कॊट्टरु, नाहुष ययाति मत्तु देवयानियर संबंध हेगॆ प्रारंभवायितु ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिरासीन्नृपतिर्देवराजसमद्युतिः ।  
@@ -123,6 +140,11 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 "Between the celestials and the Asuras, there happened, of yore, frequent encounters for the sovereignty of the three worlds with everything in them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सचराचर त्रैलोक्यद ऐश्वर्यक्कागि सुरासुरर नडुवॆ अती दॊड्ड होराटवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुराणामसुराणां च समजायत वै मिथः।  
@@ -155,6 +177,13 @@ _वैशम्पायनजीने कहा—_ जनमेजय! र�
 <details><summary>Ganguli</summary>
 
 The gods, then, from desire of victory, installed the son of Angiras (Vrihaspati) as their priest to conduct their sacrifices; while their opponents installed the learned Usanas as their priest for the same purpose. And between those two Brahmanas there are always much boastful rivalry. Those Danavas assembled for encounter that were slain by the gods were all revived by the seer Sukra by the power of his knowledge. And then starting again, into life,--these fought with the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विजयप्राप्तिगागि देवतॆगळु मुनि अंगिरस पुत्रनन्नु मत्तु परपक्षदवरु उशानस काव्यनन्नु यज्ञादिगळ पुरोहितरन्नागि नियोजिसिकॊंडरु. आ ईर्वरु ब्राह्मणरू सदा परस्परर कडु स्पर्धिगळागिद्दरु.
+
+युद्धदल्लि सेरिद्द दानवरन्नु देवतॆगळु संहरिसुत्तिद्दरु. आदरॆ काव्यनु तन्न विद्याबलदिंद अवरन्नु पुनर्जीविसुत्तिद्दनु, मत्तु अवरु पुनः सुररॊंदिगॆ युद्धक्कॆ तॊडगुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -191,6 +220,11 @@ The gods, then, from desire of victory, installed the son of Angiras (Vrihaspati
 The Asuras also slew on the field of battle many of the celestials. But the open-minded Vrihaspati could not revive them, because he knew not the science called Sanjivani (re-vivification) which Kavya endued with great energy knew so well.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समर मध्यदल्लि असुररु बहळष्टु सुररन्नु संहरिसुत्तिद्दरु. आदरॆ बृहस्पतियु अवरन्नु पुनः बदुकिसलु असमर्थनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुरास्तु निजघ्नुर्यान् सुरान् समरमूर्धनि।  
@@ -214,6 +248,11 @@ The Asuras also slew on the field of battle many of the celestials. But the open
 <details><summary>Ganguli</summary>
 
 And the gods were, therefore, in great sorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वीर्यवंत शुक्रनु तिळिदिद्द संजीविनी विद्यॆयु अवनिगॆ तिळिदिरलिल्ल. इदरिंदागि देवतॆगळु परम दुःखवन्नु अनुभविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +280,11 @@ And the gods were, therefore, in great sorrow.
 And the gods, in great anxiety of heart and entertaining a fear of the learned Usanas, then went to Kacha, the eldest son of Vrihaspati, and spoke unto him, saying, 'We pay court to thee, be kind to us and do us a service that we regard as very great.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उशानस काव्यनिंद भयोद्विग्नराद देवतॆगळु बृहस्पतिय ज्येष्ठ पुत्र कचन बळि बंदु केळिकॊंडरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु देवा भयोद्विग्नाः काव्यादुशनसस्तदा।  
@@ -266,6 +310,11 @@ And the gods, in great anxiety of heart and entertaining a fear of the learned U
 <details><summary>Ganguli</summary>
 
 That knowledge which resides in Sukra, that Brahmana of immeasurable prowess, make thy own as soon as thou canst. Thou shalt find the Brahmana in the court of Vrishaparvan.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भजिसुत्तिरुव नम्मन्नु रक्षिसु मत्तु नमगॆ नॆरवन्नु नीडु. अमिततेजस्वि ब्राह्मण शुक्रनल्लिरुव विद्यॆयन्नु क्षिप्रवागि पडॆदु ता. नम्म (यज्ञ) भागगळ भागियागुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +352,11 @@ That knowledge which resides in Sukra, that Brahmana of immeasurable prowess, ma
 He always protects the Danavas but never us, their opponents. Thou art his junior in age, and, therefore, capable of adoring him with reverence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ द्विजनन्नु नीनु वृषपर्वन बळि काणबल्लॆ. अल्लि अवनु दानवरन्नु रक्षिसुत्तिद्दानॆ. अदानवर्यारन्नू अवनु रक्षिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षते दानवांस्तत्र न स रक्षत्यदानवान्।  
@@ -338,6 +392,11 @@ He always protects the Danavas but never us, their opponents. Thou art his junio
 Thou canst also adore Devayani, the favourite daughter of that high-souled Brahmana. Indeed, thou alone art capable of propitiating them both by worship. There is none else that can do so. By gratifying Devayani with thy conduct, liberality, sweetness, and general behaviour, thou canst certainly obtain that knowledge.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वयस्सिनल्लि नीनु इन्नू चिक्कवनु, आदुदरिंद नीनु आ महात्म कवियन्नु मत्तु अवन प्रिय सुतॆ देवयानियन्नू आराधिसबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवयानीं च दयितां सुतां तस्य महात्मनः।  
@@ -357,6 +416,11 @@ Thou canst also adore Devayani, the favourite daughter of that high-souled Brahm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु मात्र अवनन्नु आराधिसबल्लॆ, बेरॆ यारू इल्ल. निन्न शील, दाक्षिण्य, माधुर्य, नडवळिकॆ, मत्तु दमगळिंद नीनु देवयानियन्नु तृप्तिगॊळिसबल्लॆ मत्तु खंडितवागियू आ विद्यॆयन्नु प्राप्तगॊळिसबल्लॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +445,11 @@ Thou canst also adore Devayani, the favourite daughter of that high-souled Brahm
 <details><summary>Ganguli</summary>
 
 The son of Vrihaspati, thus solicited by the gods, said 'So be it, and went to where Vrishaparvan was.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि” ऎंदु उत्तरिसिद बृहस्पतिसुत कचनु देवतॆगळिंद गौरविसल्पट्टु वृषपर्वन बळि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -408,6 +477,11 @@ The son of Vrihaspati, thus solicited by the gods, said 'So be it, and went to w
 Kacha, thus sent by the gods, soon went to the capital of the chief of the Asuras, and beheld Sukra there. And beholding him, he thus spoke unto him, 'Accept me as thy disciple.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई रीति देवतॆगळिंद कळुहिसल्पट्ट कचनु समय व्यर्थ माडदे असुरेंद्रन पुरवन्नु तलुपि अल्लि शुक्रनन्नु कंडु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स गत्वा त्वरितो राजन् देवैः सम्प्रेषितः कचः।  
@@ -431,6 +505,11 @@ Kacha, thus sent by the gods, soon went to the capital of the chief of the Asura
 <details><summary>Ganguli</summary>
 
 I am the grandson of the Rishi Angiras and son of Vrihaspati. By name I am known as Kacha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भगवन्! नन्नन्नु निम्म शिष्यनन्नागि स्वीकरिसि. नानु अंगिरसन मॊम्मग साक्षात् बृहस्पतिय पुत्र. नन्नन्नु कच ऎंब हॆसरिनिंद करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -462,6 +541,11 @@ I am the grandson of the Rishi Angiras and son of Vrihaspati. By name I am known
 <details><summary>Ganguli</summary>
 
 Thyself becoming my preceptor, I shall practise the Brahmacharya mode of life for a thousand years. Command me, then, O Brahmana!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निम्मन्नु नन्न परम गुरुवॆंदु स्वीकरिसि नानु साविर वर्षगळ पर्यंत ब्रह्मचर्यवन्नु पालिसुत्तेनॆ. ननगॆ अनुमतियन्नु नीडि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -501,6 +585,11 @@ Thyself becoming my preceptor, I shall practise the Brahmacharya mode of life fo
 "Sukra (hearing this) said, 'Welcome art thou, O Kacha! I accept thy speech. I will treat thee with regard; for by so doing, it is Vrihaspati who will be regarded.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “कच! निनगॆ सुस्वागत. निन्न मातुगळन्नु नानु स्वीकरिसुत्तेनॆ. गौरवक्कॆ अर्हनाद निन्नन्नु नानु गौरविसुत्तेनॆ. इदरिंद बृहस्पतियन्नू गौरविसिदंतागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कच सुस्वागतं तेऽस्तु प्रतिगृह्णामि ते वचः।  
@@ -529,6 +618,11 @@ _शुक्राचार्यने कहा—_ कच! तुम्ह�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Kacha commanded by Kavya or Usanas himself, called also Sukra, then said, 'So be it,' and took the vow he had spoken of.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हागॆये आगलि” ऎंदु हेळिद कचनु स्वयं कविपुत्र शुक्र उशनसन आदेशदंतॆ व्रतदीक्षॆयन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -561,6 +655,13 @@ _वैशम्पायनजी कहते हैं—_ तब कचन�
 <details><summary>Ganguli</summary>
 
 And, O Bharata, accepting the vow of which he had spoken, at the proper time, Kacha began to conciliate regardfully both his preceptor and (his daughter) Devayani. Indeed, he began to conciliate both. And as he was young, by singing and dancing and playing on different kinds of instruments, he soon gratified Devayani who was herself in her youth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हेळिकॆय प्रकार सरियाद व्रतकालदल्लि व्रतवन्नु प्रारंभिसिद अवनु तन्न उपाध्याय मत्तु देवयानियन्नु आराधिसतॊडगिदनु.
+
+आ युवकनु युवति देवयानियन्नु गान, नृत्य मत्तु वाद्यगळिंद नित्यवू संतुष्टगॊळिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -608,6 +709,11 @@ And, O Bharata, accepting the vow of which he had spoken, at the proper time, Ka
 And, O Bharata, with his whole heart set upon it, he soon gratified the maiden Devayani who was then a young lady, by presents of flowers and fruits and services rendered with alacrity. And Devayani also with her songs and sweetness of manners used, while they were alone, to attend upon that youth carrying out his vow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! यौवनवन्नु पडॆदिद्द कन्यॆ देवयानियन्नु पुष्प मत्तु फलगळन्नु नीडुत्ता, अवळॊडनॆ प्रीतिपूर्वक नडॆनुडियुत्ता संतृप्तिगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स शीलयन् देवयानीं कन्यां सम्प्राप्तयौवनाम्।  
@@ -632,6 +738,11 @@ And, O Bharata, with his whole heart set upon it, he soon gratified the maiden D
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवयानियू कूड आ नियम व्रतचारिणि विप्रनॊडनॆ एकांतदल्लि हाडुत्तिद्दळु, मत्तु अवन सुत्त संतोषदिंद सुळिदाडुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -668,6 +779,11 @@ And when five hundred years had thus passed of Kacha's vow, the Danavas came to 
 'Thy evening-fire hath been kindled. The Sun also hath set, O father! The kine have returned without him who tendeth them. Kacha is, indeed, not to be seen. It is plain that Kacha hath been lost, or is dead. Truly do I say, O father, that without him I will not live.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कचन व्रतद ऐदु नूरु वर्षगळु कळॆयुत्ता बंदाग दानवरु कचन उद्देशवन्नु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पञ्चवर्षशतान्येवं कचस्य चरतो व्रतम्।  
@@ -695,6 +811,11 @@ And when five hundred years had thus passed of Kacha's vow, the Danavas came to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि गोवुगळन्नु कायुत्तिद्द ऒंटि कचनन्नु कंड अवरु बृहस्पतियॊडनिद्द द्वेशदिंद मत्तु आ विद्यॆयन्नु रक्षिसलोसुग अवनन्नु कॊंदु, सासिवॆकाळिन गात्रदल्लि तुंडु तुंडुमाडि अल्लिरुव तोळगळिगॆ तिन्निसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वा शालावृकेभ्यश्च प्रायच्छल्ँलवशः कृतम्।  
@@ -720,6 +841,11 @@ And when five hundred years had thus passed of Kacha's vow, the Danavas came to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गोवुगळु गोपनिल्लदे तावे तम्म निवेशनक्कॆ हिंदिरुगिदवु. भारत! कचन जॊतॆयिल्लदे गोवुगळु हिंदिरुगिदुदन्नु नोडिद देवयानियु तन्न तंदॆगॆ इंतॆंदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -756,6 +882,11 @@ And when five hundred years had thus passed of Kacha's vow, the Danavas came to 
 "Sukra hearing this said, I will revive him by saying, 'Let this one come.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रभु! अग्निहोत्रवन्नु उरिसियागिदॆ, सूर्यास्तवू आगिदॆ. गोपनिल्लदे गोवुगळु हिंदिरुगिवॆ. अप्पा! अदरॆ कचनु इन्नू काणुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहुतं चाग्निहोत्रं ते सूर्यश्चास्तं गतः प्रभो।  
@@ -788,6 +919,11 @@ _देवयानी बोली—_ प्रभो! आपने अग्�
 Then having recourse to the science of reviving the dead, Sukra summoned Kacha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆ! कचनु सत्तिरबहुदु अथवा अवनन्नु कॊंदिरबहुदु. अवनिल्लदे नानु निजवागियू बदुकलारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यक्तं हतो मृतो वापि कचस्तात भविष्यति।  
@@ -818,6 +954,11 @@ Then having recourse to the science of reviving the dead, Sukra summoned Kacha.
 And summoned by his preceptor, Kacha appeared before him in the gladness of heart tearing by virtue of his preceptor's science the bodies of the wolves (that had devoured him).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “इल्लि बा ऎंदु हेळि मृतनन्नु बदुकिसुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयमेहीति संशब्द्य मृतं संजीवयाम्यहम्।  
@@ -843,6 +984,11 @@ _शुक्राचार्यने कहा—_ (बेटी! चिन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर संजीविनी विद्यॆयिंद कचनन्नु आह्वानिसिदनु. हागॆ करॆयल्पट्टाग, कचनु संतोषदिंद काणिसिकॊंडनु. “नन्नन्नु कॊलॆमाडलागित्तु” ऎंदु ब्राह्मण कन्यॆय प्रश्नॆगळिगॆ उत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1012,6 +1158,11 @@ O amiable one, summoned by the high-souled Bhargava, I after all come before the
 "On another occasion, asked by Devayani, the Brahmana Kacha went into the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः इन्नॊंदु दिन देवयानिगॆ पुष्पगळन्नु तॆगॆदुकॊंडु बरलु कचनु वनक्कॆ होदाग दानवरु आ विप्रनन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतोऽहमिति चाचख्यौ पृष्टो ब्राह्मणकन्यया।  
@@ -1089,6 +1240,11 @@ And as he was roving about for gathering flowers, the Danavas beheld him.
 They again slew him, and pounding him into a paste they mixed it with the water of the ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडनॆय बारि अवरु अवनन्नु कॊंदु, सुट्टु, भस्मद चूर्णवन्नु माडि, मद्यदल्लि सेरिसि ब्राह्मणनिगॆ कुडियलु कॊट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तृतीयं हत्वा तं दग्ध्वा कृत्वा च चूर्णशः।  
@@ -1128,6 +1284,11 @@ They again slew him, and pounding him into a paste they mixed it with the water 
 <details><summary>Ganguli</summary>
 
 Finding him long still (in coming), the maiden again represented the matter unto her father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः देवयानियु तन्न तंदॆयल्लि हेळिकॊंडळु: “पुष्पगळन्नु तरलॆंदु होद कचनु काणुत्तिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1204,6 +1365,13 @@ Then slaying him for the third time and burning him and reducing him to ashes, t
 "Vaisampayana continued, 'Sukra then said, 'By what path, O Brahmana, hast thou entered my stomach, where thou stayest now? Leaving the Asuras this very moment, I shall go over to the gods." Kacha replied, 'By thy grace, memory hath not failed me. Indeed, I do recollect everything as it hath happened. My ascetic virtues have not been destroyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु:  “पुत्रि! बृहस्पतिय सुत कचनु प्रेतलोकवन्नु सेरिद्दानॆ. नन्न विद्यॆयिंद अवनन्नु बदुकिसिदरू पुनः अवनन्नु कॊंदु हाकिद्दारॆ. नानेनु माडलि?
+
+देवयानि! अवनिगागि शोकिसबेड, रोदिसबेड. निन्नंथवरु मानवनिगागि अळुवुदिल्ल. नडॆयुव बदलावणॆगळिगॆ सुररू, विश्ववू, जगत्तू मत्तु सर्ववू तलॆबागिसलेबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतेः सुतः पुत्रि कचः प्रेतगतिं गतः।  
@@ -1257,6 +1425,11 @@ _शुक्राचार्यने कहा—_ बेटी! बृह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “यार पितामहनु वृद्ध अंगिरसनो, यार तंदॆयु तपोधन बृहस्पतियो, यारु ऋषिय पुत्रनू पौत्रनू आगिद्दानो अंथवन कुरितु नानु हेगॆ शोकिसदिरलि अथवा रोदिसदे इरलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्याङ्गिरा वृद्धतमः पितामहो  
@@ -1284,6 +1457,11 @@ _देवयानी बोली—_ पिताजी! अत्यन्�
 <details><summary>Ganguli</summary>
 
 It is, therefore, that I am able to bear this almost insufferable pain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयं ब्रह्मचारियू तपोधननू आद, कॆलसगळल्लि सदा दक्ष आ कचन दारियल्लिये नानू होगुत्तेनॆ तंदॆ! ननगॆ ऊटवू बेड. सुंदर कचनु नन्न प्रियकर.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1355,6 +1533,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “नन्न जॊतॆयल्लिये वासिसुव नन्न शिष्यनन्नु कॊंदु असुररु ननगॆ कॆट्टद्दन्ने माडिद्दारॆ. ब्राह्मण हत्यॆयल्लि नन्नन्नू सेरिसि नन्नन्नु अब्राह्मणनन्नागि माडलु ई असुररु प्रयत्निसुत्तिद्दारॆ. ई पापद अंत्यवु ईगले आगलि. याकॆंदरॆ ब्रह्महत्यॆयु इंद्रनन्नू सुडुवुदिल्लवे?””
+
+वैशंपायननु हेळिदनु: “देवयानिय ऒत्तायदंतॆ महर्षि काव्यनु पुनः बृहस्पतिसुत कचनन्नु जोरागि कूगि करॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1439,6 +1624,11 @@ _कचने कहा—_ भगवन्! आप मुझपर प्रस
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विद्यॆयिंद करॆयल्पट्टाग, गुरुविगॆ हॆदरि अवन हॊट्टॆय ऒळगिंदले कचनु सण्णस्वरदल्लि उत्तरिसिदनु. आग मुनियु अवनन्नु केळिदनु: “विप्र! नीनु याव मार्गदिंद नन्न हॊट्टॆयन्नु सेरिद्दीयॆ हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीत् केन पथोपनीत-  
@@ -1472,6 +1662,11 @@ _वैशम्पायनजी कहते हैं—_ उनकी आ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कचनु हेळिदनु: “निम्म अनुग्रहदिंद नन्न नॆनपु उळिदिदॆ. ननगॆ आद प्रतियॊंदु विषयवू यथावत्तागि नॆनपिदॆ. नन्न तपस्सिन शक्तियन्नू कळॆदुकॊंडिल्ल. इदरिंदागि नानु ई घोर क्लेशवन्नु सहिसबल्लवनागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1507,6 +1702,11 @@ _कचने कहा—_ गुरुदेव! आपके प्रसा�
 When thou art present, O Brahmana, the art of the Asuras will never be able to vanquish, the science of the Brahmana.'
 
 "Hearing this, Sukra said, 'O daughter, what good can I do to thee?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काव्य! असुररु नन्नन्नु कॊंदु, सुट्टु, चूर्णवन्नागि माडि मद्यदल्लि सेरिसि निनगॆ कॊट्टरु. आदरॆ ब्राह्मी मायॆयन्नु हॊंदिरुव नीनिरुवाग असुरी मायॆयु एनु ताने माडबल्लदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1553,6 +1753,11 @@ When thou art present, O Brahmana, the art of the Asuras will never be able to v
 It is with my death that Kacha can get his life back. O Devayani, Kacha is even within me. There is no other way of his coming out except by ripping open my stomach.' Devayani replied, 'Both evils shall, like fire, burn me! The death of Kacha and thy own death are to me the same! The death of Kacha would deprive me of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “वत्से! ईग नानु हेगॆ तानॆ नीनु केळिद्दुदन्नु माडबल्लॆ? नन्न मरणदिंदले कचनु जीवितनागबल्ल. देवयानि! नन्न हॊट्टॆयन्नु सीळि हॊरबरुवुदर हॊरतु बेरॆ याव मार्गवू कचनिगॆ तोरुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं ते प्रियं करवाण्यद्य वत्से  
@@ -1592,6 +1797,11 @@ _शुक्राचार्य बोले—_ बेटी देवया
 <details><summary>Ganguli</summary>
 
 If thou also diest, I shall not be able to bear my life.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “इवॆरडु शोकगळू नन्नन्नु अग्नियंतॆ सुडुत्तवॆ. कचन मत्तु निन्न नाश इवॆरडू ननगॆ ऒंदे. कचन नाशदिंद ननगॆ ऎल्लियू नॆरळिल्ल; नीनिल्लदे नानु जीविसुविदे अशक्य.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1642,6 +1852,11 @@ Then Sukra said, 'O son of Vrihaspati, thou art, indeed, one already crowned wit
 "Vaisampayana continued, 'Receiving the science imparted to him by his preceptor the handsome Kacha, ripped open his stomach, came out like the moon at evening on the fifteenth day of the bright fort-night. And beholding the remains of his preceptor lying like a heap of penances, Kacha revived him, aided by the science he had learned. Worshipping him with regard, Kacha said unto his preceptor, 'Him who poureth the nectar of knowledge into one's ears, even as thou hast done into those of myself who was void of knowledge, him do I regard both as my father and mother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “बृहस्पतिय मगने! देवयानिय प्रीति पात्रनाद नीनु संसिद्धरूपनागिद्दीयॆ. नीनु कचरूपदल्लिद्द इंद्रनल्लदिद्दरॆ नानु निनगॆ ईग संजीविनी विद्यॆयन्नु नीडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संसिद्धरूपोऽसि बृहस्पतेः सुत  
@@ -1681,6 +1896,11 @@ _शुक्राचार्य बोले—_ बृहस्पतिक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न उदरदिंद बेरॆ यारू जीवंत हॊरगॆ बरलु साध्यविल्ल. आदरॆ ब्राह्मणनन्नु ऎंदू कॊल्लबारदु. आद्दरिंद नानु निनगॆ हेळिकॊडुव ई विध्यॆयन्नु स्वीकरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न निवर्तेत् पुनर्जीवन् कश्चिदन्यो ममोदरात्।  
@@ -1707,6 +1927,11 @@ _शुक्राचार्य बोले—_ बृहस्पतिक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगुवे! नीनु नन्न पुत्रनागि ई देहदिंद हॊरगॆ बा. गुरुविनिंद ई सविद्यॆयन्नु पडॆद नीनु ई विद्यॆयन्नु जागरूकतॆयिंद, धर्मप्रकारवागि बळसु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1752,6 +1977,11 @@ _शुक्राचार्य बोले—_ बृहस्पतिक�
 And remembering the immense service done by him, who is there so ungrateful as to injure him? They that, having acquired knowledge, injure their preceptor who is always an object of worship, who is the giver of knowledge, who is the most precious of all precious objects on Earth, come to be hated on Earth and finally go to the regions of the sinful.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “गुरुविन साक्षात्कारदल्लि विद्यॆयन्नु पडॆद विप्रनु अवन हॊट्टॆयन्नु सीळि हॊरबंदनु. शुक्लपक्षद पूर्णिमॆयंदु चंद्रनु हॊरबरुवंतॆ सुंदर कचनु ब्राह्मणन बलभागदिंद हॊरबंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरोः सकाशात् समवाप्य विद्यां  
@@ -1789,6 +2019,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'The learned Sukra, having been deceived while under the influence of wine, and remembering the total loss of consciousness that is one of the terrible consequences of drink, and beholding too before him the handsome Kacha whom he had, in a state of unconsciousness, drunk with his wine, then thought of effecting a reform in the manners of Brahmanas. The high-souled Usanas rising up from the ground in anger, then spoke as follows: "The wretched Brahmana who from this day, unable to resist the temptation, will drink wine shall be regarded as having lost his virtue, shall be reckoned to have committed the sin of slaying a Brahmana, shall be hated both in this and the other worlds. I set this limit to the conduct and dignity of Brahmanas everywhere.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆळगॆ बिद्दिद्द आ ब्रह्मराशियन्नु नोडि कचनु तानु आगले पडॆदिद्द विद्यसिद्धियन्नु बळसि मृतनन्नु पुनः ऎब्बिसिदनु. आग कचनु गुरुवन्नु नमस्करिसि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1860,6 +2095,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अनुत्तम ज्ञानवन्नु नीडुव, चतुरान्वय निधिगळ निधि, अर्चनीय गुरुवन्नु निंदिसुववनु निजवागियू पापलोकवन्नु पडॆयुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतस्य दातारमनुत्तमस्य  
@@ -1909,6 +2149,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सुरापानदिंद वंचितनाद, अदरिंदाद घोर परिणामगळन्नू प्रज्ञाहरणवन्नू नोडिद, तन्न सुंदर देहवन्नु हॊत्तु हॊरबंद कचनन्नु नोडि, अवनन्नु मद्यद नशॆयल्लि तिळियदे कुडिदिद्दुदन्नु नोडि, आ महानुभावनु कोपगॊंडु, विप्रर हितक्कागि स्वयं काव्यनु जगत्तिगे सुरापानद विरुद्ध उद्गरिसि हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरापानाद् वञ्चनां प्राप्य विद्वान्  
@@ -1956,6 +2201,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Let the honest, let Brahmanas, let those with regard for their superiors, let the gods, let the three worlds, listen!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इंदिनिंद याव ब्राह्मणनु आसॆयिंद बुद्धियिल्लदे मद्यवन्नु सेविसुत्तानो अवनु ब्रह्महत्यॆय पापवन्नु पडॆदु ई लोकदल्लि मत्तु परलोकदल्लि तिरस्करिसल्पडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ब्राह्मणोऽद्यप्रभृतीह कश्चि-  
@@ -1979,6 +2229,11 @@ Let the honest, let Brahmanas, let those with regard for their superiors, let th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति नानु विप्रधर्मद सीमारेखॆयन्नु ऎळॆयुत्तिद्देनॆ. ई मर्यादॆयु सर्वलोकदल्लियू स्थापितगॊळ्ळलि. संत ब्राह्मणरु, गुरुगळ सेवॆमाडुववरु, देवतॆगळु मत्तु लोकदल्लि ऎल्लरू इदन्नु केळलि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2008,6 +2263,11 @@ Let the honest, let Brahmanas, let those with regard for their superiors, let th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति हेळिद आ तपोनिधिगळ अप्रमेय निधि महानुभावनु दैवकारणदिंद विमूढरागिद्द दानवरन्नु तन्नल्लिगॆ करॆयिसि ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2042,6 +2302,11 @@ Let the honest, let Brahmanas, let those with regard for their superiors, let th
 Having said these words that high-souled one, that ascetic of ascetics, then summoning the Danavas who had been deprived by fate of the good sense, told them these words, Ye foolish Danavas, know ye that Kacha hath obtained his wishes. He will henceforth dwell with me. Having obtained the valuable knowledge of reviving the dead, that Brahmana hath, indeed, become in prowess even as Brahman himself!'
 
 "Vaisampayana continued, 'Bhargava having said so much cut short his speech. The Danavas were surprised and went away to their homes. Kacha, too, having stayed with his preceptor for a full thousand years, then prepared to return to the abode of the celestials, after having obtained his preceptor's permission.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“बालिशरंतॆ निंतिरुव दानवरे! केळि. कचनु नन्न मगनागि नन्न बळियल्लिये इरुवुदु सिद्ध. नन्निंद संजीविनी विद्यॆयन्नु पडॆदु ई ब्राह्मणनु तन्न प्रभावदल्लि ब्रह्मन सरिसाटियागिद्दानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2088,6 +2353,11 @@ Having said these words that high-souled one, that ascetic of ascetics, then sum
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु साविर वरुषगळ काल तन्न गुरुविनल्लिये इद्द कचनु गुरुविन अनुज्ञॆयन्नु पडॆदु स्वर्गलोकक्कॆ होगलु सिद्धतॆगळन्नु माडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरोरुष्य सकाशे तु दशवर्षशतानि सः।  
@@ -2097,6 +2367,11 @@ Having said these words that high-souled one, that ascetic of ascetics, then sum
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कचने एक हजार वर्षोंतक गुरुके समीप रहकर अपना व्रत पूरा कर लिया। तब घर जानेकी अनुमति मिल जानेपर कचने देवलोकमें जानेका विचार किया॥७२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎप्पत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

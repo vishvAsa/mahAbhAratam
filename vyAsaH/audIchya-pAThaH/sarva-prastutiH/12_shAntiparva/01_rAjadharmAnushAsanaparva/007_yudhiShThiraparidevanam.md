@@ -14,6 +14,11 @@ title_full = "007 युधिष्ठिरका अर्जुनसे आ
 
 युधिष्ठिरका अर्जुनसे आन्तरिक खेद प्रकट करते हुए अपने लिये राज्य छोड़कर वनमें चले जानेका प्रस्ताव करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युद्धदल्लि तन्न बंधुबांधवरु नाशवादुदरिंद परितापगॊंड युधिष्ठिरनु राज्यवन्नु त्यजिसि वनवन्नु सेरुत्तेनॆंदु निश्चयिसि अर्जुननिगॆ हेळिदुदु (1-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "007 युधिष्ठिरका अर्जुनसे आ
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "The righteous-souled Yudhishthira, with an agitated heart and burning with sorrow, began to grieve for that mighty car-warrior Karna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धर्मात्म युधिष्ठिरनादरो शोकव्याकुल चेतननागि महारथ कर्णनन्नु स्मरिसिकॊंडु दुःखसंतप्तनागि शोकिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Sighing repeatedly, he addressed Arjuna, saying, 'If, O Arjuna, we had led a life of mendicancy in the cities of the Vrishnis and the Andhakas, then this miserable end would not have been ours in consequence of having exterminated our kinsmen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःख-शोकगळिंद आविष्टनागि पुनः पुनः निट्टुसिरु बिडुत्ता शोककर्शितनागि अर्जुननन्नु नोडि हीगॆंदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविष्टो दुःखशोकाभ्यां निःश्वसंश्च पुनः पुनः।  
@@ -101,6 +116,11 @@ Sighing repeatedly, he addressed Arjuna, saying, 'If, O Arjuna, we had led a lif
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ऒंदु वेळॆ नावु वृष्णि-अंधकर पुरदल्लि भिक्षाटनॆयन्ने माडिद्दरॆ बांधवरन्नु निर्मूलन माडि ई दुर्गतियन्नु पडॆयुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्भैक्ष्यमाचरिष्याम वृष्ण्यन्धकपुरे वयम् ।  
@@ -129,6 +149,11 @@ _युधिष्ठिरने कहा—_ अर्जुन! यदि �
 <details><summary>Ganguli</summary>
 
 Our foes, the Kurus, have gained in prosperity, while we have become divested of all the objects of life, for what fruits of righteousness can be ours when we have been guilty of self-slaughter?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म शत्रुगळाद कौरवरे समृद्धरू परमार्थवुळ्ळवरू आगलिल्लवे? नम्मवरन्ने कॊंद नावादरो याव धर्मफलवन्नु पडॆदॆवु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -167,6 +192,11 @@ Our foes, the Kurus, have gained in prosperity, while we have become divested of
 Fie on the usages of Kshatriyas, fie on might and valour, and fie on wrath, since through these such a calamity hath overtaken us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदरिंदागि नावु ई आपत्तन्नु पडॆदिद्देवो आ क्षत्रिय आचारक्कॆ धिक्कार! बलवंतिकॆगॆ धिक्कार! क्रोधक्कॆ धिक्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिगस्तु क्षात्रमाचारं धिगस्तु बलपौरुषम्।  
@@ -198,6 +228,11 @@ Fie on the usages of Kshatriyas, fie on might and valour, and fie on wrath, sinc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वनचारिगळिगॆ क्षमॆ, इंद्रियनिग्रह, शुद्धि, विरोधिसदिरुवुदु, असूयॆपडदिरुवुदु, अहिंसॆ मत्तु सत्यवचनगळे नित्यवू साधुवॆनिसिकॊंडिरुव धर्मगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साधु क्षमा दमः शौचं वैराग्यं चाप्यमत्सरः।  
@@ -228,6 +263,11 @@ Fie on the usages of Kshatriyas, fie on might and valour, and fie on wrath, sinc
 Blessed are forgiveness, and self-restraint, and purity, with renunciation and humility, and abstention from injury, and truthfulness of speech on all occasions, which are all practised by forest-recluses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावादरो राज्यवन्नु गळिसि भोगिसुव सलुवागि लोभ, मोह, दंभ-दुरभिमानगळन्नाश्रयिसि ई अवस्थॆयन्नु पडॆदुकॊंडिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं तु लोभान्मोहाच्च दम्भं मानं च संश्रिताः।  
@@ -251,6 +291,11 @@ Blessed are forgiveness, and self-restraint, and purity, with renunciation and h
 <details><summary>Ganguli</summary>
 
 Full of pride and arrogance, ourselves, however, through covetousness and folly and from desire of enjoying the sweets of sovereignty, have fallen into this plight. Beholding those kinsmen of ours that were bent on acquiring the sovereignty of the world slain on the field of battle, such grief hath been ours that one cannot gladden us by giving the sovereignty of even the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिय आसॆयिंदागि बांधवरु हतरागिरुवुदन्नु नोडिदरॆ त्रैलोक्यवे नम्म राज्यवादरू नमगॆ ऎंदू संतोषवॆनिसुवुदिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -283,6 +328,11 @@ Full of pride and arrogance, ourselves, however, through covetousness and folly 
 Alas, having slain, for the sake of the earth, such lords of earth as deserved not to be slain by us, we are bearing the weight of existence, deprived of friends and reft of the very objects of life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिगागि नावु अवध्यराद पृथ्वीशरन्नु संहरिसि ईग बांधवरन्नु कळॆदुकॊंडु अर्थविहीनरागि जीविसबेकागिदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं पृथिवीहेतोरवध्यान् पृथिवीश्वरान्।  
@@ -306,6 +356,11 @@ Alas, having slain, for the sake of the earth, such lords of earth as deserved n
 <details><summary>Ganguli</summary>
 
 Like a pack of dogs fighting one another for a piece of meat, a great disaster has overtaken us! That piece of meat is no longer dear to us. On the other hand, it shall be thrown aside. They that have been slain should not have been slain for the sake of even the whole earth or mountains of gold, or all the horses and kine in this world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मांसद तुंडिगागि कच्चाडुव नायिगळंतॆ नावु आसॆपट्टु युद्धमाडिदॆवु. आ मांसद तुंडन्नु तिन्नुववरे इल्लवादमेलॆ अदर प्रयोजनवादरू एनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,6 +387,11 @@ Like a pack of dogs fighting one another for a piece of meat, a great disaster h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई सकल भूमिगागियागली, सुवर्ण राशिगळिगागियागली, समस्त गोवु-कुदुरॆगळिगागियागली इवरन्नु बलिकॊडबारदागित्तु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +423,11 @@ Like a pack of dogs fighting one another for a piece of meat, a great disaster h
 Filled with envy and a hankering for all earthly objects, and influenced by wrath and pleasure, all of them, betaking themselves to the highway of Death, have repaired to the regions of Yama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काम-क्रोधगळिंद कूडिद्द, क्रोध-रोषगळिंद कूडिद्द अवरु मृत्युयानगळन्नेरि वैवस्वतक्षयक्कॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काममन्युपरीतास्ते क्रोधहर्षसमन्विताः ।  
@@ -391,6 +456,11 @@ Filled with envy and a hankering for all earthly objects, and influenced by wrat
 <details><summary>Ganguli</summary>
 
 Practising asceticism and Brahmacharya and truth and renunciation, sires wish for sons endued with every kind of prosperity. Similarly, by fasts and sacrifices and vows and sacred rites and auspicious ceremonies mothers conceive. They then hold the foetus for ten months.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृगळु तपस्सु, ब्रह्मचर्यॆ, सत्यनिष्ठॆ, मत्तु क्षमॆगळन्नु आचरिसिकॊंडु कल्याणगुणसंपन्न मक्कळन्नु बयसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +494,13 @@ Practising asceticism and Brahmacharya and truth and renunciation, sires wish fo
 <details><summary>Ganguli</summary>
 
 Passing their time in misery and in expectation of fruit, they always ask themselves in anxiety, 'Shall these come out of the womb safely? Shall these live after birth? Shall they grow in might and be objects of regard on earth? Shall they be able to give us happiness in this and the other world?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये तायंदिरू उपवास, यज्ञ, व्रत मत्तु अनेक मंगल कार्यगळ मूलक गुणशाली पुत्ररन्नु पडॆयलोसुग हत्तु तिंगळ गर्भवन्नु हॊरुत्तारॆ.
+
+दीनराद तंदॆ-तायियरु “चॆन्नाद मगुवु हुट्टुवुदे? हुट्टिद मगु जीविसुत्तदॆये? बॆळॆद मेलॆ बलशालिगळागुत्तारॆये? नमगॆ सुखवन्नु नीडुत्तारॆये?” ऎंदॆल्ल आसॆगळन्निट्टुकॊंडु योचिसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +548,13 @@ Alas, since their sons, youthful in years and resplendent with ear-rings, have b
 Without having enjoyed the pleasure of this world, and without having paid off the debts they owed to their sires and the gods, they have repaired to Yama's abode. Alas, O mother, those kings have been slain just at that time when their parents expected to reap the fruits of their might and wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर प्रयत्न-आकांक्षॆगळु ई युद्धदिंदागि निष्फलवागिबिट्टवु. सुवर्णकुंडलगळन्नु धरिसिद्द अवर युव पुत्ररु हतरादरु!
+
+पार्थिवरु भोगगळन्नु भोगिसदे, पितृ-देवतॆगळ ऋणगळन्नु तीरिसदॆये वैवस्वतक्षयक्कॆ होगिबिट्टरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तासामयं समुद्योगो निर्वृत्तः केवलोऽफलः ॥ १६ ॥  
@@ -500,6 +584,11 @@ Without having enjoyed the pleasure of this world, and without having paid off t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆ-तायिगळु हुट्टिद मक्कळ बल-रूपगळन्नु अनुभविसि संतोषपडबेकॆंदिरुवागले नृपरु हतरागि होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +627,13 @@ Without having enjoyed the pleasure of this world, and without having paid off t
 They were always fitted with envy and a hankering after earthly objects, and were exceedingly subject to anger and joy. For this, they could not be expected to enjoy at any time or any place the fruits of victory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काम-क्रोधगळिंद कूडिरुववरु मत्तु क्रोध-हर्षगळल्लि समतोलनवन्निट्टुकॊंडिरदे इद्दवरु जन्मफलवन्नु ऎंदू यावकारणक्कू भोगिसलाररु. [^bmr_12_007_7_1]
+
+[^bmr_12_007_7_1]: जयफलं (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संयुक्ताः काममन्युभ्यां क्रोधहर्षासमञ्जसाः ।  
@@ -566,6 +662,15 @@ They were always fitted with envy and a hankering after earthly objects, and wer
 <details><summary>Ganguli</summary>
 
 I think that they among the Panchalas and the Kurus that have fallen (in this battle) have been lost, otherwise he that has slain would, by that act of his, obtain all regions of bliss. We are regarded as the cause of the destruction that has overtaken the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरु-पांचालरु हतरादरू हतरागिल्ल[^bmr_12_007_7_2] आदरॆ नम्म कर्मगळिंद[^bmr_12_007_7_3] नावु मात्र अधम लोकगळन्नु पडॆदुकॊळ्ळुत्तेवॆ.
+
+[^bmr_12_007_7_2]: कीर्ति-स्वर्गगळन्नु पडॆदु अमररे आगिद्दारॆ.
+
+[^bmr_12_007_7_3]: अवर साविगॆ कारणरादुदरिंद
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -598,6 +703,11 @@ I think that they among the Panchalas and the Kurus that have fallen (in this ba
 The fault, however, is really ascribable to the sons of Dhritarashtra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकद विनाशक्के नावे कारणवॆंदु हेळुत्तारॆ. आदरॆ इदक्कॆल्ल धृतराष्ट्रपुत्रन दुष्टकर्मगळे संपूर्ण कारणवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयमेवास्य लोकस्य विनाशे कारणं स्मृताः।  
@@ -622,6 +732,11 @@ The fault, however, is really ascribable to the sons of Dhritarashtra.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्वेषदिंद अवनु सदैववू वंचनॆमाडुवुदन्ने योचिसुत्तिद्दनु. मायॆगळन्नु बळसुत्तिद्दनु. मिथ्याचारियागिद्दनु. सततवू नमगॆ अपकार माडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +766,13 @@ The fault, however, is really ascribable to the sons of Dhritarashtra.
 <details><summary>Ganguli</summary>
 
 Duryodhana's heart was always set upon guile. Always cherishing malice, he was addicted to deception. Although we never offended him, yet he always behaved falsely towards us. We have not gained our object, nor have they gained theirs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बयसिद्दिदु नमगू सिगलिल्ल, अवरिगू दॊरकलिल्ल. नावू गॆल्ललिल्ल, अवरू गॆल्ललिल्ल. अवरु ई भूमियन्नू, नारियरन्नू, गीतवाद्यगळन्नू भोगिसलिल्ल. [^bmr_12_007_7_4]
+
+[^bmr_12_007_7_4]: न सकामा (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,6 +805,11 @@ Duryodhana's heart was always set upon guile. Always cherishing malice, he was a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु अमात्यर सलहॆगळन्नागली तिळिदवर हितवचनगळन्नागली केळले इल्ल. रत्नगळागली, भूमियागली, कप्प-काणिकॆगळागली अवरिगॆ संतोषवन्नु नीडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +847,13 @@ Duryodhana's heart was always set upon guile. Always cherishing malice, he was a
 We have not vanquished them, nor have they vanquished us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नम्म समृद्धियन्नु नोडि दुर्योधननु बिळिचिकॊंडु विवर्णनागि कृशनागिबिट्टिद्दनु. अदन्नु सौबलनु नृपति धृतराष्ट्रनिगॆ निवेदिसिदनु. [^bmr_12_007_7_5]
+
+[^bmr_12_007_7_5]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: अस्माद्द्वेषेन संतप्तः सुखं न स्मेह विंदति| (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मद्‌द्वेषेण संतप्तः सुखं न स्मेह विन्दति।  
@@ -746,6 +880,11 @@ We have not vanquished them, nor have they vanquished us.
 The Dhartarashtras could not enjoy this earth, nor could they enjoy women and music. They did not listen to the counsels of ministers and friends and men learned in the scriptures. They could not, indeed, enjoy their costly gems and well-filled treasury and vast territories. Burning with the hate they bore us, they could not obtain happiness and peace.
 
 Beholding our aggrandisement, Duryodhana became colourless, pale and emaciated. Suvala's son informed king Dhritarashtra of this. As a father full of affection for his son, Dhritarashtra tolerated the evil policy his son pursued. Without doubt, by disregarding Vidura and the high-souled son of Ganga, and in consequence of his neglect in restraining his wicked and covetous son, entirely governed by his passions, the king has met with destruction like my poor self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆयु मगन मेलिन प्रीतियिंदागि अवन दुष्टयोजनॆगळिगॆ अनुमतियन्नित्तनु. तंदॆ गांगेय मत्तु विदुरर मातुगळन्नू तिरस्करिसिदनु. इदरिंदागिये इंदु धृतराष्ट्रनु नन्नंतॆये ऎल्लवन्नू कळॆदुकॊंडिद्दानॆ. अदरल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -804,6 +943,11 @@ Beholding our aggrandisement, Duryodhana became colourless, pale and emaciated. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अशुचियू, लुब्धनू, कामवशनागि नडॆदुकॊळ्ळुत्तिद्दवनू आगिद्द पुत्रनन्नु नियंत्रिसदे धृतराष्ट्रनु आ सहोदरर साविगॆ कारणनागि उज्वल यशस्सिनिंद भ्रष्टनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनियम्याशुचिं लुब्धं पुत्रं कामवशानुगम्।  
@@ -832,6 +976,11 @@ Beholding our aggrandisement, Duryodhana became colourless, pale and emaciated. 
 <details><summary>Ganguli</summary>
 
 Without doubt, Suyodhana, having caused his uterine brothers to be slain and having east this couple into burning grief, hath fallen off from his blazing fame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मॊडनॆ सदैववू द्वेषयुक्तनागिद्द आ पापबुद्धि सुयोधननु ई इब्बरु वृद्धरन्नू शोकाग्नियल्लि नूकि बीळिसि हॊरटु होदनु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -865,6 +1014,11 @@ Without doubt, Suyodhana, having caused his uterine brothers to be slain and hav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वृष्णिवीरराद कृष्ण मत्तु सात्यकियर सन्निधियल्लि युद्धोत्सुकनागि आ क्षुद्र दुर्योधननु हेळिद मातन्नु कुलीननाद याव बंधुवु ताने सुहृदयर विषयदल्लि आडुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि बन्धुः कुलीनः संस्तथा ब्रूयात् सुहृज्जने।  
@@ -889,6 +1043,11 @@ Without doubt, Suyodhana, having caused his uterine brothers to be slain and hav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भास्करनु तेजस्सिनिंद सर्व दिक्कुगळन्नू सुडुवंतॆ नम्मदे दोषदिंदागि नावु शाश्वतवागि विनाशहॊंदिदॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1079,11 @@ Without doubt, Suyodhana, having caused his uterine brothers to be slain and hav
 Burning with the hate he bore to us Duryodhana was always of a sinful heart. What other kinsman of high birth could use such language towards kinsmen as he, from desire of battle, actually used in the presence of Krishna? We also have, through Duryodhana's fault, been lost for eternity, like suns burning everything around them with their own energy. That wicked-souled wight, that embodiment of hostility, was our evil star. Alas, for Duryodhana's acts alone, this race of ours has been exterminated. Having slain those whom we should never have slain, we have incurred the censures of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्टमंत्रिगळ हिडितदल्लिद्द नम्म आ वैरपुरुष दुर्योधननु माडिद कर्मगळिंदागिये नम्म ई कुलवु विनाशवागिहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽस्माकं वैरपुरुषो दुर्मतिः प्रग्रहं गतः।  
@@ -949,6 +1113,11 @@ Burning with the hate he bore to us Duryodhana was always of a sinful heart. Wha
 <details><summary>Ganguli</summary>
 
 King Dhritarashtra, having installed that wicked-souled prince of sinful deeds, that exterminator of his race, in the sovereignty, is obliged to grieve today. Our heroic foes have been slain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवध्यर वधॆगैदु नावु लोकनिंदॆगॆ पात्ररादॆवु. कुलद अंतकनंतिद्द दुर्मति पापकारिणि दुर्योधननन्नु राष्ट्रेश्वरनन्नागि माडि राजा धृतराष्ट्रनु इंदु शोकिसुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -988,6 +1157,11 @@ King Dhritarashtra, having installed that wicked-souled prince of sinful deeds, 
 We have committed sin. His possessions and kingdom are gone.
 
 Having slain them, our wrath has been pacified. But grief is stupefying me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूररु हतरादरु. पापकर्मवु नडॆदुहोयितु. राष्ट्रवू विनाशवायितु. शत्रुगळन्नु संहरिसि क्रोधवेनो हॊरटुहोयितु. आदरॆ ई शोकवु नन्नन्नु पीडिसुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1063,6 +1237,13 @@ O Dhananjaya, a perpetrated sin is expiated by auspicious acts, by publishing it
 The Srutis declare that he that practises renunciation escapes from birth and death, and obtaining the right rood, that person of fixed soul attains to Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्यागियु जनन-मरणगळन्नू हॊंदुवुदिल्लवॆंदु श्रुतिगळु हेळुत्तवॆ. त्यागियु नियत बुद्धियुळ्ळवनागि ब्रह्मसाक्षात्कारवन्नु सुलभवागि पडॆदुकॊळ्ळुत्तानॆ. [^bmr_12_007_7_6]
+
+[^bmr_12_007_7_6]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: ख्यापनेनानुतापेन दानेन तपसापि वा| निवृत्या तीर्थगानाच्छ्रुतिस्मृतिजपेन वा|| (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्त्या तीर्थगमनाच्छ्रुतिस्मृतिजपेन वा ॥ ३७ ॥  
@@ -1104,6 +1285,11 @@ The Srutis declare that he that practises renunciation escapes from birth and de
 I shall, therefore, O Dhananjaya, go to the woods, with your leave, O scorcher of foes, disregarding all the pairs of opposites, adopting the vow of taciturnity, and walking in the way pointed out by knowledge.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजय! ज्ञानसमन्वितनाद मुनियु निर्द्वंद्वनागिरुत्तानॆ. परंतप! निम्मॆल्लर अनुमतियन्नु पडॆदु नानु वनक्कॆ होगुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्तवर्त्मा कृतमतिर्ब्रह्म सम्पद्यते तदा।  
@@ -1133,6 +1319,11 @@ I shall, therefore, O Dhananjaya, go to the woods, with your leave, O scorcher o
 <details><summary>Ganguli</summary>
 
 O slayer of foes, the Srutis declare it and I myself have seen it with my eyes, that one who is wedded to this earth can never obtain every kind Of religious merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्यागियल्लदवनिगॆ संपूर्ण धर्माचरणॆयु शक्यविल्लवॆम्दु श्रुतिगळु हेळुत्तवॆ. अरिसूदन! अदन्नु नानु प्रत्यक्ष्यवागि कंडुकॊंडिद्देनॆ कूड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1175,6 +1366,11 @@ O slayer of foes, the Srutis declare it and I myself have seen it with my eyes, 
 Desirous of obtaining the things of this earth, I have committed sin, through which, as the Srutis declare, birth and death are brought about.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पडॆदुकॊळ्ळलु बयसुत्तिद्द नानु पापद राशियन्ने कूडिकॊंडॆनु. जन्म-मृत्युगळिगॆ कारणवाद इदु मुक्तियन्नु नीडलु शक्यविल्लवॆंदु श्रुतिगळु हेळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया निसृष्टं पापं हि परिग्रहमभीप्सता ॥ ४१ ॥  
@@ -1211,6 +1407,11 @@ Desirous of obtaining the things of this earth, I have committed sin, through wh
 Abandoning the whole of my kingdom, therefore, and the things of this earth, I shall go to the woods, escaping from the ties of the world, freed from grief, and without affection for anything. Do thou govern this earth, on which peace has been restored, and which has been divested of all its thorns.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पडॆदुकॊळ्ळबेकॆंब आसॆयन्नु मत्तु संपूर्ण राज्यवन्नु तॊरॆदु विमुक्तनागि, शोकरहितनागि, ममतारहितनागि काडिगॆ हॊरटुहोगुत्तेनॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स परिग्रहमुत्सृज्य कृत्स्नं राज्यं सुखानि च ॥ ४२ ॥  
@@ -1240,6 +1441,11 @@ Abandoning the whole of my kingdom, therefore, and the things of this earth, I s
 <details><summary>Ganguli</summary>
 
 O best of Kuru's race, I have no need for kingdom or for pleasure.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूत्तम! कंटकरन्नु कळॆदुकॊंडु क्षेमदिंदिरुव ई भूमियन्नु नीनु आळु. ननगॆ ई राज्यवागली भोगवागली याव प्रयोजनक्कू इल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1278,6 +1484,11 @@ O best of Kuru's race, I have no need for kingdom or for pleasure.'
 Having said these words, king Yudhishthira the just stopped. His younger brother Arjuna then addressed him in the following words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि धर्मराज युधिष्ठिरनु सुम्मनादनु. अनंतर कुंतिय मक्कळल्लि कडॆयवनाद पार्थनु अदक्कुत्तरवागि मातनाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा वचनं कुरुराजो युधिष्ठिरः।  
@@ -1287,6 +1498,11 @@ Having said these words, king Yudhishthira the just stopped. His younger brother
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इतना कहकर कुरुराज युधिष्ठिर चुप हो गये। तब कुन्तीके सबसे छोटे पुत्र अर्जुनने भाषण देना आरम्भ किया॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि युधिष्ठिरपरिवेदनॆयॆन्नुव एळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

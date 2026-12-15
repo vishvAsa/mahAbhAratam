@@ -15,6 +15,11 @@ title_full = "014 कीचकका द्रौपदीपर आसक्त
 
 कीचकका द्रौपदीपर आसक्त हो उससे प्रणययाचना करना और द्रौपदीका उसे फटकारना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रौपदियन्नु नोडि मोहितनाद कीचकनु अक्क सुदेष्णॆयल्लि अवळ्यारॆंदु विचारिसुवुदु (1-9). कीचकनु द्रौपदियन्नु पुसलायिसिदुदु (10-12) मत्तु द्रौपदियु अवनन्नु ऎच्चरिसुवुदु (13-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -31,6 +36,13 @@ title_full = "014 कीचकका द्रौपदीपर आसक्त
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महारथि पार्थरु मत्य्सनगरदल्लि वेषमरॆसि वासिसुत्तिरलु हत्तु तिंगळुगळु कळॆदवु.
+
+राज जनमेजय! परिचार योग्यळाद याज्ञसेनि द्रौपदियु सुदेष्णॆय शुश्रूषॆ माडुत्ता बहुदुःखदल्लि वासिसुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +65,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सुदेष्णॆय अरमनॆयल्लि सुळिदाडुत्तिद्द कमल मुखि पांचालियन्नु विराटन सेनापतियु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -101,6 +118,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Living in such disguise, those mighty warriors, the sons of Pritha, passed ten months in Matsya's city. And, O monarch, although herself deserving to be waited upon by others, the daughter of Yajnasena, O Janamejaya, passed her days in extreme misery, waiting upon Sudeshna. And residing thus in Sudeshna's apartments, the princess of Panchala pleased that lady as also the other females of the inner apartments. And it came to pass that as the year was about to expire, the redoubtable Kichaka, the Commander of Virata's forces, chanced to behold the daughter of Drupada. And beholding that lady endued with the splendour of a daughter of the celestials, treading the earth like a goddess, Kichaka, afflicted with the shafts of Kama, desired to possess her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवकन्यॆयंतिद्द, देवतॆयंतॆ सुळिदाडुत्तिद्द अवळन्नु नोडि कामबाणपीडितनाद कीचकनु अवळन्नु कामिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्‌वा देवगर्भाभां चरन्तीं देवतामिव।  
@@ -126,6 +148,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And burning with desire's flame, Virata's general came to Sudeshna (his sister) and smilingly addressed her in these words, 'This beauteous lady had never before been seen by me in king Virata's abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामाग्निसंतप्तनाद आ सेनानियु सुदेष्णॆय बळि होगि नगुत्ता हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु कामाग्निसंतप्तः सुदेष्णामभिगम्य वै।  
@@ -147,6 +174,11 @@ And burning with desire's flame, Virata's general came to Sudeshna (his sister) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इल्लि विराटराजन मनॆयल्लि ई मंगळॆयन्नु नानु हिंदॆंदू कंडिल्ल. ईगताने तयाराद मद्यवु तन्न गंधदिंदले उन्मादिसुवंतॆ ई भामिनियु तन्न रूपदिंदले विशेषवागि नन्नन्नु उन्मादगॊळिसुत्तिद्दाळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -171,6 +203,11 @@ And burning with desire's flame, Virata's general came to Sudeshna (his sister) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! ई देवरूपि हृदयंगमॆ यारु? ई शोभनॆयु यारु मत्तु ऎल्लिंद बंदवळु ऎन्नुवुदन्नु ननगॆ हेळु. नन्न चित्तवन्नु कडॆदु नन्नन्नु वशपडिसिकॊळ्ळुत्तिद्दाळॆ. इदक्कॆ इवळल्लदे बेरॆ औषधवे इल्ल ऎंदु नन्न मनस्सु हेळुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +241,11 @@ And burning with desire's flame, Virata's general came to Sudeshna (his sister) 
 <details><summary>Ganguli</summary>
 
 This damsel maddens me with her beauty, even as a new wine maddens one with its fragrance. Tell me, who is this graceful and captivating lady possessed of the beauty of a goddess, and whose she is, and whence she hath come.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहा! शुभॆयाद निन्न ई परिचारिकॆ ननगॆ नूतनरूपिणियागि तोरुत्तिद्दाळॆ. इंथवळु निन्न कॆलसगार्तियागिरुवुदु सरियल्ल. इवळु नन्नन्नू नन्नदॆल्लवन्नू आळलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +284,11 @@ Surely, grinding my heart she hath reduced me to subjection. It seems to me that
 Let her rule over me and whatever is mine. O, let her grace my spacious and beautiful palace, decked with various ornaments of gold, full of viands and drinks in profusion, with excellent plates, and containing every kind of plenty, besides elephants and horses and cars in myriads.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेरळवाद आनॆ, कुदुरॆ, तेरुगळन्नुळ्ळ; महाधनवुळ्ळ, समृद्धवाद पान-भोजन विपुलतॆयुळ्ळ, मनोहर चिन्नद चित्रगळिंद भूषितवाद नन्न दॊड्ड अरमनॆयन्नु इवळु बॆळगलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभूतनागाश्वरथं महाजनं  
@@ -269,6 +316,11 @@ Let her rule over me and whatever is mine. O, let her grace my spacious and beau
 <details><summary>Ganguli</summary>
 
 And having consulted with Sudeshna thus, Kichaka went to princess Draupadi, and like a jackal in the forest accosting a lioness, spoke unto Krishna these words in a winning voice, 'Who and whose art thou, O beautiful one?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कीचकनु सुदेष्णॆयॊडनॆ आलोचिसिद नंतर राजपुत्रि द्रौपदिय बळिसारि वनदल्लि सिंहद कन्यॆयन्नु नरियु पुसलायिसुवंतॆ पुसलायिसुत्ता हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -779,6 +831,11 @@ This beauty of thine and this prime of thy youth, O sweet lady, are now without 
 For, O beauteous and chaste damsel, endued with such loveliness, thou dost not shine, like a graceful garland lying unused and unworn.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भामिनि! निन्न ई रूप मत्तु ई यौवन इंदु केवल निरर्थकवागिवॆ. धरिसदे इरुव सुंदरवाद मालॆयंतॆ शोभना! सती! नीनु शोभिसुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भोगोपचारान् विविधान्‌ सौभाग्यं चाप्यनुत्तमम्।  
@@ -804,6 +861,11 @@ For, O beauteous and chaste damsel, endued with such loveliness, thou dost not s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चारुहासिनी! नन्न मॊदलिन पत्नियरन्नु तॊरॆदु अवरन्नु निन्न दास्यदल्लिरुसुत्तेनॆ. वरानने! नानू कूड निन्न दासनागिद्दु यावागलू निन्न वशनागिरुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -835,6 +897,11 @@ For, O beauteous and chaste damsel, endued with such loveliness, thou dost not s
 <details><summary>Ganguli</summary>
 
 I will forsake all my old wives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “सूतपुत्र! कीळुजातिय, जुगुप्सॆयुंटुमाडुव, मुडिमाडुव सैरंध्रि, अप्रार्थनीय नन्नन्नु नीनु बयसुत्तिद्दीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -986,6 +1053,11 @@ Then, again, I am the wife of others.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु पर पत्नि. निनगॆ मंगळवागलि! इदु निनगॆ युक्तवल्ल. मनुष्यरिगॆ अवर पत्नियरे प्रियरु ऎन्नुव धर्मद कुरितु चिंतिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परदारास्मि भद्रं ते न युक्तं तव साम्प्रतम्।  
@@ -1011,6 +1083,11 @@ Then, again, I am the wife of others.
 Therefore, good betide thee, this conduct of thine is not proper. Do thou remember the precept of morality, viz., that persons should take delight only in their wedded wives. Thou shouldst not, therefore, by any means bend thy heart to adultery. Surely abstaining from improper acts is ever the study of those that are good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न बुद्धियु परसतियरल्लि ऎंदू तॊडगदिरलि. माडबारद कॆलसदिंद दूरविरुवुदे सत्पुरुषर व्रत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परदारे न ते बुद्धिर्जातु कार्या कथंचन।  
@@ -1034,6 +1111,11 @@ Therefore, good betide thee, this conduct of thine is not proper. Do thou rememb
 <details><summary>Ganguli</summary>
 
 Overcome by ignorance sinful men under the influence of desire come by either extreme infamy or dreadful calamity.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनुचित कामियू, पापात्मनू, मोहमग्ननू आदवनु घोर अपकीर्तियन्नु पडॆयुत्तानॆ मत्तु महाभयक्कॆ गुरियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1280,6 +1362,11 @@ Addressed in these accursed words by Kichaka, that chaste daughter of Drupada an
 Know that I am protected by my five husbands. Thou canst not have me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतपुत्र! हिग्गबेड! अभिमानि वीररिंद रक्षितळाद दुर्लभळाद नन्नन्नु बयसि नीनु इंदु जीववन्नु त्यजिसबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा सूतपुत्र मुह्यस्व माद्य त्यक्ष्यस्व जीवितम्।  
@@ -1312,6 +1399,11 @@ _सैरन्ध्री बोली—_ सूतपुत्र! तू �
 I have Gandharvas for my husbands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु निनगॆ दॊरकुववळल्ल. गंधर्वरु नन्न गंडंदिरु. कुपितराद अवरु निन्नन्नु कॊल्लुत्तारॆ. साकु. सुम्मनॆ नाशहॊंदबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चाप्यहं त्वया लभ्या गन्धर्वाः पतयो मम।  
@@ -1332,6 +1424,11 @@ I have Gandharvas for my husbands.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मानवरिगॆ असाध्यवाद मार्गदल्लि होगबयसुत्तिरुवॆ. मंदात्मनू निर्बलनू आद बालकनु ऒंदु दडदिंद मत्तॊंदु दडक्कॆ दाटिहोगलु बयसुवंतॆ नीनू बयसुत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1366,6 +1463,11 @@ I have Gandharvas for my husbands.
 <details><summary>Ganguli</summary>
 
 Enraged they will slay thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नॆलदॊळगन्नु हॊक्करू, आकाशक्कॆ हारिदरू, समुद्रद आचॆ दडक्कॆ ओडिदरू अवरिंद नीनु तप्पिसिकॊळ्ळलारॆ. नन्न पतिगळु शत्रुगळन्नु नाशपडिसुव देवसुतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1552,6 +1654,11 @@ Even if thou enterest into the interior of the earth, or soarest into the sky, o
 Why dost thou today, O Kichaka, solicit me so persistently even as a sick person wisheth for the night that will put a stop to his existence? Why dost thou desire me, even like an infant lying on its mother's lap wishing to catch the moon? For thee that thus solicitest their beloved wife, there is no refuge either on earth or in sky.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कीचक! रोगियोर्वनु काळरात्रियन्नु हेगो हागॆ नीनु नन्नन्नु इंदु एकॆ ऒत्तायिसि बयसुत्तिरुवॆ? तायिय तॊडॆयमेलॆ मलगिद्द मगुवु चंद्रनन्नु हिडियबयसुवंतॆ नन्नन्नेकॆ बयसुत्तिरुवॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं कालरात्रीमिव कश्चिदातुरः  
@@ -1597,6 +1704,11 @@ O Kichaka, hast thou no sense which leads thee to seek thy good and by which thy
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कीचक! उन गन्धर्वोंकी प्रियतमासे ऐसी अनुचित प्रार्थना करके पृथ्वी अथवा आकाशमें भाग जानेपर भी तुझे कोई शरण देनेवाला नहीं मिलेगा। (तू इतना कामान्ध हो गया है कि) तुझे वह शुभ दृष्टि—वह बुद्धि नहीं प्राप्त होती, जो तेरी मंगलकामना करे—जिससे तेरा जीवन सुरक्षित रह सके॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराटपर्वदल्लि कीचकवधपर्वदल्लि कीचककृष्णसंवाददल्लि हदिमूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

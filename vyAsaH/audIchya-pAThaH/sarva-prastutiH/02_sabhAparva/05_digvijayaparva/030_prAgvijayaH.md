@@ -22,6 +22,11 @@ title_full = "030 भीमका पूर्व दिशाके अने�
 
 भीमका पूर्व दिशाके अनेक देशों तथा राजाओंको जीतकर भारी धन-सम्पत्तिके साथ इन्द्रप्रस्थमें लौटना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमसेननु पूर्वदिक्किन राजरन्नु गॆद्दु मरळिदुदु (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "030 भीमका पूर्व दिशाके अने�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--that chastiser of all foes then vanquished king Srenimat of the country of Kumara, and then Vrihadvala, the king of Kosala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर आ अरिंदमनु कुमार देशद श्रेणिमंत मत्तु कोसलाधिपति बृहद्बलनन्नु गॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Then the foremost of the sons of Pandu, by performing feats excelling in fierceness, defeated the virtuous and mighty king Dirghayaghna of Ayodhya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवश्रेष्ठनु अष्टेनू कष्टविल्लदे अयोध्यॆय धर्मज्ञ महाबलि दीर्घप्रज्ञनन्नु गॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -103,6 +118,11 @@ Then the foremost of the sons of Pandu, by performing feats excelling in fiercen
 And the exalted one then subjugated the country of Gopalakaksha and the northern Kosalas and also the king of Mallas. And the mighty one, arriving then in the moist region at the foot of the Himalayas soon brought the whole country under his sway.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर प्रभुवु गोपालकच्छ, उत्तर सोत्तमरन्नु मत्तु मल्लर अधिपति पार्थिवनन्नु जयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गोपालकक्षं च सोत्तरानपि कोसलान्।  
@@ -122,6 +142,11 @@ And the exalted one then subjugated the country of Gopalakaksha and the northern
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिमालयद तप्पलिनल्लि जरद्गवनन्नु ऎदुरिसि स्वल्पवे समयदल्लि इडी देशवन्नु बलवंतवागि तन्न वशपडिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +173,11 @@ And the exalted one then subjugated the country of Gopalakaksha and the northern
 And that bull of Bharata race brought under control in this way diverse countries. And endued with great energy and in strength the foremost of all strong men, the son of Pandu next conquered the country of Bhallata, as also the mountain of Suktimanta that was by the side of Bhallata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति हलवारु देशगळन्नु गॆद्दु आ पुरुषर्षभ, बलशालिगळल्लि श्रेष्ठ पांडवनु उन्नाटवन्नु गॆद्दु पर्वत कुक्षिमंतवन्नु बलवंतवागि तन्न वशदल्लि तॆगॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधान् देशान् विजिग्ये भरतर्षभः।  
@@ -172,6 +202,11 @@ And that bull of Bharata race brought under control in this way diverse countrie
 <details><summary>Ganguli</summary>
 
 Then Bhima of terrible prowess and long arms, vanquishing in battle the unretreating Suvahu the king of Kasi, brought him under complete sway.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहु भीमपराक्रमि भीमनु समरदल्लि काशिराजनन्नु मत्तु हिंदेटन्नु हाकदे इद्द सुबंधुवन्नु वशपडिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -206,6 +241,11 @@ Then Bhima of terrible prowess and long arms, vanquishing in battle the unretrea
 Then that bull among the sons of Pandu overcame in battle, by sheer force, the great king Kratha reigning in the region lying about Suparsa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर पांडवर्षभनु बलदिंद युद्ध माडि क्रथदल्लिद्द राजपति सुपार्श्वनन्नु सोलिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुपार्श्वमभितस्तथा राजपतिं क्रथम् ॥ ७ ॥  
@@ -238,6 +278,13 @@ Then that bull among the sons of Pandu overcame in battle, by sheer force, the g
 <details><summary>Ganguli</summary>
 
 Then the hero of great energy vanquished the Matsya and the powerful Maladas and the country called Pasubhumi that was without fear or oppression of any kind. And the long-armed hero then, coming from that land, conquered Madahara, Mahidara, and the Somadheyas, and turned his steps towards the north.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर महातेजस्वि मत्स्यरन्नु, महाबलशालि मलयरन्नु, वधिसलसाद्य गयरन्नु मत्तु पशुभूमि सर्ववन्नू सोलिसिदनु.
+
+महाबाहुवु हिंदिरुगि उत्तराभिमुखवागि हॊरटु मदर्वीक पर्वत मत्तु सुत्तमुत्तल प्रदेशगळन्नु गॆद्दनु. बलशालि कौंतेयनु बलवन्नु प्रयोगिसि वत्सभूमियन्नु सोलिसि, भर्गर अधिप, निषादधिपति मत्तु मणिमतने मॊदलाद हलवारु भूमिपालरन्नु गॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +327,11 @@ Then the hero of great energy vanquished the Matsya and the powerful Maladas and
 And the mighty son of Kunti then subjugated, by sheer force, the country called Vatsabhumi, and the king of the Bhargas, as also the ruler of the Nishadas and Manimat and numerous other kings. Then Bhima, with scarcely any degree of exertion and very soon, vanquished the southern Mallas and the Bhagauanta mountains. And the hero next vanquished, by policy alone, the Sarmakas and the Varmakas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर पांडव भीमनु दक्षिण मल्लरन्नू भोगवंतनन्नू एनू कष्टविल्लदे गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भर्गाणामधिपं चैव निषादाधिपतिं तथा।  
@@ -309,6 +361,13 @@ And the mighty son of Kunti then subjugated, by sheer force, the country called 
 And that tiger among men then defeated with comparative ease that lord of earth, Janaka the king of the Videhas. And the hero then subjugated strategically the Sakas and the barbarians living in that part of the country.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र प्रभुवु शर्मकरन्नु मत्तु वर्मकरन्नु सांत्वनदिंद गॆद्दु वैदेहक राज जगतीपति जनक[^bmr_02_027_27_1]नन्नु सुलभवागि गॆद्दनु.
+
+[^bmr_02_027_27_1]: िदेहद राज जनकनॆंदरॆ सीतादेविय तंदॆये? अथवा आ जनकन वंशदवरे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शर्मकान् वर्मकांश्चैव व्यजयत्‌ सान्त्वपूर्वकम्।  
@@ -336,6 +395,13 @@ And that tiger among men then defeated with comparative ease that lord of earth,
 <details><summary>Ganguli</summary>
 
 And the son of Pandu, sending forth expeditions from Videha, conquered the seven kings of the Kiratas living about the Indra mountain. The mighty hero then, endued with abundant energy, vanquished in battle the Submas and the Prasuhmas. And winning them over to his side, the son of Kunti, possessed of great strength, marched against Magadha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदेहदल्लिये इद्दुकॊंडु कौंतेय पांडवनु इंद्रपर्वतद कॊनॆयल्लिद्द किरातर एळु अधिपतिगळन्नु गॆद्दनु.
+
+अनंतर वीर्यवान् बलि कौंतेयनु अवरु नोडुत्तिद्दंतॆये सुंहरन्नु, पूर्व सुंहरन्नु यद्धदल्लि सोलिसि, मागध देशवन्नु आक्रमण माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +436,11 @@ And the son of Pandu, sending forth expeditions from Videha, conquered the seven
 On his way he subjugated the monarchs known by the names of Danda and Dandadhara, And accompanied by those monarchs, the son of Pandu marched against Girivraja.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपति दंड मत्तु दंडधाररन्नु गॆद्दु अवरॆल्लरॊडनॆ गिरिव्रजवद मेलॆ धाळियिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डं च दण्डधारं च विजित्य पृथिवीपतीन्।  
@@ -401,6 +472,17 @@ On his way he subjugated the monarchs known by the names of Danda and Dandadhara
 After bringing the son of Jarasandha under his sway by conciliation and making him pay tribute, the hero then accompanied by the monarchs he had vanquished, marched against Kansa. And making the earth tremble by means of his troops consisting of the four kinds of forces, the foremost of the Pandavas then encountered Karna that slayer of foes.
 
 And, O Bharata, having subjugated Karna and brought him under his sway, the mighty hero then vanquished the powerful king of the mountainous regions. And the son of Pandu then slew in a fierce encounter, by the strength of his arms, the mighty king who dwelt in Madagiri.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! जारासंधियन्नु संतविसि अवनन्नु करकॊडुववन्नागि माडि, अवरॆल्लरन्नू सेरि वेगदिंद बलि कर्णन मेलॆ आक्रमण माडिदनु.
+
+चतुरंग बलदिंद महियन्नु कंपिसुत्ता पांडवश्रेष्ठनु अमित्रघाति कर्णनॊडनॆ युद्ध माडिदनु.
+
+भारत! युद्धदल्लि कर्णनन्नु सोलिसि वशपडिसिकॊडु अवनु पर्वतवासिगळाद बलवान् राजरन्नु गॆद्दनु.
+
+अनंतर पांडवनु महा मुष्ठियुद्धदल्लि बलवत्तर मोदगिरियन्नु बाहुवीर्यदिंद सोलिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -448,6 +530,11 @@ And, O Bharata, having subjugated Karna and brought him under his sway, the migh
 And the Pandava then, O king, subjugated in battle those strong and brave heroes of fierce prowess, viz., the heroic and mighty Vasudeva, the king of Pundra and king Mahaujah who reigned in Kausika-kachchha, and then attacked the king of Vanga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! बलवृतरू वीररू तीव्रपराक्रमिगळु आद पौंड्राधिप वीर महाबलि वासुदेव मत्तु कौशिकी तीरदल्लि वासिसुत्तिद्द महौजस राजरन्नु सोलिसि वंगराजद मेलॆ धाळियिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुण्ड्राधिपं वीरं वासुदेवं महाबलम्।  
@@ -485,6 +572,11 @@ And the Pandava then, O king, subjugated in battle those strong and brave heroes
 And having vanquished Samudrasena and king Chandrasena and Tamralipta, and also the king of the Karvatas and the ruler of the Suhmas, as also the kings that dwelt on the sea-shore, that bull among the Bharatas then conquered all Mlechchha tribes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव समुद्रसेन मत्तु चंद्रसेनरन्नु सोलिसि ताम्रलिप्तद राज, काच मत्तु वंगाधिपरु, सुह्मानर अधिप मत्तु सागरवासि सर्व म्लेच्छगणगळन्नु आ भरतर्षभनु गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रसेनं निर्जित्य चन्द्रसेनं च पार्थिवम्।  
@@ -520,6 +612,11 @@ And having vanquished Samudrasena and king Chandrasena and Tamralipta, and also 
 The mighty son of the wind-god having thus conquered various countries, and exacting tributes from them all advanced towards Lohity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति बहुविधद देशगळन्नु गॆद्दु अवरिंद संपत्तन्नु पडॆदु बलि पवनात्मजनु लौहित्यक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधान् देशान् विजित्य पवनात्मजः।  
@@ -546,6 +643,11 @@ The mighty son of the wind-god having thus conquered various countries, and exac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सागरद्वीपवासिगळाद सर्व म्लेच्छ नृपतिगळिंद विविध रत्नगळन्नू, चंदन, अगुरु, वस्त्र, मणि, अनुत्तम मुक्त, कांचन, रजत, वज्र, विद्रुम मत्तु महाधनवन्नु कप्प काणिकॆगळन्नागि पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सर्वान् म्लेच्छनृपतीन् सागरानूपवासिनः।  
@@ -571,6 +673,11 @@ The mighty son of the wind-god having thus conquered various countries, and exac
 <details><summary>Ganguli</summary>
 
 And the son of Pandu then made all the Mlechchha kings dwelling in the marshy regions on the sea-coast, pay tributes and various kinds of wealth, and sandal wood and aloes, and clothes and gems, and pearls and blankets and gold and silver and valuable corals. The Mlechchha kings showered upon the illustrious son of Kunti a thick downpour of wealth consisting of coins and gems counted by hundreds of millions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोटि शत संख्यॆगळल्लि महा घन धनवन्नु अमेयात्म पांडवन मेलॆ मळॆयंतॆ सुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -608,6 +715,11 @@ And the son of Pandu then made all the Mlechchha kings dwelling in the marshy re
 Then returning to Indraprastha, Bhima of terrible prowess offered the whole of that wealth unto king Yudhisthira the just."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रप्रस्थक्कॆ हिंदिरगिद भीमपराक्रमि भीमनु आ धनवन्नु धर्मराजनिगॆ निवेदिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रप्रस्थमुपागम्य भीमो भीमपराक्रमः ।  
@@ -617,6 +729,11 @@ Then returning to Indraprastha, Bhima of terrible prowess offered the whole of t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर भयानक पराक्रमी भीमने इन्द्रप्रस्थमें आकर वह सारा धन धर्मराजको सौंप दिया॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि दिग्विजयपर्वदल्लि भीमप्राचीदिग्विजय ऎन्नुव इप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

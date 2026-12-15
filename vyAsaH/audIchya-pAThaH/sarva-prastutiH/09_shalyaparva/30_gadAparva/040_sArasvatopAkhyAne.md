@@ -14,6 +14,11 @@ title_full = "040 आर्ष्टिषेण एवं विश्वाम
 
 आर्ष्टिषेण एवं विश्वामित्रकी तपस्या तथा वरप्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सिंधुद्वीपदल्लि आर्ष्टिषेणनु सिद्धनाद कथॆ (1-9). ब्रह्मयोनियल्लि विश्वामित्रनिगॆ ब्राह्मणत्व प्राप्ति (10-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "040 आर्ष्टिषेण एवं विश्वाम
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "Why did the adorable Arshtishena undergo the austerest of penances? How also did Sindhudwipa acquire the status of a Brahmana? How also did Devapi, O Brahmana, and how Vishvamitra, O best of men, acquire the same status? Tell me all this, O adorable one! Great is my curiosity to listen to all these."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भगवान् आर्ष्टिषेणनु हेगॆ विपुल तपस्सन्नु तपिसिदनु? सिंधुद्वीपनू कूड हेगॆ ब्राह्मण्यवन्नु पडॆदनु?
+
+ब्रह्मन्! सत्तम! हेगॆ देवापि मत्तु विश्वामित्ररु ब्राह्मण्यवन्नु पडॆदरु? भगवन्! अदरकुरितु ननगॆ हेळु. अत्यंत कुतूहलवागुत्तिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +85,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! मुन�
 Vaishampayana said, "Formerly, in the Krita age, O king, there was a foremost of regenerate persons called Arshtishena.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! हिंदॆ कृतयुगदल्लि द्विजोत्तम आर्ष्टिषेणनु गुरुकुलदल्लि वासिसिकॊंडु नित्यवू अध्ययनदल्लि तॊडगुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा कृतयुगे राजन्नार्ष्टिषेणो द्विजोत्तमः।  
@@ -99,6 +116,11 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! विशांपते! नित्यवू गुरुकुलदल्लि वासिसिकॊंडिद्दरू अवन वेद-आगमगळ विद्यॆयु संपूर्णवागले इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +149,13 @@ _वैशम्पायनजीने कहा—_ राजन्! प्�
 Residing in his preceptor's house, he attended to his lessons every day. Although, O king, he resided long in the abode of his preceptor, he could not still acquire the mastery of any branch of knowledge or of the Vedas. O monarch! In great disappointment, O king, the great ascetic performed very austere penances. By his penances he then acquired the mastery of the Vedas, to which there is nothing superior. Acquiring great learning and a mastery of the Vedas, that foremost of Rishis became crowned with success in that tirtha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निर्विण्णनाद अवनु महातपस्सन्नु तपिसिदनु. अवन आ तपस्सिनिंद अवनिगॆ अनुत्तम वेदगळु प्राप्तवादवु.
+
+आ ऋषिसत्तमनु विद्वांसनू, वेदयुक्तनू सिद्धनू आदनु. अल्लिद्द तीर्थक्कॆ आ सुमहातपस्वियु ई मूरु वरगळन्नित्तनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निर्विण्णस्ततो राजंस्तपस्तेपे महातपाः।  
@@ -150,6 +179,13 @@ Residing in his preceptor's house, he attended to his lessons every day. Althoug
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इंदिनिंद महानदिय ई तीर्थदल्लि स्नानमाडुव मनुष्यनु अश्वमेधद पुष्कल फलवन्नु पडॆयुत्तानॆ.
+
+इंदिनिंद इल्लि सर्पभयवु इरुवुदिल्ल. मत्तु अल्प यत्नदिंदले पुष्कल फलवु प्राप्तवागुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +214,11 @@ Residing in his preceptor's house, he attended to his lessons every day. Althoug
 He then bestowed three boons on that place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ महातेजस्वि मुनियु त्रिदिवक्कॆ तॆरळिदनु. हीगॆ आ भगवान् प्रतापवान् आर्ष्टिषेणनु सिद्धनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महातेजा जगाम त्रिदिवं मुनिः।  
@@ -201,6 +242,11 @@ He then bestowed three boons on that place.
 <details><summary>Ganguli</summary>
 
 (He said), 'From this day, a person, by bathing in this tirtha of the great river (Sarasvati), shall obtain the great fruit of a horse sacrifice! From this day there will be no fear in this tirtha from snakes and wild beasts! By small exertions, again, one shall attain to great result here!' Having said these words, that Muni of great energy proceeded to heaven. Even thus the adorable Arshtishena of great energy became crowned with success. In that very tirtha in the Krita age, Sindhudwipa of great energy, and Devapi also, O monarch, had acquired the high status of Brahmanhood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अदे तीर्थदल्लि प्रतापवान् सिंधुद्वीप मत्तु देवापिगळु महा ब्राह्मण्यवन्नु पडॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +274,11 @@ He then bestowed three boons on that place.
 Similarly Kusika's son, devoted to ascetic penances and with his senses under control, acquired the status of Brahmanhood by practising well-directed austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! अल्लिये जितेंद्रिय कौशिकनू कूड तपोनिरतनागिद्दु, उत्तमवागि तपिसिद तपस्सिनिंद ब्राह्मणत्ववन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा च कौशिकस्तात तपोनित्यो जितेन्द्रियः।  
@@ -251,6 +302,11 @@ Similarly Kusika's son, devoted to ascetic penances and with his senses under co
 <details><summary>Ganguli</summary>
 
 There was a great Kshatriya, celebrated over the world, known by the name of Gadhi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भूमिय मेलॆ गाधि ऎंब हॆसरिन प्रसिद्ध क्षत्रियनिद्दनु. अवन पुत्रने प्रतापवान् विश्वामित्रनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +336,13 @@ There was a great Kshatriya, celebrated over the world, known by the name of Gad
 He had a son born to him, of the name of Vishvamitra of great prowess. King Kausika became a great ascetic. Possessed of great ascetic merit, he wished to install his son Vishvamitra on his throne, himself having resolved to cast off his body. His subjects, bowing unto him, said, 'Thou shouldst not go away, O thou of great wisdom, but do thou protect us from a great fear!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातपस्वियू महायोगियू आगिद्द आ कौशिक राजनु मग विश्वामित्रनन्नु अभिषेकिसिदनु.
+
+देहन्यासद मनस्सु माडिद्द अवनिगॆ प्रीतियिंद प्रजॆगळु हेळिदरु: “महाप्राज्ञ! होगबेड! महाभयदिंद नम्मन्नु कापाडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजा कौशिकस्तात महायोग्यभवत् किल।  
@@ -301,6 +364,11 @@ He had a son born to him, of the name of Vishvamitra of great prowess. King Kaus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ प्रतियागि गाधियु प्रजॆगळिगॆ हेळिदनु: “नन्न मगनु विश्वद रक्षकनागुत्तानॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +393,11 @@ He had a son born to him, of the name of Vishvamitra of great prowess. King Kaus
 <details><summary>Ganguli</summary>
 
 Thus addressed, Gadhi replied unto his subjects, saying, 'My son will become the protector of the wide universe!' Having said these words, and placed Vishvamitra (on the throne), Gadhi, O king, went to heaven, and Vishvamitra became king. He could not, however, protect the earth with even his best exertions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि गाधियु विश्वामित्रनन्नु सिंहासनदल्लि कुळ्ळिरिसि त्रिदिवक्कॆ हॊरटुहोदनु. राजन्! आग विश्वामित्रनु राजनादनु. आदरॆ प्रयत्नपट्टरू अवनिगॆ पृथ्वियन्नु रक्षिसलु आगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +425,11 @@ Thus addressed, Gadhi replied unto his subjects, saying, 'My son will become the
 The king then heard of the existence of a great fear of Rakshasas (in his kingdom).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ आ राजनु राक्षसर महाभयद कुरितु केळि, चतुरंगबलान्वितनागि नगरदिंद हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स शक्नोति पृथिवीं यत्नवानपि रक्षितुम्।  
@@ -377,6 +455,11 @@ The king then heard of the existence of a great fear of Rakshasas (in his kingdo
 With his four kinds of forces, he went out of his capital.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ दूर गमिसि अवनु वसिष्ठन आश्रमद बळि होदनु. राजन्! अल्लि अवन सैनिकरु अनीतियिंद अनेक अपचारगळन्नॆसगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्ययौ नगराच्चापि चतुरङ्गबलान्वितः ।  
@@ -400,6 +483,11 @@ With his four kinds of forces, he went out of his capital.
 <details><summary>Ganguli</summary>
 
 Having proceeded far on his way, he reached the asylum of Vasishtha. His troops, O king, caused much mischief there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् विप्र वसिष्ठनु आश्रमक्कॆ हिंदिरुगलु अल्लि महावनवॆल्लवू ध्वंसवादुदन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -433,6 +521,11 @@ Having proceeded far on his way, he reached the asylum of Vasishtha. His troops,
 The adorable Brahmana Vasishtha, when he came to his asylum, saw the extensive woods in course of destruction. That best of Rishis, Vasishtha, O king, became angry, O monarch, with Vishvamitra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अदरिंद क्रुद्धनाद मुनिसत्तम वसिष्ठनु “घोर शबररन्नु सृष्टिसु!” ऎंदु तन्न गोविगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददृशेऽथ ततः सर्वं भज्यमानं महावनम्।  
@@ -464,6 +557,11 @@ The adorable Brahmana Vasishtha, when he came to his asylum, saw the extensive w
 He commanded his own (homa) cow, saying, 'Create a number of terrible Savaras!' Thus addressed, the cow created a swarm of men of frightful visages.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ हेळलु आ हसुवु घोररागि काणुत्तिद्द पुरुषरन्नु सृष्टिसिदळु. अवरु विश्वामित्रन सेनॆयन्नु ऎल्लकडॆगळिंद आक्रमणिसि नाशपडिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सृजस्व शबरान् घोरानिति स्वां गामुवाच ह।  
@@ -490,6 +588,11 @@ He commanded his own (homa) cow, saying, 'Create a number of terrible Savaras!' 
 These encountered the army of Vishvamitra and began to cause a great carnage everywhere. Seeing this, his troops fled away.
 
 Vishvamitra, the son of Gadhi, however, regarding ascetic austerities highly efficacious, set his heart upon them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पलायनमाडुत्तिद्द तन्न सेनॆयन्नु नोडि गाधिय मग विश्वामित्रनु तपोबलवे हॆच्चिनदॆंदु तिळिदु तपस्सन्नाचरिसलु मनस्सुमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +627,11 @@ Vishvamitra, the son of Gadhi, however, regarding ascetic austerities highly eff
 In this foremost of tirthas of the Sarasvati, O king, he began to emaciate his own body by means of vows and fasts with fixed resolve. He made water and air and (the fallen) leaves of trees his food. He slept on the bare ground, and observed other vows (enjoined for ascetics).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनु सरस्वतिय आ श्रेष्ठ तीर्थक्कॆ होगि अल्लि उपवास नियमगळिंद तन्न देहवन्नु कृशगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽस्मिंस्तीर्थवरे राजन् सरस्वत्याः समाहितः ॥ २३ ॥  
@@ -549,6 +657,11 @@ In this foremost of tirthas of the Sarasvati, O king, he began to emaciate his o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जलाहारियागि, वायुभक्षकनागि, पर्णाहारियागिद्दनु. हागॆये नॆलद मेलॆये मलगुवुदु मुंताद अन्य अनेक नियमगळन्नू आचरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -579,6 +692,11 @@ In this foremost of tirthas of the Sarasvati, O king, he began to emaciate his o
 <details><summary>Ganguli</summary>
 
 The gods made repeated attempts for impeding him in the observance of his vows. His heart, however, never swerved from the vows (he had proposed to himself).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळादरो अवन व्रतविघ्नवन्नुंटु माडलु बहळवागि प्रयत्निसिदरु. आदरू आ महात्मन बुद्धियु नियमगळिंद विचलितगॊळ्ळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +730,11 @@ The gods made repeated attempts for impeding him in the observance of his vows. 
 Then, having practised diverse kinds of austerities with great devotion, the son of Gadhi became like the Sun himself in effulgence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग परम प्रयत्नदिंद बहुविधद तपस्सन्नु तपिसि गाधिजनु तेजस्सिनल्लि भास्कराकारनागि बॆळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परेण यत्नेन तप्त्वा बहुविधं तपः ॥ २६ ॥  
@@ -643,6 +766,11 @@ Then, having practised diverse kinds of austerities with great devotion, the son
 The boon-giving Grandsire, of great energy, resolved to grant Vishvamitra, when he had become endued with ascetic merit, the boon the latter desired. The boon that Vishvamitra solicited was that he should be permitted to become a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ तपस्सिनल्लि युक्तनागिद्द विश्वामित्रनिगॆ महातेजस्वि वरद पितामहनु वरवन्नीयलु निश्चयिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा तु तथा युक्तं विश्वामित्रं पितामहः ॥ २७ ॥  
@@ -669,6 +797,11 @@ The boon-giving Grandsire, of great energy, resolved to grant Vishvamitra, when 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! “नानु ब्राह्मणनागबेकु!” ऎंदु अवनु वरवन्नु केळिकॊळ्ळलु सर्वलोकपितामह ब्रह्मनु “हागॆये आगलि!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु वव्रे वरं राजन् स्यामहं ब्राह्मणस्त्विति ॥ २८ ॥  
@@ -694,6 +827,11 @@ The boon-giving Grandsire, of great energy, resolved to grant Vishvamitra, when 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उग्रतपस्सिनिंद बाह्मणत्ववन्नु पडॆदु आ महायशस्वियु सुररंतॆ आसॆयन्नीडेरिसिकॊंडु इडी पृथ्वियल्लि संचरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -732,6 +870,15 @@ Brahma the Grandsire of all the worlds, said unto him, 'So be it.' Having by his
 Then, O king, Rama proceeded to the asylum of Vaka which was not very distant from where he was, that asylum in which, as heard by us, Dalvya Vaka had practised the austerest of penances."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ श्रेष्ठ तीर्थदल्लि रामनु विविध संपत्तुगळन्नु – हालुनीडुव हसुगळन्नू, वाहनगळन्नू, हासिगॆगळन्नू, दानवन्नागित्तनु.
+
+राजन्! हागॆये द्विजोत्तमरन्नु पूजिसि अवनु शोभिसुव वस्त्रालंकारगळन्नू, भक्ष्य-पानीयगळन्नू संतोषदिंद दानवित्तनु.
+
+राजन्! अनंतर रामनु बकन आश्रमद बळि बंदनु. अल्लि दाल्भ्य बकनु तीव्र तपस्सन्नाचरिसिदनु ऎंदु केळिद्देवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तीर्थवरे रामः प्रदाय विविधं वसु ॥ ३० ॥  
@@ -745,6 +892,11 @@ Then, O king, Rama proceeded to the asylum of Vaka which was not very distant fr
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! बलरामजीने उस श्रेष्ठ तीर्थमें उत्तम ब्राह्मणोंकी पूजा करके उन्हें दूध देनेवाली गौएँ, वाहन, शय्या, वस्त्र अलंकार तथा खाने-पीनेके सुन्दर पदार्थ प्रसन्नतापूर्वक दिये। फिर वहाँसे वे बकके आश्रमके निकट गये, जहाँ दल्भपुत्र बकने तीव्र तपस्या की थी॥३०—३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां सारस्वतोपाख्यान ऎन्नुव मूवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

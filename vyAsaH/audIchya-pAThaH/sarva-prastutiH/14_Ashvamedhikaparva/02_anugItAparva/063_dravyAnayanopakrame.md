@@ -14,6 +14,11 @@ title_full = "063 युधिष्ठिरका अपने भाइयो
 
 युधिष्ठिरका अपने भाइयोंके साथ परामर्श करके सबको साथ ले धन ले आनेके लिये प्रस्थान करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मरुत्तनिधिय कुरितु समालोचनॆगैदु पांडवरु अदन्नु तरलु निश्चयिसिदुदु (1-16). निधियन्नु तरलु पांडवरु प्रयाणिसिदुदु (17-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "063 युधिष्ठिरका अपने भाइयो
 <details><summary>Ganguli</summary>
 
 "Janamejaya said, 'Having heard these words, O regenerate one, that were spoken by the high-souled Vyasa in respect of the horse-sacrifice, what steps were taken by Yudhishthira? Do thou tell me, O foremost of regenerate ones, how the king succeeded in obtaining the wealth which Marutta had buried in the Earth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मन्! महात्म व्यासनाडिद आ मातुगळन्नु केळिद नृपनु अश्वमेधद कुरितु एनन्नु नडॆसिदनु?
+
+द्विजोत्तम! मरुत्तनु पृथ्वियॊळगॆ हुदुगिसिट्टिद्द रत्नगळन्नु अवनु हेगॆ पडॆदुकॊंडनु ऎन्नुवुदन्नु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +86,11 @@ _जनमेजयने पूछा—_ ब्रह्मन्! महा�
 "Vaisampayana said, 'Having heard the words of the Island-born ascetic, king Yudhishthira the just, summoned all his brothers, viz., Arjuna and Bhimasena and the twin sons of Madri, in proper time and then said unto them (the following words),--'Ye heroes, you have heard the words which the highly intelligent and high-souled Krishna has said from his friendship for and the desire of doing good to the Kurus!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “द्वैपायनन मातन्नु केळि धर्मराज युधिष्ठिरनु तन्न सहोदररॆल्लरन्नू - अर्जुन, भीमसेन मत्तु माद्रीपुत्र यमळरन्नु – करॆयिसि कालोचितवाद ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा द्वैपायनवचो धर्मराजो युधिष्ठिरः।  
@@ -101,6 +118,11 @@ _वैशम्पायनजीने कहा—_ राजन्! व्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“वीररे! धीमंत महात्म कृष्णनु कुरुगळ हितकाम मत्तु सौहार्दतॆगळिंद हेळिद ई मातुगळन्नु नावु केळिदॆवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +156,11 @@ _वैशम्पायनजीने कहा—_ राजन्! व्�
 <details><summary>Ganguli</summary>
 
 Verily, you have heard those words that have been uttered by that ascetic of abundant penances, that great sage desirous of bestowing prosperity on his friends, that preceptor of righteous behaviour, viz., Vyasa of wonderful feats. You have heard what Bhishma also said, and what Govinda too of great intelligence has uttered.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरे! सुहृदयर अभ्युदयवन्ने बयसुव महा तपोवृद्ध धर्मशील गुरु अद्भुतकर्मि व्यास, महाप्राज्ञ बीष्म मत्तु धीमंत गोविंद इवरु नीडिरुव सलहॆगळन्नु स्मरिसि, अवुगळन्नु कार्यरूपदल्लि तरलु इच्छिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +202,13 @@ Verily, you have heard those words that have been uttered by that ascetic of abu
 Remembering those words, ye gong of Pandu, I desire to obey them duly. By obeying those words of theirs great blessedness will attach to all of you. Those words spoken by those utterers of Brahma are certain (if obeyed) to bring in their train considerable benefit. Ye perpetuators of Kuru's race, the Earth has become divested of her wealth. Ye kings, Vyasa, therefore, informed us of the wealth (that lies buried in the Earth) of Marutta.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु नीडिद सलहॆगळॆल्लवू नमगॆ भविष्य-वर्तमानगळॆरडरल्लू हितवन्ने उंटुमाडुत्तवॆ. ब्रह्मवादि व्यासनु हेळिदंतॆ माडुवुदरल्लि नम्म कल्याणविदॆ.
+
+कुरूद्वहरे! ई समयदल्लि भूमंडलदल्लिरुव ऎल्ल राज्यगळू ऐश्वर्यरहितवागिवॆ. आदुदरिंद व्यासनु मरुत्तन बहु धनद कुरितागि हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुबन्धे च कल्याणं यद् वचो ब्रह्मवादिनः।  
@@ -201,6 +235,11 @@ Remembering those words, ye gong of Pandu, I desire to obey them duly. By obeyin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीवॆल्लरू मरुत्तनु इट्टिरुव ऐश्वर्यवु साकॆंदु मत्तु अदन्नु तरुव सामर्थ्यविरुवुदॆंदु तिळिदरॆ अदन्नु नावु तरोण. भीम! ई विषयदल्लि निन्न अभिप्रायवेनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +272,13 @@ Remembering those words, ye gong of Pandu, I desire to obey them duly. By obeyin
 <details><summary>Ganguli</summary>
 
 If you think that wealth abundant or sufficient, how shall we bring it (to our capital)? What, O Bhima, dost thou think as regards this? When the king, O perpetuator of Kuru's race, said these words, Bhimasena, joining his hands, said these words in reply,--'The words thou hast said, O thou of mighty-arms, on the subject of bringing the wealth indicated by Vyasa, are approved by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलोद्वह! नृपतियु हीगॆ हेळलु भीमसेननु कैमुगिदु नृपश्रेष्ठनिगॆ इंतॆंदनु:
+
+“महाबाहो! व्यासनु हेळिद वित्तवन्नु तरुवुदर कुरितागि नीनु हेळिद मातुगळु ननगॆ रुचिसिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +314,11 @@ If you think that wealth abundant or sufficient, how shall we bring it (to our c
 <details><summary>Ganguli</summary>
 
 If, O puissant one, we succeed in getting the wealth kept there by the son of Avikshita, then this sacrifice, O king, purposed by us will be easily accomplished. Even this is what I think.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! महाराज! हुगिदिट्टिरुव आ धनवन्नु पडॆदुकॊंडुदे आदरॆ कार्यवु आदंतॆये ऎंदु नन्न अभिप्राय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -306,6 +357,11 @@ If, O puissant one, we succeed in getting the wealth kept there by the son of Av
 We shall, therefore, bowing our heads unto the high-souled Girisa, and offering due worship unto that deity, bring that wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म गिरीशनिगॆ शिरसा नमस्करिसि नावु आ धनवन्नु तरोण. निनगॆ मंगळवागलि! कपर्दिनियन्नु अर्चिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं प्रणिपातेन गिरीशस्य महात्मनः ॥ १३ ॥  
@@ -332,6 +388,11 @@ We shall, therefore, bowing our heads unto the high-souled Girisa, and offering 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मातु-मनस्सु-क्रियॆगळ मूलक आ विभु देवदेवेशनन्नू अवन अनुचररन्नू प्रसन्नगॊळिसि नावु आ धनवन्नु नम्मदागिसिकॊळ्ळोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् वित्तं देवदेवेशं तस्यैवानुचरांश्च तान् ॥ १४ ॥  
@@ -357,6 +418,11 @@ We shall, therefore, bowing our heads unto the high-souled Girisa, and offering 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वृषभद्वजनन्नु प्रसन्नगॊळिसिदरॆ आ द्रव्यवन्नु रक्षिसुत्तिरुव अवन रौद्रदर्शन किंकररू नम्म वशरागुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +594,11 @@ Causing the Brahmanas to utter benedictions on them, and having duly worshipped 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! भीमनाडिद आ मातुगळन्नु केळि राजा धर्मात्मजनु अतीव हर्षितनादनु. भारत! अर्जुन प्रमुखादिगळू कूड संतोषदिंद हागॆये आगलॆंदु अनुमोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैवं वदतस्तस्य वाक्यं भीमस्य भारत ॥ १६ ॥  
@@ -556,6 +627,11 @@ Causing the Brahmanas to utter benedictions on them, and having duly worshipped 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवरॆल्लरू आ रत्नगळन्नु तरलु निश्चयिसि शुभनक्षत्रद शुभदिनदल्लि सेनॆगळिगॆ सज्जागुवंतॆ आज्ञापिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +667,13 @@ Causing the Brahmanas to utter benedictions on them, and having duly worshipped 
 Gratifying that high-souled deity with Modakas and frumenty and with cakes made of meat, the sons of Pandu set out with cheerful hearts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पांडुसुतरु ऎल्लवक्कू मॊदलु सुरश्रेष्ठ महेश्वरनन्नु अर्चिसि ब्राह्मणर स्वस्तिवाचनगळॊंदिगॆ हॊरटरु.
+
+अवरु महात्म महेश्वरनन्नु मोदक, पायस, मांसपूपगळिंद तृप्तिपडिसि अवन आशीर्वादवन्नु पडॆदु अत्यंत संतोषदिंद प्रयाणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ययुः पाण्डुसुता ब्राह्मणान् स्वस्ति वाच्य च।  
@@ -618,6 +701,11 @@ Gratifying that high-souled deity with Modakas and frumenty and with cakes made 
 While they thus set out, the citizen, and many foremost of Brahmanas, with cheerful hearts, uttered auspicious blessings (on their heads).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु हॊरटाग प्रहृष्टमनस्कराद द्विजाग्ररू नागरीकरू अवरिगॆ शुभ-मंगलगळन्नु कोरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां प्रयास्यतां तत्र मङ्गलानि शुभान्यथ।  
@@ -643,6 +731,11 @@ While they thus set out, the citizen, and many foremost of Brahmanas, with cheer
 The Pandavas, circumambulating many Brahmanas that daily worshipped their fires, and bending their heads unto them, proceeded on their journey.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निसहित ब्राह्मणरन्नु प्रदक्षिणॆमाडि शिरबागि नमस्करिसि आ पांडुनंदनरु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रदक्षिणीकृत्य शिरोभिः प्रणिपत्य च।  
@@ -662,6 +755,11 @@ The Pandavas, circumambulating many Brahmanas that daily worshipped their fires,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्रशोकदिंद बळलुत्तिद्द राजा धृतराष्ट्र, अवन पत्नि मत्तु पृथुललोचनॆ पृथॆय अनुज्ञॆयन्नु अवरु पडॆदिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +791,11 @@ Taking the permission of king Dhritarashtra who was afflicted with grief on acco
 [^g14_14_63_2_n2]: The commentator explains that by the constellation Dhruba is implied Rohini and the Uttaras numbering three. Sunday, again is called the Dhruba-day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रन मग कौरव्य युयुत्सुवन्नु राज्यदल्लिरिसि, पौररू, मनीषिगळू मत्तु ब्राह्मणरू गौरविसुत्तिरलु अवरु प्रयाणमाडिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूले निक्षिप्य कौरव्यं युयुत्सुं धृतराष्ट्रजम्।  
@@ -703,6 +806,11 @@ Taking the permission of king Dhritarashtra who was afflicted with grief on acco
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अपने कुलके मूलभूत धृतराष्ट्र, गान्धारी और कुन्तीके समीप उनकी रक्षाके लिये कुरुवंशी धृतराष्ट्रपुत्र युयुत्सुको नियुक्त करके मनीषी ब्राह्मणों और पुरवासियोंसे पूजित होते हुए वीर पाण्डवोंने वहाँसे प्रस्थान किया। वे सब-के-सब उत्तम व्रतका पालन करते हुए शौच, संतोष आदि नियमोंमें दृढ़तापूर्वक स्थित थे॥२४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि द्रव्यानयनोपक्रम ऎन्नुव अरवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

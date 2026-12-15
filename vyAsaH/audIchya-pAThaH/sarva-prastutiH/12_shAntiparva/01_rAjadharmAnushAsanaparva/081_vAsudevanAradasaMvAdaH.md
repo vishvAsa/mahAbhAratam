@@ -14,6 +14,11 @@ title_full = "081 कुटुम्बीजनोंमें दलबंद�
 
 कुटुम्बीजनोंमें दलबंदी होनेपर उस कुलके प्रधान पुरुषको क्या करना चाहिये? इसके विषयमें श्रीकृष्ण और नारदजीका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ज्ञाति-बांधवरॊडनॆ हेगॆ व्यवहरिसबेकु ऎन्नुवुदर कुरितु वासुदेव-नारद संवाद (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "081 कुटुम्बीजनोंमें दलबंद�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'If one does not succeed in winning over one's kinsmen and relatives (by this course), they that are intended for becoming friends become foes. How should one, then, conduct one's self so that the hearts of both friends and foes may be won?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “परस्पर स्पर्धॆय कारणदिंद ज्ञातिसंबंधिमंडलदवरन्नु हतोटियल्लिट्टुकॊंडिरलु साध्यवागुवुदिल्ल. ऒंदु पक्षदवरन्नु आदरिसिदरॆ इन्नॊंदु पक्षदवरु कोपगॊळ्ळुत्तारॆ. मित्ररु शत्रुगळू आगबल्लरु. इंथह संदर्भदल्लि ऎल्लर मनस्सन्नू हेगॆ वशीकरिसिकॊळ्ळबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ पितामह! यद�
 "Bhishma said, 'In this connection is cited the old history of a discourse between Vasudeva and the celestial sage Narada. On a certain occasion Vasudeva said, 'Neither an illiterate and foolish friend, nor a learned friend of fickle soul, deserves, O Narada, to know one's secret counsels. Relying on thy friendship for me, I shall say something to thee, O sage! O thou that canst go to heaven at thy pleasure, one should speak to another if one be convinced of the intelligence of that other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवागिरुव वासुदेव मत्तु सुरर्षि नारदर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -99,6 +114,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 I never behave with slavish obsequiousness towards my kinsmen by flattering speeches about their prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “नारद! गुह्य विषयगळन्नु सुहृदनल्लदवनु तिळियलु योग्यनल्ल. ऒंदु वेळॆ सुहृदनु अपंडितनागिद्दरॆ अवनू गुह्य विषयगळन्नु तिळियलु योग्यनल्ल. विद्यावंतनू सुहृदनू आगिद्दरू जितेंद्रियनल्लदवनु गोपनीय विषयगळन्नु तिळिदुकॊळ्ळलु योग्यनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नासुहृत् परमं मन्त्र नारदार्हति वेदितुम्।  
@@ -126,6 +146,11 @@ _एक समय भगवान् श्रीकृष्णने कहा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मूरु लोकगळन्नू संचरिसुव नारद! नम्म सौहार्दतॆयिंद नानु निन्नल्लि कॆलवु मातुगळन्नाडुत्तेनॆ. मत्तॊब्बन बुद्धिबलवन्नु संपूर्णवागि तिळिदे अवनन्नु प्रश्निसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ते सौहृदमास्थाय किञ्चिद् वक्ष्यामि नारद।  
@@ -149,6 +174,11 @@ _एक समय भगवान् श्रीकृष्णने कहा
 <details><summary>Ganguli</summary>
 
 I give them half of what I have, and forgive their evil speeches.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु नन्न प्रभुत्ववन्नु प्रदर्शिसि ज्ञाति-बांधवरन्नु दासरन्नागिसलु बयसुवुदिल्ल. अर्ध भोगगळन्ने नानु भोगिसुत्तेनॆ. आदरू अवरु नन्न विषयदल्लि कॆट्टमातन्नाडिदरॆ अदन्नू क्षमिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +211,11 @@ I give them half of what I have, and forgive their evil speeches.
 As a fire-stick is grinded by a person desirous of obtaining fire, even so my heart is ground by my kinsmen with their cruel speeches. Indeed, O celestial Rishi, those cruel speeches burn my heart every day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवर्षे! अग्नियन्नु हुट्टिसलु याव रीतियल्लि मथिसलागुत्तदॆयो हागॆये नन्न हृदयवन्नू कूड नित्यवू ई कॆट्ट मातुगळु सुडुत्तिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरणीमग्निकामो वा मथ्नाति हृदयं मम।  
@@ -209,6 +244,11 @@ As a fire-stick is grinded by a person desirous of obtaining fire, even so my he
 <details><summary>Ganguli</summary>
 
 Might resides in Sankarshana; mildness in Gada; and as regards Pradyumna, he surpasses even myself in beauty of person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारद! संकर्षणनल्लि नित्यवू बलविदॆ. पुनः गदनल्लि सौकुमार्यत्वविदॆ. प्रद्युम्ननु तन्न रूपदिंद मत्तनागिद्दानॆ. आदुदरिंद नानु असहायकनागिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +281,11 @@ Might resides in Sankarshana; mildness in Gada; and as regards Pradyumna, he sur
 (Although I have all these on my side) yet I am helpless, O Narada! Many others among the Andhakas and the Vrishnis are possessed of great prosperity and might, and during courage and constant perseverance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारद! अन्य अंधक-वृष्णिगळू कूड महाभागरु. बलवंतरु. दुरासदरु. नित्यवू उद्योगशील संपन्नरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्ये हि सुमहाभागा बलवन्तो दुरुत्सहाः।  
@@ -260,6 +305,11 @@ Might resides in Sankarshana; mildness in Gada; and as regards Pradyumna, he sur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु यार कडॆ सेरुवुदिल्लवो अवरु नाशवादंतये सरि. अवरु यार कडॆ इद्दारो अवरु ऎष्टे कष्टदल्लिरलि विजयिगळागुत्तारॆ. आदरॆ आहुक-अक्रूररु परस्पर बद्धवैरिगळागिद्दारॆ. इन्नॊब्बर कडॆ होगबारदॆंदु इब्बरिंदलू नित्यवू तडॆयल्पट्ट नानु याव पक्षवन्नू सेरदे सुम्मनिद्दुबिट्टिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -289,6 +339,11 @@ Might resides in Sankarshana; mildness in Gada; and as regards Pradyumna, he sur
 <details><summary>Ganguli</summary>
 
 He on whose side they do not range themselves meets with destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंथह आहुक-अक्रूरर बंधुगळिगॆ इदक्किंतलू दुःखतरवादुदु बेरॆ यावुदिदॆ? अवर सुहृदरिगू अदक्किंतलू हॆच्चिन दुःखवु बेरॆ यावुदिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +377,11 @@ He on whose side they do not range themselves meets with destruction.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महामुने! नानादरो इब्बरु जूजुगार मक्कळल्लि ऒब्बनिगॆ जयवागलॆंदु आशीर्वादवन्नित्तु इन्नॊब्बनिगॆ पराजयवागदिरलॆंदु आशीर्वादवन्निडुव तायियंतॆ इद्दुबिडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं कितवमातेव द्वयोरपि महामते।  
@@ -352,6 +412,11 @@ He on whose side they do not range themselves meets with destruction.
 He, on the other hand, on whose side they do range themselves, achieves everything.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारद! हीगॆ ऎरडू कडॆगळिंद कष्टक्कीडागिरुव नानु नन्न ज्ञातिबांधवरिगॆ श्रेयस्सुंटागुव हागॆ एनन्नु माडबहुदॆंदु हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममैवं क्लिश्यमानस्य नारदोभयतः सदा।  
@@ -376,6 +441,11 @@ He, on the other hand, on whose side they do range themselves, achieves everythi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “वार्ष्णेय! कृष्ण! आपत्तुगळल्लि ऎरडु विध: बाह्य (हॊरगिनद्दु) मत्तु अभ्यंतर (ऒळगिद्दुदु). इवु स्वकृतवागिरबहुदु अथवा अन्यरु माडिद्दिरदागिरबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +481,11 @@ _नारदजीने कहा—_ वृष्णिनन्दन श्
 Dissuaded (in turns) by both (viz., Ahuka and Akrura,) I do not side either of them. What can be more painful for a person than to have both Ahuka and Akrura on his side? What, again, can be more painful for one than not to have both of them on his side?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अक्रूर मत्तु भोजरिंद निनगॆ उंटागिरुव ई कष्टवु अभंतरवागिदॆ मत्तु स्वकृतवागिद्दागिदॆ. एकॆंदरॆ इवरिब्बरू निन्न वंशदवरे आगिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सेयमाभ्यन्तरा तुभ्यमापत् कृच्छ्रा स्वकर्मजा।  
@@ -439,6 +514,11 @@ Dissuaded (in turns) by both (viz., Ahuka and Akrura,) I do not side either of t
 <details><summary>Ganguli</summary>
 
 I am like the mother of two brothers gambling against each other, invoking victory to both.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु संपत्तिन कारणदिंदले संभविसिदॆ. निन्नदे इच्छॆयिंदलो अथवा बेरॆयवरु निंदिसबहुदॆंब भयदिंदलो नीनु निनगॆ प्राप्तवागिद्द ऐश्वर्यवन्नु बेरॆयवरिगॆ कॊट्टुबिट्टिरुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +553,11 @@ I am thus, O Narada, afflicted by both. It behoveth thee to tell me that which i
 [^g12_12_81_2_n1]: The fact is that Ahuka and Akrura were bitterly opposed to each other. Both of them, however, loved Krishna. Ahuka always advised Krishna to shun Akrura, and Akrura always advised him to shun Ahuka. Krishna valued the friendship of both and could ill dispense with either. What he says here is that to have them both is painful and yet not to have them both is equally painful.
 
 "Narada said, 'Calamities, O Krishna, are of two kinds, viz., external and internal. They arise, O thou of Vrishni's race, from one's own acts or from the acts of others. The calamity that has now overtaken thee is an internal one and is born of thy own acts. Valadeva and others of the Bhoja race are partisans of Akrura, and have taken up his side either for the sake of wealth, or mere caprice, or moved by words or by hate.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहायवॆंदु हेळि नीनु कॊट्टिद संपत्तु अवरल्लि दृढवागि बेरुबिट्टिदॆ. वांतिमाडिद अन्नवन्नु पुनः सेविसलु साध्यवागदंतॆ अवरल्लिरुव संपत्तन्नु पुनः तॆगॆदुकॊळ्ळलु निनगॆ साध्यवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -511,6 +596,11 @@ I am thus, O Narada, afflicted by both. It behoveth thee to tell me that which i
 As regards thyself, thou hast given away wealth obtained by thee to another. Though possessed of men who should be your friends, thou hast, however, by thy own act, brought calamity over thy head. Thou canst not take back that wealth, even as one cannot swallow again the food that he has vomited himself. The kingdom cannot be taken back from Babhu and Ugrasena (unto whom it has been given). Thyself, O Krishna, cannot, in particular, take it back (from them) from fear of producing intestine dissensions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! ज्ञातिगळल्लि भेदवुंटागबहुदॆंब भयदिंद बभ्रु मत्तु उग्रसेनर राज्यवन्नु ऎंदू हिंतॆगॆदुकॊळ्ळलु, अदरल्लू विशेषवागि निन्निंद, साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभ्रूग्रसेनयो राज्यं नाप्तुं शक्यं कथंचन।  
@@ -543,6 +633,11 @@ Supposing the endeavour succeeds, it will do so after much trouble and after the
 "Vasudeva said, 'What is that weapon, O sage, which is not made of steel, which is mild, which still pierces all hearts, and which I must use for correcting the tongues of my kinsmen?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ बहळ प्रयत्नदिंद अत्यंत दुष्कर बहुजनसंहारक युद्धवन्नु माडि राज्यवन्नु पडॆदुकॊळ्ळबहुदु. आदरॆ अदरिंद अपार धनव्ययवागुत्तदॆ. सर्वविनाशवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्च सिध्येत् प्रयत्नेन कृत्वा कर्म सुदुष्करम्।  
@@ -567,6 +662,11 @@ Supposing the endeavour succeeds, it will do so after much trouble and after the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद हृदयवन्नु भेदिसुव मृदुवाद लोहद्दल्लद शस्त्रदिंद निन्न ज्ञातियवर नालिगॆयन्नु क्षमॆ, सरळतॆ मुंताद गुणगळिंद परिमार्जनगॊळिसि सेवा-सत्कारगळिंद अनुमार्जनगॊळिसि तॆगॆदुहाकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +702,11 @@ Supposing the endeavour succeeds, it will do so after much trouble and after the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “मुने! लोहद्दल्लद मृदु शस्त्रवु यावुदॆंदु हेगॆ तिळियबल्लॆनु? अंतह अलोह शस्त्रदिंद नानु हेगॆ नन्न ज्ञातिगळवर मातन्नु निल्लिसबल्लॆनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनायसं मुने शस्त्रं मृदु विद्यामहं कथम्।  
@@ -626,6 +731,11 @@ _भगवान् श्रीकृष्णने कहा—_ मुने
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “यथाशक्ति सतत अन्नदान, क्षमॆ, सरळतॆ, कोमलतॆ, यथायोग्य पूजा-सत्कारगळु इवु अलोहशस्त्रगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -657,6 +767,11 @@ _नारदजीने कहा—_ श्रीकृष्ण! अपन�
 "Narada said, 'The giving of food to the best of thy power, forgiveness, sincerity, mildness, and honour to whom honour is due, these constitute a weapon that is not made of steel.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञातिगळेनादरू निन्न विषयदल्लि कटुवाद मत्तु तुच्छवागि मातनाड बयसिदरॆ आ समयदल्लि नीनु सुमधुर मातुगळिंद अवर कठोर हृदयवन्नू, कटु वाक्यगळन्नू उद्रिक्त मनस्सन्नू शमनगॊळिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातीनां वक्तुकामानां कटुकानि लघूनि च।  
@@ -682,6 +797,11 @@ _नारदजीने कहा—_ श्रीकृष्ण! अपन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महापुरुषनागिरदवनु, मनस्सन्नु हतोटियल्लिट्टुकॊळ्ळदवनु मत्तु असहायकनादवनु महाभारवन्नु हॊरलारनु. नीनु अवॆल्लवू आगिरुवुदरिंद ई महाभारवन्नु हॊरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नामहापुरुषः कश्चिन्नानात्मा नासहायवान् ।  
@@ -706,6 +826,11 @@ _नारदजीने कहा—_ श्रीकृष्ण! अपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल ऎत्तुगळू समप्रदेशदल्लि भारवन्नु हॊरुत्तवॆ. आदरॆ दुर्गम प्रदेशगळल्लि हॊरलु कष्टवाद भारवन्नु महाबलिष्ट ऎत्ते हॊरबल्लदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -738,6 +863,11 @@ _नारदजीने कहा—_ श्रीकृष्ण! अपन�
 With soft words alone turn away the anger of kinsmen about the utter cruel speeches, and mollify their hearts and minds and slanderous tongues. None who is not a great man with cleansed soul and possessed of accomplishments and friends can bear a heavy burthen. Take up this great weight (of governing the Vrishnis) and bear it on thy shoulders. All oxen can bear heavy burthens on a level road. The stronger ones only among them can bear such burthens on a difficult road. From disunion destruction will spring and overtake all the Bhojas and the Vrishnis. Thou, O Kesava, art the foremost one among them. Do thou act in such a manner that the Bhojas and the Vrishnis may not meet with destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! नीनु याव संघद मुख्यनागिरुवॆयो आ संघगळल्लिद्दवर भेददिंद विनाशवागुत्तदॆ. संखमुख्यनन्नागि निन्नन्नु पडॆद संघवु ऒडॆयदंतॆ नीनु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भेदाद् विनाशः संघानां संघमुख्योऽसि केशव।  
@@ -757,6 +887,11 @@ With soft words alone turn away the anger of kinsmen about the utter cruel speec
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धि, क्षमॆ मत्तु इंद्रियनिग्रहगळल्लदे मत्तु धनसंत्यागवल्लदे बेरॆ यावुदरिंदलू गणवु प्राज्ञन आज्ञॆयन्नु स्वीकरिसुवंतॆ माडलु साध्यविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -781,6 +916,11 @@ With soft words alone turn away the anger of kinsmen about the utter cruel speec
 <details><summary>Ganguli</summary>
 
 Nothing but intelligence and forgiveness, restraint of the senses, and liberality are present in a person of wisdom. Advancing one's own race is always praiseworthy and glorious and conducive to long life. Do thou, O Krishna, act in such a way that destruction may not overtake thy kinsmen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! स्वपक्षदवरिगॆ अभिवृद्धियन्नु तरुवुदु धन्यवू, यशस्करवू, आयुष्करवू आगिदॆ. निन्न ज्ञातिगळ विनाशवागदंतॆ माडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -808,6 +948,13 @@ Nothing but intelligence and forgiveness, restraint of the senses, and liberalit
 There is nothing unknown to thee in respect of policy and the art of war, O Lord!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! ईग मत्तु मुंदॆ माडबेकाद कार्यगळु निनगॆ तिळिदे इवॆ. षड्गुण[^bmr_12_082_82_1]गळ विधानगळ प्रयोगवन्नू, यात्रायान विधिगळ प्रयोगवन्नू नीनु तिळिदिरुवॆ.
+
+[^bmr_12_082_82_1]: संधि, विग्रह, यान, आसन, द्विधीभाव, मत्तु समाश्रय इवु षड्गुणगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयत्यां च तदात्वे च न तेऽस्त्यविदितं प्रभो।  
@@ -832,6 +979,11 @@ There is nothing unknown to thee in respect of policy and the art of war, O Lord
 <details><summary>Ganguli</summary>
 
 The Yadavas, the Kukuras, the Bhojas, the Andhakas, and the Vrishnis, are all dependent on thee even as all the worlds and all the regents of those worlds, O mighty-armed one! The Rishis, O Madhava, always pray for thy advancement. Thou art the lord of all creatures. Thou knowest the past, the present, and the future. Thou art the foremost one among all the Yadavas. Relying on thee, they expect to live in happiness.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! माधव! माधवरु, कुकररु, भोजरु, सर्व अंधक-वृष्णिगळू निन्नल्लिये आसक्तरागिद्दारॆ. लोकेश्वररू, ऋषिगळू निन्न बुद्धियन्नू उपासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -861,6 +1013,11 @@ The Yadavas, the Kukuras, the Bhojas, the Andhakas, and the Vrishnis, are all de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु सर्वभूतगळ गुरुवागिरुवॆ. आगिहोगिरुववु मत्तु मुंदॆ आगुववु निनगॆ तिळिदिवॆ. यदुश्रेष्ठ!  निन्नन्नु आश्रयिसि निन्न ज्ञातिगळु सुखवन्नु हॊंदुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं गुरुः सर्वभूतानां जानीषे त्वं गतागतम्।  
@@ -870,6 +1027,11 @@ The Yadavas, the Kukuras, the Bhojas, the Andhakas, and the Vrishnis, are all de
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आप समस्त प्राणियोंके गुरु हैं। भूत, वर्तमान और भविष्यको जानते हैं। आप-जैसे यदुकुलतिलक महापुरुषका आश्रय लेकर ही समस्त यादव सुखपूर्वक अपनी उन्नति करते हैं॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि वासुदेवनारदसंवाद ऎन्नुव ऎंभत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

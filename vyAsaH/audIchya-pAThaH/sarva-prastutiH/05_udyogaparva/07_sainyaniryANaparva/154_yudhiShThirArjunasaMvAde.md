@@ -14,6 +14,11 @@ title_full = "154 युधिष्ठिरका भगवान् श्र
 
 युधिष्ठिरका भगवान् श्रीकृष्णसे अपने समयोचित कर्तव्यके विषयमें पूछना, भगवान्‌का युद्धको ही कर्तव्य बताना तथा इस विषयमें युधिष्ठिरका संताप और अर्जुनद्वारा श्रीकृष्णके वचनोंका समर्थन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तमगॆ क्षमवाद मार्गवन्नु सूचिसॆंदु पुनः युधिष्ठिरनु केळलु कृष्णनु युद्धवल्लदे बेरॆ मार्गविल्लवॆन्नुवुदु (1-15). आग युधिष्ठिरनु “याव आपत्तन्नु तडॆयुवुदक्कागि नानु वनवासद दुःखवन्नु अनुभविसिदॆनो अदु, प्रयत्नवु परम अनर्थवो ऎन्नुवंतॆ  नम्मन्नु बिडुत्तिल्ल”वॆंदू “गुरुगळन्नू वृद्धरन्नू कॊंदु हेगॆ नमगॆ विजयवुंटागुत्तदॆ?” ऎंदु केळलु अर्जुननु विदुर मत्तु कुंतियरु तावु युद्धमाडबेकॆंदु हेळि कळुहिसलिल्लवे ऎंदु हेळुवुदु, अदन्नु कृष्णनु अनुमोदिसुवुदु (16-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "154 युधिष्ठिरका भगवान् श्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वासुदेवन आ मातुगळन्नु नॆनपिसिकॊंडु युधिष्ठिरनु पुनः वार्ष्णेयनन्नु प्रश्निसिदनु: “आ मंदनु हेगॆ मातनाडिदनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -54,6 +64,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युत! ईग कालवु नम्म बळि बंदिरुवाग नमगॆ ऒळ्ळॆयदादुदु एनु? स्वधर्मवन्नु तॊरॆयदे नावु हेगॆ नडॆदुकॊळ्ळबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन्नभ्यागते काले किं च नः क्षममच्युत।  
@@ -77,6 +92,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Recollecting the words spoken by Vasudeva, Yudhishthira once more addressed that scion of Vrishni's race, saying, 'How, O Kesava, could wicked Duryodhana say it? O thou of unfading glory, what should we do in view of the occasion that hath come? By acting in what way may we keep on the track of our duty? Thou, O Vasudeva, art acquainted with the views of Duryodhana, Karna, and Sakuni, the son of Suvala. Thou knowest also what views are entertained by myself and my brothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेव! दुर्योधन, कर्ण, शकुनि सौबल, नन्न मत्तु नन्न सहोदरर मतवन्नु नीनु तिळिदिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Thou hast heard the words uttered by both Vidura and Bhishma. O thou of great wisdom, thou hast also heard in their entirety the words of wisdom spoken by Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विपुलप्रज्ञा! विदुर मत्तु भीष्म इब्बर मातुगळन्नू नीनु केळिद्दीयॆ. कुंतिय प्राज्ञ मातुगळन्नु संपूर्णवागि नीनु केळिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरस्यापि तद् वाक्यं श्रुतं भीष्मस्य चोभयोः।  
@@ -123,6 +148,11 @@ Thou hast heard the words uttered by both Vidura and Bhishma. O thou of great wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! अवॆल्लवन्नू बदिगिट्टु, पुनः पुनः विचारिसि, एनू योचिसदे नमगॆ क्षमवादुदन्नु हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +179,11 @@ Thou hast heard the words uttered by both Vidura and Bhishma. O thou of great wi
 Overlooking all these, tell us, O thou of mighty arms, after reflection, and without hesitation, what is for our good.'
 
 "Hearing these words of king Yudhishthira the Just, that were fraught with virtue and profit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन ई धर्मार्थसहित मातन्नु केळि कृष्णनु मेघदुंदुभिय ध्वनियल्लि ई मातन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +216,11 @@ Overlooking all these, tell us, O thou of mighty arms, after reflection, and wit
 Krishna replied, in a voice deep as that of the clouds or cymbals, saying, 'Responding to his advantage and consistent with both virtue and profit, those words that were uttered by me in the Kuru court found no response in the Kuru prince Duryodhana with whom deceit supplieth the place of wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु याव धर्मार्थसंहित हितमातुगळन्नाडिदॆनो अदु निकृतिप्रज्ञ कौरव्यनिगॆ तागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवानस्मि यद् वाक्यं धर्मार्थसहितं हितम्।  
@@ -204,6 +244,11 @@ _श्रीकृष्ण बोले—_ मैंने जो धर्�
 <details><summary>Ganguli</summary>
 
 That wretch of wicked understanding listeneth not in the least to the counsels of Bhishma or Vidura or mine. He transgresseth everybody. He wisheth not to earn virtue, nor doth he wish for fame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दुर्बुद्धियु भीष्मनदागली, विदुरनद्दागली, नानु हेळिदुदन्नागली केळलिल्ल. ऎल्लवन्नू निर्लक्षिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +276,11 @@ That wretch of wicked understanding listeneth not in the least to the counsels o
 That wicked-souled wight, relying upon Karna, regardeth everything as already won.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु धर्मवन्नु बयसुत्तिल्ल. यशस्सन्नु बयसुत्तिल्ल. दुरात्म कर्णनन्नु आश्रयिसि ऎल्लवन्नू गॆद्दिद्देनॆ ऎंदु तिळिदुकॊंडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैष कामयते धर्मं नैष कामयते यशः।  
@@ -254,6 +304,11 @@ That wicked-souled wight, relying upon Karna, regardeth everything as already wo
 <details><summary>Ganguli</summary>
 
 Indeed, Suyodhana of wicked heart and sinful in his resolves, even ordered my incarceration but he did not, however, obtain the fruition of that wish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुयोधननु नन्नन्नु बंधिसलू कूड आज्ञापिसिदनु. आदरॆ आ दुरात्म शासनातिगन बयकॆयु पूर्तियागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +336,11 @@ Indeed, Suyodhana of wicked heart and sinful in his resolves, even ordered my in
 Neither Bhishma nor Drona said anything on that subject.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युत विदुरनन्नु बिट्टु भीष्मनागली द्रोणनागली अल्लि युक्तवादुदन्नु मातनाडलिल्ल. अवरॆल्लरू अवनन्नु अनुसरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च भीष्मो न च द्रोणो युक्तं तत्राहतुर्वचः।  
@@ -306,6 +366,11 @@ Neither Bhishma nor Drona said anything on that subject.
 Indeed, all of them follow Duryodhana, except Vidura, O thou of unfading glory, Sakuni, the son of Suvala, and Karna, and Dussasana, all equally foolish, gave foolish and vindictive Duryodhana much improper advice regarding thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनि सौबल, कर्ण-दुःशासनरू कूड माढरंतॆ मूढ कोपिष्टनिगॆ निन्न कुरितु अयुक्त मातुगळन्नाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकुनिः सौबलश्चैव कर्णदुःशासनावपि ।  
@@ -325,6 +390,11 @@ Indeed, all of them follow Duryodhana, except Vidura, O thou of unfading glory, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवरु एनु हेळिदरॆंदु नानु पुनः हेळुवुदु एकॆ? संक्षेपदल्लि आ दुरात्मरु निन्नॊडनॆ सरियागि वर्तिसुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +426,11 @@ Indeed, all of them follow Duryodhana, except Vidura, O thou of unfading glory, 
 Indeed, what use is there in my repeating to thee all that the Kuru prince hath said? In brief, that wicked-souled wight beareth no good will towards thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनल्लि इरुवष्टु पापवु निन्न सैनिकरु मत्तु पार्थिवरु यारल्लियू इल्ल. अवनल्लि अष्टॊंदु कल्याणगुणगळ कॊरतॆयिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवेषु न सर्वेषु य इमे तव सैनिकाः।  
@@ -384,6 +459,11 @@ Indeed, what use is there in my repeating to thee all that the Kuru prince hath 
 <details><summary>Ganguli</summary>
 
 Not even in all these kings together, that form thy army, is that measure of sinfulness and wickedness which resideth in Duryodhana alone. As regards ourselves, we do not desire to make peace with the Kauravas by abandoning our property. War, therefore, is that which should now take place.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावू कूड ऎंदू परित्यागमाडि कौरवरॊंदिगॆ शांतियन्नु बयसुत्तिल्ल. युद्धवल्लदे बेरॆ याव दारियू इल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -421,6 +501,11 @@ Not even in all these kings together, that form thy army, is that measure of sin
 "Vaisampayana continued, 'Hearing these words uttered by Vasudeva, all the kings (there present), O Bharata, without saying anything, looked at Yudhishthira's face.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! वासुदेवनाडिदुदन्नु केळि ऎल्ल पार्थिवरू एनन्नू हेळदे राजन मुखवन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा पार्थिवाः सर्वे वासुदेवस्य भाषितम्।  
@@ -444,6 +529,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 <details><summary>Ganguli</summary>
 
 And Yudhishthira, understanding the intention of those monarchs, said, with Bhima and Arjuna and the twins, 'Draw up the troops in battle array.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीक्षितर अभिप्रायवन्नु पडॆद युधिष्ठिरनु भीमार्जुनरु मत्तु यमळरॊंदिगॆ योगवन्नु आज्ञापिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +561,11 @@ And Yudhishthira, understanding the intention of those monarchs, said, with Bhim
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+योगवन्नु आज्ञापिसिदाग पांडवर सेनॆयल्लि किलकिलगळुंटायितु. सैनिकरु बहळ हर्षितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः किलकिलाभूतमनीकं पाण्डवस्य ह।  
@@ -496,6 +591,11 @@ And Yudhishthira, understanding the intention of those monarchs, said, with Bhim
 And the word of command having been passed, a great uproar rose amongst the Pandava army and all the soldiers were filled with joy. King Yudhishthira the Just, however, beholding the (impending) slaughter of those that deserved not to be slain, began to sigh deeply, and addressing Bhimasena and Vijaya, said, 'That for the sake of which I accepted an exile into the woods and for which I suffered so much misery, that great calamity overtaketh us of a set purpose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवध्यर वधॆयन्नु कंड धर्मराज युधिष्ठिरनु आळवाद निट्टिसुरु बिडुत्ता भीमसेन-विजयरिगॆ इदन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्यानां वधं पश्यन् धर्मराजो युधिष्ठिरः।  
@@ -515,6 +615,11 @@ And the word of command having been passed, a great uproar rose amongst the Pand
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“याव आपत्तन्नु तडॆयुवुदक्कागि नानु वनवासद दुःखवन्नु अनुभविसिदॆनो अदु, प्रयत्नवु परम अनर्थवो ऎन्नुवंतॆ नम्मन्नु बिडुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +649,11 @@ And the word of command having been passed, a great uproar rose amongst the Pand
 <details><summary>Ganguli</summary>
 
 That for which we strove so much leaveth us as if on account of our very striving. On the other hand, a great distress overtaketh us, although we did nothing to invite it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु एनॆल्ल प्रयत्नगळन्नु माडिद्देवो अवु हीन प्रयत्नगळागिवॆ. प्रयत्नदिंद नावु ई महा कलियन्नु तप्पिसलु असमर्थरागिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +686,11 @@ That for which we strove so much leaveth us as if on account of our very strivin
 How shall we fight with those reverend superiors (of ours) whom we on no account can slay? What kind of victory shall we achieve by slaying our preceptors of venerable age?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ संग्रामदल्लि अवध्यरन्नु वधिसुव कार्यवु हेगॆ नडॆयुत्तदॆ? गुरुगळन्नू वृद्धरन्नू कॊंदु हेगॆ नमगॆ विजयवुंटागुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं ह्यवध्यैः संग्रामः कार्यः सह भविष्यति।  
@@ -599,6 +714,11 @@ How shall we fight with those reverend superiors (of ours) whom we on no account
 <details><summary>Ganguli</summary>
 
 "Hearing these words of king Yudhishthira the Just, Savyasachin repeated to his elder brother all those words that Vasudeva had said.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन आ मातुगळन्नु केळि परंतप सव्यसाचियु वासुदेवनु हेळिदुदन्ने अवनिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -626,6 +746,11 @@ How shall we fight with those reverend superiors (of ours) whom we on no account
 And addressing Yudhishthira, Arjuna continued, 'Thou hast, O king, certainly understood all the words spoken by Kunti and Vidura, that were repeated to thee by Devaki's son. I know it for certain that neither Vidura nor Kunti would say anything that is sinful. Besides this, O son of Kunti, we cannot withdraw without engaging in battle.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! देवकीपुत्रनु हेळिद, कुंति मत्तु विदुररु हेळि कळुहिसिद मातुगळन्नु नीनु केळलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तवान् देवकीपुत्रः कुन्त्याश्च विदुरस्य च।  
@@ -645,6 +770,11 @@ And addressing Yudhishthira, Arjuna continued, 'Thou hast, O king, certainly und
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरू ऎंदू अधर्मवादुदन्नु हेळुत्तारॆ ऎंदु ननगॆ अन्निसुवुदिल्ल. कौंतेय! युद्धवन्नु माडदे नावु हिंदिरुगुवुदु युक्तवल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +806,11 @@ And addressing Yudhishthira, Arjuna continued, 'Thou hast, O king, certainly und
 "Hearing this speech of Savyasachin, Vasudeva also said unto Partha, 'It is even so (as thou hast said). The sons of Pandu then, O great king, made up their minds for war, and passed that night with their soldiers in great happiness.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सव्यसाचियन्नु केळि वासुदेवनू कूड पार्थनिगॆ “इदु सरि” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा वासुदेवोऽपि सव्यसाचिवचस्तदा ।  
@@ -696,6 +831,11 @@ And addressing Yudhishthira, Arjuna continued, 'Thou hast, O king, certainly und
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर महाराज! पांडवरु सैनिकरॊंदिगॆ युद्धक्कॆ धृतसंकल्परागि आ रात्रियन्नु सुखवागि कळॆदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते धृतसंकल्पा युद्धाय सहसैनिकाः।  
@@ -705,6 +845,11 @@ And addressing Yudhishthira, Arjuna continued, 'Thou hast, O king, certainly und
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज जनमेजय! तदनन्तर योद्धाओंसहित पाण्डव युद्धके लिये दृढ़ निश्चय करके उस रातमें वहाँ सुखपूर्वक रहे॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि सेनानिर्याण पर्वदल्लि युधिष्ठिरार्जुनसंवाददल्लि नूराऐवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

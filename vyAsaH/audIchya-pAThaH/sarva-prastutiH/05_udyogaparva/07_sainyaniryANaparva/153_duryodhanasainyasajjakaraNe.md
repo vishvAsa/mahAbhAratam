@@ -14,6 +14,11 @@ title_full = "153 दुर्योधनका सेनाको सुसज
 
 दुर्योधनका सेनाको सुसज्जित होने और शिविर-निर्माण करनेके लिये आज्ञा देना तथा सैनिकोंकी रणयात्राके लिये तैयारी
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु हॊरटुहोद नंतर दुर्योधननु युद्धद तयारि नडॆसि मरुदिनवे सेनॆयु कुरुक्षेत्रक्कॆ हॊरडबेकॆंदु आज्ञापिसिदुदु (1-16). हस्तिनापुरदल्लि नडॆद युद्ध सिद्धतॆ (17-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "153 दुर्योधनका सेनाको सुसज
 <details><summary>Ganguli</summary>
 
 "Janamejaya said, 'Hearing that Yudhishthira had, with his troops marched from the desire of battle and encamped on Kurukshetra, protected by Vasudeva, and aided by Virata and Drupada with their sons, and surrounded by the Kekayas, the Vrishnis, and other kings by hundreds, and watched over by numerous mighty car-warriors, like the great Indra himself by the Adityas, what measures were concerted by king Duryodhana?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “वासुदेवनिंद पालितनागि, विराट-द्रुपदरु मत्तु अवर मक्कळॊडगूडि, महेंद्रनु आदित्यरिंद कायल्पडुवंतॆ केकय-वृष्णिगळ नूरारु महारथ पार्थिवरिंद सुत्तुवरॆयल्पट्टु, युधिष्ठिरनु युद्धमाडलु तन्न सेनॆयॊंदिगॆ बंदु कुरुक्षेत्रदल्लि बीडुबिट्टिद्दानॆ ऎंदु केळि राजा दुर्योधननु एनु माडिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,11 @@ _जनमेजयने पूछा—_ मुने! दुर्योध�
 O high-souled one, I desire to hear in detail all that happened in Kurujangala on that frightful occasion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! कुरुजांगलदल्लि नडॆद तुमुल-संभ्रमगळन्नु विस्तारवागि केळलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदिच्छाम्यहं श्रोतुं विस्तरेण महामते।  
@@ -99,6 +114,13 @@ O high-souled one, I desire to hear in detail all that happened in Kurujangala o
 <details><summary>Ganguli</summary>
 
 The son of Pandu, with Vasudeva and Virata and Drupada and Dhrishtadyumna, the Panchala prince and that mighty car-warrior Sikhandin and powerful Yudhamanyu, incapable of being resisted by the very gods, might trouble the deities themselves in battle with Indra at their head. I, therefore, desire to hear in detail, O thou that art possessed of wealth of asceticism, all the acts of the Kurus and the Pandavas as they had happened.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवसेनॆयॊंदिगॆ देवतॆगळू ई दुरासद पांडवरु, वासुदेव, विराट, द्रुपद, पांचाल्य धृष्टद्युम्न, महारथि शिखंडी मत्तु विक्रांत युयुधानरन्नु समरदल्लि ऎदुरिसुव मॊदलु तत्तरिसियारु.
+
+तपोदन! कुरु मत्तु पांडवरु आग माडिदुदन्नु विस्तारवागि केळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +157,11 @@ The son of Pandu, with Vasudeva and Virata and Drupada and Dhrishtadyumna, the P
 "Vaisampayana said, 'When he of Dasarha's race had departed (from the Kuru court), king Duryodhana, addressing Karna and Dussasana and Sakuni, said these words, 'Kesava hath gone to the sons of Pritha, without having been able to achieve his object.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “दाशार्हनु हॊरटु होद नंतर राजा दुर्योधननु कर्ण, दुःशासन मत्तु शकुनियरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतियाते तु दाशार्हे राजा दुर्योधनस्तदा।  
@@ -158,6 +185,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Filled with wrath as he is, he will surely stimulate the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अधोक्षजनु कार्यवु नडॆयलिल्लवॆंदु पार्थरल्लिगॆ होगि सिट्टिनिंद खंडितवागियू मातनाडिरुत्तानॆ. इदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -185,6 +217,11 @@ Filled with wrath as he is, he will surely stimulate the Pandavas.
 A battle between myself and Pandavas is much desired by Vasudeva. Bhimasena and Arjuna are ever of the same mind with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ वासुदेवनु पांडवरु मत्तु नन्न नडुवॆ युद्धवागलॆंदे इष्टपडुत्तानॆ. भीमार्जुनरू कूड दाशार्हन अभिमतवन्नु ऒप्पिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इष्टो हि वासुदेवस्य पाण्डवैर्मम विग्रहः।  
@@ -208,6 +245,11 @@ A battle between myself and Pandavas is much desired by Vasudeva. Bhimasena and 
 <details><summary>Ganguli</summary>
 
 Yudhishthira, again, is very much under the influence of Bhimasena. Before this, Yudhishthira with all his brothers was persecuted by me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अजातशत्रुवु इंदु भीमार्जुनर वशदल्लि बंदु अवरन्नु अनुसरिसुत्तानॆ. नानु हिंदॆ आ ऎल्ल सहोदररॊंदिगॆ कॆट्टद्दागि व्यवहरिसिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +277,11 @@ Yudhishthira, again, is very much under the influence of Bhimasena. Before this,
 Virata and Drupada whom I had waged hostilities with, obedient to Vasudeva, both of them have become the leaders of Yudhishthira's host. The battle, therefore, that will take place, will be a fierce and terrific one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विराट-द्रुपदरिगू कूड नन्न मेलॆ वैरवित्तु. आ इब्बरु सेनाप्रणेताररू वासुदेवन वशानुगरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विराटद्रुपदौ चैव कृतवैरौ मया सह।  
@@ -258,6 +305,11 @@ Virata and Drupada whom I had waged hostilities with, obedient to Vasudeva, both
 <details><summary>Ganguli</summary>
 
 Casting off all sloth, cause every preparation to be made for the encounter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तुमुलवू लोमहर्षणवू आद युद्धवागलिदॆ. आदुदरिंद तॆरविल्लद ऎल्ल सिद्धतॆगळू नडॆयलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +337,11 @@ Casting off all sloth, cause every preparation to be made for the encounter.
 <details><summary>Ganguli</summary>
 
 Let the kings (my allies) pitch their tents by hundreds and thousands on Kurukshetra, all of which must be spacious, incapable of being approached by enemies, near enough to places abounding with water and fuel, in such positions that the communications thereto for sending supplies may not be stopped at any time by the foe,--full of weapons of diverse kinds, and decked with streamers and flags.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळु सुलभवागि आक्रमणिसलु अवकाशविल्लदंतॆ वसुधाधिपरु कुरुक्षेत्रदल्लि शिबिरगळन्नु निर्मिसिकॊळ्ळलि. नूरारु सहस्रारु नीरु-कट्टिगॆगळ सौकर्यवागलि. रत्नगळु, संपत्तु, विविध आयुधगळु, पताक-ध्वजगळन्नु तलुपिसुव अविच्छिन्न मार्गवु तयारिसल्पडलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +384,11 @@ Let the kings (my allies) pitch their tents by hundreds and thousands on Kuruksh
 Let the road from our city to the camp be made level for their march. Let it be proclaimed this very day, without loss of time, that our march will commence tomorrow.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नगरदिंद हॊरगॆ होगुव दारिगळन्नु सममाडलि. नाळॆये प्रयाणवॆंदु घोषिसिरि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विविधायुधपूर्णानि पताकाध्वजवन्ति च ।  
@@ -351,6 +413,11 @@ Let the road from our city to the camp be made level for their march. Let it be 
 <details><summary>Ganguli</summary>
 
 (Hearing these words of the king), they said, 'So be it,'--and when the morrow came, those high-souled persons did everything they had been commanded to do for the accommodation of the monarchs. And all those monarchs (meanwhile), hearing the king's command, rose up from their costly seats, with wrath having the foe for its objects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये माडुत्तेवॆ!” ऎंदु भरवसॆयन्नु नीडि अवरु कार्यनिरतरादरु. मरुदिन हृष्टरूपरागि आ महात्मरु महीक्षितर विनाशक्कॆ हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -385,6 +452,11 @@ Let the road from our city to the camp be made level for their march. Let it be 
 <details><summary>Ganguli</summary>
 
 And they began to slowly rub their mace-like arms, blazing with bracelets of gold, and decked with the paste of sandal and other fragrant substances. And they also commenced, with those lotus-like hands of theirs, to wear their head-gears and lower and upper garments and diverse kinds of ornaments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ राजशासनवन्नु केळि पार्थिवरॆल्लरू उत्साहदिंद बॆलॆबाळुव आसनगळिंद मेलॆद्दु, निधानवागि परिघगळंतिद्द कांचन अंगदगळन्नु धरिसिद्द, चंदन अगरुगळिंद भूषितवाद तम्म बाहुगळन्नु मुट्टिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -422,6 +494,11 @@ And they began to slowly rub their mace-like arms, blazing with bracelets of gol
 And many foremost of car-warriors began to superintend the furnishing of their cars, and persons conversant with horse-lore began to harness their steeds, while those versed in matters relating to elephants began to equip those huge animals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुंडरीकगळंतिद्द तम्म कैगळिंद मुंडासुगळन्नु कट्टिकॊंडु, अंतरीय-उत्तरीयगळन्नू ऎल्ल भूषणगळन्नू तॊट्टुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उष्णीषाणि नियच्छन्तः पुण्डरीकनिभैः करैः।  
@@ -454,6 +531,11 @@ And many foremost of car-warriors began to superintend the furnishing of their c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर सारथि श्रेष्ठरु रथगळन्नू, हयकोविदरु कुदुरॆगळन्नू, निष्ठॆयुळ्ळ मावुतरु आनॆगळन्नू सज्जुगॊळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते रथान् रथिनः श्रेष्ठा हयांश्च हयकोविदाः।  
@@ -479,6 +561,11 @@ And many foremost of car-warriors began to superintend the furnishing of their c
 And all those warriors began to wear diverse kinds of beautiful armour made of gold, and arm themselves with diverse weapons. And the foot-soldiers began to take up various kinds of arms and case their bodies in various kinds of armour decorated with gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर बहळष्टु बण्ण बण्णद कांचन कवचगळन्नु मत्तु ऎल्ल विविध शस्त्रगळन्नू सज्जुगॊळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ वर्माणि चित्राणि काञ्चनानि बहूनि च।  
@@ -498,6 +585,11 @@ And all those warriors began to wear diverse kinds of beautiful armour made of g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पदाति पुरुषरु विविध शस्त्रगळन्नू बंगारद चित्रगळन्नुळ्ळ कवचगळन्नू धरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +615,11 @@ And all those warriors began to wear diverse kinds of beautiful armour made of g
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! धार्तराष्ट्रन आ नगरवु उत्सवद तयारियल्लिरुव संप्रहृष्ट जनसंदणियिंद तुंबिहोगित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -553,6 +650,11 @@ And all those warriors began to wear diverse kinds of beautiful armour made of g
 And, O Bharata. the city of Duryodhana then, filled as it was with rejoicing millions, wore the bright aspect of a festive occasion. And, O king, the Kuru capital at the prospect of battle looked like the ocean on the appearance of the moon, with the vast crowds of humanity representing its waters with their eddies; the cars, elephants, and horses representing its fishes; the tumult of conchs and drums, its roar; the treasure-chests, its jewels and gems; the diverse kinds of ornaments and armour its waves; the bright weapons its white foam; the rows of houses the mountains on its beach; and the roads and shops, like lakes!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कुरुराज! जनसंदणियॆंब नीरिनिंद, रथ-आनॆगळॆंब मीनुगळिंद, शंखदुंदुभिगळ निर्घोषदिंद, कोशसंचय रत्नगळिंद, चित्राभरणगळॆंब अलॆगळिंद, शुभ्र शस्त्रगळॆंब नॊरॆयिंद, करावळिय पर्वतगळंतिरुव कट्टडगळ सरमालॆयिंद आवृतवागि, रस्तॆ-मारुकट्टॆगळ महाह्रदगळिंद, उदयिसुत्तिरुव चंद्रनंतिरुव योधरिंद अदु चंद्रोदयद समयदल्लिन महासागरदंतॆ कंडुबंदितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनौघसलिलावर्तो रथनागाश्वमीनवान् ।  
@@ -566,6 +668,11 @@ And, O Bharata. the city of Duryodhana then, filled as it was with rejoicing mil
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! जैसे चन्द्रोदयकालमें समुद्र उत्ताल तरंगोंसे व्याप्त हो जाता है, उसी प्रकार कुरुराज दुर्योधनरूपी महासागर सैनिक-समुदायरूपी चन्द्रमाके उदयसे अत्यन्त उल्लसित दिखायी देने लगा। सब ओर घूमता हुआ जनसमुदाय ही वहाँ जलमें उठनेवाली भँवरोंके समान जान पड़ता था। रथ, हाथी और घोड़े उसमें मछलीके समान प्रतीत होते थे। शंख और दुन्दुभियोंकी ध्वनि ही उस कुरुराजरूपी समुद्रकी गर्जना थी। खजानोंका संग्रह ही रत्नराशिका प्रतिनिधित्व कर रहा था। योद्धाओंके विचित्र आभूषण और कवच ही उस समुद्रकी उठती हुई तरंगोंके समान जान पड़ते थे। चमकीले शस्त्र ही निर्मल फेन-से प्रतीत होते थे। महलोंकी पंक्तियाँ ही तटवर्ती पर्वत-सी जान पड़ती थीं। सड़कोंपर स्थित दूकानें ही मानो गुफाएँ थीं॥२५—२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि सेनानिर्याण पर्वदल्लि दुर्योधनसैन्यसज्जनकरणदल्लि नूराऐवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "021 भीमसेन और द्रौपदीका सं�
 
 भीमसेन और द्रौपदीका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमनु द्रौपदियन्नु संतविसुवुदु (1-13). द्रौपदियु कीचकनन्नु कॊल्लु ऎंदु भीमनल्लि केळिकॊळ्ळुवुदु (14-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "021 भीमसेन और द्रौपदीका सं�
 <details><summary>Ganguli</summary>
 
 "Bhima said, 'Fie on the might of my arms and fie on the Gandiva of Falguni, inasmuch as thy hands, red before, now become covered with corns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “नन्न बाहुबलक्कू फल्गुनन गांडीवक्कू धिक्कार! हिंदॆ कॆंपागिद्द निन्न कैगळॆरडू ईग दड्डुगट्टिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +154,11 @@ When, O Krishna, I beheld thee kicked by Kichaka, I conceived at that instant a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विराटन सभॆयल्लि नानु दॊड्ड कदनवन्ने माडुत्तिद्दॆ. आदरॆ अल्लि धर्मराजनु नन्नन्नु कडॆगण्णिन नोटदिंद तडॆदनु. भामिनि! अवन आशयवन्नु तिळिदु नानु सुम्मनिद्दुबिट्टॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र मां धर्मराजस्तु कटाक्षेण न्यवारयत्।  
@@ -170,6 +185,11 @@ When, O Krishna, I beheld thee kicked by Kichaka, I conceived at that instant a 
 <details><summary>Ganguli</summary>
 
 Yudhishthira, however, forbade me by a glance, and, O beauteous lady, understanding his intention I have kept quiet. That we have been deprived of our kingdom, that I have not yet slain the Kurus, that I have not yet taken the heads of Suyodhana and Karna, and Suvala's son Sakuni, and the wicked Duhsasana, these acts and omissions, O lady, are consuming every limb of mine. The thought of those abides in my heart like a javelin implanted in it. O thou of graceful hips, do not sacrifice virtue, and, O noble-hearted lady, subdue thy wrath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणि! नाडिनिंद हॊरदूडिरुवुदु, इन्नू नावु कौरवरन्नु कॊल्लदिरुवुदु, सुयोधन, कर्ण, सौबल शकुनि मत्तु पापि दुःशासनन शिरगळन्नु नानु कत्तरिसदे इरुवुदु इवॆल्लवू नन्न हृदयवन्नु शल्यदंतॆ सुडुत्तिवॆ. सुश्रोणि! धर्मवन्नु तॊरॆयबेड. महामते! क्रोधवन्नु बिडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +225,11 @@ Yudhishthira, however, forbade me by a glance, and, O beauteous lady, understand
 If king Yudhishthira hear from thee such rebukes, he will surely put an end to his life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणि! निन्निंद ई निंदॆयन्नॆल्ल राज युधिष्ठिरनु केळिदरॆ निश्चयवागियू अवनु प्राण बिडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमं तु समुपालम्भं त्वत्तो राजा युधिष्ठिरः।  
@@ -228,6 +253,11 @@ If king Yudhishthira hear from thee such rebukes, he will surely put an end to h
 <details><summary>Ganguli</summary>
 
 If also Dhananjaya and the twins hear thee speak thus, even they will renounce life. And if these, O slender-waisted maiden, give up life. I also shall not be able to bear my own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तनुमध्यमे! सुश्रोणि! धनंजयनागली यमळरागली मरणहॊंदिदरॆ नानु जीविसिरलारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -255,6 +285,13 @@ If also Dhananjaya and the twins hear thee speak thus, even they will renounce l
 <details><summary>Ganguli</summary>
 
 In olden days Sarjati's daughter, the beautiful Sukanya, followed into the forest Chyavana of Bhrigu's race, whose mind was under complete control, and over whom, while engaged in ascetic meditation, the ants had built a hill. Thou mayst have heard that Indrasena also who in beauty was like unto Narayani herself, followed her husband aged a thousand years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भामिनी! हिंदॆ सुकन्या ऎंब हॆसरिन शर्यातिय मगळु वनदल्लि तपस्सुमाडुत्ता हुत्तवागिद्द भृगुवंशज च्यवननन्नु अरण्यदल्लि अनुसरिसिदळु.
+
+हिंदॆ रूपदल्लि प्रसिद्धळाद नाडायण वंशद इंद्रसेनॆयु साविर वर्षद वृद्ध पतियन्नु अनुसरिसिदुदन्नु नीनु केळिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +334,11 @@ In olden days Sarjati's daughter, the beautiful Sukanya, followed into the fores
 Thou mayst have heard that Janaka's daughter Sita, the princess of Videha, followed her lord while living in dense woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनकन मगळाद वैदेहियू कूड महारण्यनिवासि पतियन्नु हिंबालिसिदुदन्नु केळिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुहिता जनकस्यापि वैदेही यदि ते श्रुता।  
@@ -322,6 +364,11 @@ Thou mayst have heard that Janaka's daughter Sita, the princess of Videha, follo
 And that lady of graceful hips, Rama's beloved wife, afflicted with calamities and persecuted by the Rakshasas, at length regained the company of Rama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामन प्रिय पत्नियाद आ सुंदरियु राक्षसर निग्रहक्कॊळगागि क्लेशगॊंडरू रामनन्ने अनुसरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षसा निग्रहं प्राप्य रामस्य महिषी प्रिया।  
@@ -345,6 +392,11 @@ And that lady of graceful hips, Rama's beloved wife, afflicted with calamities a
 <details><summary>Ganguli</summary>
 
 Lopamudra also, O timid one, endued with youth and beauty, followed Agastya, renouncing all the objects of enjoyment unattainable by men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीरु! हागॆये रूप यौवनसंपन्नॆयाद लोपामुद्रॆयु ऎल्ल दिव्य सुखगळन्नू तॊरॆदु अगस्त्यनन्नु हिंबालिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +449,11 @@ And the intelligent and faultless Savitri also followed the heroic Satyavan, the
 And when the thirteenth year is complete, thou wilt (again) become the Queen regnant of a king.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! नानु हेळिद ई रूपवतियरू पतिव्रतॆयरू आद नारियरंतॆ नीनू कूड सर्वगुणसंपन्नॆयागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैताः कीर्तिता नार्यो रूपवत्यः पतिव्रताः।  
@@ -416,6 +473,11 @@ And when the thirteenth year is complete, thou wilt (again) become the Queen reg
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्यथॆपडबेड! इन्नु उळिदिरुव ऒंदूवरॆ तिंगळ अल्पकालवन्नु ताळिको. हदिमूरनॆय वर्षवु तुंबिदाग नीनु मत्तॆ राजन राणियागुवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +559,11 @@ Hearing these words, Draupadi said, 'Unable, O Bhima, to bear my griefs, it is f
 I do not censure Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “भीम! दुःखवन्नु तडॆदुकॊळ्ळलागदे आर्तळागि नानु निन्न मुंदॆ हीगॆ कंबनिगरॆदॆ. राजनन्नु नानु निंदिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तयैतन्मया भीम कृतं बाष्पप्रमोचनम्।  
@@ -520,6 +587,11 @@ _द्रौपदीने कहा—_ प्राणनाथ भीम! �
 <details><summary>Ganguli</summary>
 
 Nor is there any use in dwelling on the past. O Bhima of mighty strength, come quickly forward to the work of the hour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबल भीमसेन! हिंदॆ आदुद्दन्नु बिट्टुबिडु. ईग ऒदगिबंदिरुव कष्टद परिहारक्कॆ सिद्धनागु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +624,11 @@ Nor is there any use in dwelling on the past. O Bhima of mighty strength, come q
 O Bhima, Kaikeyi, jealous of my beauty, always pains me by her endeavours to prevent the king from taking a fancy to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीम! रूपदल्लि नानु अवळन्नु सोलिसुवॆनॆंब शंकॆयिंद राजनॆल्लि नन्नन्नु लपटायिसिबिडुत्तानो ऎंदु सुदेष्णॆयु नित्यवू उद्विग्नळागिद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममेह भीम कैकेयी रूपाभिभवशङ्कया।  
@@ -576,6 +653,11 @@ O Bhima, Kaikeyi, jealous of my beauty, always pains me by her endeavours to pre
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ आ भाववन्नरितु स्वतः कॆट्टद्दन्ने काणुव दुष्टात्म आ कीचकनु नन्नन्नु यावागलू बेडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +689,11 @@ O Bhima, Kaikeyi, jealous of my beauty, always pains me by her endeavours to pre
 And understanding this disposition of hers, the wicked-souled Kichaka of immoral ways constantly solicits me himself. Angry with him for this, but then suppressing my wrath I answer that wretch deprived of sense by lust, saying, 'O Kichaka, protect thyself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीम! नानु कोपगॊंडरू मत्तॆ कोपवन्नु नियंत्रिसिकॊंडु कामदिंद मूढनाद अवनिगॆ नानु “कीचक! निन्नन्नु नीनु रक्षिसिको!” ऎंदु हेळिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमहं कुपिता भीम पुनः कोपं नियम्य च।  
@@ -630,6 +717,11 @@ And understanding this disposition of hers, the wicked-souled Kichaka of immoral
 <details><summary>Ganguli</summary>
 
 I am the beloved queen and wife of five Gandharvas. Those heroes in wrath will slay thee that art so rash.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु ऐवरु गंधर्वर भार्यॆ. प्रियपत्नि. तडॆयलु असाध्यरू, शूररू, साहसिगळू आद अवरु निन्नन्नु कॊल्लुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -657,6 +749,11 @@ I am the beloved queen and wife of five Gandharvas. Those heroes in wrath will s
 Thus addressed, Kichaka of wicked soul replied unto me, saying, 'I have not the least fear of the Gandharvas, O Sairindhri of sweet smiles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिदाग आ दुष्टात्म कीचकनु मरुनुडिदनु: “शुचिस्मिते! सैरंध्रि! नानु गंधर्वरिगॆ हॆदरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः सुदुष्टात्मा कीचकः प्रत्युवाच ह।  
@@ -680,6 +777,11 @@ Thus addressed, Kichaka of wicked soul replied unto me, saying, 'I have not the 
 <details><summary>Ganguli</summary>
 
 I will slay hundred thousand Gandharvas, encountering them in battle. Therefore, O timid one, do thou consent.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒट्टिगॆ बरुव नूरु अथवा साविर गंधर्वरन्नू नानु रणदल्लि कॊल्लुवॆनु. आदुदरिंद भीरु! ननगॆ नीनु संतसवन्नुंटुमाडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +814,11 @@ I will slay hundred thousand Gandharvas, encountering them in battle. Therefore,
 Hearing all this, I again addressed the lust-afflicted Suta, saying, 'Thou art no match for those illustrious Gandharvas. Of respectable percentage and good disposition, I ever adhere to virtue and never wish for the death of any one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवनु हेळिदाग नानु कामातुरनाद आ सूतनिगॆ मत्तॆ नुडिदॆ: “कीर्तिशालिगळाद आ गंधर्वरिगॆ बलदल्लि नीनु साटियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ते चाब्रुवं मत्तं कामातुरमहं पुनः।  
@@ -735,6 +842,11 @@ Hearing all this, I again addressed the lust-afflicted Suta, saying, 'Thou art n
 <details><summary>Ganguli</summary>
 
 It is for this that thou I vest, O Kichaka!' At this, that wight of wicked soul burst out into a loud laughter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुलशीलसंपन्नॆयाद नानु यावागलू धर्मस्थितळागिद्देनॆ. यार वधॆयन्नू नानु बयसुवुदिल्ल. आदुदरिंदले कीचक! नीनु इन्नू बदुकिद्दीयॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1010,6 +1122,11 @@ The king, however, neither prevented Kichaka, nor inflicted any chastisement on 
 Ye that are now obeying your pledge, ye will lose your wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु आ दुष्टात्मनु गट्टियागि नक्कनु. अवनु सन्मार्गदल्लि नॆलॆगॊळ्ळुवुदिल्ल मत्तु धर्मक्कागि यत्निसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहरेदपि वित्तानि परेषां क्रोशतामपि।  
@@ -1041,6 +1158,11 @@ Ye that are now obeying your pledge, ye will lose your wife.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पापात्म, पापभावि, कामरागवश, अविनीत, दुष्टात्मनु मत्तॆ मत्तॆ प्रतिभटिसिदरू नन्नन्नु कंडागलॆल्ला हिंसिसुत्तानॆ. आद्दरिंद नानु प्राण बिडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पापात्मा पापभावश्च कामबाणवशानुगः ।  
@@ -1064,6 +1186,11 @@ Ye that are now obeying your pledge, ye will lose your wife.
 <details><summary>Ganguli</summary>
 
 By protecting, one's wife one's offspring are protected, and by protecting one's offspring, one's own self is protected.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मदल्लि प्रयत्नपररागिरुववर महाधर्मवे हाळागुत्तदॆ. प्रतिज्ञॆयन्नु परिपालिसुत्तिरुव निमगॆ पत्निये इल्लवागुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1121,6 +1248,11 @@ By protecting, one's wife one's offspring are protected, and by protecting one's
 And it is because one begets one's own self in one's wife that the wife is called Jaya by the wise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॆंडतियन्नु रक्षिसिदरॆ मक्कळु रक्षितरागिरुत्तारॆ. मक्कळु रक्षणॆयल्लिद्दरॆ आत्मरक्षणॆयागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजायां रक्ष्यमाणायामात्मा भवति रक्षितः।  
@@ -1140,6 +1272,11 @@ And it is because one begets one's own self in one's wife that the wife is calle
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु वर्णधर्मद कुरितु हेळिदुदन्नु नानु केळिद्देनॆ. शत्रुगळ नाशद हॊरतु बेरॆ यावुदू ऎंदू क्षत्रियनिगॆ धर्मवल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1179,6 +1316,11 @@ And it is because one begets one's own self in one's wife that the wife is calle
 The husband also should be protected by the wife, thinking,--How else will he take his birth in my womb?--I have heard it from Brahmanas expounding the duties of the several orders that a Kshatriya hath no other duty than subduing enemies. Alas, Kichaka kicked me in the very presence of Yudhishthira the Just, and also of thyself, O Bhimasena of mighty strength. It was thou, O Bhima, that didst deliver me from the terrible Jatasura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबल भीमसेन! धर्मराजनु नोडुत्तिरुवंतॆये निन्न ऎदुरिनल्लि कीचकनु नन्नन्नु कालिनिंद ऒदॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियस्य सदा धर्मो नान्यः शत्रुनिबर्हणात्।  
@@ -1214,6 +1356,13 @@ The husband also should be protected by the wife, thinking,--How else will he ta
 It was thou also that with thy brothers didst vanquish Jayadratha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ घोर जटासुरनिंद नीने नन्नन्नु पारुगॊळिसिदॆ. हागॆये सोदररॊडनॆ जयद्रथनन्नू नीने गॆद्दॆ.
+
+भारत! ईग नन्नन्नु अपमानिसिद पापियन्नू नीने कॊल्लु. राजनिगॆ बेकादवनागिरुव कीचकनु नन्नन्नु काडुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जयद्रथं तथैव त्वमजैषीर्भ्रातृभिः सह।  
@@ -1237,6 +1386,11 @@ It was thou also that with thy brothers didst vanquish Jayadratha.
 <details><summary>Ganguli</summary>
 
 Do thou now slay this wretch also who hath insulted me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ननगॆ बहळष्टु कष्टगळन्नु तंदॊड्डिद आ कामदिंद हुच्चनादवनन्नु मडकॆयन्नु कल्लिन मेलॆ चप्पळिसि ऒडॆयुवंतॆ नाशमाडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1264,6 +1418,11 @@ Do thou now slay this wretch also who hath insulted me.
 <details><summary>Ganguli</summary>
 
 Presuming upon his being a favourite of the king, Kichaka, O Bharata, hath enhanced my woe. Do thou, therefore, smash this lustful wight even like an earthen pot dashed upon a stone. If, O Bharata, tomorrow's sun sheds his rays upon him who is the source of many griefs of mine, I shall, surely, mixing poison (with some drink), drink it up,--for I never shall yield to Kichaka. Far better it were, O Bhima, that I should die before thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेन! बॆळिग्गॆ सूर्योदयद वरॆगॆ अवनु जीवंतनागिद्दरॆ विषवन्नु बॆरॆसि कुडियुत्तेनॆ. कीचकन वशळागुवुदिल्ल. निन्नन्नु बिट्टरॆ मरणवे ननगॆ श्रेयस्कर.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1303,6 +1462,11 @@ Presuming upon his being a favourite of the king, Kichaka, O Bharata, hath enhan
 <details><summary>Ganguli</summary>
 
 "Vaisampayana Continued, 'Having said this, Krishna, hiding her face in Bhima's breast began to weep. And Bhima, embracing her, consoled her to the best of his power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि कृष्णॆयु भीमन ऎदॆय मेलॊरगि रोधिसिदळु. भीमनु अवळन्नु अप्पिकॊंडु विशेषवागि सांत्वनगॊळिसि कटवायिगळन्नु नॆक्कुत्ता कीचकन कुरितु योचिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1345,6 +1509,11 @@ And having abundantly consoled that slender-waisted daughter of Drupada by means
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह बहुत आर्त हो रही थी, अतः उन्होंने सुन्दर कटिभागवाली द्रुपदकुमारीको युक्तियुक्त तात्त्विक वचनोंसे अनेक बार आश्वासन देकर अपने हाथसे उसके आँसूभरे मुँहको पोंछा और क्रोधसे जबड़े चाटते हुए मन-ही-मन कीचकका स्मरण किया। तदनन्तर भीमने दुःखपीड़ित द्रौपदीसे इस प्रकार कहा॥५०-५१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराटपर्वदल्लि कीचकवधपर्वदल्लि द्रौपदीसांत्वनदल्लि इप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

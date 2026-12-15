@@ -14,6 +14,11 @@ title_full = "033 ब्राह्मणके महत्त्वका व
 
 ब्राह्मणके महत्त्वका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजन प्रमुख कर्तव्यवु यावुदु ऎंब युधिष्ठिरन प्रश्नॆगॆ भीष्मनु ब्राह्मणरन्नु पूजिसुवुदे राजन परम कर्तव्यवॆन्नुवुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "033 ब्राह्मणके महत्त्वका व
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Which act, O grandsire, is the foremost of all those that have been laid down for a king? What is that act by doing which a king succeeds in enjoying both this world and the next?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! राजनिगॆ सर्वकार्यगळल्लि अतिमुख्यवादुदु यावुदु? नृपतियु याव कर्मवन्नु माडि ऎरडू लोकगळल्लि फलवन्नु पडॆयुत्तानॆ?” [^bmr_13_033_33_1]
+
+[^bmr_13_033_33_1]: भारत दर्शनदल्लि ई अध्यायक्कॆ मॊदलु राजर्षि वृषदर्भनु शरणुबंद कपोतवन्नु रक्षिसिद कथॆय ऒंदु अध्यायविदॆ. ई अधिक अध्यायवु आरण्यक पर्वद अध्याय 131रंतॆये इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +82,11 @@ _युधिष्ठिरने पूछा—_ पितामह! रा�
 "Bhishma said, 'Even this viz., the worship of the Brahmanas, is the foremost of all those act, O Bharata, which have been laid down for a king duly installed on the throne, if, indeed, he is desirous of obtaining great happiness. Even this is what the foremost of all kings should do. Know this well, O chief of Bharata's race. The king should always worship with reverence all righteous Brahmanas possessed of Vedic lore. The king should, with bows and comforting speeches and gifts of all articles of enjoyment, worship all Brahmanas possessed of great learning who may dwell in his city or provinces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! अत्यंत सुखवन्नु इच्छिसुव अभिषिक्त राजनु माडबेकाद अति मुख्य कार्यवु ब्राह्मणरन्नु सत्करिसुवुदु. अवनु नित्यवू श्रोत्रि वृद्ध ब्राह्मणरन्नु पूजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् राज्ञः कृत्यतममभिषिक्तस्य भारत।  
@@ -102,6 +119,11 @@ _भीष्मजीने कहा—_ भारत! राजसिंह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नगर-ग्राम प्रदेशगळल्लिरुव बहुश्रुत ब्राह्मणरन्नु संतविसि भोगदानगळिंद मत्तु नमस्कारगळिंद अर्चिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +159,11 @@ _भीष्मजीने कहा—_ भारत! राजसिंह�
 This is the foremost of all acts laid down for the king. Indeed, the king should always keep his eyes fixed on this. He should protect and cherish these, even as he protects his own self or his own children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु मत्तु तन्न पुत्ररन्नु हेगो हागॆ अवरन्नु परिपालिसबेकु. नित्यवू अवर कडॆ लक्ष्यवहिसबेकु. इदु राजन परम कर्तव्यवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् कृत्यतमं राज्ञो नित्यमेवोपलक्षयेत्।  
@@ -156,6 +183,11 @@ This is the foremost of all acts laid down for the king. Indeed, the king should
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लिये पूज्यतमरन्नु दृढवागि प्रतिपूजिसबेकु. अवरु शांतरागिद्दरॆ राष्ट्रवॆल्लवू विराजिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -195,6 +227,11 @@ The king should worship with greater reverence those amongst the Brahmanas that 
 Of prowess incapable of being baffled and endued with great energy, such men, if enraged, are capable of consuming the entire kingdom to ashes by only fiat of their will, or by acts of incantation, or by other means (derived from the power of penance).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितृगळंतॆ अवरु राजरिगॆ पूज्यरु. नमस्कार्यरु. रक्षकरु. भूतगळु वासवनन्नु हेगो हागॆ लोकद यात्रॆयु इवरन्ने अवलंबिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते पूज्यास्ते नमस्कार्या मान्यास्ते पितरो यथा।  
@@ -219,6 +256,11 @@ Of prowess incapable of being baffled and endued with great energy, such men, if
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई सत्यपराक्रमिगळु कुपितरादरॆ अभिचार उपायगळिंद तेजस्सिनिंद दहिसि बिडुत्तारॆ. कुपितरागि ऎल्लवन्नू निःशेषवन्नागिसिबिडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -248,6 +290,11 @@ Of prowess incapable of being baffled and endued with great energy, such men, if
 <details><summary>Ganguli</summary>
 
 I do not see anything that can destroy them. Their power seems to be uncontrolled, being capable of reaching to the farthest end of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर कोपक्कॆ अंत्यवु काणुवुदिल्ल. दिक्कुगळू अदन्नु तडॆयलारवु. कुपितराद अवर दृष्टियु दावाग्निय ज्वालॆगळंतॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +327,11 @@ I do not see anything that can destroy them. Their power seems to be uncontrolle
 When angry, their glances fall upon men and things like a blazing flame of fire upon a forest. The most courageous men are struck with fear at their men. Their virtues and powers are extraordinary and immeasurable. Some amongst them are like wells and pits with mouths covered by grass and creepers, while others resemble the firmament cleared of clouds and darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतीव गुणशालिगळागिरुव अवरन्नु साहसिगळू तिळिदुकॊंडिरबेकु. कॆलवरु हुल्लुमुच्चिद बाविगळंतिद्दरॆ अन्यरु आकाशदंतॆ विशुद्धरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभ्यत्येषां साहसिका गुणास्तेषामतीव हि।  
@@ -309,6 +361,11 @@ When angry, their glances fall upon men and things like a blazing flame of fire 
 <details><summary>Ganguli</summary>
 
 Some amongst them are of fierce dispositions (like Durvasas and others of that stamp). Some are as mild and soft in disposition as cotton (like Gautama and others). Some amongst them are very cunning (like Agastya who devoured the Asura Vatapi, and Rishis of that class). Some amongst them are devoted to the practice of penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु शपथमाडुत्तारॆ. कॆलवरु हत्तियंतॆ मृदुवागिरुत्तारॆ. कॆलवरु उद्धटरागिरुत्तारॆ. अन्यरु अति तपस्विगळागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -343,6 +400,11 @@ Some amongst them are of fierce dispositions (like Durvasas and others of that s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि कॆलवरु कृषि-गोरक्षणॆयल्लिरुत्तारॆ. अन्यरु भिक्षावृत्तियल्लिरुत्तारॆ. अन्यरु चोररागिद्दरॆ अन्यरु सुळ्ळुगाररागिरबहुदु. अन्यरु नटनर्तकरागिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृषिगोरक्ष्यमप्येके भैक्ष्यमन्येऽप्यनुष्ठिताः ।  
@@ -375,6 +437,11 @@ Some amongst them are employed in agricultural pursuits (like the preceptor of U
 Some amongst them are fond of fomenting quarrels and disputes (like Narada). Some, again, amongst them are actors and dancers (like Bharata). Some amongst them are competent to achieve all feats, ordinary and extraordinary (like Agastya drinking up the entire ocean, as if it were a palmful of water). The Brahmanas, O chief of Bharata's race are of diverse aspects and behaviour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! प्राशांतरागिरलि इल्लदिरलि अवरु सर्वकर्मगळल्लि काणुत्तारॆ. ब्राह्मणरु विविध आकारयुक्तरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकर्मसहाश्चान्ये पार्थिवेष्वितरेषु च ।  
@@ -399,6 +466,11 @@ Some amongst them are fond of fomenting quarrels and disputes (like Narada). Som
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाना कर्मगळल्लि युक्तरागिरुव मत्तु बहुकर्मगळिंद उपजीवनवन्नु नडॆसुव आ धर्मज्ञ संतरन्नु नित्यवू अनुकीर्तन माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +500,11 @@ Some amongst them are fond of fomenting quarrels and disputes (like Narada). Som
 <details><summary>Ganguli</summary>
 
 One should always utter the praises of the Brahmanas who are conversant with all duties, who are righteous of behaviour, who are devoted to diverse kinds of act, and who are seen to derive their sustenance from diverse kinds of occupations. The Brahmanas, O ruler of men, who are highly blessed, are elder in respect of their origin than the Pitris, the deities, human beings (belonging to the three other orders), the Snakes and the Rakshasas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! पितृगळ, देवतॆगळ, मनुष्यर, उरग-राक्षसर पुरोहितरु महाभाग ब्राह्मणरे.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +543,11 @@ One should always utter the praises of the Brahmanas who are conversant with all
 These regenerate persons are incapable of being vanquished by the deities or the Pitris, or the Gandharvas or the Rakshasas, or the Asuras or the Pisachas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळागली, पितृगळागली, गंधर्वरागली, राक्षसरागली, असुररागली, पिशाचिगळागली द्विजातियवरन्नु गॆल्ललु शक्यरल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैते देवैर्न पितृभिर्न गन्धर्वैर्न राक्षसैः।  
@@ -485,6 +567,11 @@ These regenerate persons are incapable of being vanquished by the deities or the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु इच्छिसिदरॆ देवतॆगळल्लदवरन्नु देवतॆगळन्नागियू, देवतॆगळन्नु देवतॆगळल्लदंतॆयू माडबल्लरु. राजनन्नागिसबल्लरु, राजनन्नु पराजयगॊळिसलू बल्लरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +602,11 @@ These regenerate persons are incapable of being vanquished by the deities or the
 <details><summary>Ganguli</summary>
 
 The Brahmanas are competent to make him a deity that is not a deity They can, again, divest one that is a deity of his status as such. He becomes a king whom they wish to make a king. He, on the other hand, goes to the wall whom they do not love or like.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्नु निंदिसुववरु मंदबुद्धियुळ्ळवरु. राजन्! निंदनॆ-प्रशंसॆगळल्लि कुशलराद, कीर्ति-अकीर्तिगळन्नु तरबल्ल द्विजरु अवरन्नु द्वेषिसुववर मेलॆ कुपितरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -575,6 +667,11 @@ I tell thee truly, O king, that those foolish persons, without doubt, meet with 
 Skilled in praise and dispraise, and themselves the origin or cause of other people's fame and ignominy the Brahmanas, O king, always become angry with those that seek to injure others. That man whom the Brahmanas praise succeeds in growing in prosperity. That man who is censured and is cast off by the Brahmanas soon meets with discomfiture.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु यारन्नु प्रशंसिसुवरो आ पुरुषनु वर्धिसुत्तानॆ. ब्राह्मणन कोपक्कॊळगादवनु क्षणदल्लिये नाशहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणा यं प्रशंसन्ति पुरुषः स प्रवर्धते।  
@@ -598,6 +695,11 @@ Skilled in praise and dispraise, and themselves the origin or cause of other peo
 <details><summary>Ganguli</summary>
 
 It is in consequence of the absence of Brahmanas from among them that the Sakas, the Yavanas, the Kamvojas and other Kshatriya tribes have become fallen and degraded into the status of Sudras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक, यवन, मत्तु कांबोजद क्षत्रियजातियवरु ब्राह्मणर दर्शनमाडदे शूद्रत्ववन्नु हॊंदिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -632,6 +734,11 @@ It is in consequence of the absence of Brahmanas from among them that the Sakas,
 The Dravidas, the Kalingas, the Pulandas, the Usinaras, the Kolisarpas, the Mahishakas and other Kshatriyas, have, in consequence of the absence of Brahmanas from among their midst, become degraded into Sudras. Defeat at their hands is preferable to victory over them, O foremost of victorious persons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयिगळल्लि श्रेष्ठ! क्षत्रियजातिय द्रमिळरु, कलिंगरु, पुलिंदरु, उशीनररु, कौलरु, सर्परु, माहीषकरु ब्राह्मणर दर्शन माडदे शूद्रत्ववन्नु पडॆदरु. आ राजरिगॆ श्रेयस्सू जयवू आगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्राविडाश्च कलिङ्गाश्च पुलिन्दाश्चाप्युशीनराः ।  
@@ -661,6 +768,11 @@ The Dravidas, the Kalingas, the Pulandas, the Usinaras, the Kolisarpas, the Mahi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवन्नू नाशमाडुवुदु मत्तु ब्राह्मणहत्यॆ इवॆरडू समनल्ल. ब्रह्मवधॆयु महादोषवॆंदु परम ऋषिगळु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +805,11 @@ The Dravidas, the Kalingas, the Pulandas, the Usinaras, the Kolisarpas, the Mahi
 One slaying all other living creatures in the world does not incur a sin so heinous as that of slaying a single Brahmana. The great Rishis have said that Brahmanicide is a heinous sin. One should never utter the dispraise or calumny of the Brahmanas. Where the dispraise of Brahmanas is uttered, one should sit with face hanging down or leave that spot (for avoiding both the utterer and his words).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजातियवर निंदनॆयन्नु यावागलू केळबारदु. अवर निंदनॆयागुत्तिरुवल्लि तलॆतग्गिसि सुम्मनिरबेकु अथवा मेलॆद्दु अल्लिंद होगबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिवादो द्विजातीनां न श्रोतव्यः कथंचन।  
@@ -712,6 +829,11 @@ One slaying all other living creatures in the world does not incur a sin so hein
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्नु विरोधिसि सुखवागि जीविसलु बयसुववनु ई पृथ्वियल्लि ऎंदू हुट्टिल्ल अथवा मुंदॆ हुट्टुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -740,6 +862,11 @@ That man has not as yet been born in this world or will not take birth here, who
 One cannot support the Earth on one's arms. After the same manner, O king, one is not able to vanquish the Brahmanas in this world.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुवन्नु मुष्टियल्लि हिडिदिडुवुदु दुःसाध्य. चंद्रनन्नु कैगळिंद मुट्टुवुदु असाध्य. पृथ्वियन्नु तलॆय मेलॆ हॊत्तुकॊळ्ळुवुदु दुःसाध्य. हागॆये भुवियल्लि ब्राह्मणरन्नु गॆल्लुवुदु असाध्य.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्ग्राह्यो मुष्टिना वायुर्दुःस्पर्शः पाणिना शशी।  
@@ -749,6 +876,11 @@ One cannot support the Earth on one's arms. After the same manner, O king, one i
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! हवाको मुट्‌ठीमें पकड़ना, चन्द्रमाको हाथसे छूना और पृथ्वीको उठा लेना जैसे अत्यन्त कठिन काम है, उसी तरह इस पृथ्वीपर ब्राह्मणोंको जीतना दुष्कर है॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि ब्राह्मणप्रशंसा ऎन्नुव मूवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

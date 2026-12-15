@@ -14,6 +14,11 @@ title_full = "059 अश्वत्थामाके साथ अर्जु
 
 अश्वत्थामाके साथ अर्जुनका युद्ध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अश्वत्थामनु अर्जुननॊडनॆ युद्धमाडुत्तिरुवाग अवन बाणगळु बरिदादुदु (1-14). पक्कदल्लिद्द कर्णन मेलॆ अर्जुननु तन्न कोपवन्नु हायिसिदुदु (15-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "059 अश्वत्थामाके साथ अर्जु
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Then, O mighty king, Drona's son rushed to an encounter with Arjuna in battle. And beholding his rush to the conflict like a hurricane, showering shafts like a rain charged cloud Pritha's son received him with a cloud of arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वायुवेगदंतॆ उद्धत, मळॆगरॆयुव मोडदंथ आ अश्वत्थामनन्नु पार्थनु बाणगळ दॊड्ड समूहदिंद ऎदुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 And terrible was the encounter between them, like that between the gods and the Danavas. And they shot arrows at each other like Virata and Vasava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाणगळ समूहवन्नु बीरुत्तिद्द अवरल्लि वृत्र-देवेंद्ररिगॆ नडॆदंतॆ देवासुर समान महायुद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्देवासुरसमः संनिपातो महानभूत् ।  
@@ -85,6 +100,11 @@ And terrible was the encounter between them, like that between the gods and the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आकाशवु बाणगळ दट्टणॆयिंद कविदुहोगलु, सूर्यनु हॊळॆयल्लिल्ल मत्तु गाळियु बीसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +131,11 @@ And terrible was the encounter between them, like that between the gods and the 
 And the welkin being enveloped on all sides with arrows, the sun was completely hidden, and the air itself was hushed. And, O conqueror of hostile cities, as they assailed and struck each other, loud sounds arose as of bamboos on fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परपुरंजय! परस्पररन्नु हॊडॆयुत्तिद्द आ योधरिंद, उरियुत्तिरुव बिदिरिनंतॆ, जोराद जटपट शब्धवु उंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महांश्चटचटाशब्दो योधयोर्हन्यमानयोः ।  
@@ -134,6 +159,11 @@ And the welkin being enveloped on all sides with arrows, the sun was completely 
 <details><summary>Ganguli</summary>
 
 And, O king, Aswatthaman's horses being sorely afflicted by Arjuna, they became bewildered and could not ascertain which way to go.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अर्जुननु अवन कुदुरॆगळन्नॆल्ल कॊंदुहाकलु, अश्वत्थामनिगॆ दिक्कु तोरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +195,11 @@ And, O king, Aswatthaman's horses being sorely afflicted by Arjuna, they became 
 <details><summary>Ganguli</summary>
 
 And as Pritha's son ranged on the field, the powerful son of Drona finding an opportunity, cut off the string of the Gandiva with an arrow furnished with a horse-shoe head And beholding that extraordinary feat of his, the celestials applauded him highly. And exclaiming--'Well done'!---'Well done'!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर महावीर्यशालि द्रोणपुत्रनु चलिसुत्तिद्द पार्थन तुसु अजाकरूकतॆयन्नु गमनिसि किरुगत्तियिंद अवन बिल्लिन हग्गवन्नु कत्तरिसिदनु. देवतॆगळु अवन ई अतिमानुष कार्यवन्नु नोडि हॊगळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -230,6 +265,11 @@ Drona and Bhishma, and Karna, and the mighty warrior Kripa, all applauded that f
 And the son of Drona, drawing his excellent bow, pierced with his shafts, furnished with the feathers of the Kanka bird, the breast of Partha, that bull among warriors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आमेलॆ अश्वत्थामनु ऎंटु बिल्लुगळ अळतॆयष्टु हिंदक्कॆ सरिदु कंक पक्षिय गरिगळ बाणगळिंद नरश्रेष्ठ पार्थन ऎदॆगॆ मत्तॆ हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रौणिर्धनुः श्रेष्ठमपकृष्य रथर्षभम्।  
@@ -260,6 +300,11 @@ And the son of Drona, drawing his excellent bow, pierced with his shafts, furnis
 Thereupon, with a loud laughter, the mighty-armed son of Pritha attached a strong and fresh string to Gandiva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ महानुभाव पार्थनु गट्टियागि नगुत्ता हॊसदाद हग्गवन्नु गांडीवक्कॆ बलवागि बिगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थो महाबाहुः प्रहस्य स्वनवत् तदा।  
@@ -283,6 +328,11 @@ Thereupon, with a loud laughter, the mighty-armed son of Pritha attached a stron
 <details><summary>Ganguli</summary>
 
 And moistening his bow-string with the sweat that stood on his forehead resembling the crescent moon, Pritha's son advanced towards his adversary, even as an infuriated leader of a herd of elephants rusheth at another elephant. And the encounter that took place between those two matchless heroes on the field of battle was exceedingly fierce and made the bristles of the spectators stand on their ends.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आमेलॆ पार्थनु अर्धचंद्राकारवागि तिरुगि, मदिसिद सलगवु मद्दानॆयन्नु संधिसुवंतॆ, अवनन्नु संधिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +360,11 @@ And moistening his bow-string with the sweat that stood on his forehead resembli
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग रणरंगद नडुवॆ आ लोकैकवीररिब्बरिगू रोमांचनकारि महायुद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रववृते युद्धं पृथिव्यामेकवीरयोः।  
@@ -335,6 +390,11 @@ And moistening his bow-string with the sweat that stood on his forehead resembli
 And as those heroes endued with mighty energy fought on, the two mighty elephants, the Kurus beheld them with wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सलगगळंतॆ तॊडकिकॊंडु होराडुत्तिद्द आ महात्म वीररन्नु कुरुयोधरॆल्लरू आश्चर्यदिंद नोडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ वीरौ ददृशुः सर्वे कुरवो विस्मयान्विताः।  
@@ -354,6 +414,11 @@ And as those heroes endued with mighty energy fought on, the two mighty elephant
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषश्रेष्ठ वीररु सर्पाकारद, उरगगळंतॆ ज्वलिसुव बाणगळिंद ऒब्बरन्नॊब्बरु प्रहरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +443,11 @@ And as those heroes endued with mighty energy fought on, the two mighty elephant
 <details><summary>Ganguli</summary>
 
 And those brave bulls among men assailed each other with arrows of snaky forms and resembling blazing fires. And as the couple of quivers belonging to the Pandava was inexhaustible, that hero was able to remain on the field immovable as a mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म अर्जुननल्लि ऎरडु अक्षय दिव्य बत्तळिकॆगळिद्दुदरिंद शूर पार्थनु रणदल्लि पर्वतदंतॆ अचलनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +475,11 @@ And those brave bulls among men assailed each other with arrows of snaky forms a
 And as Aswatthaman's arrows, in consequence of his ceaseless discharge in that conflict, were quickly exhausted, it was for this that Arjuna prevailed over his adversary.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वत्थामनादरो युद्धदल्लि बाणगळन्नु बेग बेग बिडुत्तिद्दुदरिंद अवु बेग बरिदादवु. आद्दरिंद अर्जुननदे मेलुगैयायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वत्थाम्नः पुनर्बाणाः क्षिप्रमभ्यस्यतो रणे।  
@@ -424,6 +499,11 @@ And as Aswatthaman's arrows, in consequence of his ceaseless discharge in that c
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग कर्णनु रोषदिंद दॊड्ड बिल्लन्नॆळॆदु बलवागि मिडिदनु. आग दॊड्ड हाहाकार शब्धवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -456,6 +536,11 @@ And as Aswatthaman's arrows, in consequence of his ceaseless discharge in that c
 Then Karna, drawing his large bow with great force twanged the bow-string.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बिल्लुमिडिद कडॆ पार्थनु कण्णुहायिसलु, अल्लि कर्णनन्नु कंडु अवन कोपवु इन्नु बहळवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चक्षुर्दधे पार्थो यत्र विस्फार्यते धनुः।  
@@ -486,6 +571,11 @@ Then Karna, drawing his large bow with great force twanged the bow-string.
 And thereupon arose loud exclamation of 'Oh'! and 'Alas'!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ कुरुश्रेष्ठनु रोषवशनागि कर्णनन्ने कॊल्लबयसि कण्णुतिरुगिसि अवनन्नु दिट्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रोषवशमापन्नः कर्णमेव जिघांसया।  
@@ -509,6 +599,11 @@ And thereupon arose loud exclamation of 'Oh'! and 'Alas'!
 <details><summary>Ganguli</summary>
 
 And Pritha's son, casting his eyes towards the spot where that bow was twanged, beheld before him the son of Radha. And at that sight his wrath was greatly excited. And inflamed with ire and desirous of slaying Karna, that bull of the Kuru race stared at him with rolling eyes. And, O king, beholding Partha turn away from Aswatthaman's side, the Kuru warriors discharged thousands of arrows on Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पार्थनु हागॆ मुखतिरुगिसलु तीव्रगामि योधरु साविरारु बाणगळन्नु अश्वत्थामनिगॆ तंदुकॊट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +637,11 @@ And Pritha's son, casting his eyes towards the spot where that bow was twanged, 
 And the mighty-armed Dhananjaya, that conqueror of foes, leaving Drona's son, all on a sudden rushed towards Karna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु शत्रुविजेतन धनंजयनु आग अश्वत्थामनन्नु बिट्टु इद्दक्किद्दंतले कर्णनत्तले नुग्गिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सृज्य च महाबाहुर्द्रोणपुत्रं धनंजयः।  
@@ -573,6 +673,11 @@ And the mighty-armed Dhananjaya, that conqueror of foes, leaving Drona's son, al
 And rushing towards Karna, with eyes reddened in anger the son of Kunti, desirous of a single combat with him, said these words."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोपदिंद कण्णु कॆंपु माडिकॊंडु अवनत्त नुग्गिद अर्जुननु द्वंद्वयुद्धवन्नु बयसि ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमभिद्रुत्य कौन्तेयः क्रोधसंरक्तलोचनः ।  
@@ -582,6 +687,11 @@ And rushing towards Karna, with eyes reddened in anger the son of Kunti, desirou
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 और कर्णके पास पहुँचकर उसके साथ द्वन्द्वयुद्धकी इच्छा रखते हुए कुन्तीकुमारने क्रोधसे लाल आँखें करके यह बात कही॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि उत्तरगोग्रहदल्लि अर्जुनाश्वत्थामयुद्धदल्लि ऐवत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

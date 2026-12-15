@@ -23,6 +23,11 @@ title_full = "003 जनमेजयको सरमाका शाप, जन�
 
 जनमेजयको सरमाका शाप, जनमेजयद्वारा सोमश्रवाका पुरोहितके पदपर वरण, आरुणि, उपमन्यु, वेद और उत्तंककी गुरुभक्ति तथा उत्तंकका सर्पयज्ञके लिये जनमेजयको प्रोत्साहन देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मगनन्नु हॊडॆदुदक्कागि सुरमॆयु जनमेजयनिगॆ शापवन्नित्तुदुदु (1-10). जनमेजयनु ई शापदिंद मुक्तनागलु पुरोहितनन्नु पडॆयुवुदु (11-18). धौम्यन शिष्य आरुणिय कथॆ (19-31). धौम्यन शिष्य उपमन्युविन कथॆ मत्तु अश्विनी देवतॆगळ स्तुति (32-78). धौम्यन शिष्य वेदन कथॆ (79-87). वेदन शिष्य उत्तंकनु गुरुपत्निगॆ पौष्यराजपत्नियल्लिरुव कुंडलगळन्नु तरलु होदुदु (88-137). तक्षकनु कुंडलगळन्नु अपहरिसिदुदु मत्तु अवुगळन्नु इंद्रन सहायदिंद हिंदॆ पडॆदु गुरुपत्निगॆ नीडिदुदु (138-184). उत्तंकनु जनमेजयनिगॆ सर्पसत्रवन्नु कैगॊळ्ळलु प्रचोदिसिदुदु (185-195).
+</details>
 </details>
 
 ## सरमाशापः
@@ -45,6 +50,13 @@ title_full = "003 जनमेजयको सरमाका शाप, जन�
 (Paushya Parva)
 
 Sauti said, "Janamejaya, the son of Parikshit, was, with his brothers, attending his long sacrifice on the plains of Kurukshetra. His brothers were three, Srutasena, Ugrasena, and Bhimasena. And as they were sitting at the sacrifice, there arrived at the spot an offspring of Sarama (the celestial bitch).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “परिक्षितन मग जनमेजयनु कुरुक्षेत्रदल्लि सहोदररॊडनॆ ऒंदु दीर्घयाग[^bmr_01_003_3_1]दल्लि तॊडगिद्दनु. श्रुतसेन, उग्रसेन मत्तु भीमसेन ऎन्नुववरु अवन मूवरु सहोदररु.
+
+[^bmr_01_003_3_1]: इदु सर्पसत्रवल्ल. ई यज्ञद उल्लेखवु शतपथ ब्राह्मणदल्लि बरुव जनमेयननु कुरुक्षेत्रदल्लि पूरैसिद अश्वमेध यज्ञ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +100,15 @@ _उग्रश्रवाजी कहते हैं—_ परीक्ष
 And belaboured by the brothers of Janamejaya, he ran away to his mother, crying in pain. And his mother seeing him crying exceedingly asked him, 'Why criest thou so? Who hath beaten thee? And being thus questioned, he said unto his mother, 'I have been belaboured by the brothers of Janamejaya.' And his mother replied, 'Thou hast committed some fault for which hast thou been beaten!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु आ सत्रदल्लि उपस्थितरिरलु अल्लिगॆ श्वान[^bmr_01_003_3_2] सारमेय[^bmr_01_003_3_3]नु आगमिसिदनु. जनमेजयन तम्मंदिरिंद पॆट्टुतिंद अवनु रोदिसुत्ता तन्न तायिय बळि होदनु.
+
+[^bmr_01_003_3_2]: नायि .
+
+[^bmr_01_003_3_3]: सरमॆय मग – सारमेय. सरमॆगॆ देवशुनि अंदरॆ देवलोकद नायि ऎन्नुव हॆसरू इदॆ. ऋग्वेददल्लि सरमॆयु इंद्रनिगॆ कळॆदुहोगिद्द आंगीरसर हसुगळन्नु हुडुकिकॊडुवुदरल्लि सहायमाडितॆंब विषयवु बरुत्तदॆ. पाणी ऎंब राक्षसरु आंगीरसर हसुगळन्नु कद्दु गुहॆयॊंदरल्लि अडगिसिद्दाग, सरमॆयु तन्न प्राकृतिक बुद्धियिंद हसुगळन्नु हुडुकिकॊडुवुदरल्लि इंद्रनिगॆ सहायमाडिद्दळु. लोकद ऎल्ल नायिगळू सरमॆयिंद बंदवॆंदु प्रतीतियिदॆ. दक्षन ऒब्ब मगळ हॆसरू सरमॆयॆंदित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स जनमेजयस्य भ्रातृभिरभिहतो रोरूयमाणो मातुः समीपमुपागच्छत् ॥ २ ॥
@@ -116,6 +137,11 @@ And belaboured by the brothers of Janamejaya, he ran away to his mother, crying 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रोदिसुत्तिरुव मगनन्नुद्देशिसि तायियु केळिदळु: “एकॆ रोदिसुत्तिरुवॆ? निनगॆ यारु हॊडॆदरु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं माता रोरूयमाणमुवाच । किं रोदिषि केनास्यभिहत इति ॥ ३ ॥
@@ -139,6 +165,11 @@ And belaboured by the brothers of Janamejaya, he ran away to his mother, crying 
 He answered, 'I have not committed any fault.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायियिंद ई रीति प्रश्नॆगॊळगाद अवनु उत्तरिसिदनु: “जनमेजयन तम्मंदिरु नन्नन्नु हॊडॆदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तो मातरं प्रत्युवाच जनमेजयस्य भ्रातृभिरभिहतोऽस्मीति ॥ ४ ॥
@@ -156,6 +187,11 @@ He answered, 'I have not committed any fault.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तायियु अवनिगॆ पुनः हेळिदळु: “नीनु अपराधवन्नॆसगिरुवुदरिंद अवरु निनगॆ हॊडॆदरॆन्नुवुदु व्यक्तवागुत्तिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -183,6 +219,11 @@ He answered, 'I have not committed any fault.
 <details><summary>Ganguli</summary>
 
 I have not touched the sacrificial butter with my tongue, nor have I even cast a look upon it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अवळिगॆ पुनः हेळिदनु: “नानेनू अपराधवन्नु माडिल्ल. हविस्सिन कडॆ नोडलू इल्ल; अदन्नु नॆक्कलू इल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,6 +254,11 @@ I have not touched the sacrificial butter with my tongue, nor have I even cast a
 His mother Sarama hearing this and much distressed at the affliction of her son went to the place where Janamejaya with his brothers was at his long-extending sacrifice. And she addressed Janamejaya in anger, saying, 'This my son hath committed no fault: he hath not looked upon your sacrificial butter, nor hath he touched it with his tongue. Wherefore hath he been beaten?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळिद अवन मातॆ सरमॆयु पुत्रशोकार्तळागि तम्मंदिरॊंदिगॆ जनमेजयनु उपस्थितनिद्द दीर्घसत्रक्कॆ आगमिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा तस्य माता सरमा पुत्रदुःखार्ता तत् सत्रमुपागच्छद् यत्र स जनमेजयः सह भ्रातृभिर्दीर्घ-सत्रमुपास्ते॥७॥
@@ -235,6 +281,15 @@ His mother Sarama hearing this and much distressed at the affliction of her son 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्रुद्धळाद अवळु अवनिगॆ हेळिदळु: “ई नन्न पुत्रनु याव अपराधवन्नू माडिल्ल. एकॆ हॊडॆदिरि? अनपराधियाद इवनन्नु हेगॆ हॊडॆदिरो हागॆ निमगू कूड अदृष्ट भय[^bmr_01_003_3_5]वु उंटागुत्तदॆ!” [^bmr_01_003_3_4]
+
+[^bmr_01_003_3_5]: अदृष्ट ऎंदरॆ इल्लि कारणविल्लद ऎंदर्थ. अनिरीक्षितवाद ई भयवादरू एनु? सर्पसत्रवे?
+
+[^bmr_01_003_3_4]: न किंचिदुक्तवंतस्ते सा तानुवाच।   अर्थात्: अवरु एनन्नू हेळदे इरलु अवळु अवरिगॆ हेळिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -287,6 +342,11 @@ They said not a word in reply; whereupon she said, 'As ye have beaten my son who
 "Janamejaya, thus addressed by the celestial bitch, Sarama, became exceedingly alarmed and dejected.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवनायि सरमॆयु दृढवाद ई मातन्नाडलु जनमेजयनु संभ्रांतनागि विषण्णनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनमेजय एवमुक्तो देवशुन्या सरमया भृशं सम्भ्रान्तो विषण्णश्चासीत् ॥ १० ॥
@@ -315,6 +375,11 @@ They said not a word in reply; whereupon she said, 'As ye have beaten my son who
 <details><summary>Ganguli</summary>
 
 And after the sacrifice was concluded returned to Hastinapura, and began to take great pains in searching for a Purohita who could by procuring absolution for his sin, neutralise the effect of the curse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ सत्रवन्नु समाप्तिगॊळिसि अवनु हस्तिनापुरक्कॆ मरळि, तन्न पापकृत्यगळन्नु शांतगॊळिसुव अनुरूप पुरोहितनन्नु पडॆयुव परम यत्नवन्नु नडॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +415,15 @@ And after the sacrifice was concluded returned to Hastinapura, and began to take
 "One day Janamejaya, the son of Parikshit, while a-hunting, observed in a particular part of his dominions a hermitage where dwelt a certain Rishi of fame, Srutasrava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ बेटॆगॆंदु होगिद्द परिक्षितन मग जनमेजयनु तन्न राज्यद गडिय ऒळगे इद्द ऒंदु आश्रमवन्नु कंडनु. [^bmr_01_003_3_6] [^bmr_01_003_3_7]
+
+[^bmr_01_003_3_6]: गतः ।
+
+[^bmr_01_003_3_7]: कस्मिंश्चित् स्वविषय
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचिन्मृगयां गतः पारीक्षितो जनमेजयः कस्मिंश्चित् स्वविषय आश्रममपश्यत्॥१२॥
@@ -378,6 +452,15 @@ And after the sacrifice was concluded returned to Hastinapura, and began to take
 He had a son named Somasrava deeply engaged in ascetic devotions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि श्रुतश्रव[^bmr_01_003_3_9] ऎंब हॆसरिन ओर्व ऋषियॊब्बनु सोमश्रव ऎंब हॆसरिन तन्न मातन्ने केळुव पुत्रनॊंदिगॆ वासिसुत्तिद्दनु. [^bmr_01_003_3_8]
+
+[^bmr_01_003_3_9]: श्रुतश्रवनु नाग तक्षकन तम्मनॆंदु कॆलवु मूलगळु तिळिसुत्तवॆ.
+
+[^bmr_01_003_3_8]: तस्याभिरतः ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र कश्चिदृषिरासांचक्रे श्रुतश्रवा नाम । तस्य तपस्यभिरतः पुत्र आस्ते सोमश्रवा नाम ॥ १३ ॥
@@ -399,6 +482,11 @@ He had a son named Somasrava deeply engaged in ascetic devotions.
 <details><summary>Ganguli</summary>
 
 Being desirous of appointing that son of the Rishi as his Purohita, Janamejaya, the son of Parikshit, saluted the Rishi and addressed him, saying, 'O possessor of the six attributes, let this thy son be my purohita.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन बळिसारि पारिक्षित जनमेजयनु अवन मगनगन्नु पौरोहित्यक्कागि केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +512,11 @@ Being desirous of appointing that son of the Rishi as his Purohita, Janamejaya, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ ऋषियन्नु नमस्करिसि हेळिदनु: “भगवन्! निन्न पुत्रनु नन्न पुरोहितनागलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नमस्कृत्य तमृषिमुवाच भगवन्नयं तव पुत्रो मम पुरोहितोऽस्त्विति॥१५॥
@@ -445,6 +538,17 @@ Being desirous of appointing that son of the Rishi as his Purohita, Janamejaya, 
 <details><summary>Ganguli</summary>
 
 The Rishi thus addressed, answered Janamejaya, 'O Janamejaya, this my son, deep in ascetic devotions, accomplished in the study of the Vedas, and endued with the full force of my asceticism, is born of (the womb of) a she-snake that had drunk my vital fluid.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु अवनु उत्तरिसिदनु: “भो! जनमेजय! नन्न ई मगनु सर्पदल्लि हुट्टिदवनु. नन्न वीर्यवन्नु कुडिद सर्पवॊंदर गर्भदल्लि नन्न तपोवीर्यदिंद जनिसिद इवनु[^bmr_01_003_3_12] महातपस्वि मत्तु स्वाध्यायसंपन्ननु. [^bmr_01_003_3_10] [^bmr_01_003_3_11]
+
+[^bmr_01_003_3_12]: जनमेजयन पुरोहितनागि मुंदॆ सर्पसत्रवन्नु नडॆसिकॊट्ट सोमश्रवनु नागकन्यॆयल्लि हुट्टिदवनु मत्तु अवने आस्तीकनु केळिदुदन्नु नीडि तक्षकनन्नु उळिसिकॊट्टनु ऎन्नुवुदु गमनार्ह. आदरॆ सर्पसत्रद विवरणॆयिरुव आस्तीक पर्वदल्लि ऎल्लियू सोमश्रवन हॆसरु बरुवुदिल्लवॆन्नुवुदू गमनार्ह.
+
+[^bmr_01_003_3_10]: प्रत्युवाच जनमेजयं।
+
+[^bmr_01_003_3_11]: जातः ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,6 +579,11 @@ The Rishi thus addressed, answered Janamejaya, 'O Janamejaya, this my son, deep 
 He is able to absolve thee from all offences save those committed against Mahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महादेवन विरुद्ध कर्मगळन्नु बिट्टु निन्न उळिदॆल्ल पापकृत्यगळन्नू शांतगॊळिसलु इवनु समर्थनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समर्थोऽयं भवतः सर्वाः पापकृत्याः शमयितु-मन्तरेण महादेवकृत्याम् ॥ १७ ॥
@@ -501,6 +610,13 @@ He is able to absolve thee from all offences save those committed against Mahade
 <details><summary>Ganguli</summary>
 
 But he hath one particular habit, viz. he would grant to any Brahmana whatever might be begged of him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवनु ऒंदु व्रतवन्नु परिपालिसुत्तानॆ. ब्राह्मण यारे आगिरलि, एनु केळिदरू अदन्नु इवनु कॊट्टुबिडुत्तानॆ[^bmr_01_003_3_13]. ऒंदुवेळॆ इदन्नु सहिसिकॊळ्ळुवॆयादरॆ इवनन्नु करॆदुकॊंडु होगु.”
+
+[^bmr_01_003_3_13]: बहुषः इदे पुरोहितनु मुंदॆ सर्पयागदल्लि आस्तीकनिगॆ यागवन्नु निल्लिसुव वचनवन्नु कॊडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -537,6 +653,11 @@ But he hath one particular habit, viz. he would grant to any Brahmana whatever m
 If thou canst put up with it, then thou take him.' Janamejaya thus addressed replied to the Rishi, 'It shall be even so.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु जनमेजयनु उत्तरिसिदनु: “भगवन्! हागॆये आगलि!” अवनु आ पुरोहितनन्नु करॆदुकॊंडु हिंदिरुगि तन्न तम्मंदिरिगॆ हेळिदनु: “इवनन्नु उपाध्यायनन्नागि आरिसिद्देनॆ. इवनु हेळिदुदन्नॆल्ला विचारमाडदे माडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेनैवमुक्तो जनमेजयस्तं प्रत्युवाच भगवंस्तत् तथा भविष्यतीति ॥ १९ ॥
@@ -558,6 +679,11 @@ If thou canst put up with it, then thou take him.' Janamejaya thus addressed rep
 <details><summary>Ganguli</summary>
 
 And accepting him for his Purohita, he returned to his capital; and he then addressed his brothers saying, 'This is the person I have chosen for my spiritual master; whatsoever he may say must be complied with by you without examination.' And his brothers did as they were directed. And giving these directions to his brothers, the king marched towards Takshyashila and brought that country under his authority.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हेळिदहागॆये अवन सहोदररु माडिदरु. ई रीति तम्मंदिरिगॆ आदेशवन्नु नीडि अवनु तक्षशिलॆगॆ होदनु. आ देशदल्लि तन्न आडळितवन्नु स्थापिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -595,6 +721,13 @@ And accepting him for his Purohita, he returned to his capital; and he then addr
 "About this time there was a Rishi, Ayoda-Dhaumya by name. And Ayoda-Dhaumya had three disciples, Upamanyu, Aruni, and Veda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मद्यदल्लि आयोद धौम्य[^bmr_01_003_3_14] ऎंब हॆसरिन ऋषियोर्वनिद्दनु. अवनिगॆ मूवरु शिष्यरु: उपमन्यु, आरुणि मत्तु वेद ऎंदु.
+
+[^bmr_01_003_3_14]: इवनु पांडवर पुरोहित धौम्यऋषियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नन्तरे कश्चिदृषिर्धौम्यो नामायोदस्तस्य शिष्यास्त्रयो बभूवुरुपमन्युरारुणिर्वेदश्चेति ॥ २१ ॥
@@ -630,6 +763,11 @@ And accepting him for his Purohita, he returned to his capital; and he then addr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु दिन अवनु शिष्य आरुणि पांचाल्यनन्नु “होगु. भत्तद गद्दॆगॆ ऒड्डन्नु कट्टु!” ऎंदु कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एकं शिष्यमारुणिं पाञ्चाल्यं प्रेषयामास गच्छ केदारखण्डं बधानेति॥२२॥
@@ -662,6 +800,15 @@ And accepting him for his Purohita, he returned to his capital; and he then addr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायनिंद ई रीति आदेशपडॆद पांचाल आरुणियु अल्लिगॆ होदनु. आदरॆ भत्तद गद्दॆगॆ ऒड्डन्नु हाकलु अवनिगॆ साद्यवागलिल्ल. “कष्टवायितल्ल!” ऎंदु योचिसुत्तिरुवाग ऒंदु उपायवन्नु कंडनु. “ई रीति माडुत्तेनॆ” ऎंदु  अवनु भत्तद गद्दॆयल्लि नीरु हरियुवल्लि अड्डागि मलगिकॊंडनु. [^bmr_01_003_3_15] [^bmr_01_003_3_16]
+
+[^bmr_01_003_3_15]: नाशकत् ।
+
+[^bmr_01_003_3_16]: शयाने च तथा
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +862,11 @@ And accepting him for his Purohita, he returned to his capital; and he then addr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्प समयद नंतर आयोद धौम्यनु शिष्यरन्नु केळिदनु: “पांचाल आरुणियु ऎल्लि होगिद्दानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिदुपाध्याय आयोदो धौम्यः शिष्यानपृच्छत् क्व आरुणिः पाञ्चाल्यो गत इति॥२५॥
@@ -737,6 +889,15 @@ And accepting him for his Purohita, he returned to his capital; and he then addr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु उत्तरिसिदरु: “नीवे कळुहिसिदंतॆ अवनु भत्तद गद्दॆगॆ ऒड्डन्नु कट्टलु होगिद्दानॆ.” [^bmr_01_003_3_17] [^bmr_01_003_3_18]
+
+[^bmr_01_003_3_17]: ते तं
+
+[^bmr_01_003_3_18]: भगवंस्त्वयैव ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -771,6 +932,13 @@ And the Rishi bade one of these disciples, Aruni of Panchala, to go and stop up 
 "And having arrived there, he shouted, 'Ho Aruni of Panchala! Where art thou? Come hither, my child.' And Aruni hearing the voice of his preceptor speedily came out of the water-course and stood before his preceptor. And addressing the latter, Aruni said, 'Here I am in the breach of the water-course. Not having been able to devise any other means, I entered myself for the purpose of preventing the water running out. It is only upon hearing thy voice that, having left it and allowed the waters to escape, I have stood before thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिष्यरु हीगॆ हेळलु अवनु उत्तरिसिदनु: “आदुदरिंद ऎल्लरू अवनिरुवल्लिगॆ होगोण!” अवनु अल्लिगॆ होगि गट्टि ध्वनियल्लि कूगि करॆदनु: “भो! पांचाल्य आरुणी! ऎल्लिद्दीयॆ? वत्स! बा!” ऎंदु. [^bmr_01_003_3_19]
+
+[^bmr_01_003_3_19]: तस्मात्तत्र सर्वे गच्छामो यत्र स गत इति।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र गत्वा तस्याह्वानाय शब्दं चकार। भो आरुणे पाञ्चाल्य क्वासि वत्सैहीति॥२७॥
@@ -798,6 +966,11 @@ And the Rishi bade one of these disciples, Aruni of Panchala, to go and stop up 
 <details><summary>Ganguli</summary>
 
 I salute thee, Master; tell me what I have to do.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायन मातुगळन्नु केळि आरुणियु भत्तद गद्दॆयिंद मेलॆ बंदु उपाध्यायन ऎदुरु निंतु हेळिदनु: “नानु नीरु हरियुव कालुवॆयल्लिद्दॆनु. बेरॆ यावरीतियिंदलू नीरन्नु तडॆगट्टलु असमर्थनागि नाने स्वतः कालुवॆय अड्ड मलगिकॊंडु नीरु हरियदंतॆ तडॆगट्टिदॆ. निम्म ध्वनियन्नु केळि ऎद्दु नीरुहरियलु बिट्टॆ. भगवन्! निमगॆ अभिवादिसुत्तेनॆ. आज्ञॆयन्नु नीडि. नानीग एनु माडलि?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -859,6 +1032,15 @@ I salute thee, Master; tell me what I have to do.'
 "The preceptor, thus addressed, replied, 'Because in getting up from the ditch thou hast opened the water-course, thenceforth shalt thou be called Uddalaka as a mark of thy preceptor's favour. And because my words have been obeyed by thee, thou shalt obtain good fortune.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायनु अवनिगॆ हेळिदनु: “नीनु भत्तद गद्दॆय कालुवॆयल्लि अड्ड मलगि नीरु हरियुवुदन्नु निल्लिसिद्दीयॆ. आदुदरिंद निन्न हॆसरु इन्नु मुंदॆ उद्दालक[^bmr_01_003_3_21] ऎंदागुत्तदॆ.” [^bmr_01_003_3_20]
+
+[^bmr_01_003_3_21]: पांचाल आरुणि उद्दालकनु मुंदॆ महा ज्ञानियागि बृहदारण्यक मत्तु छांदोग्य उपनिषत्तुगळल्लि अवन चिंतनॆ-उपदेशगळन्नु नीडिदनु. “तत्वमसि” ऎन्नुव सूत्रवन्नु उद्दालकनु नीडिदनॆंदु हेळुत्तारॆ. अवन मग मत्तु शिष्यन हॆसरु श्वेतकेतु. अनेक सामुदायिक अन्नदानगळन्नु नॆरवेरिसिदुदरिंद इवनिगॆ वाजश्रवस ऎंब हॆसरू इत्तु. बहळ मुंगोपियागिद्द आ वाजश्रवसन मगने नचिकेत ऎंदु कठोपनिषत्तिनल्लि बरुत्तदॆ.
+
+[^bmr_01_003_3_20]: स एवमुक्तः उपाध्यायः प्रत्युवाच।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्त उपाध्यायः प्रत्युवाच यस्माद् भवान् केदारखण्डं विदार्योत्थितस्तस्मादुद्दालक एव नाम्ना भवान् भविष्यतीत्युपाध्यायेनानुगृहीतः॥३१॥
@@ -892,6 +1074,11 @@ I salute thee, Master; tell me what I have to do.'
 And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni, thus addressed by his preceptor, went to the country after his heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपाद्यायनु अवनिगॆ अनुग्रहिसिदनु: “नन्न वचनदंतॆ नडॆदुकॊंडिदुदक्कागि निनगॆ श्रेयस्सु दॊरॆयुत्तदॆ. सर्व वेदगळु मत्तु सर्व धर्मशास्त्रगळु निनगॆ हॊळॆयुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्माच्च त्वया मद्वचनमनुष्ठितं तस्माच्छ्रेयोऽवाप्स्यसि। सर्वे च ते वेदाः प्रतिभास्यन्ति सर्वाणि च धर्मशास्त्राणीति॥३२॥
@@ -922,6 +1109,11 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 "The name of another of Ayoda-Dhaumya's disciples was Upamanyu. And Dhaumya appointed him saying, 'Go, my child, Upamanyu, look after the kine.' And according to his preceptor's orders, he went to tend the kine. And having watched them all day, he returned in the evening to his preceptor's house and standing before him he saluted him respectfully. And his preceptor seeing him in good condition of body asked him, 'Upamanyu, my child, upon what dost thou support thyself? Thou art exceedingly plump.' And he answered, 'Sir, I support myself by begging'. And his preceptor said, 'What is obtained in alms should not be used by thee without offering it to me.' And Upamanyu, thus told, went away. And having obtained alms, he offered the same to his preceptor. And his preceptor took from him even the whole. And Upamanyu, thus treated, went to attend the cattle. And having watched them all day, he returned in the evening to his preceptor's abode. And he stood before his preceptor and saluted him with respect. And his preceptor perceiving that he still continued to be of good condition of body said unto him, 'Upamanyu, my child, I take from thee even the whole of what thou obtainest in alms, without leaving anything for thee. How then dost thou, at present, contrive to support thyself?' And Upamanyu said unto his preceptor, 'Sir, having made over to you all that I obtain in alms, I go a-begging a second time for supporting myself.' And his preceptor then replied, 'This is not the way in which thou shouldst obey the preceptor. By this thou art diminishing the support of others that live by begging. Truly having supported thyself so, thou hast proved thyself covetous.' And Upamanyu, having signified his assent to all that his preceptor said, went away to attend the cattle. And having watched them all day, he returned to his preceptor's house. And he stood before his preceptor and saluted him respectfully. And his preceptor observing that he was still fat, said again unto him, 'Upamanyu, my child, I take from thee all thou obtainest in alms and thou dost not go a-begging a second time, and yet art thou in healthy condition. How dost thou support thyself?' And Upamanyu, thus questioned, answered, 'Sir, I now live upon the milk of these cows.' And his preceptor thereupon told him, 'It is not lawful for thee to appropriate the milk without having first obtained my consent.' And Upamanyu having assented to the justice of these observations, went away to tend the kine. And when he returned to his preceptor's abode, he stood before him and saluted him as usual. And his preceptor seeing that he was still fat, said, 'Upamanyu, my child, thou eatest no longer of alms, nor dost thou go a-begging a second time, not even drinkest of the milk; yet art thou fat. By what means dost thou contrive to live now? And Upamanyu replied, 'Sir, I now sip the froth that these calves throw out, while sucking their mother's teats.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायन ई मातन्नु केळि अवनु तनगॆ इष्टबंद देशक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्त उपाध्यायेनेष्टं देशं जगाम । अथापरः शिष्यस्तस्यैवायोदस्य धौम्यस्योपमन्युर्नाम ॥ ३३ ॥
@@ -946,6 +1138,13 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आयोद धौम्यन इन्नॊब्ब शिष्यन हॆसरु उपमन्यु. उपाध्यायनु अवनन्नु “वत्स उपमन्यु! गोवुगळन्नु रक्षिसु” ऎंदु कळुहिसिदनु. [^bmr_01_003_3_22]
+
+[^bmr_01_003_3_22]: तं चोपाध्यायः
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चोपाध्यायः प्रेषयामास वत्सोपमन्यो गा रक्षस्वेति ॥ ३४ ॥
@@ -964,6 +1163,13 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायन वचनदंतॆ अवनु गोवुगळन्नु काय्दनु. इडी दिन गोवुगळन्नु काय्दु दिवसक्षयदल्लि अवनु उपाध्यायन बळिसारि ऎदिरु निंतु नमस्करिसिदनु. [^bmr_01_003_3_23]
+
+[^bmr_01_003_3_23]: दिवसक्षये गुरुगृहमागम्योपाध्यायस्याग्रतः
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स उपाध्यायवचनादरक्षद् गाः; स चाहनि गा रक्षित्वा दिवसक्षये गुरुगृहमागम्योपाध्यायस्याग्रतः स्थित्वा नमश्चक्रे॥३५॥
@@ -981,6 +1187,11 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु दष्टपुष्टनागिरुवुदन्नु नोडि उपाध्यायनु हेळिदनु: “वत्स उपमन्यु! इष्टु दृढनू दष्टपुष्टनू आगिरलु याव वृत्तियन्नु कल्पिसिकॊंडिरुवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1005,6 +1216,13 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु उपाध्यायनिगॆ उत्तरिसिदनु: “भिक्षावृत्तियन्नु कल्पिसिकॊंडिद्देनॆ.” [^bmr_01_003_3_24]
+
+[^bmr_01_003_3_24]: भो भैक्ष्येण
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स उपाध्यायं प्रत्युवाच भो भैक्ष्यैण वृत्तिं कल्पयामीति ॥ ३७ ॥
@@ -1027,6 +1245,13 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायनु अवनिगॆ तिरुगि हेळिदनु: “ननगॆ नैवेद्यमाडदे भिक्षवन्नु उपयोगिसकूडदु.” [^bmr_01_003_3_25]
+
+[^bmr_01_003_3_25]: मय्यनिवेद्य ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1052,6 +1277,15 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+"हागॆये आगलि!" ऎंदु हेळि पुनः अवनु गोवुगळन्नु कायलु होदनु. काय्दु बंदु हिंदिनंतॆये उपाध्यायन ऎदिरु निंतु नमस्करिसिदनु. [^bmr_01_003_3_26] [^bmr_01_003_3_27]
+
+[^bmr_01_003_3_26]: स तथेत्युक्त्वा भैक्ष्यं चरित्वोपाध्यायाय न्यवेदयत्। स तस्मादुपाध्यायः सर्वमेव भैक्ष्यमगृह्णात्। अर्थात्: अवनु हागॆये आगलॆंदु हेळि भिक्षॆयन्नु बेडि, उपाध्यायनिगॆ निवेदिसिदनु. उपाध्यायनु अवन आ ऎल्ल भिक्षॆयन्नू ताने स्वीकरिसिदनु.
+
+[^bmr_01_003_3_27]: अहनि रक्षित्वा निशामुखे गुरुकुलमागम्य गुरोरग्रतः स्थित्वा नमश्चक्रे।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्मादुपाध्यायः सर्वमेव भैक्ष्यमगृह्णात्। स तथेत्युक्त्वा पुनररक्षद् गाः। अहनि रक्षित्वा निशामुखे गुरुकुलमागम्य गुरोरग्रतः स्थित्वा नमश्चक्रे॥३९॥
@@ -1076,6 +1310,11 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईगलू कूड अवनु दष्टपुष्टनागिद्दुदन्नु नोडि उपाध्यायनु केळिदनु: “वत्स उपमन्यु! एनन्नू इट्टुकॊळ्ळदे निन्न सर्व भिक्षवन्नू ननगॆ कॊडुत्तीयॆ. ईग नीनु याव वृत्तियन्नु कल्पिसिकॊंडिद्दीयॆ?"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुपाध्यायस्तथापि पीवानमेव दृष्ट्वोवाच वत्सोपमन्यो सर्वमशेषतस्ते भैक्ष्यं गृह्णामि केनेदानीं वृत्तिं कल्पयसीति॥४०॥
@@ -1099,6 +1338,13 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ केळिद उपाध्यायनिगॆ अवनु उत्तरिसिदनु: “मॊदलु निमगॆ ऒप्पिसि पुनः इन्नॊम्मॆ भिक्षॆगॆ होगुत्तेनॆ. आ वृत्तियन्नु कल्पिसिकॊंडिद्देनॆ.” [^bmr_01_003_3_28]
+
+[^bmr_01_003_3_28]: उपाध्यायं ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्त उपाध्यायं प्रत्युवाच भगवते निवेद्य पूर्वमपरं चरामि तेन वृत्तिं कल्पयामीति॥४१॥
@@ -1116,6 +1362,13 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ उपाध्यायनु उत्तरिसिदनु: “इदु गुरुविगॆ नडॆदुकॊळ्ळुव न्याय मार्गवल्ल. ई रीति नडॆदुकॊळ्ळुवुदरिंद अन्यर वृत्तिगॆ अड्दियुंटुमाडुत्तिद्दीयॆ. नीनु लुब्धनागिरुवॆ.” [^bmr_01_003_3_29]
+
+[^bmr_01_003_3_29]: अन्येषामपि भैक्ष्योपजीविनां वृत्युपरोधं करोपि इत्येवं वर्तमानो।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1150,6 +1403,11 @@ And all the Vedas shall shine in thee and all the Dharmasastras also.' And Aruni
 And the preceptor said, 'These generous calves, I suppose, out of compassion for thee, throw out large quantities of froth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+"हागॆये आगलि!" ऎंदु हेळि अवनु गोवुगळन्नु काय्दनु. काय्दु पुनः उपाध्यायन मनॆगॆ बंदु उपाध्यायन ऎदिरु निंतु नमस्करिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेत्युक्त्वा गा अरक्षत् । रक्षित्वा च पुनरुपाध्यायगृहमागम्योपाध्यायस्याग्रतः स्थित्वा नमश्चक्रे ॥ ४३ ॥
@@ -1167,6 +1425,15 @@ And the preceptor said, 'These generous calves, I suppose, out of compassion for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ईगलू अवनु दष्टपुष्टनागिरुवुदन्नु नोडि उपाध्यायनु पुनः केळिदनु: “निन्न सर्व भिक्षवन्नू नानु तॆगॆदुकॊळ्ळुत्तेनॆ, मत्तु नीनु इन्नॊम्मॆ भिक्षॆगॆंदु होगुवुदिल्ल. दष्टपुष्टनागिद्दीयॆ. याव वृत्तियन्नु कल्पिसिकॊंडिद्दीयॆ?” [^bmr_01_003_3_30] [^bmr_01_003_3_31]
+
+[^bmr_01_003_3_30]: वत्सोपमन्यो अहं
+
+[^bmr_01_003_3_31]: भृशं केन ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1196,6 +1463,19 @@ And the preceptor said, 'These generous calves, I suppose, out of compassion for
 Wouldst thou stand in the way of their full meals by acting as thou hast done?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु उपाध्यायनिगॆ उत्तरिसिदनु: “ई हसुगळ हालन्नु कुडिदु नन्न हॊट्टॆयन्नु तुंबिसिकॊळ्ळुत्तिद्देनॆ.” [^bmr_01_003_3_32]
+
+[^bmr_01_003_3_32]: स एवमुक्तस्तमुपाध्यायं प्रत्युवाच।
+
+अदक्कॆ उपाध्यायनु उत्तरिसिदनु: “नन्न अनुमतियिल्लदे नीनु हालन्नु कुडियुवुदु सरियल्ल.” [^bmr_01_003_3_33] [^bmr_01_003_3_34]
+
+[^bmr_01_003_3_33]: तमुवाचोपाध्यायो ।
+
+[^bmr_01_003_3_34]: मया नाभ्यनुज्ञातमिति।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तस्तमुपाध्यायं प्रत्युवाच भो एतासां गवां पयसा वृत्तिं कल्पयामीति। तमुवाचोपाध्यायो नैतन्न्याय्यं पय उपयोक्तुं भवतो मया नाभ्यनुज्ञातमिति॥४५॥
@@ -1218,6 +1498,11 @@ Wouldst thou stand in the way of their full meals by acting as thou hast done?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये माडुत्तेनॆ” ऎंदु वचनवन्नित्त अवनु गोवुगळन्नु रक्षिसि पुनः उपाध्यायन मनॆगॆ बंदु गुरुविन ऎदिरु निंतु समस्करिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1242,6 +1527,17 @@ Wouldst thou stand in the way of their full meals by acting as thou hast done?
 Know that it is unlawful for thee to drink the froth.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नू दष्टपुष्टनागिरुव अवनन्नु नोडि उपाध्यायनु हेळिदनु: “भिक्षॆयन्नू बेडुत्तिल्ल. हालन्नू कुडियुवुदिल्ल. आदरू दष्टपुष्ठनागिरुवॆ. निन्न उदर पोषणॆगॆ एनु माडुत्तिरुवॆ?” [^bmr_01_003_3_35] [^bmr_01_003_3_36] [^bmr_01_003_3_37]
+
+[^bmr_01_003_3_35]: पीवानमेव दृष्ट्वोवाच।
+
+[^bmr_01_003_3_36]: वत्सोपमन्यो ।
+
+[^bmr_01_003_3_37]: भृशं केनेदानीं
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुपाध्यायः पीवानमेव दृष्ट्वोवाच वत्सोपमन्यो भैक्ष्यं नाश्नासि न चान्यच्चरसि पयो न पिबसि पीवानसि भृशं केनेदानीं वृत्तिं कल्पयसीति॥४७॥
@@ -1259,6 +1555,13 @@ Know that it is unlawful for thee to drink the froth.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायन ई प्रश्नॆगॆ अवनु उत्तरिसिदनु: “भो! करुगळु तायंदिर मॊलॆ कुडियुवाग हॊरगॆ बीळुव हालिन नॊरॆयन्नु कुडियुत्तेनॆ.” [^bmr_01_003_3_38]
+
+[^bmr_01_003_3_38]: स्तनात् पिबंत उद्गिरंति।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1284,6 +1587,11 @@ Know that it is unlawful for thee to drink the froth.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ उपाध्यायनु उत्तरिसिदनु: “निन्न मेलिन अनुकंपदिंद गुणवंत करुगळु हॆच्चु नॊरॆयन्नु चॆल्लुत्तवॆ. हीगॆ आ करुगळ उदर पोषणॆगॆ निन्न ई नडतॆयु अड्डियन्नुंटुमाडुत्तदॆ. नीनु नॊरॆयन्नू कुडियबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुपाध्यायः प्रत्युवाच—एते त्वदनुकम्पया गुणवन्तो वत्साः प्रभूततरं फेनमुद्‌गिरन्ति। तदेषामपि वत्सानां वृत्त्युपरोधं करोष्येवं वर्तमानः। फेनमपि भवान् न पातुमर्हतीति। स तथेति प्रतिश्रुत्य पुनररक्षद् गाः॥४९॥
@@ -1301,6 +1609,13 @@ Know that it is unlawful for thee to drink the froth.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि!” ऎंदु प्रतिज्ञॆमाडि अवनु निराहारनागि गोवुगळन्नु काय्दनु. निषेधगॊळिसिदंतॆ भिक्षॆयन्नु ऊटमाडलिल्ल, इन्नॊम्मॆ भिक्षॆ बेडलिल्ल, हालन्नु कुडियलिल्ल, कॆनॆयन्नू नॆक्कलिल्ल. [^bmr_01_003_3_39]
+
+[^bmr_01_003_3_39]: स तथेति प्रतिश्रुत्य पुनररक्षद्गाः।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1324,6 +1639,15 @@ Know that it is unlawful for thee to drink the froth.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अरण्यदल्लि हसिवॆयिंद बळलिद अवनु अर्कपत्रगळन्नु तिंदनु. अर्कपत्रगळन्नु सेविसिदुदरिंद अदर क्षार, कटु मत्तु उष्णद गुणगळिंदागि अवन कण्णुगळु कुरुडादवु. अंधनागि तिरुगाडुत्तिरुवाग बावियल्लि बिद्दनु. [^bmr_01_003_3_40] [^bmr_01_003_3_41]
+
+[^bmr_01_003_3_40]: क्षारतिक्तकटुरूक्षैस्तीक्ष्णविपाकैश्चक्षुष्युपहतोऽंधो बभूव।
+
+[^bmr_01_003_3_41]: ततः सोऽंधोऽपि चंक्रम्यमाणः कूपे पपात।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1386,6 +1710,15 @@ And restrained by his preceptor, he feedeth not on alms, nor hath he anything el
 "The preceptor then said, 'Upamanyu being restrained by me from the use of everything, is, of course, and therefore, doth not come home until it be late. Let us then go in search of him.' And having said this, he went with his disciples into the forest and began to shout, saying, 'Ho Upamanyu, where art thou?' And Upamanyu hearing his preceptor's voice answered in a loud tone, 'Here I am at the bottom of a well.' And his preceptor asked him how he happened to be there. And Upamanyu replied, 'Having eaten of the leaves of the Arka plant I became blind, and so have I fallen into this well.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बारदे इद्दुदन्नु नोडि उपाध्यायनु तन्न शिष्यरिगॆ हेळिदनु: “उपमन्युवु नन्न ऎल्ल रीतिय प्रतिबंधदिंद सिट्टागिरबहुदु. अदक्कागिये अवनु बरुवुदक्कॆ तडमाडुत्तिद्दानॆ.” हीगॆ हेळि अवनु अरण्यक्कॆ होगि उपमन्युवन्नु करॆय तॊडगिदनु: “भो! उपमन्यु! ऎल्लिद्दीयॆ? वत्स! बा!” [^bmr_01_003_3_42] [^bmr_01_003_3_43]
+
+[^bmr_01_003_3_42]: अथ तस्मिन्ननागच्छति सूर्ये चास्ताचलावलंबिनि उपाध्यायः शिष्यानवोचत्।
+
+[^bmr_01_003_3_43]: नायात्युपमन्युस्त ऊचुर्वनं गतो गा रक्षितुमिति। तानाह उपाध्यायो।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानाह उपाध्यायो मयोपमन्युः सर्वतः प्रतिषिद्धः स नियतं कुपितस्ततो नागच्छति चिरं ततोऽन्वेष्य इत्येवमुक्त्वा शिष्यैः सार्धमरण्यं गत्वा तस्याह्वानाय शब्दं चकार भो उपमन्यो क्वासि वत्सैहीति॥५३॥
@@ -1411,6 +1744,11 @@ And restrained by his preceptor, he feedeth not on alms, nor hath he anything el
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायन आ करॆयन्नु केळि उपमन्युवु उच्छ स्वरदल्लि कूगि हेळिदनु: “भो! उपाध्यायरे! नानु इल्लि बावियल्लि बिद्दिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स उपाध्यायवचनं श्रुत्वा प्रत्युवाचोच्चैरयमस्मिन् कूपे पतितोऽहमिति तमुपाध्यायः प्रत्युवाच कथं त्वमस्मिन् कूपे पतित इति॥५४॥
@@ -1434,6 +1772,13 @@ And restrained by his preceptor, he feedeth not on alms, nor hath he anything el
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायनु अवनिगॆ तिरुगि केळिदनु: “बावियल्लि हेगॆ बिद्दॆ?” अदक्कॆ अवनु उत्तरिसिदनु: “अर्कपत्रगळन्नु तिंदु अंधनागिद्देनॆ.  आद्दरिंद बावियल्लि बिद्दिद्देनॆ.” आग उपाध्यायनु हेळिदनु: “अश्विनि[^bmr_01_003_3_44]यरन्नु स्तुतिसु. आ देववैद्यरु निन्नन्नु दृष्टिवंतनन्नागि माडुवरु.”
+
+[^bmr_01_003_3_44]: ऋग्वेदद प्रकार अश्विनी कुमाररु देवलोकद अश्वारोहिगळु – मोडगळ अधिदेवतॆ शरण्य मत्तु विवस्वतन रूपदल्लिद्द सूर्य – इवरिब्बरिगॆ हुट्टिद अवळि मक्कळु. सूर्योदय मत्तु सूर्यास्तगळ बॆळकन्नु सूचिसुव इवरीर्वरु वैदिक देवतॆगळु ई ऎरडु संध्याकालगळल्लि बंगारद रथद मेलॆ आकाशदल्लि काणिसिकॊंडु मनुष्यरिगॆ संपत्तन्नु नीडि, विघ्न मत्तु रोगरुजिनगळिंद मुक्तियन्नु नीडुवरु ऎंब नंबिकॆ. इवरिब्बरन्नू देववैद्यरॆंदू आयुर्वेदद अधिदेवतॆगळॆंदू परिगणिसिद्दारॆ. ऋग्वेददल्लि अवरन्नु नासत्य अंदरॆ करुणॆयुळ्ळवरु मत्तु सहायशीलरु ऎंदु करॆयल्पट्टिदॆ. ऋग्वेददल्लि अश्विनियर हॆसरु ऒट्टु 376 बारि कंडुबरुत्तदॆ मत्तु अदरल्लि इवरिगॆ संबंधिसिद 57 मंत्रगळिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1461,6 +1806,11 @@ And restrained by his preceptor, he feedeth not on alms, nor hath he anything el
 And his preceptor thereupon told him, 'Glorify the twin Aswins, the joint physicians of the gods, and they will restore thee thy sight.' And Upamanyu thus directed by his preceptor began to glorify the twin Aswins, in the following words of the Rig Veda:
 
 'Ye have existed before the creation! Ye first-born beings, ye are displayed in this wondrous universe of five elements! I desire to obtain you by the help of the knowledge derived from hearing, and of meditation, for ye are Infinite! Ye are the course itself of Nature and intelligent Soul that pervades that course! Ye are birds of beauteous feathers perched on the body that is like to a tree!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायन हीगॆ हेळलु अवनु ऋग्वेददल्लिरुव ऋक्कुगळिंद अश्विनी देवतॆगळन्नु स्तुतिस तॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1495,6 +1845,19 @@ And his preceptor thereupon told him, 'Glorify the twin Aswins, the joint physic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अश्विनी देवतॆगळे! नीवु ऎल्लरिगिंतलू मॊदलु यज्ञक्कॆ होगुववरु. अश्वजातिय स्वभाववन्नु अनुसरिसि हुट्टिदवरु[^bmr_01_003_3_47]. निम्म प्रकाशवु अग्नि समान. नीवु स्वसामर्थ्यदिंद अनेक रूपगळन्नु धरिसुत्तीरि. निम्म गमनवु मनोहरवादुदु. नीवु रजोगुण रहितरागिद्दु ऎल्ल लोकगळल्लियू निम्म विमानवन्नु नडॆसुत्तीरि. निम्मन्नु नानु ई वाक्कुगळिंद स्तुतिसुत्तेनॆ[^bmr_01_003_3_48]. [^bmr_01_003_3_45] [^bmr_01_003_3_46]
+
+[^bmr_01_003_3_47]: अश्विनीदेवतॆगळु सूर्य मत्तु संज्ञॆयर मक्कळु. सूर्यन तापवन्नु तडॆयलारदे संज्ञॆयु अवनन्नु तॊरॆदु उत्तर कुरुविनल्लि कुदुरॆय रूपवन्नु धरिसि संचरिसुत्तिरुवाग तन्न भार्यॆय रूपवन्ने धरिसिकॊंडु सूर्यनु अवळ मुखद ऎदिरु बंदनु. परपुरुषनॊंदिगॆ मैथुनवागबारदॆंदु संज्ञॆयु सूर्यन वीर्यवन्नु तन्न मूगुगळिंद हॊरचॆल्लिदळु. अदरिंद अश्विनीदेवतॆगळिब्बरु हुट्टिदरु. (महाभारतद खिलभाग हरिवंश, हरिवंशपर्व, अध्याय 9).
+
+[^bmr_01_003_3_48]: दिक्किन मार्गदर्शकराद, आदियल्लिये हुट्टिद, अनंत मत्तु उरियुत्तिरुव चित्रभानुगळे निम्मन्नु नानु स्तुतिसुत्तिद्देनॆ. नीवु दिव्यरु, सुपर्णरु, विमानगळल्लि विरजिसुत्ता विश्वद भुवनगळ मेलॆ इळियुववरु.
+
+[^bmr_01_003_3_45]: तपसा ह्यनंतौ
+
+[^bmr_01_003_3_46]: क्षिपंतौ ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1533,6 +1896,15 @@ And his preceptor thereupon told him, 'Glorify the twin Aswins, the joint physic
 <details><summary>Ganguli</summary>
 
 Ye are without the three common attributes of every soul!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षिगळंतॆ वेगवागि होगुव सुवर्णमय विमानगळल्लि कुळितु नीवु होगुत्तीरि. निम्म मै चिन्नद बण्णद्दु. नीवु आरोग्य शक्तियन्नु कॊडुत्तीरि. नीवु परलोक बंधुगळन्नू भक्तरन्नू आपत्तुगळिंद उद्धरिसुत्तीरि. नीवु सुळ्ळाडुवुदिल्ल. नीवु अश्वरूपदल्लिद्द सूर्यदेवन मूगिन हॊळ्ळॆगळिंद हुट्टिदिरि. निम्म मूगुगळु सुंदर. सूर्यन मक्कळागिद्दु तंदॆय सामर्थ्यदिंद कृष्ण कुष्ठ रोगवन्नु यशस्वियागि होगलाडिसुव वैद्यरु नीवु. नीवु ऒळ्ळॆय मैबण्णवन्नू नेत्रशक्तियन्नू नीडुत्तीरि. हेगॆ नेकाररु दारद जॊतॆ सेरिद कप्पु कूदलु मुंतादवुगळन्नु तॆगॆदु हाकि शुद्ध दारदिंद नेयुत्तारॆयो हागॆ नीवु श्याम कुष्ठवन्नु तॊडॆदुहाकि ऒळ्ळॆय शुक्रकांतियन्नु नीडुत्तीरि[^bmr_01_003_3_50]. [^bmr_01_003_3_49]
+
+[^bmr_01_003_3_50]: मॊनचाद कॊक्कॆगळन्नुळ्ळ हिरण्मय पक्षिगळे, नासत्यरे, सुनसरे, वैजंतरे, मग्गद मेलॆ वैवस्वतन बिळि मत्तु कप्पु किरणगळ नूलन्नु ऎणॆयुववरे!
+
+[^bmr_01_003_3_49]: शुक्लं वयंतौ तरसा सुवेमावधिव्ययंतावसितं विवस्वतः ।।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1575,6 +1947,17 @@ Ye are without the three common attributes of every soul!
 Ye are incomparable! Ye, through your spirit in every created thing, pervade the Universe!
 
 "Ye are golden Eagles! Ye are the essence into which all things disappear! Ye are free from error and know no deterioration!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्विनी देवतॆगळे! गरुडनष्टे पराक्रमि मत्तु वेगशालियाद ऒंदु नायियु गुब्बच्चिय जातिय ऒंदु हॆण्णु पक्षियन्नु बायल्लि कच्चि कॊंडिद्दाग नीवु अदन्नु बिडिसि अदक्कॆ पुनः जीवन सौख्यवन्नु दॊरकिसिकॊट्टिरि. सोमयागदल्लि इंद्रने मॊदलाद देवतॆगळिद्दरू यजमाननन्नु काडिसुव तुंट हसुगळ मेल्विचारणॆयु निम्मिब्बर हॊरतु बेरॆ यारिगू साद्यविल्ल ऎंदु तिळिदु अवुगळन्नु कापाडुवुदक्कॆ निम्मन्ने प्रार्थिसिद्दनु[^bmr_01_003_3_53]. [^bmr_01_003_3_51] [^bmr_01_003_3_52]
+
+[^bmr_01_003_3_53]: सुपर्णन बलदिंद ग्रस्तराद सुभगवन्नु अश्विनियरु बिडुगडॆ माडिदरु. निम्म माया धनुस्सिनिंद अरुणोदयदल्लि अपहरिसल्पट्ट गोवुगळन्नु रक्षिसिदिरि.
+
+[^bmr_01_003_3_51]: वसत्तमा ।
+
+[^bmr_01_003_3_52]: ऋग्वेद संहितॆ मंडल 1, अध्याय 17, सूक्त 116रल्लि ई मंत्रविदॆ: अस्नोव्यकस्य वर्तिकामभीके युवं ह नासत्या मुमुक्तम्। उतोकविं पुरुभुजा युवं ह कृपमाणमकृतं विचक्षे।। अर्थात्: अरण्यदल्लि ऒंदु नायिगू गुब्बच्चिगू जगळवागि गुब्बच्चियन्नु नायियु कच्चिकॊंडाग अश्विनीदेवतॆगळु नायिय बायल्लि सिक्किबिद्दिद्द गुब्बच्चियन्नु रक्षिसिदरु. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1623,6 +2006,13 @@ Ye are incomparable! Ye, through your spirit in every created thing, pervade the
 Ye are of beauteous beaks that would not unjustly strike and are victorious in every encounter! Ye certainly prevail over time!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+360 हसुगळु ऒंदु वर्ष पर्यंतवू तम्म सरदिय प्रकार हालु करॆदु घर्मवन्नु सिद्धपडिसि कॊडुत्तवॆ. घर्मवन्नु तयारिसलु ऒंदॊंदु दिनक्कॆ ऒंदॊंदु हसुवु हालन्नु नीडुवुदरिंद, अवुगळॆल्लवू प्रत्येक कॊट्टिगॆगळल्लि इरुवंतॆ तोरुत्तवॆ. अवुगळन्नु अध्वर्य ऎंब ऒब्बने ऋत्विकनु करॆयुत्तानॆ. हीगॆ सिद्धपडिसिद उत्तम घर्मवन्नु याज्ञिकरु अश्विनीदेवतॆगळिगॆ समर्पिसुत्तारॆ[^bmr_01_003_3_54].
+
+[^bmr_01_003_3_54]: घर्म ऎंदरॆ बिसियाद तुप्पक्कॆ हालन्नु सेरिसिद ऒंदु द्रव्य विशेष. हालु मत्तु तुप्पवन्नु संग्रहलु प्रत्येक हसुगळन्नु बळसुत्तारॆ. गवामयन ऎंब ऒंदु वर्षद सत्रयागदल्लि 360 दिवसगळल्लियू अश्विनीदेवतॆगळन्नु उद्देशिसि घर्मवन्नु होममाडुत्तारॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिश्च गावस्त्रिशताश्च धेनव  
@@ -1661,6 +2051,13 @@ Ye are of beauteous beaks that would not unjustly strike and are victorious in e
 <details><summary>Ganguli</summary>
 
 Having created the sun, ye weave the wondrous cloth of the year by means of the white thread of the day and the black thread of the night!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जगत्पालक सूर्यन रथक्कॆ कालवे चक्र. आ कालचक्रक्कॆ संवत्सरवे ऒंदु स्थूल नाभि. कालचक्रक्कॆ ऒट्टु 700 अरगळिवॆ: 350 हगलुगळु मत्तु 350 रात्रिगळु. ई चक्रद हळिगॆ सावन संवत्सरद 360 दिवसगळल्लि उळिद हत्तु हगलुगळु मत्तु हत्तु रात्रिगळु उद्द अरगळंतॆ[^bmr_01_003_3_55] सेरिकॊंडिवॆ.
+
+[^bmr_01_003_3_55]: दक्षिणायनद दीर्घवाद ऐदु दिनगळन्नू उत्तरायणद दीर्घवाद ऐदु दिनगळन्नू इल्लि उद्द अरगळॆंदु वर्णिसिरुवंतिदॆ (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1711,6 +2108,15 @@ And with the cloth so woven, ye have established two courses of action appertain
 "Mixing the three colours, ye have produced all the objects of sight! It is from these objects that the Universe hath sprung whereon the gods and men are engaged in their respective occupations, and, indeed, all creatures endued with life!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु चक्रदिंद रथवु चलिसुवुदिल्ल. आदुदरिंद इन्नॊंदु चक्रद कल्पनॆयन्नु माडिद्दारॆ. कालचक्रद संवत्सरवॆंब स्थूल नाभियल्लि हन्नॆरडु मासगळु हन्नॆरडु अरगळंतिवॆ. आरु ऋतुगळु आ चक्रद आरु नाभिगळु[^bmr_01_003_3_56]. आ चक्रक्कॆ ऒंदे ऒंदु दृढ अच्चु मरविदॆ. स्वर्ग रक्षक मत्तु ऎल्ल देवतॆगळ आधारवागिरुव इंतह चक्रवन्नु अश्विनी देवतॆगळु नडॆसुत्तारॆ. हीगॆ जगत्तिगॆ आधार सूर्यदेवन रथ चक्रवन्नु नडॆसुव अश्विनी देवतॆगळे! संकटदल्लि सिक्किबिद्दिरुव नन्नन्नु पारुमाडि[^bmr_01_003_3_57].
+
+[^bmr_01_003_3_56]: आरु कब्बिणद अथवा मरद बळॆगळन्नु क्रमवागि जोडिसि ऒंदॊंदु बळॆयल्लि ऎरडॆरडु मासगळॆंब गूटगळन्नु जोडिसिदंतिदॆ ऎंब कल्पनॆयु इल्लि कंडुबरुत्तदॆ. (भारत दर्शन)
+
+[^bmr_01_003_3_57]: हिंदिन श्लोकदल्लि वर्णिसिरुवुदु 360 दिवसगळ सावनवर्ष. इल्लि चांद्र-सौरसंवत्सरगळन्नु चक्रवॆंदु वर्णिसिरुवंतिदॆ. (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकं चक्रं वर्तते द्वादशारं  
@@ -1757,6 +2163,15 @@ And with the cloth so woven, ye have established two courses of action appertain
 "Ye Aswins, I adore you!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्विनी देवतॆगळे! मनुष्यरिगॆ उपकारियाद नीरिनल्लि चंद्रन शक्तियु इरुवुदरिंद नीवु नीरिनिंद चिकित्सॆ नीडुत्तीरि. मेरु पर्वतदिंद हॊरटु बरुव अन्नवन्नु कॊडबल्ल मळॆयन्नू नीवु बेग उंटुमाडुत्तीरि[^bmr_01_003_3_59]. [^bmr_01_003_3_58]
+
+[^bmr_01_003_3_59]: नीरु उत्तमवाद प्रकृतिचिकित्सॆय औषधि ऎंदु वेदगळु हेळुत्तवॆ. अश्विनीदेवतॆगळु नीरिनिंदले चिकित्सॆमाडुत्तारॆंब अभिप्रायवन्नु ई स्तोत्रवु नीडुत्तदॆ. (भारत दर्शन)
+
+[^bmr_01_003_3_58]: तद्दष्टिमह्ना प्रस्थितौ बलस्य ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्विनाविन्दुममृतं वृत्तभूयौ  
@@ -1795,6 +2210,11 @@ And with the cloth so woven, ye have established two courses of action appertain
 <details><summary>Ganguli</summary>
 
 I also adore the Sky which is your handiwork!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्विनी देवतॆगळु इतर देवतॆगळिगिंत मॊदले सोमयागक्कॆ होगुत्तारॆ. आदुदरिंद इवरु इतर देवतॆगळ प्रादुर्भाव सूचकरु. ऋषिगळु मत्तु मनुष्यरु ई देवतॆगळन्नु क्रमवरिदु पूजिसुत्तारॆ. देवतॆगळु मत्तु मनुष्यरु निम्म ऐश्वर्य प्रतिपादकवाद स्तोत्रमाडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1839,6 +2259,11 @@ Ye are the ordainers of the fruits of all acts from which even the gods are not 
 "Ye are the parents of all! As males and females it is ye that swallow the food which subsequently develops into the life creating fluid and blood! The new-born infant sucks the teat of its mother. Indeed it is ye that take the shape of the infant!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्विनी देवतॆगळु सूर्यकिरणगळ एळु बण्णगळन्नू आया समयगळल्लि प्रकटपडिसि अवु भूमंडलवन्नु आवरिसुवंतॆ माडुत्तारॆ. अवर इच्छॆयंतॆ ई किरणगळु जनरिगॆ रोगपरिहारक मत्तु आरोग्यप्रद. ई रीतिय महिमॆय अवरन्नु देवतॆगळू मनुष्यरू स्तुतिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युवां वर्णान् विकुरुथो विश्वरूपां-  
@@ -1876,6 +2301,13 @@ Ye are the ordainers of the fruits of all acts from which even the gods are not 
 <details><summary>Ganguli</summary>
 
 Ye Aswins, grant me my sight to protect my life!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कमलद मालॆगळन्नु धरिसि अश्विनी देवतॆगळु अतीव सुंदररागि काणुत्तारॆ. अश्विनी देवतॆगळे सोमयागक्कॆ मॊदलु होगुववरादुदरिंद इवरन्नु बिट्टु इतर देवतॆगळु तम्म अंशवन्नु स्वीकरिसुवुदिल्ल. अंथह मरणरहितरू, यज्ञवर्धकरू आद अश्विनी देवतॆगळन्नु कण्णुगळिल्लदॆ साधन हीननागिरुव नानु मनस्सिनल्लिये पूजिसुत्तेनॆ. [^bmr_01_003_3_60]
+
+[^bmr_01_003_3_60]: तौ नासत्यावश्विनौ वां महेऽहं ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1921,6 +2353,15 @@ Ye Aswins, grant me my sight to protect my life!"
 <details><summary>Ganguli</summary>
 
 The twin Aswins, thus invoked, appeared and said, 'We are satisfied. Here is a cake for thee. Take and eat it.' And Upamanyu thus addressed, replied, 'Your words, O Aswins, have never proved untrue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्विनी देवतॆगळु नवमासकाल गर्भदल्लिद्दु नंतर हुट्टिदवरल्ल. अश्वरूप सूर्यनिंद वडवा रूपिणि संज्ञादेवियल्लि मुखसंबंधमात्रदिंद तरुणरागिये हुट्टिदवरु[^bmr_01_003_3_61]. अल्पवाद प्राणशक्ति मत्तु आयुस्सन्नुळ्ळ मनुष्य शिशुगळिगॆ मात्रवे ऒंभत्तु तिंगळु तायिय गर्भवासवू, हुट्टिद नंतर तम्म जीवनक्कॆ तायिय हालिन अपेक्षॆयू इरुत्तदॆ. देवतॆगळिगॆ हीगिल्ल. आदुदरिंद नित्य तरुण अश्विनी देवतॆगळे! सामर्थ्यशालिगळाद नीवु सुखजीवनवन्नु माडुवुदक्कॆ ननगॆ नेत्रशक्तियन्नु दान माडि[^bmr_01_003_3_62].”
+
+[^bmr_01_003_3_61]: महाभारतद खिलभाग हरिवंश, हरिवंशपर्व, अध्याय 9.
+
+[^bmr_01_003_3_62]: व्यासरहस्यगळॆंदु हेळल्पडुव श्लोकगळल्लि इदू ऒंदु श्लोकवॆंदु विद्वांसरु अभिप्रायपट्टु इदक्कॆ अर्थविवरणॆयन्नु ई रीति माडिद्दारॆ. यथार्थवागि इदर अर्थवु हीगिदॆ: "इब्बरु युवकरु मुखदिंद गर्भवन्नु धरिसिदरु. मृतनु इदन्नु पादतलदिंद हडॆयुत्तानॆ. हुट्टिद कूडले गर्भवु तायियन्नु तिंदुबिडुत्तदॆ. अश्विनीदेवतॆगळे! नीवु जीवनक्कागि हसुगळन्नु बिडुत्तीरि!" ई अर्थवु अनन्वितवू विचित्रवू आगि तोरुत्तदॆ. आदरॆ ई श्लोकद वास्तव अर्थवु हीगिरबहुदु: युवानौ=युवक-युवतियरु मुखेन=बायिंद गर्भं=गर्भक्कॆ कारणवाद अन्नवन्नु लभेतां=पडॆयुत्तारॆ. अनंतर गतासुः=अचेतनवाद देहवु एतत्=ई गर्भवन्नु प्रपदेन=योनिय मूलक सूते=प्रसविसुत्तदॆ. सद्योजातः=आगताने हुट्टिद गर्भः=शिशुवु मातरं=तायिय स्तन्यवन्नु आत्ति=पानमाडुत्तदॆ. तौ=चेतनारूपवाद ब्रह्मवस्तुवे अश्विनौ=अश्विनीदेवतॆगळागि (स्तः=इद्दीरि). जीवसे=नन्न जीवन निर्वाहक्कागि गाः=कण्णुगळन्नु मुंचथः=दयपालिसिरि. अन्नवु शुक्ल-शोणित रूपवन्नु हॊंदि गर्भवागि परिणमिसुत्तदॆ. आदरिंद अन्नवन्नु गर्भवॆंदू करॆयुत्तारॆ. शिशुविगॆ स्तन्यपानवन्नु माडबेकॆंदु यारु हेळिकॊडुत्तारॆ? अदक्कॆ जन्मांतरसंस्कारवे कारणवॆंदु ऒप्पबेकागुत्तदॆ. आ संस्कारवु ई शरीरक्किल्ल. आदुदरिंद शरीरगळल्लि अनुस्यूतवाद आत्मनिरुवनॆंदु सिद्धवागुत्तदॆ. आत्मनु शरीरवन्नु सन्यपान माडुवंतॆ प्रेरिसुत्तानॆ. (भारत दर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1994,6 +2435,13 @@ But without first offering this cake to my preceptor I dare not take it.'
 And the Aswins thereupon told him, 'Formerly, thy preceptor had invoked us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवरन्नु स्तुतिसिदाग अश्विनिगळु अल्लिगॆ आगमिसि इदन्नु हेळिदरु: “प्रीतरागिद्देवॆ. इदो ई पूपवन्नु तिन्नु!” [^bmr_01_003_3_63]
+
+[^bmr_01_003_3_63]: स्तोतुं न शक्नोमि गुणैर्भवंतौ चक्षुर्विहीनः पथि संप्रमोहः। दुर्गेऽहमस्मिन् पतितोऽस्मि कूपे युवां शरण्यौ शरणं प्रपद्ये।। अर्थात्: गुणवंतराद निम्मन्नु नानु स्तुतिसलु शक्यनिल्ल. कण्णुगळिल्लदे दारितप्पि ई कष्टकर बावियल्लि बिद्दिद्देनॆ. शरण्यराद निम्मन्नु शरणुबंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं तेनाभिष्टुतावश्विनावाजग्मतुराहतुश्चैनं प्रीतौ स्व एष तेऽपूपोऽशानैनमिति ॥ ६९ ॥
@@ -2022,6 +2470,13 @@ And the Aswins thereupon told him, 'Formerly, thy preceptor had invoked us.
 We thereupon gave him a cake like this; and he took it without offering it to his master. Do thou do that which thy preceptor did.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद अवनु उत्तरिसिदनु: “निम्म वचनगळु ऎंदू सुळ्ळागलारवु. आदरॆ नीवु कॊट्टिरुव ई पूपवन्नु नन्न गुरुविगॆ निवेदिसदे तिन्नलु बयसुवुदिल्ल.” [^bmr_01_003_3_64]
+
+[^bmr_01_003_3_64]: गुरवेऽनिवेद्येति ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तः प्रत्युवाच नानृतमूचतुर्भगवन्तौ न त्वहमेतमपूपमुपयोक्तुमुत्सहे गुरवेऽनिवेद्येति ॥ ७० ॥
@@ -2045,6 +2500,11 @@ We thereupon gave him a cake like this; and he took it without offering it to hi
 Thus addressed, Upamanyu again said unto them, 'O Aswins, I crave your pardon. Without offering it to my preceptor I dare not apply this cake.' The Aswins then said, 'O, we are pleased with this devotion of thine to thy preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ अश्विनि देवतॆगळु उत्तरिसिदरु: “हिंदॆ निन्न उपाध्यायनू कूड नम्मन्नु स्तुतिसिदाग अवनिगॆ प्रीतियिंद पूपवन्नित्ताग तन्न गुरुविगॆ नीडदे सेविसिद्दनु. नीनू कूड निन्न उपाध्यायनु माडिदहागॆ माडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तमश्विनावूचतुः—आवाभ्यां पुरस्ताद् भवत उपाध्यायेनैवमेवाभिष्टुताभ्यामपूपो दत्त उपयुक्तः स तेनानिवेद्य गुरवे त्वमपि तथैव कुरुष्व यथा कृतमुपाध्यायेनेति॥७१॥
@@ -2062,6 +2522,15 @@ Thus addressed, Upamanyu again said unto them, 'O Aswins, I crave your pardon. W
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर ई मातुगळन्नु केळि पुनः अवनु हेळिदनु: “अश्विनिगळे! निम्म क्षमॆयन्नु केळुत्तेनॆ. मॊदलु नन्न उपाध्यायनिगॆ इदन्नु नीडदे नानु तिन्न बयसुवुदिल्ल.” [^bmr_01_003_3_65] [^bmr_01_003_3_66]
+
+[^bmr_01_003_3_65]: स एवमुक्तः प्रत्युवाच ।
+
+[^bmr_01_003_3_66]: गुरवोऽपूपमुपयोक्तुमिति ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2091,6 +2560,13 @@ Thus addressed, Upamanyu again said unto them, 'O Aswins, I crave your pardon. W
 Thy master's teeth are of black iron. Thine shall be of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अश्विनियरु हेळिदरु: “निन्न गुरुभक्तियिंद प्रीतरागिद्देवॆ. निन्न उपाध्यायन हल्लुगळु कप्पु कब्बिणदंतिवॆ. निन्नवु चिन्नदवुगळागुत्तवॆ. निन्न दृष्टियू मरळि बरुत्तदॆ. मत्तु निनगॆ ऒळ्ळॆय श्रेयस्सागुत्तदॆ.” [^bmr_01_003_3_67]
+
+[^bmr_01_003_3_67]: गुरुभक्त्या ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमश्विनावाहतुः प्रीतौ स्वस्तवानया गुरुभक्त्या उपाध्यायस्य ते कार्ष्णायसा दन्ता भवतोऽपि हिरण्मया भविष्यन्ति चक्षुष्मांश्च भविष्यसीति श्रेयश्चावाप्स्यसीति॥७३॥
@@ -2113,6 +2589,15 @@ Thy master's teeth are of black iron. Thine shall be of gold.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अश्विनियरु ई रीति हेळिद नंतर, अवनु पुनः दृष्टियन्नु पडॆदु उपाध्यायन बळि बंदु उपाध्यायनन्नु नमस्करिसि, नडॆदुदॆल्लवन्नू हेळिदनु. अवनू सह अत्यंत प्रीतनागि हेळिदनु: "अश्विनियरु हेळिदंतॆ नीनु बहळ श्रेयस्सन्नु हॊंदुवॆ. ऎल्ल वेदगळू निनगॆ हॊळॆयुत्तवॆ." इदु उपमन्युविन परीक्षॆयागित्तु[^bmr_01_003_3_69]. [^bmr_01_003_3_68]
+
+[^bmr_01_003_3_69]: उपमन्युविन कथॆयु महाभारतद अनुशासन पर्वदल्लि मुंदुवरॆयुत्तदॆ. उपमन्युवु श्रीकृष्णनिगॆ शिव परमेश्वरन महिमॆगळन्नु हेळि अवनिगॆ शिवमंत्रवन्नु उपदेशिसुत्तानॆ.
+
+[^bmr_01_003_3_68]: प्रतिभास्यंति सर्वाणि च धर्मशास्त्राणीति ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2223,6 +2708,13 @@ All the Vedas shall shine in thee and all the Dharma-sastras.' And this was the 
 "Then Veda the other disciple of Ayoda-Dhaumya was called. His preceptor once addressed him, saying, 'Veda, my child, tarry some time in my house and serve thy preceptor. It shall be to thy profit.' And Veda having signified his assent tarried long in the family of his preceptor mindful of serving him. Like an ox under the burthens of his master, he bore heat and cold, hunger and thirst, at all times without a murmur.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अयोद धौम्यन इन्नॊब्ब शिष्यन हॆसरु वेद. अवनिगॆ उपाध्यायनु आदेशिसिदनु: “वत्स! वेद! इल्लि बा. नीनु नन्न मनॆयल्लि कॆलवु काल शुश्रूषॆ माडबेकागुत्तदॆ. निनगॆ श्रेयस्सागुत्तदॆ.” [^bmr_01_003_3_70]
+
+[^bmr_01_003_3_70]: तावन्मम गृहे कंचित्कालं शुश्रूषुणा च भवितव्यं ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथापरः शिष्यस्तस्यैवायोदस्य धौम्यस्य वेदो नाम तमुपाध्यायः समादिदेश वत्स वेद इहास्यतां तावन्मम गृहे कंचित् कालं शुश्रूषुणा च भवितव्यं श्रेयस्ते भविष्यतीति॥७८॥
@@ -2250,6 +2742,11 @@ All the Vedas shall shine in thee and all the Dharma-sastras.' And this was the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद अवनु दीर्घकाल गुरुकुलदल्लि गुरु शुश्रूषणॆयल्लि निरतनादनु. नित्यवू, एनू दूरिल्लदे, भारद हॊरॆयन्नु हॊरलु कट्टिद्द ऎत्तिन हागॆ शीत-उष्ण, हसिवु-बायारिकॆगळ दुःखवन्नु सहिसिकॊंडु अवनिगॆ ऎल्लदरल्लियू अनुकूलनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2280,6 +2777,11 @@ All the Vedas shall shine in thee and all the Dharma-sastras.' And this was the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ कालवु कळॆदनंतर अवन गुरुवु संतृप्तनादनु. अवन तृप्तियिंदागि श्रेयस्सु मत्तु सर्व ज्ञानवन्नु हॊंदिदनु. इदु वेदन परीक्षॆयागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्परितोषाच्च श्रेयः सर्वज्ञतां चावाप । एषा तस्यापि परीक्षा वेदस्य ॥ ८० ॥
@@ -2302,6 +2804,13 @@ All the Vedas shall shine in thee and all the Dharma-sastras.' And this was the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुकुलवासवन्नु पूरैसि उपाध्यायनिंद अनुमतियन्नु पडॆदु अवनु गृहस्थाश्रमवन्नु प्रवेशिसिदनु. अवन मनॆयल्लियू कूड मूवरु शिष्यरु वासिसुत्तिद्दरु.
+
+अवनु ऒम्मॆयू तन्न शिष्यरिगॆ कॆलसवन्नु माडु अथवा गुरुशुश्रूषॆयन्नु माडु ऎंदु हेळलिल्ल. गुरुकुलवासद दुःखगळन्नु तिळिदिद्द अवनु तन्न शिष्यरिगॆ कष्ट कॊडलु बयसुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2354,6 +2863,17 @@ And it was not long before his preceptor was satisfied. And as a consequence of 
 "Utanka, thus addressed, replied, saying, "Let me do something that you wish, for it hath been said, 'He who bestoweth instruction contrary to usage and he who receiveth it contrary to usage, one of the two dieth, and enmity springeth up between the two.--I, therefore, who have received thy leave to depart, am desirous of bringing thee some honorarium due to a preceptor. His master, upon hearing this, replied, 'Utanka, my child, wait a while.' Sometime after, Utanka again addressed his preceptor, saying, 'Command me to bring that for honorarium, which you desire.' And his preceptor then said, 'My dear Utanka, thou hast often told me of your desire to bring something by way of acknowledgment for the instruction thou hast received.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ क्षत्रिय जनमेजय मत्तु पौष्यरु वेदनन्नु पौरोहित्यक्कागि वरण माडिदरु. [^bmr_01_003_3_71]
+
+[^bmr_01_003_3_71]: अथ कस्मिंश्चित् काले
+
+ऒंदु दिन यज्ञकार्यक्कॆंदु हॊरडुवाग अवनु उत्तंक ऎंब हॆसरिन शिष्यनन्नु करॆदु “भो! उत्तंक! नन्न मनॆयल्लि एनॆल्ल माडबेकाद्दुदु इवॆयो अवॆल्लवन्नू नीनु कडॆगणिसदे माडु” ऎंदु नियोजिसिदनु.
+
+हीगॆ उत्तंकनिगॆ आदेशवन्नित्तु वेदनु प्रवासक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कस्मिंश्चित् काले वेदं ब्राह्मणं जनमेजयः पौष्यश्च क्षत्रियावुपेत्य वरयित्वोपाध्यायं चक्रतुः॥८२॥स कदाचिद् याज्यकार्येणाभिप्रस्थित उत्तङ्कनामानं शिष्यं नियोजयामास॥८३॥भो यत् किंचिदस्मद्‌गृहे परिहीयते तदिच्छाम्यहमपरिहीयमानं भवता क्रियमाणमिति स एवं प्रतिसंदिश्योत्तङ्कं वेदः प्रवासं जगाम॥८४॥
@@ -2384,6 +2904,11 @@ And it was not long before his preceptor was satisfied. And as a consequence of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुशुश्रूषॆ मत्तु गुरुनियोगदल्लि निरतनगि उत्तंकनु गुरुकुलदल्लि वासिसिकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोत्तङ्कः शुश्रूषुर्गुरुनियोगमनुतिष्ठमानो गुरुकुले वसति स्म । स तत्र वसमान उपाध्यायस्त्रीभिः सहिताभिराहूयोक्तः ॥ ८५ ॥
@@ -2410,6 +2935,11 @@ And it was not long before his preceptor was satisfied. And as a consequence of 
 <details><summary>Ganguli</summary>
 
 Go then in and ask thy mistress what thou art to bring.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अल्लि वासिसुत्तिरुवाग ऒंदु दिन उपाध्यायन मनॆय स्त्रीयरु बंदु हेळिदरु: “निन्न उपाध्यायनियु ऋतुमतियागिद्दाळॆ. उपाध्यायनु इल्ल. अवळ ऋतुकालवु निष्प्रयोजकवागद हागॆ माडु. इदु साधुवागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2440,6 +2970,13 @@ Go then in and ask thy mistress what thou art to bring.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद स्त्रीयरिगॆ अवनु उत्तरिसिदनु: “स्त्रीयर मातन्नु केळि कार्यगैयुवुदु ननगॆ सूक्तवल्ल. याव अकार्यवू निन्निंद नडॆयबारदु ऎंदु उपाध्यायनु ननगॆ संदेशवन्नित्तिद्दानॆ.” [^bmr_01_003_3_72]
+
+[^bmr_01_003_3_72]: करणीयं ।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ताः स्त्रियः प्रत्युवाच न मया स्त्रीणां वचनादिदमकार्यं करणीयम्। न ह्यहमुपाध्यायेन संदिष्टोऽकार्यमपि त्वया कार्यमिति॥८७॥
@@ -2465,6 +3002,11 @@ Go then in and ask thy mistress what thou art to bring.
 And bring thou that which she directs.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालानंतरदल्लि तन्न प्रवासदिंद अवन उपाध्यायनु मनॆगॆ हिंदिरुगिदनु. नडॆदुदॆल्लवन्नू केळि संतोषपट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुनरुपाध्यायः कालान्तरेण गृहमाजगाम तस्मात् प्रवासात्। स तु तद् वृत्तं तस्याशेषमुपलभ्य प्रीतिमानभूत्॥८८॥
@@ -2486,6 +3028,13 @@ And bring thou that which she directs.'
 <details><summary>Ganguli</summary>
 
 And thus directed by his preceptor Utanka addressed his preceptress, saying, 'Madam, I have obtained my master's leave to go home, and I am desirous of bringing something agreeable to thee as honorarium for the instruction I have received, in order that I may not depart as his debtor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हेळिदनु: “वत्स उत्तंक! निनगॆ इष्टवाद एनन्नु माडलि? नीनु नन्नन्नु धर्मतः शुश्रूषॆ माडुत्तिरुवॆ. इदरिंद परस्परर प्रीतियु हॆच्चागिदॆ. निनगॆ होगलु अनुमतियिदॆ. निनगॆ ऎल्लवू सिद्धियागुत्तदॆ. होगु.” [^bmr_01_003_3_73]
+
+[^bmr_01_003_3_73]: सर्वानेव कामानवाप्स्यसि ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2511,6 +3060,13 @@ And thus directed by his preceptor Utanka addressed his preceptress, saying, 'Ma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद अवनु उत्तरिसिदनु: “निनगॆ प्रियवाद एनन्नु माडलि ऎंदु हेळबेकु. धर्मदिंद एनन्नु कॊट्टरू अथवा अधर्मदिंद एनन्नु तॆगॆदुकॊंडरू अवरीर्वर नडुवॆ द्वेष उंटागुत्तदॆ अथवा अवरल्लि ऒब्बनु सायुत्तानॆ ऎंब मातिदॆ. आदुदरिंद निन्न अनुज्ञॆयन्नु पडॆदु निनगॆ इष्टवाद गुरुदक्षिणॆयन्नु कॊडलु बयसुत्तेनॆ.” [^bmr_01_003_3_74]
+
+[^bmr_01_003_3_74]: एवमाहुः ।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2575,6 +3131,11 @@ Therefore, please command me what I am to bring.'
 Thus addressed, his preceptress replied, 'Go unto King Paushya and beg of him the pair of ear-rings worn by his Queen, and bring them hither.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि उपाध्यायनु हेळिदनु: “वत्स उत्तंक! हागादरॆ इन्नू स्वल्प समय निल्लु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमनुज्ञातो भवतेच्छामीष्टं गुर्वर्थमुपहर्तुमिति । तेनैवमुक्त उपाध्यायः प्रत्युवाच वत्सोत्तङ्क उष्यतां तावदिति ॥ ९२ ॥
@@ -2609,6 +3170,11 @@ Thus addressed, his preceptress replied, 'Go unto King Paushya and beg of him th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु समयद नंतर उत्तंकनु पुनः केळिदनु: “निम्म दक्षिणॆगागि निमगॆ प्रियवाद एनन्नु माडलि? नीवु अज्ञापिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कदाचिदुपाध्यायमाहोत्तङ्क आज्ञापयतु भवान् किं ते प्रियमुपाहरामि गुर्वर्थमिति॥९३॥
@@ -2631,6 +3197,11 @@ Thus addressed, his preceptress replied, 'Go unto King Paushya and beg of him th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायनु अवनिगॆ उत्तरिसिदनु: “वत्स उत्तंक! गुरुदक्षिणॆय कुरितु नीनु बहळष्टु बारि नन्नल्लि केळिद्दीयॆ. हागादरॆ होगु. निन्न उपाध्यायनियल्लि गुरुदक्षिणॆयागि एनन्नु अवळु बयसुत्ताळॆ ऎंदु केळि, अवळु हेळिदुदन्नु तॆगॆदुकॊंडु बा.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2658,6 +3229,11 @@ Thus addressed, his preceptress replied, 'Go unto King Paushya and beg of him th
 <details><summary>Ganguli</summary>
 
 The fourth day hence is a sacred day when I wish to appear before the Brahmanas (who may dine at my house) decked with these ear-rings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायन ई मातुगळन्नु केळि अवनु उपाध्यानियल्लिगॆ होगि केळिदनु: “नन्न उपाध्यायरु मनॆगॆ होगि निम्मल्लि गुरुदक्षिणॆयागि एनन्नु बयसुत्तीरॆंदु केळलु कळुहिसिद्दारॆ. गुरुदक्षिणॆयागि एनन्नु बयसुत्तीरि हेळि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2689,6 +3265,19 @@ The fourth day hence is a sacred day when I wish to appear before the Brahmanas 
 Then accomplish this, O Utanka! If thou shouldst succeed, good fortune shall attend thee; if not, what good canst thou expect?'
 
 "Utanka thus commanded, took his departure. And as he was passing along the road he saw a bull of extraordinary size and a man of uncommon stature mounted thereon. And that man addressed Utanka and said, 'Eat thou of the dung of this bull.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद उपाध्यायिनियु उत्तंकनिगॆ उत्तरिसिदळु: “होगु! पौष्य[^bmr_01_003_3_77]राजनल्लि अवन क्षात्रिणिय कर्णकुंडल[^bmr_01_003_3_78]गळन्नु याचिसि तॆगॆदुकॊंडु बा. इंदिनिंद नाल्कनॆय दिन पुण्यक व्रतद दिन. आदिन नानु आ कुंडलगळन्नु धरिसि ब्राह्मणरिगॆ भोजनवन्नु नीडलु बयसुत्तेनॆ. निनगॆ श्रेयस्सागलि. त्वरॆ माडु.” [^bmr_01_003_3_75] [^bmr_01_003_3_76]
+
+[^bmr_01_003_3_77]: पौष्य पर्व ऎंब हॆसरन्नु ई पर्वक्किडलु इदे कारण ऎन्नबहुदु. आदरॆ ई पौष्यराजनु यारु? हिंदिन श्लोकवॊंदरल्लि जयमेजय मत्तु पौष्यराजरु वेदनन्नु पौरोहित्यक्कॆ करॆदॊय्युत्तिद्दरु ऎंदिदॆ.
+
+[^bmr_01_003_3_78]: आ क्षात्रिणिय कर्णकुंडलगळ विशेषतॆ एनिद्दिरबहुदु?
+
+[^bmr_01_003_3_75]: कुंडले भिक्षितुं तस्य क्षत्रियया पिनद्धे ।
+
+[^bmr_01_003_3_76]: तत् संपादयस्व एवं हि कुर्वतः श्रेयो भवितान्यथा कुतः श्रेय इति ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2755,6 +3344,11 @@ Then accomplish this, O Utanka! If thou shouldst succeed, good fortune shall att
 Utanka, however, was unwilling to comply. The man said again, 'O Utanka, eat of it without scrutiny.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायिनियु ई रीति हेळलु उत्तंकनु हॊरटनु. दारियल्लि अवनु बृहदाकरद पुरुषनॊब्बनु बृहदाकारद होरियन्नेरि होगुत्तिरुवुदन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तस्तया प्रातिष्ठतोत्तङ्कः स पथि गच्छन्नपश्यदृषभमतिप्रमाणं तमधिरूढं च पुरुषमतिप्रमाणमेव स पुरुष उत्तङ्कमभ्यभाषत॥९८॥
@@ -2778,6 +3372,11 @@ Utanka, however, was unwilling to comply. The man said again, 'O Utanka, eat of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषनु उत्तंकनिगॆ हेळिदनु: “उत्तंक! ई होरिय सगणियन्नु तिन्नु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भो उत्तङ्कैतत् पुरीषमस्य ऋषभस्य भक्षयस्वेति स एवमुक्तो नैच्छत्॥९९॥
@@ -2800,6 +3399,11 @@ Utanka, however, was unwilling to comply. The man said again, 'O Utanka, eat of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु निराकरिसिदाग, आ पुरुषनु पुनः हेळिदनु: “उत्तंक! इदन्नु तिन्नु. विचार माडबेड. हिंदॆ निन्न उपाध्यायनू इदन्नु तिंदिद्दानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2827,6 +3431,13 @@ Utanka, however, was unwilling to comply. The man said again, 'O Utanka, eat of 
 <details><summary>Ganguli</summary>
 
 Thy master ate of it before.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद उत्तंकनु “आयितु” ऎंदु हेळि आ होरिय सगणि मत्तु मूत्रवन्नु सेविसि क्षत्रिय पौष्यनल्लिगॆ मुंदुवरॆदनु. [^bmr_01_003_3_79]
+
+[^bmr_01_003_3_79]: संभ्रमादुत्थित एवाप उपस्पृश्य प्रतस्थे यत्र स क्षत्रियः ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2877,6 +3488,11 @@ And Utanka signified his assent and ate of the dung and drank of the urine of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कुळितिरुवुदन्नु नोडिद उत्तंकनु अवनिगॆ आशीर्वचनगळिंद अभिनंदिसि हेळिदनु: “अर्थियागि निन्नल्लि बंदिद्देनॆ.” अवनन्नु अभिनंदिसि पौष्यनु “भगवन्! नानु पौष्य. एनन्नु माडलि?” ऎंदु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थी भवन्तमुपागतोऽस्मीति स एनमभिवाद्योवाच भगवन् पौष्यः खल्वहं किं करवाणीति॥१०३॥
@@ -2894,6 +3510,11 @@ And Utanka signified his assent and ate of the dung and drank of the urine of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “गुरुदक्षिणॆयागि कुंडलगळन्नु तॆगॆदुकॊंडु होगलु इल्लिगॆ बंदिद्देनॆ. नीनु निन्न क्षत्रिणिय कर्णकुंडलगळन्नु कॊडबेकु.” पौष्यनु अवनिगॆ उत्तरिसिदनु: “अंतःपुरवन्नु प्रवेशिसि क्षत्रिणियन्नु केळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2919,6 +3540,11 @@ And Utanka signified his assent and ate of the dung and drank of the urine of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद उत्तंकनु अंतःपुरवन्नु प्रवेशिसिदनु. आदरॆ अल्लि अवनिगॆ क्षत्रिणियु काणलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रत्युवाच पौष्यः प्रविश्यान्तःपुरं क्षत्रिया याच्यतामिति। स तेनैवमुक्तः प्रविश्यान्तःपुरं क्षत्रियां नापश्यत्॥१०५॥
@@ -2936,6 +3562,11 @@ And Utanka signified his assent and ate of the dung and drank of the urine of th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु पौष्यनिगॆ पुनः हेळिदनु: “नीनु ई रीति नन्नल्लि सुळ्ळागि नडॆदुकॊळ्ळुवुदु सरियल्ल. अंतःपुरक्कॆ होदरू अल्लि निन्न क्षत्रिणियु काणलिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2958,6 +3589,15 @@ And Utanka signified his assent and ate of the dung and drank of the urine of th
 <details><summary>Ganguli</summary>
 
 And approaching him Utanka saluted the monarch by pronouncing blessings and said, 'I am come as a petitioner to thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि पौष्यनु उत्तरिसिदनु: “निनगॆ मैलिगॆयागिरबहुदु. नॆनपुमाडिको. उच्छिष्टरादवरु अथवा अशुचियादवरु आ क्षत्रिणियन्नु नोडलु साध्यविल्ल. पातिव्रत्यदिंद अवळु अशुचियादवरिगॆ कंडु बरुवुदिल्ल.” [^bmr_01_003_3_80] [^bmr_01_003_3_81]
+
+[^bmr_01_003_3_80]: स एवमुक्तः पौष्यः क्षणमात्रं विमृश्योत्तंकं प्रत्युवाच ।
+
+[^bmr_01_003_3_81]: नियतं भवानुच्छिष्ठः ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2988,6 +3628,15 @@ And approaching him Utanka saluted the monarch by pronouncing blessings and said
 And King Paushya, having returned Utanka's salutations, said, 'Sir, what shall I do for thee?' And Utanka said, 'I came to beg of thee a pair of ear-rings as a present to my preceptor. It behoveth thee to give me the ear-rings worn by the Queen.'
 
 "King Paushya replied, 'Go, Utanka, into the female apartments where the Queen is and demand them of her.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि नॆनपिसिकॊंडु उत्तंकनु हेळिदनु: “बरुव अवसरदल्लि आचमन माडिरुवुदरिंद उच्छिष्टनागिरबहुदु.” अदक्कॆ पौष्यनु उत्तरिसिदनु: “नडॆयुवाग अथवा निंतु आचमन माडुवुदु सरियल्ल.” [^bmr_01_003_3_82] [^bmr_01_003_3_83]
+
+[^bmr_01_003_3_82]: अस्ति खलु मयोत्थितेनोपस्पृष्टं गच्छता चेति ।
+
+[^bmr_01_003_3_83]: एष ते व्यतिक्रमो नोत्ठितेनोपस्पृष्टं भवतीति शीघ्रं गच्छता चेति ।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3029,6 +3678,11 @@ And King Paushya, having returned Utanka's salutations, said, 'Sir, what shall I
 And Utanka went into the women's apartments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग उत्तंकनु पूर्वाभिमुखवागि कुळितु, कैकालु मुखगळन्नु सरियागि तॊळॆदु शब्दमाडदे हृदयवन्नु तलुपुवष्टु मात्र नीरन्नु मूरु सारि कुडिदु, ऎरडु सारि मुख, कण्णु, किवि मत्तु मूगुगळन्नु नीरिनिंद मुट्टि, अंतःपुरवन्नु प्रवेशिसि क्षत्रिणियन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोत्तङ्कस्तं तथेत्युक्त्वा प्राङ्‌मुख उपविश्य सुप्रक्षालितपाणिपादवदनो निःशब्दाभिरफेनाभिरनुष्णाभिर्हृद्‌गताभिरद्भिस्त्रिः पीत्वा द्विः परिमृज्य खान्यद्भिरुपस्पृश्य चान्तःपुरं प्रविवेश॥१०९॥
@@ -3057,6 +3711,11 @@ And Utanka went into the women's apartments.
 But as he could not discover the Queen, he again addressed the king, saying, 'It is not proper that I should be treated by thee with deceit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनन्नु नोडि अवळु ऎद्दुनिंतु नमस्करिसि “भगवन्! निनगॆ स्वागत. नन्निंद एनागबेकु आज्ञापिसु” ऎंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तां क्षत्रियामपश्यत्, सा च दृष्ट्वैवोत्तङ्कं प्रत्युत्थायाभिवाद्योवाच स्वागतं ते भगवन्नाज्ञापय किं करवाणीति॥११०॥
@@ -3078,6 +3737,15 @@ But as he could not discover the Queen, he again addressed the king, saying, 'It
 <details><summary>Ganguli</summary>
 
 Thy Queen is not in the private apartments, for I could not find her.' The king thus addressed, considered for a while and replied, 'Recollect, Sir, with attention whether thou art not in a state of defilement in consequence of contact with the impurities of a repast. My Queen is a chaste wife and cannot be seen by any one who is impure owing to contact with the leavings of a repast.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु हेळिदनु: “निन्न ई कुंडलगळन्नु गुरुदक्षिणॆगागि बेडुत्तिद्देनॆ. कॊडबेकु.” अवन सद्भावदिंद प्रीतळागि, इवनु पात्रनागिरुवुदरिंद निराकरिसलु साध्यविल्ल ऎंदु तिळिदु कुंडलगळन्नु बिच्चि अवनिगॆ कॊट्ट अवळु हेळिदळु: “ई कुंडलगळन्नु नागराज तक्षकनू कूड केळिद्दानॆ[^bmr_01_003_3_85]. अद्दरिंद इवुगळन्नु जाग्रतॆयल्लि कॊंडॊय्यि.” [^bmr_01_003_3_84]
+
+[^bmr_01_003_3_85]: तक्षकनिगॆ ई कुंडलगळ अवश्यकतॆ एनिद्दिरबहुदु?
+
+[^bmr_01_003_3_84]: संभृशं प्रार्थयति।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3106,6 +3774,11 @@ Thy Queen is not in the private apartments, for I could not find her.' The king 
 <details><summary>Ganguli</summary>
 
 Nor doth she herself appear in sight of any one who is defiled.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षात्रणियिंद ई रीति केळिद अवनु उत्तरिसिदनु: “इदर कुरितु योचिसबेड. नागराज तक्षकनिगॆ नन्नन्नु सोलिसलु साध्यविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3146,6 +3819,11 @@ Nor doth she herself appear in sight of any one who is defiled.'
 "Utanka, thus informed, reflected for a while and then said, 'Yes, it must be so. Having been in a hurry I performed my ablutions (after meal) in a standing posture.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षात्रिणिगॆ हीगॆ हेळि, अवनु पौष्यनल्लिगॆ बंदनु. अवनन्नु नोडि हेळिदनु: “पौष्य! नानु प्रीतनागिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्त्वा तां क्षत्रियामामन्त्र्य पौष्यसकाशमागच्छत्। आह चैनं भोः पौष्य प्रीतोऽस्मीति तमुत्तङ्कं पौष्यः प्रत्युवाच॥११३॥
@@ -3167,6 +3845,13 @@ Nor doth she herself appear in sight of any one who is defiled.'
 <details><summary>Ganguli</summary>
 
 King Paushya then said, 'Here is a transgression, purification is not properly effected by one in a standing posture, not by one while he is going along.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पौष्यनु उत्तरिसिदनु: “निन्नंथह पात्रवुळ्ळवनिगॆ दान कॊडुव अवकाशवु दुर्लभ. नीनॊब्ब गुणवंत अतिथि. आद्दरिंद श्राद्ध माडलु बयसुत्तेनॆ. स्वल्प हॊत्तु निल्लु.” [^bmr_01_003_3_86]
+
+[^bmr_01_003_3_86]: तदिच्छे श्राद्धं कर्तुं क्रियतां क्षण इति।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3194,6 +3879,11 @@ And Utanka having agreed to this, sat down with his face towards the east, and w
 "And Utanka being told this, said unto the Queen, 'Lady, be under no apprehension. Takshaka, Chief of the serpents, is not able to overtake me.' And having said this, and taking leave of the Queen, he went back into the presence of Paushya, and said, 'Paushya, I am gratified.' Then Paushya said to Utanka, 'A fit object of charity can only be had at long intervals. Thou art a qualified guest, therefore do I desire to perform a sraddha. Tarry thou a little. And Utanka replied, 'Yes, I will tarry, and beg that the clean provisions that are ready may be soon brought in.' And the king having signified his assent, entertained Utanka duly. And Utanka seeing that the food placed before him had hair in it, and also that it was cold, thought it unclean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ उत्तंकनु उत्तरिसिदनु: “अवसरदल्लिद्देनॆ. आद्दरिंद बेकागुव अन्न मुंतादवुगळु शीघ्रवागि बरलि ऎंदु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुत्तङ्कः प्रत्युवाच कृतक्षण एवास्मि शीघ्रमिच्छामि यथोपपन्नमन्नमुपस्कृतं भवतेति स तथेत्युक्त्वा यथोपपन्नेनान्नेनैनं भोजयामास॥११५॥
@@ -3215,6 +3905,11 @@ And Utanka having agreed to this, sat down with his face towards the east, and w
 <details><summary>Ganguli</summary>
 
 And he said unto Paushya, 'Thou givest me food that is unclean, therefore shalt thou lose thy sight.' And Paushya in answer said, 'And because dost thou impute uncleanliness to food that is clean, therefore shalt thou be without issue.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ ऒप्पिकॊंडु अवनिगॆ अनुकूलवाद आहारदिंद भोजनवन्नु नीडिदनु. तंगळ अन्नदल्लि कूदलन्नु कंड उत्तंकनु अशुचियादॆनॆंदु तिळिदु पौष्यनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3244,6 +3939,11 @@ And he said unto Paushya, 'Thou givest me food that is unclean, therefore shalt 
 <details><summary>Ganguli</summary>
 
 And Utanka thereupon rejoined, 'It behoveth thee not, after having offered me unclean food, to curse me in return.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ अशुचि अन्नवन्नु उणिसिरुवुदरिंद नीनु अंधनागुत्तीयॆ!” अदक्कॆ पौष्यनु उत्तरिसिदनु: “शुद्ध अन्नवन्नु दूषिसिरुवुदरिंद निनगॆ मक्कळे आगुवुदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3312,6 +4012,13 @@ And Paushya having ascertained that the food was truly unclean, being cold and m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर नीडिद अन्नवन्नु परीक्षिसि अदु निजवागियू तण्णगिदॆ मत्तु आ अन्नवन्नु मुक्तकेश स्त्रीयॊब्बळु तयारिसिदुदरिंद अदरल्लि कूदलिदॆ ऎंदु खात्रिमाडिकॊंड पौष्यनु: “भगवन्! अज्ञानदिंद निनगॆ कूदलिद्द तंगळन्नवन्नु नीडिदॆ. क्षमिसबेकु. नानु अंधनागदंतॆ माडु.” [^bmr_01_003_3_87]
+
+[^bmr_01_003_3_87]: तमुत्तंकः प्रत्युवाच। न युक्तं भवतान्नमशुचि दत्वा प्रतिशापं दातुं तस्मादन्नमेव प्रत्यक्षीकुरु। अर्थात्: अवनिगॆ उत्तंकनु हेळिदनु: "अशुचि अन्नवन्नित्तु प्रतिशापवन्नु कॊडुवुदु युक्तवल्ल. आदुदरिंद ई अन्नवन्नु प्रत्यक्ष नोडु!"
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन्नेतदज्ञानादन्नं सकेशमुपाहृतं शीतं तत् क्षामये भवन्तं न भवेयमन्ध इति तमुत्तङ्कः प्रत्युवाच॥१२०॥
@@ -3338,6 +4045,11 @@ And Paushya having ascertained that the food was truly unclean, being cold and m
 <details><summary>Ganguli</summary>
 
 And Paushya said unto him, 'I am unable to revoke my curse. For my wrath even now hath not been appeased. But thou knowest not this. For a Brahmana's heart is soft as new-churned butter, even though his words bear a sharp-edged razor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग उत्तंकनु हेळिदनु: “नानु हेळिद्दुदु सुळ्ळागुवुदिल्ल. नीनु अंधनाद स्वल्प समयदल्लि अनंधनागुत्तीयॆ. नीनु ननगॆ कॊट्ट शापवू नडॆयदंतॆ माडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3370,6 +4082,11 @@ And Paushya said unto him, 'I am unable to revoke my curse. For my wrath even no
 <details><summary>Ganguli</summary>
 
 It is otherwise in respect of these with the Kshatriya. His words are soft as new-churned butter, but his heart is like a sharp-edged tool, such being the case, I am unable, because of the hardness of my heart, to neutralise my curse. Then go thou thy own way.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पौष्यनु हेळिदनु: “शापवन्नु हिंदॆ तॆगॆदुकॊळ्ळलु ननगॆ साध्यविल्ल. नन्न सिट्टु इन्नू कडिमॆयागलिल्ल. निनगॆ इदु तिळिदिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3415,6 +4132,13 @@ To this Utanka made answer, "I showed thee the uncleanliness of the food offered
 "On the road Utanka perceived coming towards him a naked idle beggar sometimes coming in view and sometimes disappearing. And Utanka put the ear-rings on the ground and went for water. In the meantime the beggar came quickly to the spot and taking up the ear-rings ran away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणन हृदयवु बॆण्णॆयंतॆ आदरॆ मातु ऒंदु हरित खड्गदंतॆ. तद्विरुद्धवागि ऒब्ब क्षत्रियन मातु बॆण्णॆय हागॆ मत्तु हृदयवु तीक्ष्ण खड्गद हागॆ. नन्न हृदयवु इन्नू हरितागिरुवुदरिंद शापवन्नु हिंदॆ तॆगॆदुकॊळ्ळलु साध्यवागुत्तिल्ल. नीनु ईग होगबहुदु.” [^bmr_01_003_3_88]
+
+[^bmr_01_003_3_88]: तदुभयमेद् विपरीतं
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेवं गते न शक्तोऽहं तीक्ष्णहृदयत्वात् तं शापमन्यथा कर्तुं गम्यतामिति। तमुत्तङ्कः प्रत्युवाच भवताहमन्नस्याशुचिभावमालक्ष्य प्रत्यनुनीतः प्राक् च तेऽभिहितम्॥१२४॥यस्माददुष्टमन्नं दूषयसि तस्मादनपत्यो भविष्यसीति। दुष्टे चान्ने नैष मम शापो भविष्यतीति॥१२५॥
@@ -3444,6 +4168,11 @@ To this Utanka made answer, "I showed thee the uncleanliness of the food offered
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु हेळिदनु: “ननगॆ नीडिद्द अन्नवु अशुचियादद्दु ऎंदु नीने नोडिद्दीयॆ. आदुदरिंद अदुष्ट अन्नवन्नु दूषिसिरुवुदरिंद अनपत्यनागुत्तीयॆ ऎंदु नीनु ननगित्त शापवु परिणामकारियागुवुदिल्ल.” हीगॆ हेळि उत्तंकनु कुंडलगळन्नु तॆगॆदुकॊंडु होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3482,6 +4211,15 @@ To this Utanka made answer, "I showed thee the uncleanliness of the food offered
 <details><summary>Ganguli</summary>
 
 And Utanka having completed his ablutions in water and purified himself and having also reverently bowed down to the gods and his spiritual masters pursued the thief with the utmost speed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दारियल्लि ऒब्ब नग्न भिक्षुकनु अवन कडॆ बरुत्तिरुवुदन्नु, मत्तु अवनु ऒंदु क्षण कंडरॆ मत्तॊंदु क्षण मरॆयागुत्तिरुवुदन्नु नोडिदनु. आग उत्तंकनु कुंडलगळन्नु भूमियमेलॆ इट्टु नीरिगॆ होदनु. [^bmr_01_003_3_89] [^bmr_01_003_3_90]
+
+[^bmr_01_003_3_89]: क्षपणकमागच्छंतं ।
+
+[^bmr_01_003_3_90]: अथोत्तंकस्ते कुंडले संन्यस्य भूमावुदकार्थं प्रचक्रमे।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3533,6 +4271,21 @@ And Utanka having completed his ablutions in water and purified himself and havi
 <details><summary>Ganguli</summary>
 
 And having with great difficulty overtaken him, he seized him by force.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मध्य आ भिक्षुकनु बेग बंदु कुंडलगळन्नु ऎत्तिकॊंडु ओडिहोदनु. इदन्नु नोडि उत्तंकनू कूड अवनन्नु बॆन्नट्टि ओडिदनु. आग अवनु तन्न रूपवन्नु बिट्टु तक्षकन रूपवन्नु ताळि तक्षणवे नॆलदल्लिय ऒंदु दॊड्ड बिलवन्नु हॊक्कनु. बिलवन्नु प्रवेशिसि नागलोकदल्लिरुव तन्न मनॆगॆ होदनु. उत्तंकनू अदे बिलवन्नु प्रवेशिसिदनु. नागलोगवन्नु प्रवेशिसि ई श्लोकगळिंद नागगळन्नु प्रार्थिसतॊडगिदनु. [^bmr_01_003_3_91] [^bmr_01_003_3_92] [^bmr_01_003_3_93] [^bmr_01_003_3_94] [^bmr_01_003_3_95]
+
+[^bmr_01_003_3_91]: क्षपणकस्त्वरमाण ।
+
+[^bmr_01_003_3_92]: तमुत्तंकोऽभिसृत्य कृतोदककार्यः शुचिः प्रयतो नमो देवेभ्यो गुरुभ्यश्च कृत्वा महता जवेन तमन्वयात्। तस्य तक्षको दृढमासन्न स तं जग्राह।
+
+[^bmr_01_003_3_93]: गृहीतमात्रः स
+
+[^bmr_01_003_3_94]: अथोत्तंकस्तस्याः क्षत्रियाया वचः स्मृत्वा तं तक्षकमन्वगच्छत्। स तद्बिलं दंडकाष्ठेन चखान न चाशाकत्। तं क्लिश्यमानमिंद्रोऽपश्यत्स वज्रं प्रेषयामास। गच्छास्य ब्राह्मणस्य साहाय्यं कुरुष्वेति। अथ वज्रं दंडकाष्ठमनुप्रविष्य तद्बिलमदारयत्। अर्थात्: आग उत्तंकनु आ क्षत्रिणिय मातन्नु स्मरिसिकॊंडु आ तक्षकनन्नु अनुसरिसिदनु. अवनु आ बिलवन्नु मरद कोलिनिंद अगॆयतॊडगिदनु. अदरिंद शक्यवागलिल्ल. अवनु कष्टपडुत्तिरुवुदन्नु नोडि इंद्रनु वज्रवन्नु "होगु! ई ब्राह्मणनिगॆ सहाय माडु!" ऎंदु कळुहिसिदनु. आग वज्रवु दंडकाष्ठवन्नु प्रवेशिसि आ बिलवन्नु कॊरॆयितु.
+
+[^bmr_01_003_3_95]: तं नागलोकमपर्यंतमनेकविधप्रासादहर्म्यवलभीनिर्यूहशतसंकुलमुच्चावचक्रीडाश्चर्यस्थानावकीर्णमपश्यत्। स तत्र
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3679,6 +4432,23 @@ And Utanka began to enter the hole after the thunder-bolt. And having entered it
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मिंचिनिंदॊडगूडिद मोडगळु गाळियिंद तळ्ळल्पट्टु मळॆसुरिसुवंतॆ युद्धदल्लि शोभिसुव ऐरावत राजन सर्पगळे! सुंदर रूपवुळ्ळवरे! बेरॆ बेरॆ रूपगळन्नु धरिसबल्लवरे! बण्ण बण्णद कुंडलगळन्नु धरिसिदवरे! आकाशदल्लि आदित्यनंतॆ हॊळॆयुत्तिरुववरे! ऐरावतन मक्कळे! गंगातीरद उत्तरदल्लि बहळ सालुगळल्लिरुव नागगळे! ऐरावतनन्नु बिट्टु यारु सुडुत्तिरुव सूर्यन किरणगळडियल्लि संचरिसलु इच्छिसुवरु? दृतराष्ट्रनु हॊरटरॆ अवन हिंदॆ 28,000 नागगळू होगुत्तवॆ. हत्तिरदल्लिरलि अथवा दूरविरलि, ऐरावतवन्नु तम्म अण्णनन्नागि हॊंदिरुव ऎल्ल नागगळिगू नन्न नमनगळु. ननगॆ नन्न कुंडलगळन्नु हिंदिरुगिसलु मॊदलु कुरुक्षेत्र मत्तु खांडवगळल्लि वासिसिद नागराज तक्षकनन्नु प्रार्थिसुत्तेनॆ. तक्षक मत्तु अश्वसेनरु कुरुक्षेत्रदल्लि इक्षुमति नदिय तटदल्लि वासिसुत्तिरुवाग नित्यवू सहचररिद्दरु. महाद्युम्नि ऎंबल्लि नागमुख्यनागलु प्रार्थिसुत्त वासिसुत्तिद्द तक्षकन जघन्यज श्रुतसेननॆंदु करॆयल्पडुव महात्मनिगू नानु नमस्करिसुत्तेनॆ.” [^bmr_01_003_3_96] [^bmr_01_003_3_97] [^bmr_01_003_3_98] [^bmr_01_003_3_99] [^bmr_01_003_3_100] [^bmr_01_003_3_101]
+
+[^bmr_01_003_3_96]: क्षरंत ।
+
+[^bmr_01_003_3_97]: सुरूपा बहुरूपाश्च ।
+
+[^bmr_01_003_3_98]: नागवेश्मानि ।
+
+[^bmr_01_003_3_99]: तत्रस्थानपि संस्तौमि महतः पन्नगानहम्।
+
+[^bmr_01_003_3_100]: दूरपथं ।
+
+[^bmr_01_003_3_101]: कुरुक्षेत्रं च वसतां
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3840,6 +4610,13 @@ And when he saw that he obtained not the ear-rings even though he had adored the
 "This wheel whose circumference is marked by twenty-four divisions representing as many lunar changes is furnished with three hundred spokes! It is set in continual motion by six boys (the seasons)! These damsels representing universal nature are weaving without intermission a cloth with threads black and white, and thereby ushering into existence the manifold worlds and the beings that inhabit them!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति नागगळ स्तुतिगैदरू कुंडलगळु दॊरॆयदे इद्दाग अवनु ऒंदु मग्गवन्नेरि वस्त्रवॊंदन्नु नेयुत्तिरुव इब्बरु स्त्रीयरन्नु कंडनु. मग्गद मेलॆ कप्पु मत्तु बिळुपिन नूलुगळिद्दवु. अल्लि अवनु आरु कुमाररु ऒंदु चक्रवन्नु तिरुगिसुत्तिरुवुदन्नू मत्तु कुदुरॆयन्नेरिद सुंदर पुरुषनॊब्बनन्नू नोडिदनु. [^bmr_01_003_3_102]
+
+[^bmr_01_003_3_102]: एवं स्तुत्वा स विप्रर्षिरुत्तंको भुजगोत्तमान्। नैव ते कुंडले लेभे ततश्चिंतामुपागमत्।। अर्थात्: हीगॆ विप्रर्षि उत्तंकनु भुजगोत्तमरन्नु स्तुतिसिदरू अवनिगॆ कुंडलगळु लभिसलिल्ल. आग अवनिगॆ चिंतॆयुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्तुवन्नपि नागान् यदा ते कुण्डले नालभत तदापश्यत् स्त्रियौ तन्त्रे अधिरोप्य सुवेमे पटं वयन्त्यौ। तस्मिंस्तन्त्रे कृष्णाः सिताश्च तन्तवश्चक्रं चापश्यद् द्वादशारं षड्भिः कुमारैः परिवर्त्यमानं पुरुषं चापश्यदश्वं च दर्शनीयम्॥१४४॥स तान् सर्वांस्तुष्टाव एभिर्मन्त्रवदेव श्लोकैः॥१४५॥
@@ -3874,6 +4651,13 @@ And when he saw that he obtained not the ear-rings even though he had adored the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरॆल्लरन्नू ई मंत्रश्लोकगळिंद स्तुतिसि संतुष्टगॊळिसिदनु. "अविरतवागि निर्दिष्टवागि आरु कुमाररिंद तिरुगिसल्पडुत्तिरुव ई चक्रद परिधियु पर्वयोगगळन्नु सूचिसुव 24 गुरुतुगळन्नु हॊंदिदॆ मत्तु मध्यदल्लि 300 हल्लुगळिंद कूडिदॆ. विश्वरूपि ई युवतियरीर्वरु कप्पु मत्तु बिळुपिन नूलुगळिंद वस्त्रवन्नु सततवागि नेयुवुदर मूलक असंख्य विश्वगळन्नु असंख्य जीविगळन्नु सृष्टिसुत्तिद्दारॆ. वज्रद ऒडॆय! भुवन रक्षक! वृत्र हंतक! नमूचि हंतक! कप्पु वस्त्रवन्नु धरिसिद महात्म! लोकदल्लि सत्य मत्तु असत्यगळन्नु तोरिसिकॊडुववने! हिंदॆ समुद्रद गर्भदिंद तॆगॆद, वैश्वानरनंतिरुव अश्ववन्नु वाहनवन्नागि बळसिद, लोकत्रयगळ ईश! पुरंदर! जगदीश्वर! निनगॆ नन्न नमनगळु." [^bmr_01_003_3_103]
+
+[^bmr_01_003_3_103]: स तान् सर्वास्तुष्टाव एभिर्मंत्रवदेव श्लोकैः।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3982,6 +4766,11 @@ Thou wielder of the thunder, the protector of the universe, the slayer of Vritra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ पुरुषनु अवनिगॆ हेळिदनु: “निन्न स्तोत्रगळिंद नानु प्रीतनागिद्देनॆ. निनगॆ प्रियवाद एनन्नु माडलि?” अदक्कॆ अवनु हेळिदनु: “नागगळु नन्न वशदल्लागलि!” पुरुषनु हेळिदनु: “ई कुदुरॆय गुदद्वारदल्लि ऊदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स एनं पुरुषः प्राह प्रीतोऽस्मि तेऽहमनेन स्तोत्रेण किं ते प्रियं करवाणीति स तमुवाच॥१५०॥
@@ -4028,6 +4817,11 @@ Thou wielder of the thunder, the protector of the universe, the slayer of Vritra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कुदुरॆय गुदद्वारदल्लि ऊदिदनु. कुदुरॆय ऎल्ल रंध्रगळिंदलू हॊगॆयिंदॊडगूडिद बॆंकिय ज्वालॆगळु हॊरहॊम्मिदवु. इडी नागलोकवे हॊगॆयिंद तुंबिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽश्वस्यापानमधमत् ततोऽश्वाद्धम्यमानात् सर्वस्रोतोभ्यः पावकार्चिषः सधूमा निष्पेतुः ॥ १५२ ॥
@@ -4055,6 +4849,11 @@ Thou wielder of the thunder, the protector of the universe, the slayer of Vritra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अग्नितेजोभयदिंद संभ्रांतिहॊंदि विषण्णनाद तक्षकनु अवसरदल्लि कुंडलगळन्नु हिडिदु स्वभवनदिंद हॊरबिद्दु उत्तंकनिगॆ “निन्न ई कुंडलगळन्नु प्रतिग्रहिसबेकु” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4109,6 +4908,11 @@ Thou wielder of the thunder, the protector of the universe, the slayer of Vritra
 What good shall I do to thee?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु आ कुंडलगळन्नु स्वीकरिसि योचिसिदनु: “इंदु उपाध्यायिनिय पुण्यक दिन. आदरॆ नानु तुंबा दूर बंदुबिट्टिद्देनॆ. इदु हेगॆ ताने साध्य?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य तत्‌ पुण्यकमुपाध्यायान्या दूरं चाहमभ्यागतः स कथं सम्भावयेयमिति तत एनं चिन्तयानमेव स पुरुष उवाच॥१५५॥
@@ -4143,6 +4947,11 @@ And Utanka replied, 'Even let the serpents be brought under my control.' Then th
 "Then Utanka waited on his preceptor. And his preceptor said, 'Thou art welcome! What hath occasioned thy long absence?' And Utanka replied to his preceptor, 'Sir, in the execution of this my business obstruction was offered by Takshaka, the King of serpents.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति चिंतिसुत्तिद्दाग आ पुरुषनु हेळिदनु: “उत्तंक! ई अश्ववन्नेरु. इदु निन्नन्नु क्षणमात्रदल्लि उपाध्यायन मनॆगॆ तलुपिसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्तङ्क एनमेवाश्वमधिरोह त्वां क्षणेनैवोपाध्यायकुलं प्रापयिष्यतीति ॥ १५६ ॥
@@ -4164,6 +4973,11 @@ And Utanka replied, 'Even let the serpents be brought under my control.' Then th
 <details><summary>Ganguli</summary>
 
 Therefore I had to go to the region of the Nagas. There I saw two damsels sitting at a loom, weaving a fabric with black and white threads.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि अवनु आ कुदुरॆयन्नेरि उपाध्यायन मनॆयन्नु तलुपिदनु. स्नान माडि तलॆगूदलन्नु सिंगरिसिकॊळ्ळुत्तिद्द उपाध्यायनियु “उत्तंकनु इन्नू बंदिल्लवल्ल” ऎंदु अवनन्नु शपिसुववळिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4197,6 +5011,13 @@ Therefore I had to go to the region of the Nagas. There I saw two damsels sittin
 <details><summary>Ganguli</summary>
 
 Pray, what is that? There likewise I beheld a wheel with twelve spokes ceaselessly turned by six boys. What too doth that import? Who is also the man that I saw?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदे वेळॆगॆ उत्तंकनु प्रवेशिसि उपाध्यायिनियन्नु नमस्करिसि अवळिगॆ कुंडलगळन्नित्तनु. अवळु उत्तरिसिदळु: “उत्तंक! नीनु सरियाद हॊत्तिगॆ सरियाद स्थळक्कॆ बंदिद्दीयॆ. वत्स! निनगॆ स्वागत. अनपराधियाद निन्नन्नु नानु शपिसलिल्ल. निनगॆ श्रेयस्सागुत्तदॆ. सिद्धियन्नु हॊंदुत्तीयॆ!” [^bmr_01_003_3_104]
+
+[^bmr_01_003_3_104]: अथ तस्मिन्नंतरे स उत्तंकः प्रविश्य उपाध्यायकुलमुपाध्यायनीमभ्यवादयत्।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4252,6 +5073,11 @@ And what the horse of extraordinary size likewise beheld by me?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक उत्तंकनु उपाध्यायनिगॆ नमस्करिसिदनु. उपाध्यायनु अवनिगॆ हेळिदनु: “वत्स उत्तंक! निनगॆ स्वागत! एकॆ तडमाडिदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोत्तङ्क उपाध्यायमभ्यवादयत् । तमुपाध्यायः प्रत्युवाच वत्सोत्तङ्क स्वागतं ते किं चिरं कृतमिति ॥ १६० ॥
@@ -4269,6 +5095,19 @@ And what the horse of extraordinary size likewise beheld by me?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनु उपाध्यायनिगॆ उत्तरिसिदनु: “स्वामि! नन्न कार्यदल्लि विघ्नवन्नु तंदॊड्डिद नागराज तक्षकनिंद नानु नागलोकदवरॆगॆ ऎळॆदॊय्यल्पट्टॆ. अल्लि नानु स्त्रीयरीर्वरु कप्पु मत्तु बिळि नूलुगळिंद बट्टॆयन्नु नेयुत्तिरुवुदन्नु नोडिदॆ. अवर्यारु? मत्तु अल्लि हन्नॆरडु अरगळिरुव चक्रवन्नु आरु कुमाररु तिरुगिसुत्तिरुवुदन्नू नोडिदॆ. अवरु यारु? अश्ववन्नेरिद्द पुरुषनोर्वनन्नू नोडिदॆ. अवनु यारु? कुदुरॆयु बहळ दॊड्डदागित्तु. अदु एनु? होगुवाग दारियल्लि ऒंदु होरियन्नु नोडिदॆ. अदन्नु ऒब्ब पुरुषनु सवारिमाडुत्तिद्दनु. अवनु ननगॆ प्रीतियिंद "उत्तंक! होरिय सगणियन्नु तिन्नु!" ऎंदनु. अदू कूड एनॆंदु निन्निंद तिळियलु बयसुत्तेनॆ.” [^bmr_01_003_3_105] [^bmr_01_003_3_106] [^bmr_01_003_3_107] [^bmr_01_003_3_108]
+
+[^bmr_01_003_3_105]: गतः ।
+
+[^bmr_01_003_3_106]: स चापि किं।
+
+[^bmr_01_003_3_107]: पुरीषमुपयुक्तं स चापि कः।
+
+[^bmr_01_003_3_108]: तदेतद् भवतोपदिश्ःटमिच्छेयं श्रोतुं किं तदिति।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4365,6 +5204,15 @@ And when I was on the road I also saw a bull with a man mounted thereon, by whom
 <details><summary>Ganguli</summary>
 
 So I ate of the dung of that bull according to his words. Who also is he? Therefore, enlightened by thee, I desire to hear all about them.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायनु उत्तरिसिदनु: “आ स्त्रीयरु धाता मत्तु विधातरु. आ कप्पु मत्तु बिळि तंतुगळु रात्रि-हगलुगळु. आरु कुमाररिंद तिरुगिसल्पडुत्तिद्द हन्नॆरडु अरगळ आ चक्रवु आरु ऋतुगळिरुव वर्षचक्र. आ पुरुषनु पर्जन्य[^bmr_01_003_3_110] मत्तु कुदुरॆयु अग्नि. होगुवाग दारियल्लि नीनु नोडिद होरियु आनॆगळ राज ऐरावत. अदर मेलॆ सवारिमाडुत्तिद्दवनु इंद्र. मत्तु नीनु भक्षिसिद आ होरिय सगणियु अमृत. नन्न सख इंद्रन सहायदिंद नीनु नागभवनदल्लि एनू तॊंदरॆयन्नु अनुभविसलिल्ल. अवन अनुग्रहदिंदले नीनु कुंडलगळन्नु तॆगॆदुकॊंडु हिंदिरुगिरुवॆ. सौम्य! नीनु होगबहुदु. निनगॆ नन्न अनुमति इदॆ. निनगॆ श्रेयस्सागुत्तदॆ.” [^bmr_01_003_3_109]
+
+[^bmr_01_003_3_110]: इंद्र ।
+
+[^bmr_01_003_3_109]: तदपि तच्चक्रं द्वादशारं षड्वै कुमाराः परिवर्तयंति तेऽपि षडृतवः द्वादशारा द्वादश मासाः संवत्सरश्चक्रम्।
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4528,6 +5376,11 @@ It is for this that thou returnest safe, with the ear-rings about thee. Then, O 
 "And Utanka, having obtained his master's leave, moved by anger and resolved to avenge himself on Takshaka, proceeded towards Hastinapura. That excellent Brahmana soon reached Hastinapura. And Utanka then waited upon King Janamejaya who had some time before returned victorious from Takshashila. And Utanka saw the victorious monarch surrounded on all sides by his ministers. And he pronounced benedictions on him in a proper form. And Utanka addressed the monarch at the proper moment in speech of correct accent and melodious sounds, saying, 'O thou the best of monarchs!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपाध्यायनन्नु बीळ्कॊंडु, तक्षकन मेलॆ सिट्टिगॆद्द उत्तंकनु अवन मेलॆ सेडु तीरिसुव उद्देशदिंद हस्तिनापुरक्कॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् सौम्य गम्यतामनुजाने भवन्तं श्रेयोऽवाप्स्यसीति। स उपाध्यायेनानुज्ञातो भगवानुत्तङ्कः क्रुद्धस्तक्षकं प्रतिचिकीर्षमाणो हास्तिनपुरं प्रतस्थे॥१७०॥
@@ -4551,6 +5404,11 @@ It is for this that thou returnest safe, with the ear-rings about thee. Then, O 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हस्तिनापुरवन्नु तलुपिदॊडनॆये आ द्विजसत्तम उत्तंकनु राज जनमेजयन बळि होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4578,6 +5436,11 @@ It is for this that thou returnest safe, with the ear-rings about thee. Then, O 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कू मॊदलु तक्षशिलॆयन्नु गॆद्दु हिंदिरुगि, सामंतरु मत्तु मंत्रिगळिंद सुत्तुवरॆदिद्द आ विजयियन्नु कंडु, यथान्यायवागि मॊदलु जयाशीर्वादगळन्नु नीडि, सरियाद समयदल्लि शब्द संपन्न वाणियल्लि हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4614,6 +5477,11 @@ It is for this that thou returnest safe, with the ear-rings about thee. Then, O 
 <details><summary>Ganguli</summary>
 
 How is it that thou spendest thy time like a child when there is another matter that urgently demandeth thy attention?'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थिवसत्तम! नृपसत्तम! माडबेकाद मुख्य कार्यवन्नु बिट्टु बालकनंतॆ बेरॆ एनन्नो माडुत्तिरुवॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4658,6 +5526,15 @@ _उत्तंक बोले—_ नृपश्रेष्ठ! जहा�
 "Sauti said, 'The monarch Janamejaya, thus addressed, saluting that excellent Brahmana replied unto him, 'In cherishing these my subjects I do discharge the duties of my noble tribe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ विप्रनु हीगॆ हेळलु प्रसन्नात्म राजा जनमेजयनु मुनियन्नु सरियागि पूजिसि उत्तरिसिदनु: [^bmr_01_003_3_111] [^bmr_01_003_3_112]
+
+[^bmr_01_003_3_111]: एवमुक्तस्तु विप्रेण स राजा जनमेजयः।
+
+[^bmr_01_003_3_112]: अर्चयित्वा यथान्यायं प्रत्युवाच द्विजोत्तमम्।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु विप्रेण स राजा जनमेजयः।  
@@ -4692,6 +5569,13 @@ Say, what is that business to be done by me and which hath brought thee hither.'
 "The foremost of Brahmanas and distinguished beyond all for good deeds, thus addressed by the excellent monarch of large heart, replied unto him, 'O King! the business is thy own that demandeth thy attention; therefore do it, please.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“प्रजापालनॆय नन्न क्षात्रधर्मवन्नु परिपालिसुत्तिद्देनॆ. द्विजेंद्र! याव कार्यवन्नु माडबेकु? इंदु निन्न मातुगळन्नु केळि अदरंतॆये माडुत्तेनॆ. हेळु!” [^bmr_01_003_3_113]
+
+[^bmr_01_003_3_113]: प्रब्रूहि मे किं करणीयमद्य येनासि कार्येण समागतस्त्वम्।।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसां प्रजानां परिपालनेन  
@@ -4720,6 +5604,13 @@ _जनमेजय बोले—_ ब्रह्मन्! मैं इन 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपोत्तमन ई मातुगळन्नु केळि पुण्यकृतरल्लि वरिष्ठ द्विजोत्तमनु राजनिगॆ हेळिदनु: “नृपते! निन्नदे आद ऒंदु कार्यविदॆ. [^bmr_01_003_3_114]
+
+[^bmr_01_003_3_114]: स्वमेव कार्यं नृपते कुरुष्व।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -4755,6 +5646,11 @@ _उग्रश्रवाजी कहते हैं—_ राजाओं
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्रेंद्र! निन्न तंदॆयु याव तक्षकनिंद हिंसॆगॊळगागिद्दनो आ दुरात्म पन्नगनिगॆ प्रतीकारवन्नॆसगु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तक्षकेण महीन्द्रेन्द्र येन ते हिंसितः पिता।  
@@ -4778,6 +5674,13 @@ _इतना कहकर उत्तंक फिर बोले—_ भू�
 <details><summary>Ganguli</summary>
 
 O thou King of kings!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विधिदृष्ट कर्मद कार्यकालवु ऒदगिदॆयॆंदु तिळियुत्तेनॆ[^bmr_01_003_3_115]. राजन्! निन्न महात्म तंदॆय मृत्युविन सेडन्नु तीरिसिको!
+
+[^bmr_01_003_3_115]: उत्तंकनु सूचिसुत्तिरुव सर्पसत्रवु विधिदृष्ट अंदरॆ विधिविहितवागिद्दुदु ऎन्नुवुदु आस्तीकपर्वदल्लियू बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4805,6 +5708,11 @@ O thou King of kings!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनपराधियाद आ राजनु दुष्टांतरात्मनिंद कच्चल्पट्टु मिंचिनिंद हॊडॆयल्पट्ट वृक्षदंतॆ पंचत्ववन्नु हॊंदिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन ह्यनपराधी स दष्टो दुष्टान्तरात्मना।  
@@ -4830,6 +5738,11 @@ O thou King of kings!
 Thy father was deprived of life by Takshaka; therefore do thou avenge thy father's death on that vile serpent. The time hath come, I think, for the act of vengeance ordained by the Fates. Go then avenge the death of thy magnanimous father who, being bitten without cause by that vile serpent, was reduced to five elements even like a tree stricken by thunder. The wicked Takshaka, vilest of the serpent race, intoxicated with power committed an unnecessary act when he bit the King, that god-like father, the protector of the race of royal saints.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न बलदर्पदिंद उन्मत्तनाद आ पन्नगाधम तक्षकनु निन्न तंदॆयन्नु कच्चुव पाप कार्यवन्नु माडिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलदर्पसमुत्सिक्तस्तक्षकः पन्नगाधमः ।  
@@ -4853,6 +5766,11 @@ Thy father was deprived of life by Takshaka; therefore do thou avenge thy father
 <details><summary>Ganguli</summary>
 
 Wicked in his deeds, he even caused Kasyapa (the prince of physicians) to run back when he was coming for the relief of thy father. It behoveth thee to burn the wicked wretch in the blazing fire of a snake-sacrifice. O King!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजर्षिगळ वंशोद्धारक अमरप्रतिम नृपनन्नु रक्षिसलु बरुत्तिद्द काश्यपनन्नु कूड आ पापकर्मियु हिंदॆ कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4885,6 +5803,15 @@ Wicked in his deeds, he even caused Kasyapa (the prince of physicians) to run ba
 Give instant orders for the sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! निनगॆ विधिसिरुव सर्पसत्रद प्रज्वलिसुव हव्यवाहननल्लि आ पापियन्नु सुट्टुहाकबेकु. [^bmr_01_003_3_116] [^bmr_01_003_3_117]
+
+[^bmr_01_003_3_116]: होतुमर्हसि ।
+
+[^bmr_01_003_3_117]: सर्पसत्रे महाराज त्वरितं तद्विधीयताम्।
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 होतुमर्हसि तं पापं ज्वलिते हव्यवाहने।  
@@ -4910,6 +5837,15 @@ Give instant orders for the sacrifice.
 <details><summary>Ganguli</summary>
 
 It is thus thou canst avenge the death of thy father. And a very great favour shall have also been shown to me. For by that malignant wretch, O virtuous Prince, my business also was, on one occasion, obstructed, while proceeding on account of my preceptor."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदरिंद निन्न तंदॆय मरणद सेडु तीरुत्तदॆ मत्तु राजन्! ननगॆ प्रियवाद ऒंदु दॊड्ड कॆलसवन्नु माडिकॊट्टहागू आगुत्तदॆ. [^bmr_01_003_3_118]
+
+[^bmr_01_003_3_118]: कृतवांस्त्वं ।
+
+पृथिवीपालक! महाराज! अनघ! नानु गुरुदक्षिणॆयन्नु तरुवाग आ दुरात्मनु विघ्नवन्नु तंदॊड्डिद्दनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -4949,6 +5885,11 @@ It is thus thou canst avenge the death of thy father. And a very great favour sh
 "Sauti continued, The monarch, having heard these words, was enraged with Takshaka. By the speech of Utanka was inflamed the prince, even as the sacrificial fire with clarified butter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकन ई मातुगळन्नु केळिद नृपतियु उरियुत्तिरुव अग्नियल्लि तुप्पद हविस्सन्नु हाकिदरॆ अदु हेगॆ प्रज्वलिसुत्तदॆयो हागॆ तक्षकन मेलॆ सिट्टिगॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा तु नृपतिस्तक्षकाय चुकोप ह।  
@@ -4981,6 +5922,11 @@ Moved by grief also, in the presence of Utanka, the prince asked his ministers t
 And thus endeth the section called Paushya of the Adi Parva of the blessed Mahabharata."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहु दुःखितनाद राजनु उत्तंकन सन्निधियल्लिये तन्न तंदॆय स्वर्गगतिय कुरितु मंत्रिगळल्लि केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपृच्छत् स तदा राजा मन्त्रिणस्तान् सुदुःखितः।  
@@ -5001,6 +5947,15 @@ And thus endeth the section called Paushya of the Adi Parva of the blessed Mahab
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तंकनिंद[^bmr_01_003_3_119] तन्न तंदॆय वृत्तांतवन्नु केळिद राजेंद्रनु दुःखशोकदल्लि मुळुगिदनु[^bmr_01_003_3_120].”
+
+[^bmr_01_003_3_119]: उत्तंकन कथॆयु महाभारतद अश्वमेधिक पर्वदल्लि इन्नॊम्मॆ बरुत्तदॆ. अदरल्लि उत्तंकन गुरु गौतम. वनपर्वद मार्कंडेयसमस्यापर्वदल्लि मधु-कैटभर मग दुंधुविन संहारद सन्निवेशदल्लि कूड उत्तंकनॆंब मुनिय कथॆयु बरुत्तदॆ.
+
+[^bmr_01_003_3_120]: गोरखपुर संपुटदल्लि ई अध्यायदल्लिरुव श्लोकगळ ऒट्टु संख्यॆ 188.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैव हि स राजेन्द्रो दुःखशोकाप्लुतोऽभवत्।  
@@ -5010,6 +5965,13 @@ And thus endeth the section called Paushya of the Adi Parva of the blessed Mahab
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उत्तंकके मुखसे जिस समय उन्होंने पिताके मरनेकी बात सुनी, उसी समय वे महाराज दुःख और शोकमें डूब गये॥१८८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौष्यपर्वदल्लि मूरनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौष्यपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-1/18, उपपर्वगळु-3/100, अध्यायगळु-3, श्लोकगळु-648.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

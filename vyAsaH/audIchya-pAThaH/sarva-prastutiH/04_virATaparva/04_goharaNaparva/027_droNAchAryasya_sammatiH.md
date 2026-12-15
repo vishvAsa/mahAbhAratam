@@ -14,6 +14,11 @@ title_full = "027 आचार्य द्रोणकी सम्मति"
 
 आचार्य द्रोणकी सम्मति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणर, चारर, सिद्धर मत्तु पांडवरन्नु बल्ल इतर जनर मूलक मत्तॊम्मॆ अवरन्नु हुडुकोणवॆंदु द्रोणनु सूचिसिदुदु (1-10).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "027 आचार्य द्रोणकी सम्मति"
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, "Endued with mighty energy and possessed of great discernment, Drona then said, 'Persons like the sons of Pandu never perish nor undergo discomfiture.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग महावीर्य तत्वार्थदर्शि द्रोणनु नुडिदनु: “अंथवरु नाशहॊंदुवुदिल्ल अथवा पराभवहॊंदुवुदिल्ल.
+
+अवरु शूररु. विद्यापारंगतरु. बुद्दिवंतरु. जितेंद्रियरु. धर्मज्ञरु. कृतज्ञरु. मत्तु धर्मराजनिगॆ अनुव्रतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -65,6 +77,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राज! नीतिधर्मार्थ तत्त्वज्ञनू, तंदॆयंतॆ अत्यासक्तनू, धर्मस्थितनू, दृढसत्यनू, हिरियरन्नु पूजिसुववनू, अजातशत्रुवू, संकोचशीलनू, महात्मनू आद हिरियण्णनिगॆ आ सोदररु निष्ठॆयुळ्ळवरु. अवनू सोदररिगॆ निष्ठॆयुळ्ळवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीतिधर्मार्थतत्त्वज्ञं पितृवच्च समाहितम् ।  
@@ -90,6 +107,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Brave and skilled in every science, intelligent and with senses under control, virtuous and grateful and obedient to the virtuous Yudhishthira, ever following in the wake of their eldest brother who is conversant with the conclusions of policy and virtue and profit, who is attached to them as a father, and who strictly adhereth to virtue and is firm in truth,--persons like them that are thus devoted to their illustrious and royal brother, who gifted with great intelligence, never injureth any body and who in his turn himself obeyeth his younger brothers, never perish in this way.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ विधेयरू विनयशीलरू महात्मरू आदवरिगॆ आ नीतिवंत युधिष्ठिरनिंद श्रेयस्सुंटागदे इरुवुदॆंतु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +144,11 @@ Brave and skilled in every science, intelligent and with senses under control, v
 Why, then, should not (Yudhishthira) the son of Pritha possessing a knowledge of policy, be able to restore the prosperity of his brothers who are so obedient and devoted and high-souled? It is for this that they are carefully waiting for the arrival of their opportunity. Men such as these never perish. This is what I see by my intellect. Do, therefore, quickly and without loss of time, what should now be done, after proper reflection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद कालबरुवुदन्नु अवरु यत्नपूर्वकवागि कायुत्तिद्दारॆ. अवरु नाशगॊळ्ळुवुदिल्लवॆंदु नन्न बुद्धिगॆ तोरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् यत्नात् प्रतीक्षन्ते कालस्योदयमागतम्।  
@@ -147,6 +174,11 @@ Why, then, should not (Yudhishthira) the son of Pritha possessing a knowledge of
 <details><summary>Ganguli</summary>
 
 And let also the abode which the sons of Pandu with souls under control as regards every purpose of life, are to occupy, be now settled. Heroic and sinless and possessed of ascetic merit, the Pandavas are difficult to be discovered (within the period of non-discovery). Intelligent and possessed of every virtue, devoted to truth and versed in the principles of policy, endued with purity and holiness, and the embodiment of immeasurable energy, the son of Pritha is capable of consuming (his foes) by a glance alone of his eyes. Knowing all this, do what is proper. Let us, therefore, once more search after them, sending Brahmanas and Charanas, ascetics crowned with success, and others of this kind who may have a knowledge of those heroes!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग एनु माडबेकॆंबुदन्नु चॆन्नागि आलोचिसि, काल मीरुवुदक्कॆ मॊदले बेग माडु. अंतॆये, सर्वार्थगळल्लू आत्मधृतराद पांडुपुत्रर वासस्थानद कुरितु आलोचिसु. शूररू पापरहितरू तपस्विगळू आद अवरन्नु पत्तॆ हच्चुवुदु असाध्य.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +208,11 @@ And let also the abode which the sons of Pandu with souls under control as regar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु शुद्धात्म, गुणवंत, सत्यवंत, नीतिवंत, शुचि, तेजोराशि, ऎदुरिसलागदवनु मत्तु कण्णुगळन्नू सॆरॆहिडिवुवंथवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुद्धात्मा गुणवान्‌ पार्थः सत्यवान् नीतिमान्‌ शुचिः।  
@@ -201,6 +238,11 @@ And let also the abode which the sons of Pandu with souls under control as regar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदकारण, इवॆल्लवन्नू तिळिदु अगत्यवादुदन्नु माडु. ब्राह्मणर, चारर, सिद्धर मत्तु अवरन्नु बल्ल इतर जनर मूलक मत्तॊम्मॆ अवरन्नु हुडुकोण.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञाय क्रियतां तस्माद् भूयश्च मृगयामहे।  
@@ -210,6 +252,11 @@ And let also the abode which the sons of Pandu with souls under control as regar
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘इसलिये इन बातोंको अच्छी तरह सोच-समझकर ही हमें कोई काम करना चाहिये। ब्राह्मण, गुप्तचर, सिद्ध पुरुष अथवा जो दूसरे लोग उन्हें पहचानते हों, उनके द्वारा पुनः उन सबकी खोज करानी चाहिये’॥१०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि द्रोणवाक्यदल्लि इप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

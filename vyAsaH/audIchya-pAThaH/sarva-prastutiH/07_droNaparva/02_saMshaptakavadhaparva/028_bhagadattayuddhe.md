@@ -14,6 +14,11 @@ title_full = "028 संशप्तकोंका संहार करके
 
 संशप्तकोंका संहार करके अर्जुनका कौरव-सेनापर आक्रमण तथा भगदत्त और उनके हाथीका पराक्रम
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भगदत्तन कडॆ होगुत्तिद्द अर्जुननन्नु युद्धक्कॆ हिंदॆ करॆद सुशर्मनन्नु पलायनहोगुवंतॆ माडि अर्जुननु भगदत्तनिद्दल्लिगॆ बंदुदु (1-14). अर्जुन-भगदत्तर युद्ध (15-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "028 संशप्तकोंका संहार करके
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'At Partha's desire, Krishna then urged his white steeds, fleet as the mind and covered in golden armour, towards Drona's divisions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अनंतर कृष्णनु पार्थन सुवर्णभूषित मनोवेगद बिळी कुदुरॆगळन्नु द्रोणन सेनॆयकडॆ कॊंडॊय्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _संजय कहते हैं—_ महाराज! तदनन्त�
 While that foremost one of the Kurus was thus proceeding towards his brothers who were exceedingly afflicted by Drona, Susarman with his brothers, followed him behind, desirous of battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनिंद पीडितरागिद्द तन्नवरन्नु बिडुगडॆगॊळिसलु होगुत्तिद्द आ कुरुश्रेष्ठनन्नु युद्धार्थि सुशर्मनु सहोदररॊंदिगॆ अवन हिंदॆये अनुसरिसि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रयान्तं कुरुश्रेष्ठं स्वान् भ्रातॄन् द्रोणतापितान्।  
@@ -94,6 +109,11 @@ While that foremost one of the Kurus was thus proceeding towards his brothers wh
 <details><summary>Ganguli</summary>
 
 The ever-victorious Arjuna then addressed Krishna, saying, 'O thou of unfading glory, this Susarman here, with his brothers, challengeth me to battle!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग श्वेतहय जय अर्जुननु अपराजित कृष्णनिगॆ हेळिदनु: “अच्युत! ई सुशर्मनु तन्न तम्मंदिरॊडगूडि नन्नन्नु करॆयुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +141,11 @@ The ever-victorious Arjuna then addressed Krishna, saying, 'O thou of unfading g
 O slayer of foes, our host, again, is broken (by Drona) towards the north.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ शत्रुसूदन! उत्तर भागदल्लि नम्म सैन्यवु विनाशहॊंदुत्तिदॆ. ई संशप्तकरु इंदु नन्न मनस्सन्नु ऎरडन्नागि ऒडॆदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीर्यते चोत्तरेणैव तत् सैन्यं मधुसूदन।  
@@ -146,6 +171,11 @@ O slayer of foes, our host, again, is broken (by Drona) towards the north.
 In consequence of these Samsaptakas, my heart wavers today as to whether I should do this or that. Shall I slay the Samsaptakas now, or protect from harm my own troops already afflicted by the foe? Know this to be what I am thinking of, viz., 'Which of these would be better for me?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नानु अळिदुळिद संशप्तकरन्नु कॊल्लबेके? अथवा बाधितराद नम्मवरन्नु रक्षिसले? नन्न ई द्वंद्वभाववु निनगॆ तिळिदिदॆ. एनु माडिदरॆ ऒळ्ळॆयदागुवुदु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु संशप्तकान्‌ हन्मि स्वान् रक्षाम्यहितार्दितान्।  
@@ -169,6 +199,11 @@ In consequence of these Samsaptakas, my heart wavers today as to whether I shoul
 <details><summary>Ganguli</summary>
 
 Thus addressed by him, he of Dasarha's race, turned back the car, and took the son of Pandu to where the ruler of the Trigartas was.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु दाशार्हनु रथवन्नु हिंदिरुगिसि ऎल्लि त्रिगर्ताधिपतियु पांडवनन्नु करॆयुत्तिद्दनो अल्लिगॆ कॊंडॊय्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +237,11 @@ Thus addressed by him, he of Dasarha's race, turned back the car, and took the s
 Then Arjuna pierced Susarman with seven shafts, and cut off both his bow and standard with a couple of sharp arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुननु सुशर्मनन्नु एळु आशुगगळिंद हॊडॆदु हागॆये क्षुरगळॆरडरिंद अवन ध्वजवन्नू धनुस्सन्नू तुंडरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनः सुशर्माणं विद्ध्‌वा सप्तभिराशुगैः।  
@@ -225,6 +265,11 @@ Then Arjuna pierced Susarman with seven shafts, and cut off both his bow and sta
 <details><summary>Ganguli</summary>
 
 He then, with six arrows, quickly despatched the brothers of Trigarta king to Yama's abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थनु त्वरॆमाडि त्रिगर्ताधिपतिय तम्मनन्नू कूड आरु आयसगळिंद, अश्व-सूतरॊंदिगॆ यमालयक्कॆ कळुहिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +297,11 @@ He then, with six arrows, quickly despatched the brothers of Trigarta king to Ya
 Then Susarman, aiming Arjuna, hurled at him a dart made wholly of iron and looking like a snake, and aiming Vasudeva, hurled a lance at him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सुशर्मनु सर्पदंतिद्द उक्किन शक्तियन्नु अर्जुनन मेलॆ मत्तु तोमरवन्नु वासुदेवन मेलॆ गुरियिट्टु प्रयोगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भुजगसंकाशां सुशर्मा शक्तिमायसीम्।  
@@ -277,6 +327,11 @@ Then Susarman, aiming Arjuna, hurled at him a dart made wholly of iron and looki
 Cutting off that dart with three arrows and that lance also with three other arrows, Arjuna, by means of his arrowy showers, deprived Susarman of his senses on his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु शक्तियन्नु मूरु मत्तु तोमरवन्नु मूरु शरगळिंद कत्तरिसि सुशर्मनन्नु शरवृष्टियिंद भ्रांतगॊळिसि हिम्मॆट्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्तिं त्रिभिः शरैश्छित्त्वा तोमरं त्रिभिरर्जुनः।  
@@ -300,6 +355,11 @@ Cutting off that dart with three arrows and that lance also with three other arr
 <details><summary>Ganguli</summary>
 
 Then advancing fiercely (towards thy division), scattering showers of arrows, like Vasava pouring rain, none among thy troops, O king, ventured to oppose.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! बाणगळ भारी मळॆगरॆयुत्ता हिंदिरुगि बरुत्तिद्द उग्र वासवियन्नु निन्न सेनॆयल्लि यारू तडॆयलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -338,6 +398,11 @@ Then advancing fiercely (towards thy division), scattering showers of arrows, li
 Like a fire consuming heaps of straw as it advances, Dhananjaya advanced, scorching all the mighty car-warriors among the Kauravas by means of his arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धनंजयनु बाणगळिंद महारथि कौरव्यरन्नु बॆंकियु हुल्लिन गॊणबॆयन्नु सुडुवंतॆ सुट्टु नाशगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धनंजयो बाणैः सर्वानेव महारथान्।  
@@ -363,6 +428,11 @@ Like a fire consuming heaps of straw as it advances, Dhananjaya advanced, scorch
 Like a living creature incapable of bearing the touch of fire, thy troops could not bear the irresistible impetuosity of that intelligent son of Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनरु अग्निय स्पर्शवन्नु सहिसिकॊळ्ळलागदंतॆ आ धीमत कुंतीपुत्रन वेगवन्नु सहिसिकॊळ्ळलागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वेगमसह्यं तं कुन्तीपुत्रस्य धीमतः।  
@@ -386,6 +456,11 @@ Like a living creature incapable of bearing the touch of fire, thy troops could 
 <details><summary>Ganguli</summary>
 
 Indeed, the son of Pandu, overwhelming the hostile host by means of his arrows, came upon the king of the Pragjyotishas, O monarch, like Garuda swooping down (upon his prey).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरवर्षगळिंद सेनॆगळन्नु नाशगॊळिसुत्ता पांडवनु प्राग्ज्योतिषन कडॆ गरुडनु बंदॆरगुवंतॆ बंदु आक्रमणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +490,13 @@ Indeed, the son of Pandu, overwhelming the hostile host by means of his arrows, 
 He then held in his hands that Gandiva which in battle was beneficial to the innocent Pandavas and baneful to all foes, for the destruction of Kshatriyas brought about, O king, by the fault of thy son who had recourse to deceitful dice for accomplishing his end. Agitated by Partha thus, thy host then, O king, broke like a boat when it strikes against a rock. Then ten thousand bowmen, brave and fierce, firmly resolved to conquer, advanced (to encounter Arjuna).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदरिंद अपायदल्लिरुव भरतरिगॆ क्षेमवन्नुंटु माडुवनो यावुदरिंद युद्धदल्लि शत्रुगळ कण्णीरन्नु हॆच्चिसुवनो आ धनुस्सन्नु जिष्णुवु हिडिदुकॊंडनु.
+
+राजन्! निन्न कॆट्ट द्यूतवन्नाडि गॆद्दिद्द अदे धनुस्सनु अर्जुननु ईग क्षत्रियर विनाशक्कॆ ऎत्ति हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तदानामयज्जिष्णुर्भरतानामपापिनाम् ।  
@@ -442,6 +524,11 @@ He then held in his hands that Gandiva which in battle was beneficial to the inn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! पर्वतक्कॆ बडिद नौकॆयंतॆ निन्न सेनॆयन्नु पार्थनु क्षोभॆगॊळिसि नुच्चु नूरु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा विक्षोभ्यमाणा सा पार्थेन तव वाहिनी।  
@@ -467,6 +554,11 @@ He then held in his hands that Gandiva which in battle was beneficial to the inn
 With dauntless hearts, those mighty car-warriors all surrounded him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग हत्तु साविर वीर धनुष्मतरु क्रुद्धरागि जयवागली पराजयवागली युद्धमाडबेकॆंदु निश्चयिसि हिंदिरुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दशसहस्राणि न्यवर्तन्त धनुष्मताम्।  
@@ -490,6 +582,11 @@ With dauntless hearts, those mighty car-warriors all surrounded him.
 <details><summary>Ganguli</summary>
 
 Capable of bearing any burden, howsoever heavy in battle, Partha took up that heavy burden.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आपद्धर्मवन्नु अनुसरिसिद आ रथरु हृदयद भयवन्नु तॊरॆदु पार्थन मेलॆ आक्रमणिसलु युद्धदल्लि अवरॆल्लर दॊड्ड भारवन्नू पार्थनु सहिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -523,6 +620,11 @@ Capable of bearing any burden, howsoever heavy in battle, Partha took up that he
 As an angry elephant of sixty years, with rent temples, crushes an assemblage of lotus stalks, even so did Partha crush that division of thy army.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मदोदकवन्नु सुरिसुव सिट्टिगॆद्द अरवत्तु वर्षद सलगवु हेगॆ बॆंडिन वनवन्नु ध्वंसमाडुत्तदॆयो हागॆ पार्थनु निन्न सेनॆयन्नु मर्दिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा नलवनं क्रुद्धः प्रभिन्नः षष्टिहायनः।  
@@ -543,6 +645,11 @@ As an angry elephant of sixty years, with rent temples, crushes an assemblage of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हागॆ सेनॆयन्नु नाशगॊळिसुत्तिरलु नराधिप भगदत्तनु तन्न आनॆयॊंदिगॆ रभसदिंद बंदु धनंजयन मेलॆ ऎरगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् प्रमथिते सैन्ये भगदत्तो नराधिपः।  
@@ -562,6 +669,11 @@ As an angry elephant of sixty years, with rent temples, crushes an assemblage of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ नरव्याघ्रनु रथदल्लिये कुळितु भयपडदे अवनन्नु ऎदुरिसिदनु. आग अवन रथ मत्तु आ आनॆगळ नडुवॆ तुमुल युद्धवु नडॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -586,6 +698,11 @@ As an angry elephant of sixty years, with rent temples, crushes an assemblage of
 <details><summary>Ganguli</summary>
 
 And when that division was being thus crushed, king Bhagadatta, on that same elephant of his, impetuously rushed towards Arjuna. Thereupon, Dhananjaya, that tiger among men, staying on his car, received Bhagadatta. That encounter between Arjuna's car and Bhagadatta's elephant was fierce in the extreme. Those two heroes, viz., Bhagadatta and Dhananjaya, then coursed on the field, the one on his car and the other on his elephant, both of which were equipped according to the rules of science.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यथाशास्त्रवागि परिणितराद आ वीर भगदत्त-धनंजयर नडुवॆ रथ मत्तु आनॆगळ संग्रामवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -613,6 +730,11 @@ And when that division was being thus crushed, king Bhagadatta, on that same ele
 Then Bhagadatta, like the lord Indra, from his elephant looking like a mass of clouds, poured on Dhananjaya showers of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मोडदंतिद्द आनॆयमेलॆ इंद्रनंतिद्द विभू भगदत्तनु शरवर्षदिंद धनंजयनन्नु मुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो जीमूतसंकाशान्नागादिन्द्र इव प्रभुः।  
@@ -638,6 +760,11 @@ Then Bhagadatta, like the lord Indra, from his elephant looking like a mass of c
 The valiant son of Vasava, however, with his arrows, cut off those arrowy showers of Bhagadatta before they could reach him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासवियू कूड आ शरवर्षवु तन्नन्नु तलुपुवुदरॊळगॆ इन्नॊंदु शरवर्षदिंद अदन्नु कत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चापि शरवर्षं तं शरवर्षेण वासविः।  
@@ -661,6 +788,11 @@ The valiant son of Vasava, however, with his arrows, cut off those arrowy shower
 <details><summary>Ganguli</summary>
 
 The king of the Pragjyotishas, then, baffling that arrowy shower of Arjuna, struck both Partha and Krishna, O king, with many shafts and overwhelming both of them with a thick shower of shafts, Bhagadatta then urged his elephant for the destruction of Krishna and Partha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग राजा प्राग्ज्योतिषनु आ शरवर्षवन्नु निवारिसि, महाबाहु पार्थ मत्तु कृष्णनन्नु शरगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -689,6 +821,11 @@ The king of the Pragjyotishas, then, baffling that arrowy shower of Arjuna, stru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ महाशरजालदिंद अवरिब्बरन्नू मुच्चि अच्युत-पार्थरन्नु कॊल्ललु आनॆयन्नु प्रचोदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु शरजालेन महताभ्यवकीर्य तौ।  
@@ -714,6 +851,11 @@ The king of the Pragjyotishas, then, baffling that arrowy shower of Arjuna, stru
 Beholding that angry elephant advancing like Death himself, Janardana quickly moved his car in such a way as to keep the elephant on his left.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रुद्धनाद अंतकनंतॆ मेलॆ बीळुत्तिद्द आनॆयन्नु नोडि कूडले जनार्दननु रथवन्नु बलक्कॆ तिरुगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमापतन्तं द्विरदं दृष्ट्वा क्रुद्धमिवान्तकम्।  
@@ -737,6 +879,11 @@ Beholding that angry elephant advancing like Death himself, Janardana quickly mo
 <details><summary>Ganguli</summary>
 
 Dhananjaya, although he thus got the opportunity of slaying that huge elephant with its rider from the back, wished not yet to avail himself of it, remembering the rules of fair fight. The elephant, however, coming upon other elephants and cars and steeds, O king, despatched them all to Yama's abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महागजवु तन्न समीप बंदिद्दरू रथवन्नु तिरुगिसिदुदरिंद अदु हिंदॆ सरिदुदक्कागि युद्ध धर्मवन्नु स्मरिसि धनंजयनु अदन्नु संहरिसलु इच्छिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,6 +919,11 @@ Dhananjaya, although he thus got the opportunity of slaying that huge elephant w
 Beholding this, Dhananjaya was filled with rage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! आदरॆ आ आनॆयु मुंदॆ हाय्दु रथगळन्नू कुदुरॆगळन्नू तुळिदु मृत्युलोकक्कॆ कळुहिसितु. आग धनंजयनु क्रुद्धनादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु नागो द्विपरथान् हयांश्चामृद्य मारिष।  
@@ -781,6 +933,11 @@ Beholding this, Dhananjaya was filled with rage.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आदरणीय महाराज! उस हाथीने बहुत-से हाथियों, रथों और घोड़ोंको कुचलकर यमलोक भेज दिया। यह देख अर्जुनको बड़ा क्रोध हुआ॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि संशप्तकवध पर्वदल्लि भगदत्तयुद्ध ऎन्नुव इप्पत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

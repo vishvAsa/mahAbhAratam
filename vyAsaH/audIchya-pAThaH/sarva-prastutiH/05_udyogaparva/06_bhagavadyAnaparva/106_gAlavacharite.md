@@ -14,6 +14,11 @@ title_full = "106 नारदजीका दुर्योधनको सम
 
 नारदजीका दुर्योधनको समझाते हुए धर्मराजके द्वारा विश्वामित्रजीकी परीक्षा तथा गालवके विश्वामित्रसे गुरुदक्षिणा माँगनेके लिये हठका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सुहृदयर मातन्नु केळबेकु, हठ माडबारदॆंदु उपदेशिसुत्ता नारदनु दुर्योधननिगॆ हठ हिडिदु पराजितनाद गालवन चरितॆयन्नु हेळलु प्रारंभिसिदुदु (1-7). विश्वामित्रनन्नु परीक्षिसलु वसिष्ठन वेषताळि बंदिद्द धर्मनु तडवागि बिसि बिसि अन्नवन्नु हिडिदुकॊंडु बंद विश्वामित्रनिगॆ “ऊटमाडियायितु! निल्लु!” ऎंदु हेळि होगलु, नूरु वर्षगळु अन्नवन्नु ऎरडू कैगळिंद मेलॆत्ति हिडिदु अलुगाडदे निंतिद्द विश्वामित्रनन्नु अवन शिष्य गालवनु शुश्रूषॆगैदुदु (8-14). विश्वामित्रनु संतोषदिंद गालवनन्नु बीळ्कॊडुवाग गालवनु निनगॆ गुरुदक्षिणॆयागि एनन्नु कॊडलॆंदु, एनू बेडवॆंदरू केळदे, हठमाडि गुरुवल्लि केळलु बेसत्त विश्वामित्रनु “ऒंदे किवियु कप्पागिरुव ऎंटुनूरु चंद्रनंतॆ बिळियागिरुव कुदुरॆगळन्नु ननगॆ तंदु कॊडु” ऎन्नुवुदु (15-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "106 नारदजीका दुर्योधनको सम
 "Janamejaya said, 'Interminably wedded to evil, blinded by avarice, addicted to wicked courses, resolved upon bringing destruction on his head, inspiring grief in the hearts of kinsmen, enhancing the woes of friends, afflicting all his well-wishers, augmenting the joys of foes, and treading the wrong path, why did not his friends seek to restrain him, and why also did not that great friend (of Kuru's race), the holy One; with tranquil soul, or the Grandsire tell him anything from affection?'
 
 "Vaisampayana said, 'Yes, the holy one did speak. Bhishma also spoke what was beneficial.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “हुट्टिनिंदले अनर्थवन्नु कट्टिकॊंडुबंदिरुव, परर संपत्तिन लोभदिंद मोहितनागिरुव, अनार्य कॆलसगळल्लिये निरतनागिरुव, मरणद कुरितु निश्चयवन्ने माडिरुव, बांधवरिगॆ दुःखवन्नुंटुमाडुव, बंधुगळ शोकवन्नु हॆच्चिसुव, सुहृदयरिगॆ क्लेशवन्नु नीडुव, द्वेषिगळ हर्षवन्नु हॆच्चिसुव, कॆट्ट दारियल्लि होगलु निंतिरुव अवनन्नु यारू - बांधवरु, स्नेहितरु, अथवा ऒळ्ळॆय भावनॆयिरुव भगवान् पितामह – एकॆ तडॆयलिल्ल?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +93,11 @@ And Narada too said much. Listen to all that these said.'
 "Vaisampayana continued, 'Narada said, 'Persons that listen to the counsels of friends are rare.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हौदु! भगवान् भीष्मनू हित मातुगळन्नु हेळिदनु. नारदनू कूड बहुविधदल्लि हेळिदनु. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तं भगवता वाक्यमुक्तं भीष्मेण यत् क्षमम्।  
@@ -111,6 +126,11 @@ _वैशम्पायनजी बोले—_ राजन्! भगव�
 <details><summary>Ganguli</summary>
 
 Friends again are rare that offer beneficial counsels, for a friend (in need of counsel) is never there where a friend (offering counsel) is.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “सुहृदयरन्नु केळुववरु दुर्लभ. सुहृदयरे दुर्लभ. ऎल्लि बंधुगळु सिगुवुदिल्लवो अल्लि सुहृदयरु दॊरकुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +163,11 @@ _नारदजीने कहा—_ अकारण हित चाहन�
 O son of Kuru's race, I think, the word of friends ought to be listened to.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! सुहृदयर मातन्नु केळबेकॆंदु ननगन्निसुत्तदॆ. निर्बंधगळु (हठ) माडुवंथवुगळल्ल. निर्बंधगळु दारुणवादवुगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोतव्यमपि पश्यामि सुहृदां कुरुनन्दन।  
@@ -173,6 +198,11 @@ O son of Kuru's race, I think, the word of friends ought to be listened to.
 Obstinacy ought to be avoided; for it is fraught with great evil. In this connection is cited an old story regarding Galava's having met with disgrace through obstinacy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु उदाहरिसि ऒंदु पुरातन इतिहासविदॆ. अदरल्लि हठ हिडिद गालवनु पराजयवन्नु हॊंदिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -196,6 +226,11 @@ Obstinacy ought to be avoided; for it is fraught with great evil. In this connec
 <details><summary>Ganguli</summary>
 
 In ancient times, in order to test Viswamitra, who was then engaged in ascetic austerities Dharma personally came to him, having assumed the form of the Rishi, Vasishtha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ तपस्सिनल्लिद्द विश्वामित्रनन्नु परीक्षिसलोसुग स्वयं धर्मनु भगवान् ऋषि वसिष्ठनागि बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -228,6 +263,11 @@ In ancient times, in order to test Viswamitra, who was then engaged in ascetic a
 Thus assuming, O Bharata, the form of the one of the seven Rishis, and feigning himself hungry and desirous of eating, he came, O king, to the hermitage of Kausika.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! सप्तर्षिगळल्लॊब्बन वेषवन्नु ताळि हसिदु ऊटमाडलु कौशिकन आश्रमक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तर्षीणामन्यतमं वेषमास्थाय भारत ।  
@@ -251,6 +291,11 @@ Thus assuming, O Bharata, the form of the one of the seven Rishis, and feigning 
 <details><summary>Ganguli</summary>
 
 Thereupon, Viswamitra struck with awe, began to cook Charu (which was a preparation of rice and milk).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग विश्वामित्रनु संभ्रांतनागि चरुवन्नु तयारिसलु प्रारंभिसिदनु. उत्तम अन्नवन्नु तयारिसुव प्रयत्नदल्लि अवनन्नु नोडिकॊळ्ळलिक्कागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +326,11 @@ Thereupon, Viswamitra struck with awe, began to cook Charu (which was a preparat
 <details><summary>Ganguli</summary>
 
 And in consequence of the care he took in preparing that excellent food, he could not properly wait upon his guest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्य तपस्विगळु नीडिद अन्नवन्नु तिंद नंतरवे विश्वामित्रनु बिसि बिसियाद अन्नवन्नु हिडिदुकॊंडु बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +369,11 @@ And in consequence of the care he took in preparing that excellent food, he coul
 And it was not till after the guest had dined on the food offered by the other hermits that Viswamitra succeeded in approaching him with the Charu he had cooked and which was still steaming.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ऊटमाडियायितु! निल्लु!” ऎंदु हेळि भगवाननु हॊरटुहोदनु. राजन्! महाद्युति विश्वामित्रनु निंतुकॊंडे इद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भुक्तं मे तिष्ठ तावत् त्वमित्युक्त्वा भगवान् ययौ।  
@@ -338,6 +393,11 @@ And it was not till after the guest had dined on the food offered by the other h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पात्रॆयन्नु नॆत्तियमेलिरिसि, ऎरडू कैगळिंद हिडिदुकॊंडु अल्लिये स्थाणुविनंतॆ अलुगाडदे गाळियन्नु सेविसुत्ता निंतुकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +429,13 @@ And it was not till after the guest had dined on the food offered by the other h
 'I have already dined; wait here,'--were the words that the holy one said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनि गालव[^bmr_05_104_104_1]नु गौरवदिंद, प्रियवादुदन्नु माडलोसुग, सौहार्ददिंद, मानवन्नित्तु अवन शुश्रूषणॆय प्रयत्नदल्लि तॊडगिदनु.
+
+[^bmr_05_104_104_1]: विश्वामित्रन मग. विश्वामित्रन इतर मक्कळ कुरितु अनुशासन पर्वद नाल्कने अध्यायदल्लि बरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शुश्रूषणे यत्नमकरोद् गालवो मुनिः।  
@@ -393,6 +460,11 @@ And it was not till after the guest had dined on the food offered by the other h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नूरु वर्षगळु पूर्णवाद नंतर धर्मनु वसिष्ठन वेशवन्नु तळॆदु ऊटवन्नु बयसि कौशिकनल्लिगॆ पुनः बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +493,13 @@ And it was not till after the guest had dined on the food offered by the other h
 And having said that the holy one went away. And thereupon, the illustrious Viswamitra, O king, waited there. And bearing that food on his head and holding it with his arms, that ascetic of rigid vow stood in his hermitage, still as a post, subsisting on air. And as he stood there, an ascetic of the name of Galava, from motives of respect and reverence and from affection and desire of doing what was agreeable, began to wait upon him. And after a hundred years had passed away, Dharma, again assuming the form of Vasishtha, came to Kausika from desire of eating. And beholding the great Rishi Viswamitra, who was endued with high wisdom, standing there with that food on his head, himself subsisting all the while on air, Dharma accepted that food which was still warm and fresh. And having eaten that food, the god said,--Gratified am I, O regenerate Rishi. And saying this, he went away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तलॆय मेलॆ पात्रॆयन्नु हॊत्तु वायुवन्ने सेविसुत्ता निंतिरुव धीमत महर्षि विश्वामित्रनन्नु अवनु नोडिदनु.
+
+आग आ मुनि धर्मनु आगताने तयारिसिद हागॆ बिसिबिसियागिरुव आ अन्नवन्नु स्वीकरिसि, उंडु, “विप्रर्षे! निन्निंद प्रीतनागिद्देनॆ!” ऎंदु हेळि हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्ट्वा शिरसा भक्तं ध्रियमाणं महर्षिणा।  
@@ -446,6 +525,11 @@ And having said that the holy one went away. And thereupon, the illustrious Visw
 <details><summary>Ganguli</summary>
 
 And at those words of Dharma, Viswamitra divested of Kshatriyahood because endued with the status of a Brahmana and was filled with delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मन वचनदंतॆ आग विश्वामित्रनु क्षत्रभाववन्नु कळॆदुकॊंडु ब्राह्मणत्ववन्नु पडॆदु संतोषगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -477,6 +561,11 @@ And at those words of Dharma, Viswamitra divested of Kshatriyahood because endue
 <details><summary>Ganguli</summary>
 
 And pleased as he was with the services and devotion of his discipline, the ascetic Galava, Viswamitra, addressed him and said, 'With my leave, O Galava, go whithersoever thou mayest wish.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्वि विश्वामित्रनादरो शिष्य गालवन शुश्रूषॆ, भक्ति, प्रीतियन्नु मन्निसि अवनिगॆ हेळिदनु: “वत्स! गालव! नन्निंद अप्पणॆयिदॆ. निनगिष्टबंदंतॆ होगु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -511,6 +600,11 @@ And pleased as he was with the services and devotion of his discipline, the asce
 Thus commanded by his preceptor, Galava, highly pleased, said in a sweet voice unto Viswamitra of great effulgence, What final gift shall I make thee in consequence of thy services as preceptor? O giver of honours, it is in consequence of the (final) present that a sacrifice becometh successful. The giver of such gifts obtains emancipation. Indeed, these gifts constitute the fruit (that one enjoys in heaven). They are regarded as peace and tranquillity personified. What, therefore, shall I procure for my preceptor? Oh, let that be said. 'The illustrious Viswamitra knew that he had really been conquered by Galava by means of the latter's services, and the Rishi, therefore, sought to dismiss him by repeatedly saying, 'Go, Go.' But thou repeatedly commanded by Viswamitra to go away, Galava still addressed him saying, 'What shall I give?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु प्रीतनागि गालवनु महाद्युति, मुनिसत्तम, विश्वामित्रनिगॆ ई मधुर मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञातो मया वत्स यथेष्टं गच्छ गालव।  
@@ -538,6 +632,11 @@ Thus commanded by his preceptor, Galava, highly pleased, said in a sweet voice u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“गुरुविन कार्यमाडिद निमगॆ दक्षिणॆयन्नागि एनन्नु कॊडलि? दक्षिणॆयन्नित्तरे मानवन कर्मवु सिद्धियागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दक्षिणाभिरुपेतं हि कर्म सिद्ध्यति मानद।  
@@ -562,6 +661,11 @@ Thus commanded by his preceptor, Galava, highly pleased, said in a sweet voice u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दक्षिणॆगळिंदले सृष्टियादवरु अपवर्गदल्लि भोगिसुत्तारॆ. स्वर्गदल्लि क्रतुगळ फल, सद्भाविगळ शांति दक्षिणॆयॆंदु हेळुत्तारॆ. गुरु दक्षिणॆयागि निमगॆ एनन्नु तरलॆन्नुवुदन्नु नीवु हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -594,6 +698,11 @@ Thus commanded by his preceptor, Galava, highly pleased, said in a sweet voice u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भगवान् विश्वामित्रनु तन्न शुश्रूषणॆयिंदले ऎल्लवन्नु गळिसिद्दानॆ ऎंदु तिळिदु पुनः पुनः “होगु! होगु!” ऎंदु प्रचोदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानानस्तेन भगवाञ्जितः शुश्रूषणेन वै।  
@@ -624,6 +733,11 @@ Thus commanded by his preceptor, Galava, highly pleased, said in a sweet voice u
 And seeing this obstinacy on the part of ascetic Galava, Viswamitra felt a slight rise of anger and at last said, 'Give me eight hundred steeds, every one of which should be as white as the rays of the moon, and every one of which should have one ear black.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ईगागले माडिद्दीयॆ. होगु होगु!” ऎंदु विश्वामित्रनु हेळलु गालवनु “एनन्नु कॊडलि?” ऎंदु बहळ बारि केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृद् गच्छ गच्छेति विश्वामित्रेण भाषितः।  
@@ -651,6 +765,11 @@ Go now, O Galava, and tarry not.'" [^g5_5_106_3_n1]
 [^g5_5_106_3_n1]: The story of Viswamitra's promotion to the status of a Brahmana is highly characteristic. Engaged in a dispute with the Brahmana Rishi Vasishtha, Viswamitra who was a Kshatriya king (the son of Kusika) found, by bitter experience, that Kshatriya energy and might backed by the whole science of arms, availed nothing against a Brahmana's might, for Vasishtha by his ascetic powers created myriads and myriads of fierce troops who inflicted a signal defeat on the great Kshatriya king. Baffled thus, Viswamitra retired to the breast of Himavat and paid court to Siva. The great God appeared and Viswamitra begged him for the mastery of the whole science of weapons. The god granted his prayer. Viswamitra then came back and sought an encounter with Vasishtha, but the latter by the aid only of his Brahmanical (bamboo) stick baffled the fiercest weapons of Viswamitra, of even celestial efficacy. Humiliated and disgraced, Viswamitra set his heart on becoming a Brahmana. He gave up his kingdom and retiring into the woods with his queen began to practise to severest austerities. After the expiration of ten thousand years, the Creator Brahma appeared before him and addressed him as a royal Rishi. Dispirited at this, he devoted himself to still severer austerities. At last, at Dharma's command (as here referred to) the great Kshatriya king became a Brahmana. This, in the Hindu scriptures, is the sole instance of a person belonging to a lower order becoming a Brahmana by ascetic austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपस्वि गालवनु हीगॆ बहुबारि हठवन्नु माडलु यावुदो योचनॆयल्लि मग्ननागिद्द विश्वामित्रनु इदन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्बन्धतस्तु बहुशो गालवस्य तपस्विनः।  
@@ -671,6 +790,11 @@ Go now, O Galava, and tarry not.'" [^g5_5_106_3_n1]
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“गालव! होगु! ऒंदे किवियु कप्पागिरुव ऎंटुनूरु चंद्रनंतॆ बिळियागिरुव कुदुरॆगळन्नु ननगॆ तंदु कॊडु! तडमाडबेड!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकतः श्यामकर्णानां हयानां चन्द्रवर्चसाम्।  
@@ -680,6 +804,11 @@ Go now, O Galava, and tarry not.'" [^g5_5_106_3_n1]
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘गालव! तुम मुझे चन्द्रमाके समान श्वेत रंगवाले ऐसे आठ सौ घोड़े दो, जिनके कान एक ओरसे श्याम वर्णके हों। जाओ, देर न करो’॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि नूरानाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

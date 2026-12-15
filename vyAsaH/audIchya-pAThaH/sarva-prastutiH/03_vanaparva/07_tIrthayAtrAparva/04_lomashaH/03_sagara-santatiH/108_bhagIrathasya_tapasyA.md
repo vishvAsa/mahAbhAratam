@@ -14,6 +14,11 @@ title_full = "108 भगीरथका हिमालयपर तपस्य
 
 भगीरथका हिमालयपर तपस्याद्वारा गंगा और महादेवजीको प्रसन्न करके उनसे वर प्राप्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गंगॆगागि भगीरथन घोर तपस्सु (1-14). गंगॆयु प्रत्यक्षळागि आकाशदिंद भूमिगॆ धुमुकुवाग अवळन्नु शिरदल्लि धरिसलु हरन कुरितु तपस्सन्नाचरिसलु हेळिदुदु; हरन कुरितु भगीरथन तपस्सु (15-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "108 भगीरथका हिमालयपर तपस्य
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'That same king, of a powerful bow, standing at the head of the surrounding, (i.e., the occupant of an imperial throne) of a powerful car, (i.e., possessing every great fighting power) became the delight of the eyes and the soul of all the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “आ महेष्वास, चक्रवर्ती महारथी राजनादरो सर्वलोकद मनोनयन नंदननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _लोमशजी कहते हैं—_ राजन्! महान् 
 <details><summary>Ganguli</summary>
 
 And he of the powerful arm came to learn how his forefathers had met an awful end from Kapila of mighty soul, and how they had been unable to attain the region of gods. And he with a sorrowful heart made over his kingly duties to his minister, and, O lord of men! for practising austerities, went to the side of the snowy Mountain (the Himalayas).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवु तन्न पितृगळु महात्म कपिलनिंद घोरमरणवन्नु अनुभविसि स्वर्गवन्नु पडॆयलिल्ल ऎन्नुवुदन्नु केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -103,6 +118,11 @@ And he of the powerful arm came to learn how his forefathers had met an awful en
 And, O most praiseworthy of men, desirous of extinguishing his sins by leading an austere life, and (thereby) obtaining the favour of the (goddess) Ganga, he visited that foremost of mountains--Himalaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राज्यवन्नु सचिवनल्लिट्टु नरेश्वरनु दुःखित हृदयदॊंदिगॆ तपस्सन्नु तपिसि, किल्बिषगळन्नु तपस्सिनिंद सुट्टु गंगॆयन्नु आराधिसलु हिमवत् पर्वतद इळिजारिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरिराधयिषुर्गङ्गां तपसा दग्धकिल्बिषः ।  
@@ -132,6 +152,11 @@ And, O most praiseworthy of men, desirous of extinguishing his sins by leading a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ नरश्रेष्ठनु नगोत्तम, खनिजगळिंद अलंकृतगॊंड बहुविधद आकारगळुळ्ळ शिखरगळन्नु हॊंदिद, ऎल्लॆडॆगळल्लि गाळियिंद तेलि बरुत्तिरुव मोडगळिंद अप्पिहिडियल्पट्ट; सदा नीरिरुव नदी, कॊळ, बाविगळिंद कंगॊळिसुव; गुहॆ कंदरगळल्लि वासिसुव सिंह व्याघ्रगळिगॆ मनॆयाद; विचित्र अंगांगळ विचित्र आकारगळ, विचित्र ध्वनिगळ, कप्पु कण्णिन, पुत्रप्रियराद दुंबि, हंस, काडुकोळि, नविलु, शतपत्रि, कोकिल, मरकुटुक, चकोरवे मॊदलाद, पक्षिगळिंद, मधुरवागि अरळुत्तिरुव कमलद राशिगळिंद अलंकृतवाद रम्य सरोवरगळे मॊदलाद जलस्थानगळिंद कूडिद्द; किन्नर अप्सरॆयरु आगाग्गॆ बरुत्तिद्द शिलातलगळु आनॆगळ कोरॆदाडॆगळ तुदिगॆ सिलुकि गायगॊंड मरगळुळ्ळ; विध्याधररु संचरिसुत्तिरुव, नानारत्नसमाकुल, उरिनालिगॆय तीव्र विषद हावुगळुळ्ळ हिमवंतनन्नु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +224,13 @@ And the cranes rendered it charming with their sounds; and the Kinnaras and the 
 "Ganga said. 'O great king! what dost thou desire of me? And what must I bestow on thee? Tell me the same, O most praiseworthy of men! I shall do as thou mayst ask me.' Thus addressed, the king then made his reply to Ganga, the daughter of the snowy Hill, saying, 'O grantress of boons!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ बंगारदंतॆ तोरुव, ऒम्मॆ बॆळ्ळियंतॆ तोरुव, ऒम्मॊम्मॆ कप्पागि काणुव हिमालयक्कॆ आगमिसिदनु.
+
+अल्लिये आ नरश्रेष्ठनु फलमूल मत्तु नीरन्नु सेविसुत्ता ऒंदु साविर वर्षगळ घोर तपस्सन्नाचरिसिदनु. ऒंदु साविर वर्षगळु कळॆद नंतर दिव्य महानदि गंगॆयु स्वयं मूर्तिमत्तागि काणिसिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलस्थानेषु रम्येषु पद्मिनीभिश्च संकुलम्।  
@@ -250,6 +282,11 @@ And the cranes rendered it charming with their sounds; and the Kinnaras and the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गंगॆयु हेळिदळु: “महाराज! एनन्नु इच्छिसिद्दीयॆ? नानु निनगॆ एनन्नु नीडलि? नरश्रेष्ठ! हेळु! निन्न मातन्नु नडॆसिकॊडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिच्छसि महाराज मत्तः किं च ददानि ते।  
@@ -282,6 +319,17 @@ _गंगाजीने कहा—_ महाराज! तुम मुझ�
 <details><summary>Ganguli</summary>
 
 O great river! my father's fathers, while searching for the horse, were sent by Kapila to the abode of the god of death. And those same sixty thousand sons of Sagara of mighty soul, having met with the majestic Kapila, perished, (to a soul) in an instant of time. Having thus perished, there hath been no place for them in the region of heaven. O great river! So long as thou dost not besprinkle those same bodies with thy water, there is no salvation for these same Sagara's sons. O blessed goddess! carry thou my forefathers, Sagara's sons, to the region of heaven. O great river! on their account am I beseeching thee forsooth."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “ई मातिगॆ राजनु हैमवतिगॆ उत्तरिसिदनु: “वरदे! महानदी! यज्ञाश्ववन्नु हुडुकुत्तिद्द नन्न पितामहरन्नु कपिलनु यमनालयक्कॆ कळुहिसिदनु.
+
+अरवत्तु साविर महात्म सागररु कपिलन तेजस्सिन बळिबंदु क्षणदल्लिये निधनहॊंदिदरु.
+
+विनष्टराद अवर शरीरगळन्नु नीनु नीरिनिंद तॊळॆयदे आ नन्नवरिगॆ स्वर्गदल्लि स्थान दॊरॆयुवुदिल्ल ऎंदु तिळिदिदॆ.
+
+महाभागे! सगरन मक्कळु नन्न पितृगळन्नु स्वर्गक्कॆ करॆदॊय्यि! महानदी! इदन्ने नानु निन्नल्लि बेड बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +385,11 @@ O great river! my father's fathers, while searching for the horse, were sent by 
 "Lomasa said, 'Ganga, the goddess saluted by the world, having heard these words of the king, was well pleased, and spake to Bhagiratha the following words: 'O great king!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन ई मातुगळन्नु केळि, लोकनमस्कृतॆ गंगॆयु सुप्रीतळागि भगीरथनिगॆ ई मातुगळल्लि उत्तरिसिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा वचो राज्ञो गङ्गा लोकनमस्कृता।  
@@ -357,6 +410,11 @@ _लोमशजी कहते हैं—_ राजन्! राजा भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! निन्न हेळिकॆयंतॆ माडुत्तेनॆ. अदरल्लि संशयविल्ल. आदरॆ नानु गगनदिंद कळचि बीळुव वेगवन्नु सहिसलु असाध्यवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करिष्यामि महाराज वचस्ते नात्र संशयः।  
@@ -376,6 +434,11 @@ _लोमशजी कहते हैं—_ राजन्! राजा भ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! विबुधश्रेष्ठ नीलकंठ महेश्वरन हॊरतु ई मूरु लोकगळल्लि बेरॆ यारू अदन्नु तडॆदुकॊळ्ळलु शक्तरिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -400,6 +463,11 @@ _लोमशजी कहते हैं—_ राजन्! राजा भ
 <details><summary>Ganguli</summary>
 
 I am prepared to do what thou dost ask me; there is no doubt therein. But when I shall descend from the sky to the earth, the force of my fall will be difficult to sustain. O protector of men! In the three worlds there exists none who is able to sustain the same, excepting Siva, the most praiseworthy of gods, the great Lord with the throat of sable blue. O (prince) of a powerful arm! Obtain the favour, by practising austerities, of that same Siva-giver of boons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! तपस्सिनिंद आ वरद हरनन्नु मॆच्चिसु. नानु कॆळगॆ बीळुवाग आ देवनु नन्नन्नु शिरदल्लि धरिसुत्तानॆ मत्तु निन्न पितृगळिगागि नीनु बयसिदुदन्नु नॆरवेरिसिकॊडुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -454,6 +522,11 @@ I am prepared to do what thou dost ask me; there is no doubt therein. But when I
 That same god will sustain my descent upon his head. Thy desire he will fulfill, the desire, namely, to be of service to thy fathers, O king!' Then the great king Bhagiratha having heard the same, went to the Kailasa hill, and betaking himself to a severe course of penances, at the expiration of a certain length of time obtained the favour of that worker of blessings (Siva).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई मातुगळन्नु केळिद महाराज भगीरथनु कैलास पर्वतक्कॆ होगि शंकरनन्नु मॆच्चिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्छ्रुत्वा ततो राजन् महाराजो भगीरथः ॥ २५ ॥  
@@ -488,6 +561,11 @@ That same god will sustain my descent upon his head. Thy desire he will fulfill,
 And, O protector of men! that same best of men, in order that his forefathers might have a place in heaven secured to them, received from that very Siva the fulfilment of his wish, namely the wish that the descending Ganga might be sustained.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु कालांतरदल्लि आ नरोत्तम नृपनु अवनन्नु कंडु गंगॆयन्नु धरिसि तन्न पितृगळिगॆ स्वर्गवासवु दॊरकिसुव वरवन्नु अवनिंद केळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगृह्णाच्च वरं तस्माद् गङ्गाया धारणे नृप।  
@@ -497,6 +575,11 @@ And, O protector of men! that same best of men, in order that his forefathers mi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! तत्पश्चात् गंगाजीकी प्रेरणाके अनुसार नरश्रेष्ठ भगीरथने अपने पितरोंको स्वर्गलोककी प्राप्ति करानेके उद्देश्यसे महादेवजीसे गंगाजीके वेगको धारण करनेके लिये वरकी याचना की॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि सगरसंततिकथनदल्लि नूराएळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

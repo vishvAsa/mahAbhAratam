@@ -18,6 +18,11 @@ title_full = "023 पराजित विनताका कद्रूकी
 
 पराजित विनताका कद्रूकी दासी होना, गरुडकी उत्पत्ति तथा देवताओंद्वारा उनकी स्तुति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विनतॆयु पणवन्नु सोतु कद्रुविन दासियादुदु (1-2). गरुडन उत्पत्ति, देवतॆगळिंद अवन स्तुति (3-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "023 पराजित विनताका कद्रूकी
 (Astika Parva continued)
 
 "Sauti said, 'Having crossed the Ocean, Kadru of swift speed, accompanied by Vinata, soon alighted near the horse. They then both beheld that foremost of steeds of great speed, with body white as the rays of the moon but having black hairs (in the tail).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “शीघ्रवागि आ समुद्रवन्नु अतिक्रमिसि विनतॆय सहित कद्रुवु तक्षणवे आ तुरगद बळि बंदिळिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,13 @@ _उग्रश्रवाजी कहते हैं—_ शौनक! त�
 <details><summary>Ganguli</summary>
 
 And observing many black hairs in the tail, Kadru put Vinata, who was deeply dejected, into slavery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बालवु कप्पु कूदलुगळिंद सुत्तिकॊंडिद्दुदन्नु नोडि विषण्णवदनळाद विनतॆयु कद्रुविन दासियागि नियोजितळादळु[^bmr_01_020_20_1].
+
+[^bmr_01_020_20_1]: मग अरुणनु तायि विनतॆगित्त शापद मॊदलनॆय भागवु ई रीति सत्यवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -112,6 +129,11 @@ And observing many black hairs in the tail, Kadru put Vinata, who was deeply dej
 And thus Vinata having lost the wager, entered into a state of slavery and became exceedingly sorry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पणदिंद पराजितगॊंड विनतॆयु तनगॊदगिद दासीभावदिंद अत्यंत दुःखसंतप्तळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा विनता तस्मिन् पणितेन पराजिता।  
@@ -135,6 +157,11 @@ And thus Vinata having lost the wager, entered into a state of slavery and becam
 <details><summary>Ganguli</summary>
 
 "In the meantime, when his time came, burst forth from the egg without (the help of his) mother, Garuda of great splendour, enkindling all the points of the universe, that mighty being endued with strength, that bird capable of assuming at will any form, of going at will everywhere, and of calling to his aid at will any measure of energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मध्यॆ काल बंदंतॆ महातेज गरुडनु यार सहायवू इल्लदे अंडवन्नु ऒडॆदु हॊरबंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -192,6 +219,11 @@ Effulgent like a heap of fire, he shone terribly.
 Of lustre equal to that of the fire at the end of the Yuga, his eyes were bright like the lightning-flash.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निराशियंतॆ बॆळगुत्ता अतिभयंकरवागि उरियुत्तिरुव आ पक्षियु तक्षणवे महाकायनागि बॆळॆदु गगनवन्नेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निराशिरिवोद्‌भासन् समिद्धोऽतिभयंकरः ।  
@@ -247,6 +279,11 @@ Of lustre equal to that of the fire at the end of the Yuga, his eyes were bright
 And soon after birth, that bird grew in size and increasing his body ascended the skies. Fierce and vehemently roaring, he looked as terrible as second Ocean-fire. And all the deities seeing him, sought the protection of Vibhavasu (Agni). And they bowed down to that deity of manifold forms seated on his seat and spake unto him these words, 'O Agni, extend not thy body! Wilt thou consume us?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडिद सर्व प्रजॆगळु विभावसुविन शरणुहॊक्करु. कुळितिरुव विश्वरूपियन्नु नमस्करिसि विनंतिसिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा शरणं जग्मुर्देवाः सर्वे विभावसुम्।  
@@ -275,6 +312,11 @@ And soon after birth, that bird grew in size and increasing his body ascended th
 <details><summary>Ganguli</summary>
 
 Lo, this huge heap of thy flames is spreading wide!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अग्निये! निन्न कायवन्नु इन्नू ऎष्टु बॆळॆसुत्तीयॆ? ई निन्न दॊड्ड राशिये ऎल्ल कडॆयल्लियू हरडिकॊंडिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +352,11 @@ Lo, this huge heap of thy flames is spreading wide!'
 <details><summary>Ganguli</summary>
 
 And Agni replied, 'O, ye persecutors of the Asuras, it is not as ye imagine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “असुरार्दनरे! नीवु तिळिदुकॊंडहागॆ इल्ल. अवनु नन्न सरिसमान तेजस्सन्नुळ्ळ बलवान् गरुड.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -388,6 +435,11 @@ He is the mighty son of Kasyapa, the destroyer of the Nagas, engaged in the well
 Thus addressed, the gods from a distance.
 
 "The gods said, 'Thou art a Rishi (i.e., one cognisant of all mantras), share of the largest portion in sacrifices, ever resplendent, the controller along with the Rishi wended their way towards Garuda and adored him of birds, the presiding spirit of the animate and the inanimate universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “इदन्नु केळिद देवतॆगळु ऋषिगणगळिंदॊडगूडि गरुडनल्लिगॆ होगि दूरदल्लिये निंतु अवनन्नु स्तुतिसुत्ता प्रार्थिसिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -533,6 +585,11 @@ Thou art the destroyer of all, the creator of all; thou art the very Hiranyagarb
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पतगेश्वर! नीनु ऋषि. महाभाग. नीनु देव. नीनु प्रभु सूर्यन उरियुत्तिरुव किरण. निन्न सरिसाटि यारू इल्ल. बलशालियादरू साधु नीनु. सत्ववु निन्न अधीन. नीनु समृद्धिवंत मत्तु दुष्प्रसह. नीनु तपस्सु मत्तु क्षीणवागद कीर्ति. केळिद्दुदॆल्लवू, नडॆदुदॆल्लवू मत्तु नडॆयुवंतहुदॆल्लवू नीने. इल्लिरुव सर्व चराचरगळल्लि सूर्यन प्रकाशवन्ने ग्रहणगॊळिसुव नीनु उत्तम. सूर्यन प्रभॆयन्नू मीरिद नीनु निश्चित अनिश्चितगळॆल्लवुदक्कू अंतक. हेगॆ परिकुपित दिवाकरनु सुडुत्तानो हागॆ प्रजॆगळु हुताशनप्रभॆयिंद सुडुत्तिद्दारॆ. युगवन्नु विनाशमाडि परिवर्तनॆयन्ने अंत्यगॊळिसुव भयंकर प्रलयाग्नियंतॆ निंतिरुवॆ. खगेश्वर! महौजस! मोडगळन्नेरि चलिसुववने! महाबल! विक्रम! विजय! वरद! परावर! गरुड! नावॆल्ल निन्न शरणु बंदिद्देवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -816,6 +873,11 @@ And thus ends the twenty-third section in the Astika Parva of the Adi Parva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगणगळ सहित देवतॆगळु ई रीति स्तुतिसलु सुपर्णनु तन्न तेजस्सु-गात्रगळन्नु कडिमॆमाडिकॊंडनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्तुतः सुपर्णस्तु देवैः सर्षिगणैस्तदा।  
@@ -825,6 +887,11 @@ And thus ends the twenty-third section in the Astika Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऋषियोंसहित देवताओंके इस प्रकार स्तुति करनेपर उत्तम पंखोंवाले गरुडने उस समय अपने तेजको समेट लिया॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सौपर्णदल्लि इप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

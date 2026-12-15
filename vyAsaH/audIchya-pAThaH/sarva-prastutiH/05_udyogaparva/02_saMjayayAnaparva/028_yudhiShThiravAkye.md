@@ -14,6 +14,11 @@ title_full = "028 संजयको युधिष्ठिरका उत्
 
 संजयको युधिष्ठिरका उत्तर
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तानु नडॆयुत्तिरुव मार्गवु धर्मवो अधर्मवो ऎंदु तिळियदे दूरबारदॆंदू, क्षत्रियनाद तनगॆ इरुव धर्ममार्गदल्लिये तानु नडॆयुत्तिद्देनॆंदू, कृष्णन मातन्नु तानु मीरुवुदिल्लवॆंदू युधिष्ठिरनु संजयनिगॆ हेळिदुदु (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "028 संजयको युधिष्ठिरका उत्
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Without doubt, O Sanjaya, it is true that righteous deeds are the foremost of all our acts, as thou sayest. Thou shouldst, however, ensure me having first ascertained whether it is virtue or vice that I practise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “संजय! नीनु हेळिदंतॆ धर्मवे ऎल्लक्किंत श्रेष्ठवाद कर्म. अदरल्लि संशयवे इल्ल. आदरॆ, संजय! नानु नडॆयुत्तिरुवुदु धर्मदल्लियो अथवा अधर्मदल्लियो ऎंदु तिळियदे नीनु नन्नन्नु दूरबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _युधिष्ठिर बोले—_ संजय! सब प्रक�
 <details><summary>Ganguli</summary>
 
 When vice assumes the aspects of virtue and virtue itself wholly seems as vice, and virtue, again, appears in its native form, they that are learned should discriminate it by means of their reason. So, again, virtue and vice, which are both eternal and absolute, exchange their aspects during seasons of distress. One should follow without deviation the duties prescribed for the order to which he belongs by birth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्मवु धर्मरूपगळल्लि काणुवाग अथवा धर्मवु अधर्मरूपदल्लि काणुवाग धर्मवु धर्मद रूपवन्ने धरिसिदॆयो इल्लवो ऎन्नुवुदन्नु विद्वांसरु बुद्धियिंद कंडुकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -110,6 +125,11 @@ When vice assumes the aspects of virtue and virtue itself wholly seems as vice, 
 Know, O Sanjaya, that duties in seasons of distress are otherwise. When his means of living are totally gone, the man, that is destitute should certainly desire those other means by which he may be able to discharge the sanctioned duties of his order. One that is not destitute of his means of living, as also one that is in distress, are, O Sanjaya, both to be blamed, if they act as if the state of each were otherwise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! आपत्तिनल्लि नित्यवृत्तिगॆ संबंधिसिदंतॆ धर्म-अधर्मगळॆरडू ऒंदे लक्षणगळन्नु हॊंदुत्तवॆ. हीगिरुवाग मॊदलु अवन जातिगॆ तक्कंतहुदन्नु आरिसिकॊळ्ळबेकु. इदे आपद्धर्मवॆन्नुवुदन्नु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तथैवापदि लिङ्गमेतद्  
@@ -142,6 +162,11 @@ Know, O Sanjaya, that duties in seasons of distress are otherwise. When his mean
 <details><summary>Ganguli</summary>
 
 When the Creator hath ordained expiation for those Brahmanas, who, without wishing for self-destruction, betake themselves to acts not sanctioned for them, this proves that people may, in season of distress, betake to acts not ordained for the orders to which they belong.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जीवनद मार्गगळन्नु संपूर्णवागि कळॆदुकॊंडवनु तन्नदे जातियु विहिसुव बेरॆ यावुदादरू मार्गवन्नु हुडुकिकॊळ्ळबेकु. संजय! वर्तमानदल्लि आपत्तिनल्लि इल्लदिरुववनु मत्तु आपत्तिनल्लि इरुववनु इब्बरन्नू दूरलागुत्तिदॆ संजय!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +203,11 @@ When the Creator hath ordained expiation for those Brahmanas, who, without wishi
 And, O Sanjaya, thou shouldst regard them as worthy that adhere to the practices of their own order in usual times as also those that do not adhere to them in season of distress; thou shouldst censure them that act otherwise in usual times while adhering to their ordained practices during times of distress.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आपत्तिनल्लि तम्म नाशवन्नु बयसदे तम्म जातिगॆ तक्कुदादुदकिंत बेरॆय कर्मवन्नु माडुव ब्राह्मणरिगू विधातनु प्रायश्चित्तवन्नु नीडिद्दानॆ. इदरल्लि दूरुवुदु एनिदॆ संजय!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविनाशमिच्छतां ब्राह्मणानां  
@@ -206,6 +236,11 @@ And, O Sanjaya, thou shouldst regard them as worthy that adhere to the practices
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अब्राह्मणरिगॆ मत्तु अवैदीकरिगॆ सदैववाद वृत्तियन्नु मनीषिगळु तत्त्वविच्छेदनॆ माडि विधिसिद्दारॆ. अवुगळन्ने सर्वोच्छवॆंदु मन्निसुवुदु ऒळ्ळॆयदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -239,6 +274,11 @@ And, O Sanjaya, thou shouldst regard them as worthy that adhere to the practices
 <details><summary>Ganguli</summary>
 
 As regards men desiring to bring their minds under control, when they endeavour to acquire a knowledge of self, the practices that are ordained for the best, viz., the Brahmanas, are equally ordained for them. As regards those, however, that are not Brahmanas and that do not endeavour to acquire knowledge of self, those practices should be followed by them that are ordained for their respective orders in seasons of distress or otherwise. Even that is the path followed by our fathers and grandfathers before us and those also that had lived before them. As regards those that are desirous of knowledge and avoiding to act, even these also hold the same view and regard themselves as orthodox. I do not, therefore, think that there is any other path.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे मार्गदल्लि नन्न तंदॆयंदिरु अवर पूर्वजरु, पितामहरु मत्तु अवर मॊदलिनवरु कूड इदन्ने अर्थैसिद्दरु. प्रज्ञैषिगळागि कर्मगळन्नु माडुववरू कूड कॊनॆयल्लि इदु अधर्मवल्ल ऎंदु तिळियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -275,6 +315,11 @@ As regards men desiring to bring their minds under control, when they endeavour 
 Whatsoever wealth there may be in this earth, whatsoever there may be among the gods, or whatsoever there may be unattainable by them,--the region of the Prajapati, or heaven or the region of Brahma himself, I would not, O Sanjaya, seek it by unrighteous means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजय! ई भूमिय मेलॆ ऎष्टे संपत्तिद्दरू, अथवा त्रिदिवदल्लिरुव देव त्रिदशररल्लि, प्रजापति ब्रह्मलोकदल्लि ऎष्टे संपत्तिरलि अवन्नु नानु अधर्मदिंद मात्र बयसुववनल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् किंचनेदं वित्तमस्यां पृथिव्यां  
@@ -307,6 +352,13 @@ Whatsoever wealth there may be in this earth, whatsoever there may be among the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मेश्वर, कुशल, नीतिवंत, ब्राह्मणरन्नु उपासिसुव, मनीषी कृष्णनु नानाविधद महाबलशालिगळाद राजरिगू भोजरिगू सलहॆगारनागिद्दानॆ.
+
+नानु युद्धवन्नु बिट्टरॆ तप्पितस्तनागुवुदिल्ल अथवा युद्धवन्नु माडिदरॆ स्वधर्मवन्नु तॊरॆदंतागुवुदिल्ल ऎन्नुवुदन्नु महायशस्वि कृष्णने हेळलि. वासुदेवनु इब्बर एळिगॆयन्नू बयसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -356,6 +408,11 @@ Whatsoever wealth there may be in this earth, whatsoever there may be among the 
 Here is Krishna, the giver of virtue's fruits, who is clever, politic, intelligent, who has waited upon the Brahmanas, who knows everything' and counsels various mighty kings. Let the celebrated Krishna say whether I would be censurable if I dismiss all idea of peace, of whether if I fight, I should be abandoning the duties of my caste, for Krishna seeketh the welfare of both sides. This Satyaki, these Chedis, the Andhakas, the Vrishnis, the Bhojas, the Kukuras, the Srinjayas, adopting the counsels of Krishna, slay their foes and delight their friends.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शैन्यरु, चैत्ररु, अंधकरु, वार्ष्णेयरु, भोजरु, कौकुररु मत्तु सृंजयरु वासुदेवन बुद्धियन्नु बळसि शत्रुगळन्नु निग्रहिसि सुहृदयरन्नु आनंदिसुत्तिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शैनेयोऽयं चेदयश्चान्धकाश्च  
@@ -383,6 +440,11 @@ Here is Krishna, the giver of virtue's fruits, who is clever, politic, intellige
 <details><summary>Ganguli</summary>
 
 The Vrishnis and the Andhakas, at whose head stands Ugrasena, led by Krishna, have become like Indra, high-spirited, devoted to truth, mighty, and happy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रकल्पराद वृष्णि, अंधक, उग्रसेनादिगळु ऎल्लरू कृष्णन  मार्गदर्शनदंतॆ नडॆयुत्तारॆ. महाबलि यादवरु मनस्विगळु, सत्यपराक्रमिगळु मत्तु भोगवंतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +481,11 @@ The Vrishnis and the Andhakas, at whose head stands Ugrasena, led by Krishna, ha
 Vabhru, the king of Kasi, having obtained Krishna, that fructifier of wishes, as his brother, and upon whom Krishna showers all the blessings of life, as the clouds upon all earthly creatures, when the hot season is over, hath attained the highest prosperity, O sire, so great is this Krishna! Him you must know as the great judge of the propriety or otherwise of all acts. Krishna is dear to us, and is the most illustrious of men. I never disregard what Krishna sayeth.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनन्नु भ्रातनन्नागि मार्गदर्शकनन्नागि पडॆद काशिराज बभ्रुवु उत्तम श्रीयन्नु पडॆदिद्दानॆ. बेसगॆय कॊनॆयल्लि मोडगळु प्रजॆगळ मेलॆ मळॆसुरिसुवंतॆ वासुदेवनु अवन आसॆगळन्नु पूरैसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काश्यो बभ्रुः श्रियमुत्तमां गतो  
@@ -443,6 +510,11 @@ Vabhru, the king of Kasi, having obtained Krishna, that fructifier of wishes, as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तात! केशवनु इंथवनु! अवनिगॆ कर्मगळन्नु निश्चयिसलु गॊत्तु ऎन्नुवुदु नमगॆ तिळिदिदॆ. अत्यंत साधुवाद कृष्णनु नम्मॆल्लर प्रिय. केशवन मातन्नु मीरुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईदृशोऽयं केशवस्तात विद्वान्  
@@ -454,6 +526,11 @@ Vabhru, the king of Kasi, having obtained Krishna, that fructifier of wishes, as
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तात संजय! तुम्हें मालूम होना चाहिये कि भगवान् श्रीकृष्ण ऐसे प्रभावशाली और विद्वान् हैं। ये प्रत्येक कर्मका अन्तिम परिणाम जानते हैं। ये हमारे सबसे बढ़कर प्रिय तथा श्रेष्ठतम पुरुष हैं। मैं इनकी आज्ञाका उल्लंघन नहीं कर सकता॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि संजययान पर्वदल्लि युधिष्ठिरवाक्यदल्लि इप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

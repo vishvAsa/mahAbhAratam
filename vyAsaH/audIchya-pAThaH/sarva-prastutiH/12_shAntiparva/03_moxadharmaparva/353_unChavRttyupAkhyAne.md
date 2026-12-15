@@ -14,6 +14,11 @@ title_full = "353 महापद्मपुरमें एक श्रेष
 
 महापद्मपुरमें एक श्रेष्ठ ब्राह्मणके सदाचारका वर्णन और उसके घरपर अतिथिका आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+महापद्मपुरदल्लि वासिसुत्तिद्द ओर्व श्रेष्ठ ब्राह्मणन सदाचारगळ वर्णनॆ मत्तु अवन मनॆगॆ अतिथियोर्वन आगमन (1-9).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,15 @@ title_full = "353 महापद्मपुरमें एक श्रेष
 [^g12_12_353_1_n1]: This portion does not occur in all the texts. I have thought fit to add it for explaining the connection. Most texts begin abruptly by saying--Yudhishthira said, etc. etc.
 
 "Yudhishthira said, 'Thou hast, O grandsire discoursed to us on the duties appertaining to the religion of Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कुरुश्रेष्ठ! गंगॆय दक्षिण तीरदल्लि उत्तम पुरवाद महापद्मदल्लि ओर्व समाहित विप्रनिद्दनु.
+
+सोमन कुलदल्लि हुट्टिद्द अवनु सौम्यनु वेदगळल्लि पारंगतनू आगिद्दनु. आ जितेंद्रियनु धर्मनित्यनू, जितक्रोधनू मत्तु नित्यतृप्तनू आगिद्दनु.
+
+नित्यवू अहिंसानिरतनागिद्द अवनु सत्यवंतनू सज्जनर सम्मतिगॆ पात्रनू आगिद्दनु. न्यायवागि दॊरकिद स्वंत धनदिंदले जीवनवन्नु निर्वहिसुत्तिद्दनु. उत्तम शीलवंतनू आगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -75,6 +89,11 @@ It behoveth thee now to tell us what the foremost duties are of persons belongin
 "Bhishma said, 'The duties ordained in respect of every mode of life are capable, if well performed, of leading to heaven and the high fruit of Truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्रापाश्रयसंमतवाद विपुल ज्ञातिबांधवरिंद कूडिद अतिदॊड्ड विख्यात कुलदल्लि हुट्टिद्द अवनु तन्न विशेषवृत्तियन्नु माडिकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातिसम्बन्धिविपुले सत्त्वाद्याश्रयसम्मिते ।  
@@ -106,6 +125,11 @@ It behoveth thee now to tell us what the foremost duties are of persons belongin
 Duties which are as so many doors, to great sacrifices and gifts and none of the practices inculcated by them are futile in respect of consequence. One who adopts particular duties with steady and firm faith, praises these duties adopted by him to the exclusion of the rest, O chief of Bharata's race. This particular topic, however, on which thou wishest me to discourse was in days of yore the subject of conversation between the celestial Rishi Narada and the chief of the deities, viz., Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विपुल कर्मगळन्नु माडुत्तिद्द अवनु अनेक पुत्र-पौत्ररन्नु नोडिदनु. कुलधर्माश्रितनागिद्द अवनु धर्माचरणॆयल्लिये निरतनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पुत्रान् बहुलान् दृष्ट्वा विपुले कर्मणि स्थितः।  
@@ -129,6 +153,11 @@ Duties which are as so many doors, to great sacrifices and gifts and none of the
 <details><summary>Ganguli</summary>
 
 The great Rishi Narada, O king, revered by all the world is a siddha i.e., his sadhana has met fulfilment.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवनु वेदोक्त धर्म, शास्त्रोक्त धर्म मत्तु शिष्टाचारदिंद अनुमोदित धर्म – ई मूरु विधद धर्मगळ कुरितु आलोचिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +185,11 @@ The great Rishi Narada, O king, revered by all the world is a siddha i.e., his s
 He wanders through all the worlds unobstructed by anything, like the all-pervading wind itself. Once upon a time he repaired to the abode of Indra. Duly honoured by the chief of the deities, he sat close to his host. Beholding him seated at his ease and free from fatigue, the lord of Sachi addressed him, saying,--O great Rishi, is there any thing wonderful that has been beheld by thee, O sinless one?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इवुगळल्लि यावुदन्नु आचरिसुवुदरिंद शुभवागुत्तदॆ? यावुदन्नु माडबेकु? यावुदन्नु आश्रयिसबेकु?” हीगॆ नित्यवू योचिसि खिन्ननागुत्तिद्द अवनु याव निश्चयक्कू बरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किन्नु मे स्याच्छुभं कृत्वा किं कृतं किं परायणम्।  
@@ -181,6 +215,11 @@ He wanders through all the worlds unobstructed by anything, like the all-pervadi
 O regenerate Rishi, crowned with ascetic success, thou rovest, moved by curiosity, through the universe of mobile and immobile objects, witnessing all things. O celestial Rishi, there is nothing in the universe that is unknown to thee. Do thou tell me, therefore, of any wonderful incident which thou may t have seen or heard of or felt. Thus questioned, Narada, that foremost of speakers, O king, then commented to recite unto the chief of the celestials the extensive history that follows. Listen now to me as I recite that story which Narada told before Indra. I shall narrate it in the same manner in which the celestial Rishi had narrated it, and for the same purpose that he had in view!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवनु योचिसि खिन्ननागिद्दाग ऒम्मॆ अवनल्लिगॆ परमधर्मात्म, एकाग्रचित्त ब्राह्मणनोर्वनु अतिथियागि आगमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यैवं खिद्यमानस्य धर्मं परममास्थितः।  
@@ -201,6 +240,11 @@ O regenerate Rishi, crowned with ascetic success, thou rovest, moved by curiosit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु शास्त्रोक्त विधियिंद सत्करिसि, अवनु कुळितु विश्रांतनागलु अवनिगॆ ई मातन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तस्मै सत्क्रियां चक्रे क्रियायुक्तेन हेतुना।  
@@ -210,6 +254,11 @@ O regenerate Rishi, crowned with ascetic success, thou rovest, moved by curiosit
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणने उस अतिथिका क्रियायुक्त हेतु (शास्त्रोक्त विधि) से आदर-सत्कार किया और जब वह सुखपूर्वक बैठकर विश्राम करने लगा, तब उससे इस प्रकार कहा॥९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि उंचवृत्युपाख्यान ऎन्नुव मुन्नूरानल्वत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

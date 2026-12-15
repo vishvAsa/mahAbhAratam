@@ -14,6 +14,11 @@ title_full = "010 भारतवर्षमें युगोंके अन
 
 भारतवर्षमें युगोंके अनुसार मनुष्योंकी आयु तथा गुणोंका निरूपण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युगवर्णनॆ (1-14)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "010 भारतवर्षमें युगोंके अन
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said,--'Tell me, O Sanjaya, of the period of life, the strength, the good and bad things, the future, past and present, of the residents, O Suta, of this Varsha of Bharata, and of the Himavat-varsha, as also of Hari-varsha, in detail."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “सूत! संजय! ई भारत वर्षद, हैमवतद मत्तु हागॆये हरिवर्षद आयुष्य प्रमाणगळन्नू, वर्तमानद, कळॆदुहोद, मत्तु मुंदॆ आगलिरुव शुभाशुभ फलगळन्नू विस्तारवागि ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _धृतराष्ट्रने कहा—_ संजय! तुम भ�
 "Sanjaya said,--'O bull of Bharata's race, four Yugas set in Bharata's Varsha, viz., Krita, Treta, Dwapara, and Kali. The Yuga that sets in first is Krita.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “भरतर्षभ! कुरुवर्धन! भारत वर्षदल्लि नाल्कु युगगळिवॆ - कृत, त्रेता, द्वापर मत्तु पुष्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वारि भारते वर्षे युगानि भरतर्षभ।  
@@ -101,6 +116,11 @@ _संजयने कहा—_ कुरुकुलकी वृद्धि
 <details><summary>Ganguli</summary>
 
 O Lord; after the expiry of Krita comes Treta; after expiry of Treta comes Dwapara; and after that last of all, sets in Kali.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! मॊदलनॆयदर हॆसरु कृतयुग, अनंतरद्दु त्रेतायुग. अदु कळॆद नंतर द्वापर. मत्तॆ पुष्ययुगवु बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -134,6 +154,11 @@ O Lord; after the expiry of Krita comes Treta; after expiry of Treta comes Dwapa
 Four thousand years, O best of the Kurus, are reckoned as the measure of life, O best of kings, in the Krita epoch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! राजसत्तम! कृतयुगदल्लि आयस्सिन प्रमाण नाल्कु साविर वर्षगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वारि तु सहस्राणि वर्षाणां कुरुसत्तम।  
@@ -157,6 +182,11 @@ Four thousand years, O best of the Kurus, are reckoned as the measure of life, O
 <details><summary>Ganguli</summary>
 
 Three thousand years is the period in Treta, O ruler of men. At present in Dwapara, persons live on Earth for two thousand years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये मनुजाधिप! त्रेतदल्लि मूरु साविर. ईग द्वापरदल्लि सद्य ऎरडु साविर वर्षगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +220,11 @@ Three thousand years is the period in Treta, O ruler of men. At present in Dwapa
 In Kali, however, O bull of Bharata's race, there is no fixed limit of life's measure, in so much that men die while in the womb, as also soon after birth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! पुष्यदल्लि इंतिष्टे प्रमाणवॆंदिरुवुदिल्ल. आग गर्भावस्थॆयल्लियू सायबहुदु अथवा हुट्टिद कूडले सायबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न प्रमाणस्थितिर्ह्यस्ति तिष्येऽस्मिन् भरतर्षभ।  
@@ -211,6 +246,11 @@ In Kali, however, O bull of Bharata's race, there is no fixed limit of life's me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कृतयुगदल्लि महाबलरू, महासत्वरू, प्रजागुणसमन्वितरू आद मुनिगळु, उत्तम तपोधनरु हुट्टुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -254,6 +294,13 @@ In Kali, however, O bull of Bharata's race, there is no fixed limit of life's me
 In the Krita age, O king, men are born and beget children, by hundreds and thousands, that are of great strength and great power, endued with the attribute of great wisdom, and possessed of wealth and handsome features. In that age are born and begotten Munis endued with wealth of asceticism, capable of great exertion, possessed of high souls, and virtuous, and truthful in speech. The Kshatriyas also, born in that age are of agreeable features, able-bodied, possessed of great energy, accomplished in the use of the bow, highly skilled in battle and exceedingly brave. In the Treta age, O king, all the Kshatriya kings were emperors ruling from sea to sea. In Treta are begotten brave Kshatriyas not subject to any one, endued with long lives, possessed of heroism, and wielding the bow in battle with great skill.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कृतयुगदल्लि महोत्साहिगळु, महात्मरु, धार्मिकरु, सत्यवादिगळु, धनिकरु मत्तु अतीव सुंदररु जनिसुत्तारॆ.
+
+त्रेतदल्लि आयुष्मंतरू, महावीररू, युद्धदल्लि श्रेष्ठ धनुर्धररू आद शूर क्षत्रिय चक्रवर्तिगळु जनिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महोत्साहा महात्मानो धार्मिकाः सत्यवादिनः।  
@@ -286,6 +333,11 @@ In the Krita age, O king, men are born and beget children, by hundreds and thous
 When Dwapara sets in, O king, all the (four) orders born become capable of great exertion, endued with great energy, and desirous of conquering one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! द्वापरदल्लि ऎल्ल वर्णदवरू महोत्साहिगळागियू, महावीर्यवंतरागियू, परस्पररन्नु संहरिसलु इच्छॆयुळ्ळवरू आगि हुट्टुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्ववर्णाश्च जायन्ते सदा चैव च द्वापरे।  
@@ -316,6 +368,11 @@ When Dwapara sets in, O king, all the (four) orders born become capable of great
 The men born in Kali, O king, are endued with little energy, highly wrathful, covetous, and untruthful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पुष्यदल्लि अल्प तेजस्सुळ्ळवरागि क्रोध, सॊक्कु, दुरासॆ, सुळ्ळुगळिंदॊडगूडिदवरु हुट्टुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजसाल्पेन संयुक्ताः क्रोधनाः पुरुषा नृप।  
@@ -339,6 +396,11 @@ The men born in Kali, O king, are endued with little energy, highly wrathful, co
 <details><summary>Ganguli</summary>
 
 Jealousy, pride, anger, deception, malice and covetousness, O Bharata, are the attributes of creatures in the Kali age.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पुष्यदल्लि मनुष्यरु ईर्षॆ, मान, क्रोध, मायॆ, असूयॆ, राग, लोभगळिगॊळगागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +433,11 @@ Jealousy, pride, anger, deception, malice and covetousness, O Bharata, are the a
 The portion that remains, O king, of this the Dwapara age, is small, O ruler of men. The Varsha known as Haimavat is superior to Bharatavarsha, while Harivarsha is superior to Hainavatvarsha, in respect of all qualities.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नराधिप! वर्तमानद द्वापरवु स्वल्पवे उळिदिदॆ. भारतवर्षक्किंत हैमवत वर्षद गुणवु हॆच्चिनदु. हरि वर्षद गुणवु अदक्किंतलू हॆच्चिनदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संक्षेपो वर्तते राजन् द्वापरेऽस्मिन् नराधिप।  
@@ -380,6 +447,13 @@ The portion that remains, O king, of this the Dwapara age, is small, O ruler of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! इस द्वापरमें भी गुणोंकी न्यूनता होती है। भारतवर्षकी अपेक्षा हैमवत तथा हरिवर्षमें उत्तरोत्तर अधिक गुण हैं॥१५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि भीष्म पर्वदल्लि जंबूखंडविनिर्माण पर्वदल्लि भारतवर्षदल्लि कृतादि अनुरोधेन आयुर्निरूपण ऎंब हन्नॊंदने अध्यायवु.  
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि जंबूखंडविनिर्माण पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-5/18, उपपर्वगळु-61/100, अध्यायगळु-871/1995, श्लोकगळु-28152/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

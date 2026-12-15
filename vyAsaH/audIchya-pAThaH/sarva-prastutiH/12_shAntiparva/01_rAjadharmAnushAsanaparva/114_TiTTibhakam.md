@@ -14,6 +14,11 @@ title_full = "114 दुष्ट मनुष्यद्वारा की �
 
 दुष्ट मनुष्यद्वारा की हुई निन्दाको सह लेनेसे लाभ
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुष्टर निंदनॆयन्नु सहिसिकॊळ्ळुवुदरिंदागुव लाभवु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "114 दुष्ट मनुष्यद्वारा की �
 "Yudhishthira said, 'How, O Bharata, should a learned man adorned with modesty behave, O chastiser of foes, when assailed with harsh speeches in the midst of assemblies by an ignorant person swelling with conceit?' [^g12_12_114_1_n1]
 
 [^g12_12_114_1_n1]: Mridustikshnena is better than Mridutikshnena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अरिंदम! भारत! उद्धट मूर्खनु तुंबिद सभॆयल्लि विद्वांसनन्नु मृदुवागियो तीक्ष्णवागियो निंदिसतॊडगिदरॆ विद्वांसनु एनु माडबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _युधिष्ठिरने पूछा—_ शत्रुदमन भ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पृथिवीपाल! इदर कुरितु हिरियरु हेळिरुव मातन्नु केळु. उत्तम चेतनरु सदा अल्पचेतस नररन्नु सहिसिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयतां पृथिवीपाल यथैषोऽर्थोऽनुगीयते ।  
@@ -103,6 +118,11 @@ _भीष्मजीने कहा—_ भूपाल! सुनो, इस
 "Bhishma said, 'Listen, O lord of earth, how the subject has been treated of (in the scriptures), how a person of good soul should endure in this world the abusive speeches of persons of little intelligence. If a person, when abused by another, do not yield to wrath, he is then sure to take away (the merit of) all the good deeds that have been done by the abuser. The endurer, in such a case, communicates the demerit of all his own bad acts to the person who under the influence of wrath indulges in abuse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निंदिसुववन मेलॆ कोपगॊळ्ळदे अवनु सुकृतनॆंब हॆसरन्नु पडॆदुकॊळ्ळुत्तानॆ. मूर्खनु माडिद निंदनॆगळन्नु सहिसिकॊळ्ळुववनु तन्न दुष्कृत-पापगळन्नु कुपितनागि निंदिसुव मूर्खन मेलॆ हाकुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरुष्यन् क्रुश्यमानस्य सुकृतं नाम विन्दति।  
@@ -127,6 +147,11 @@ _भीष्मजीने कहा—_ भूपाल! सुनो, इस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आतुरदिंद किरुचाडिकॊळ्ळुव टिट्टिभ पक्षियंतॆ अवनन्नु उपेक्षिसबेकु. आग आ मूर्खनु लोकद द्वेषवन्नु पडॆदुकॊंडु निष्फलनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -160,6 +185,13 @@ _भीष्मजीने कहा—_ भूपाल! सुनो, इस
 An intelligent man should disregard an abusive language who resembles, after all, only a Tittibha uttering dissonant cries. One who yields to hate is said to live in vain. A fool may often be heard to say, 'Such a respectable man was addressed by me in such words amid such an assembly of men,' and to even boast of that wicked act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूर्खनादरो तन्न पापकर्मवन्नु नित्यवू हीगॆ प्रशंसिसिकॊळ्ळुत्तिरुत्तानॆ: “तुंबिद जनसंसदियल्लि नानु इवन कुरितु हीगॆ हेळिदॆ. आग अल्लि अवनु नाचिदनु. अवन मुखवु ऒणगिहोयितु. मृतनादवनंतॆ कुळितिद्दनु”. [^bmr_12_115_115_1]
+
+[^bmr_12_115_115_1]: इति संश्लाघते (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति संश्लाघते नित्यं तेन पापेन कर्मणा।  
@@ -187,6 +219,13 @@ An intelligent man should disregard an abusive language who resembles, after all
 He would add, 'Abused by me, the man remained silent as if dead with shame. Even thus does a shameless man boast of an act about which no one should boast. Such a wretch among men should carefully be disregarded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अवनु अश्लाघनीयवागिद्द तन्न कर्मगळन्ने प्रशंसिसिकॊळ्ळुत्ता तानुमाडिद्दुदक्कॆ नाचिकॊळ्ळुवुदिल्ल. अंतह पुरुषाधमनन्नु दांतनु उपेक्षिसबेकु. [^bmr_12_115_115_2]
+
+[^bmr_12_115_115_2]: यत्नेन (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपेक्षितव्यो यत्नेन तादृशः पुरुषाधमः।  
@@ -212,6 +251,11 @@ He would add, 'Abused by me, the man remained silent as if dead with shame. Even
 The man of wisdom should endure everything that such a person of little intelligence may say. What can a vulgar fellow do by either his praise or his blame? He is even like a crow that caws uselessly in the woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्पमतियु एनेनु हेळुत्तानो ऎल्लवन्नू सदा सहिसिकॊळ्ळबेकु. प्राकृतनु माडुव प्रशंसॆ अथवा निंदनॆयिंद एनु माडबेकागिदॆ? वनदल्लि कागॆयु का का ऎंदु कूगिकॊळ्ळुवंतॆ अबुद्धियु दॊड्डदागि हेळुवुदु निरर्थकवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राकृतो हि प्रशंसन् वा निन्दन् वा किं करिष्यति।  
@@ -231,6 +275,11 @@ The man of wisdom should endure everything that such a person of little intellig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पाप कर्मिय मातुगळ प्रयोगक्कॆ प्रतियागि प्रयोगिसदे इद्दरॆ हिंसिसलु बयसि मातनाडुत्तिद्द अवनिगॆ केवल कंठशोषणॆय प्रयोजनवु दॊरॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +311,11 @@ The man of wisdom should endure everything that such a person of little intellig
 If those who accuse others by only their words could establish those accusations by such means, then, perhaps, their words would have been regarded to be of some value.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तानु चॆन्नागि काणुत्तिद्देनॆंदु नविलु तन्न कौपीनवन्नू तोरिसिकॊळ्ळुत्ता कुणियुवंतॆ तन्न हेयवर्तनगळन्नु प्रकटिसिकॊळ्ळुव मातनाडुत्तानॆ मत्तु दुरुक्तिगळन्नाडिद तन्न आत्मप्रशंसॆयन्नू माडिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषेकं विपरीतं स आचष्टे वृत्तचेष्टया।  
@@ -287,6 +341,11 @@ If those who accuse others by only their words could establish those accusations
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन शब्द -लोकदल्लि आडबारद शब्दगळे इल्ल. अंथवनिगॆ माडबारदु ऎन्नुवुदु यावुदू इरुवुदिल्ल. शुचियादवनु अत्यंत संदिग्ध कर्मवादरू अवन मातन्नु सहिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्यावाच्यं न लोकेऽस्ति नाकार्यं चापि किंचन।  
@@ -310,6 +369,13 @@ If those who accuse others by only their words could establish those accusations
 <details><summary>Ganguli</summary>
 
 As a fact, however, these words are as effective as those uttered by fools invoking death upon them with whom they quarrel.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रत्यक्षदल्लि गुणगानमाडुववनु मत्तु परोक्षदल्लि निंदिसुव मानवनु लोकदल्लि नायिगळंतॆ इह-परगळन्नु कळॆदुकॊळ्ळुत्तानॆ. [^bmr_12_115_115_3]
+
+[^bmr_12_115_115_3]: नष्टलोकपरावरः। (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -342,6 +408,11 @@ As a fact, however, these words are as effective as those uttered by fools invok
 That man simply proclaims his bastardy who indulges in such conduct and words. Indeed, he is even like a peacock that dances while showing such a part of his body as should be ever concealed from the view. A person of pure conduct should never even speak with that wight of sinful conduct who does not scruple to utter anything or do anything. That man who speak of one's merits when one's eye is upon him and who speaks ill of one when one's eye is withdrawn from him, is really like a dog.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परोक्षदल्लि अपवाद-निंदनॆगळन्नु हेळुववनु ऎष्टे यागगळन्नु माडिद्दरू दानगळन्नु नीडिद्दरू अवु क्षणदल्लिये नाशवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तादृग्जनशतस्यापि यद् ददाति जुहोति च।  
@@ -366,6 +437,11 @@ That man simply proclaims his bastardy who indulges in such conduct and words. I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद प्राज्ञ नरनु अंतह पापचेतसनन्नु – साधुजनरु नायिय मांसवन्नु वर्जिसुवंतॆ - ऒडनॆये वर्जिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +471,11 @@ That man simply proclaims his bastardy who indulges in such conduct and words. I
 <details><summary>Ganguli</summary>
 
 Such a person loses all his regions in heaven and the fruits of any knowledge and virtue that he may have. The man who speaks ill of one when one's eye is not upon him, loses without delay the fruits of all his libations on fire and of the gifts he may make unto even a hundred persons. A man of wisdom, therefore, should unhesitatingly avoid a person of such sinful heart who deserves to be avoided by all honest men, as he would avoid the flesh of the dog.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्मन निंदॆयन्नु माडुव दुरात्मनु तन्न हॆडॆयन्ने ऎत्ति तोरिसुव सर्पदंतॆ तन्नदे दोषगळन्नु ऎत्ति तोरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,6 +508,11 @@ Such a person loses all his regions in heaven and the fruits of any knowledge an
 That wicked-souled wretch who proclaims the faults of a high-souled person, really publishes (by that act) his own evil nature even as a snake displays his hood (when interfered with by others). The man of sense who seeks to counteract such a back-biter ever engaged in an occupation congenial to himself, finds himself in the painful condition of a stupid ass sunk in a heap of ashes. A man who is ever engaged in speaking ill of others should be avoided like a furious wolf, or an infuriated elephant roaring in madness, or a fierce dog.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नदे कर्मदल्लि तॊडगिरुव आ मूर्खनिगॆ प्रतीकारवन्नु माडबयसुववनु बूदिय गुड्डॆयमेलॆ हॊरळाडुव मूर्ख कत्तॆयंतॆ धूळिनल्लि मुळुगिहोगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं स्वकर्माणि कुर्वाणं प्रतिकर्तुं य इच्छति।  
@@ -453,6 +539,11 @@ That wicked-souled wretch who proclaims the faults of a high-souled person, real
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सततवू जनापवाददल्लि तॊडगिरुववनु मनुष्यशरीरदल्लि वासिसुव तोळदंतॆ सदा अशांतियिंदिरुत्तानॆ. मदिसिद आनॆयंतॆ यावागलू किरुचित्तिरुत्तानॆ. रौद्र नायियंतॆ यावागलू यारन्नादरू कच्चलु ओडुत्तले इरुत्तानॆ. अंथवनन्नु सर्वदा त्यजिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +579,11 @@ That wicked-souled wretch who proclaims the faults of a high-souled person, real
 Fie on that sinful wretch who has betaken himself to the path of the foolish and has fallen away from all wholesome restraints and modesty, who is always engaged in doing what is injurious to others, and who is regardless of his own prosperity. If an honest man wishes to exchange words with such wretches when they seek to humiliate him, he should be counselled in these words: Do not suffer thyself to be afflicted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेडिगळ पथदल्लि नडॆयुव, जितेंद्रियनल्लद, अविनतनू पापिष्टनू आद नित्यवू इतरर अवनतियन्ने बयसुव अरिव्रत पापमति मनुष्यनिगॆ धिक्कारविरलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीरजुष्टे पथि वर्तमानं  
@@ -511,6 +607,11 @@ Fie on that sinful wretch who has betaken himself to the path of the foolish and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंतह दुष्टनिगॆ प्रतियागि मातनाडलु हॊरटवनन्नु नोडि हेळबेकु: “स्थिरबुद्धियु नीचपुरुषनॊडनॆ वाग्विवाददल्लि तॊडगुवुदन्नु निंदिसुत्तारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +645,11 @@ Fie on that sinful wretch who has betaken himself to the path of the foolish and
 <details><summary>Ganguli</summary>
 
 A wordy encounter between a high and a low person is always disapproved by persons of tranquil intelligence. A slanderous wretch, when enraged, may strike another with his palms, or throw dust or chaff at another, or frighten another by showing or grinding his teeth. All this is well known.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूर्खनु क्रुद्धनादरॆ मुष्टियिंद प्रहरिसबहुदु. धूळन्नु ऎरचबहुदु. बायन्नगलिसि हल्लुबिगिदु हॆदरिसबहुदु. आदुदरिंद सत्पुरुषरु अंतवनॊंदिगॆ वाग्युद्दक्कॆ तॊडगबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +700,11 @@ That man who endures the reproaches and slanders of wicked-souled wights uttered
 [^g12_12_114_2_n4]: A dog is an unclean animal in Hindu estimation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबिद सभॆयल्लि दुरात्मनु माडिद निंदनॆयन्नु सहिसिकॊंडु आ दृष्टांतवन्नु सदा हेळिकॊळ्ळुव सत्पुरुषनु दुष्टर निंदनॆयिंद दुःखितरागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विगर्हणां परमदुरात्मना कृतां  
@@ -605,6 +716,11 @@ That man who endures the reproaches and slanders of wicked-souled wights uttered
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो इस दृष्टान्तको सदा पढ़ता या सुनता रहता है और जो मनुष्य सभामें किसी अत्यन्त दुष्टात्माद्वारा की हुई निन्दाको सह लेता है, वह दुर्जन मनुष्यसे कभी वाणीद्वारा होनेवाले निन्दाजनित किंचिन्मात्र दुःखका भी भागी नहीं होता॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि टिट्टिभकं ऎन्नुव नूराहदिनैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

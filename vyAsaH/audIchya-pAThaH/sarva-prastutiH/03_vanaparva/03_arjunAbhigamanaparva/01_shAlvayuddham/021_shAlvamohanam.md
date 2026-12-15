@@ -18,6 +18,11 @@ title_full = "021 श्रीकृष्णका शाल्वकी मा
 
 श्रीकृष्णका शाल्वकी मायासे मोहित होकर पुनः सजग होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्ण-शाल्वर माया युद्धवु मुंदुवरॆदुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "021 श्रीकृष्णका शाल्वकी मा
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, 'O thou tiger among men, my great enemy king Salwa, thus encountered by me in battle, again ascended the sky.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “पुरुषव्याघ्र! हीगॆ आ महारिपु शाल्वराजनु नन्नॊडनॆ युद्धमाडुत्तिरलु अवनु पुनः आकाशवन्नेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -77,6 +87,11 @@ _भगवान् श्रीकृष्ण कहते हैं—_ प�
 And O mighty monarch, inspired with the desire of victory, that wicked one hurled at me Sataghnis, and mighty maces, and flaming lances, and stout clubs, and as the weapons came along the sky, I speedily resisted them with my swift arrows, and cut them in two or three pieces before they came at me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग विजयवन्नु बयसुत्तिद्द आ मंदबुद्धि शाल्वनु रोषदिंद नन्न मेलॆ कॊल्लुव नूरु महा गदॆगळन्नू, उरियुत्तिरुव शूल-मुसल-खड्गगळन्नु ऎसॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शतघ्नीश्च महागदाश्च  
@@ -100,6 +115,11 @@ And O mighty monarch, inspired with the desire of victory, that wicked one hurle
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आकाशदल्लि मिंचि हारि नन्न कडॆ बंदु बीळुत्तिद्द अवुगळन्नु वेगवागि होगुत्तिद्द शरगळिंद तडॆहिडिदु अंतरिक्षदल्लिये ऎरडु मूरु तुंडुगळन्नागि कत्तरिसिदाग आकाशदल्लि दॊड्ड तुमुलवुंटायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +154,11 @@ And O mighty monarch, inspired with the desire of victory, that wicked one hurle
 And there was a great noise in the welkins.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु नन्न मेलॆ, दारुक-कुदुरॆ-रथगळ मेलॆ नूरारु सहस्रारु नुणुपाद बाणगळन्नु सुरिसि मुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शतसहस्रेण शराणां नतपर्वणाम्।  
@@ -160,6 +185,11 @@ And there was a great noise in the welkins.
 And Salwa covered Daruka, and my steeds, and my car also with hundreds of straight shafts. Then, O hero, Daruka, evidently about to faint, said unto me, 'Afflicted with the shafts of Salwa I stay in the field, because it is my duty to do so. But I am incapable of doing so (any longer). My body hath become weak!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर दारुकनु विह्वलनागि ननगॆ हेळिदनु: “शाल्वबाणगळिंद पीडितनागि ननगॆ सुधारिसिकॊळ्ळबेकागिदॆ. सुधारिसिकॊळ्ळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मामब्रवीद् वीर दारुको विह्वलन्निव।  
@@ -180,6 +210,11 @@ And Salwa covered Daruka, and my steeds, and my car also with hundreds of straig
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सारथिय ई करुणाजनक मातुगळन्नु केळि नानु अवन कडॆ नोडिदॆ. अवनु शरगळिंद हॊडॆततिंदुदन्नु नोडिदॆ. भरतश्रेष्ठ! अवन तलॆय मेलॆ, देहद मेलॆ, ऎरडू भुजगळ मेलॆ शरगळिंद चुच्चल्पडद भागवन्ने नानु नोडलिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +241,11 @@ And Salwa covered Daruka, and my steeds, and my car also with hundreds of straig
 <details><summary>Ganguli</summary>
 
 Hearing these piteous words of my charioteer, I looked at him, and found the driver wounded with arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ बाणद मळॆय आघातक्कॆ सिलुकिद अवन रक्तवु धाराकारवागि सुरियुत्तिरलु अवनु मळॆसुरियुत्तिद्द कॆंपु धातुविन गुड्ददंतॆ तोरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +285,11 @@ Hearing these piteous words of my charioteer, I looked at him, and found the dri
 Nor was there a spot on his breasts or the crown of his head, or body or his arms which was not, O thou foremost of sons of Pandu, covered with shafts! And blood flowed profusely from his wounds inflicted by arrows, and he looked like unto a mountain of red chalk after a heavy shower. And, O thou of mighty arms, seeing the charioteer with the reins in his hands thus pierced and enfeebled by the shafts of Salwa in the field of battle, I cheered him up!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न सारथियु रथद गाळगळन्नु हिडिदुकॊंडिद्दरू, ऎच्चरतप्पि बीळुवुदरल्लिद्दनु. महाबाहो! आग नानु शाल्वन बाणगळिंद पीडितनाद अवनन्नु हिडिदु निल्ललु सहायमाडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीषु हस्तं तं दृष्ट्वा सीदन्तं सारथिं रणे।  
@@ -275,6 +320,11 @@ Nor was there a spot on his breasts or the crown of his head, or body or his arm
 <details><summary>Ganguli</summary>
 
 "'And, O Bharata, about this time, a certain person, having his home in Dwaraka quickly coming to my car, addressed me like a friend, delivering to me, O hero, a message from Ahuka! He seemed to be one of Ahuka's followers. And sadly and in a voice choked in sorrow, know, O Yudhishthira, he said words'--O warrior, Ahuka, the lord of Dwaraka, hath said these words unto thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग द्वारकॆयिंद बंदिद्द आहुकन गॆळॆयनागिद्द, विषण्णनू संकटदल्लिद्दवनू आद ऒब्ब पुरुषनु अवसरदल्लि नन्न रथद बळि बंदु ननगॆ अवन संदेशवन्नु हेळिदनु. युधिष्ठिर! अवनु ननगॆ एनु हेळिदनॆंदु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +372,11 @@ Nor was there a spot on his breasts or the crown of his head, or body or his arm
 O Kesava, hear what thy father's friend sayeth: O son of the Vrishni race, O thou irrepressible one, in thy absence today Salwa, coming to Dwaraka, hath by main force killed Vasudeva!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“वीर! केशव! नानु द्वारकाधिपति आहुक निनगॆ ई मातन्नु हेळुत्तिद्देनॆ. निन्न तंदॆय सखनॆंदु नन्नन्नु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्वारकाधिपतिर्वीर आह त्वामाहुको वचः।  
@@ -350,6 +405,11 @@ _(दूत बोला—)_  ‘वीर! द्वारकानरेश �
 <details><summary>Ganguli</summary>
 
 Therefore, no need of battle any more.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृष्णिनंदन! इंदु शाल्वनु द्वारकॆयन्नु मुत्तिगॆहाकिद्दानॆ मत्तु निन्नन्नु ऎदुरिसि तडॆयुत्तिद्दानॆ. अवनु शूरन मगनन्नु बलदिंद संहरिसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +447,11 @@ Therefore, no need of battle any more.
 Cease, O Janardana! Do thou defend Dwaraka!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! निन्न युद्धवु साकु. हिंदिरुगु. द्वारकॆयन्ने रक्षिसुवुदु निन्न महत्वद कर्तव्यवागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदलं साधु युद्धेन निवर्तस्व जनार्दन।  
@@ -412,6 +477,11 @@ Cease, O Janardana! Do thou defend Dwaraka!
 This is thy principal duty!--Hearing these words of his, my heart became heavy, and I could not ascertain what I should do and what I should not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई संदेशवन्नु केळि नानु परम दुःखितनादॆनु. नन्न कर्तव्यवु एनु ऎन्नुवुदन्नु निश्चयिसलु असमर्थनादॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्यहं तस्य वचनं श्रुत्वा परमदुर्मनाः।  
@@ -435,6 +505,11 @@ This is thy principal duty!--Hearing these words of his, my heart became heavy, 
 <details><summary>Ganguli</summary>
 
 And, O hero, hearing of that great misfortune, I mentally censured Satyaki, and Baladeva, and also that mighty pradyumna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अप्रिय मातन्नु केळि मनदल्लिये सात्यकि, बलदेव, महारथि प्रद्युम्नरन्नु दूरिदॆनु. याकॆंदरॆ कुरुनंदन! सौभनन्नु सोलिसलु हॊरडुवाग द्वारकॆय मत्तु तंदॆय रक्षणॆयन्नु नाने अवर मेलिरिसिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +574,15 @@ Having reposed on them the duty of protecting Dwaraka and Vasudeva, I had gone, 
 And in a sorrowful heart, I asked myself,--Doth that destroyer of foes, the mighty-armed Baladeva, live, and Satyaki, and the son of Rukmini and Charudeshna possessed of prowess, and Shamva and others? For, O thou tiger among men, these living, even the bearer himself of the thunderbolt could by no means destroy Suta's son (Vasudeva)! And thought, I, It is plain that Vasudeva is dead and equally plain that the others with Baladeva at their head have been deprived of life--This was my certain conclusion. And, O mighty king, thinking of the destruction of those all, I was overwhelmed with grief! And it was in this state of mind that I encountered Salwa afresh. And now I saw, O great monarch, Vasudeva himself falling from the car of precious metals!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु बलदेव, शत्रुह सात्यकि, रौक्मिणेय वीरवान् चारुदेष्ण मत्तु सांबन नायकत्वदल्लिरुव इतररु जीवदिंदिरबहुदे ऎन्नुव कॆट्ट योचनॆयु नन्न मनस्सन्नु काडितु.
+
+याकॆंदरॆ ई नरव्याघ्ररु जीवंतविरुवागले ऎंदू शूरसुतनन्नु संहरिसलु स्वयं वज्रभृतनिगू शक्यविल्ल. शूरसुतनु हतनादुदु निश्वयवॆंदरॆ बलदेवन नायकत्वदल्लिद्द अवरू कूड पराभव हॊंदिद्दुदु निश्चय ऎंदु नानु नन्न मनस्सिनल्लिये निर्धरिसिदॆनु.
+
+महाराज! पुनः पुनः अवर सर्वविनाशवादुदर कुरितु चिंतिसिदॆनु. आग तुंबा विह्वलनागि पुनः शाल्वनॊंदिगॆ युद्धमाडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलदेवो महाबाहुः कच्चिज्जीवति शत्रुहा।  
@@ -538,6 +622,11 @@ And in a sorrowful heart, I asked myself,--Doth that destroyer of foes, the migh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग नानु सौभदिंद वीर शूरसुतनु (वसुदेवनु) बीळुत्तिरुवुदन्नु नोडिदॆनु. नराधिप! तन्न पुण्यवन्नु कळॆदुकॊंडु स्वर्गदिंद भूमिय कडॆगॆ बीळुत्तिद्द ययातियंतॆ नन्न तंदॆयु बीळुत्तिरुव दृश्यवन्नु नोडि ननगॆ मूर्छॆ आवरिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -589,6 +678,11 @@ And, O warrior I swooned away, and, O king of men, my sire seemed like unto Yaya
 And like unto a luminary whose merit hath been lost saw my father falling, his head-gear foul and flowing loosely, and his hair and dress disordered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मुंडासु हॊरबिद्दित्तु, अवन वस्त्रगळु चॆल्लपिल्लियागिद्दवु, मत्तु अवन तलॆकूदलु कॆदरित्तु. पुण्यवन्नु कळॆदुकॊंड ग्रहवु बीळुत्तिरुवंतॆ अवनु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विशीर्णमलिनोष्णीषः प्रकीर्णाम्बरमूर्धजः ।  
@@ -614,6 +708,11 @@ And like unto a luminary whose merit hath been lost saw my father falling, his h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! आग नन्न श्रेष्ठ धनुस्सु शाङ्रवु कैयिंद बिद्दितु मत्तु दुःख उक्किबंदु नानु रथदल्लिये कुसिदु बिद्दॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +745,11 @@ And like unto a luminary whose merit hath been lost saw my father falling, his h
 And then the bow Sharanga dropped from my hand, and, O son of Kunti I swooned away! I sat down on the side of the car. And, O thou descendant of the Bharata race, seeing me deprived of consciousness on the car, and as if dead, my entire host exclaimed Oh! and Alas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नानु ऎच्चर तप्पि जीवकळॆदुकॊंडवनंतॆ रथदल्लि कुसिदुदन्नु नोडि नन्न सर्व सैन्यवू हाहाकारमाडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हाहाकृतं सर्वं सैन्यं मे गतचेतनम्।  
@@ -665,6 +769,11 @@ And then the bow Sharanga dropped from my hand, and, O son of Kunti I swooned aw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षियु बीळुवंतॆ कैकालुगळन्नु बीसि नन्न तंदॆयु बीळुत्तिरुव दृश्यवन्नु नोडिदॆ. महाबाहो! वीर! अवनु बीळुत्तिरुवाग शूल-पट्टिशगळन्नु हिडिदु चॆन्नागि हॊडॆयुत्तिरुवुदन्नु नोडि नन्न चेतनवु कंपिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -724,6 +833,11 @@ And my prone father with out-stretched arms and lower limbs, appeared like a dro
 And (beholding this) my heart trembled! and soon regaining my consciousness, O warrior, I could not see in that mighty contest either the car of costly metals, or the enemy Salwa, or my old father!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु क्षण नन्न चेतनवु गरगरनॆ तिरुगितु. आदरॆ वीर! अदे क्षणदल्लि नानु चेतरिसिकॊंडॆनु. आग नानु सौभवन्नू नोडलिल्ल, शत्रुवन्नू काणलिल्ल, शाल्वनन्नू काणलिल्ल मत्तु नन्न वृद्ध तंदॆयन्नू काणलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मुहूर्तात् प्रतिलभ्य संज्ञा-  
@@ -757,6 +871,11 @@ And (beholding this) my heart trembled! and soon regaining my consciousness, O w
 Then I concluded in my mind that it was certainly illusion. And recovering my senses, I again began to discharge arrows by hundreds."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नन्न मनस्सिनल्लि इदु मायॆ ऎंदु तिळिदु निश्चय माडिदॆनु. पुनः ऎच्चॆत्तु नूरारु शरगळन्नु हरडिसिदॆनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ममासीन्मनसि मायेयमिति निश्चितम्।  
@@ -766,6 +885,11 @@ Then I concluded in my mind that it was certainly illusion. And recovering my se
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब मेरे मनमें यह निश्चय हो गया कि यह वास्तवमें माया ही थी। तब मैंने सजग होकर सैकड़ों बाणोंकी वर्षा प्रारम्भ की॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि सौभवधोपाख्यानदल्लि इप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

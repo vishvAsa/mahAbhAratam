@@ -28,6 +28,11 @@ title_full = "166 द्रुपदके यज्ञसे धृष्टद
 
 द्रुपदके यज्ञसे धृष्टद्युम्न और द्रौपदीकी उत्पत्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अपमानित द्रुपदनु द्रोणनन्नु कॊल्लबल्ल मगनन्नु पडॆयलु सहाय माडुव ब्राह्मणरन्नु हुडुकि, याज-उपयाजरन्नु ऒप्पिसिदुदु (1-30). यज्ञकुंडदिंद धृष्टद्युम्न – द्रौपदियरु मेलॆद्दु बंदुदु, अशरीरवाणि (31-46). मक्कळिगॆ हॆसरुगळन्निट्टिद्दुदु (47-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "166 द्रुपदके यज्ञसे धृष्टद
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “सेडिन मनस्सुळ्ळ राज द्रुपदनु कर्मसिद्ध द्विजर्षभरन्नु हुडुकुत्ता हलवारु ब्राह्मण वासस्थळगळिगॆ अलॆदाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -68,6 +78,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शोकदिंद चेतनवन्ने कळॆदुकॊंडु पुत्रजन्मवन्नु बयसि, “ननगॆ श्रेष्ठ मक्कळिल्ल!” ऎंदु नित्यवू चिंतिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रजन्म परीप्सन् वै शोकोपहतचेतनः।  
@@ -93,6 +108,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टिद्द पुत्ररन्नु वेदनॆयिंद “ई बंधुगळिगॆ धिक्कार!” ऎंदु हेळिदनु. द्रोणन विरुद्ध प्रतीकारवन्नु बयसुत्तिद्द अवनु यावागलू निट्टुसिरु बिडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +156,13 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 "The Brahmana continued, 'King Drupada (after this), distressed at heart, wandered among many asylums of Brahmanas in search of superior Brahmanas well-skilled in sacrificial rites. Overwhelmed with grief and eagerly yearning for children, the king always said, 'Oh, I have no offspring surpassing all in accomplishments.' And the monarch, from great despondency, always said 'Oh, fie on those children that I have and on my relatives!' And ever thinking of revenging himself on Drona, the monarch sighed incessantly. And that best of kings, O Bharata, even after much deliberation, saw no way of overcoming, by his Kshatriya might, the prowess and discipline and training and accomplishment of Drona. Wandering along the banks of the Yamuna and the Ganga, the monarch once came upon a sacred asylum of Brahmanas. There was in that asylum no Brahmana who was not a Snataka, no one who was not of rigid vows, and none who was not virtuous to a high degree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अ नृपश्रेष्ठनु ऎष्टे प्रयत्नपट्टरू द्रोणन विनय, शिक्षण मत्तु चारित्रगळ प्रभाववन्नु तन्न क्षत्रिय बलदिंद हेगॆ हिंदागिसबेकु ऎन्नुवुदन्नु काणलारदे होदनु.
+
+हीगॆ गंगातीरदल्लि अलॆदाडुत्ता महीपतियु कल्माषिय बळियल्लि ब्राह्मणरु वासिसुत्तिद्द पुण्यस्थळवॊंदक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रभावं विनयं शिक्षां द्रोणस्य चरितानि च।  
@@ -170,6 +197,11 @@ _आगन्तुक ब्राह्मण कहता है—_ रा�
 And the king saw there two Brahmana sages named Yaja and Upayaja, both of rigid vows and souls under complete control and belonging to the most superior order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि स्नातकरल्लद, व्रतनिरतरल्लद द्विजरु यारू इरलिल्ल. अल्लि आ महाभागनु इब्बरु संशितव्रत ब्राह्मणरन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव च महाभागः सोऽपश्यत् संशितव्रतौ।  
@@ -198,6 +230,13 @@ And the king saw there two Brahmana sages named Yaja and Upayaja, both of rigid 
 <details><summary>Ganguli</summary>
 
 They were both devoted to the study of the ancient institutes and sprung from the race of Kasyapa. And those best of Brahmanas were well-able to help the king in the attainment of his object. The king then, with great assiduity and singleness of purpose, began to court this pair of excellent Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृषतात्मजनु अल्लि याज मत्तु उपयाजरॆंब इब्बरु संहिताध्ययन युक्त काश्यप गोत्रोत्पन्न ब्रह्मर्षिगळन्नु कंडनु.
+
+पारुमाडलु युक्तरूप आ ब्राह्मणऋषिसत्तमरन्नु अवनु ऎल्ला रीतिय आसॆगळन्नु तोरिसि, ऎडॆबिडदे आमंत्रिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +274,15 @@ They were both devoted to the study of the ancient institutes and sprung from th
 <details><summary>Ganguli</summary>
 
 Ascertaining the superior accomplishments of the younger of the two the king courted in private Upayaja of rigid vows, by the offer of every desirable acquisition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न बल मत्तु बुद्धियन्नु अवरमेलॆ हाकि तानु दुर्बलनागुत्तिद्देनॆंदु तिळिद अवनु धृतव्रत उपयाजनन्नु सुत्तु बळसि आसॆतोरिसि गॆल्ललु प्रयत्निसिदनु.
+
+अवन पादशुश्रूषणॆयल्लि निरतनागि, प्रियमातुगळन्नाडुत्ता, बेकादुदॆल्लवन्नू कॊडुत्ता, न्यायदंतॆ नडॆदुकॊळ्ळुत्ता उपयाजनिगॆ हेळिदनु:
+
+“ब्राह्मण! द्रोणन मृत्युवागबल्ल पुत्रनन्नु पडॆयुवुदक्कॆ एनादरू कर्मविदॆये? हागेनादरू इद्दरॆ अदन्नु नडॆसुवुदक्कॆ नानु निनगॆ ऎष्टु बेकादरू गोवुगळन्नु नीडुत्तेनॆ अथवा निन्न मनस्सिगॆ प्रियवाद एनन्नू ऎल्लवन्नू कॊडुत्तेनॆ ऎन्नुवुदरल्लि संशयविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +334,11 @@ Ascertaining the superior accomplishments of the younger of the two the king cou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु माडुवुदिल्ल!” ऎंदु आ ऋषियु उत्तरिसिदनु. द्रुपदनु अवनन्नु गॆल्ललोसुग पुनः आराधिसुवुदन्नु मुंदुवरॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो नाहमित्येवं तमृषिः प्रत्यभाषत।  
@@ -315,6 +368,13 @@ Employed in paying homage to the feet of Upayaja, always addressing in sweet wor
 When he lived in the house of his preceptor, employed in studying the institutes, he always used to eat (impure) remnants of other people's feasts. He always speaks approvingly of food and entertains no dislike for anything. Arguing from these, I believe that my brother covets earthy acquisitions. Therefore, O king, go unto him; he will perform spiritual offices for thee.' Hearing these words of Upayaja, king Drupada, though entertaining a low opinion of Yaja, nevertheless went to his abode. Worshipping Yaja who was (still) worthy of homage, Drupada said unto him, 'O master, perform thou spiritual offices for me and I will give thee eighty thousand kine!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वर्षवु कळॆदनंतर आ द्विजोत्तम उपयजनु ऒळ्ळॆय समयवन्नु नोडि मधुरवाणियिंद हेळिदनु:
+
+“नन्न ज्येष्ठ भ्रातनु ऒम्मॆ वनदल्लि संचरिसुत्तिरुवाग भूमिय मेलॆ बिद्दिरुव फलवॊंदन्नु अशौचवॆंदु तिळियदे ऎत्तिकॊंडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संवत्सरस्यान्ते द्रुपदं स द्विजोत्तमः।  
@@ -336,6 +396,11 @@ When he lived in the house of his preceptor, employed in studying the institutes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु हिंबालिसुत्तिद्द नानु अण्णन ई असांप्रत क्रियॆयन्नु नोडिदॆनु. अवनु अदन्नु तॆगॆदुकॊळ्ळुवाग यावुदे रीतिय विमर्षॆयन्नू माडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +427,11 @@ When he lived in the house of his preceptor, employed in studying the institutes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+फलवन्नु नोडिदरू अदक्कॆ हत्तिकॊंडिद्द दोषगळन्नु नोडलिल्ल. ऒंदु विषयदल्लि शौच अशौचगळ बग्गॆ योचिसदिद्दवनु इन्नॊंदु विषयद कुरितु एकॆ योचिसियानु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा फलस्य नापश्यद् दोषान् पापानुबन्धकान्।  
@@ -383,6 +453,13 @@ When he lived in the house of his preceptor, employed in studying the institutes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संहिताध्ययनवन्नु माडुत्ता गुरुकुलदल्लि वासिसुत्तिरुवागलू अवनु बेरॆयवरिंद ऎंजलागि बिट्टिद्द भिक्षवन्नु सदा तिन्नुत्तिद्दनु मत्तु पुनः पुनः अंथ आहारद गुणगानमाडुत्तिद्दनु.
+
+अदरिंद नन्न अण्णनु फलार्थि ऎंदु ननगन्निसुत्तदॆ. नृपते! अवनल्लिये होगु. अवनु निन्न संयाजियागुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -428,6 +505,11 @@ When he lived in the house of his preceptor, employed in studying the institutes
 Enmity with Drona burneth my heart; it behoveth thee therefore to cool that heart of mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जुगुप्समनस्क नृपतियु उपयाजन मातुगळन्नु केळि मनस्सिनल्लिये चिंतिसिदनु. सर्वधर्मविद नृपतियु पूजार्ह ऋषि याजनन्नु पूजिसि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वै गच्छस्व नृपते स त्वां संयाजयिष्यति।  
@@ -468,6 +550,11 @@ Enmity with Drona burneth my heart; it behoveth thee therefore to cool that hear
 Foremost of those conversant with the Vedas, Drona is also skilled in the Brahma weapon and for this, Drona hath overcome me in a contest arising from (impaired) friendship.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नानु निनगॆ ऎंभत्तु साविर गोवुगळन्नु कॊडुत्तेनॆ. ननगागि यज्ञवन्नु माडु विभो! द्रोणवैरदिंद अभिसंतप्त नन्नन्नु नीनु बिडुगडॆमाडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयुतानि ददान्यष्टौ गवां याजय मां विभो।  
@@ -492,6 +579,11 @@ Foremost of those conversant with the Vedas, Drona is also skilled in the Brahma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मविदरल्लि श्रेष्ठनाद अवनु ब्रह्मास्त्रदल्लि अनुत्तमनागिद्दानॆ. हागागि द्रोणनु स्नेहितर मध्यद जगळदल्लि नन्नन्नु पराजयगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +615,11 @@ Foremost of those conversant with the Vedas, Drona is also skilled in the Brahma
 Gifted with great intelligence, the son of Bharadwaja is (now) the chief preceptor of the Kurus. There is no Kshatriya in this world superior to him. His bow is full six cubits long and looks formidable, and his shafts are capable of slaying every living being. That great bowman, the high-souled son of Bharadwaja, habited as a Brahmana, is destroying the Kshatriya power all over the earth. Indeed, he is like a second Jamadagnya intended for the extermination of the Kshatriya race. There is no man on earth who can overcome the terrible force of his weapons.
 
 Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might and uniting it with Kshatriya might, consumeth every antagonist in battle. But (thy) Brahma force is greater in itself than (Drona's) Brahma force united with Kshatriya might. Therefore, as I am inferior (to Drona) in consequence of my possession of Kshatriya might alone, I solicit the aid of thy Brahma force, having obtained thee so superior to Drona in knowledge of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎष्टे अग्रणियादरू कौरवर प्रमुख आचार्य धीमंत भारद्वाजन सरिसम क्षत्रियनु पृथ्वियल्लिये इल्ल
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +655,13 @@ Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणन शरजालगळु प्राणिगळ देहहरण माडुत्तवॆ मत्तु अवन आरु अडि ऎत्तरद महा धनुस्सिन सरिसाटियादुदु इन्नॊंदिल्ल.
+
+महेष्वास महात्म भारद्वाजन ब्राह्मणवेगवु क्षात्रवेगवन्नु निस्संशयवागियू सोलिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणस्य शरजालानि प्राणिदेहहराणि च।  
@@ -588,6 +692,11 @@ Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियर छेदनॆगॆ विहितनागि जामदग्नियंतॆ बंदिरुव अवन घोर अस्त्रबलवु भूमिय नररिंद सहिसलसाध्यवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रोच्छेदाय विहितो जामदग्न्य इवास्थितः।  
@@ -607,6 +716,11 @@ Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न ब्राह्मण तेजस्सिनिंद अग्नियंतॆ प्रज्वलिसुत्तिरुव अवनु रणरंगदल्लि तुप्पदिंद इन्नू उरियुव बॆंकियंतॆ क्षत्रियरन्नु सुट्टुहाकुत्तानॆ. ब्राह्मण मत्तु क्षत्रियरु ऎदुरादाग ब्रह्मतेजस्से मेलागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -633,6 +747,11 @@ Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+केवल नन्न क्षत्रिय बलदिंद नानु सोलुत्तेनॆ. आदरॆ ईग नानु ब्रह्मवित्तम निन्नन्नु सेविसि द्रोणनिगिंथलू विशिष्ट ब्रह्मतेजस्सन्नु पडॆदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +784,11 @@ Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि दुर्जय द्रोणांतक पुत्रनन्नु कॊडुवंथ कर्मवन्नु याजिसु. निनगॆ बेकादष्टु गोवुगळन्नु कॊडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणाद् विशिष्टमासाद्य भवन्तं ब्रह्मवित्तमम्।  
@@ -684,6 +808,11 @@ Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“हागॆये आगलि!” ऎंदु हेळिद याजनु यज्ञक्कॆ तयारि नडॆसिदनु. अवनु उपयाजनिगॆ मनस्सिल्लदिद्दरू “अण्णनिगॆ सहाय माडु!” ऎंदु ऒत्तायिसिदनु. नंतर याजनू कूड द्रोणविनाशक्कॆ भरवसॆयन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -719,6 +848,11 @@ Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर महातपस्वि उपयाजनु नरेंद्रनिगॆ पुत्रफलवन्नु नीडुवंथ कर्मवन्नु नडॆसलु सूचनॆयन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुर्वर्थ इति चाकाममुपयाजमचोदयत् ।  
@@ -753,6 +887,11 @@ Like a blazing fire fed with clarified butter, Drona, possessed of Brahma might 
 O Yaja, perform that sacrifice by means of which I may obtain a son invincible in battle and capable of slaying Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! निनगॆ महावीर, महातेजस्वि, महाबलि पुत्रनागुव हागॆ माडुव विधानविदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च पुत्रो महावीर्यो महातेजा महाबलः।  
@@ -783,6 +922,11 @@ O Yaja, perform that sacrifice by means of which I may obtain a son invincible i
 Ready am I to give thee ten thousand kine.' Hearing these words of Drupada, Yaja said, 'So be it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारद्वाजन हंतारनन्नु अभिसंधान माडिद भूमिप द्रुपदनु कर्मसिद्धिगागि ऎल्ल व्यवस्थॆगळन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भारद्वाजस्य हन्तारं सोऽभिसंधाय भूपतिः।  
@@ -808,6 +952,11 @@ Ready am I to give thee ten thousand kine.' Hearing these words of Drupada, Yaja
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हवनद अंत्यदल्लि याजनु देवि राणियन्नु करॆदनु: “पृषति राणि! नन्नॊंदिगॆ मिथुनद कालवॊदगिदॆ. नन्न बळि बा.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,6 +998,11 @@ Ready am I to give thee ten thousand kine.' Hearing these words of Drupada, Yaja
 <details><summary>Ganguli</summary>
 
 Yaja then began to recollect the various ceremonies appertaining to the particular sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवियु हेळिदळु: “ब्राह्मण! नन्न मुखवु अवलिप्तवागिदॆ. नानु पुण्यगंधगळन्नु धरिसिद्देनॆ. याज! नन्न प्रिय सुतनिगागि उपरुद्धळागिद्देनॆ. निल्लु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -895,6 +1049,11 @@ And knowing the affair to be a very grave one, he asked the assistance of Upayaj
 "The Brahmana continued, 'Then king Drupada, impelled by the desire of obtaining a son who was to slay Drona, began, for the success of his wish, to make the necessary preparations. (And when everything was complete) Yaja, after having poured libations of clarified butter on the sacrificial fire, commanded Drupada's queen, saying, 'Come hither, O queen, O daughter-in-law of Prishata! A son and a daughter have arrived for thee!' Hearing this, the queen said, 'O Brahmana, my mouth is yet filled with saffron and other perfumed things. My body also beareth many sweet scents; I am hardly fit for accepting (the sanctified butter which is to give me offspring). Wait for me a little, O Yaja! Wait for that happy consummation.' Yaja, however, replied, 'O lady, whether thou comest or waitest, why should not the object of this sacrifice be accomplished when the oblation hath already been prepared by me and sanctified by Upayaja's invocations?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याजनु हेळिदनु: “नीनु इल्लिगॆ बा अथवा अल्लिये निल्लु. याजनिंद श्रपित मत्तु उपयाजनिंद मंत्रित ई हविस्सु हेगॆ ताने निन्न आसॆयन्नु नॆरवेरिसलारदु?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याजेन श्रपितं हव्यमुपयाजाभिमन्त्रितम् ।  
@@ -924,6 +1083,11 @@ _याजने कहा—_ इस हविष्यको स्वयं �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “हीगॆ हेळिद याजनु संस्कृतगॊंड हविस्सन्नु आहुतियन्नागित्तनु. आ पावकनिंद देवसन्निभ ज्वालवर्णि, घोररूपि, किरीटि, उत्तम कवचधारि कुमारनोर्वनु हॊळॆयुत्तिरुव खड्ग मत्तु शरगळॊंदिगॆ धनुस्सन्नू हिडिदु हूंकारगैयुत्ता ऎद्दु बंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -983,6 +1147,11 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 "The Brahmana continued, 'Having said this, Yaja poured the sanctified libation on the fire, whereupon arose from those flames a child resembling a celestial who possessing the effulgence of fire, was terrible to behold. With a crown on this head and his body encased in excellent armour, sword in hand, and bearing a bow and arrows, he frequently sent forth loud roars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु श्रेष्ठ रथवन्नेरि मुंदॆ बरुत्तिद्दंतॆये पांचालरु प्रहृष्ठरागि “साधु! साधु!” ऎंदु उद्गारगैदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽध्यारोहद् रथवरं तेन च प्रययौ तदा।  
@@ -1014,6 +1183,11 @@ _ब्राह्मण कहता है—_ यों कहकर या�
 <details><summary>Ganguli</summary>
 
 And immediately after his birth, he ascended an excellent chariot and went about in it for some time. Then the Panchalas in great joy shouted, 'Excellent, Excellent.' The very earth seemed at that time unable to bear the weight of the Panchalas mad with joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग “ई पांचालर यशस्कर, राजन शोकापह भयापह राजपुत्रनु द्रोणवधॆगागिये हुट्टिद्दानॆ!” ऎंदु अदृश्य खेचर महाभूतवॊंदु हेळितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1051,6 +1225,11 @@ And immediately after his birth, he ascended an excellent chariot and went about
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर वेदिमध्यदिंद सुभगॆ, दर्शनीयांगि, वेदिमध्या, मनोरमॆ कुमारि पांचालियू ऎद्दु बंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुमारी चापि पाञ्चाली वेदीमध्यात् समुत्थिता।  
@@ -1076,6 +1255,11 @@ And immediately after his birth, he ascended an excellent chariot and went about
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्यामळाद अवळु पद्मपलाशाक्षियू, नीलकुंजित मूर्धजॆयू आगिद्दु साक्षाद् अमरवर्णिनियु मानुष देहवन्नु धरिसिद्दाळॆयो ऎंबंतॆ तोरुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1127,6 +1311,11 @@ And immediately after his birth, he ascended an excellent chariot and went about
 Then, marvellous to say, the voice of some invisible spirit in the skies said, 'This prince hath been born for the destruction of Drona.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळिंद हॊरसूसुत्तिद्द नीलोत्पल समान सुगंधवु ऒंदु क्रोशदवरॆगू प्रवाहिसुत्तित्तु. अवळ परम रूपवु अति सुंदरवागिद्दु भूवियल्लिये अवळ सरिसाटियादवळु यारू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या बिभर्ति परं रूपं यस्या नास्त्युपमा भुवि।  
@@ -1147,6 +1336,11 @@ Then, marvellous to say, the voice of some invisible spirit in the skies said, '
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ सुश्रोणियु हुट्टुत्तिद्दहागॆये अशरीरवाणियु नुडियितु: “सर्व स्त्रीयरल्लि श्रेष्ठॆ ई कृष्णॆयु क्षत्रियर क्षयवन्नु नडॆसिकॊडुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां चापि जातां सुश्रोणीं वागुवाचाशरीरिणी।  
@@ -1166,6 +1360,11 @@ Then, marvellous to say, the voice of some invisible spirit in the skies said, '
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई सुमध्यमॆयु कालबंदाग सुरकार्यवन्नु नडॆसिकॊडुत्ताळॆ मत्तु अवळ कारणदिंदागि क्षत्रियरिगॆ महा भयवॊंदु उंटागुत्तदॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1190,6 +1389,11 @@ Then, marvellous to say, the voice of some invisible spirit in the skies said, '
 <details><summary>Ganguli</summary>
 
 He shall dispel all the fears of the Panchalas and spread their fame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद पांचालरॆल्लरू सिंहसंघदंतॆ गर्जिसिदरु मत्तु हर्षसंपूर्णराद अवरन्नु वसुंधरॆयु सहिसलु असमर्थळादळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1218,6 +1422,11 @@ He shall dispel all the fears of the Panchalas and spread their fame.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरीर्वरन्नू नोडिद सुतार्थिनी पृषतियु याजनल्लि केळिकॊंडळु: “इवरीर्वरु नन्नन्नु बिट्टु बेरॆ यारन्नू तायियन्नागि तिळियदिरलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ दृष्ट्वा पार्षती याजं प्रपेदे वै सुतार्थिनी।  
@@ -1243,6 +1452,11 @@ He shall dispel all the fears of the Panchalas and spread their fame.
 He shall also remove the sorrow of the king.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनिगॆ प्रियवादुदन्नु माडलु बयसिद याजनु “हागॆये आगलि!” ऎंदनु. आ संपूर्ण मानस द्विजरु अवरीर्वरिगॆ हॆसरुगळन्निट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युवाच तं याजो राज्ञः प्रियचिकीर्षया।  
@@ -1266,6 +1480,11 @@ He shall also remove the sorrow of the king.'
 <details><summary>Ganguli</summary>
 
 And there arose, after this from the centre of the sacrificial platform, a daughter also, called Panchali, who, blest with great good fortune, was exceedingly handsome. Her eyes were black, and large as lotus-petals, her complexion was dark, and her locks were blue and curly. Her nails were beautifully convex, and bright as burnished copper; her eye-brows were fair, and bosom was deep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“धृष्ट, अतिघृष्णु मत्तु ध्युतसंभवनाद द्रुपदन ई कुमारनु धृष्टध्युम्ननागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1298,6 +1517,11 @@ And there arose, after this from the centre of the sacrificial platform, a daugh
 Indeed, she resembled the veritable daughter of a celestial born among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बण्णदल्लि कृष्णॆयागिरुव इवळु कृष्णॆ!” ऎंदु करॆदरु. हीगॆ द्रुपदनिगॆ ई अवळि मक्कळु महामखदल्लि हुट्टिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णेत्येवाब्रुवन् कृष्णां कृष्णाभूत् सा हि वर्णतः।  
@@ -1323,6 +1547,13 @@ Indeed, she resembled the veritable daughter of a celestial born among men.
 <details><summary>Ganguli</summary>
 
 Her body gave out fragrance like that of a blue lotus, perceivable from a distance of full two miles. Her beauty was such that she had no equal on earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतापि भारद्वाजनु पांचाल्य धृष्टध्युम्ननन्नु तन्न मनॆगे करॆसिकॊंडु अवनिगॆ अस्त्रगळ शिक्षणवन्नित्तनु.
+
+दैववु अमोक्षणीयवादद्दु ऎंदु तिळिद महामति द्रोणनु तन्न कीर्तियन्नु रक्षिसुवुदक्कोस्कर ई रीति माडिदनु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1664,6 +1895,11 @@ _आगन्तुक ब्राह्मण कहता है—_ पु�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ इतना कहकर वे ब्राह्मण चुप हो गये।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि द्रौपदीसंभवदल्लि नूराऐवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -26,6 +26,11 @@ title_full = "032 द्रौपदीका पुरुषार्थको 
 
 द्रौपदीका पुरुषार्थको प्रधान मानकर पुरुषार्थ करनेके लिये जोर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जीविगळु कर्मदिंदले ऎल्लवन्नू पडॆयुत्तवॆ ऎन्नुवुदन्नू (1-11), अदृष्ट मत्तु दैवनिश्चयद पात्रवन्नू (12-22), पुरुष प्रयत्नद प्रभाववन्नू (23-30) द्रौपदियु प्रतिपादिसुवुदु. आदरॆ कर्मवन्ने माडदिद्दरॆ फलवे दॊरॆयुवुदिल्लवॆन्नुवुदु (31-58).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "032 द्रौपदीका पुरुषार्थको 
 <details><summary>Ganguli</summary>
 
 "Draupadi said, 'I do not ever disregard or slander religion, O son of Pritha! Why should I disregard God, the lord of all creatures?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “पार्थ! नानु यावुदे रीतियल्लि धर्मद अवहेळन माडुवुदिल्ल मत्तु तिरस्करिसुवुदिल्ल. प्रजापति ईश्वरनन्नु (चराचर प्राणिगळिगू स्वामियाद परमात्मनन्नु) नानेकॆ निंदिसलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,6 +91,11 @@ _द्रौपदी बोली—_ कुन्तीनन्दन! म�
 Afflicted with woe, know me, O Bharata, to be only raving I will once more indulge in lamentations; listen to me with attention O persecutor of all enemies, every conscious creature should certainly act in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! दुःखितळागि प्रलापमाडुत्तिद्देनॆ ऎंदु नन्नन्नु अर्थमाडिको. ई रीति हिंदॆयू विलपिसिद्दॆ. ईगलू विलपिसुत्तिद्देनॆ. नन्नन्नु अर्थमाडिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्ताहं प्रलपामीदमिति मां विद्धि भारत।  
@@ -111,6 +126,11 @@ Afflicted with woe, know me, O Bharata, to be only raving I will once more indul
 It is only the immobile, and not other creatures, that may live without acting. The calf, immediately after its birth, sucketh the mothers' teat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमित्रकर्शन! हुट्टिरुव ऎल्लवक्कू कर्ममाडुवुदु कर्तव्य तानॆ? स्थावरगळु (जीवविल्लदवुगळु) मात्र कर्ममाडुवुदिल्ल. इतर ऎल्लरू कर्मगळन्नु माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म खल्विह कर्तव्यं जानतामित्रकर्शन।  
@@ -139,6 +159,13 @@ It is only the immobile, and not other creatures, that may live without acting. 
 <details><summary>Ganguli</summary>
 
 Persons feel pain in consequence of incantations performed with their statues. It seemeth, therefore, O Yudhishthira, that creatures derive the character of their lives from their acts of former lives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! भरतर्षभ! तायिय मॊलॆय हालन्नुण्णुवुदरिंद हिडिदु साविन हासिगॆहिडियुववरॆगॆ चलिसुव ऎल्लवू, अवरल्लू मुख्यवागि मनुष्यनु, कर्ममाडिये जीववेतनवन्नु गळिसुत्तवॆ. कर्मगळ मूलकवे इल्लिय मत्तु मुंदिन जीवगळन्नु गळिसुत्तारॆ (कर्मगळ मूलकवे बेरॆ बेरॆ जन्मगळन्नु पडॆयुत्तारॆ)[^bmr_03_033_33_1].
+
+[^bmr_03_033_33_1]: भारतदर्शनद संपुटदल्लि ई श्लोकगळ अर्थवन्नु ई रीति नीडलागिदॆ: याव रीतियल्लि हुट्टिदॊडनॆये करुवु यारिंदलू निर्देशिसल्पडदिद्दरू तन्न तायिय कॆच्चलन्नु हुडुकिकॊंडु होगुवुदो मत्तु याव रीतियल्लि नॆरळिरुव कडॆ विश्रमिसिकॊळ्ळुवुदो -अदे रीतियल्लि समस्त प्राणिगळू कर्मदिंदले जीवनिर्वहणॆयन्नु माडुत्तवॆ. आदरॆ प्राणिकोटियल्लि मनुष्यनन्नुळिदु इतर प्राणिगळु स्वभावजन्यवाद कार्य माडुत्तवॆये हॊरतु आमुष्मिक सुखगळन्नु अनुभविसुव कर्मगळन्नु माडलारवु. मनुष्यनु मात्र इह-परगळल्लि तन्न उच्छ्रायक्कागली, अधोगतिगागली साधकवाद कार्य माडलु समर्थनागिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +228,11 @@ Amongst mobile creatures man differeth in this respect that he aspireth, O bull 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! सर्वजीविगळू उत्थानवन्नु (विकासवन्नु) चॆन्नागि तिळिदुकॊंडिवॆ. ऎल्ल लोकगळिगू काणिसुवंतॆ प्रत्यक्षवागि तम्म तम्म कर्मगळ फलवन्नु अनुभविसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थानमभिजानन्ति सर्वभूतानि भारत ।  
@@ -234,6 +266,13 @@ Amongst mobile creatures man differeth in this respect that he aspireth, O bull 
 <details><summary>Ganguli</summary>
 
 Indeed, all creatures live according to the inspiration of a former life, even the Creator and the Ordainer of the universe, like a crane that liveth on the water (untaught by any one.)
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगॆ काणुवंतॆ हुट्टिदवॆल्लवू, धाता (फलवन्नु कॊडुववनु), विधात (कर्मगळन्नु नडॆसुववनु) रन्नू, नीरनल्लिरुव बकपक्षियू सेरि, तम्म तम्म विकासवन्नु मत्तॆ मत्तॆ बदुकुत्तिद्दारॆ[^bmr_03_033_33_2].
+
+[^bmr_03_033_33_2]: भारतदर्शन संपुटदल्लि ई श्लोकद अर्थवु ई रीतियिदॆ: सकलप्राणिगळु अभिवृद्धि हॊंदुव उद्योगवन्नु आश्रयिसि जीविसुत्तवॆ. सरोवरद समीपदल्लि (मीनन्नु हिडियलु) बकवु कण्णुमुच्चिकॊंडु ध्यानमाडुत्तिरुवंतॆ निंतिरुत्तदॆ. हीगॆ माडबेकॆंदु यारादरू अदक्कॆ हेळिकॊट्टिरुवरे? इदु बकद स्वभावजन्यवाद कर्म. अदे रीतियल्लि सकलप्राणिगळू तम्म स्वाभाविकवाद कर्मगळिंद जीवननिर्वहणॆयन्नु माडिकॊळ्ळुत्तवॆ. ब्रह्मनू हिंदॆ सृष्टिसिदंतॆये ई जगत्तन्नु पुनः सृष्टिसिद्दानॆ  धाता यथापूर्वपकल्पयत् ऎंब श्रुतिप्रमाणदंतॆ प्रपंचवन्नु पुनः पुनः सृष्टिसुत्तिरुवुदे ब्रह्मन स्वभावजन्यवाद कर्म.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,6 +330,13 @@ Indeed, all creatures live according to the inspiration of a former life, even t
 If a creature acteth not, its course of life is impossible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद निन्नकर्मवन्नु माडु! अनुमानपडबेड (हिंजरियबेड)! कर्मदिंद गट्टियागु (कर्मद कवचवन्नु कट्टिको)! याकॆंदरॆ तानु इदे कर्मवन्नु माडबेकु ऎंदु तिळिदवनु साविररल्लि ऒब्बनादरू इरुवनो इल्लवो[^bmr_03_033_33_3]!
+
+[^bmr_03_033_33_3]: भारतदर्शन संपुट: तानु हिंदॆ माडिद कर्मद फलवे इंदु तानु अनुभविसुत्तिरुव कष्ट अथवा सुख ऎंदु नॆनपिगॆ तंदुकॊळ्ळबल्लवनु सहस्र जनरल्लि ऒब्बनादरू इरुवनो इल्लवो!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वकर्म कुरु मा ग्लासीः कर्मणा भव दंशितः।  
@@ -321,6 +367,11 @@ If a creature acteth not, its course of life is impossible.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न अभिवृद्धिगोस्कर मत्तु रक्षणॆगोस्कर कॆलसवन्नु माडले बेकागुत्तदॆ. इन्नू गळिसदे गळिसिदुदॆल्लवन्नू तिंदरॆ हिमालयपर्वतदष्टिद्दरू साकागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -355,6 +406,13 @@ If a creature acteth not, its course of life is impossible.
 <details><summary>Ganguli</summary>
 
 In the case of a creature, therefore, there must be action and not inaction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म तम्म कॆलसगळन्नु माडदे इद्दरॆ प्राणिगळॆल्लवू नाशहॊंदुत्तिद्दवु! कर्मगळन्नु माडियू फलवन्नु पडॆयदे इरुव प्राणिगळन्नु नोडिद्देवॆये? वृत्तियन्नु माडदे इरुववरन्नु लोकगळल्लि यारन्नू तिळिदिल्ल[^bmr_03_033_33_4]!
+
+[^bmr_03_033_33_4]: भारतदर्शन संपुट: फलविल्लद कार्यवन्नु माडुत्तिरुव जनरन्नु कॆलवु वेळॆ नोडुत्तेवॆ. आदरॆ कर्ममाडदॆये जनरु जीवन वृत्तियन्नु हेगू हॊंदलाररु. आदुदरिंद कर्मवन्नु बिडलु साध्यविल्ल. [^bmr_03_033_33_5] भारतदर्शन संपुट: प्रपंचदल्लि दैवमात्रवन्ने नंबि सकलवन्नू साधिस बयसुववनु मत्टु अदृष्टपरीक्षकनु -ई इब्बरन्नू नानु पुरुषाधमरॆंदे भाविसुत्तेनॆ. यावनु यावागलू कार्योन्मुखनागिरुववो अवने प्रशंसार्हनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +465,11 @@ In the case of a creature, therefore, there must be action and not inaction.
 Thou also shouldest act, and not incur censure by abandoning action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि ऎल्लवू मॊदले निश्चितवागिरुत्तदॆ ऎंदु हेळुववरु मत्तु लोकदल्लि ऎल्लवू अदृष्ट (यावुदू निश्चितवागिल्ल! ऎल्लवू तनगिष्टबंदंतॆ नडॆयुत्तवॆ) ऎन्नुववरु इब्बरू हठवादिगळु (परस्पररन्नु विरोधिसुववरु). इवॆरडु वादगळिगिंतलू, लोकदल्लि ऎल्लवू कर्मवन्नु माडुववन बुद्धिय मेलॆ अवलंबिसिदॆ ऎन्नुव वादवन्ने प्रशंसिसबेकु[^bmr_03_033_33_5].
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्च दिष्टपरो लोके यश्चापि हठवादिकः।  
@@ -437,6 +500,13 @@ Thou also shouldest act, and not incur censure by abandoning action.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दैववन्नु (लोकदल्लि नडॆयुवुदॆल्लवू मॊदले निर्धरितकॊंडिदॆ ऎंदु) नंबि, एनन्नू माडदे सुखद निद्दॆयन्नु माडुव सुदुर्बुद्धियु नीरिनल्लि तुंबिद कॊडपानदंतॆ मुळुगि होगुत्तानॆ[^bmr_03_033_33_6].
+
+[^bmr_03_033_33_6]: भारतदर्शन संपुट: यावनु यावागलू मनुष्ययत्नवन्ने माडदे दैवद प्रभाववन्ने नंबि मलगिरुवनो अवनु हसिमडकॆयु नीरिनल्लि करगिहोगुवंतॆ विनाशहॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +543,13 @@ Thou also shouldest act, and not incur censure by abandoning action.
 Cover thyself up, as with an armour, with action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये अदृष्टवन्ने नंबिरुववनु, कर्मवन्नॆसगलु शक्तनिद्दरू कर्ममाडदे कुळितुकॊळ्ळुववनु, रक्षणॆये इल्लद दुर्बलनंतॆ हॆच्चु काल बदुकुवुदिल्ल[^bmr_03_033_33_7].
+
+[^bmr_03_033_33_7]: कार्यमाडलु शरीरदार्ढ्यविद्दरू अदृष्टवन्ने नंबि (जूजु मॊदलादवुगळल्लि) ऐश्वर्यवु बरुत्तदॆंदु कुळितुकॊळ्ळुववनू दुर्बलनाद अनाथनॊब्बनु विनाशहॊंदुवंतॆ बहळ शीघ्रवागि विनाशहॊंदुत्तानॆ. (दुर्बलनाद अनाथनॆंदु अदृष्टाकांक्षिगॆ उपमानकॊट्टिरुवुदु हृदयंगमवागिदॆ. हेगॆंदरॆ: दैववन्नादरू नंबि कुळितवनु दुर्बलने हॊरतु अनाथनल्ल. दैववन्ने नाथनॆंदादरू नंबिरुत्तानॆ. ऒंदु वेळॆ कट्टकडॆगॆ दैववादरू स्वल्प करुणॆयन्नु तोरबहुदु. आदरॆ केवल अदृष्टवाने नंबिरुववनिगॆ दैवबलवू इल्लदे अनाथनंतागुत्तानॆ. मॊदले दुर्बलनागिद्दु हेळुव-केळुववरू इल्लद अनाथनू आदरॆ अवन पाडु निश्चयवागियू अतिदारुणवल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव हठदुर्बुद्धिः शक्तः कर्मण्यकर्मकृत्।  
@@ -492,6 +569,11 @@ Cover thyself up, as with an armour, with action.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अकस्मात्तागि ऒब्ब पुरुषनु संपत्तन्नु पडॆदरॆ अवनिगॆ अदु अदृष्टवशात् दॊरॆयितॆंदु हेळुत्तारॆये हॊरतु अदु अवन प्रयत्नदिंद दॊरॆयितु ऎंदु यारू हेळुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -522,6 +604,13 @@ Cover thyself up, as with an armour, with action.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एनन्नु पडॆदरू अदन्नु अवरु दैववॆंदु (इदु मॊदले निश्चयिसल्पट्टित्तु ऎंदु) करॆयुत्तारॆ ऎंदु मॊदले दैवदिंद निश्चितगॊंडिरुत्तदॆ[^bmr_03_033_33_8].
+
+[^bmr_03_033_33_8]: भारतदर्शन संपुट: मंत्रजप-होमादिगळन्नु माडि ऐश्वर्यवन्नु पडॆदल्लि अदन्नु दैवायत्तवाद ऐश्वर्यवॆन्नुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -556,6 +645,11 @@ Cover thyself up, as with an armour, with action.
 <details><summary>Ganguli</summary>
 
 There may or may not be even one in a thousand who truly knoweth the utility of acts or work.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ तन्नदे कर्मदिंद ऒब्ब पुरुषनु कण्णुगळिगॆ काणुवंतह प्रत्यक्ष एनादरू फलवन्नु पडॆदनॆंदरॆ अदु पुरुषप्रयत्नदिंद आयितु ऎन्नुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -593,6 +687,13 @@ There may or may not be even one in a thousand who truly knoweth the utility of 
 One must act for protecting as also increasing his wealth; for if without seeking to earn, one continueth to only spend, his wealth, even if it were a hoard huge as Himavat, would soon be exhausted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषसत्तम! स्वभावतः कर्मगळन्नॆसगुवंथिरुववनु तन्न प्रयत्नदिंद हॊरतागि बेरॆ याव कारणदिंदलू संपत्तन्नु हॊंदुवुदिल्ल. अदु (प्रयत्नक्कॆ प्रतियागि) स्वाभाविकवागि तानागिये बंद फल ऎंदु तिळि[^bmr_03_033_33_9].
+
+[^bmr_03_033_33_9]: भारतदर्शन संपुट: मनुष्यनु कार्योन्मुखनागिरुवाग ऎंदरॆ -भूमियन्नु कारणांतरदिंद अगॆयुव कालदल्लि निधियु सिक्कुवंतॆ -ऐश्वर्यवु प्राप्तियादरॆ अदन्नु स्वभावजन्यवाद ऐश्वर्यवॆंदे भाविसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वभावतः प्रवृत्तो यः प्राप्नोत्यर्थं न कारणात्।  
@@ -622,6 +723,13 @@ One must act for protecting as also increasing his wealth; for if without seekin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अदृष्टदिंद मत्तु दैवनिश्चयदिंद, स्वाभाविकवागि अथवा तन्न प्रयत्नदिंद एनन्नु हॊंदुत्तानो अदे अवन पूर्वकर्मद फल[^bmr_03_033_33_10].
+
+[^bmr_03_033_33_10]: भारतदर्शन संपुट: ई रीतियल्लि आकस्मिकवागि प्राप्तवागुव ऐश्वर्य, दैविकवागि प्राप्तियागुव ऐश्वर्य, मंत्रजप-होमगळिंद प्राप्तवागुव ऐश्वर्य मत्तु स्वभुजबल-पराक्रमगळिंद संपादिसुव ऐश्वर्य इवॆल्लवू हिंदिन जन्मगळ कर्मगळन्ने अनुसरिसि लभ्यवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +769,11 @@ One must act for protecting as also increasing his wealth; for if without seekin
 All the creatures in the world would have been exterminated, if there were no action. If also acts bore no fruits, creatures would never have multiplied. It is even seen that creatures sometimes perform acts that have no fruits, for without acts the course of life itself would be impossible. Those persons in the world who believe in destiny, and those again who believe in chance, are both the worst among men. Those only that believe in the efficacy of acts are laudable. He that lieth at ease, without activity, believing in destiny alone, is soon destroyed like an unburnt earthen pot in water. So also he that believeth in chance, i.e., sitteth inactive though capable of activity liveth not long, for his life is one of weakness and helplessness. If any person accidentally acquireth any wealth, it is said he deriveth it from chance, for no one's effort hath brought about the result.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईश्वर धातनू कूड इदे कारणगळिंदागि तन्न कर्मवन्नु माडुत्तानॆ मत्तु मनुष्यरल्लि अवर पूर्वजन्मद कर्मगळिगनुगुणवागि फलवन्नु हंचुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धातापि हि स्वकर्मैव तैस्तैर्हेतुभिरीश्वरः।  
@@ -691,6 +804,11 @@ All the creatures in the world would have been exterminated, if there were no ac
 And, O son of Pritha, whatever of good fortune a person obtaineth in consequence of religious rites, that is called providential. The fruit, however that a person obtaineth by acting himself, and which is the direct result of those acts of his, is regarded as proof of personal ability.
 
 And, O best of men, know that the wealth one obtaineth spontaneously and without cause is said to be a spontaneous acquisition. Whatever is thus obtained by chance, by providential dispensation, spontaneously, of as the result of one's acts is, however, the consequence of the acts of a former life. And God, the Ordainer of the universe, judging according to the acts of former lives, distributeth among men their portions in this world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु शुभाशुभवाद एनन्नु माडिदरू अदु अवन पूर्वकर्मद फलद आधारद मेलॆ धातुवु निश्चयिसिदुदु ऎंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -729,6 +847,13 @@ And, O best of men, know that the wealth one obtaineth spontaneously and without
 Whatever acts, good or bad, a person performeth, know that they are the result of God's, arrangements agreeably to the acts of a former life. This body is only the instruments in the hands of God, for doing the acts that are done. Itself, inert, it doth as God urgeth it to do. O son of Kunti, it is the Supreme Lord of all who maketh all creatures do what they do. The creatures themselves are inert. O hero, man, having first settled some purpose in his mind, accomplisheth it, himself working with the aid of his intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई देहवु कर्मवन्नु माडिसलु धातुवु बळसुव ऒंदु साधन मात्र. अवने मनुष्यनन्नु प्रचोदिसुवुदु; मत्तु मनुष्यनु अवन प्रचोदनॆगॆ सिक्कि, असहायकनागि, कर्मगळन्नु माडुत्तिरुत्तानॆ[^bmr_03_033_33_11].
+
+[^bmr_03_033_33_11]: भारतदर्शन संपुट (४, २०६६): कर्मप्रवर्तकवागिरुव ई शरीरवु ब्रह्मनिंद नियोजितवागि कार्यमाडलु केवल साधनभूतवागिरुत्तदॆ. आदुदरिंदले, ब्रह्मप्रेरणॆयंतॆ शरीरियु अस्वतंत्रनादरू तानु स्वतंत्रनॆंदे भाविसि स्वेच्छाप्रारब्धफलानुभवक्कागि कार्य माडुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणं तस्य देहोऽयं धातुः कर्मणि वर्तते।  
@@ -759,6 +884,11 @@ Whatever acts, good or bad, a person performeth, know that they are the result o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! महेश्वरनु ऒंदॆल्ला ऒंदु कार्यदल्लि सर्वभूतगळन्नू तॊडगिसुत्तानॆ मत्तु अदक्कॆ इष्टविद्दरू इल्लदिद्दरू कार्यमाडुवुदन्नु अनिवार्यवन्नागिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषु तेषु हि कृत्येषु विनियोक्ता महेश्वरः।  
@@ -782,6 +912,13 @@ Whatever acts, good or bad, a person performeth, know that they are the result o
 <details><summary>Ganguli</summary>
 
 We, therefore, say that man is himself the cause (of what he doeth).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सिनल्लि गुरियन्नु निश्चयिसि नंतर अदन्नु कर्मदिंद पडॆयुत्तानॆ. बुद्धिवंत पुरुषनु पडॆयुवुदॆल्लक्कू कारण तानु मॊदलु मनस्सुमाडिरुवुदु[^bmr_03_033_33_12].
+
+[^bmr_03_033_33_12]: भारतदर्शन: मनुष्यनु मॊदलु तन्न पूर्वजन्मद अनुबंधदिंद यावुदादरू कार्यवाडलु संकल्पिसुत्तानॆ. अनंतरदल्लि बुद्धिय चातुर्यदिंद संकल्पिसिद कार्यवन्नु पूरैसुत्तानॆ. आदुदरिंद दैव प्रेरणॆयिंदागि संकल्पिसिद कार्यवन्नु पूर्णमाडलु पुरुषनु कारणनागुत्तानॆ. (द्रौपदियु हेळिरुवुदन्नु ई रीतियागियू तर्किसबहुदागिदॆ. मानुवनु माडिद कर्मानुसारवागि दैववु फलकॊडलु समर्थवागुवुदे हॊरतु मानवनु ई जन्मदल्लि कर्ममाडदिद्दरॆ मुंदिन जन्मदल्लि दैववु फलकॊडलारदु. मानवनु माडिद कर्मफलवन्नु परमात्मनु कॊडुवने हॊरतु कर्ममाडदे फलवन्नु परमात्मनु कॊडलारनु. आदुदरिंद मनुष्यनु तानु माडुव कर्मक्कॆ ताने पूर्ण स्वतंत्रनु. संकल्पिसिदुदन्नु बुद्धिय सहायदिंद पूर्णमाडुव सामर्थ्यवु मानवनिगल्लदे बेरारिगू इरुवुदिल्ल.)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -823,6 +960,11 @@ O bull among men, it is impossible to number the acts of men, for mansions and t
 And creatures support their lives by the results achieved in these directions by their own acts. If a work is executed by a skilled workman, it is executed well. From differences (in characteristics), another work may be said to be that of an unskilful hand. If a person were not, in the matter of his acts, himself the cause thereof, then sacrifices would not bear any fruits in his case nor would any body be a disciple or a master. It is because a person is himself the cause of his work that he is applauded when he achieved success. So the doer is censured if he faileth. If a man were not himself the cause of his acts, how would all this be justified? Some say that everything is the result of Providential dispensation; others again, that this is not so, but that everything which is supposed to be the result of destiny or chance is the result of the good or the bad acts of former lives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! कर्मगळन्नु ऎणिसुवुदु शक्यविल्ल ताने? महासौधगळु मत्तु नगरगळु पुरुषप्रयत्नदिंद साधिसिरुवंथवुगळल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संख्यातुं नैव शक्यानि कर्माणि पुरुषर्षभ।  
@@ -859,6 +1001,13 @@ And creatures support their lives by the results achieved in these directions by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎळ्ळिनल्लि ऎण्णॆयिदॆ, हसुविनल्लि हालिदॆ मत्तु कट्टिगॆयल्लि बॆंकियिदॆ ऎन्नुवुदन्नु तन्नदे बुद्धियिंद तिळिदुकॊळ्ळबेकु मत्तु अवुगळन्नु तन्न बुद्धि ओडिसिये पडॆयबेकागुत्तदॆ. ई कर्मसिद्ढिगळ आधारद मेलॆये (कर्म माडुवुदरल्लि फलविदॆ ऎन्नुवुदर आधारद मेलॆये) इल्लि जीविगळु बदुकुत्तारॆ[^bmr_03_033_33_13].
+
+[^bmr_03_033_33_13]: भारतदर्शन संपुट: मनुष्यनु बुद्धिशक्तियिंदले ऎल्लीनिंद ऎण्णॆयन्नु तॆगॆयलु तिळीदुकॊंडनु. हसुविनल्लिरुव हालन्नु करॆदु आ हालन्नु मॊसरुमाडलु तिळीदुकॊंडनु. कट्टिगॆयल्लिरुव बॆंकियन्नु हॊत्तिसि आहारवन्नु बेयिसि तिन्नलू मनुष्यनु तन्न बुद्धिशक्तियिंदले अरितनु. पदार्थगळन्नु सिद्धपडिसुव रीतियन्नु तिळिदनंतर मनुष्यनु अदक्कॆ बेकागुव सामग्रिगळन्नू ऒदगिसिकॊळ्ळुत्तानॆ. तावु माडिद कार्यगळिगॆ ऒडनॆये फलवु सिक्कुव कारणदिंदले मानवनु पृथ्वियल्लि जीविसलु साध्यवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रवर्तते पश्चात् कारणैस्तस्य सिद्धये।  
@@ -884,6 +1033,13 @@ And creatures support their lives by the results achieved in these directions by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चॆन्नागि विनिश्चितगॊंड, कुशलतॆयिंद माडिद कॆलसवन्नु इन्नॊंदु कॆलसदॊंदिगॆ होलिसि इदु ऒब्ब कुशलनु माडिद कॆलस ऎंदु व्यत्यासगळन्नु तिळियबहुदु[^bmr_03_033_33_14].
+
+[^bmr_03_033_33_14]: आदरॆ सामग्रिगळु सिद्धवादागलू अकुशलनादवनु अथवा विनियोगवन्नु सरियागि तिळियदिरुववनु उत्तमफलवन्नु पडॆयलारनु. विनियोगवन्नु पूर्णवागि तिळिदवनु उत्तमफलवन्नु पडॆयुत्तानॆ. ऒब्बनु सिद्धपडिसिद वस्तुवन्नु नोडिये नावु अदन्नु माडिदवनु कुशलने अथवा अकुशलने ऎंबुदन्नु तिळीदुकॊळ्ळबहुदागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशलेन कृतं कर्म कर्त्रा साधु स्वनुष्ठितम्।  
@@ -908,6 +1064,13 @@ And creatures support their lives by the results achieved in these directions by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषन कार्यसाधनॆयु इवक्कॆल्ल्ल कारणवल्ल ऎंदिद्दरॆ यागगळिगागली दानगळिगागली फलवु दॊरॆयुत्तिरलिल्ल मत्तु गुरु-शिष्यरू इरुत्तिरलिल्ल[^bmr_03_033_33_15].
+
+[^bmr_03_033_33_15]: पुरुषसाध्यवाद कर्मगळल्लियू पुरुषनु कारणनल्ल, दैववे कारण ऎन्नुवुदादरॆ यज्ञ-यागादिगळू, वापी-कूप-तटाकादि धार्मिकक्रियॆगळॆल्लवू निष्फलगळे आगुत्तवॆ. प्रपंचदल्लि गुरु-शिष्य मॊदलाद तारतम्यक्के अवकाशविरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -939,6 +1102,13 @@ And creatures support their lives by the results achieved in these directions by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषने कर्तृ ऎंदु तिळिदिरुवुदरिंदले कर्मसिद्धियन्नु प्रशंसिसुत्तारॆ, मत्तु साधिसदे इरुववनन्नु निंदिसुत्तारॆ. हागिरुवाग, कर्मवु नाशवागुत्तदॆ ऎंदु हेगॆ हेळबहुदु[^bmr_03_033_33_16]?
+
+[^bmr_03_033_33_16]: आदुदरिंद मानवनु तन्न कार्यक्कॆ ताने कर्तनागुत्तानॆ. अवनु तन्न कर्तव्यदल्लि विजयियादरॆ ऎल्लरिंदलू श्लाघीसल्पडुत्तानॆ. ऒंदु वेळॆ विजयियागदिद्दरॆ अपयशस्सिगॆ गुरियागुत्तानॆ. मानवनु तन्न कार्यगळिगॆ ताने कर्तनॆंदु सिद्धांतवागदिद्दरॆ  कार्यदल्लि विजयियादाग श्लाघिसुवुदेकॆ? कार्यदल्लि पराजितनादाग अवनन्नु निंदॆ माडुवुदेकॆ? आदुदरिंद मानवन सुख-दुःखगळिगॆ, जयापजयगळिगॆ, यशस्सु-अपयशस्सुगळिगॆ अवनु माडुव कर्म अथवा क्रियॆये कारणवॆंदु सिद्धांतमाडबहुदागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तृत्वादेव पुरुषः कर्मसिद्धौ प्रशस्यते।  
@@ -963,6 +1133,11 @@ And creatures support their lives by the results achieved in these directions by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नडॆयुवुदॆल्लवू आकस्मिक ऎन्नुववरिद्दारॆ. नडॆयुवुदॆल्लवू दैवनिश्चित ऎन्नुववरिद्दारॆ मत्तु नडॆयुवुदॆल्लवू पुरुषन प्रयत्नदिंद हुट्टिदवु ऎंदु हेळुववरिद्दारॆ. ई रीति मूरु बगॆयल्लि हेळुववरिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1002,6 +1177,11 @@ It is seen, possessions are obtained from chance, as also from destiny Something
 They, therefore, that regard the three alone (mentioned above) as the doors of all success and failure in the world, (without regarding the acts of former life), are dull and inert like the body itself. For all this, however, a person should act. This is the conclusion of Manu himself. The person that doth not act, certainly succumbeth, O Yudhishthira. The man of action in this world generally meeteth with success. The idle, however, never achieveth success. If success, becometh impossible, then should one seek to remove the difficulties that bar his way to success. And, O king, if a person worketh (hard), his debt (to the gods) is cancelled (whether he achieveth success or not).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु कॆलवरु नडॆयुवुदॆल्लवन्नू तिळिदुकॊळ्ळलु ई मूरु विषयगळु मात्र सालदु ऎंदु हेळुत्तारॆ. ऎल्लवन्नू दैववु तंदिदॆयो अथवा अदृष्टवु तंदिदॆयो ऎंदु काणदे इद्दरू, प्रतियॊंदक्कू दैवदिंदलू हुट्टिरबहुदु अथवा अदृष्टदिंदलू हुट्टिरबहुदु - ऒंदक्कॊंदु पोणिसिकॊंडिरुव घटनॆगळ सरपळियिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैवैतावता कार्यं मन्यन्त इति चापरे।  
@@ -1035,6 +1215,11 @@ They, therefore, that regard the three alone (mentioned above) as the doors of a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु आकस्मिकवागि बरुत्तवॆ, कॆलवु दैवदत्तवागि बरुत्तवॆ, कॆलवु स्वकर्मदिंद बरुत्तवॆ. ई रीतियल्लि मनुष्यनु फलवन्नु हॊंदुत्तानॆ. बेरॆ याव नाल्कनॆय कारणगळिंदलू अल्ल ऎंदु कुशलरु, तत्वगळन्नु तिळिदवरु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1075,6 +1260,13 @@ They, therefore, that regard the three alone (mentioned above) as the doors of a
 The person that is idle and lieth at his length, is overcome by adversity; while he that is active and skillful is sure to reap success and enjoy prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरू धातनु जीविगळिगॆ इष्ट मत्तु अनिष्ट फलगळन्नु कॊडुत्तानॆ. हागिल्लदे इद्दरॆ (कॊडुववनु अवनल्ल ऎंदिद्दरॆ) जीविगळु ऎंदू बडतनदल्लिरुत्तिरलिल्ल[^bmr_03_033_33_17].
+
+[^bmr_03_033_33_17]: ऒंदुवेळॆ पूर्वजन्मदल्लि माडिरुव पाप-पुण्यकार्यगळ फलवन्नु दैववु यथाक्रमवागि कॊडदिद्दरॆ - ई प्रपंचदल्लि हुट्टिद प्राणियु कष्ट-सुखगळन्नेकॆ अनुभविसबेकागिद्दितु? पूर्वजन्मद कर्मफलविरदिद्दरॆ हुट्टिदवरॆल्लरू सुखवागिये इरबेकागित्तल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव धाता भूतानामिष्टानिष्टफलप्रदः ।  
@@ -1105,6 +1297,11 @@ The person that is idle and lieth at his length, is overcome by adversity; while
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ बेकादुदॆल्लवन्नू कर्ममाडि पडॆदुकॊळ्ळुत्तिद्द. कर्मवन्नु मॊदलु माडिदरॆ तानॆ फल दॊरॆयुवुदु? मुंदॆ माडुव कार्यक्कॆ इंदे फलवु दॊरॆयुवुदिल्लवल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं यमर्थमभिप्रेप्सुः कुरुते कर्म पूरुषः।  
@@ -1128,6 +1325,11 @@ The person that is idle and lieth at his length, is overcome by adversity; while
 <details><summary>Ganguli</summary>
 
 Intelligent persons engaged in acts with confidence in themselves regard all who are diffident as doubting and unsuccessful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मूरु रीतिय अर्थसिद्धिगळन्नु यारु काणुवुदिल्लवो अंथह मनुष्यरु लोकदल्लि अर्थसिद्धियु हेगॆ बरुत्तदॆयो हागॆये तॆगॆदुकॊळ्ळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1166,6 +1368,11 @@ Intelligent persons engaged in acts with confidence in themselves regard all who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मानवनु कर्मवन्नु माडले बेकु ऎंदु मनुवु तन्न निश्चयवन्नु नीडिद्दानॆ. प्रयत्नपडदे इरुव मनुष्यनु संपूर्णवागि सोलन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तव्यमेव कर्मेति मनोरेष विनिश्चयः।  
@@ -1196,6 +1403,11 @@ Intelligent persons engaged in acts with confidence in themselves regard all who
 The confident and faithful, however, are regarded by them as successful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! कर्मगळन्नु माडिदरॆ ताने प्रयत्नवु सफलवागुवुदु! आलस्यदिंद एनन्नू माडदे कुळितिरुववनु ऎंदू फलसिद्धियन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुर्वतो हि भवत्येव प्रायेणेह युधिष्ठिर।  
@@ -1220,6 +1432,11 @@ The confident and faithful, however, are regarded by them as successful.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ सरियाद कारणदिंदले माडिद कर्मक्कॆ तक्कुदाद फलवु दॊरॆयदिद्दरॆ अदक्कॆ प्रायश्चित्तवु इदॆ. राजेंद्र! कर्मवन्नु माडुवुदरिंद मनुष्यनु तन्न ऋणदिंद मुक्तनागुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1256,6 +1473,11 @@ The confident and faithful, however, are regarded by them as successful.
 And this moment misery hath overtaken us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आलस्यदिंद मलगिरुव मनुष्यनिगॆ दरिद्रवे उंटागुवुदु. आदरॆ दक्षनादवनु फलवन्नु हॊंदि संपत्तन्नु पडॆयुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलक्ष्मीराविशत्येनं शयानमलसं नरम् ।  
@@ -1275,6 +1497,11 @@ And this moment misery hath overtaken us.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संशयदल्लिरुववरिगॆ फलवु दॊरॆयदे इरबहुदु. निस्संशयनागि कर्ममाडुव धीरनाद कर्मरत मनुष्यनु निस्संशयवागियू फलवन्नु पडॆयुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1309,6 +1536,11 @@ And this moment misery hath overtaken us.
 <details><summary>Ganguli</summary>
 
 If, however, thou betakest to action, that misery will certainly be removed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई समयदल्लि नावु मत्तु नावु नडॆदुकॊंड रीति ऎल्लवू अनर्थवागिवॆ (फलवन्नु कॊडुत्तिल्ल). आदरॆ नीनु कर्मदल्लि निरतनागिद्दरॆ यावुदू संशयास्पदवागि उळियुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1348,6 +1580,11 @@ If thou meetest failure, then that will furnish a proof unto thee and Vrikodara 
 Having exerted thyself thou wilt know what the fruit of thy exertion will be. The tiller tilleth with the plough the soil and soweth the seeds thereon. He then sitteth silent, for the clouds (after that) are the cause that would help the seeds to grow into plants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ निनगॆ यशस्सु दॊरॆयदे इद्दरू कूड अदु निन्न मत्तु निन्न भ्रातराद वृकोदर, बीभत्सु मत्तु यमळरिगॆ कीर्तियन्नु तरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा सिद्धिरेव स्यादभिमानं तदेव ते।  
@@ -1381,6 +1618,11 @@ Having exerted thyself thou wilt know what the fruit of thy exertion will be. Th
 <details><summary>Ganguli</summary>
 
 If however, the clouds favour him not, the tiller is absolved from all blame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर कर्मगळु इतररिगॆ सफलवागिदॆ ऎंदादरॆ नम्म कर्मगळू पुनः फलवन्नीयुववु. आदरॆ कर्मवन्नु माडिदवनिगॆ मात्र आ कर्मद फलवेनॆंदु मॊदलु तिळियुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1417,6 +1659,15 @@ If however, the clouds favour him not, the tiller is absolved from all blame.
 He sayeth unto himself, 'What others do, I have done. If, notwithstanding this, I meet with failure, no blame can attach to me.' Thinking so, he containeth himself and never indulgeth in self-reproach.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रैतनु भूमियन्नु नेगिलिनिंद हूळि, बीजवन्नु बित्ति सुम्मने कुळितुकॊळ्ळुत्तानॆ मत्तु मळॆयु अल्लि कॆलसमाडुत्तदॆ.
+
+ऒंदुवेळॆ मळॆयु बंदु अवनिगॆ अनुग्रहिसदे इद्दरू, रैतनन्नु अल्लि दूरलिक्कागुवुदिल्ल. याकॆंदरॆ अवनु इन्नॊब्बनु माडुव सकल कर्मगळन्नू माडिद्दानॆ.
+
+ऒंदुवेळॆ नावु असफलरादरॆ अदरल्लि नम्म अपराध स्वल्ववू इरुवुदिल्ल. ई रीतियल्लि बुद्धिवंतनु काणुत्तानॆ, असफलनादरॆ तन्नन्नु तानु निंदिसिकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिवीं लाङ्गलेनेह भित्त्वा बीजं वपत्युत।  
@@ -1451,6 +1702,11 @@ He sayeth unto himself, 'What others do, I have done. If, notwithstanding this, 
 O Bharata, no one should despair saying, 'Oh, I am acting, yet success is not mine!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कार्यमाडिदरू सिद्धियु दॊरॆयलिल्लवॆंदादरॆ अदरल्लि निरासॆहॊंदलु कारणविल्ल. याकॆंदरॆ यावुदे कर्मक्कू ऎरडु फलगळिरुत्तवॆ: सिद्धियागुवुदु अथवा सिद्धियागदे इरुवुदु. आदरॆ कर्मवन्ने माडदिरुवुदु इन्नॊंदु विषय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुर्वतो नार्थसिद्धिर्मे भवतीति ह भारत।  
@@ -1480,6 +1736,11 @@ O Bharata, no one should despair saying, 'Oh, I am acting, yet success is not mi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु कर्मवु सिद्धियागबेकादरॆ अदक्कॆ हलवारु अंशगळु ऒंदुगूडि बरबेकागुत्तदॆ. कार्यगुणद अभावदल्लि फलवु कॆट्टदागबहुदु अथवा फलवु दॊरॆयदे इरबहुदु. अच्युत! आरंभवन्ने माडिरद कार्यद गुणवन्नागली फलवन्नागली काणलिक्कागुवुदिल्लवल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1548,6 +1809,11 @@ O Bharata, no one should despair saying, 'Oh, I am acting, yet success is not mi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तिळिदवनु यथाशक्तियागि यथाबलवागि देश, काल, उपायगळन्नु बुद्धियिंद ऒट्टुसेरिसि तन्न मंगळ-ऒळितिगागि मनस्सुमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देशकालावुपायांश्च मङ्गलं स्वस्तिवृद्धये ।  
@@ -1572,6 +1838,11 @@ O Bharata, no one should despair saying, 'Oh, I am acting, yet success is not mi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पराक्रमवु तोरिसिदंतॆ अप्रमत्तनु कार्यमुखनागबेकु. कर्मयोगगळल्लि पराक्रमवे ऎल्लक्किंत मुख्य अंश.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1614,6 +1885,11 @@ O Bharata, no one should despair saying, 'Oh, I am acting, yet success is not mi
 For there are two other causes, besides exertion, towards success. Whether there be success or failure, there should be no despair, for success in acts dependeth upon the union; of many circumstances. If one important element is wanting, success doth not become commensurate, or doth not come at all. If however, no exertion is made, there can be no success. Nor is there anything to applaud in the absence of all exertion. The intelligent, aided by their intelligence, and according to their full might bring place, time, means, auspicious rites, for the acquisition of prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळष्टु गुणगळल्लि तनगिंत श्रेष्ठनागिरुववनन्नु कंडाग मनुष्यनु अवनॊंदिगॆ सौम्य उपायगळिंद तन्न कार्यसाधनॆयन्नु माडिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र धीमानवेक्षेत श्रेयांसं बहुभिर्गुणैः।  
@@ -1648,6 +1924,11 @@ For there are two other causes, besides exertion, towards success. Whether there
 <details><summary>Ganguli</summary>
 
 With carefulness and vigilance should one set himself to work, his chief guide being his prowess.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! समयवरितु अंथवन विनाशक्कॆ यत्निसुत्तले इरबेकु. अवनु सिंधुनदियंतिरबहुदु अथवा पर्वतदंतिरबहुदु. मनुष्यधर्मक्कॊळगादवनु ताने?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1687,6 +1968,11 @@ In the union of qualities necessary for success in work, prowess seemeth to be t
 When the man of intelligence seeth his enemy superior to him in many qualities, he should seek the accomplishment of his purposes by means, of the arts of conciliation and proper appliances. He should also wish evil unto his foe and his banishment. Without speaking of mortal man, if his foe were even the ocean or the hills, he should be guided by such motives. A person by his activity in searching for the holes of his enemies, dischargeth his debt to himself as also to his friends. No man should ever disparage himself for the man that disparageth himself never earneth high prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रयत्नशीलनादवनु शत्रुविनल्लुंटागबहुदाद न्यूनतॆयन्नु हुडुकि अवन विनाशक्कॆ यत्निसि तानू निर्दोषियागुत्तानॆ मत्तु तन्न सलहॆगाररन्नू निर्दोषिगळन्नागि माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थानयुक्तः सततं परेषामन्तरैषणे ।  
@@ -1722,6 +2008,11 @@ When the man of intelligence seeth his enemy superior to him in many qualities, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु ऎंदू तन्नन्नु तानु कीळागि काणबारदु. भारत! तन्नन्नु कीळागि काणुववनिगॆ यशस्सु दॊरॆयलारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1764,6 +2055,11 @@ When the man of intelligence seeth his enemy superior to him in many qualities, 
 O Bharata, success in this world is attainable on such conditions! In fact, success in the World is said to depend on acting according to time and circumstances. My father formerly kept a learned Brahmana with him. O bull of the Bharata race, he said all this unto my father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! इदे लोक सिद्धिय अडिपाय. सिद्धिगॆ, काल मत्तु अवस्थॆगळ आधारद मेलॆ बहळष्टु दारिगळिवॆ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संस्थितिका सिद्धिरियं लोकस्य भारत।  
@@ -1794,6 +2090,13 @@ O Bharata, success in this world is attainable on such conditions! In fact, succ
 <details><summary>Ganguli</summary>
 
 Indeed, these instructions as to duty, uttered by Vrihaspati himself, were first taught to my brothers. It was from them that I heard these afterwards while in my father's house.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न तंदॆयु हिंदॆ नम्म मनॆयल्लि ओर्व पंडितनन्नु इरिसिकॊंडिद्दनु. भरतर्षभ! अवने नन्न तंदॆगॆ ई विषयगळन्नु हेळिदनु.
+
+अवनु हिंदॆ बृहस्पतियिंद हेळल्पट्ट इदे सिद्धांतवन्नु नन्न सहोदररिगॆ कॊट्टिद्दनु मत्तु अवर संभाषणॆयन्नु नानु नन्न मनॆयल्लि आग केळिकॊंडिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1836,6 +2139,11 @@ Indeed, these instructions as to duty, uttered by Vrihaspati himself, were first
 And, O Yudhishthira, while at intervals of business, I went out (of the inner apartments) and sat on the lap of my father, that learned Brahmana used to recite unto me these truths, sweetly consoling me therewith!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! युधिष्ठिर! यावुदो कॆलसक्कॆंदु अल्लिगॆ होगिद्द नन्नन्नु अवनु संतविसिदाग, तंदॆय तॊडॆयमेलॆ कुळितुकॊंडु केळिद्दॆनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मां राजन् कर्मवतीमागतामाह सान्त्वयन्।  
@@ -1845,6 +2153,11 @@ And, O Yudhishthira, while at intervals of business, I went out (of the inner ap
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज युधिष्ठिर! मैं उस समय किसी कार्यसे पिताके पास आयी थी और यह सब सुननेकी इच्छासे उनकी गोदमें बैठ गयी थी। तभी उन ब्राह्मण देवताने मुझे सान्त्वना देते हुए इस नीतिका उपदेश किया था॥६२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि द्रौपदीपरितापवाक्यदल्लि मूवत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

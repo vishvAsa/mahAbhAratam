@@ -14,6 +14,11 @@ title_full = "231 शुकदेवजीका प्रश्न और व�
 
 शुकदेवजीका प्रश्न और व्यासजीका उनके प्रश्नोंका उत्तर देते हुए कालका स्वरूप बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शुकन प्रश्नॆगॆ उत्तरिसुत्ता व्यासनु कालद स्वरूपवन्नु वर्णिसिदुदु (1-31). सृष्टिय उत्पत्ति क्रम मत्तु युगधर्मगळन्नु उपदेशिसिदुदु (32-75).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "231 शुकदेवजीका प्रश्न और व�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'I desire, O thou of Kuru's race, to know what the origin and what the end is of all creatures; what is the nature of their meditation and what are their acts; what are the divisions of time, and what the allotted periods of life in the respective epochs.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कौरव! सर्वभूतगळ आदि-अंत्यगळ कुरितु केळबयसुत्तेनॆ. युग-युगगळल्लि ध्यान, कर्म, काल मत्तु आयुस्सुगळ स्वरूपगळेनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _युधिष्ठिरने पूछा—_ कुरुनन्दन!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकतत्त्व मत्तु भूतगळ बंदु-होगुविकॆ, सृष्टि-लयगळु इवॆल्लवू संपूर्णवागि हेगॆ नडॆयुत्तवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -77,6 +92,11 @@ _युधिष्ठिरने पूछा—_ कुरुनन्दन!
 <details><summary>Ganguli</summary>
 
 I desire also to know in full the truth about the genesis and the conduct of the world; the origin of creatures into the world and the manner of their going on. Indeed, whence their creation and destruction? O best of virtuous persons, if thou art minded to favour us, do tell us this about which I ask thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्पुरुषरल्लि श्रेष्ठ! नम्म मेलॆ निनगॆ अनुग्रह बुद्धियिद्दरॆ नानु केळुव इदन्नु नीनु ननगॆ हेळबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +124,11 @@ I desire also to know in full the truth about the genesis and the conduct of the
 Having heard before this excellent discourse of Bhrigu unto the regenerate sage Bharadwaja which thou didst recite, my understanding, purged of ignorance, has become exceedingly attached to yoga, and withdrawn from worldly objects rests upon heavenly purity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मॊदले नीनु हेळिद विप्रर्षि भृगुवु भारद्वाजनिगॆ आडिद उत्तम मातुगळन्नु केळि नन्न बुद्धियु उत्तमगॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वं हि कथितं श्रुत्वा भृगुभाषितमुत्तमम्।  
@@ -127,6 +152,11 @@ Having heard before this excellent discourse of Bhrigu unto the regenerate sage 
 <details><summary>Ganguli</summary>
 
 I ask thee about the subject, therefore, once more.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न बुद्धियु परम धर्मिष्ठवायितु. दिव्यसंस्थानदल्लि नॆलॆगॊंडितु. आदरू इन्नू केळुत्तिद्देनॆ. अदन्नु नीनु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +187,11 @@ I ask thee about the subject, therefore, once more.
 <details><summary>Ganguli</summary>
 
 It behoves thee to discourse to me (more elaborately).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवन्नु हेळुत्तेनॆ. मगनु प्रश्निसलु भगवान् व्यासनु इदन्नु हेळिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +229,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 "Vyasa said, 'Only Brahma, which is without beginning and without end, unborn, blazing with effulgence, above decay, immutable, indestructible, inconceivable, and transcending knowledge, exists before the Creation. The Rishis, measuring time, have named particular portions by particular names. Five and ten winks of the eye make what is called a Kashtha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यास पुत्र शुकनु अखिल वेदगळन्नू, अवुगळ अंगगळाद उपनिषत्तुगळन्नू अध्ययन माडि, नैष्ठिक कर्मवन्नु तिळियलु बयसि, धर्मार्थसंशयगळन्नु होगलाडिसिकॊळ्ळुवुदक्कागि, यारल्लि धर्मनैपुण्यतॆयन्नु कंडिद्दनो आ तंदॆ कृष्णद्वैपायननल्लि ई संदेहवन्नु प्रश्निसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीत्य वेदानखिलान् साङ्गोपनिषदस्तथा ।  
@@ -224,6 +264,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 Thirty Kashthas would make what is called a Kala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“भूतग्रामद कर्तारनन्नू, कालज्ञानदल्लि निन्न निश्चयवन्नू मत्तु ब्राह्मणन कर्त्यव्यगळेनॆन्नुवुदन्नु नीनु हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +303,11 @@ _श्रीशुकदेवजी बोले—_ पिताजी! स�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगनु केळलु भूत-भविष्यगळन्नु तिळिदिद्द, सर्वज्ञ, सर्वधर्मविदु तंदॆयु अवनिगॆ सर्ववन्नू हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै प्रोवाच तत् सर्वं पिता पुत्राय पृच्छते।  
@@ -290,6 +340,13 @@ _भीष्मजी कहते हैं—_ राजन्! भूत औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“सृष्टिय मॊदलु आदि-अंत्यगळिल्लद, हुट्टिल्लद, दिव्य, अजर, ध्रुव, अव्यय, तर्कक्कॆ अतीतवाद मत्तु यारिंदलू तिळियल्पडदिरुव ब्रह्मवस्तुवॊंदे इद्दित्तु[^bmr_12_224_224_1].
+
+[^bmr_12_224_224_1]: आ ब्रह्मवस्तुवे भूतग्रामद कर्तारवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाद्यन्तमजं दिव्यमजरं ध्रुवमव्ययम् ।  
@@ -315,6 +372,15 @@ _व्यासजी बोले—_ बेटा! सृष्टिके �
 <details><summary>Ganguli</summary>
 
 Thirty Kalas, with the tenth part of a Kala added, make what is known as a Muhurta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हदिनैदु निमेष[^bmr_12_224_224_2]गळु ऒंदु काष्ठा. मूवत्तु काष्ठागळन्नु ऒंदु कला ऎंदु लॆक्कमाडबेकु. मूवत्तु कलागळु मत्तु कलाद हत्तनॆय ऒंदु भाग – इवु सेरि[^bmr_12_224_224_3] ऒंदु मुहूर्तवागुत्तवॆ.
+
+[^bmr_12_224_224_2]: निमेष ऎंदरॆ ऒंदु सल रॆप्पॆयन्नाडिसुवष्टु काल (निमेषो निमिषो नेत्रमीलने कलभिद्यपि (हेमाद्रि)). (भारत दर्शन) श्री भागवत महापुराणदल्लि निमेषद निरुक्तियु ई रीतियिदॆ: अणुर्द्वौ परमाणू स्यात्प्रसरेणुस्त्रयः स्मृतः।   शतभागस्तु वेधः स्यात्रैस्त्रिभिस्तु लवः स्मृतः।   निमिषेस्त्रिलवो ज्ञेय आम्नातस्ते त्रयः क्षणः।   क्षणान्पंच विदुः काष्ठां लघु ता दश पंच च।।   अर्थात्: ऎरडु परमाणुगळु सेरि ऒंदु अणुवागुत्तदॆ. मूरु अणुगळु सेरि ऒंदु तृसरेणुवागुत्तदॆ. इदु किटकिय मूलक बरुव सूर्यन किरणगळल्लि आकाशदल्लि हारिहोगुत्ता भूमिगिळियुव कणगळंतॆ काणुत्तदॆ. इंतह मूरु तृसरेणुगळन्नु दाटलु सूर्यनिगॆ तगलुव समयवन्नु तृटि ऎंदु हेळुत्तारॆ. त्रुटिय नूरुपट्टु कालवु वेध ऎंदू, मूरु वेधगळु ऒंदु लव ऎंदू हेळुत्तारॆ. मूरु लवगळिगॆ ऒंदु निमेष मत्तु मूरु निमेषगळिगॆ ऒंदु क्षणवॆंदू, ऐदु क्षणगळिगॆ ऒंदु काष्ठा ऎंदू, हदिनैदु काष्ठागळिगॆ ऒंदु लघु ऎंदू हेळुत्तारॆ. (श्री भागवत महापुराण, तृतीय स्कंध, अध्याय 11, श्लोक 5-7, विदुर-मैत्रेय संवाद).
+
+[^bmr_12_224_224_3]: 33 कलागळु सेरि ऒंदु मुहूर्तवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +410,11 @@ Thirty Kalas, with the tenth part of a Kala added, make what is known as a Muhur
 <details><summary>Ganguli</summary>
 
 Thirty Muhurtas make up one day and night. Thirty days and nights are called a month, and twelve months are called a year.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मूवत्तु मुहूर्तगळिगॆ ऒंदु हगलु मत्तु ऒंदु रात्रियागुत्तदॆ. ई संख्यॆयन्नु मुनिगळे हेळिद्दारॆ. मूवत्तु हगलु-रात्रिगळु सेरि ऒंदु मास ऎनिसिकॊळ्ळुत्तदॆ. हन्नॆरडु मासगळन्नु संवत्सरवॆंदु हेळुत्तारॆ. संख्याविदुगळु संवत्सरदल्लि दक्षिण मत्तु उत्तरगळॆंब ऎरडु अयनगळिवॆयॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,6 +469,11 @@ Persons conversant with mathematical science say that a year is made up of two a
 The night is for the sleep of all living creatures, and the day is for the doing of action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यलोकदल्लि सूर्यनु हगलु-रात्रिगळन्नु विभजिसुत्तानॆ. रात्रियु भूतगळिगॆ निद्रॆमाडलिक्कॆ मत्तु हगलु कॆलसमाडुवुदक्कॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहोरात्रे विभजते सूर्यो मानुषलौकिके।  
@@ -421,6 +497,13 @@ The night is for the sleep of all living creatures, and the day is for the doing
 <details><summary>Ganguli</summary>
 
 A month of human beings is equal to a day and night of the Pitris. That division (as regards the Pitris) consists in this: the lighted fortnight (of men) is their day which is for the doing of acts; and the dark fortnight is their night for sleep. A year (of human beings) is equal to a day and night of the gods. The division (as regards the gods) consists in this: the half year for which the sun travels from the vernal to the autumnal equinox is the day of the deities, and the half year for which the sun travels from the latter to the former is their night.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यर ऒंदु मासवु पितृगळिगॆ ऒंदु हगलु-रात्रियागुत्तदॆ. अदरल्लि पुनः विभागविदॆ: कृष्णपक्षवु अवर कर्मार्थवागि हगलागुत्तदॆ मत्तु शुक्लपक्षवु अवर निद्रॆगागि रात्रियागुत्तदॆ. [^bmr_12_224_224_4]
+
+[^bmr_12_224_224_4]: शुक्लोऽहः कर्मचेष्टायाम् कृष्णः स्वप्नाय शर्वरी।   (भारत दर्शन/गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -454,6 +537,11 @@ A month of human beings is equal to a day and night of the Pitris. That division
 Computing by the days and nights of human beings about which I have told thee, I shall speak of the day and night of Brahman and his years also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यर ऒंदु वर्षवु देवतॆगळिगॆ ऒंदु हगलु-रात्रियागुत्तदॆ. अदरल्लि पुनः विभागविदॆ: उत्तरायणवु अवरिगॆ हगलागुत्तदॆ मत्तु दक्षिणायनवु अवरिगॆ रात्रियागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवे रात्र्यहनी वर्षं प्रविभागस्तयोः पुनः।  
@@ -481,6 +569,15 @@ Computing by the days and nights of human beings about which I have told thee, I
 I shall, in their order, tell thee the number of years, that are (thus) for different purposes computed differently in respect of the Krita, the Treta, the Dwapara, and the Kali yugas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ हेळिद देवलोकदवरिगॆ हेगॆ हगलु-रात्रिगळिवॆयो हागॆ ब्रह्मन हगलु-रात्रिय वर्षगळ संख्यॆयन्नु हेळुत्तेनॆ. [^bmr_12_224_224_5]
+
+[^bmr_12_224_224_5]: जीवलौकिके।   (भारत दर्शन).
+
+हागॆये कृत, त्रेता, द्वापर मत्तु कलियुगगळल्लिरुव संवत्सरगळन्नू अनुक्रमवागि हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये ते रात्र्यहनी पूर्वं कीर्तिते जीवलौकिके।  
@@ -502,6 +599,13 @@ I shall, in their order, tell thee the number of years, that are (thus) for diff
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळ नाल्कु साविर वर्षगळन्नु कृतयुगवॆंदु हेळुत्तारॆ. अदक्कॆ अष्टे नूरु संख्यॆय[^bmr_12_224_224_6] मॊदल संध्यॆ मत्तु नंतरद संध्यांशगळिवॆ.
+
+[^bmr_12_224_224_6]: 4800 दिव्य वर्षगळु (400 संध्या + 4000 + 400 संध्यांश) कृतयुगद कालावधि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -528,6 +632,13 @@ I shall, in their order, tell thee the number of years, that are (thus) for diff
 Four thousand years (of the deities) is the duration of the first or Krita age. The morning of that epoch consists of four hundred years and its evening is of four hundred years. (The total duration, therefore, of the Krita yuga is four thousand and eight hundred years of the deities). As regards the other yugas, the duration of each gradually decreases by a quarter in respect of both the substantive period with the conjoining portion and the conjoining portion itself. (Thus the duration of the Treta is three thousand years and its morning extends for three hundred years and its evening for three hundred). The duration of the Dwapara also is two thousand years, and its morning extends for two hundred years and its evening also for two hundred. The duration of the Kali yuga is one thousand years, and its morning extends for one hundred years, and its evening for one hundred.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संध्या मत्तु संध्यांशगळॊंदिगॆ इतर मूरु युगगळल्लि कृतयुगद सहस्रगळल्लि मत्तु नूररल्लि क्रमवागि ऒंदॊंदु पाददष्टु कडिमॆयागुत्तदॆ[^bmr_12_224_224_7].
+
+[^bmr_12_224_224_7]: त्रेतायुगद कालावधियु 3600 दिव्य वर्षगळु (300 संध्या + 3000 + 300 संध्यांश). द्वापर युगद कालावधियु 2400 दिव्य वर्षगळु (200 संध्या + 2000 + 200 संध्यांश). कलियुगद कालावधियु 1200 दिव्य वर्षगळु (100 संध्या + 1000 + 100 संध्यांश).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतरेषु ससंध्येषु संध्यांशेषु ततस्त्रिषु।  
@@ -549,6 +660,11 @@ Four thousand years (of the deities) is the duration of the first or Krita age. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवे शाश्वत सनातन लोकगळन्नु धरिसिकॊंडिवॆ. मगू! ई शाश्वत ब्रह्मस्वरूप कालवन्नु ब्रह्मविदुगळु तिळिदिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +697,11 @@ Four thousand years (of the deities) is the duration of the first or Krita age. 
 These periods always sustain the never-ending and eternal worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि धर्म मत्तु सत्यगळु नाल्कू पादगळिंद पूर्णवागिरुत्तवॆ. अधर्मवे इल्लदिरुवुदरिंद अल्लि याव आगम शास्त्रगळू इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुष्पात् सकलो धर्मः सत्यं चैव कृते युगे।  
@@ -601,6 +722,11 @@ These periods always sustain the never-ending and eternal worlds.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इतर युगगळल्लि आगमगळिंद धर्मवन्नु तिळियबेकागुत्तदॆ. आ युगगळल्लि क्रमवागि ऒंदॊंदु पादवु क्षीणिसुत्तदॆ. कळ्ळतन, असत्य मत्तु मोसगळिंद अधर्मवु वृद्धिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इतरेष्वागमाद् धर्मः पादशस्त्ववरोप्यते ।  
@@ -620,6 +746,13 @@ These periods always sustain the never-ending and eternal worlds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्ययुगदल्लि मनुष्यरु निरोगिगळागिद्दु सर्वार्थगळन्नु सिद्धिसिकॊंडु नाल्कु नूरुवर्षगळ आयुस्सन्नु पडॆदिरुत्तारॆ. त्रेतायुगदल्लि मत्तु इतर युगगळल्लि अवर वयस्सु क्रमवागि ऒंदु पाद कडिमॆयागुत्तदॆ[^bmr_12_224_224_8].
+
+[^bmr_12_224_224_8]: त्रेतायुगदल्लि मनुष्यर आयुस्सु 300 वर्षगळागिरुत्तदॆ. द्वापर युगदल्लि मनुष्यर आयुस्सु 200 वर्षगळु मत्तु कलियुगदल्लि 100 वर्षगळागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -648,6 +781,11 @@ They who are conversant with Brahma, O child, regard this as Immutable Brahma. I
 No knowledge or object came to men of that age through unrighteous or forbidden means. In the other yugas, duty, ordained in the Vedas, is seen to gradually decline by a quarter in each. Sinfulness grows in consequence of theft, untruth, and deception.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रति युगदल्लियू वेदाध्ययन मत्तु अदर फल, आशा, सिद्धि मत्तु आयुस्सुगळु क्रमवागि कडिमॆयागुत्ता होगुत्तदॆयॆंदु नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदवादाश्चानुयुगं ह्रसन्तीतीह नः श्रुतम्।  
@@ -673,6 +811,11 @@ No knowledge or object came to men of that age through unrighteous or forbidden 
 In the Krita age, all persons are free from disease and crowned with success in respect of all their objects, and all live for four hundred years. In the Treta, the period of life decreases by a quarter. It has also been heard by us that, in the succeeding yugas, the words of the Vedas, the periods of life, the blessings (uttered by Brahmanas), and the fruits of Vedic rites, all decrease gradually. The duties set down for the Krita yuga are of one kind. Those for the Treta are otherwise. Those for the Dwapara are different. And those for the Kali are otherwise. This is in accordance with that decline that marks every succeeding yuga. In the Krita, Penance occupies the foremost place. In the Treta, Knowledge is foremost. In the Dwapara, Sacrifice has been said to be the foremost, In the Kali yuga, only Gift is the one thing that has been laid down.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युगगळ कालवु कडिमॆयागुवुदन्नु अनुसरिसि कृत, त्रेता, द्वापर मत्तु कलियुगगळल्लि मनुष्यर धर्मवू भिन्न भिन्नवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्ये कृतयुगे धर्मास्त्रेतायां द्वापरेऽपरे।  
@@ -692,6 +835,11 @@ In the Krita age, all persons are free from disease and crowned with success in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि तपस्सु परम धर्मवागिरुत्तदॆ. त्रेतायुगदल्लि ज्ञानवे उत्तमवु. द्वापरदल्लि यज्ञवु परम धर्मवॆंदू कलियुगदल्लि दानवे परम धर्मवॆंदू हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -716,6 +864,13 @@ In the Krita age, all persons are free from disease and crowned with success in 
 <details><summary>Ganguli</summary>
 
 The learned say that these twelve thousand years (of the deities) constitute what is called a yuga. A thousand such yugas compose a single day of Brahman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ देवतॆगळ 12,000 वर्षगळन्नु[^bmr_12_224_224_9] ऒंदु चतुर्युगवॆंदु विद्वांसरु हेळुत्तारॆ. इंतह चतुर्युगगळु ऒंदु साविर सल परिवर्तनॆ हॊंदिदरॆ ब्रह्मन ऒंदु हगलु ऎन्नुत्तारॆ.
+
+[^bmr_12_224_224_9]: 4800 (कृतयुग) + 3600 (त्रेतायुग) + 2400 (द्वापरयुग) + 1200 (कलियुग) = 12,000.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -745,6 +900,11 @@ The same is the duration of Brahman's night. With the commencement of Brahman's 
 When the period of slumber expires, He awakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन रात्रियू 12,000 दिव्य वर्षगळ पर्यंतवागिये इरुत्तदॆ. ईश्वर ब्रह्मनु तन्न दिनद आरंभदल्लि प्रपंचवन्नु सृष्टिसुत्तानॆ. रात्रियल्लि प्रलयवादाग प्रपंचवॆल्लवन्नू तन्नल्लिये लीनगॊळिसि योगनिद्रॆयल्लि मलगुत्तानॆ. रात्रियु कळॆयलु ऎच्चरगॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रात्रिमेतावतीं चैव तदादौ विश्वमीश्वरः।  
@@ -770,6 +930,11 @@ When the period of slumber expires, He awakes.
 That then which is Brahman's day extends for a thousand such yugas. His nights also extends for a thousand similar yugas. They who know this are said to know the day and the night. On the expiry of His night, Brahman, waking up, modifies the indestructible chit by causing it to be overlaid with Avidya. He then causes Consciousness to spring up, whence proceeds Mind which is identical with the Manifest.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्र चतुर्युगपर्यंतवाद ब्रह्मन हगलन्नू, हागॆये सहस्र चतुर्युगपर्यंतवाद ब्रह्मन रात्रियन्नू तिळिदिरुववरु आहोरात्रिगळन्नु तिळिदवरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रयुगपर्यन्तमहर्यद्ब्रह्मणो विदुः ।  
@@ -789,6 +954,13 @@ That then which is Brahman's day extends for a thousand such yugas. His nights a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎच्चॆत्त ब्रह्मनु निर्विकार अक्षय स्वरूपवन्नु मायॆयिंद विकारयुक्तवन्नागि माडि, नंतर महद्भूत अथवा महत्तत्त्ववन्नु सृष्टिसुत्तानॆ. अदरिंदले व्यक्तात्मक स्थूल जगत्तन्नु धारणॆमाडुव मनस्सू उत्पन्नवागुत्तदॆ.[^bmr_12_224_224_10]
+
+[^bmr_12_224_224_10]: रात्रियु कळॆदॊडनॆये ऎच्चरगॊंड ब्रह्मनु तन्न अक्षय स्वरूपवन्नु मायॆयिंद सृष्टिसुत्तानॆ. मॊदलु महत्तत्त्ववन्नु सृष्टिसुत्तानॆ. आ महत्तत्त्वदिंद व्यक्तजगत्तिगॆ आत्मवाद मनस्सन्नु सृष्टिसुत्तानॆ. (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 

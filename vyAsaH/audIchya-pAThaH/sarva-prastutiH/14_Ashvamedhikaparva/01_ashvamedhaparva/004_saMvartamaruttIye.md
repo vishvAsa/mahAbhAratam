@@ -14,6 +14,11 @@ title_full = "004 मरुत्तके पूर्वजोंका पर
 
 मरुत्तके पूर्वजोंका परिचय देते हुए व्यासजीके द्वारा उनके गुण, प्रभाव एवं यज्ञका दिग्दर्शन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासनु युधिष्ठिरनिगॆ राजा मरुत्तन कथॆयन्नु हेळिदुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "004 मरुत्तके पूर्वजोंका पर
 "Yudhishthira said, 'O righteous one, I am desirous of hearing the history of that royal sage Marutta. Do thou, O Dwaipayana, relate this unto me, O sinless one.'
 
 "Vyasa said, 'O child, in the Krita age Manu was lord (of the Earth) wielding the sceptre.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अनघ! द्वैपायन! धर्मज्ञ! आ राजर्षि मरुत्तन कथॆ मत्तु अवन कुरिताद कीर्तनॆयन्नु हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +88,11 @@ _युधिष्ठिरने पूछा—_ धर्मके ज्ञ
 His son was known under the name of Prasandhi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “हिंदॆ कृतयुगदल्लि दंडधारि मनुवु राजनागिद्दनु. अवनिगॆ प्रजाति ऎन्नुव विख्यात महेष्वास मगनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीत् कृतयुगे तात मनुर्दण्डधरः प्रभुः।  
@@ -108,6 +123,11 @@ _व्यासजीने कहा—_ तात! सत्ययुगम�
 Prasandhi had a son named Kshupa, Kshupa's son was that lord (of men), king Ikshwaku. He, O king, had a hundred sons endowed with pre-eminent piety.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजातिगॆ क्षुप ऎन्नुव विख्यात मगनिद्दनु. क्षुपनिगॆ महीपाल प्रभु इक्ष्वाकु ऎन्नुव मगनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसन्धेरभवत् पुत्रः क्षुप इत्यभिविश्रुतः।  
@@ -131,6 +151,11 @@ Prasandhi had a son named Kshupa, Kshupa's son was that lord (of men), king Iksh
 <details><summary>Ganguli</summary>
 
 And all of them were made monarchs by king Ikshwaku.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनिगॆ परमधार्मिकराद नूरु मक्कळिद्दरु. प्रभु इक्ष्वाकुवु अवरॆल्लरन्नू महीपालरन्नागिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +189,11 @@ And all of them were made monarchs by king Ikshwaku.
 The eldest of them, Vinsa by name became the model of bowmen. Vinsa's son, O Bharata, was the auspicious Vivinsa. Vivinsa, O king, had five and ten sons; all of them were powerful archers, reverencial to the Brahmanas and truthful, gentle and ever speaking fair.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनुष्मंतरिगॆ आदर्शप्रायनागिद्द विंशनु अवरल्लि ज्येष्ठनागिद्दनु. भारत! विंशन कल्याण पुत्रन हॆसरु विविंश ऎंदागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां ज्येष्ठस्तु विंशोऽभूत् प्रतिमानं धनुष्मताम्।  
@@ -189,6 +219,13 @@ The eldest of them, Vinsa by name became the model of bowmen. Vinsa's son, O Bha
 <details><summary>Ganguli</summary>
 
 The eldest brother, Khaninetra, oppressed all his brothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! विविंशनिगॆ ऐवत्तु मक्कळादरु. अवरॆल्लरू धनुर्युद्धदल्लि विक्रांतरू ब्रह्मण्यरू सत्यवादिगळू आगिद्दरु.
+
+अवरु दानधर्म निरतरू, संतरू, सततवू प्रियवादुदन्ने मातनाडुववरू आगिद्दरु. अवरल्लि हिरियवनाद खनीनेत्रनु अवरॆल्लरन्नू पीडिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +255,11 @@ The eldest brother, Khaninetra, oppressed all his brothers.
 And having conquered the entire kingdom rid of all troubles, Khaninetra could not retain his supremacy; nor were the people pleased with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विक्रांतनाद खनीनेत्रनादरो यावुदे कंटकगळिल्लदे राज्यवन्नु गॆद्दनु. आदरॆ अवन प्रजॆगळु अवनन्नु इष्टपडदे इद्दुदरिंद अवनिगॆ राज्यवन्नु रक्षिसलु आगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खनीनेत्रस्तु विक्रान्तो जित्वा राज्यमकण्टकम्।  
@@ -241,6 +283,11 @@ And having conquered the entire kingdom rid of all troubles, Khaninetra could no
 <details><summary>Ganguli</summary>
 
 And dethroning him, they, O foremost of monarchs, invested his son Suvarcha with the rights of sovereignty and (having effected this) experienced joy (in their hearts).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! प्रजॆगळु अवनन्नु राष्ट्रदिंद ओडिसि, अवन मग सुवर्चसनन्नु राजनन्नागि अभिषेकिसि मुदितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +315,11 @@ And dethroning him, they, O foremost of monarchs, invested his son Suvarcha with
 Seeing the reverses sustained by his site as well as his expulsion from the empire, he was ever intent on bringing about the welfare of the people, being devoted to the Brahmanas, speaking the truth, practising purity and restraining his senses and thoughts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय दुष्कृतगळन्नू मत्तु अवनन्नु राज्यदिंद हॊरगोडिसिदुदन्नु नोडि सुवर्चसनु प्रजॆगळ हितवन्ने बयसि नियतनागि वर्तिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पितुर्विक्रियां दृष्ट्वा राज्यान्निरसनं च तत्।  
@@ -293,6 +345,11 @@ Seeing the reverses sustained by his site as well as his expulsion from the empi
 And the subjects were well pleased with that high-minded one constant in virtue. But he being constantly engaged in virtuous deeds, his treasures and vehicles became greatly reduced.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मण्यनू, सत्यवादियू, शुचियू, शम-दमगळिंद कूडिदवनू, धर्मनित्यनू, मनस्वियू आद सुवर्चसनन्नु प्रजॆगळु प्रीतिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मण्यः सत्यवादी च शुचिः शमदमान्वितः।  
@@ -312,6 +369,11 @@ And the subjects were well pleased with that high-minded one constant in virtue.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मप्रवृत्तनागिद्द अवन कोश-वाहनगळु क्षीणवादवु. अवन कोशवु कडिमॆयादुदन्नु नोडि सामंतरु ऎल्लकडॆगळिंद पीडिसतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +398,11 @@ And the subjects were well pleased with that high-minded one constant in virtue.
 <details><summary>Ganguli</summary>
 
 And on his treasury having become depleted, the feudatory princes swarming round him began to give him trouble. Being thus oppressed by many foes while his treasury, horses and vehicles were impoverished, the king underwent great tribulation along with his retainers and the denizens of his capital.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कोश-वाहनगळन्नु कळॆदुकॊंडु अनेक शत्रुगळिंद पीडिसल्पट्ट अवनु सेवक-पुरजनरॊंदिगॆ अति आर्तनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +436,11 @@ And on his treasury having become depleted, the feudatory princes swarming round
 Although his power waned greatly, yet the foes could not slay the king, for his power, O Yudhishthira, was established in righteousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आ राजनु धर्मनित्यनू सदाचारियू आदुदरिंद शत्रुगळिगॆ अवनन्नु सोलिसलु साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैनमभिहन्तुं ते शक्नुवन्ति बलक्षये।  
@@ -392,6 +464,11 @@ Although his power waned greatly, yet the foes could not slay the king, for his 
 <details><summary>Ganguli</summary>
 
 And when he had reached the extreme of misery along with the citizens, he blew his hand (with his mouth), and from that there appeared a supply of forces. And then he vanquished all the kings living along the borders of his dominions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ पुरजनरॊंदिगॆ परम कष्टक्कॊळगागिरलु नृपनु कैयन्ने शंखवन्नागि माडिकॊंडु जोरागि ऊदिदनु. आग दॊड्डदाद सेनॆये प्रकटवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +496,11 @@ And when he had reached the extreme of misery along with the citizens, he blew h
 And from this circumstance O king, he hath been celebrated as Karandhama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु सीमॆय गडियल्लिद्द ऎल्ल नराधिपरन्नू सोलिसिदनु. राजन्! ई कारणदिंदले अवनु करंधम – कैयिंद शब्धमाडिदवनु – ऎंदु प्रख्यातनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तानजयत् सर्वान् प्रातिसीमान् नराधिपान्।  
@@ -442,6 +524,11 @@ And from this circumstance O king, he hath been celebrated as Karandhama.
 <details><summary>Ganguli</summary>
 
 His son, (the first) Karandhama who was born at the beginning of the Treta age, equalled Indra himself and was endowed with grace, and invincible even by the immortals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रेतायुगद प्रारंभदल्लि अवनिगॆ कारंधम (अविक्षित्) ऎन्नुव मगनु हुट्टिदनु. अमोघ कांतियिंद कूडिद्द अवनु इंद्रनिगेनू कडिमॆयागिरलिल्ल. देवतॆगळिगू अवनु सोलिसलसाध्यनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -469,6 +556,11 @@ His son, (the first) Karandhama who was born at the beginning of the Treta age, 
 At that time all the kings were under his control; and alike by virtue of his wealth and for his prowess, he became their emperor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सर्व महीपालरू अवन वशदल्लिद्दरु. नडतॆ मत्तु बलगळल्लि अवनु अवरॆल्लरिगू साम्राटनंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य सर्वे महीपाला वर्तन्ते स्म वशे तदा।  
@@ -492,6 +584,11 @@ At that time all the kings were under his control; and alike by virtue of his we
 <details><summary>Ganguli</summary>
 
 In short, the righteous king Avikshit by name, became like unto Indra himself in heroism; and he was given to sacrifices, delight took in virtue and held his senses under restraint.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अविक्षित् ऎंब हॆसरिन आ धर्मात्मनु शौर्यदल्लि इंद्रनिगॆ समनागिद्दनु. धृतिमान् मत्तु इंद्रियगळन्नु संयमदल्लिरिसिकॊंडिद्द अवनु यज्ञशीलनू कर्मरतियू आगिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,6 +622,11 @@ In short, the righteous king Avikshit by name, became like unto Indra himself in
 And in energy he resembled the sun and in forbearance Earth herself; in intelligence, he was like Vrihaspati, and in calmness the mountain Himavat himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तेजस्सिनल्लि आदित्यनंतिद्दनु. क्षमॆयल्लि भूमिगॆ समनागिद्दनु. बुद्धियल्लि बृहस्पतिय समनागिद्द अवनु हिमवत्पर्वतदंतॆ सुस्थिरवागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजसाऽऽदित्यसदृशः क्षमया पृथिवीसमः ।  
@@ -550,6 +652,11 @@ And in energy he resembled the sun and in forbearance Earth herself; in intellig
 And that king delighted the hearts of his subjects by act, thought, speech, self-restraint, and forbearance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्म, मनस्सु, मातु, दम, प्रशमन मत्तु मनस्सुगळिंद आ महीपतियु प्रजॆगळन्नु आराधिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा मनसा वाचा दमेन प्रशमेन च।  
@@ -573,6 +680,11 @@ And that king delighted the hearts of his subjects by act, thought, speech, self
 <details><summary>Ganguli</summary>
 
 He performed hundreds of horse-sacrifices, and the potent and learned Angira himself served him as priest. His son surpassed his sire in the possession of good qualities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ प्रभुवु विधिवत्तागि नूरु अश्वमेधगळन्नु नडॆसिदनु. विद्वान् स्वयं प्रभु आंगिरसनु अवुगळन्नु नडॆसिकॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -606,6 +718,11 @@ He performed hundreds of horse-sacrifices, and the potent and learned Angira him
 Named Marutta, that lord of kings was righteous and o great renown, an possessed the might of ten thousand elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मग धर्मज्ञ चक्रवर्ति महायशस्वी मरुत्त ऎन्नुववनु गुणगळल्लि तंदॆयन्नू मीरिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पुत्रोऽतिचक्राम पितरं गुणवत्तया।  
@@ -630,6 +747,11 @@ Named Marutta, that lord of kings was righteous and o great renown, an possessed
 <details><summary>Ganguli</summary>
 
 He was like unto Vishnu's second self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हत्तुसाविर आनॆगळ बलविद्द अवनु साक्षाद् विष्णुविनंतॆये तोरुत्तिद्दनु. आ धर्मात्मनु यज्ञमाडुवाग साविरारु सुवर्णमय शुभ्र यज्ञपात्रॆगळन्नु माडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -665,6 +787,13 @@ He was like unto Vishnu's second self.
 <details><summary>Ganguli</summary>
 
 Desirous of celebrating a sacrifice, that virtuous monarch, coming to Mount Meru on the northern side of Himavat, caused thousands of shining golden vessels to be forged. There on a huge golden hill he performed the rites. And goldsmiths made basins and vessels and pans and seats without number. And the sacrificial ground was near this place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिमवत्पर्वतद उत्तरदल्लि मेरु पर्वतद बळिहोगि अल्लिद्द महा कांचन पर्वतदल्लि यज्ञगळन्नु माडिदनु.
+
+अल्लि बंगारद कॆलसगाररु यज्ञद सलुवागि सुवर्णकुंडगळन्नू, पात्रॆगळन्नू, पीठगळन्नू माडिदरु. अवुगळ संख्यॆयॆष्टॆंदु गॊत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -705,6 +834,11 @@ Desirous of celebrating a sacrifice, that virtuous monarch, coming to Mount Meru
 And that righteous lord of Earth, king Marutta, along with other princes, performed a sacrifice there.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदर बळियल्लिये यज्ञवाटिकॆयित्तु. अल्लिये धर्मात्मा पृथिवीपति नराधिप मरुत्तनु सर्व प्रजापालरॊंदिगॆ विधिवत्तागि यज्ञमाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईजे तत्र स धर्मात्मा विधिवत् पृथिवीपतिः।  
@@ -714,6 +848,11 @@ And that righteous lord of Earth, king Marutta, along with other princes, perfor
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब सब सामग्री तैयार हो गयी, तब वहाँ धर्मात्मा, पृथ्वीपति राजा मरुत्तने अन्य सब प्रजापालोंके साथ विधिपूर्वक यज्ञ किया॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि संवर्तमरुत्तीय ऎन्नुव नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

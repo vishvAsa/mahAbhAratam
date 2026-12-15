@@ -14,6 +14,16 @@ title_full = "175 अम्बाका शाल्वके यहाँ ज�
 
 अम्बाका शाल्वके यहाँ जाना और उससे परित्यक्त होकर तापसोंके आश्रममें आना, वहाँ शैखावत्य और अम्बाका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हताशळाद अंबॆयु शाल्व, तंदॆ मत्तु भीष्मरन्नु निंदिसि, तनगॆ कष्ट तंद ई मूवरल्लि भीष्मने मुख्यनॆंदू, अवनन्नु तपस्सन्नाचरिसियागली युद्धदल्लियागली सोलिसबेकॆंदु निश्चयिसि तपोवनवॊंदन्नु सेरिदुदु (1-9). अल्लि मुनि शैखावत्यनल्लि तनगॆ तपस्सिन उपदेशवन्नु नीडबेकॆंदु केळिकॊळ्ळुवुदु (10-18).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अनुज्ञॆयन्नु पडॆद अंबॆयु शाल्वनल्लिगॆ होगलु, अवनु अवळन्नु ऎष्टु हेळिदरू तिरस्करिसिदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +43,13 @@ title_full = "175 अम्बाका शाल्वके यहाँ ज�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'I then placed the matter before (my mother) Kali, otherwise called Gandhavati, as also all our counsellors, and also before our special and ordinary priests and then permitted, O king, the eldest of those maidens, Amva, to depart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “नराधिप! आग नानु काली सत्यवतिय, हागॆये मंत्रिगळु, द्विजरु मत्तु पुरोहितर अनुज्ञॆयन्नु पडॆदु आ हिरिय कन्यॆ अंबॆगॆ अनुज्ञॆयन्नित्तॆनु[^bmr_05_172_172_1].
+
+[^bmr_05_172_172_1]: ई विषयद कुरितु बाह्लीकनु भीष्मनिगॆ हेळिद मातुगळु मुंदॆ अनुशासन पर्वद अध्याय 44रल्लि बरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +91,13 @@ _भीष्मजी कहते हैं—_ नरेश्वर! तब 
 <details><summary>Ganguli</summary>
 
 Permitted by me, that maiden then went to the city of the ruler of the Salwas. And she had for her escort a number of old Brahmanas and was also accompanied by her own nurse. And having travelled the whole distance (between Hastinapura and Salwa's city), she approached king Salwa and said these words, 'I come, O thou of mighty arms, expectant of thee, O high-souled one! Unto her, however, O king, the lord of the Salwas said with a laughter, 'O thou of the fairest complexion, I no longer desire to make a wife of thee who wast to be wedded to another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्निंद अनुज्ञातळागि आ कन्यॆयु शाल्वपतिय पुरक्कॆ होदळु. होगुवाग अवळु वृद्ध द्विजरिंद रक्षितळागिद्दळु. अवळन्नु ओर्व दासियू अनुसरिसि होगिद्दळु. आ दूरवन्नु प्रयाणिसि नराधिपनन्नु तलुपिदळु.
+
+राज शाल्वन बळिहोगि अवळु ई मातुगळन्नाडिदळु: “महाबाहो! महाद्युते! निन्नन्नु बयसि नानु बंदिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +170,11 @@ Therefore, O blessed one, go back thither unto Bhishma's presence.
 I no longer desire thee that was forcibly ravished by Bhishma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! शाल्वपतियु मुगुळ्नगुत्ता अवळिगॆ हेळिदनु: “वरवर्णिनी! ई मॊदलु बेरॆयवनळागिद्दवळन्नु नन्न भार्यॆयन्नागिसिकॊळ्ळलु बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामब्रवीच्छाल्वपतिः स्मयन्निव विशाम्पते ।  
@@ -165,6 +194,11 @@ I no longer desire thee that was forcibly ravished by Bhishma.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भद्रे! पुनः आ भारतन बळि होगु. भीष्मनु बलात्करिसि करॆदुकॊंडु होदवळन्नु नानु इच्छिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -189,6 +223,11 @@ I no longer desire thee that was forcibly ravished by Bhishma.
 <details><summary>Ganguli</summary>
 
 Indeed, when Bhishma, having vanquished the kings, took thee away, thou didst go with him cheerfully.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महायुद्धल्लि पृथिवीपतिगळन्नु गॆद्दु निन्नन्नु करॆदुकॊंडु होगुवाग नीनु संतोषदिंदले अवनन्नु अनुसरिसि होगिद्दॆ. वरवर्णिनी! ई मॊदलु इन्नॊब्बनद्दागिरुववळन्नु नानु पत्नियन्नागि बयसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +256,11 @@ Indeed, when Bhishma, having vanquished the kings, took thee away, thou didst go
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नंतह विज्ञानगळन्नु तिळिदवनु मत्तु इतररिगॆ धर्मद आदेशवन्नु नीडुववनु हेगॆ ताने इन्नॊब्बन अरमनॆयन्नु प्रवेशिसिदवळन्नु स्वीकरिसियानु? भद्रे! कालवन्नु व्यर्थमाडबेड. निनगिष्टवादल्लिगॆ होगु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -247,6 +291,13 @@ Indeed, when Bhishma, having vanquished the kings, took thee away, thou didst go
 When having humiliated and vanquished all the kings of the earth, Bhishma took thee away, I no longer desire thee, O thou of the fairest complexion, for a wife,--thee that was to have been wedded to another! How can a king like myself, who is acquainted with all branches of knowledge and who lays down laws for the guidance of others, admit (into his abode) a woman who was to have been wedded to another? O blessed lady, go whithersoever thou wishest, without spending thy time in vain!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंगशरपीडितळाद अंबॆयु अवनिगॆ हेळिदळु: “महीपाल! हीगॆ हेळबेड! हागेनू नडॆदिल्ल.
+
+अमित्रकर्शन! भीष्मनु करॆदुकॊंडु होगुवाग नानु संतोषपट्टिरलिल्ल. अवनु पृथिवीपतिगळन्नु गॆद्दु बलात्कारवागि करॆदॊय्युत्तिरुवाग नानु अळुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्बा तमब्रवीद् राजन्ननङ्गशरपीडिता ।  
@@ -274,6 +325,11 @@ When having humiliated and vanquished all the kings of the earth, Bhishma took t
 Hearing these words of his, Amva then, O king, afflicted with the arrows of the god of love, addressed Salwa, saying, 'Say not so, O lord of the earth, for it is not so! O grinder of foes, cheerful I was not when taken away by Bhishma! He took me away by force, having routed all the kings, and I was weeping all the while. An innocent girl that I am and attached to thee, accept me, O lord of the Salwas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शाल्वपते! नन्नन्नु – ई बालॆ, भक्तॆ, अनागसळन्नु - प्रीतिसु! भक्तरन्नु परित्यजिसुवुदन्नु धर्मवॆंदु हेळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भजस्व मां शाल्वपते भक्तां बालामनागसम्।  
@@ -299,6 +355,11 @@ Hearing these words of his, Amva then, O king, afflicted with the arrows of the 
 The abandonment (by one) of those that are attached (to him) is never applauded in the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समरदिंद हिंजरियद गांगेयन सलहॆयन्नु केळि, अवनिंद अनुज्ञातळागि नानु निन्न मनॆगॆ बंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहमामन्त्र्य गाङ्गेयं समरेष्वनिवर्तिनम् ।  
@@ -318,6 +379,11 @@ The abandonment (by one) of those that are attached (to him) is never applauded 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आ महाबाहु भीष्मनादरो नन्नन्नु बयसुवुदिल्ल. तन्न तम्मनिगागि भीष्मनु इदन्नु माडिदनॆंदु नानु केळिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +408,11 @@ The abandonment (by one) of those that are attached (to him) is never applauded 
 <details><summary>Ganguli</summary>
 
 Having solicited Ganga's son who never retreats from battle, and having at last obtained his permission, I come to thee! Indeed, the mighty-armed Bhishma, O king, desireth me not! It hath been heard by me that his action (in this matter) hath been for the sake of his brother. My two sisters Amvika and Amvalika, who were abducted with me at the same time, have, O king, been bestowed by Ganga's son on his younger brother Vichitravirya!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! करॆदुकॊंड होद नन्न तंगियराद अंबिका-अंबालिकॆयरन्नु गांगेयनु तन्न तम्म विचित्रवीर्यनिगॆ कॊटिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +440,11 @@ Having solicited Ganga's son who never retreats from battle, and having at last 
 O lord of the Salwas, I swear, O tiger among men, by touching my own head that I have never thought of any other husband than thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शाल्वपते! पुरुषव्याघ्र! नन्न नॆत्तिय मेलॆ कैयिट्टु हेळुत्तिद्देनॆ - निन्नन्नु बिट्टु बेरॆ याव नरनन्नू नानु ऎंदू योचिसिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा शाल्वपते नान्यं वरं ध्यामि कथंचन।  
@@ -388,6 +464,11 @@ O lord of the Salwas, I swear, O tiger among men, by touching my own head that I
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! हिंदॆ इन्नॊब्बरवळागि नानु निन्न बळि बंदिल्ल. शाल्व! नन्न आत्मद मेलॆ आणॆयिट्टु सत्यवन्ने हेळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -412,6 +493,11 @@ O lord of the Salwas, I swear, O tiger among men, by touching my own head that I
 <details><summary>Ganguli</summary>
 
 I do not, O great king, come to thee as one who was to have been wedded to another!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशालाक्ष! राजेंद्र! तानागिये बंदिरुव, इदक्कू मॊदलु बेरॆयवरद्दागिरद, निन्न करुणॆयन्नु बयसुव कन्यॆ नन्नन्नु प्रीतिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +531,11 @@ I do not, O great king, come to thee as one who was to have been wedded to anoth
 I tell thee the truth, O Salwa, truly swearing by my soul! Take me, O thou of large eyes, me--a maiden come to thee of her own accord--one unbetrothed to another, one desirous of thy grace!' Although she spoke in this strain, Salwa, however, O chief of the Bharatas, rejected that daughter of the ruler of Kasi, like a snake casting off his slough. Indeed, although that king was earnestly solicited with diverse expressions such as these, the lord of the Salwas still did not, O bull of the Bharata race, manifest any inclination for accepting the girl.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! ई रीति अवळु मातनाडिदरू शाल्वनु काशीपतिय मगळन्नु हावु जीर्णवाद चर्मवन्नु हेगो हागॆ तॊरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामेवं भाषमाणां तु शाल्वः काशिपतेः सुताम्।  
@@ -464,6 +555,11 @@ I tell thee the truth, O Salwa, truly swearing by my soul! Take me, O thou of la
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! भरतर्षभ! ई रीति बहुविध मातुगळल्लि बेडिकॊंडरू शाल्वपतियु आ कन्यॆयल्लि आसक्तियन्नु तोरिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +586,11 @@ I tell thee the truth, O Salwa, truly swearing by my soul! Take me, O thou of la
 Then the eldest daughter of the ruler of Kasi, filled with anger, and her eyes bathed in tears, said these words with a voice choked with tears and grief, 'Cast off, O king, by thee, whithersoever I may go, the righteous will be my protectors, for truth is indestructible!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ काशिपतिय हिरिय मगळु कोपाविष्टळागि, कण्णीरु सुरिसि, कण्णीरु उद्वेगगळु तुंबिद ध्वनियल्लि हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा मन्युनाऽऽविष्टा ज्येष्ठा काशिपतेः सुता।  
@@ -509,6 +610,11 @@ Then the eldest daughter of the ruler of Kasi, filled with anger, and her eyes b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“विशांपते! निन्निंद त्यक्तळागि नानु ऎल्लॆल्लि होगुत्तेनो अल्लि संतरु नन्नन्नु रक्षिसुत्तारॆ. सत्यवन्ने हेळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -538,6 +644,11 @@ Then the eldest daughter of the ruler of Kasi, filled with anger, and her eyes b
 <details><summary>Ganguli</summary>
 
 "It thus, O thou of Kuru's race, that the lord of the Salwas rejected that maiden who addressed him in language such as this and who was sobbing in grief so tenderly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति मातनाडिदरू शाल्वराजनु करुणॆयिंद परिवेदिसुत्तिरुव अवळन्नु क्रूरनागि परित्यजिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -570,6 +681,11 @@ Then the eldest daughter of the ruler of Kasi, filled with anger, and her eyes b
 Go, go,--were the words that Salwa said unto her repeatedly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“होगु! होगु! सुश्रोणी! भीष्मनिगॆ हॆदरुत्तेनॆ. मत्तु नीनु भीष्मन स्वत्तु” ऎंदु शाल्वनु पुनः पुनः हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ गच्छेति तां शाल्वः पुनः पुनरभाषत।  
@@ -589,6 +705,11 @@ Go, go,--were the words that Salwa said unto her repeatedly.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दीर्घदर्शियल्लद शाल्वनु हीगॆ हेळलु अवळु दीनळागि कुररियंतॆ रोदिसुत्ता पुरदिंद हॊरबंदळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -625,6 +746,11 @@ Go, go,--were the words that Salwa said unto her repeatedly.
 I am in terror of Bhishma, O thou of fair hips, thou art Bhishma's capture!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! नगरदिंद हॊरडुवाग अवळु चिंतिसिदळु: “नन्नंतह विषम परिस्थितियल्लिरुव युवतियु भूमिय मेले इल्ल. बांधवरन्नु कळॆदुकॊंडिद्देनॆ. शाल्वनिंद निराकृतळागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निष्क्रामन्ती तु नगराच्चिन्तयामास दुःखिता।  
@@ -644,6 +770,11 @@ _भीष्मजी कहते हैं—_ राजन्! नगरस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु पुनः वारणसाह्वयक्कॆ होगलु शक्यळिल्ल. शाल्वनन्नु बयसिद कारणदिंद भीष्मनिंद अनुज्ञातळागिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -677,6 +808,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 "Bhishma said, 'Issuing out of the city, Amva reflected sorrowfully in this strain. 'There is not in the whole world a young woman in such a miserable plight as I! Alas, destitute of friends, I am rejected by Salwa also!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आहो! नन्नन्ने निंदिसले अथवा दुरासदनाद भीष्मनन्नु दूरले? अथवा नन्न स्वयंवरवन्नु आयोजिसिद मूढ तंदॆयन्नु दूरले?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुज्ञाता तु भीष्मेण शाल्वमुद्दिश्य कारणम्।  
@@ -701,6 +837,11 @@ Thus addressed by Salwa destitute of foresight, that maiden issued out of his ci
 <details><summary>Ganguli</summary>
 
 I cannot go back to the city named after an elephant, for I was permitted by Bhishma to leave that city, expectant of Salwa! Whom then shall I blame? Myself? Or, the invincible Bhishma?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ घोर युद्धवु नडॆयुत्तिरुवाग नानु भीष्मन रथदिंद कॆळगॆ हारि शाल्वनिगागि ओडि होगदे इद्दुदे नानु माडिद तप्पु. अदर फलवन्ने मूढळंतॆ नानु ईग अनुभविसबेकागिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -734,6 +875,11 @@ I cannot go back to the city named after an elephant, for I was permitted by Bhi
 <details><summary>Ganguli</summary>
 
 Or, that foolish father of mine who made arrangements for my self-choice? Perhaps, it is my own fault!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनिगॆ धिक्कार! नन्नन्नु ई रीति वीर्यशुल्कद स्त्रीपणवन्नागि इरिसिद नन्न मंद मूढचेतस तंदॆगॆ धिक्कार.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -770,6 +916,11 @@ Or, that foolish father of mine who made arrangements for my self-choice? Perhap
 Why did I not leap down before from Bhishma's car, when that fierce battle took place, for coming to Salwa? That I am so afflicted now, as if deprived of my senses, is the fruit of that omission of mine! Cursed be Bhishma! Cursed be my own wretched father of foolish understanding, who had arranged prowess to be my dower, sending me out as if I were a woman (disposed) for a consideration! Cursed be myself! Cursed be king Salwa himself and cursed be my creator too! Cursed be they through whose fault such great misery hath been mine! Human beings always suffer what is destined for them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ननगे धिक्कार! शाल्वराजनिगॆ धिक्कार! धातारनिगू धिक्कार! इवर दुर्नीतभावदिंद नानु ई अधिक आपत्तन्नु हॊंदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धिङ्‌मां धिक् शाल्वराजानं धिग् धातारमथापि वा।  
@@ -793,6 +944,11 @@ Why did I not leap down before from Bhishma's car, when that fierce battle took 
 <details><summary>Ganguli</summary>
 
 The cause, however, of my present affliction is Bhishma, the son of Santanu; I, therefore, see that at present my vengeance should fall upon him, either through ascetic austerities or by battle, for he is the cause of my woe!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मानवनु ऎंदू भाग्यवु कॊट्टिरुवुदन्नु पडॆयुत्तानॆ. आदरॆ भीष्म शांतनवनु नन्न कष्टगळन्नु तंदवरल्लि मुख्यनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -820,6 +976,11 @@ The cause, however, of my present affliction is Bhishma, the son of Santanu; I, 
 But what king is there that would venture to vanquish Bhishma in battle?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद तपस्सन्नु माडि अथवा युद्धवन्नु माडि भीष्मनॊंदिगॆ सेडु तीरिसिकॊळ्ळुवुदे सरियॆंदु तोरुत्तिदॆ. एकॆंदरॆ नन्न दुःखगळिगॆ अवने कारणनॆंदु ननगन्निसुत्तदॆ. आदरॆ याव महीपतियु ताने युद्धदल्लि भीष्मनन्नु जयिसलु मुंदॆ बरुत्तानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा भीष्मे प्रतिकर्तव्यमहं पश्यामि साम्प्रतम्।  
@@ -843,6 +1004,11 @@ But what king is there that would venture to vanquish Bhishma in battle?
 <details><summary>Ganguli</summary>
 
 Having settled this, she issued out of the city for repairing to an asylum of the high-souled ascetics of virtuous deeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ निश्चयिसि अवळु नगरदिंद हॊरबंदळु. पुण्यशील महात्म तापसर आश्रमवन्नु तलुपि अल्लि तापसरिंद परिवारितळागि रात्रियन्नु कळॆदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -896,6 +1062,11 @@ The night she stayed there, surrounded by those ascetics.
 And that lady of sweet smiles told those ascetics, O Bharata, all that had happened to herself with the minutest details, O mighty-armed one, about her abduction, and her rejection by Salwa.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! महाबाहो! तनगॆ नडॆदुदॆल्लवन्नू - अपहरण, बिडुगडॆ मत्तु शाल्वनिंद तिरस्कृतळादुदु - ऎल्लवन्नू विस्तारवागि एनन्नू बिडदे आ शुचिस्मितॆयु अवरिगॆ हेळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचख्यौ च यथावृत्तं सर्वमात्मनि भारत।  
@@ -920,6 +1091,11 @@ And that lady of sweet smiles told those ascetics, O Bharata, all that had happe
 <details><summary>Ganguli</summary>
 
 "There lived in that asylum an eminent Brahmana of rigid vows, and his name was Saikhavatya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अल्लि शैखावत्यद महान् ब्राह्मण, संशितव्रत, तपोवृद्ध, शास्त्र-अरण्यकगळ गुरुविद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -958,6 +1134,11 @@ And that lady of sweet smiles told those ascetics, O Bharata, all that had happe
 Endued with ascetic merit of a high order, he was a preceptor of the scriptures and the Aranyakas. And the sage Saikhavatya, of great ascetic merit, addressed that afflicted maiden, that chaste girl sighing heavily in grief, and said, 'If it hath been so, O blessed lady, what can high-souled ascetics residing in their (woody) retreats and engaged in penances do?' That maiden, however, O king, answered him, saying, 'Let mercy be shown to me; I desire a life in the woods, having renounced the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्वि मुनि शैखावत्यनु आर्तळाद, बिसियुसिरु बिडुत्तिद्द, सती, बालकि, दुःखशोकपरायणॆगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तां तामाह स मुनिः शैखावत्यो महातपाः।  
@@ -983,6 +1164,11 @@ Endued with ascetic merit of a high order, he was a preceptor of the scriptures 
 I will practise the severest of ascetic austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भद्रे! हीगिरुवाग आश्रमदल्लिरुव महाभाग तपोनित्य महात्म तपस्विगळादरो एनु माडलु शक्यरु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गते तु किं भद्रे शक्यं कर्तुं तपस्विभिः।  
@@ -1002,6 +1188,11 @@ I will practise the severest of ascetic austerities.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवळु अवनिगॆ हेळिदळु: “ननगॆ अनुग्रहवन्नु माडबेकु. नानु प्रव्राजितळागलु बयसुत्तेनॆ. दुश्चर तपस्सन्नु तपिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1033,6 +1224,11 @@ I will practise the severest of ascetic austerities.
 All that I now suffer is certainly the fruit of those sins that I had committed from ignorance in my former life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन देहगळल्लिरुवाग नानु मूढ कर्मगळन्नु माडिद्दिरबहुदु. माडिद पापगळिगॆ ई फलवु दॊरकिदॆ ऎन्नुवुदु खंडित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयैव यानि कर्माणि पूर्वदेहे तु मूढया।  
@@ -1058,6 +1254,11 @@ All that I now suffer is certainly the fruit of those sins that I had committed 
 I do not venture to go back to my relatives, ye ascetics, rejected and cheerless that I am knowing that I have been humiliated by Salwa! Ye that have washed away your sins, godlike as ye are, I desire that ye should instruct me in ascetic penance!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तापसरे! शाल्वनिंद तन्नवळॆंदु हेळिसिकॊळ्ळदे, समाधानवन्नु पडॆयदे, निराकृतळागि नन्नवर बळि पुनः होगलु बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नोत्सहे तु पुनर्गन्तुं स्वजनं प्रति तापसाः।  
@@ -1077,6 +1278,11 @@ I do not venture to go back to my relatives, ye ascetics, rejected and cheerless
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कल्मशविल्लदवरे! तपस्सिन कुरितु उपदेशवन्नु पडॆयलु बयसुत्तेनॆ. देवसंकाशराद नीवु ननगॆ कृपरागबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1108,6 +1314,11 @@ I do not venture to go back to my relatives, ye ascetics, rejected and cheerless
 Oh, let mercy be shown to me!' Thus addressed, that sage then comforted the maiden by examples and reasons borrowed from the scriptures. And having consoled her thus, he promised, with the other Brahmanas, to do what she desired.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आ कन्यॆगॆ आश्वासनॆयन्नित्तनु. दृष्टांत, आगम, कारणगळिंद संतविसिदनु. द्विजरॊंदिगॆ कार्यवन्नु माडुत्तेवॆंदु प्रतिज्ञॆगैदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तामाश्वासयत् कन्यां दृष्टान्तागमहेतुभिः।  
@@ -1117,6 +1328,16 @@ Oh, let mercy be shown to me!' Thus addressed, that sage then comforted the maid
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब शैखावत्य मुनिने लौकिक दृष्टान्तों, शास्त्रीय वचनों तथा युक्तियोंद्वारा उस कन्याको आश्वासन देकर धैर्य बँधाया और ब्राह्मणोंके साथ मिलकर उसके कार्य-साधनके लिये प्रयत्न करनेकी प्रतिज्ञा की॥४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि शैकावत्यांबासंवाददल्लि नूराऎप्पत्मूरनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि अंबोऽपाख्यान पर्वदल्लि नूराऎप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

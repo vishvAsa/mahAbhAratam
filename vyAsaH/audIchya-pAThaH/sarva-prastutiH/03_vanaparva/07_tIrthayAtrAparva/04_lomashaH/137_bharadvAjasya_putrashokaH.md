@@ -14,6 +14,11 @@ title_full = "137 भरद्वाजका पुत्रशोकसे व
 
 भरद्वाजका पुत्रशोकसे विलाप करना, रैभ्यमुनिको शाप देना एवं स्वयं अग्निमें प्रवेश करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मगन मरणद विषयवन्नु तिळिदु दुःखितनाद भरद्वाजनु अग्नियन्नु प्रवेशिसिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "137 भरद्वाजका पुत्रशोकसे व
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'O son of Kunti, Bharadwaja returned to his hermitage after performing the ritual duties of the day, and having collected the sacrificial fuel. And because his son had been slain, the sacrificial fires which used to welcome him everyday, did not on that day come forward to welcome him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “कौंतेय! भरद्वाजनादरो स्वाध्याय आह्नीकगळन्नु पूरैसि समित्तिन कट्टन्नु हॊत्तु तन्न आश्रमवन्नु प्रवेशिसिदनु.
+
+इदक्कू हिंदॆ अवनन्नु नोडिद कूडले ऎद्दु निल्लुव अग्निगळॆल्लवू इंदु अवन मगनु हतनादुदरिंद अवनन्नु स्वागतिसलु ऎद्दु निल्ललिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +91,11 @@ _लोमशजी कहते हैं—_ कुन्तीनन्दन
 And marking this change in the Agnihotra, the great sage asked the blind Sudra warder seated there, saying, 'Why is it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निहोत्रदल्लि ई रीतिय व्यत्यासवन्नु गमनिसिद आ महातपस्वियु आ कुरुडु शूद्र मनॆकावलिनवनन्नु केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैकृतं त्वग्निहोत्रे स लक्षयित्वा महातपाः।  
@@ -104,6 +121,13 @@ And marking this change in the Agnihotra, the great sage asked the blind Sudra w
 <details><summary>Ganguli</summary>
 
 O Sudra, that the fires rejoice not at sight of me? Thou too dost not rejoice as is thy wont. Is it all well with my hermitage? I hope that my son of little sense had not gone to the sage Raivya. Answer speedily, O Sudra, all these questions of mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“शूद्र! नन्नन्नु नोडि ई अग्निगळु एकॆ स्वागतिसुत्तिल्ल? नीनू कूड हिंदिनंतिल्ल. आश्रमदल्लि ऎल्लवू क्षेम ताने?
+
+अल्पबुद्धिय नन्न आ मगनु रैभ्यनल्लिगॆ होगलिल्ल ताने? ननगॆ बेगनॆ हेळु. नन्न मनस्सु सुखदिंदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +162,11 @@ O Sudra, that the fires rejoice not at sight of me? Thou too dost not rejoice as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रनु हेळिदनु: “निन्न मंदचेतस मगनु रैभ्यनल्लिगॆ होद. आदुदरिंदले अवनु बलवंतनाद राक्षसनिंद कॊल्लल्पट्टु बिद्दिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रैभ्यं यातो नूनमयं पुत्रस्ते मन्दचेतनः।  
@@ -168,6 +197,11 @@ _शूद्र बोला—_ भगवन्! अवश्य ही आप
 <details><summary>Ganguli</summary>
 
 My mind misgiveth me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूलवन्नु हिडिद राक्षसनु अवनन्नु अग्न्यागारद वरॆगॆ बॆन्नट्टि बंद मत्तु नानु निन्न मगनन्नु नन्न तोळुगळिंद बागिलल्लिये तडॆदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -206,6 +240,11 @@ My mind misgiveth me.'
 The Sudra said, 'Thy son of little sense had gone to the sage Raivya, and therefore it is that lie lieth prostrate (on the ground), having been slain by a powerful demon. Being attacked by the Rakshasa, holding a spear, he attempted to force his way into this room, and I therefore barred his way with my arms. Then desirous of having water in an unclean state, as he stood hopeless, he was slain by the vehement Rakshasa, carrying a spear in his hand.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा अशुचियागिद्दु नीरन्नु हुडुकुत्तिद्द अवनन्नु आग जोरागि ओडिबंद आ राक्षसनु हिडिदिद्द शूलदिंद अवनन्नु मुगिसिदनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स विहताशोऽत्र जलकामोऽशुचिर्ध्रुवम्।  
@@ -229,6 +268,11 @@ The Sudra said, 'Thy son of little sense had gone to the sage Raivya, and theref
 <details><summary>Ganguli</summary>
 
 On hearing from the Sudra of this great calamity, Bharadwaja, sorely afflicted with grief, began to lament, embracing his dead son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “शूद्रन आ विप्रिय मातुगळन्नु केळिद भरद्वाजनु तीरिहोगिद्द मगनन्नु हिडिदॆत्ति बहळ दुःखितनागि रोदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +310,11 @@ On hearing from the Sudra of this great calamity, Bharadwaja, sorely afflicted w
 And he said, 'O my son, it is for the good of the Brahmanas that thou didst practise penances, with the intention that the Vedas unstudied by any Brahmana whatever might be manifest unto thee. Thy behaviour towards the Brahmanas had always been for their good, and thou hadst also been innocent in regard to all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“द्विजरिगॆ अध्ययन माडदे वेदगळु प्रकटवागलि ऎंदु ब्राह्मणरिगोस्करवागि नीनु तपस्सन्नु तपिसलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां किलार्थाय ननु त्वं तप्तवांस्तपः।  
@@ -289,6 +338,11 @@ _भरद्वाजने कहा—_ बेटा! तुमने ब्�
 <details><summary>Ganguli</summary>
 
 But, alas! (at last) thou didst lapse into rudeness. I had prohibited thee, O my son, from visiting the residence of Raivya; but alas! to that very hermitage, (destructive to thee) as the god of death himself, Yama, didst thou repair.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ नीनु महात्म ब्राह्मणर कल्याणक्कागिये नडॆदुकॊंडॆ. सर्व भूतगळिगू नीनु तप्पितस्थनॆंदिरलिल्ल. हागिद्दरू कर्कशत्ववन्नु निन्नदागिसिकॊंडॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +372,13 @@ But, alas! (at last) thou didst lapse into rudeness. I had prohibited thee, O my
 Evil-minded is that man, who, (knowing that I am an old man), and also that (Yavakri) was my only son, had given way to wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगने! रैभ्यन मनॆय बळि सुळियबेडॆंदु नानु निषेदिसिद्दॆ. आदरू नीनु कालांतक यमनंतिरुव आ क्षुद्रनल्लिगॆ होदॆ.
+
+आ महातेजस्वि परमदुर्मतियु वृद्धनाद ननगॆ नीनॊब्बने मगनॆंदु तिळिदिद्दरू कोपक्कॆ वशनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिषिद्धो मया तात रैभ्यावसथदर्शनात्।  
@@ -339,6 +400,11 @@ Evil-minded is that man, who, (knowing that I am an old man), and also that (Yav
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रैभ्यन कॆलसदिंदागि ई पुत्रशोकवु ननगॆ प्राप्तवायितु. पुत्रनु मृतनादनॆंदु नानु ई भूमियल्लिये बहळ इष्टवाद ई प्राणवन्ने तॊरॆयुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +429,11 @@ Evil-minded is that man, who, (knowing that I am an old man), and also that (Yav
 <details><summary>Ganguli</summary>
 
 It is through the agency of Raivya that I have sustained the loss of my child. Without thee, O my son, I shall give up my life, the most precious thing in the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हेगॆ नानु पुत्रशोकदिंद दुःखितनागि ई देहवन्नु तॊरॆयुत्तेनो हागॆ रैभ्यनु तन्न हिरिय मगन हिंसॆयिंदागि शीघ्रदल्लिये सावन्नु हॊंदुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -401,6 +472,11 @@ It is through the agency of Raivya that I have sustained the loss of my child. W
 In grief for the death of my son, I renounce my life; but this I say that Raivya's eldest son shall in a short time kill him although he be innocent. Blessed are those to whom children have never been born, for they lead a happy life, without having to experience the grief (incident to the death of a child).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मक्कळे हुट्टिल्लद जनरु सुखिगळु. अंथवरु पुत्रशोकवन्नु हॊंददे यथासुखवागि होगुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखिनो वै नरा येषां जात्या पुत्रो न विद्यते।  
@@ -426,6 +502,11 @@ In grief for the death of my son, I renounce my life; but this I say that Raivya
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति पुत्रन साविन शोकदिंद तुंबा व्याकुल मनस्कनागि यारु तानॆ पापतरनागिरुव तन्न मित्रनिगॆ शपिसुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -458,6 +539,11 @@ In grief for the death of my son, I renounce my life; but this I say that Raivya
 Who in this world can be more wicked than those who from affliction, and deprived of their sense by sorrow consequent upon the death of a child, curse even their dearest friend! I found my son dead, and, therefore, have cursed my dearest friend. Ah! what second man can there be in this world, destined to suffer so grievous a misfortune!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तिरुव मगनन्नु कंडॆनु मत्तु नन्न श्रेष्ठ सखनन्नु शपिसिदॆनु. ई रीतिय आपत्तु इन्नु यारिगॆ ताने बरुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परासुश्च सुतो दृष्टः शप्तश्चेष्टः सखा मया।  
@@ -488,6 +574,11 @@ Who in this world can be more wicked than those who from affliction, and deprive
 Having lamented long Bharadwaja cremated his son and then himself entered into a full-blazing fire.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ बहुविधदल्लि विलपिसि भरद्वाजनु तन्न मगनन्नु सुट्टनु मत्तु नंतर चॆन्नागि उरियुत्तिरुव बॆंकियन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विलप्यैवं बहुविधं भरद्वाजोऽदहत् सुतम्।  
@@ -497,6 +588,11 @@ Having lamented long Bharadwaja cremated his son and then himself entered into a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _लोमशजी कहते हैं—_ युधिष्ठिर! इस तरह भाँति-भाँतिके विलाप करके भरद्वाजने अपने पुत्रका दाह-संस्कार किया। तत्पश्चात् स्वयं भी वे जलती आगमें प्रवेश कर गये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि यवक्रीतोपख्यानदल्लि नूरामूवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

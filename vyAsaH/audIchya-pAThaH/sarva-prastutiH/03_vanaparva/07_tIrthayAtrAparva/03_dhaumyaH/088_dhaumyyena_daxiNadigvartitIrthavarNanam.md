@@ -14,6 +14,11 @@ title_full = "088 धौम्यमुनिके द्वारा दक्
 
 धौम्यमुनिके द्वारा दक्षिण दिशावर्ती तीर्थोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धौम्यनु युधिष्ठिरनिगॆ दक्षिणदिक्किनल्लिरुव तीर्थक्षेत्रगळ कुरितु हेळिदुदु (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "088 धौम्यमुनिके द्वारा दक्
 <details><summary>Ganguli</summary>
 
 "Dhaumya continued, 'Listen, O Bharata, I shall now narrate to thee in detail according to my knowledge, the sacred tirthas of the south.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धौम्यनु हेळिदनु: “भारत! ईग केळु. दक्षिणदल्लिरुव पुण्य तीर्थगळ कुरितु ननगॆ तिळिदष्टन्नु विस्तारवागि हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _धौम्यजी कहते हैं—_ भरतवंशी यु�
 <details><summary>Ganguli</summary>
 
 In that quarter lieth the sacred and auspicious river Godavari, full of water abounding in groves and frequented by ascetics.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दिक्किनल्लि पुण्य नदि गोदावरिय कुरितु हेळुत्तारॆ. बहळष्टु कडॆगळल्लि निंतु, बहळष्टु कवलुगळागि हरियुव आ नदियन्नु तापसिगळु अनुसरिसुत्तारॆ. मृगपक्षिगळ संकीर्णगळिंद मत्तु तापसिगळ आश्रमगळिंद अलंकरिसल्पट्ट वेण्णा मत्तु भीमरथि ई ऎरडु नदिगळु पापभयवन्नु होगलाडिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +129,11 @@ In that direction also are the rivers Venna and Bhimarathi, both capable of dest
 In that region also, O bull of the Bharata race, is the tirtha of the royal ascetic, Nriga viz., the river Payoshni, which is delightful and full of waters and visited by Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अल्लि राजर्षि नृगन नदि, रम्यतीर्थ, तुंबा नीरिरुव, द्विजरु सेविसुव पयोष्णियिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजर्षेस्तस्य च सरिन्नृगस्य भरतर्षभ।  
@@ -142,6 +162,13 @@ In that region also, O bull of the Bharata race, is the tirtha of the royal asce
 <details><summary>Ganguli</summary>
 
 There the illustrious Markandeya, of high ascetic merit sang the praises in verse of king Nriga's line! We have heard respecting the sacrificing king Nriga that which really took place while he was performing a sacrifice in the excellent tirtha called Varaha on the Payoshni. In that sacrifice Indra became intoxicated with quaffing the Soma, and the Brahmanas, with the gifts they received. The water of the Payoshni, taken up (in vessel), or flowing along the ground, or conveyed by the wind, can cleanse a person from whatever sins he may commit till the day of his death. Higher than heaven itself, and pure, and created and bestowed by the trident-bearing god, there in that tirtha is an image of Mahadeva beholding which a mortal goeth to the region of Siva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये महायोगि महातपस्वि मार्कंडेयनु धरणीपति नृगन कुरितागि जगत्ते पठिसुव ई गाथवन्नु हेळिद्दनु:
+
+“नृगन यागदल्लि इंद्रनु सोमवन्नु कुडिदु मत्तु द्विजरु अवन दक्षिणॆयन्नु पडॆदु अमलेरिदरु ऎंदु बरी केळिद्दल्ल, प्रत्यक्षवागि नोडिद्देनॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +251,11 @@ Placing on one scale Ganga and the other rivers with their waters, and on the ot
 Then, O foremost of the Bharata race, on the mountain called Varunasrotasa is the sacred and auspicious wood of Mathara abounding in fruits and roots, and containing a sacrificial stake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! वरुणस्रोत गिरिय मेलॆ पुण्यकर, मंगळकर, मत्तु तुंबा मूलिकॆ फलगळिंदॊडगूडिद माठर ऎन्नुव वनवू यूपवू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माठरस्य वनं पुण्यं बहुमूलफलं शिवम्।  
@@ -249,6 +281,11 @@ Then, O foremost of the Bharata race, on the mountain called Varunasrotasa is th
 Then, O king, it is said that in the region on the north of the Praveni, and about the sacred asylum of Kanwa, are many woody retreats of ascetics.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रवेणिय उत्तर भागदल्लि मत्तु कण्वन पुण्याश्रमदल्लि तापसरु वासिसुव अरण्यगळिवॆ ऎंदु हेळुवुदन्नु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवेण्युत्तरमार्गे तु पुण्ये कण्वाश्रमे तथा।  
@@ -272,6 +309,11 @@ Then, O king, it is said that in the region on the north of the Praveni, and abo
 <details><summary>Ganguli</summary>
 
 And, O child, in the tirtha called Surparaka are two sacrificial platforms of the illustrious Jamadagni, called Pashana and Punaschandra, O Bharata!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगु! भारत! शूर्पारकदल्लि महात्म जमदग्निय रम्यवाद पाषाण तीर्थ मत्तु पुरश्चंद्रगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +349,11 @@ And, O child, in the tirtha called Surparaka are two sacrificial platforms of th
 And, O son of Kunti, in that spot is the tirtha called Asoka abounding in woody retreats of ascetics. And, O Yudhishthira, in the country of the Pandyas are the tirthas named Agastya and Varuna! And, O bull among men, there, amongst the Pandavas, is the tirtha called the Kumaris. Listen, O son of Kunti, I shall now describe Tamraparni. In that asylum the gods had undergone penances impelled by the desire of obtaining salvation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! युधिष्ठिर! नरर्षभ! मर्त्यदेशदल्लि बहु आश्रमगळिंदॊडगूडिद अशोकतीर्थ, पांड्यदेशदल्लि अगस्त्य मत्तु वारुण तीर्थगळु, मत्तु अदे पांड्यदेशदल्लि पुण्य कुमारियरु इद्दारॆ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अशोकतीर्थं तत्रैव कौन्तेय बहुलाश्रमम्।  
@@ -339,6 +386,11 @@ And, O son of Kunti, in that spot is the tirtha called Asoka abounding in woody 
 In that region also is the lake of Gokarna which is celebrated over the three worlds, hath an abundance of cool waters, and is sacred, auspicious, and capable, O child, of producing great merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! ईग ताम्रपर्णिय कुरितु हेळुत्तेनॆ. केळु. अल्लि देवतॆगळु महदिच्छॆयन्नु साधिसलु तपस्सन्नु तपिसिदरु. भारत! मगू! अदे तण्णीरिन, तुंबा नीरिरुव, पुण्यवू मंगळकरवू आद गोकर्णवॆंदु मूरु लोकगळल्लि विख्यातवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र देवैस्तपस्तप्तं महदिच्छद्भिराश्रमे ।  
@@ -369,6 +421,11 @@ In that region also is the lake of Gokarna which is celebrated over the three wo
 That lake is extremely difficult of access to men of unpurified souls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये तम्म आत्मवन्नु पळगिसदे इद्दवरिगॆ होगलु कष्टवागुव सरोवरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शीततोयो बहुजलः पुण्यस्तात शिवः शुभः।  
@@ -394,6 +451,11 @@ That lake is extremely difficult of access to men of unpurified souls.
 Near to that tirtha is the sacred asylum of Agastya's disciple, the mountain Devasabha, which abounds in trees and grass, and fruits and roots.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये देवसभ गिरियल्लि अगस्त्यन शिष्य तृणसोमाग्निय फलमूल समृद्ध पुण्याश्रमविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वृक्षतृणाद्यैश्च सम्पन्नः फलमूलवान्।  
@@ -417,6 +479,11 @@ Near to that tirtha is the sacred asylum of Agastya's disciple, the mountain Dev
 <details><summary>Ganguli</summary>
 
 And there also is the Vaiduryya mountain, which is delightful abounding in gems and capable of bestowing great merit. There on that mountain is the asylum of Agastya abounding in fruits and roots and water.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि श्रीमंत, मणिमय, मंगळकर वैडूर्यपर्वत मत्तु बहळष्टु फलमूल मत्तु नीरिनिंदॊडगूडिद अगस्त्याश्रमगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +517,11 @@ And there also is the Vaiduryya mountain, which is delightful abounding in gems 
 "I shall now, O lord of men, describe the sacred spots, and asylums, and rivers and lakes belonging to the Surashtra country!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! ईग नानु सुराष्ट्रदल्लिरुव पुण्यस्थळगळु, आश्रमगळु, नदिगळु, गिरिगळु, मत्तु सरोवरगळ कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुराष्ट्रेष्वपि वक्ष्यामि पुण्यान्यायतनानि च।  
@@ -473,6 +545,11 @@ And there also is the Vaiduryya mountain, which is delightful abounding in gems 
 <details><summary>Ganguli</summary>
 
 O Yudhishthira, the Brahmanas say that on the sea-coast is the Chamasodbheda, and also Prabhasa, that tirtha which is much regarded by the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! विप्ररु अल्लिरुव चमसोन्मज्जन मत्तु समुद्र तीरदल्लिरुव मूवत्तु देवतॆगळ तीर्थ प्रभासद कुरितु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +577,11 @@ O Yudhishthira, the Brahmanas say that on the sea-coast is the Chamasodbheda, an
 There also is the tirtha called Pindaraka, frequented by ascetics and capable of producing great merit. In that region is a mighty hill named Ujjayanta which conduceth to speedy success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि तापसिगळु नडॆदुकॊळ्ळुव पिंडारक ऎंब हॆसरिन शुभ प्रदेशवू क्षिप्रवागि सिद्धियन्नु कॊडुव उज्जयंत गिरियू इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र पिण्डारकं नाम तापसाचरितं शिवम्।  
@@ -523,6 +605,11 @@ There also is the tirtha called Pindaraka, frequented by ascetics and capable of
 <details><summary>Ganguli</summary>
 
 Regarding it the celestial Rishi Narada of great intelligence hath recited an ancient sloka. Do thou listen to it, O Yudhishthira!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! अल्लि हिंदॆ देवर्षिगळल्लि हिरिय नारदनु हेळिद श्लोकवॊंदिदॆ, केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -556,6 +643,11 @@ Regarding it the celestial Rishi Narada of great intelligence hath recited an an
 By performing austerities on the sacred hill of Ujjayanta in Surashtra, that abounds in birds and animals, a person becometh regarded in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सुराष्ट्रदल्लिरुव मृगपक्षिगळु वासिसुव उज्जयंतद मेलॆ तन्न देहवन्नु दंडिसि तपस्सन्नाचरिसुववनु स्वर्गदल्लि मॆरॆयुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्ये गिरौ सुराष्ट्रेषु मृगपक्षिनिषेविते।  
@@ -586,6 +678,11 @@ By performing austerities on the sacred hill of Ujjayanta in Surashtra, that abo
 There also is Dwaravati, producing great merit, where dwelleth the slayer of Madhu, who is the Ancient one in embodied form, and eternal virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये पुराणगळल्लि हेळिरुव साक्षाद्देव सनातन धर्म मधुसूदननु वासिसुव पुण्य द्वारवतियिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्या द्वारवती तत्र यत्रासौ मधुसूदनः।  
@@ -614,6 +711,11 @@ There also is Dwaravati, producing great merit, where dwelleth the slayer of Mad
 <details><summary>Ganguli</summary>
 
 Brahmanas versed in the Vedas, and persons acquainted with the philosophy of the soul say that the illustrious Krishna is eternal Virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदविद विप्ररु मत्तु आध्यात्मवन्नु तिळिद जनरु महात्म कृष्णने सनातन धर्मवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -649,6 +751,13 @@ Brahmanas versed in the Vedas, and persons acquainted with the philosophy of the
 Govinda is said to be the purest of all pure things, the righteous of the righteous and the auspicious of the auspicious. In all the three worlds, He of eyes like lotus-leaves is the God of gods, and is eternal. He is the pure soul and the active principle of life, is the Supreme Brahma and is the lord of all. That slayer of Madhu, Hari of inconceivable soul, dwelleth there!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंदने पवित्ररल्लि परम पवित्रनॆंदू, पुण्यगळल्लि पुण्यनॆंदू, मंगळगळल्लि मंगळनॆंदु हेळुत्तारॆ.
+
+मूरु लोकगळिगू देवदेव, सनातन, पुंडरीकाक्ष, हरि, अचिंत्यात्म मधुसूदननु अल्लिये वासिसुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पवित्राणां हि गोविन्दः पवित्रं परमुच्यते।  
@@ -661,6 +770,11 @@ Govinda is said to be the purest of all pure things, the righteous of the righte
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भगवान् गोविन्द पवित्रोंको भी पावन करनेवाले परम पवित्र कहे जाते हैं। वे पुण्योंके भी पुण्य और मंगलोंके भी मंगल हैं। कमलनयन देवाधिदेव सनातन श्रीहरि अविनाशी परमात्मा, व्ययात्मा (क्षरपुरुष), क्षेत्रज्ञ और परमेश्वर हैं। वे अचिन्त्यस्वरूप भगवान् मधुसूदन वहीं द्वारकापुरीमें विराजमान हैं॥२६-२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि धौम्यतीर्थयात्रा ऎन्नुव ऎंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

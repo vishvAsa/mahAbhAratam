@@ -14,6 +14,11 @@ title_full = "222 सह नामक अग्निका जलमें प�
 
 सह नामक अग्निका जलमें प्रवेश और अथर्वा अंगिराद्वारा पुनःउनका प्राकट्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अग्नियु नीरन्नु प्रवेशिसिदुदु, पुनः अथर्वांगिरसन मूलक प्रकटवादुदु (1-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "222 सह नामक अग्निका जलमें प�
 <details><summary>Ganguli</summary>
 
 Markandeya continued, "Mudita, the favourite wife of the fire Swaha, used to live in water. And Swaha who was the regent of the earth and sky beget in that wife of his a highly sacred fire called Advanta. There is a tradition amongst learned Brahmanas that this fire is the ruler and inner soul of all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आपन परम प्रियॆ भार्यॆ मुदिताळु भूपतियू भुवभर्तनू परमनू आद पावकनिगॆ जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -60,6 +70,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई अग्नियु ऎल्ल भूतगळ ऒडॆयनॆंदू, आत्मनॆंदू, भुवनवन्नु पालिसुववनॆंदू द्विजरु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -97,6 +112,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 He is worshipful, resplendent and the lord of all the great Bhutas here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ भगवान् पावकनु महातेजस्वि. इल्लिरुव ऎल्ल भूतगळ पति मत्तु नित्यवू संचरिसुववनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महतां चैव भूतानां सर्वेषामिह यः पतिः।  
@@ -127,6 +147,11 @@ He is worshipful, resplendent and the lord of all the great Bhutas here.
 And that fire, under the name of Grihapati, is ever worshipped at all sacrifices and conveys all the oblations that are made in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अग्नियु गृहपति ऎंब हॆसरिनल्लि नित्यवू यज्ञगळल्लि पूजिसल्पडुत्तानॆ. मत्तु आ पावकनु ई लोकद ऎल्ल आहुतिगॊंड हव्यगळन्नू कॊंडॊय्युत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निर्गृहपतिर्नाम नित्यं यज्ञेषु पूज्यते।  
@@ -155,6 +180,11 @@ And that fire, under the name of Grihapati, is ever worshipped at all sacrifices
 <details><summary>Ganguli</summary>
 
 That great son of Swaha--the great Adbhuta fire is the soul of the waters and the prince and regent of the sky and the lord of everything great.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आपन गर्भदल्लि हुट्टिद आ महाद्भुत महाभाग पुत्रनु भूपतियॆंदु भुवनपालकनॆंदू पुनः महत्तनॆंदू करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +223,11 @@ That great son of Swaha--the great Adbhuta fire is the soul of the waters and th
 His (son), the Bharata fire, consumes the dead bodies of all creatures. His first Kratu is known as Niyata at the performance of the Agnishtoma sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मग अग्नि भरतनु मृत भूतगळन्नु दहिसुत्तानॆ. अग्निष्टोमदल्लि अवन श्रेष्ठवाद क्रतुवु नडॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दहन् मृतानि भूतानि तस्याग्निर्भरतोऽभवत्।  
@@ -228,6 +263,11 @@ His (son), the Bharata fire, consumes the dead bodies of all creatures. His firs
 That powerful prime fire (Swaha) is always missed by the gods, because when he sees Niyata approaching him he hides himself in the sea from fear of contamination.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नियतनु बरुत्तिरुवुदन्नु नोडि भयदिंद अवनु समुद्रवन्नु प्रवेशिसिदनु. मार्गदल्लि ऎल्ल दिक्कुगळल्लि हुडुकिदरू देवतॆगळिगॆ अवनु दॊरकलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वह्निः प्रथमो नित्यं देवैरन्विष्यते प्रभुः।  
@@ -256,6 +296,11 @@ That powerful prime fire (Swaha) is always missed by the gods, because when he s
 <details><summary>Ganguli</summary>
 
 Searching for him in every direction, the gods could not (once) find him out and on beholding Atharvan the fire said to him, 'O valiant being, do thou carry the oblations for the gods! I am disabled from want of strength. Attaining the state of the red-eyed fire, do thou condescend to do me this favour!' Having thus advised Atharvan, the fire went away to some other place. But his place of concealment was divulged by the finny tribe. Upon them the fire pronounced this curse in anger, 'You shall be the food of all creatures in various ways.' And then that carrier of oblations spoke unto Atharvan (as before). Though entreated by the gods, he did not agree to continue carrying their oblations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अथर्वण अग्नियन्नु नोडि अवनन्नु केळिदरु: “वीर! नीनु देवतॆगळ हव्यवन्नु कॊंडॊय्युत्तीया? नानु दुर्बलनागिद्देनॆ! अथर्वन्! कॆंपुकण्णिनवन बळि होगु! ननगॆ प्रियवादुदन्नु माडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +364,11 @@ Searching for him in every direction, the gods could not (once) find him out and
 He then became insensible and instantly gave up the ghost. And leaving his material body, he entered into the bowels of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथर्वणनिगॆ हीगॆ हेळि अग्नियु बेरॆ कडॆ हॊरटु होदनु. आदरॆ अवन इरुविकॆयन्नु मीनुगळु हेळिदवु. आग अग्नियु कृद्धनागि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रेष्य चाग्निरथर्वाणमन्यं देशं ततोऽगमत्।  
@@ -353,6 +403,13 @@ He then became insensible and instantly gave up the ghost. And leaving his mater
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“विविध रीतिगळल्लि शरीरिगळ आहारवागिरि!” अथर्वणनिगू कूड हव्यवाहननु ई मातुगळन्नाडिदनु.
+
+देवतॆगळ मातुगळिंद तुंबा ऒत्तायिसल्पट्टरू कूड अवनु हविस्सन्नु कॊंडॊय्यलिल्ल. आग अवनु ऎल्ल शरीरवन्नू तॊरॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथर्वाणं तथा चापि हव्यवाहोऽब्रवीद् वचः ॥ ११ ॥  
@@ -384,6 +441,11 @@ He then became insensible and instantly gave up the ghost. And leaving his mater
 <details><summary>Ganguli</summary>
 
 Coming into contact with the earth, he created the different metals.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु शरीरवन्नु तॊरॆदु भूमियन्नु प्रवेशिसिदनु. भूमिय स्पर्षदल्लि बंदु अवनु विविध रीतिय अतीव खनिजगळन्नु सृष्टिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,6 +489,11 @@ Coming into contact with the earth, he created the different metals.
 Force and scent arose from his pus; the Deodar pine from his bones; glass from his phlegm; the Marakata jewel from his bile; and the black iron from his liver. And all the world has been embellished with these three substances (wood, stone and iron). The clouds were made from his nails, and corals from his veins. And, O king, various other metals were produced from his body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन तेजस्सिनिंद सुगंधवू, अस्तिगळिंद देवदारुवू, कफदिंद स्पटिकवू मत्तु पित्तदिंद मरकतवू आदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूयात् स गन्धं तेजश्च अस्थिभ्यो देवदारु च।  
@@ -446,6 +513,11 @@ Force and scent arose from his pus; the Deodar pine from his bones; glass from h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन यकृत्तिनिंद कप्पु कब्बिणवू बंदितु. ऎल्ल जगत्तू ई मूररिंद व्यापितवागिदॆ. अवन उगुरिनिंद मोडगळादवु, रक्तनाळगळिंद शिलाजालगळादवु. नृप! अवन शरीरदिंद बहुविधद खनिजगळादवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -477,6 +549,11 @@ Force and scent arose from his pus; the Deodar pine from his bones; glass from h
 Thus leaving his material body, he remained absorbed in (spiritual) meditation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तन्न शरीरवन्नु तॊरॆदु अवनु परम तपस्सिनल्लि निंतनु. भृगु अंगिरस मॊदलादवरु अवनन्नु तपस्सिनिंद ऎब्बिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरीराद्‌ विविधाश्चान्ये धातवोऽस्याभवन् नृप।  
@@ -505,6 +582,11 @@ Thus leaving his material body, he remained absorbed in (spiritual) meditation.
 <details><summary>Ganguli</summary>
 
 He was roused by the penance of Bhrigu and Angiras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सिनल्लि तॊडगिद्द आ अग्नियु तुंबा तेजस्सिनिंद उरिय तॊडगिदनु. ऋषियन्नु नोडि भयदिंद महासागरवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -538,6 +620,11 @@ He was roused by the penance of Bhrigu and Angiras.
 The powerful fire thus gratified with penance, blazed forth intensely.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु नष्टवागलु जगत्तु भीतवागि अथर्वणवन्नु मॊरॆहॊक्कितु. सुररू सुरर्षिगळू अथर्वणनन्नु अर्चिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा ऋषिं भयाच्चापि प्रविवेश महार्णवम्।  
@@ -569,6 +656,11 @@ The powerful fire thus gratified with penance, blazed forth intensely.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळु नोडुत्तिद्दंतॆ अथर्वनु महार्णववन्नु मेलॆ कॆळमाडि हुडुकिदनु. आग ताने लोकगळन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथर्वा त्वसृजल्लोकानात्मनाऽऽलोक्य पावकम् ।  
@@ -599,6 +691,11 @@ The powerful fire thus gratified with penance, blazed forth intensely.
 But on beholding the Rishi (Atharvan), he again sought his watery refuse. At this extinction of the fire, the whole world was frightened, and sought the protection of Atharvan, and the gods and others began to worship him. Atharvan rummaged the whole sea in the presence of all those beings eager with expectation, and finding out the fire, himself began the work of creation. Thus in olden times the fire was destroyed and called back to life by the adorable Atharvan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हिंदॆ अतर्वणनु भगवान् अग्नियु नष्टवागलु सर्वदा सर्वभूतगळु आहुतियित्त हविस्सन्नु कॊंडॊय्युत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमग्निर्भगवता नष्टः पूर्वमथर्वणा ।  
@@ -618,6 +715,11 @@ But on beholding the Rishi (Atharvan), he again sought his watery refuse. At thi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ विविध देशगळल्लि संचरिसुत्ता तिरुगाडुत्ता वेदगळल्लि विबुधरु हेळिद विविध अग्निगळन्नु सृष्टिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +763,11 @@ But on beholding the Rishi (Atharvan), he again sought his watery refuse. At thi
 But now he invariably carries the oblations of all creatures. Living in the sea and travelling about various countries, he produced the various fires mentioned in the Vedas.
 
 The river Indus, the five rivers (of the Punjab), the Sone, the Devika, the Saraswati, the Ganga, the Satakumbha, the Sarayu, the Gandaki, the Charmanwati, the Mahi, the Medha, the Medhatithi, the three rivers Tamravati, the Vetravati, and the Kausiki; the Tamasa, the Narmada, the Godavari, the Vena, the Upavena, the Bhima, the Vadawa, the Bharati, the Suprayoga, the Kaveri, the Murmura, the Tungavenna, the Krishnavenna and the Kapila, these rivers, O Bharata, are said to be the mothers of the fires!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! सिंधु, ऐदु नदिगळु, देविका, सरस्वती, गंगा, शतकुंभा, शरयू, गंडसाह्वय, चर्वण्वती, मही, मेधा, मेधातिथि, ताम्रवती, वेत्रवती, नदी अस्तिस्रोथ, कौशिकी, तमसा, नर्मदा, नदी गोदावरी, वेणी, प्रवेणी, भीमा, मेद्रथा, भारती, सुप्रयागा, कावेरी, मुर्मुरा, कृष्णा, कृष्णवेणी, कपिला, शोणा, ई ऎल्ल नदिगळन्नू अग्निगळ तायंदिरॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +820,11 @@ The river Indus, the five rivers (of the Punjab), the Sone, the Devika, the Sara
 The fire called Adbhuta had a wife of the name of Priya, and Vibhu was the eldest of his sons by her. There are as many different kinds of Soma sacrifices as the number of fires mentioned before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अद्भुतन पत्नि प्रिया, अवळ पुत्र विडूरथ. मॊदलु हेळिद अग्निगळष्टे सोम यागगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्भुतस्य प्रिया भार्या तस्य पुत्रो विभूरसिः ॥ २६ ॥  
@@ -756,6 +868,11 @@ The fire called Adbhuta had a wife of the name of Priya, and Vibhu was the eldes
 All this race of fires, first-born of the spirit of Brahma, sprang also from the race of Atri. Atri in his own mind conceived these sons, desirous of extending the creation. By this act, the fires came out of his own Brahmic frame. I have thus narrated to thee the history of the origin of these fires.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन मानसपुत्ररिंद हुट्टिद मक्कळु अत्रिय कुलदवरू इद्दारॆ. सृष्टियन्नु मुंदुवरॆसलु अत्रियु तन्निंदले ई पुत्ररन्नु सृष्टिसिदनु. अवन देहदिंदले ई अग्निगळु हॊरबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रिः पुत्रान् स्रष्टुकामस्तानेवात्मन्यधारयत् ॥ २८ ॥  
@@ -794,6 +911,11 @@ All this race of fires, first-born of the spirit of Brahma, sprang also from the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हेळिद इवे हीगॆ उद्भविसिद आ महात्म, अप्रमेय, श्रीमंत, कत्तलॆयन्नु कळॆयुव अग्निगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेते महात्मानः कीर्तितास्तेऽग्नयो मया ॥ २९ ॥  
@@ -830,6 +952,11 @@ All this race of fires, first-born of the spirit of Brahma, sprang also from the
 They are great, resplendent, and unrivalled in power, and they are the destroyers of darkness. Know that the powers of those fires are the same as those of the Adbhuta fire as related in the Vedas. For all these fires are one and same. This adorable being, the first born fire, must be considered as one.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदगळल्लि हेळिदंतॆ ऎल्ला ई अग्निगळू महात्म अद्भुतनंतॆये इवॆ ऎंदु तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्भुतस्य तु माहात्म्यं यथा वेदेषु कीर्तितम् ॥ ३० ॥  
@@ -859,6 +986,13 @@ They are great, resplendent, and unrivalled in power, and they are the destroyer
 <details><summary>Ganguli</summary>
 
 For like the Jyotishtoma sacrifice he came out of Angiras body in various forms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलनॆय अंगिरसनाद ई भगवानने ज्योतिष्ठोम यागदंतॆ अवन देहदिंद बहुविधदिंद हॊरबंदनु[^bmr_03_212_212_1].
+
+[^bmr_03_212_212_1]: ऒंदे अग्निष्टोमवु इतर सोमयागगळिगू प्रकृतियागि बहुविधवागिरुवंतॆ अंगिरसनु ऒब्बने आदरू अवनिंद हुट्टिद अग्निगळु बहुविधवागि काणुत्तवॆ (भारत दर्शन प्रकाशन, संपुट 7, पुट 3512).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -892,6 +1026,11 @@ For like the Jyotishtoma sacrifice he came out of Angiras body in various forms.
 I have thus described to thee the history of the great race of Agni (fires) who when duly worshipped with the various hymns, carry the oblations of all creatures to the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु नानु हेळिद सुमहा अग्निगळ, विविध मंत्रगळिंद हाकिद हव्यगळन्नु कॊंडॊय्युववर वंशावळि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येष वंशः सुमहानग्नीनां कीर्तितो मया।  
@@ -901,6 +1040,11 @@ I have thus described to thee the history of the great race of Agni (fires) who 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार मेरेद्वारा अग्निदेवके महान् वंशका प्रतिपादन किया गया। वे भगवान् अग्नि विविध वेदमन्त्रोंद्वारा पूजित होकर देहधारियोंके दिये हुए हविष्यको देवताओंके पास पहुँचाते हैं॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगिरसोपाख्यानदल्लि अग्निसमुद्भवदल्लि इन्नूराहन्नॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

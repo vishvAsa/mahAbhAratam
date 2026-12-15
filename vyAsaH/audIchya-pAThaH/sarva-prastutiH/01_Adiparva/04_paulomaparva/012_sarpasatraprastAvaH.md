@@ -18,6 +18,11 @@ title_full = "012 जनमेजयके सर्पसत्रके वि
 
 जनमेजयके सर्पसत्रके विषयमें रुरुकी जिज्ञासा और पिताद्वारा उसकी पूर्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आस्तीकन कुरितु रुरुवु तन्न तंदॆयन्नु प्रश्निसुवुदु (1-5).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "012 जनमेजयके सर्पसत्रके वि
 (Pauloma Parva continued)
 
 "Sauti continued, 'Ruru then asked, 'O best of Dwijas, why was king Janamejaya bent upon destroying the serpents?--And why and how were they saved by the wise Astika? I am anxious to hear all this in detail.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुरुवु हेळिदनु: “द्विजसत्तम! क्षत्रिय जनमेजयनु सर्पगळन्नु हेगॆ मत्तु याव कारणक्कागि हिंसिसिदनु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _रुरुने पूछा—_ द्विजश्रेष्ठ! र�
 "The Rishi replied, 'O Ruru, the important history of Astika you will learn from the lips of Brahmanas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पन्नगगळु एकॆ आस्तीकनिंद रक्षिसल्पट्टवु विवरिसु. एनन्नू बिडदे केळलु इच्छिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं मोक्षिताश्चैव पन्नगास्तेन धीमता।  
@@ -100,6 +115,11 @@ _रुरुने पूछा—_ द्विजश्रेष्ठ! र�
 Saying this, he vanished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषियु हेळिदनु: “रुरु! ब्राह्मणरु कथॆयन्नु हेळुवाग नीनु महत्तर आस्तीकचरितवन्नु संपूर्णवागि केळुत्तीयॆ” हीगॆ हेळि अवनु अंतर्धाननादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोष्यसि त्वं रुरो सर्वमास्तीकचरितं महत्।  
@@ -128,6 +148,11 @@ _ऋषिने कहा—_ ‘रुरो! तुम कथावाचक 
 <details><summary>Ganguli</summary>
 
 "Sauti continued, 'Ruru ran about in search of the missing Rishi, and having failed to find him in all the woods, fell down on the ground, fatigued. And revolving in his mind the words of the Rishi, he was greatly confounded and seemed to be deprived of his senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “रुरुवु आ ऋषिगागि वनवन्नॆल्ला हुडुकिदनु. हुडुकाडि बळलिद अवनु मूर्छितनागि नॆलद मेलॆ बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +189,11 @@ Regaining consciousness, he came home and asked his father to relate the history
 So ends the twelfth section in the Pauloma Parva of the Adi Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎच्चॆत्त रुरुवु तन्न तंदॆगॆ आ कथॆयन्नु हेळलु केळिकॊंडनु. आग अवन तंदॆयु आ कथॆयन्नु संपूर्णवागि हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मोहं परमं गत्वा नष्टसंज्ञ इवाभवत्।  
@@ -175,6 +205,13 @@ So ends the twelfth section in the Pauloma Parva of the Adi Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 गिरनेपर उसे बड़ी भारी मूर्च्छाने दबा लिया। उसकी चेतना नष्ट-सी हो गयी। महर्षिके यथार्थ वचनका बार-बार चिन्तन करते हुए होशमें आनेपर रुरु घर लौट आया। उस समय उसने पितासे वे सब बातें कह सुनायीं और पितासे भी आस्तीकका उपाख्यान पूछा। रुरुके पूछनेपर पिताने सब कुछ बता दिया॥५-६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौलोमपर्वदल्लि सर्पसत्रपस्तावनवॆंब हन्नॆरडनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि पौलोमपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-०/१८, उपपर्वगळु-४/१००, अध्यायगळु-१२/१९९५, श्लोकगळु-७९८/७३७८४
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

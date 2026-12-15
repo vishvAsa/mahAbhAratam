@@ -14,6 +14,11 @@ title_full = "077 श्रीकृष्णका भीमसेनको आ
 
 श्रीकृष्णका भीमसेनको आश्वासन देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“निन्नल्लि नीनु एनॆल्ल उत्तम गुणगळन्नु कंडुकॊंडिद्दीयो अदक्किंतलू सहस्र प्रमाणद गुणगळन्नु नानु निन्नल्लिरुवुदन्नु काणुत्तेनॆ... कुरुगळु तम्मदे हठ हिडिदु नन्न मातिगॆ ऒप्पिकॊळ्ळदे इद्दरॆ युद्धवे नडॆयुत्तदॆ...आ युद्धदल्लि भारवु निन्न मेलिरुत्तदॆ...” आदुदरिंद शंडनंतॆ वर्तिसबेडवॆंदु कृष्णनु भीमसेननिगॆ हेळिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "077 श्रीकृष्णका भीमसेनको आ
 <details><summary>Ganguli</summary>
 
 "The holy one said, It was only through affection that I said all this, desiring to know thy mind, and not from the desire of reproaching thee, nor from pride of learning, nor from wrath, nor from desire of making a speech.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवंतनु हेळिदनु: “निन्न भाववन्नु तिळिदुकॊळ्ळलु प्रणयदिंद नानु हेळिदॆ. निन्नन्नु आक्षेपिसुवुदक्कागली, नन्न पांडित्यवन्नु तोरिसिकॊळ्ळुवुदक्कागली, सिट्टिनिंदागली अथवा अनुमानदिंदागली अल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निन्न महात्मॆयन्नु नानु तिळिदिद्देनॆ. निन्न बलवेनॆन्नुवुदन्नू तिळिदिद्देनॆ. नीनु माडिद महत्कार्यगळन्नु बल्लॆ. नानु निन्नन्नु सोलिसलु प्रयत्निसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदाहं तव माहात्म्यमुत ते वेद यद् बलम्।  
@@ -96,6 +111,11 @@ _श्रीभगवान् बोले—_ भीमसेन! मैं�
 I know thy magnanimity of soul, and also thy strength, and thy deeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! निन्नल्लि नीनु एनॆल्ल उत्तम गुणगळन्नु कंडुकॊंडिद्दीयो अदक्किंतलू सहस्र प्रमाणद गुणगळन्नु नानु निन्नल्लिरुवुदन्नु काणुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा चात्मनि कल्याणं सम्भावयसि पाण्डव।  
@@ -122,6 +142,11 @@ I know thy magnanimity of soul, and also thy strength, and thy deeds.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीम! सर्वराजरिंद पूजित कुलदल्लि यारु हुट्टुत्तारो मत्तु बंधु-सुहृदयरिंद यारु सुत्तुवरॆदिरुत्तारो अवरंतॆये नीनु इद्दीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यादृशे च कुले जन्म सर्वराजाभिपूजिते।  
@@ -145,6 +170,11 @@ I know thy magnanimity of soul, and also thy strength, and thy deeds.
 <details><summary>Ganguli</summary>
 
 It is not for that reason that I reproached thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! दैव मत्तु मनुष्य प्रयत्नगळ नडुविन धर्म संदिग्धतॆयन्नु जिज्ञासॆमाडुववरु इंथहुदे ऎन्नुव निर्धारक्कॆ बंदवरिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -177,6 +207,11 @@ It is not for that reason that I reproached thee.
 O son of Pandu, a thousand times greater will be the benefit conferred by thee on the Pandava's cause than that which thou thinkest thyself to be capable of conferring on it. Thou, O Bhima, with thy kinsmen and friends, art exactly that which one should be that has taken his birth in a family like thine, that is regarded by all the kings of the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषन कर्मवु संदिग्धदल्लिदॆ. पुरुषन अर्थसिद्धिगॆ एनु कारणवो अदे विनाशक्कू कारणवागबल्लदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एव हेतुर्भूत्वा हि पुरुषस्यार्थसिद्धिषु।  
@@ -207,6 +242,11 @@ O son of Pandu, a thousand times greater will be the benefit conferred by thee o
 The fact, however, is that they can never arrive at the truth, who under the influence of doubt proceed to enquire about the consequences hereafter of virtue and vice, or about the strength and weakness of men. For it is seen that what is the cause of the success of a person's object becometh also the cause of his ruin. Human acts, therefore, are doubtful in their consequences. Learned men, capable of judging of the evils of actions pronounce a particular course of action as worthy of being followed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दोषगळन्नु काणबहुदाद कविगळु ऒंदु रीतियिंद विषयवन्नु नोडिदरॆ अदु सुळिदाडुव गाळियंतॆ तन्न दिक्कन्ने बदलायिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्यथा परिदृष्टानि कविभिर्दोषदर्शिभिः ।  
@@ -231,6 +271,11 @@ The fact, however, is that they can never arrive at the truth, who under the inf
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु माडिद कॆलसवन्नु, अदु ऎष्टे आलोचनॆ माडि माडिद्दागिरलि, उत्तम नीतियुतवागिरलि अथवा न्यायदिंद नडॆसल्पट्टिरलि, अदन्नु कूड दैववु विरोधिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -262,6 +307,11 @@ The fact, however, is that they can never arrive at the truth, who under the inf
 It produces, however, consequences, the very opposite of what were foreseen, very much like the course of the wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुष कर्मवु दैववु माडदे इरुव छळि, बिसिलु, मळॆ, मत्तु हसिवॆ-बायारिकॆगळिंदलू नाशगॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दैवमप्यकृतं कर्म पौरुषेण विहन्यते।  
@@ -286,6 +336,11 @@ It produces, however, consequences, the very opposite of what were foreseen, ver
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये पुरुषन इष्टभावदिंद स्वयंकृत बेरॆ कर्मगळिगॆ विरोधविल्लदे इरबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -315,6 +370,11 @@ It produces, however, consequences, the very opposite of what were foreseen, ver
 <details><summary>Ganguli</summary>
 
 Indeed, even those acts of men that are the results of deliberation and well-directed policy, and that are consistent with considerations of propriety, are baffled by the dispensations of Providence. Then, again, Providential dispensations, such as heat and cold and rain and hunger and thirst, that are not the consequences of human acts, may be baffled by human exertion. Then again, besides those acts which a person is pre-ordained (as the result of the act of past lives) to go through, one can always get rid of all other acts begun at his pleasure, as is testified by both the Smritis and the Srutis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! कर्मवल्लदे बेरॆ यावुदर मेलू लोकवु नडॆयुवुदिल्ल. इदन्नु तिळिदवनु तन्न प्रयत्न मत्तु दैव इवॆरडर फलवु एने आगिद्दरू कर्मदल्लिये मुंदुवरॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -347,6 +407,11 @@ Indeed, even those acts of men that are the results of deliberation and well-dir
 Therefore, O son of Pandu, one cannot go on the world without acting. One should, hence, engage in work knowing that one's purpose would be achieved by a combination of both Destiny and Exertion. He that engageth in acts under this belief is never pained by failure, nor delighted by success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु बुद्धियल्लि अळवळडिसिकॊंडवनु कर्मदल्लिये निरतनागिरुत्तानॆ. सिद्धियागदिद्दरॆ व्यथितनागुवुदिल्ल. सिद्धियादरॆ अवनिगॆ हर्षवू आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एवं कृतबुद्धिः स कर्मस्वेव प्रवर्तते।  
@@ -377,6 +442,11 @@ Therefore, O son of Pandu, one cannot go on the world without acting. One should
 This, O Bhimasena, was the intended import of my speech.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेन! इदन्नु मात्र नानु हेळलु बयसिदॆ.  कुरुगळॊंदिगॆ आगुव युद्धदल्लि नावु संपूर्ण जयवॊंदे सिगुत्तदॆ ऎंदु ऎणिसिरबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रेयमनुमात्रा मे भीमसेन विवक्षिता।  
@@ -401,6 +471,11 @@ This, O Bhimasena, was the intended import of my speech.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदृष्टवु पल्लटवादरॆ मंचूणियन्नु बिडबारदु, मत्तु विषाद अथवा आयासगॊळ्ळबारदु. अदन्ने नानु हेळुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +513,11 @@ This, O Bhimasena, was the intended import of my speech.
 It was not intended by me that victory would be certain in an encounter with the foe. A person, when his mind is upset should not lose his cheerfulness and must yield neither to langour nor depression. It is for this that I spoke to thee in the way I did. When the morrow comes, I will go, O Pandava, to Dhritarashtra's presence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! नाळॆ नानु धृतराष्ट्रन बळि होगि निम्म ऒळितन्नु बिट्टुकॊडदे शांतियन्नुंटुमाडलु प्रयत्निसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वोभूते धृतराष्ट्रस्य समीपं प्राप्य पाण्डव।  
@@ -463,6 +543,11 @@ It was not intended by me that victory would be certain in an encounter with the
 I will strive to make peace without sacrificing your interests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु शांतियन्नु माडिकॊंडरॆ अनंतवाद यशस्सु नन्न पालिगागुत्तदॆ, निम्म आसॆयू पूरैसिदंतागुत्तदॆ मत्तु अवरिगू उत्तम श्रेयस्सुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शमं चेत् ते करिष्यन्ति ततोऽनन्तं यशो मम।  
@@ -486,6 +571,11 @@ I will strive to make peace without sacrificing your interests.
 <details><summary>Ganguli</summary>
 
 If the Kauravas make peace, then boundless fame will be mine. Your purposes will be achieved, and they also will reap great benefit. If, however, the Kauravas, without listening to my words, resolve to maintain their opinion, then there will undoubtedly be a formidable war.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुगळु तम्मदे हठ हिडिदु नन्न मातिगॆ ऒप्पिकॊळ्ळदे इद्दरॆ आग रौद्र कर्मवाद युद्धवे नडॆयुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -518,6 +608,11 @@ If the Kauravas make peace, then boundless fame will be mine. Your purposes will
 In this war burthen resteth on thee, O Bhimasena. That burthen should also be borne by Arjuna, while other warriors should all be led by both of you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेन! आ युद्धदल्लि भारवु निन्न मेलिरुत्तदॆ, मंचूणियु अर्जुनन कैयल्लिरुत्तदॆ, मत्तु इतररन्नु निम्म जॊतॆगे ऎळॆदुकॊंडु होगुत्तीरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् युद्धे भीमसेन त्वयि भारः समाहितः।  
@@ -546,6 +641,11 @@ In this war burthen resteth on thee, O Bhimasena. That burthen should also be bo
 <details><summary>Ganguli</summary>
 
 In case of war happening, I will certainly be the driver of Vibhatsu's car, for that, indeed, is Dhananjaya's wish and not that I myself am not desirous of fighting.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आगुव युद्धदल्लि नाने बीभत्सुविन सारथियागुवॆ. इदु धनंजयन इच्छॆ. याकॆंदरॆ नानु युद्धमाडलु बयसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -578,6 +678,11 @@ In case of war happening, I will certainly be the driver of Vibhatsu's car, for 
 It is for this that, hearing thee utter thy intention, I rekindled that thy energy, O Vrikodara.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृकोदर! निन्न अभिप्रायद मेलिन शंकॆयिंदले नानु निनगॆ “शंडनंतॆ वर्तिसबेड!” ऎंदु मूदलिसि निन्न तेजस्सन्नु बॆळगिसिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादाशङ्कमानोऽहं वृकोदर मतिं तव।  
@@ -587,6 +692,11 @@ It is for this that, hearing thee utter thy intention, I rekindled that thy ener
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वृकोदर! इसीलिये जब तुम कायरतापूर्ण वचनोंद्वारा शान्तिका प्रस्ताव करने लगे, तब मुझे तुम्हारे युद्धविषयक विचारके बदल जानेका संदेह हुआ, जिसके कारण पूर्वोक्त बातें कहकर मैंने तुम्हारे तेजको उद्दीप्त किया॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि कृष्णवाक्य ऎन्नुव ऎप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

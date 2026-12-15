@@ -24,6 +24,11 @@ title_full = "135 कर्णका रंगभूमिमें प्रव
 
 कर्णका रंगभूमिमें प्रवेश तथा राज्याभिषेक
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रंगमंडलक्कॆ कर्णनु प्रवेशिसि, अर्जुननु माडिदुदॆल्लवन्नू माडि तोरिसिदुदु (1-12). दुर्योधननु तन्न सख्यवन्नु कर्णनिगित्तुदु, कर्णनिंद अदर स्वीकार (13-16). अर्जुन-कर्णर नडुवॆ द्वंद्वयुद्धवु नडॆयुत्तदॆ ऎन्नुवाग प्रेक्षकवृंददल्लिद्द कुंतियु मगनन्नु गुरुतिसि मूर्छितळादुदु (17-29). अर्जुनन परिचय माडि कर्णन कुल मत्तु तंदॆतायियर कुरितु कृपनु केळलु कर्णन मुखबाडिदुदु; दुर्योधनन्नु अल्लिये अवसरदल्लि कर्णनन्नु अंगराजनन्नागि अभिषेकिसिदुदु (30-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "135 कर्णका रंगभूमिमें प्रव
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विस्मितरागि तॆरॆद कण्णुगळिंद प्रेक्षकरु दारि माडि कॊडुत्तिद्दंतॆ आ विस्तीर्ण रंगभूमियन्नु हॊळॆयुत्तिरुव सहज कवच मत्तु कुंडलगळिंद प्रकाशितगॊंड मुखवुळ्ळ, महा कीर्तिवंत, विशाल कण्णुगळन्नु हॊंदिद्द, पृथाळिगॆ कन्यॆयागिद्दागले हुट्टिद्द, सूर्यन अंशदिंद हुट्टिद्द, सूर्यनंतॆये तीक्ष्ण शोभॆयन्नु हॊंदिद्द, अरिगण सूदन, परपुरंजय कर्णनु धनस्सु मत्तु कट्टिकॊंड खड्गदॊंदिगॆ पर्वतवे नडॆदु बरुत्तिदॆयो ऎन्नुवंतॆ प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +144,11 @@ That far-famed destroyer of hostile hosts, the large-eyed Karna, was born of Pri
 Begotten by the Sun himself, he was tall in stature like a golden palm tree, and, endued with the vigour of youth, he was capable of slaying a lion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्य मत्तु पराक्रमदल्लि अवनु सिंह, वृषभ, मत्तु गजेंद्रर समाननागिद्दनु. प्रकाश, कांति मत्तु हॊळपिनल्लि सूर्य, चंद्रम मत्तु अग्नियंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिंहर्षभगजेन्द्राणां बलवीर्यपराक्रमः ।  
@@ -153,6 +168,11 @@ Begotten by the Sun himself, he was tall in stature like a golden palm tree, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सिंहदंतॆ गट्टि देहद आ युवकनु बंगारद ताळवृक्षदंतॆ ऎत्तरनागिद्दनु. भास्करन आत्मसंजातनाद अवनु असंख्य गुणगळिंद श्रीमंतनागिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +199,11 @@ Begotten by the Sun himself, he was tall in stature like a golden palm tree, and
 Handsome in features, he was possessed of countless accomplishments. The mighty-armed warrior, eyeing all around the arena, bowed indifferently to Drona and Kripa. And the entire assembly, motionless and with steadfast gaze, thought, 'Who is he?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवु सुत्तलू रंगमंडलवन्नु निरीक्षिसि, हौदो अल्लवो ऎंबंतॆ द्रोण कृपरिगॆ प्रणाम माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निरीक्ष्य महाबाहुः सर्वतो रङ्गमण्डलम्।  
@@ -198,6 +223,11 @@ Handsome in features, he was possessed of countless accomplishments. The mighty-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+समाजद जनरॆल्लरू अवनन्ने नोडुत्ता निश्चलरादरु मत्तु “इल्लिगॆ आगमिसिद ई भिरुगाळि यारु?” ऎंदु कुतूहलपररादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -224,6 +254,11 @@ Handsome in features, he was possessed of countless accomplishments. The mighty-
 And they became agitated in their curiosity to know the warrior.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातिनल्लि श्रेष्ठ भ्रात सावित्रनु भ्रातनॆंदु तिळियदे इद्द पाकशासनियन्नुद्देशिसि गुडुगिन स्वरदल्लि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽब्रवीन्मेघगम्भीरस्वरेण वदतां वरः ।  
@@ -247,6 +282,11 @@ And they became agitated in their curiosity to know the warrior.
 <details><summary>Ganguli</summary>
 
 And that foremost of eloquent men, the offspring of the Sun, in a voice deep as that of the clouds, addressed his unknown brother, the son of the subduer of the Asura, Paka (Indra), saying, 'O Partha, I shall perform feats before this gazing multitude; excelling all thou hast performed! Beholding them, thou shall be amazed.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थ! नीनु माडिदुदॆल्लक्किंतलू विशेषवादवुगळन्नु ई जनरु नोडुत्तिद्दंतॆये माडुत्तेनॆ. निन्न मेलॆ नीने विस्मितनागबेड!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +320,11 @@ And that foremost of eloquent men, the offspring of the Sun, in a voice deep as 
 And, O thou best of those blest with speech, he had hardly done when the spectators stood up all at once, uplifted by some instrument, as it were.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ मातिनल्लि श्रेष्ठनु तन्न मातुगळन्नु मुगिसुवुदरॊळगे अल्लिद्द सर्व जनरू बावियिंद नीरिन यंत्रवु मेलेळुवंतॆ ऒंदे वेळॆयल्लि ऎद्दु निंतरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असमाप्ते ततस्तस्य वचने वदतां वर।  
@@ -303,6 +348,11 @@ And, O thou best of those blest with speech, he had hardly done when the spectat
 <details><summary>Ganguli</summary>
 
 And, O tiger among men, Duryodhana was filled with delight, while Vibhatsu was instantly all abashment and anger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र दुर्योधननिगॆ प्रीति उक्कि बंदितु. आदरॆ बीभत्सुविगॆ तक्षणवे हेसिगॆ मत्तु सिट्टु ऎरडू उक्कि बंदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -330,6 +380,11 @@ And, O tiger among men, Duryodhana was filled with delight, while Vibhatsu was i
 Then with the permission of Drona, the mighty Karna, delighting in battle, there did all that Partha had done before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु अप्पणॆयन्नु नीडलागि सदा रणप्रिय बहाबलि कर्णनु पार्थनु माडि तोरिसिद ऎल्लवन्नू हागॆये माडि तोरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणाभ्यनुज्ञातः कर्णः प्रियरणः सदा।  
@@ -353,6 +408,11 @@ Then with the permission of Drona, the mighty Karna, delighting in battle, there
 <details><summary>Ganguli</summary>
 
 And, O Bharata, Duryodhana with his brothers thereupon embraced Karna in joy and then addressed him saying, 'Welcome O mighty-armed warrior! I have obtained thee by good fortune, O polite one! Live thou as thou pleasest, and command me, and the kingdom of the Kurus.' Kama replied, 'When thou hast said it, I regard it as already accomplished. I only long for thy friendship. And, O lord, my wish is even for a single combat with Arjuna.' Duryodhana said, 'Do thou with me enjoy the good things of life!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग दुर्योधननु तन्न सहोदररॊडगूडि कर्णनन्नु बिगिदप्पि संतोषदिंद हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -379,6 +439,11 @@ And, O Bharata, Duryodhana with his brothers thereupon embraced Karna in joy and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहु! निनगॆ स्वागत! मानद! सौभाग्यवे निन्नन्नु इल्लि करॆ तंदिदॆ. नन्नन्नू ई कुरुराज्यवन्नू यथेष्टवागि भोगिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -410,6 +475,11 @@ _दुर्योधन बोला—_ महाबाहो! तुम्�
 Be thou the benefactor of thy friend, and, O represser of enemies, place thou thy feet on the heads of all foes."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “निन्न स्नेहवॊंदिद्दरॆ बेरॆ ऎल्लवू बंदहागॆये. अदन्ने बयसुत्तेनॆ. भारत! पार्थनॊडनॆ द्वंद्वयुद्ध माडलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं सर्वमहं मन्ये सखित्वं च त्वया वृणे।  
@@ -434,6 +504,11 @@ _कर्णने कहा—_ प्रभो! आपने जो कुछ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “नन्नॊडनॆ ऎल्ल भोगगळन्नू भोगिसु. निन्न बंधुगळ प्रियकरनागु. अरिंदम! निनगॆ कॆट्टदन्नु बयसुव ऎल्लर नॆत्तियन्नु तुळि!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -472,6 +547,11 @@ _दुर्योधन बोला—_ शत्रुदमन! तुम �
 "Vaisampayanacontinued, 'Arjuna, after this, deeming himself disgraced, said unto Karna stationed amidst the brothers like unto a cliff, 'That path which the unwelcome intruder and the uninvited talker cometh to, shall be thine, O Karna, for thou shall be slain by me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग तनगॆ अवहेळनवागुत्तिदॆयॆंदु तिळिद पार्थनु भ्रातृगळ समूहदल्लि पर्वतदंतॆ निंतिद्द कर्णनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः क्षिप्तमिवात्मानं मत्वा पार्थोऽभ्यभाषत।  
@@ -496,6 +576,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कर्ण! नानु निन्नन्नु कॊंदु मुगिसिदॆनॆंदरॆ नीनु अह्वासिसदे बंदवरिगॆ मत्तु अह्वासिसदे मातनाडुववरिगॆ मीसलागिट्टिरुव लोकवन्नु हॊंदुत्तीयॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -527,6 +612,11 @@ _अर्जुन बोले—_ कर्ण! बिना बुलाय�
 Karna replied, 'This arena is meant for all, not for thee alone, O Phalguna! They are kings who are superior in energy; and verily the Kshatriya regardeth might and might alone. What need of altercation which is the exercise of the weak?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “फल्गुन! सर्वे सामान्यवाद ई रंगवु निन्नदेनु? बलशालि मत्तु वीर्यश्रेष्ठ राजरन्नु धर्मवु अनुसरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रङ्गोऽयं सर्वसामान्यः किमत्र तव फाल्गुन।  
@@ -550,6 +640,11 @@ _कर्णने कहा—_ अर्जुन! यह रंगमण्�
 <details><summary>Ganguli</summary>
 
 O Bharata, speak then in arrows until with arrows I strike off thy head today before the preceptor himself!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! दुर्बलर श्वासवॆन्निसिकॊंड अवहेळनॆ एकॆ? गुरुविन समक्षमदल्लिये शरगळिंद निन्न शिरवन्नु अपहरिसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +677,11 @@ O Bharata, speak then in arrows until with arrows I strike off thy head today be
 "Vaisampayana continued, 'Hastily embraced by his brothers, Partha that subduer of hostile cities, with the permission of Drona, advanced for the combat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग द्रोणनु अनुज्ञॆयन्नु नीडलागि परपुरंजय पार्थनु भ्रातृगळन्नु आलंगिसि रणदल्लि नुग्गिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रोणाभ्यनुज्ञातः पार्थः परपुरंजयः।  
@@ -607,6 +707,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 On the other side, Karna, having been embraced by Duryodhana with his brothers, taking up his bow and arrows, stood ready for the fight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भ्रातृगळॊडनिद्द दुर्योधननिंद तब्बिकॊळ्ळल्पट्ट कर्णनु धनुर्बाणगळन्नु हिडिदु समर सिद्धनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दुर्योधनेनापि सभ्रात्रा समरोद्यतः।  
@@ -630,6 +735,11 @@ On the other side, Karna, having been embraced by Duryodhana with his brothers, 
 <details><summary>Ganguli</summary>
 
 Then the firmament became enveloped in clouds emitting flashes of lightning, and the coloured bow of Indra appeared shedding its effulgent rays. And the clouds seemed to laugh on account of the rows of white cranes that were then on the wing. And seeing Indra thus viewing the arena from affection (for his son), the sun too dispersed the clouds from over his own offspring.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग गगनवु गुडुगु मिंचुगळिंदॊडगूडिद बलाक मत्तु हंस पक्षिगळ सालिनिंदॊडगूडिद मेघगळिंद आवृतगॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -658,6 +768,11 @@ Then the firmament became enveloped in clouds emitting flashes of lightning, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्नेहभावदिंद रंगवन्नु अवलोकिसुत्तिरुव हरिहयनन्नु नोडिद भास्करनु समीपदल्लि बरुत्तिरुव मोडगळन्नु नाशपडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्नेहाद्धरिहयं दृष्ट्वा रङ्गावलोकिनम्।  
@@ -683,6 +798,11 @@ Then the firmament became enveloped in clouds emitting flashes of lightning, and
 And Phalguna remained deep hid under cover of the clouds, while Karna remained visible, being surrounded by the rays of the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनु मेघगळिंद मुसुकल्पट्टिद्दानो ऎंदु कंडनु. कर्णनु सूर्यन कडुबॆळकिनिंद आवरिसिकॊंडिद्दानो ऎंदु तोरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मेघच्छायोपगूढस्तु ततोऽदृश्यत फाल्गुनः ।  
@@ -706,6 +826,11 @@ And Phalguna remained deep hid under cover of the clouds, while Karna remained v
 <details><summary>Ganguli</summary>
 
 And the son of Dhritarashtra stood by Karna, and Bharadwaja and Kripa and Bhishma remained with Partha. And the assembly was divided, as also the female spectators.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनिद्द स्थळदल्लि धार्तराष्ट्ररु निंतिद्दरु. भारद्वाज, कृप मत्तु भीष्मरु पार्थनिद्दल्लि निंतिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -739,6 +864,11 @@ And the son of Dhritarashtra stood by Karna, and Bharadwaja and Kripa and Bhishm
 And knowing the state of things, Kunti the daughter of Bhoja, swooned away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रंगवु ऎरडु भागवायितु; स्त्रीयरल्लि ऎरडु पंगडगळादवु. इदर अर्थवन्नु सरियागि तिळिदुकॊंडिद्द कुंतिभोजसुतॆयु मूर्छितळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विधा रंगः समभवत् स्त्रीणां द्वैधमजायत।  
@@ -764,6 +894,11 @@ And knowing the state of things, Kunti the daughter of Bhoja, swooned away.
 And by the help of female attendants, Vidura, versed in the lore of all duties, revived the insensible Kunti by sprinkling sandal-paste and water on her person. On being restored to consciousness, Kunti, seeing her two sons clad in mail, was seized with fear, but she could do nothing (to protect them).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वधर्मविद विदुरनु चंदनमिश्रित नीरन्नु चुमुकिसि मोहसंपन्न कुंतियन्नु ऎच्चरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां तथा मोहमापन्नां विदुरः सर्वधर्मवित्।  
@@ -783,6 +918,11 @@ And by the help of female attendants, Vidura, versed in the lore of all duties, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎच्चॆत्त अवळु वैरिगळागि निंतिद्द तन्न ऎरडु पुत्ररन्ने दिट्टागि नोडुत्तिद्दळे हॊरतु ऎष्टे दुःखवादरू अवरन्नु तडॆयलोसुग एनन्नू माडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +947,11 @@ And by the help of female attendants, Vidura, versed in the lore of all duties, 
 <details><summary>Ganguli</summary>
 
 And beholding both the warriors with bows strung in their hands the son of Saradwat, viz., Kripa, knowing all duties and cognisant of the rules regulating duels, addressed Karna, saying 'This Pandava, who is the youngest son of Kunti, belongeth to the Kaurava race: he will engage in combat with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरीर्वरू महा धनुस्सुगळन्नु मेलॆत्तुत्तिरुवाग द्वंद्वयुद्ध कुशल सर्वधर्मविद शारद्वत कृपनु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -834,6 +979,11 @@ And beholding both the warriors with bows strung in their hands the son of Sarad
 <details><summary>Ganguli</summary>
 
 But, O mighty-armed one, thou too must tell us thy lineage and the names of thy father and mother and the royal line of which thou art the ornament.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“निन्नॊडनॆ द्वंद्वयुद्धवन्नु माडुव इवनु पृथॆय तनय, किरिय पांडुनंदन कौरव.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -865,6 +1015,11 @@ Learning all this, Partha will fight with thee or not (as he will think fit). So
 "Vaisampayana continued, 'When he was thus addressed by Kripa, Karna's countenance became like unto a lotus pale and torn with the pelting showers in the rainy season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! ईग नीनु कूड निन्न तायि, तंदॆ, कुल, मत्तु नीनु याव नरेंद्रकुलद वर्धन ऎन्नुवुदन्नु हेळबेकु. अदन्नु तिळिद पार्थनु निन्नॊडनॆ युद्धमाडबहुदु अथवा माडदिरबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विदित्वा पार्थस्त्वां प्रतियोत्स्यति वा न वा।  
@@ -889,6 +1044,11 @@ Learning all this, Partha will fight with thee or not (as he will think fit). So
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ केळिद कर्णनु नाचिकॊंडु तन्न तलॆ तग्गिसिदनु मत्तु अवन मुखवु मळॆनीरिनिंद तोय्द कमलदंतॆ बाडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1080,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Duryodhana said, 'O preceptor, verily the scriptures have it that three classes of persons can lay claim to royalty, viz., persons of the blood royal, heroes, and lastly, those that lead armies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “आचार्य! मूरु रीतियल्लि राजनागबहुदु ऎंदु शास्त्रविनिश्चयविदॆ: राजनागि हुट्टुवुदरिंद, शूरनागिरुवुदरिंद मत्तु सेनॆयन्नु नडॆसुवुदरिंद.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचार्य त्रिविधा योनी राज्ञां शास्त्रविनिश्चये।  
@@ -943,6 +1108,11 @@ _तब दुर्योधनने कहा—_ आचार्य! शा�
 <details><summary>Ganguli</summary>
 
 If Phalguna is unwilling to fight with one who is not a king, I will install Karna as king of Anga.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+फल्गुणनु राजनल्लदवनॊडनॆ युद्धमाडलु बयसदिद्दरॆ नानु इवनन्नु अंगदेशद राजनन्नागि राज्याभिषेकवन्नु माडुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -979,6 +1149,13 @@ If Phalguna is unwilling to fight with one who is not a king, I will install Kar
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'At that very moment, seated on a golden seat, with parched paddy and with flowers and water-pots and much gold, the mighty warrior Karna was installed king by Brahmanas versed in mantras. And the royal umbrella was held over his head, while Yak-tails waved around that redoubtable hero of graceful mien.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अदे क्षणदल्लि लाजकुसुम घट मत्तु कांचनगळिंद कांचन पीठदल्लि मंत्रवित्तागि महाबलि, महारथि कर्णनु अंगराजनॆंदु अभिषिक्तनादनु मत्तु संपत्तन्नु पडॆदनु.
+
+छत्र चामरगळन्नु पडॆद आ राज वृषनु विजय शब्धघोषगळु निल्लुत्तिद्दंतॆये राजर्षभ कौरवनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1024,6 +1201,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And the cheers, having ceased, king (Karna) said unto the Kaurava Duryodhana, 'O tiger among monarchs, what shall I give unto thee that may compare with thy gift of a kingdom? O king, I will do all thou biddest!' And Suyodhana said unto him, 'I eagerly wish for thy friendship.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजशार्दूल! ई राज्यद उडुगॊरॆय सदृशवाद ऎनन्नु निनगॆ कॊडलि हेळु! नृप! अदन्नु नानु माडिकॊडुत्तेनॆ.” अदक्कॆ सुयोधननु “अत्यंत सख्यवन्नु बयसुत्तेनॆ” ऎंदु उत्तरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (सभाज्यमानो विप्रैश्च प्रदत्त्वा ह्यमितं वसु।)  
@@ -1060,6 +1242,11 @@ And the cheers, having ceased, king (Karna) said unto the Kaurava Duryodhana, 'O
 Thus spoken to, Karna replied, 'Be it so.' And they embraced each other in joy, and experienced great happiness.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन ई मातुगळिगॆ कर्णनु “हागॆये आगलि” ऎंदु उत्तरिसिदनु. हर्षदिंद इब्बरू अप्पिकॊंडु अत्यंत आनंदितरादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः कर्णस्तथेति प्रत्युवाच तम्।  
@@ -1069,6 +1256,11 @@ Thus spoken to, Karna replied, 'Be it so.' And they embraced each other in joy, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसके यों कहनेपर कर्णने ‘तथास्तु’ कहकर उसके साथ मैत्री कर ली। फिर वे दोनों बड़े हर्षसे एक-दूसरेको हृदयसे लगाकर आनन्दमग्न हो गये॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि कर्णाभिषेक ऎन्नुव नूरा इप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

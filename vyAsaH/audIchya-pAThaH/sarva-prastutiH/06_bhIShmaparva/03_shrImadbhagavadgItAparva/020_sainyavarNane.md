@@ -14,6 +14,11 @@ title_full = "020 दोनों सेनाओंकी स्थिति �
 
 दोनों सेनाओंकी स्थिति तथा कौरवसेनाका अभियान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सैन्यवर्णनॆ (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "020 दोनों सेनाओंकी स्थिति �
 Dhritarashtra said,--"When the Sun rose, O Sanjaya, of my army led by Bhishma and the Pandava army led by Bhima, which first cheerfully approached the other, desirous of fight? To which side were the Sun, the Moon and the wind hostile, and against whom did the beasts of prey utter inauspicious sounds? Who were those young men, the complexions of whose faces were cheerful? Tell me all these truly and duly."
 
 Sanjaya said,--"Both armies, when arrayed, were equally joyful, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “संजय! सूर्योदयवादाग यारु हर्षितरागि इन्नॊब्बर मेलॆ आक्रमण माडिदरु? भीष्मन नेत्रत्वदल्लिद्द नन्नवर सेनॆयो अथवा भीमन नेतृत्वदल्लिद्द पांडवर सेनॆयो?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _धृतराष्ट्रने पूछा—_ संजय! सूर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यार कडॆ सूर्य, चंद्र मत्तु वायुवु हॊडॆदरु? याव सेनॆयल्लि श्वापदगळु बॊगळिदवु? यार कडॆय युवकर मुखगळु प्रसन्नवागिद्दवु? इवॆल्लवन्नू यथावत्तागि विवरिसि हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +127,11 @@ _धृतराष्ट्रने पूछा—_ संजय! सूर�
 Both armies looked equally beautiful, assuming the aspect of blossoming woods, and both armies were full of elephants, cars and horses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “नरेंद्र! ऎरडू सेनॆगळ व्यूहगळू समनागि हृष्टरूपवागिद्दवु. ऎरडू सेनॆगळू समनागि वनराजियंतॆ प्रकाशितरागि सुंदरवागिद्दवु. अवॆरडू आनॆ-रथ-अश्वगळिंद पूर्णगॊंडिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभे सेने तुल्यमिवोपयाते  
@@ -153,6 +173,11 @@ _संजय बोले—_ नरेन्द्र! दोनों ओर�
 Both armies were vast and terrible in aspect; and so also, O Bharata, none of them could bear the other. Both of them were arrayed for conquering the very heavens, and both of them consisted of excellent persons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ऎरडू सेनॆगळू दॊड्डवागिद्दवु मत्तु भीमरूपिगळागिद्दवु. ऎरडू ऒब्बरन्नॊब्बरु सहिसिकॊळ्ळलारदंतिद्दवु. ऎरडू कडॆयवरु स्वर्गवन्ने जयिसबल्लरो ऎंदु तोरुत्तिद्दवु. ऎरडू कडॆयवरू सत्पुरुषरिंद रक्षिसल्पट्टिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभे सेने बृहत्यौ भीमरूपे  
@@ -182,6 +207,11 @@ Both armies were vast and terrible in aspect; and so also, O Bharata, none of th
 The Kauravas belonging to the Dhritarashtra party stood facing the west, while the Parthas stood facing the east, addrest for fight. The troops of the Kauravas looked like the army of the chief of the Danavas, while that of the Pandavas looked like the army of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धार्तराष्ट्रर कौरव सेनॆयु पश्चिमक्कॆ मुखमाडित्तु. पांडवरु पूर्वदिक्किगॆ मुखमाडि युद्धमाडुववरिद्दरु. कौरवरद्दु दैत्येंद्रन सेनॆयंतित्तु. पांडवरद्दु देवेंद्रसेनॆयंतित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्चान्मुखाः कुरवो धार्तराष्ट्राः  
@@ -209,6 +239,11 @@ The Kauravas belonging to the Dhritarashtra party stood facing the west, while t
 <details><summary>Ganguli</summary>
 
 The wind began to blow from behind the Pandavas (against the face of the Dhartarashtras), and the beasts of prey began to yell against the Dhartarashtras. The elephants belonging to thy sons could not bear the strong odour of the temporal juice emitted by the huge elephants (of the Pandavas).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर हिंदिनिंद गाळियु बीसितु, धार्तराष्ट्ररल्लि श्वापदगळु बॊगळिदवु. निन्न पुत्रन आनॆगळु अवर गजेंद्रर तीव्र मदगंधवन्नु सहिसलारदे होदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -246,6 +281,11 @@ The wind began to blow from behind the Pandavas (against the face of the Dhartar
 And Duryodhana rode on an elephant of the complexion of the lotus, with rent temples, graced with a golden Kaksha (on its back), and cased in an armour of steel net-work. And he was in the very centre of the Kurus and was adored by eulogists and bards. And a white umbrella of lunar effulgence was held over his head graced with a golden chain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ मध्यदल्लि दुर्योधननु मदवॊडॆद, बलवाद जातिय, पद्मवर्णद आनॆय मेलॆ सुवर्णद कक्षॆयल्लि कुळितिद्दनु. बंदि-मागधरु अवनन्नु संस्तुतिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनो हस्तिनं पद्मवर्णं  
@@ -279,6 +319,11 @@ And Duryodhana rode on an elephant of the complexion of the lotus, with rent tem
 <details><summary>Ganguli</summary>
 
 Him Sakuni, the ruler of the Gandharas, followed with mountaineers of Gandhara placed all around.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बंगारद सरपळियिद्द चंद्रप्रभॆय श्वेतछत्रवु अवन शिरद मेलॆ हॊळॆयुत्तित्तु. अवनन्नु सत्तुवरॆदु गांधारराज शकुनियु पर्वतेयरु मत्तु गांधाररॊंदिगॆ रक्षिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +361,11 @@ Him Sakuni, the ruler of the Gandharas, followed with mountaineers of Gandhara p
 And the venerable Bhishma was at the head of all the troops, with a white umbrella held over his head, armed with bow and sword, with a white headgear, with a white banner (on his car), and with white steeds (yoked thereto), and altogether looking like a white mountain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वसेनॆगळ अग्रस्थानदल्लिद्द वृद्ध भीष्मनु श्वेत छत्र, श्वेत धनुस्सु मत्तु शंखगळु, श्वेत किरीट, श्वेत ध्वज, मत्तु श्वेत अश्वगळॊंदिगॆ श्वेतशैलदंतॆ प्रकाशिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मोऽग्रतः सर्वसैन्यस्य वृद्धः  
@@ -349,6 +399,11 @@ And the venerable Bhishma was at the head of all the troops, with a white umbrel
 <details><summary>Ganguli</summary>
 
 In Bhishma's division were all the sons of Dhritarashtra, and also Sala who was a countryman of the Valhikas, and also all those Kshatriyas called Amvastas, and those called Sindhus, and those also that are called Sauviras, and the heroic dwellers of the country of the five rivers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन सेनॆयल्लि धृतराष्ट्रन ऎल्ल मक्कळू, बाह्लीक देशद नायक शल, अंबष्ठरॆंब क्षत्रियरु, हागॆये सिंधु मत्तु पंचनदिगळ शूर सौवीररु इद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -386,6 +441,11 @@ In Bhishma's division were all the sons of Dhritarashtra, and also Sala who was 
 And on a golden car unto which were yoked red steeds, the high-souled Drona, bow in hand and with never-failing heart, the preceptor of almost all the kings, remained behind all the troops, protecting them like Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वराजर गुरु महाबाहु दीनसत्व महात्म द्रोणनु कॆंपु कुदुरॆगळन्नु कट्टिद्द बंगारद रथदल्लि इंद्रनंतॆ हिंदिनिंद रक्षिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शोणैर्हयै रुक्मरथो महात्मा  
@@ -421,6 +481,11 @@ And on a golden car unto which were yoked red steeds, the high-souled Drona, bow
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल सेनॆगळ मध्यॆ वार्द्धक्षत्रि, भूरिश्रव, पुरुमित्र, जय, शाल्व, मत्स्यरु, केकय सहोदररु ऎल्लरू तम्म आनॆगळ सेनॆगळॊंदिगॆ होराडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्धक्षत्रिः सर्वसैन्यस्य मध्ये  
@@ -450,6 +515,11 @@ And on a golden car unto which were yoked red steeds, the high-souled Drona, bow
 And Saradwat's son, that fighter in the van, that high-souled and mighty bowman, called also Gautama, conversant with all modes of warfare, accompanied by the Sakas, the Kiratas, the Yavanas, and the Pahlavas, took up his position at the northern point of the army.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म शारद्वत महेष्वास चित्रयोधी गौतमनु शक-किरात-यवन-पह्लवर सेनॆगळॊंदिगॆ उत्तर दिक्किगॆ होगि नॆलॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शारद्वतश्चोत्तरधूर्महात्मा  
@@ -473,6 +543,11 @@ And Saradwat's son, that fighter in the van, that high-souled and mighty bowman,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महारथराद अंधक-वृष्णि-भोज-सौराष्ट्ररिंद उत्तम आयुधगळन्नु हॊंदिद्द महाबलवु कृतवर्मनिंद रक्षितगॊंडु निन्न सेनॆय दक्षिण दिक्किगॆ होगि निंतितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +584,11 @@ And Saradwat's son, that fighter in the van, that high-souled and mighty bowman,
 That large force which was well protected by mighty car-warriors of the Vrishni and the Bhoja races, as also by the warriors of Surashtra well-armed and well-acquainted with the uses of weapons, and which was led by Kritavarman, proceeded towards the south of the army. Ten thousand cars of the Samasaptakas who were created for either the death or the fame of Arjuna, and who, accomplished in arms, intended to follow Arjuna at his heels all went out as also the brave Trigartas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृत्युवागली जयवागली अर्जुननिंदले ऎंदु सृष्टिसल्पट्टिद्द संशप्तकरॆंब हत्तु साविर कृतास्त्र रथिकरु अर्जुनन्ने ऎदुरिसिसलु शूरराद त्रिगर्तरॊंदिगॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संशप्तकानामयुतं रथानां  
@@ -541,6 +621,11 @@ That large force which was well protected by mighty car-warriors of the Vrishni 
 In thy army, O Bharata, were a thousand elephants of the foremost fighting powers. Unto each elephant was assigned a century of cars; unto each car, a hundred horsemen; unto each horseman, ten bowmen; and unto each bowman ten combatants armed with sword and shield.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! निन्न सेनॆयल्लि नूरु साविर आनॆगळिद्दवु. प्रति आनॆगॆ नूरु रथिकरन्नू, ऒंदु रथक्कॆ नूरु अश्वयोधरन्नू इडलागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साग्रं शतसहस्रं तु नागानां तव भारत।  
@@ -564,6 +649,11 @@ In thy army, O Bharata, were a thousand elephants of the foremost fighting power
 <details><summary>Ganguli</summary>
 
 Thus, O Bharata, were thy divisions arrayed by Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! प्रति अश्वयोधनिगू हत्तु धानुष्करिद्दरु. प्रति धानुष्कनिगू हत्तु चर्मिगळिद्दरु. हीगॆ निन्न सेनॆयन्नु बीष्मनु व्यूहवन्नागि रचिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -591,6 +681,13 @@ Thus, O Bharata, were thy divisions arrayed by Bhishma.
 <details><summary>Ganguli</summary>
 
 Thy generalissimo Bhishma, the son of Santanu, as each day dawned, sometimes disposed thy troops in the human army, sometimes in the celestial, sometimes in the Gandharva, and sometimes in the Asura. Thronged with a large number of Maharathas, and roaring like the very ocean, the Dhartarashtra army, arrayed by Bhishma, stood facing the west for battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिवस दिवसवू अग्रणी शांतनव भीष्मनु मानुष, देव, गांधर्व, असुर व्यूहगळन्नु रचिसुत्तिद्दनु.
+
+विपुलवागि महारथरिंद कूडिद, भोरगरॆयुव समुद्रदंतिरुव धार्तराष्ट्रर सेनॆयु भीष्मनिंद व्यूहगॊंडु पश्चिम मखवागि युद्धक्कॆ निंतितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -622,6 +719,11 @@ Thy generalissimo Bhishma, the son of Santanu, as each day dawned, sometimes dis
 Illimitable as thy army was, O ruler of men, it looked terrible; but the army of the Pandavas, although it was not such (in number), yet seemed to me to be very large and invincible since Kesava and Arjuna were its leader."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! निन्न सेनॆयु अनंतवागियू भयंकरवागियू तोरुत्तित्तु. आदरॆ केशव-अर्जुनरु नेताररागिद्द पांडवर सेनॆयु ननगॆ अत्यंत दॊड्डदागि, गॆल्ललसाध्यवागि तोरुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तरूपा ध्वजिनी नरेन्द्र  
@@ -633,6 +735,11 @@ Illimitable as thy army was, O ruler of men, it looked terrible; but the army of
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेन्द्र! आपकी सेना अनन्त रूपवाली एवं भयंकर थी; पाण्डवोंकी वैसी नहीं थी। परंतु मैं तो उसी सेनाको विशाल और दुर्जय मानता हूँ, जिसके नेता साक्षात् भगवान् श्रीकृष्ण और अर्जुन हैं॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भगवद्गीता पर्वदल्लि सैन्यवर्णनॆयॆंब इप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

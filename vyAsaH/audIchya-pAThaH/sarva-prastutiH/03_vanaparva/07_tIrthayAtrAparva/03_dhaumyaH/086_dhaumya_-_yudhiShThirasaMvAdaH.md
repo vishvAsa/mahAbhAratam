@@ -14,6 +14,11 @@ title_full = "086 युधिष्ठिरका धौम्य मुनि
 
 युधिष्ठिरका धौम्य मुनिसे पुण्य तपोवन, आश्रम एवं नदी आदिके विषयमें पूछना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननिल्लदे दुःखितनागि काम्यकवनदल्लि इरलु कष्टवागुत्तिदॆ; बेरॆ यावुदादरू वनविद्दरॆ हेळॆंदु युधिष्ठिरनु धौम्यनन्नु केळुवुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "086 युधिष्ठिरका धौम्य मुनि
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Having ascertained the opinion of his brothers, and of the intelligent Narada, king Yudhishthira, addressing Dhaumya, who was like unto the Grandsire himself, said, 'I have for the acquisition of arms, sent away that tiger among men, Jishnu, whose prowess is incapable of being baffled, and who is possessed of long arms and immeasurable intelligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धीमंत नारदन मत्तु सहोदरर मनस्सन्नु तिळिद राजा युधिष्ठिरनु पितामहसमनाद धौम्यनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अस्त्रगळिगोस्कर नानु अमितात्म, पुरुषव्याघ्र, सत्यपराक्रमि जिष्णुवन्नु कळुहिसिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 O thou of ascetic wealth, that hero is devoted to me, endued with ability, and well-skilled in weapons, and like unto the exalted Vasudeva himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! आ वीरनु अनुरक्तनू समर्थनू हौदु मत्तु अस्त्रगळल्लि परिणतियन्नु हॊंदिदवनु. प्रभु वासुदेवन सम.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि वीरोऽनुरक्तश्च समर्थश्च तपोधनः।  
@@ -114,6 +134,11 @@ O thou of ascetic wealth, that hero is devoted to me, endued with ability, and w
 I know them both, Krishna and Arjuna, those destroyers of enemies, O Brahmana, endued with prowess, even as the puissant Vyasa knoweth them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! प्रतापि व्यासनु विक्रांतराद अरिनिघातिगळाद ई पुंडरीकाक्ष कृष्णरीर्वरु मूरु युगगळल्लिद्द वासुदेव-धनंजयरु ऎन्नुवुदन्नु अरितुकॊंडिद्दंतॆ नानू कूड तिळिदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं ह्येतावुभौ ब्रह्मन् कृष्णावरिविघातिनौ।  
@@ -137,6 +162,11 @@ I know them both, Krishna and Arjuna, those destroyers of enemies, O Brahmana, e
 <details><summary>Ganguli</summary>
 
 I know Vasudeva and Dhananjaya to be none else than Vishnu himself, possessed of the six attributes. And this is also what Narada knoweth, for he hath always spoken so unto me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनिगू कूड इदे विषयवु तिळिदिदॆ मत्तु अवनु सदा नन्नल्लि इदन्नु हेळुत्तिरुत्तानॆ. इवरीर्वरु ऋषिगळाद नर मत्तु नारायणरु ऎंदु नानू कूड तिळिदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +201,13 @@ I know Vasudeva and Dhananjaya to be none else than Vishnu himself, possessed of
 <details><summary>Ganguli</summary>
 
 I also know them to be Rishis, Nara and Narayana. Knowing him to possess the ability, I have sent him (on the mission). Not inferior unto Indra and fully competent (for the task), I have sent that son of a god to see the lord of the celestials and obtain weapons from him. Bhishma and Drona are Atirathas. Kripa and the son of Drona are invincible; these mighty warriors have been installed by Dhritarashtra's son in the command of his army. All these are versed in the Vedas, are heroic, and possessed of the knowledge of every weapon. Endued with great strength, these always desire to encounter Arjuna in fight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ई विषयदल्लि शक्त ऎंदु तिळिदे नानु इंद्रन सरिसमान नरनाद, सुरर मग अर्जुननन्नु, सुराधिप इंद्रनन्नु कंडु अवनिंद अस्त्रगळन्नु तरलु कळुहिसिद्देनॆ.
+
+भीष्म-द्रोणरु अतिरथरु. महाबलशालिगळाद कृप, द्रौणि, दुर्जयरु युद्धदल्लि धृतराष्ट्रन मगनॊंदिगॆ भागवहिसुवरु. अवरॆल्लरू वेदविदरू शूररू आगिद्दु ऎल्लरू अस्त्रगळल्लि कुशलरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -208,6 +245,11 @@ I also know them to be Rishis, Nara and Narayana. Knowing him to possess the abi
 And Karna also of the Suta caste is a mighty warrior versed in celestial weapons. In respect of the impetus of his weapons, he is endued with the strength of the Wind-god.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सततवू पार्थनॊंदिगॆ युद्धमाडलु इच्छिसुव महाबलि महारथि सूतपुत्र कर्णनु दिव्यास्त्रगळल्लि परिणिति हॊंदिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे वेदविदः शूराः सर्वास्त्रविदुषस्तथा।  
@@ -239,6 +281,13 @@ And Karna also of the Suta caste is a mighty warrior versed in celestial weapons
 <details><summary>Ganguli</summary>
 
 Himself like a flame of fire, the arrows (proceeding from him) constitute its tongues. The slaps of his left hand cased in leathern fence constitute the crackling of that flame. The dust of the battle-field is its smoke. Urged by the sons of Dhritarashtra even as the wind urgeth the fire, Karna like unto the all-consuming fire at the end of the Yuga that is sent by Death himself, will, without doubt, consume my troops like unto a heap of straw.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनल्लि अश्वगळिगिंत वेगविदॆ. भिरुगाळिय बलविदॆ. अवनु भुगिलॆद्द बॆंकियंतॆ भोर्गरॆयुत्तानॆ मत्तु बॆंकिय किडिगळंतॆ बाणगळन्नु हारिसुत्तानॆ. आ अस्त्रसंतापनु धार्तराष्ट्ररु ऎब्बिसिद भिरुगाळिय धूळिन मोडदंतॆ.
+
+युगांतद बॆंकियंतॆ कालने अवनन्नु नन्न सैन्य कक्षगळन्नु भस्मगॊळिसलिक्कॆंदु हुट्टिसि बिट्टिद्दानॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +328,13 @@ Himself like a flame of fire, the arrows (proceeding from him) constitute its to
 Only that mighty mass of clouds called Arjuna, aided by Krishna like unto a powerful wind, with celestial weapon representing its fierce lightning, the white steeds, the rows of white cranes coursing underneath and the unbearable Gandiva, the rainbow ahead, is capable of extinguishing the blazing flame represented by Karna by means of its arrowy showers let off with unflagging steadiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनॆंब गाळियिंद मेलॆब्बिसिद, दिव्यास्त्रगळॆंब महा मोडगळन्नु इंद्रायुधदंतिरुव अर्जुनन गांडीवद मिंचिनिंद हॊडॆयल्पट्ट सततवागि शरगळ मळॆयिंद कर्णनॆंबुव ई बॆंकियन्नु युद्धदल्लि आरिसबल्लदु.
+
+आ बीभत्सुवु परपुरंजय शक्रनिंद ऎल्ल दिव्यस्त्रगळन्नू तानागिये पडॆदुकॊंडु बरुत्तानॆ ऎन्नुवुदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं स कृष्णानिलोद्‌धूतो दिव्यास्त्रज्वलनो महान्।  
@@ -309,6 +365,11 @@ Only that mighty mass of clouds called Arjuna, aided by Krishna like unto a powe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लरिगॆ सरिसाटियादवनु अवने ऎंदु नानु यावागलू योचिसुत्तेनॆ. अवनन्नु मीरिसुववरु यारू इल्ल मत्तु रणरंगदल्लि अवन हागॆ होराडुववरु यारू इरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -346,6 +407,11 @@ Only that mighty mass of clouds called Arjuna, aided by Krishna like unto a powe
 That conqueror of hostile cities, Vibhatsu, will, without doubt, succeed in obtaining from Indra himself all the celestial weapons with their fullness and life. Alone he is equal, I think, unto them all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजय पांडवनु तंदिरुव ऎल्ल अस्त्रगळन्नू नावु नोडुत्तेवॆ. बीभत्सुवु तानु ऎत्तिकॊंड भारद कॆळगॆ ऎंदू कुसिदु बिद्दिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वयं पाण्डवं सर्वे गृहीतास्त्रमरिंदमम्।  
@@ -370,6 +436,11 @@ That conqueror of hostile cities, Vibhatsu, will, without doubt, succeed in obta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजरल्लि श्रेष्ठने! आदरू आ वीरनिल्लदे इदे काम्यक वनदल्लि वासिसलु कृष्णॆयू सेरि नमग्यारिगू  मनस्सागुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -399,6 +470,11 @@ That conqueror of hostile cities, Vibhatsu, will, without doubt, succeed in obta
 <details><summary>Ganguli</summary>
 
 Otherwise it is impossible (for us) to vanquish in fight all those foes, who have attained to eminent success in all their purposes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! आदुदरिंद बेरॆ यावुदादरू ऒळ्ळॆय, साकष्टु आहार मत्तु फलवु दॊरकबल्ल, शुचियाद, रमणीयवाद, पुण्यकर्मिगळु सेविसुव वनद कुरितु तिळिसु. अल्लि नावु मळॆबेकादवरु मोडगळ निरीक्षॆयन्नु हेगॆ माडुत्तारो हागॆ आ सत्यविक्रम वीर अर्जुनन बरवन्नु कायुत्ता स्वल्प काल अल्लि वासिसबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +534,11 @@ We shall behold Arjuna, that repressor of foes, fully equipped with celestial we
 Without that hero, however, that best of men, ourselves, with Krishna, cannot be at rest in Kamyaka. Therefore, do thou mention some other wood that is sacred and delightful, and abounds in food and fruits, and that is inhabited by men of pious practices:--where we may pass some time, expecting the warlike Arjuna of unbaffled prowess, like the Chataka in expectation of gathering clouds. Do thou tell us of some asylums open to the regenerate ones, and lakes and streams and beautiful mountains. O Brahmana, deprived of Arjuna, I do not like to stay in this wood of Kamyaka. We wish to go somewhere else.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजरु हेळिरुव विविध आश्रमगळ, सरोवरगळ, नदिगळ, रमणीय पर्वतगळ कुरितु हेळु. ब्रह्मन्! अर्जुननिल्लदे इल्लि काम्यकवनदल्लि वासिसलु मनस्सागुत्तिल्ल. बेरॆ कडॆ होगोण!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विविधानाश्रमान् कांश्चिद् द्विजातिभ्यः प्रतिश्रुतान्।  
@@ -469,6 +550,11 @@ Without that hero, however, that best of men, ourselves, with Krishna, cannot be
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘ब्रह्मन्! आप दूसरे ब्राह्मणोंसे सुने हुए नाना प्रकारके कतिपय आश्रमों, सरोवरों, सरिताओं तथा रमणीय पर्वतोंका पता बताइये। अर्जुनके बिना अब काम्यकवनमें रहना हमें अच्छा नहीं लगता; इसलिये अब दूसरी दिशाको चलेंगे’॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि धौम्यतीर्थयात्रा ऎन्नुव ऎंभत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -34,6 +34,11 @@ title_full = "146 कबूतरके द्वारा अतिथि-स�
 "Bhishma said, 'Hearing these words fraught with morality and reason that were spoken by his wife, the pigeon became filled with great delight and his eyes were bathed in tears of joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पत्निय आ धर्मयुक्तिसमन्वित मातन्नु केळि गंडुपारिवाळवु महा हर्षयुक्तगॊंडु कण्णीरु तुंबि व्याकुललोचननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पत्न्या वचनं श्रुत्वा धर्मयुक्तिसमन्वितम्।  
@@ -71,6 +76,11 @@ _भीष्मजी कहते हैं—_ राजन्! पत्न�
 Beholding that fowler whose avocation was the slaughter of birds, the pigeon honoured him scrupulously according to the rites laid down in the ordinance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पक्षियु पक्षिगळन्नु हिंसिसि जीविसुत्तिद्द व्याधनन्नु नोडि विधिदृष्ट कर्मगळिंद प्रयत्नपट्टु पूजिसतॊडगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं वै शाकुनिकं दृष्ट्‌वा विधिदृष्टेन कर्मणा।  
@@ -90,6 +100,11 @@ Beholding that fowler whose avocation was the slaughter of birds, the pigeon hon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हेळिदनु: “निनगॆ स्वागत. हेळु नानु निनगॆ एनु माडलि? संतापपडबेड. नीनु ईग निन्नदे मनॆयल्लि इद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ Beholding that fowler whose avocation was the slaughter of birds, the pigeon hon
 <details><summary>Ganguli</summary>
 
 Addressing him, he said, 'Thou art welcome today. Tell me, what I shall do for thee. Thou shouldst not repine. This is thy home. Tell me quickly what I am to do and what is thy pleasure. I ask thee this in affection, for thou hast solicited shelter at our hands. Hospitality should be shown to even one's foe when he comes to one's house. The tree withdraws not its shade from even the person that approaches it for cutting it down. One should, with scrupulous care, do the duties of hospitality towards a person that craves for shelter. Indeed, one is especially bound to do so if one happens to lead a life of domesticity that consists of the five sacrifices. If one, while leading a life of domesticity, does not, from want of judgment, perform the five sacrifices, one loses, according to the scriptures, both this and the next world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद बेग हेळु. निनगॆ एनु बेकु? नानेनु माडलि? नानु अति प्रीतियिंद केळुत्तिद्देनॆ. एकॆंदरॆ नीनु नम्म मनॆगॆ बंदिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +181,11 @@ Addressing him, he said, 'Thou art welcome today. Tell me, what I shall do for t
 Tell me then trustfully and in intelligible words what thy, wishes are.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆगॆ बंदिरुव अतिथिगॆ प्रयत्नपूर्वक सत्कारवन्नु ऎल्लरू माडबेकिंदिद्दरू पंचयज्ञद अधिकारियाद गृहस्थनिगॆ इदु प्रधान धर्मवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरणागतस्य कर्तव्यमातिथ्यं हि प्रयत्नतः।  
@@ -180,6 +205,11 @@ Tell me then trustfully and in intelligible words what thy, wishes are.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गृहस्थाश्रमदल्लिद्दुकॊंडू मोहदिंद पंचयज्ञगळन्नु अनुष्ठानमाडद गृहस्थनिगॆ धर्मद अनुसार ई लोकवू मत्तु पर लोकवू दॊरकुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +236,11 @@ Tell me then trustfully and in intelligible words what thy, wishes are.
 I will accomplish them all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नीनु पूर्ण विश्वासदिंद नन्नल्लि निन्न मनस्सन्नु तिळिसु. नीनु एनु हेळुत्तीयो अवॆल्लवन्नू नानु माडुत्तेनॆ. आदुदरिंद नीनु मनस्सिनल्लि शोकिसबेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् ब्रूहि मां सुविश्रब्धो यत् त्वं वाचा वदिष्यसि।  
@@ -225,6 +260,11 @@ I will accomplish them all.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पक्षिय आ मातन्नु केळि व्याधनु “छळियु नन्नन्नु अतियागि बाधिसुत्तिदॆ. छळियन्नु होगलाडिसुवंतॆ एनादरू माडु” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +291,11 @@ I will accomplish them all.
 Do not set thy heart on grief.' Hearing these words of the bird, the fowler replied unto him, saying, 'I am stiff with cold. Let provision be made for warming me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु पक्षियु नॆलद मेलॆ बहळष्टु ऎलॆगळन्नु तंदु हाकितु मत्तु बॆंकियन्नु हॊत्तिसलु तन्न रॆक्कॆगळन्नु बीसि आ ऎलॆगळन्नु ऒणगिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः पक्षी पर्णान्यास्तीर्य भूतले।  
@@ -270,6 +315,11 @@ Do not set thy heart on grief.' Hearing these words of the bird, the fowler repl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु कुलुमॆयवनल्लिगॆ होगि बॆंकियन्नु तंदु अदन्नु ऒणगिद ऎलॆगळ मेलिट्टु अल्लि अग्नियन्नु प्रज्वलिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +351,11 @@ Do not set thy heart on grief.' Hearing these words of the bird, the fowler repl
 Thus addressed, the bird gathered together a number of dry leaves on the ground, and taking a single leaf in his beak speedily went away for fetching fire. Proceeding to a spot where fire is kept, he obtained a little fire and came back to the spot. He then set fire to those dry leaves, and when they blazed forth into vigorous flames, he addressed his guest, saying, 'Do thou trustfully and without fear warm thy limbs.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अग्नियन्नु दॊड्डदागि प्रज्वलिसि पक्षियु शरणागतनिगॆ हेळितु: “ईग निनगॆ याव रीतिय भयवू इल्ल. निश्चिंतनागि निन्न ऎल्ल अंगागगळन्नू चॆन्नागि कायिसिको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स संदीप्तं महत् कृत्वा तमाह शरणागतम्।  
@@ -320,6 +375,13 @@ Thus addressed, the bird gathered together a number of dry leaves on the ground,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु हेळि व्याधनु तन्न शरीरवन्नु कायिसिकॊंडनु. अग्निय हत्तिर कुळितिद्द अवनिगॆ प्राणवु पुनः बंदंतायितु. आग अवनु पक्षिगॆ हेळिदनु: [^bmr_12_142_142_12]
+
+[^bmr_12_142_142_12]: इदर नंतर गीता प्रॆस् गोरखपुरद संपुटदल्लि ई ऒंदु अधिक श्लोकविदॆ: हर्षेण महताऽऽविष्ठो वाक्यं व्याकुललोचनः। तथेमं शकुनिं दृष्ट्वा विधिदृष्टेन कर्मणा।।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +436,11 @@ Thus addressed, the fowler said, 'So be it.' And he set himself to warm his stif
 I wish thee to give me some food.' Hearing his words the bird said, 'I have no stores by which to appease thy hunger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“हसिवॆयु नन्नन्नु बाधिसुत्तिदॆ. नीनु नीडुव आहारवन्नु बयसुत्तेनॆ.” अवन आ मातन्नु केळि पक्षियु हेळितु: “निन्न हसिवॆयन्नु नाशपडिसलु नन्नल्लि संपत्तिल्ल. नानु ऒंदु वनवासी पक्षि. नित्यवू वनौकस उत्पत्तिगळिंदले नावु जीविसुत्तेवॆ. काननदल्लिरुव मुनिगळंतॆ नम्मल्लि याव भोजन संग्रहवू इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तमाहारमिच्छामि त्वया क्षुद् बाधते हि माम्।  
@@ -405,6 +472,11 @@ I wish thee to give me some food.' Hearing his words the bird said, 'I have no s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ पारिवाळद मुखवु स्वल्प उदासगॊंडितु. ईग नानु एनु माडबेकु ऎंदु चिंतापरनादनु. भरतश्रेष्ठ! अवनु तन्न कपोती वृत्तियन्नु निंदिसतॊडगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -440,6 +512,11 @@ I wish thee to give me some food.' Hearing his words the bird said, 'I have no s
 We, denizens of the woods, always live upon what we get every day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वल्पवे समयदल्लि अदक्कॆ एनो नॆनपायितु. पक्षियु पक्षिघातकनिगॆ हेळितु: “ऒंदु क्षण निल्लु. निन्नन्नु तृप्तिगॊळिसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्ताल्लब्धसंज्ञस्तु स पक्षी पक्षिघातिनम्।  
@@ -463,6 +540,11 @@ We, denizens of the woods, always live upon what we get every day.
 <details><summary>Ganguli</summary>
 
 Like the ascetics of the forest we never hoard for the morrow.' Having said these words, the bird's face became pale (from shame). He began to reflect silently as to what he should do and mentally deprecated his own method of living.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ पक्षियु ऒणगिद ऎलॆगळिंद पुनः अग्नियन्नु प्रज्वलितगॊळिसि अत्यंत हर्षदिंद व्याधनिगॆ हेळितु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -490,6 +572,13 @@ Like the ascetics of the forest we never hoard for the morrow.' Having said thes
 Soon, however, his mind became clear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवतॆगळ, मुनिगळ, मत्तु महात्म पितृगळ पूजॆगिंतलू अतिथिपूजनवु महा धर्मवॆंदु हिंदॆ नानु केळिद्देनॆ[^bmr_12_142_142_13].
+
+[^bmr_12_142_142_13]: नानु ऋषिगळु, देवतॆगळु, पितृगळु मत्तु महात्मर बायिंद अतिथिपूजॆयु महा धर्मवॆंदु ई मॊदले केळिद्देनॆ (गीता प्रॆस् गोरखपुर संपुट).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषीणां देवतानां च पितॄणां च महात्मनाम्।  
@@ -515,6 +604,11 @@ Soon, however, his mind became clear.
 Addressing the slaughterer of his species, the bird said, 'I shall gratify thee. Wait for a moment.' Saying these words, he ignited a fire with the help of some dry leaves, and filled with joy, said, 'I heard in former days from high-souled Rishis and gods and Pitris that there is great merit in honouring a guest. O amiable one, be kind to me. I tell thee truly that my heart is set upon honouring thee that art my guest.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नीनु नन्नन्नु अनुग्रहिसु. निनगॆ सत्यवन्ने हेळुत्तिद्देनॆ. अतिथिपूजनॆय कुरितु इंदु नन्न बुद्धियु निश्चयिसिबिट्टिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुरुष्वानुग्रहं सौम्य सत्यमेतद् ब्रवीमि ते।  
@@ -534,6 +628,11 @@ Addressing the slaughterer of his species, the bird said, 'I shall gratify thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महीपते! अनंतर अतिथिपूजॆय सत्यप्रतिज्ञॆयन्नु माडिद आ पक्षियु नगुनगुत्तले मूरु बारि प्रदक्षिणॆ माडि अग्नियन्नु प्रवेशिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -558,6 +657,11 @@ Addressing the slaughterer of his species, the bird said, 'I shall gratify thee.
 <details><summary>Ganguli</summary>
 
 Having formed this resolution, the high-souled bird with a smiling face, thrice circumambulated that fire and then entered its flames. Beholding he bird enter that fire, the fowler began to think, and asked himself, 'What have I done? Alas, dark and terrible will be my sin, without doubt in consequence of my own acts!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निमध्यवन्नु प्रवेशिसिद आ पक्षियन्नु नोडिद व्याधनु “इदेनु माडिबिट्टॆ!” ऎंदु मनस्सिनल्लिये चिंतिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -586,6 +690,11 @@ Having formed this resolution, the high-souled bird with a smiling face, thrice 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अय्यो! नन्नदे क्रूर कर्मदिंद निंदितनाद नन्निंद महा घोर अधर्मवु नडॆदुहोयितु. इदरल्लि संशयवे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो मम नृशंसस्य गर्हितस्य स्वकर्मणा।  
@@ -613,6 +722,11 @@ I am exceedingly cruel and worthy of reprobation. Indeed, observing the bird lay
 [^g12_12_146_1_n1]: Literally, 'thou art at home,' meaning I will not spare any trouble in making thee feel and enjoy all the comforts of home in this place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पक्षिय आ अवस्थॆयन्नु नोडि हीगॆ बहुविधदल्लि  तन्न कर्मगळन्नु निंदिसुत्ता व्याधनु अतियागि विलपिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बहुविधं भूरि विललाप स लुब्धकः।  
@@ -622,6 +736,11 @@ I am exceedingly cruel and worthy of reprobation. Indeed, observing the bird lay
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार कबूतरकी वैसी अवस्था देखकर अपने कर्मोंकी निन्दा करते हुए उस व्याधने अनेक प्रकारकी बातें कहकर बहुत विलाप किया॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्वदल्लि कपोतलुब्धकसंवाद ऎन्नुव नूरानल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

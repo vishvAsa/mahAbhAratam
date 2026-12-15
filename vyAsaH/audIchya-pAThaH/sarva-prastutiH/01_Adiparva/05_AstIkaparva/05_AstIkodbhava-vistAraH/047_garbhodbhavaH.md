@@ -24,6 +24,11 @@ title_full = "047 जरत्कारु मुनिका नागकन्
 
 जरत्कारु मुनिका नागकन्याके साथ विवाह, नागकन्या जरत्कारुद्वारा पतिसेवा तथा पतिका उसे त्यागकर तपस्याके लिये गमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मुनि जरत्कारुवु तन्न नियमानुसार वासुकिय तंगि जरत्कारुवन्नु विवाहवादुदु (1-10). संध्यासमयदल्लि निद्रिसुत्तिद्द पतियन्नु जरत्कारुवु ऎब्बिसुवुदु (11-20). हॊट्टॆयल्लि मगुविदॆयॆंदु हेळि मुनियु पत्नियन्नु बिट्टु होगुवुदु (21-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -49,6 +54,13 @@ title_full = "047 जरत्कारु मुनिका नागकन्
 "Sauti said, 'Then Vasuki spake unto the Rishi Jaratkaru these words, 'O best of Brahmanas, this maiden is of the same name with thee. She is my sister and hath ascetic merit. I will maintain thy wife; accept her. O thou of ascetic wealth, I shall protect her with all my ability. And, O foremost of the great Munis, she hath been reared by me for thee.' And the Rishi replied, 'This is agreed between us that I shall not maintain her; and she shall not do aught that I do not like. If she do, I leave her!'
 
 "Sauti continued, 'When the snake had promised, saying, 'I shall maintain my sister,' Jaratkaru then went to the snake's house.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आग वासुकियु ऋषि जरत्कारुविगॆ हेळिदनु: “नन्न ई तपस्विनि तंगियु निन्न हॆसरन्ने हॊंदिद्दाळॆ.
+
+द्विजोत्तम! इवळन्नु निन्न भार्यॆयागि स्वीकरिसु. नाने अवळ जीवनवन्नु नोडिकॊळ्ळुत्तेनॆ. तपोधन! नन्न सर्व शक्तिगळन्नू उपयोगिसि अवळ रक्षणॆयन्नु माडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +147,11 @@ _ऋषिने कहा—_ नागराज! मैं इसका भर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न तंगियन्नु ताने नोडिकॊळ्ळुत्तेनॆ ऎंदु नागनिंद अश्वासनॆयन्नु पडॆद नंतर जरत्कारुवु आ नागन मनॆगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिश्रुते तु नागेन भरिष्ये भगिनीमिति।  
@@ -160,6 +177,11 @@ _उग्रश्रवाजी कहते हैं—_ नागराज
 Then that first of mantra-knowing Brahmanas, observing rigid vows, that virtuous and veteran ascetic, took her hand presented to him according to shastric rites. And taking his bride with him, adored by the great Rishi, he entered the delightful chamber set apart for him by the king of the snakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि मंत्रविध्वांसि, श्रेष्ठ तपोवृद्ध, महाव्रत धर्मात्मनु विधिमंत्रपूरकवागि अवळ कै हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र मन्त्रविदां श्रेष्ठस्तपोवृद्धो महाव्रतः।  
@@ -183,6 +205,11 @@ Then that first of mantra-knowing Brahmanas, observing rigid vows, that virtuous
 <details><summary>Ganguli</summary>
 
 And in that chamber was a bed-stead covered with very valuable coverlets.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पन्नगेंद्रन सम्मतियंतॆ पत्नियन्नु पडॆदु महर्षिगळॆल्लरू स्तुतिसुत्तिरलु शुभ्र वासगृहक्कॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -218,6 +245,11 @@ And Jaratkaru lived there with his wife. And the excellent Rishi made an agreeme
 "And then the sister of the king of the snakes in great anxiety and grieving exceedingly, spoke unto him, saying, 'Be it so.' And moved by the desire of doing good to her relatives, that damsel, of unsullied reputation, began to attend upon her lord with the wakefulness of a dog, the timidity of a deer, and knowledge of signs possessed by the crow. And one day, after the menstrual period, the sister of Vasuki, having purified herself by a bath according to custom, approached her lord the great Muni; And thereupon she conceived. And the embryo was like unto a flame of fire, possessed of great energy, and resplendent as fire itself. And it grew like the moon in the bright fortnight.
 
 "And one day, within a short time, Jaratkaru of great fame, placing his head on the lap of his wife, slept, looking like one fatigued.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आल्लि जरत्कारुवु अमूल्य रत्नगळिंद सज्जित हासिगॆय मेलॆ तन्न भार्यॆयॊडनॆ मलगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +290,11 @@ And Jaratkaru lived there with his wife. And the excellent Rishi made an agreeme
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ सत्तमनु तन्न पत्नियॊंदिगॆ ऒंदु ऒप्पंदवन्नु माडिकॊंडनु: “ऎंदू ननगॆ अप्रिय कार्यवन्नागली मातन्नागली माडबारदु आडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तत्र समयं चक्रे भार्यया सह सत्तमः।  
@@ -277,6 +314,11 @@ And Jaratkaru lived there with his wife. And the excellent Rishi made an agreeme
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागेनादरू माडिदरॆ नानु निन्नन्नु बिट्टु होगुत्तेनॆ मत्तु निन्न ई मनॆयल्लि ऎंदू वासिसुवुदिल्ल. नन्न ई मातुगळन्नु यावागलू निन्न मनस्सिनल्लिट्टिको.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -308,6 +350,11 @@ And Jaratkaru lived there with his wife. And the excellent Rishi made an agreeme
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन मातुगळिंद परम संविग्नळाद नागपतिय तंगियु अति दुःखसमन्वितळागि “हागॆये आगलि” ऎंदु वचनवन्नित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः परमसंविग्ना स्वसा नागपतेस्तदा।  
@@ -331,6 +378,11 @@ And Jaratkaru lived there with his wife. And the excellent Rishi made an agreeme
 <details><summary>Ganguli</summary>
 
 And as he was sleeping, the sun entered his chambers in the Western mountain and was about to set.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ यशस्विनियादरो श्वेतकाकीय उपायगळिंद ऎष्टे कष्ववादरू तन्न पतिगॆ प्रियकरवादुदन्ने माडुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -377,6 +429,11 @@ And as he was sleeping, the sun entered his chambers in the Western mountain and
 And, O Brahmana, as the day was fading, she, the excellent sister of Vasuki, became thoughtful, fearing the loss of her husband's virtue. And she thought, 'What should I now do? Shall I wake my husband or not? He is exacting and punctilious in his religious duties. How can I act as not to offend him?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ वासुकिय तंगियु ऋतुकालद नंतर स्नानमाडि न्यायदंतॆ महामुनि पतिय बळि होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतुकाले ततः स्नाता कदाचिद् वासुकेः स्वसा।  
@@ -400,6 +457,11 @@ And, O Brahmana, as the day was fading, she, the excellent sister of Vasuki, bec
 <details><summary>Ganguli</summary>
 
 The alternatives are his anger and the loss of virtue of a virtuous man. The loss of virtue, I ween, is the greater of the two evils. Again, if I wake him, he will be angry. But if twilight passeth away without his prayers being said, he shall certainly sustain loss of virtue.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवळु गर्भवतियादळु. अत्यंत तपोबलवन्नु हॊंदि प्रज्वल प्रभॆयिंद कूडिद्द आ गर्भवु वैश्वानरन समान कांतियन्नु हॊंदिद्दु शुक्लपक्षद चंद्रनंतॆ बॆळॆयतॊडगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -434,6 +496,11 @@ The alternatives are his anger and the loss of virtue of a virtuous man. The los
 'And having resolved at last, the sweet-speeched Jaratkaru, the sister of Vasuki, spake softly unto that Rishi resplendent with ascetic penances, and lying prostrate like a flame of fire, 'O thou of great good fortune, awake, the sun is setting. O thou of rigid vows, O illustrious one, do your evening prayer after purifying yourself with water and uttering the name of Vishnu. The time for the evening sacrifice hath come. Twilight, O lord, is even now gently covering the western side.'
 
 "The illustrious Jaratkaru of great ascetic merit, thus addressed, spake unto his wife these words, his upper lip quivering in anger, 'O amiable one of the Naga race, thou hast insulted me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु दिनगळ नंतर महातपस्वि जरत्कारुवु आयासगॊंडु तन्न पत्निय तॊडॆयमेलॆ तलॆयन्निट्टु निद्रिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +540,13 @@ The alternatives are his anger and the loss of virtue of a virtuous man. The los
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति आ विप्रेंद्रनु मलगिरुवाग सूर्यनु गिरिगळल्लि अस्तमनागतॊडगिदनु. हगलु कळॆयुत्ता बंदिरुवुदरिंद वासुकिय तंगि मनस्विनियु ब्राह्मणन धर्मलोपवागुवुदॆंदु भीतळादळु.
+
+“ईग नानु एनु माडलि? नन्न पतियन्नु ऎच्चरिसले अथवा बेडवे? ई धर्मात्मनिगॆ अपराधवागद रीतियल्लि दुःखशीलळाद नानु एनु माडलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अह्नः परिक्षये ब्रह्मंस्ततः साचिन्तयत् तदा।  
@@ -507,6 +581,13 @@ The alternatives are his anger and the loss of virtue of a virtuous man. The los
 I shall no longer abide with thee, but shall go where I came from.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कुपितनागुत्तानॆ अथवा आ धर्मशीलनु धर्मलोपनागुत्तानॆ. आदरॆ नन्न प्रकार ई ऎरडरल्लि धर्मलोपवे दॊड्ड अपराध.
+
+अवनन्नु नानु ऎब्बिसिदरॆ निश्चितवागियू अवनु कोपगॊळ्ळुत्तानॆ. इल्लवादरॆ संध्यावंदनॆय समयवु कळॆदुहोदमेलॆ अवन धर्मलोपवागुवुदू निश्चयवे.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कोपो वा धर्मशीलस्य धर्मलोपोऽथवा पुनः।  
@@ -536,6 +617,11 @@ I shall no longer abide with thee, but shall go where I came from.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति योचिसिद नागकन्यॆ जरत्कारुवु दीप्ततपस्वि अग्नियंतॆ मलगिरुव ऋषिगॆ मधुर मत्तु श्लाघनीय मातुगळन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति निश्चित्य मनसा जरत्कारुर्भुजङ्गमा।  
@@ -562,6 +648,13 @@ I shall no longer abide with thee, but shall go where I came from.
 <details><summary>Ganguli</summary>
 
 O thou of beautiful thighs, I believe in my heart that the sun hath no power to set in the usual time, if I am asleep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाभाग! ऎद्देळु! सूर्यस्तवागुत्तिदॆ. भगवन्! निन्न व्रतनियमदंतॆ नीरन्नु मुट्टि संध्या उपासनॆयन्नु माडु.
+
+प्रभु! सायंकालद अग्निहोत्रद मुहूर्तवु बंदिदॆ. पश्चिम दिक्किनल्लि रम्य मत्तु दारुण संध्यॆयु आवरिसुत्तिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -602,6 +695,11 @@ O thou of beautiful thighs, I believe in my heart that the sun hath no power to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ करॆयल्पट्ट महातपस्वि भगवान् जरत्कारुवु कोपदिंद तुटिगळन्नु नडुगिसुत्ता तन्न भार्यॆगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स भगवान् जरत्कारुर्महातपाः ॥ २३ ॥  
@@ -637,6 +735,15 @@ O thou of beautiful thighs, I believe in my heart that the sun hath no power to 
 <details><summary>Ganguli</summary>
 
 An insulted person should never live where he hath met with the insult, far less should I, a virtuous person, or those that are like me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नागकन्यॆ! निन्निंद नन्न अपमानवागिदॆ. निन्नॊडनॆ नानिन्नु वासिसलारॆ. नानु ऎल्लिंद बंदिद्दॆनो अल्लिगॆ होगुत्तिद्देनॆ.
+
+नानु मलगिरुवाग निर्दिष्ठ वेळॆयल्लिये अस्तवागलु सूर्यनिगू धैर्यविल्ल ऎंदु ननगॆ निश्चयवागियू तिळिदिदॆ.
+
+अपमानवन्नु हॊंदिद यारू इरलु बयसुवुदिल्ल. हागिद्दाग धर्मशीलनाद नन्नंथवनु हेगॆ इद्दानु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -692,6 +799,15 @@ Jaratkaru, the sister of Vasuki, thus addressed by her lord, began to quake with
 "The Rishi Jaratkaru, great in ascetic merit, possessed with anger and desirous of forsaking his spouse, thus addressed, spake unto his wife, saying, O thou fair one, never have I spoken a falsehood. Therefore, go I shall. This was also settled between ourselves. O amiable one, I have passed the time happily with thee. And, O fair one, tell thy brother, when I am gone, that I have left thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मनॆयल्लि पतिय ई हृदयकंपन मातुगळन्नु केळिद वासुकिय तंगि जरत्कारुवु हेळिदळु:
+
+“निनगॆ अवमानिसलु निन्नन्नु ऎब्बिसलिल्ल. विप्र! नीनु धर्मलोपनागबारदॆंदु नानु ई रीति माडिदॆ.”
+
+पत्नियु हीगॆ हेळलागि महातपस्वि ऋषि जरत्कारुवु आ नागकन्यॆयन्नु तॊरॆयुव उद्देशदिंद कोपसमाविष्टनागि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ता जरत्कारुर्भर्त्रा हृदयकम्पनम् ॥ २७ ॥  
@@ -736,6 +852,13 @@ Jaratkaru, the sister of Vasuki, thus addressed by her lord, began to quake with
 And upon my going away, it behoveth thee not to grieve for me.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भुजंगमे! नानु ऎंदू असत्यवन्नु नुडिदिल्ल. आदुदरिंद नानु होगुत्तिद्देनॆ. नाविब्बरू मॊदले ई ऒप्पंदवन्नु माडिकॊंडिद्दॆवु.
+
+भद्रॆ! शुभे! भीरु! निन्न जॊतॆ नन्न जीवनवु सुखकरवागित्तु. नानु होद बळिक निन्न अण्णनिगॆ भगवाननु हॊरटुहोदनॆंदु हेळु. नानु हॊरटु होद मेलॆ नीनु ननगागि शोकिसबारदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समयो ह्येष मे पूर्वं त्वया सह मिथः कृतः।  
@@ -776,6 +899,17 @@ And upon my going away, it behoveth thee not to grieve for me.'
 <details><summary>Ganguli</summary>
 
 "Thus addressed Jaratkaru, the fair sister of Vasuki, of faultless features, filled with anxiety and sorrow, having mustered sufficient courage and patience, though her heart was still quaking, then spake unto Rishi Jaratkaru. Her words were obstructed with tears and her face was pale with fear. And the palms of her hands were joined together, and her eyes were bathed in tears. And she said, 'It behoveth thee not to leave me without a fault. Thou treadest over the path of virtue. I too have been in the same path, with heart fixed on the good of my relatives. O best of Brahmanas, the object for which I was bestowed on thee hath not been accomplished yet. Unfortunate that I am, what shall Vasuki say unto me? O excellent one, the offspring desired of by my relatives afflicted by a mother's curse, do not yet appear! The welfare of my relatives dependeth on the acquisition of offspring from thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद आ अनवध्यांगि वरारोहॆ जरत्कारुवु चिंतशोकपरायणळागि, बाष्पगद्गदळागि, मुखद बण्णवन्ने कळॆदुकॊंडु कण्णल्लि कण्णीरन्नु तुंबिकॊंडु, अंजली बद्धळागि, हृदयवु ढवढविसुत्तिद्दरू धैर्यताळि जरत्कारुविगॆ हेळिदळु:
+
+“धर्मज्ञ! तप्पन्नेनू माडिरद नन्नन्नु ई रीति बिट्टु होगुवुदु सरियल्ल. धर्मदल्लि नॆलसिरुव नीनु सदा निन्न प्रियहित निरतळागि धर्मदल्लिये इरुव नन्नन्नु बिट्टुहोगबेड.
+
+द्विजोत्तम! याव कारणक्कागि नन्नन्नु निनगॆ कॊडलागित्तो अदु इन्नू पूर्तियागिल्ल. नन्नन्नु मूढळॆंदु तिळियुव वासुकिगॆ एनु हेळलि?
+
+सत्तम! मातृशापक्कॊळगाद नन्न बांधवरु बयसुत्तिरुव निन्निंद नन्नल्लि हुट्टुव मगनु इन्नू काणुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -828,6 +962,11 @@ And upon my going away, it behoveth thee not to grieve for me.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्निंद हुट्टुव ई संततियिंदले नन्न बांधवरिगॆ मंगळवागुत्तदॆ. द्विजने! इदे उद्देशदिंद निन्नॊडनॆ कूडिदुदन्नु निष्फलगॊळिसबेड. भगवन्! बांधवर हितवन्नु बयसुव ननगॆ करुणिसु. सत्तम! महात्म! ननगॆ गर्भवन्नु नीडि इन्नू अदु तोरिसिकॊळ्ळदिरुवागले अनपराधियाद नन्नन्नु बिट्टु हेगॆ होगुत्तिद्दीयॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -890,6 +1029,11 @@ And in order that my connection with thee may not be fruitless, O illustrious Br
 "Thus addressed, the Muni of great ascetic merit spake unto his wife Jaratkaru these words that were proper and suitable to the occasion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद तपोधन मुनि जरत्कारुवु भार्यॆगॆ ई अनुरूप मातन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु स मुनिर्भार्यां वचनमब्रवीत्।  
@@ -922,6 +1066,11 @@ And in order that my connection with thee may not be fruitless, O illustrious Br
 And he said, 'O fortunate one, the being thou hast conceived, even like unto Agni himself is a Rishi of soul highly virtuous, and a master of the Vedas and their branches.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सुभगे! निन्न गर्भदल्लि वैश्वानरनंतिरुव वेदवेदांग पारंगत परमधर्मात्म ऋषियिरुवनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्ययं सुभगे गर्भस्तव वैश्वानरोपमः।  
@@ -947,6 +1096,11 @@ And he said, 'O fortunate one, the being thou hast conceived, even like unto Agn
 "Having said so, the great Rishi, Jaratkaru of virtuous soul, went away, his heart firmly fixed on practising again the severest penances.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ धर्मात्म महान् ऋषि जरत्कारुवु उग्र तपस्सन्नु कैगॊळ्ळलु निर्धरिसि हॊरटुहोदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स धर्मात्मा जरत्कारुर्महानृषिः।  
@@ -956,6 +1110,11 @@ And he said, 'O fortunate one, the being thou hast conceived, even like unto Agn
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा कहकर धर्मात्मा महामुनि जरत्कारु, जिन्होंने जानेका दृढ़ निश्चय कर लिया था, फिर कठोर तपस्याके लिये वनमें चले गये॥४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि जरत्कारुनिर्गम ऎन्नुव नल्वत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

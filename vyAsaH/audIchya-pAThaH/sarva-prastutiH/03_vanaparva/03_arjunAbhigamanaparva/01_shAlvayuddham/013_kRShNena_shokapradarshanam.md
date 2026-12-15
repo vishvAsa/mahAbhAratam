@@ -18,6 +18,11 @@ title_full = "013 श्रीकृष्णका जूएके दोष �
 
 श्रीकृष्णका जूएके दोष बताते हुए पाण्डवोंपर आयी हुई विपत्तिमें अपनी अनुपस्थितिको कारण मानना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्यूतद वेळॆयल्लि तानु द्वारकॆयल्लिद्दिद्दरॆ युधिष्ठिरनु ई कष्टक्कॊळगागुत्तिरलिल्ल ऎंदु कृष्णनु हेळुवुदु (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "013 श्रीकृष्णका जूएके दोष �
 <details><summary>Ganguli</summary>
 
 "Vasudeva said, O lord of earth, if I had been present at Dwaraka, then, O king, this evil would not have befallen thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “वसुधाधिप! राजन्! आग नानु द्वारकॆयल्लि इद्दिद्दरॆ नीनु ई कष्टक्कॆ ऒळगागुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,13 @@ _भगवान् श्रीकृष्ण बोले—_ राजन्
 <details><summary>Ganguli</summary>
 
 And, O irrepressible one, coming unto the gambling-match, even if uninvited by the son of Amvika (Dhritarashtra), or Duryodhana, or by the other Kauravas, I would have prevented the game from taking place, by showing its many evils, summoning to my aid Bhishma and Drona and Kripa, and Vahlika!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवरु, राज अंबिकेय मत्तु दुर्योधननु नन्नन्नु करॆयदे इद्दरू द्यूतक्कॆ बरुत्तिद्दॆ[^bmr_03_014_14_1].
+
+[^bmr_03_014_14_1]: कॆलवु जानपद गीतॆगळ प्रकार द्रौपदिय वस्त्रापहरणद समयदल्लि कृष्णनु द्वारकॆयल्लि रुक्मिणी सत्यभामॆयवरॊंदिगॆ पगडॆयाट आडुत्तिद्दनु ऎंदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -107,6 +124,11 @@ And, O irrepressible one, coming unto the gambling-match, even if uninvited by t
 O exalted one, for thy sake I would have told the son of Vichitravirya--O foremost of monarchs, let thy sons have nothing to do with dice!--I would have shown the many evils (of dice) through which thou hast fallen into such distress and the son of Virasena was formerly deprived of his kingdom!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म, द्रोण, कृप, मत्तु बाह्लीकरन्नू सेरि ऎल्लरिगू द्यूतद हलवारु दोषगळन्नु तोरिसिकॊट्टु अदन्नु निल्लिसुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मद्रोणौ समानाय्य कृपं बाह्लीकमेव च।  
@@ -135,6 +157,13 @@ O exalted one, for thy sake I would have told the son of Vichitravirya--O foremo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निम्म परवागि राज वैचित्रवीर्यनिगॆ “राजेंद्र! प्रभो! निन्न मक्कळु आडुत्तिरुव ई द्यूतवन्नु निल्लिसु!” ऎंदु हेळि हिंदॆ वीरसेनन मग[^bmr_03_014_14_2]नन्नु हेगॆ राज्यभ्रष्ठनन्नागि माडलागित्तो अदे मोसदिंद निम्मन्नू राज्यभ्रष्ठरन्नागि माडुत्तिद्दारॆ ऎन्नुवुदन्नु नॆनपिसिकॊडुत्तिद्दॆ.
+
+[^bmr_03_014_14_2]: नळन चरित्रॆयन्नु बृहदश्वनु ई वनपर्वद मुंदिन अध्यायगळल्लि पांडवरिगॆ हेळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +197,11 @@ O exalted one, for thy sake I would have told the son of Vichitravirya--O foremo
 <details><summary>Ganguli</summary>
 
 O king, unthought of evils, befall a man from dice! I would have described how a man once engaged in the game continueth to play (from desire of victory). Women, dice, hunting and drinking to which people become addicted in consequence of temptation, have been regarded as the four evils that deprive a man of prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! द्यूतवाडुवुदरिंद इन्नू भक्षिसदे इरुवुदन्नु हेगॆ कळॆदुकॊळ्ळुत्तानॆ मत्तु द्यूतद व्यसनवु हेगॆ मुंदुवरॆयुत्तदॆ ऎन्नुव सत्यवन्नु तोरिसिकॊडुत्तिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +238,13 @@ O king, unthought of evils, befall a man from dice! I would have described how a
 <details><summary>Ganguli</summary>
 
 And those versed in the Sastras are of opinion that evils attend upon all these. They also that are addicted to dice know all its evils.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हॆंगसरु, जूजु, बेटॆ मत्तु मद्यपान इवु नाल्कू व्यसनगळु कामदिंद हुट्टुत्तवॆ मत्तु मनुष्यन भाग्यवन्नु कळॆयुत्तवॆ.
+
+शास्त्रगळन्नु तिळिदवरु नानु हेळिदुदॆल्लवन्नू ऒप्पिकॊळ्ळुत्तारॆ. आदरॆ विशेषवागि द्यूतद कुरितु इदन्नु हेळबहुदु ऎंदु तिळिदिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +288,13 @@ And those versed in the Sastras are of opinion that evils attend upon all these.
 O thou of mighty arms, appearing before the son of Amvika, I would have pointed out that through dice men in a day lose their possessions, and fall into distress, and are deprived of their untasted wealth, and exchange harsh words!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒब्बनु ऒंदे दिनदल्लि ऎल्ल संपत्तन्नू कळॆदुकॊळ्ळुत्तानॆ मत्तु खंडितवागियू दुःखवन्नु हॊंदुत्तानॆ. इन्नू भोगिसदे इद्द ऐश्वर्यवन्नु कळॆदुकॊंडु केवल पौरुषद मातुगळु उळिदुकॊळ्ळुत्तवॆ.
+
+महाबाहो! इदु मत्तु इन्नू इतर विषवन्नु हुट्टिसुव प्रसंगगळ कुरितु अंबिकासुतन ऎदुरिगॆ हेळुत्तिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकाहाद् द्रव्यनाशोऽत्र ध्रुवं व्यसनमेव च।  
@@ -284,6 +332,11 @@ O thou of mighty arms, appearing before the son of Amvika, I would have pointed 
 O perpetuator of the Kuru race, I would have pointed out these and other attendant evils! If he had accepted my words thus addressed, the welfare of the Kurus as also virtue itself would both have been secured!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! नानु हेळिद ई मातुगळन्नु स्वीकरिसिद्दरॆ कुरुगळ धर्मवु कॆडदे इरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो यदि मया गृह्णीयाद् वचनं मम।  
@@ -307,6 +360,11 @@ O perpetuator of the Kuru race, I would have pointed out these and other attenda
 <details><summary>Ganguli</summary>
 
 And, O foremost of kings, if he had rejected my gentle counsels offered as medicine, then, O best of the Bharata race, I would have compelled him by force!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! भरतश्रेष्ठ! ऒंदु वेळॆ नन्न ई सौम्य मत्तु सरियाद मातुगळन्नु केळदे इद्दिद्दरॆ अवनन्नु बलवन्नुपयोगिसि सरियाद दारिगॆ तरुत्तिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -334,6 +392,11 @@ And, O foremost of kings, if he had rejected my gentle counsels offered as medic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदे रीतियल्लि आ सभॆयल्लिद्द इतर स्नेहितरॆंदु तोरिसिकॊळ्ळुव शत्रुगळिगू तोरिसिकॊडुत्तिद्दॆ मत्तु मोसदिंद जूजाडुत्तिद्द ऎल्लरन्नू संहरिसुत्तिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +431,11 @@ And, O foremost of kings, if he had rejected my gentle counsels offered as medic
 <details><summary>Ganguli</summary>
 
 And, if those who wait at his court, professing to be his friends but in reality his foes, had supported him, then I would have slain them all, along with those gamblers, there present! O Kauravya, it is owing to my absence from the Anartta country at that time that thou hast fallen into such distress begot of dice!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! अनार्तदिंद नानु दूरविद्दॆनादुदरिंदले नीवु द्यूतदिंद उंटाद ई ऎल्ल कष्टगळन्नु अनुभविसबेकागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +473,11 @@ And, if those who wait at his court, professing to be his friends but in reality
 O thou best of Kurus, O son of Pandu, on arriving at Dwarka I learnt from Yuyudhana all about thy calamity!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! पांडुनंदन! नानु द्वारकॆगॆ मरळि बंद नंतरवे ननगॆ युयुधाननिंद निमगाद कष्टद कुरितु यथावत्तागि तिळियितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमेत्य कुरुश्रेष्ठ द्वारकां पाण्डुनन्दन।  
@@ -433,6 +506,11 @@ O thou best of Kurus, O son of Pandu, on arriving at Dwarka I learnt from Yuyudh
 <details><summary>Ganguli</summary>
 
 And, O foremost of kings, directly I heard it with a heart sore agitated by grief, have I speedily come here wishing to see thee, O king! Alas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! विशांपते! इदन्नु केळिद कूडले मनस्सिनल्लि तुंबा बेसरपट्टु त्वरॆमाडि निन्नन्नु नोडलु इल्लिगॆ बंदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -465,6 +543,11 @@ And, O foremost of kings, directly I heard it with a heart sore agitated by grie
 O bull of the Bharata race, ye have all fallen into dire distress! I see thee with thy brothers plunged in misfortune!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! सहोदरर सहित कष्टदल्लिरुव निन्नन्नु नोडि नावॆल्लरू तुंबा दुःखदल्लिद्देवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो कृच्छ्रमनुप्राप्ताः सर्वे स्म भरतर्षभ।  
@@ -474,6 +557,11 @@ O bull of the Bharata race, ye have all fallen into dire distress! I see thee wi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतकुलभूषण! अहो! आप सब लोग बड़ी कठिनाईमें पड़ गये हैं। मैं तो आपको सब भाइयोंसहित विपत्तिके समुद्रमें डूबा हुआ देख रहा हूँ॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि वासुदेवन मातु ऎन्नुव हदिनाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -28,6 +28,11 @@ title_full = "041 शिशुपालद्वारा भीष्मकी 
 
 शिशुपालद्वारा भीष्मकी निन्दा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिशुपालनु भीष्मनु नपुंसकनॆंदु हीयाळिसुवुदु (1-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "041 शिशुपालद्वारा भीष्मकी 
 <details><summary>Ganguli</summary>
 
 'Sisupala said,--'Old and infamous wretch of thy race, art thou not ashamed of affrighting all these monarchs with these numerous false terrors!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिशुपालनु हेळिदनु: “कुलघातक! ई रीति निन्न हलवारु हॆदरिकॆगळिंद सर्व पार्थिवरन्नू भयपडिसुत्तिरुव निनगॆ नाचिकॆयादरू एकॆ आगुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -85,6 +95,11 @@ _शिशुपाल बोला—_ कुलको कलंकित क�
 Thou art the foremost of the Kurus, and living as thou dost in the third state (celibacy) it is but fit for thee that thou shouldst give such counsel that is so wide of morality. Like a boat tied to another boat or the blind following the blind, are the Kurus who have thee for their guide.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वकुरूत्तम! नपुंसकनंतॆ जीविसुत्तिरुव निनगॆ ई रीति धर्म विरुद्ध मातुगळन्नाडुवुदु निजवागियू सरियॆनिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युक्तमेतत् तृतीयायां प्रकृतौ वर्तता त्वया।  
@@ -114,6 +129,11 @@ Thou art the foremost of the Kurus, and living as thou dost in the third state (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नॊंदु दारितप्पिद दोणिगॆ कट्टिद दोणियंतॆ, कुरुडनन्नु हिंबालिसुव कुरुडनंतॆ भीष्म! कौरवरॆल्लरू निन्नन्नु तम्म मुखंडनन्नागि हॊंदिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +171,13 @@ Thou art the foremost of the Kurus, and living as thou dost in the third state (
 Thou hast once more simply pained our hearts by reciting particularly the deeds of this one (Krishna), such as the slaying of Putana and others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ इवनु पूतनियन्नु कॊंद कॆलसवन्नु विशेषवागि हॊगळुत्ता नीनु नम्म मनस्सॆल्लवू कुसिदुबीळुवंतॆ माडिरुवॆ[^bmr_02_038_38_1].
+
+[^bmr_02_038_38_1]: शिशुपालन ई मातुगळिंद तिळियुवुदेनॆंदरॆ भीष्मनु तुंबिद सभॆयल्लि श्रीकृष्णनु तन्न देवत्ववन्नु सूचिसुव हलवारु लीलॆगळन्नु उदाहरिसिद्द. ई श्लोकगळु नमगॆ दक्षिण भारतीय कुंभकोण संपुटदल्लि कंडुबरुत्तवॆ. पुणॆय ई संपुटदल्लि ई श्लोकगळन्नु सेरिसिल्ल. ई श्लोकगळन्नु अर्घ्याभिहरण पर्वद परिशिष्ठदल्लि नीडलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूतनाघातपूर्वाणि कर्माण्यस्य विशेषतः ।  
@@ -181,6 +208,11 @@ Thou hast once more simply pained our hearts by reciting particularly the deeds 
 Arrogant and ignorant as thou art, and desirous of praising Kesava, why doth not this tongue of thine split up into a hundred parts?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवलिप्त मूर्ख! भीष्म! केशवनन्नु स्तुतिसलु बयसुव निन्न नालगॆयु हेगॆ नूरु चूरुगळागि ऒडॆदु होगिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवलिप्तस्य मूर्खस्य केशवं स्तोतुमिच्छतः।  
@@ -209,6 +241,11 @@ Arrogant and ignorant as thou art, and desirous of praising Kesava, why doth not
 <details><summary>Ganguli</summary>
 
 How dost thou, superior as thou art in knowledge, desire to praise that cow-boy in respect of whom even men of little intelligence may address invectives?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! ज्ञानवृद्ध नीनु मूढरू हीगळॆयुव गोपनन्नु संस्तुतिसलु इच्छिसुवॆया!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +281,15 @@ How dost thou, superior as thou art in knowledge, desire to praise that cow-boy 
 <details><summary>Ganguli</summary>
 
 If Krishna in his infancy slew a vulture, what is there remarkable in that, or in that other feat of his, O Bhishma, viz., in his slaughter of Aswa and Vrishava, both of whom were unskilled in battle?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बाल्यदल्लि अवनु शकुनि[^bmr_02_038_38_2]यॊंदन्नु कॊंदनॆंदरॆ अदरल्लि आश्चर्यवेनु? भीष्म! आ अश्व वृषभ[^bmr_02_038_38_3]रु युद्धविशारदरागिरलिल्ल.
+
+[^bmr_02_038_38_2]: कृष्णनन्नु कॊल्ललु शकुनि (बालक्कि) पक्षिरूपदल्लि बंद कंसन सहायक राक्षस
+
+[^bmr_02_038_38_3]: तन्ननु कॊल्ललु कुदुरॆ मत्तु ऎत्तुगळ रूपदल्लि बंदिद्द कंसन सहायक राक्षसरु
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -285,6 +331,13 @@ If Krishna in his infancy slew a vulture, what is there remarkable in that, or i
 <details><summary>Ganguli</summary>
 
 If this one threw drown by a kick an inanimate piece of wood, viz., a car, what is there, O Bhishma, wonderful in that?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! चेतनारहित कट्टिगॆय बंडियन्नु[^bmr_02_038_38_4] पाददिंद ऒद्दु बीळिसिदनॆंदरॆ अदरल्लि याव रीतिय अद्भुतवन्नु माडिदहागायितु?
+
+[^bmr_02_038_38_4]: मरद बंडिय रूपदल्लि बंदु कृष्णनन्नु कॊल्ललु प्रयत्निसिद कंसन इन्नॊब्ब सहायक राक्षस
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +390,11 @@ If this one threw drown by a kick an inanimate piece of wood, viz., a car, what 
 O Bhishma, what is there remarkable in this one's having supported for a week the Govardhan mount which is like an anthill?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! केवल हुत्तद गात्रद गोवर्धन पर्वतवन्नु ऒंदु एळु दिनगळ पर्यंत अवनु ऎत्ति हिडिदनॆंदरॆ अदॊंदु पवाडवल्ल ऎन्नुवुदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वल्मीकमात्रः सप्ताहं यद्यनेन धृतोऽचलः।  
@@ -360,6 +418,11 @@ O Bhishma, what is there remarkable in this one's having supported for a week th
 <details><summary>Ganguli</summary>
 
 'While sporting on the top of a mountain this one ate a large quantity of food,'--hearing these words of thine many have wondered exceedingly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! अवनु पर्वतद मेलॆ आडुत्तिरुवाग बहळष्टु आहारवन्नु तिन्ननॆंदु नमगॆ हेळुव नीनु नम्मन्नॆल्ल बहळ विस्मितरन्नागि माडिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +453,11 @@ O Bhishma, what is there remarkable in this one's having supported for a week th
 <details><summary>Ganguli</summary>
 
 But, O thou who art conversant with the rules of morality, is not this still more wrongful that that great person, viz., Kansa, whose food this one ate, hath been slain by him?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार अन्नवन्नु तिंदिद्दनो अदे बलशालि कंसनन्नु इवनु कॊंदनॆन्नुवुदु धर्मज्ञ निनगॆ महाद्भुतवॆंदु तोरुवुदिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,6 +495,11 @@ But, O thou who art conversant with the rules of morality, is not this still mor
 Thou infamous one of the Kuru race, thou art ignorant of the rules of morality. Hast thou not ever heard, from wise men speaking unto thee, what I would now tell thee? The virtuous and the wise always instruct the honest that weapons must never be made to descend upon women and kine and Brahmanas and upon those whose food hath been taken, as also upon those whose shelter hath been enjoyed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलाधम! सत्यवंतरु हेळुव ई विषयगळन्नु अधर्मज्ञ नीनु केळिल्ल ऎन्नुवुदु निश्चित!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ते श्रुतमिदं भीष्म नूनं कथयतां सताम्।  
@@ -451,6 +524,11 @@ Thou infamous one of the Kuru race, thou art ignorant of the rules of morality. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयर, गोवुगळ, ब्राह्मणर, यार अन्नवन्नु तिंदिद्दीवो अवर मेलॆ मत्तु शरणागतरादवर मेलॆ शस्त्रगळन्नु प्रयोगिसबारदु ऎंदु संतरु, धार्मिकरु मत्तु सज्जनरु सदा हेळिद्दारॆ. भीष्म! नीनु लोकदल्लिन इवॆल्लवनू तिरस्करिसिरुवंतॆ तोरुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +588,13 @@ It seemeth, O Bhishma, that all these teachings hath been thrown away by thee.
 <details><summary>Ganguli</summary>
 
 O infamous one of the Kuru race, desiring to praise Kesava, thou describest him before me as great and superior in knowledge and in age, as if I knew nothing. If at thy word, O Bhishma, one that hath slain women (meaning Putana) and kine be worshipped, then what is to become of this great lesson?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! ननगेनू तिळिदिल्ल ऎन्नुव रीतियल्लि नीनु केशवनु ज्ञानवृद्ध, वृद्ध ऎंदु स्तुतिसुत्तिद्दीयल्ल! भीष्म! ओर्व गोहंतक मत्तु स्त्री हंतक[^bmr_02_038_38_5]नु हेगॆ स्तुतिगॆ अर्हनागुत्तानॆ?
+
+[^bmr_02_038_38_5]: पूतनियन्नु कॊंदिदुरिंद कृष्णनु स्त्रीहंतकनादरॆ होरियॊंदन्नु कॊंदिद्दरिंद अवनु गोपातकनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -579,6 +664,11 @@ How can one who is such, deserve praise, O Bhishma?
 'This one is the foremost of all wise men,--'This one is the lord of the universe'--hearing these words of thine, Janarddana believeth that these are all true. But surely, they are all false. The verses that a chanter sings, even if he sings them often, produce no impression on him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु मतिवंतरल्लॆल्ला श्रेष्ठनु, इवने जगत्प्रभु ऎंब निन्न ई मातुगळन्नु जनार्दननू इवॆल्लवू सत्यवॆंदु तिळिदिद्दानॆ. आदरॆ इवॆल्लवू सुळ्ळु ऎन्नुवुदंतू निश्चित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असौ मतिमतां श्रेष्ठो य एष जगतः प्रभुः।  
@@ -610,6 +700,11 @@ How can one who is such, deserve praise, O Bhishma?
 And every creature acts according to his disposition, even like the bird Bhulinga (that picks the particles of flesh from between the lion's teeth, though preaching against rashness).
 
 Assuredly thy disposition is very mean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎष्टु बारि हाडिदरू हाडु हाडुगारनन्नु प्रशंसिसुवुदिल्ल. भूलिंग पक्षियंतॆ इरुववॆल्लवू प्रकृतियन्नु अनुसरिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -647,6 +742,11 @@ Assuredly thy disposition is very mean.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न स्वभाववु अत्यंत कीळादद्दु ऎन्नुवुदरल्लि संशयवे इल्ल. सत्यद दारितप्पिद, अधर्मज्ञनागिद्दू धर्मद मातनाडुव निन्न हेळिकॆयंतॆ कृष्णनिगॆ अत्युन्नत गौरववन्नु नीडबेकु ऎंदु तिळियुव ई पांडवरू कूड पापिगळिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -714,6 +814,11 @@ There is not the least doubt about it.
 And so also, it seemeth, that the sons of Pandu who regard Krishna as deserving of worship and who have thee for their guide, are possessed of a sinful disposition. Possessing a knowledge of virtue, thou hast fallen off from the path of the wise. Therefore thou art sinful. Who, O Bhishma, knowing himself to be virtuous and superior in knowledge, will so act as thou hast done from motives of virtue? If thou knowest the ways of the morality, if thy mind is guided by wisdom, blessed be thou.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानवंतरल्लि श्रेष्ठ भीष्म! तानु धर्मियॆंदु तिळिद यारुतानॆ धर्मवन्ने कडॆगणिसि निन्नंतॆ नडॆदुकॊळ्ळुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि धर्मिणमात्मानं जानन् ज्ञानविदां वरः।  
@@ -745,6 +850,11 @@ And so also, it seemeth, that the sons of Pandu who regard Krishna as deserving 
 Why then, O Bhishma, was that virtuous girl Amva, who had set her heart upon another, carried off by thee, so proud of wisdom and virtue?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनॊब्ब प्राज्ञमानि, धर्मज्ञ ऎंदु तिळिदुकॊंडरॆ अन्यनन्नु कामिसुत्तिद्द अंबा ऎंब हॆसरिनवळन्नु नीनु एकॆ अपहरिसिदॆ? निनगॆ मंगळवागलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेत् त्वं धर्मं विजानासि यदि प्राज्ञा मतिस्तव।  
@@ -774,6 +884,11 @@ Why then, O Bhishma, was that virtuous girl Amva, who had set her heart upon ano
 <details><summary>Ganguli</summary>
 
 Thy brother Vichitravirya conformably to the ways of the honest and the virtuous, knowing that girl's condition, did not marry her though brought by thee. Boasting as thou dost of virtue, in thy very sight, upon the widow of thy brother were sons begotten by another according to the ways of the honest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! निन्निंद अपहृतळाद कन्यॆयन्नु निन्न भ्रात विचित्रवीर्यनु स्वीकरिसदे सत्यवंतरहागॆ नडॆदुकॊंडनु. अवन पत्नियरल्लि इनॊब्ब प्राज्ञमानियु निनगागि संतानवन्नु हुट्टिसि सज्जनरु आचरिसुव दारियल्लि नडॆदुकॊळ्ळुवहागॆ माडबेकायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -836,6 +951,11 @@ Where is thy virtue, O Bhishma?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मोहदिंद अथवा क्लीबत्वदिंद नीनु वृथा आचरिसुत्तिरुव ई ब्रह्मचर्यवु निन्न धर्मवल्ल भीष्म!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि धर्मोऽस्ति ते भीष्म ब्रह्मचर्यमिदं वृथा।  
@@ -875,6 +995,11 @@ Where is thy virtue, O Bhishma?
 <details><summary>Ganguli</summary>
 
 This thy celebacy, which thou leadest either from ignorance or from impotence, is fruitless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु एळ्गॆयन्नु काणुत्तीयॆ ऎंदु ननगॆ अन्निसुवुदिल्ल. नीनु ऎंदू वृद्धर सेवॆयन्नु माडलिल्ल. धर्मदल्लि हेळिद प्रकार दानवन्नु नीडुवुदु, बहुदक्षिणॆयुक्त यज्ञ इवॆल्लवू संतानद मुंदॆ हदिनारर ऒंदंशवू अल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -950,6 +1075,11 @@ The merit, O Bhishma, that is acquired by numberless vows and fasts assuredly be
 Like the swan in the story, thou shalt now die at the hands of thy relatives. Other men possessed of knowledge have said this of old. I will presently recite it fully in thy hearing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! बहळष्टु व्रत उपवासगळन्नु माडिद्दरू ऎल्लवू संतानविल्लवॆंदरॆ व्यर्थवागुत्तवॆ ऎंदु निश्चयवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्रतोपवासैर्बहुभिः कृतं भवति भीष्म यत्।  
@@ -969,6 +1099,11 @@ Like the swan in the story, thou shalt now die at the hands of thy relatives. Ot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुळ्ळुधर्मवन्नु अनुसरिसुव नीनु मक्कळिल्लदे वृद्धनागुत्तिद्दीयॆ. हंसदंतॆ ईग निन्न बंधुगळ कैयल्लिये सावन्नु हॊंदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -998,6 +1133,11 @@ Like the swan in the story, thou shalt now die at the hands of thy relatives. Ot
 <details><summary>Ganguli</summary>
 
 "There lived of yore an old swan on the sea-coast.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! ज्ञातिविद जनरु हिंदॆ हेळुत्तिद्द कथॆयन्नु इद्दहागॆये निनगॆ हेळुत्तेनॆ. अदन्नु केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1032,6 +1172,11 @@ Like the swan in the story, thou shalt now die at the hands of thy relatives. Ot
 Ever speaking of morality, but otherwise in his conduct, he used to instruct the feathery tribe. Practise ye virtue and forego sin,--these were the words that other truthful birds, O Bhishma, constantly heard him utter And the other oviparous creatures ranging the sea, it hath been heard by us, O Bhishma use for virtue's sake to bring him food. And, O Bhishma, all those other birds, keeping their eggs, with him, ranged and dived in the waters of the sea.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! हिंदॆ समुद्र तीरदल्लि धर्मवन्नु मातनाडुव आदरॆ आचरिसदिरुव वृद्ध हंसवॊंदु इरुत्तित्तु. अदु इतर पक्षिगळिगॆ धर्मदल्लि नडॆदुको, अधर्मदल्लि बेड ऎंदु धर्मद उपदेशवन्नु नीडुत्तित्तु. आ धर्मवादियिंद सततवू इदन्ने पक्षिगळु केळुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृद्धः किल समुद्रान्ते कश्चिद्धंसोऽभवत् पुरा।  
@@ -1062,6 +1207,11 @@ Ever speaking of morality, but otherwise in his conduct, he used to instruct the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! इतर पक्षिगळु अवनिगॆ आहार, समुद्रद नीरिनल्लि वासिसुत्तिद्द मीनुगळु मॊदलादवुगळन्नु धर्मार्थ तंदुकॊडुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्य भक्ष्यमाजह्रुः समुद्रजलचारिणः ।  
@@ -1088,6 +1238,11 @@ Ever speaking of morality, but otherwise in his conduct, he used to instruct the
 And the sinful old swan, attentive to his own pursuits, used to eat up the eggs of all those birds that foolishly trusted in him. After a while when the eggs were decreasing in number, a bird of great wisdom had his suspicions roused and he even witnessed (the affair) one day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! मत्तु आ पक्षिगळु ऎल्लवू तम्म मॊट्टॆगळन्नु इवनल्लि इट्टु समुद्रद नीरिनल्लि विनोदिसुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते च तस्य समभ्याशे निक्षिप्याण्डानि सर्वशः।  
@@ -1109,6 +1264,13 @@ And the sinful old swan, attentive to his own pursuits, used to eat up the eggs 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतररु संप्रमत्तरागिद्दाग तन्न कॆलसवन्नु नोडिकॊळ्ळुव आ पापकर्मि हंसवु अवर ऎल्ल मॊट्टॆगळन्नू तिंदु हाकितु.
+
+मॊट्टॆगळ संख्यॆयु बहळष्टु कडिमॆयागुत्तिरुवुदन्नु नोडिद कॆलवु बुद्धिवंत पक्षिगळु अवनन्नु शंकिसि अवन मेलॆ कण्णिट्टवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1136,6 +1298,11 @@ And the sinful old swan, attentive to his own pursuits, used to eat up the eggs 
 And having witnessed the sinful act of the old swan, that bird in great sorrow spoke unto all the other birds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ हंसद कॆट्टकार्यवन्नु नोडिद अवुगळु परमदुःखार्तरागि इतर सर्व पक्षिगळिगू तिळिसिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स कथयामास दृष्ट्वा हंसस्य किल्बिषम्।  
@@ -1161,6 +1328,11 @@ And having witnessed the sinful act of the old swan, that bird in great sorrow s
 Then, O thou best of the Kurus, all those birds witnessing with their own eyes the act of the old swan, approached that wretch of false conduct and slew him.
 
 "Thy behaviour, O Bhishma, is even like that of the old swan. These lords of earth might slay thee in anger like those creatures of the feathery tribe slaying the old swan.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरूद्वह! आ ऎल्ल पक्षिगळू ऒंदागि प्रत्यक्षतः अवनन्नु नोडि, सुळ्ळुनडॆदुकॊळ्ळुत्तिद्द आ हंसवन्नु कॊंदुहाकिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1194,6 +1366,13 @@ Then, O thou best of the Kurus, all those birds witnessing with their own eyes t
 <details><summary>Ganguli</summary>
 
 Persons conversant with the Puranas recite a proverb, O Bhishma, as regards this occurrence, I shall, O Bharata, repeat it to thee fully. It is even this: O thou that supportest thyself on thy wings, though thy heart is affected (by the passions), thou preachest yet (of virtue); but this thy sinful act of eating up the eggs transgresseth thy speech!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! पक्षिगळु आ हंसवन्नु कॊंदहागॆ ई वसुधाधिपरू कूड संकृद्धरागि हंसधर्मदंतॆ निन्नन्नु कॊल्लुत्तारॆ.
+
+भीष्म! भारत! पुराणवन्नु तिळिद जनरु इदर मेलॆ ऒंदु हाडन्नु हाडुत्तारॆ. अदन्नु निनगॆ इद्दहागॆ हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1238,6 +1417,11 @@ Persons conversant with the Puranas recite a proverb, O Bhishma, as regards this
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु सुळ्ळन्नु हेळुत्तिरुवाग निन्न अंतरात्मवु इन्नॊंदॆडॆगॆ तिरुगिरुत्तदॆ. मॊट्टॆयन्नु तिन्नुव ई निन्न अपकृत्यवु नीनु मातनाडुवुदरक्किंत बेरॆयागिदॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरात्मन्यभिहते रौषि पत्ररथाशुचि ।  
@@ -1247,6 +1431,11 @@ Persons conversant with the Puranas recite a proverb, O Bhishma, as regards this
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘हंस! तुम्हारी अन्तरात्मा रागादि दोषोंसे दूषित है, तुम्हारा यह अण्डभक्षणरूप अपवित्र कर्म तुम्हारी इस धर्मोपदेशमयी वाणीके सर्वथा विरुद्ध है’॥४०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि शिशुपालवधपर्वदल्लि शिशुपालवाक्य ऎन्नुव मूवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

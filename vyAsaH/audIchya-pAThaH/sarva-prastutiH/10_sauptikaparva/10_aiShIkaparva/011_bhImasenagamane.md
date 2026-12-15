@@ -14,6 +14,11 @@ title_full = "011 युधिष्ठिरका शोकमें व्य
 
 युधिष्ठिरका शोकमें व्याकुल होना, द्रौपदीका विलाप तथा द्रोणकुमारके वधके लिये आग्रह, भीमसेनका अश्वत्थामाको मारनेके लिये प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मक्कळ मत्तु सहोदरर वधॆय कुरितु केळि शोकार्तळाद द्रौपदियु अश्वत्थामनिगॆ प्रतीकारवागदे इद्दरॆ प्रायोपवेश माडुत्तेनॆ ऎंदु हठहिडिदुदु (1-20). अश्वत्थामन रथवन्ननुसरिसि भीमसेननु होदुदु (21-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "011 युधिष्ठिरका शोकमें व्य
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Beholding his sons, grandsons, and friends all slain in battle, the king's soul became overwhelmed with great grief, O Janamejaya! Recollecting those sons and grandsons and brothers and allies, a deep sorrow took possession of the illustrious monarch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! रणदल्लि मक्कळू मॊम्मक्कळू, स्नेहितरू हतरादुदन्नु नोडि महादुःखदिंद अवनु संतप्तनागिहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र-पौत्ररन्नू, सहोदररन्नू, स्वजनरन्नू स्मरिसिकॊळ्ळुत्तिद्द आ महात्मन शोकवु इन्नू हॆच्चायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्य महान् शोकः प्रादुरासीन्महात्मनः।  
@@ -82,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Senseless and trembling, his eyes were bathed in tears. His friends then, themselves filled with anxiety, began to comfort him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कंबनिगळिंद कण्णुगळु तुंबिहोगिद्द, नडुगुत्ता ऎच्चरदप्पुत्तिद्द अवनन्नु तुंबा व्याकुलगॊंडिद्द सुहृदयरु संतयिसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ Senseless and trembling, his eyes were bathed in tears. His friends then, themse
 At that time, Nakula, skilled in executing errands, arrived there on his car of solar effulgence, accompanied by the princess Krishna in great affliction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे क्षणदल्लि आदित्यवर्चस रथदल्लि नकुलनु परम आर्तॆ कृष्णॆयन्नु अल्लिगॆ करॆतंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तस्मिन् क्षणे कल्पो रथेनादित्यवर्चसा।  
@@ -134,6 +159,11 @@ At that time, Nakula, skilled in executing errands, arrived there on his car of 
 She had been residing at Upaplavya. Having received that heartrending intelligence about the slaughter of all her sons, she became exceedingly agitated. Trembling like a plantain tree shaken by the wind, the princess Krishna, arrived at the presence of Yudhishthira, fell down, afflicted by grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उपप्लव्यक्कॆ होगिद्द अवळु तन्न पुत्ररॆल्लर विनाशद महा अप्रिय विषयवन्नु केळि व्यथितळागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपप्लव्यं गता सा तु श्रुत्वा सुमहदप्रियम्।  
@@ -153,6 +183,11 @@ She had been residing at Upaplavya. Having received that heartrending intelligen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चंडमारुतक्कॆ सिलुकिद बाळॆय मरदंतॆ शोकार्तळागिद्द कृष्णॆयु राजन बळिसेरि भूमिय मेलॆ बिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -179,6 +214,11 @@ She had been residing at Upaplavya. Having received that heartrending intelligen
 Her face, adorned with eyes resembling a couple of full-blown lotuses, seemed to be darkened by grief like the Sun himself when enveloped in darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरळिद कमलद दळगळंथह विशाल कण्णुगळिद्द अवळ मुखवु शोककर्शितगॊंडु ऒडनॆये राहुग्रस्त चंद्रनंतॆ कांतिहीनवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बभूव वदनं तस्याः सहसा शोककर्षितम्।  
@@ -203,6 +243,11 @@ Her face, adorned with eyes resembling a couple of full-blown lotuses, seemed to
 <details><summary>Ganguli</summary>
 
 Beholding her prostrate on the earth, the wrathful Vrikodara, of prowess incapable of being baffled, advancing hastily, raised her up and clasped her with his arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु कॆळगॆ बीळुत्तिरुवुदन्नु नोडि सत्यविक्रमि कुपित वृकोदरनु अवळिद्दल्लिगॆ हारि तन्न ऎरडू कैगळिंद अवळन्नु हिडिदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +281,13 @@ Beholding her prostrate on the earth, the wrathful Vrikodara, of prowess incapab
 <details><summary>Ganguli</summary>
 
 The beautiful lady, comforted by Bhimasena, began to weep, and addressing the eldest son of Pandu with his brothers, said, "By good luck, O monarch, having obtained the whole earth, thou shalt enjoy her after the slaughter of thy brave sons in the observance of kshatriya duties. By good luck, O son of Pritha, thou art happy at the thought of having obtained the whole earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननिंद समाधानगॊळिसल्पट्ट भामिनि कृष्णॆयु रोदिसुत्ता भ्रातररॊंदिगिद्द पांडवनिगॆ हेळिदळु:
+
+“राजन्! अदृष्टवशात् नीनु क्षत्रधर्मदंतॆ निन्न मक्कळन्नु यमनिगित्तु इंदु ई अखिल भूमियन्नु भोगिसुवंतवनागिद्दीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +329,11 @@ The beautiful lady, comforted by Bhimasena, began to weep, and addressing the el
 By good luck, thy thoughts do not dwell on Subhadra's son whose tread resembled that of an infuriated elephant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदायितु! नीनु कुशलियागिद्दुकॊंडु ई इडी भूमियन्नु पडॆदु मत्त मातंगदंतॆ नडॆयुत्तिद्द सौभद्रनन्नु स्मरिसिकॊळ्ळुत्तिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या त्वं कुशली पार्थ मत्तमातङ्गगामिनीम्।  
@@ -300,6 +357,11 @@ By good luck, thy thoughts do not dwell on Subhadra's son whose tread resembled 
 <details><summary>Ganguli</summary>
 
 By good luck, thou dost not, like myself while residing at Upaplavya, recollect thy heroic sons slaughtered in the observance of kshatriya duties.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदायितु! नन्न शूर मक्कळु धर्मदिंदागि मडिदिद्दारॆ ऎन्नुवुदन्नु केळि उपप्लव्यदल्लिद्द ननगेनागिरबहुदॆंदु नीनु योचिसुत्तिल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +393,11 @@ By good luck, thou dost not, like myself while residing at Upaplavya, recollect 
 <details><summary>Ganguli</summary>
 
 O son of Pritha, hearing of the slaughter of those sleeping heroes by Drona's son of sinful deeds, grief burns me as if I were in the midst of a fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पापकर्मि द्रौणियु मलगिद्दवरन्नु संहरिसिदनु ऎन्नुवुदन्नु केळि पार्थ! बॆंकियु कट्टिगॆयन्नु सुडुवंतॆ शोकवु नन्नन्नु सुडुत्तिदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -366,6 +433,11 @@ O son of Pritha, hearing of the slaughter of those sleeping heroes by Drona's so
 If Drona's son be not made to reap the fruit of that sinful deed of his, if, putting forth your prowess in battle, thou dost not take the life of that wretch of sinful deeds, along with the lives of all his followers, then listen to me, ye Pandavas, I shall sit here in praya!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवरे! केळिकॊळ्ळि! पापकर्मवन्नॆसगिद द्रौणिय मत्तु अवन अनुयायिगळ जीववन्नु नीनु युद्धदल्लि विक्रमदिंद अपहरिसदे इद्दरॆ, द्रौणियु अवन पापकर्मद फलवन्नु पडॆयदे इद्दरॆ, इल्लिये नानु प्रायोपवेशवन्नु माडुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य पापकृतो द्रौणेर्न चेदद्य त्वया रणे।  
@@ -393,6 +465,11 @@ If Drona's son be not made to reap the fruit of that sinful deed of his, if, put
 Having said these words, the helpless Krishna, the daughter of Yajnasena, sat by the side of the eldest son of Pandu, king Yudhishthira the just. The royal sage, Yudhishthira, of righteous soul, seeing his dear queen sit in praya, addressed her, saying, "O auspicious lady, O thou that art conversant with morality, all thy sons and brothers have righteously met with a noble death. It behoveth thee not to grieve for them. As regards Drona's son, he hath gone to a distant forest, O beautiful princess! How shall thou O lady, make thyself sure of his fall in battle?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव धर्मराज युधिष्ठिरनिगॆ हीगॆ हेळि याज्ञसेनि यशस्विनी कृष्णॆयु प्रायोपवेशक्कागि कुळितळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततः कृष्णा पाण्डवं प्रत्युपाविशत्।  
@@ -418,6 +495,11 @@ Having said these words, the helpless Krishna, the daughter of Yajnasena, sat by
 Draupadi answered, "I have heard that Drona's son hath a gem on his head, born with him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ कुळितिद्द तन्न प्रिय महिषी चारुदर्शनॆ द्रौपदिगॆ धर्मत्मा राजर्षि पांडवनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वोपविष्टां राजर्षिः पाण्डवो महिषीं प्रियाम्।  
@@ -437,6 +519,11 @@ Draupadi answered, "I have heard that Drona's son hath a gem on his head, born w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“शुभे! धर्मज्ञे! निन्न पुत्ररु मत्तु सहोदररु धर्मानुसारवागि युद्धमाडि धर्ममार्गदल्लिये निधनवन्नु हॊंदिद्दारॆ. अवर कुरितु दुःखिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +548,11 @@ Draupadi answered, "I have heard that Drona's son hath a gem on his head, born w
 <details><summary>Ganguli</summary>
 
 I shall see that gem brought to me after the slaughter of that wretch in battle, Placing that gem on thy head, O king, I shall endure to live.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! शोभने! द्रोणपुत्रनु इल्लिंद दूरदल्लिरुव वनक्कॆ हॊरटुहोगिद्दानॆ. अवनु अल्लि युद्धदल्लि हतनादुदु निनगादरो हेगॆ तिळियबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +584,11 @@ I shall see that gem brought to me after the slaughter of that wretch in battle,
 <details><summary>Ganguli</summary>
 
 Even this is my resolve."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रौपदियु हेळिदळु: “द्रोणपुत्रन शिरदल्लि सहजवाद मणियॊंदिदॆयॆंदु केळिद्देवॆ. युद्धदल्लि आ पापियन्नु संहरिसि अवन मणियन्नु अपहरिसिदुदन्नु नानु नोडबेकु! राजन्! अदु निन्न शिरदल्लिरुवंतॆ माडिदरॆ मात्र नानु जीविसिरबल्लॆ!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +625,11 @@ _द्रौपदी बोली—_ महाराज! मैंने स�
 Having said these words unto the royal son of Pandu, the beautiful Krishna approached Bhimasena and said these words of high purpose unto him: "Remembering the duties of a kshatriya, O Bhima, it behoveth thee to come to my rescue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राज पांडवनिगॆ हीगॆ हेळि चारुदर्शनॆ कृष्णॆयु भीमसेनन बळिबंदु कुपितळागि ई मातन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा पाण्डवं कृष्णा राजानं चारुदर्शना ॥ २१ ॥  
@@ -562,6 +664,11 @@ Having said these words unto the royal son of Pandu, the beautiful Krishna appro
 Slay that man of sinful deeds like Maghavat slaying Samvara. There is no one in this world who is equal to thee in prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“भीम! क्षत्रधर्मवन्नु नॆनपिसिकॊंडु नन्नन्नु कापाडबेकागिदॆ. मघवाननु शंबरनन्नु हेगो हागॆ आ पापिष्टनन्नु नीनु कॊल्लु! विक्रमदल्लि निन्न समान पुरुषनु यारू इल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जहि तं पापकर्माणं शम्बरं मघवानिव।  
@@ -585,6 +692,11 @@ Slay that man of sinful deeds like Maghavat slaying Samvara. There is no one in 
 <details><summary>Ganguli</summary>
 
 It is known throughout the world how on an occasion of great calamity thou becamest at the town Varanavata the refuge of all the Parthas. When again we were seen by Hidimba, it was thou that becamest our refuge in the same way.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वारणावत नगरदल्लि हिडिंबनन्नु नोडि परमव्यसनक्कॆ सिलुकिद्द पार्थरिगॆ नीनु द्वीपप्रायनागि अवरन्नु रक्षिसिदॆयॆंदु सर्वलोकगळल्लि विख्यातवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -611,6 +723,11 @@ It is known throughout the world how on an occasion of great calamity thou becam
 <details><summary>Ganguli</summary>
 
 Like Maghavat rescuing (his spouse) the daughter of Puloma, thou didst rescue my afflicted self, in Virata's city, from a great calamity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये विराटनगरदल्लि कीचकनिंद बहळ पीडॆगॊळगागिद्द नन्नन्नु मघवाननु पौलोमियन्नु हेगो हागॆ आ कष्टदिंद पारुमाडिद्दॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -645,6 +762,11 @@ Like Maghavat rescuing (his spouse) the daughter of Puloma, thou didst rescue my
 Like those great feats, O Partha, that thou didst achieve in former days, slay now, O slayer of foes, the son of Drona and be thou happy!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! अमित्रघ्न! हिंदॆ इन्नू अन्य महाकर्मगळन्नु माडिद्दंतॆ नीनु द्रौणियन्नु संहरिसि सुखियागिरु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैतान्यकृथाः पार्थ महाकर्माणि वै पुरा ॥ २६ ॥  
@@ -674,6 +796,11 @@ Like those great feats, O Partha, that thou didst achieve in former days, slay n
 <details><summary>Ganguli</summary>
 
 Hearing these and other piteous lamentations of the princess, Kunti's son, Bhimasena, of great might, could not endure them. He mounted upon his great car adorned with gold and took his beautiful bow with arrow placed on the string.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ बहुविधवागि दुःखदिंद परिवेदितळागिद्द अवळन्नु नोडि महाबल कौंतेय भीमसेननु सहिसिकॊळ्ळलारदादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -709,6 +836,13 @@ Hearing these and other piteous lamentations of the princess, Kunti's son, Bhima
 Making Nakula his charioteer, and resolved upon slaying the son of Drona, he began to stretch his bow and caused his steeds to be urged without delay. Those steeds, fleet as the wind, thus urged, O tiger among men, proceeded with great speed. Possessed of great valour and unfading energy, Bhima set out from the Pandava camp and proceeded with great celerity along the track of Ashvatthama's vehicle."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सुंदर चित्रित मार्गणगुणवुळ्ळ धनुवन्नॆत्तिकॊंडु कांचनद विचित्रभागगळन्नुळ्ळ महारथवन्नु एरिदनु.
+
+नकुलनन्नु सारथियन्नागि माडिकॊंडु द्रोणपुत्रन वधॆयन्नु निश्चयिसि शरदॊंदिगॆ चापवन्नु टेंकरिसि कूडले अश्वगळन्नु ओडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स काञ्चनविचित्राङ्गमारुरोह महारथम् ॥ २८ ॥  
@@ -739,6 +873,11 @@ Making Nakula his charioteer, and resolved upon slaying the son of Drona, he beg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! प्रचोदितगॊंड आ वायुवेगद शीघ्रगामि कुदुरॆगळु त्वरित वेगदिंद मुंदुवरॆदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हयाः पुरुषव्याघ्र चोदिता वातरंहसः ॥ ३० ॥  
@@ -765,6 +904,11 @@ Making Nakula his charioteer, and resolved upon slaying the son of Drona, he beg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतिज्ञॆयिंद च्युतनागद वीर्यवान् भीमनु शिबिरदिंद हॊरटु द्रोणपुत्रन रथद मार्गदल्लिये प्रयाणमाडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिबिरात् स्वाद् गृहीत्वा स रथस्य पदमच्युतः ॥ ३१ ॥  
@@ -774,6 +918,11 @@ Making Nakula his charioteer, and resolved upon slaying the son of Drona, he beg
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! छावनीसे बाहर निकलकर अपनी टेकसे न टलनेवाले भीमसेन अश्वत्थामाके रथका चिह्न देखते हुए उसी मार्गसे शीघ्रतापूर्वक आगे बढ़े, जिससे द्रोणपुत्र अश्वत्थामा गया था॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सौप्तिकपर्वदल्लि ऐषीकपर्वदल्लि द्रौणिवधार्थं भीमसेनगमन ऎन्नुव हन्नॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

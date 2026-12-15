@@ -27,6 +27,11 @@ title_full = "212 अर्जुनके द्वारा ब्राह्
 
 अर्जुनके द्वारा ब्राह्मणके गोधनकी रक्षाके लिये नियमभंग और वनकी ओर प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऒम्मॆ कळ्ळरिंदागि गोवुगळन्नु कळॆदुकॊंड ब्राह्मणनॊब्बनु इंद्रप्रस्थक्कॆ बंदु पांडवरन्नु निंदिसुवुदु (1-9). अर्जुननु आयुधगळन्नु तरलु होदाग नियमवन्नु उल्लंघिसिदुदु (10-20). ब्राह्मणनिगॆ अवन गोवुगळन्नु दॊरकिसिकॊट्टु अर्जुननु वनवासवन्नु कैगॊंडिदुदु (21-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -47,6 +52,11 @@ title_full = "212 अर्जुनके द्वारा ब्राह्
 (Arjuna-vanavasa Parva)
 
 "Vaisampayana said, 'The Pandavas, having established such a rule, continued to reside there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई रीति ऒप्पंदवन्नु माडिकॊंड पांडवरु अल्लिये वासिसुत्तिद्दरु. अवर शस्त्रप्रतापदिंद अन्य महीक्षितरन्नु वशपडिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +89,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 By the prowess of their arms they brought many kings under their sway.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णॆयु आ ऎल्ल अमितौजस, मनुजसिंह, पंच पार्थर वशवर्तिनियागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां मनुजसिंहानां पञ्चानाममितौजसाम् ।  
@@ -102,6 +117,11 @@ By the prowess of their arms they brought many kings under their sway.
 <details><summary>Ganguli</summary>
 
 And Krishna became obedient unto all the five sons of Pritha, those lions among men, of immeasurable energy. Like the river Saraswati decked with elephants, which again take pleasure in that stream, Draupadi took great delight in her five heroic husbands and they too took delight in her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळॊंदिगॆ सरस्वतियु हेगो हागॆ अवळु तन्न ऐदु पतिगळॊडनॆ परमप्रीतळागिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +155,11 @@ And Krishna became obedient unto all the five sons of Pritha, those lions among 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म पांडवरु धर्मदल्लि नडॆदुकॊंडिरलु सर्व कुरुगळू दोषरहितरागि सुखान्वितरागि वर्धिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्तमानेषु धर्मेण पाण्डवेषु महात्मसु।  
@@ -165,6 +190,11 @@ And Krishna became obedient unto all the five sons of Pritha, those lions among 
 And in consequence of the illustrious Pandavas being exceedingly virtuous in their practice, the whole race of Kurus, free from sin, and happy, grew in prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नृपसत्तम! दीर्घकालद नंतर कॆलवु कळ्ळरु ओर्व ब्राह्मणन गोवुगळन्नु अपहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ दीर्घेण कालेन ब्राह्मणस्य विशाम्पते।  
@@ -188,6 +218,13 @@ And in consequence of the illustrious Pandavas being exceedingly virtuous in the
 <details><summary>Ganguli</summary>
 
 "After some time, O king, it so happened that certain robbers lifted the cattle of a Brahmana, and while they were carrying away the booty, the Brahmana, deprived of his senses by anger, repaired to Khandavaprastha, and began to reprove the Pandavas in accents of woe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न धनवन्नु कळॆदुकॊंडु क्रोधमूर्छितनाद आ ब्राह्मणनु खांडवप्रस्थक्कॆ बंदु पांडवरन्नु मूदलिसिदनु[^bmr_01_205_205_1].
+
+[^bmr_01_205_205_1]: पांडवरु धर्मदल्लिद्दु राज्यभारवन्नु माडुत्तिद्दरु मत्तु राज्यदल्लि यावुदे रीतिय सुळ्ळु मत्तु कळ्ळतन नडॆयुत्तिरलिल्ल ऎंदु मॊदलु केळिद्दॆवु. हागिरुवाग, ई ब्राह्मणनु तन्न गोवुगळ अपहरणवायितॆंदु सिट्टिगॆद्दु पांडवरन्नु एकॆ दूरुत्तिद्दानॆ? अर्जुननन्नु वनवासक्कॆ कळुहिसलु इदॊंदु विधिये निर्धरिसिद नॆपवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +252,11 @@ And in consequence of the illustrious Pandavas being exceedingly virtuous in the
 The Brahmana said, 'Ye Pandavas, from this your dominion, my kine are even now being taken away by force by despicable and wicked wretches! Pursue ye the thieves. Alas, the sacrificial butter of a peaceful Brahmana is being taken away by crows! Alas, the wretched jackal invadeth the empty cave of a lion! A king that taketh the sixth part of the produce of the land without protecting the subject, hath been called by the wise to be the most sinful person in the whole world. The wealth of a Brahmana is being taken away by robbers! Virtue itself is sustaining a diminution! Take me up by the hand, ye Pandavas for I am plunged in grief!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“क्षुद्र, नृशंस, अकृतात्मरु गोधनवन्नु कद्दु होगुत्तिद्दारॆ! पांडवरे! ओडि होगि अदन्नु हिंदिरुगि तॆगॆदुकॊंडु बन्नि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियते गोधनं क्षुद्रैर्नृशंसैरकृतात्मभिः ।  
@@ -239,6 +281,13 @@ The Brahmana said, 'Ye Pandavas, from this your dominion, my kine are even now b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रमत्त ब्राह्मणन हविस्सन्नु कागॆगळु ऎत्तिकॊंडु होगुत्तिवॆ.  शार्दूलन गुहॆयल्लि यारू इल्लदिरलु नीच तोळवु ऒळहॊक्किदॆ! प्रजॆगळु कॊडुव राजादायद आरनॆय ऒंदु पालन्नु उपभोगिसुव[^bmr_01_205_205_2] राजनु तन्न प्रजॆगळन्नु रक्षिसदिद्दरॆ अवनु समग्र सर्वलोकदल्लि पापचारि ऎंदॆनिसिकॊळ्ळुत्तानॆ.
+
+[^bmr_01_205_205_2]: राजनु तन्न आदायद आरने ऒंदु भागवन्नु मात्र तन्न भोगक्कॆ बळसबहुदु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +328,11 @@ The Brahmana said, 'Ye Pandavas, from this your dominion, my kine are even now b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणन वस्तुविन कळ्ळतनवागिदॆयॆंदरॆ धर्म-अर्थद विलोपवादंतॆ! नानु रोदिसुत्तिद्देनॆ! अस्त्रधारणमाडि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -327,6 +381,11 @@ The Brahmana said, 'Ye Pandavas, from this your dominion, my kine are even now b
 "Vaisampayana continued, 'Dhananjaya, the son of Kunti, heard those accents of the Brahmana weeping in bitter grief. As soon as he heard those accents, he loudly assured the Brahmana, saying, 'No fear!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रोदिसुत्तिरुव आ विप्रन हत्तिरदल्लिये इद्द कुंतीपुत्र पांडव धनंजयनु अवन आ मातुगळन्नु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रोरूयमाणस्याभ्याशे भृशं विप्रस्य पाण्डवः।  
@@ -361,6 +420,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 But it so happened that the chamber where the illustrious Pandavas had their weapons was then occupied by Yudhishthira the just with Krishna. Arjuna, therefore, was incapable of entering it or, going alone with the Brahmana, though repeatedly urged (to do either) by the weeping accents of the Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद आ महाबाहुवु द्विजनिगॆ “हॆदरबेड!”ऎंदु हेळिदनु. आदरॆ महात्म पांडवरु तम्म आयुधगळन्नु ऎल्लि इरिसिद्दरो अल्लि कृष्णॆय सहित धर्मराज युधिष्ठिरनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयुधानि च यत्रासन् पाण्डवानां महात्मनाम् ॥ १२ ॥  
@@ -390,6 +454,11 @@ But it so happened that the chamber where the illustrious Pandavas had their wea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ पांडवनु अल्लि प्रवेशिसलू शक्यनिरलिल्ल. अल्लिंद हॊरटु होगलू शक्यनिरलिल्ल. आ अर्तनु पुनः पुनः तन्न तीक्ष्ण नालिगॆयिंद ऒत्तायिसुत्तिरलु, अवन आक्रांतद मध्यॆ कौंतेयनु दुःखितनागि चिंतिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चार्तस्य तैर्वाक्यैश्चोद्यमानः पुनः पुनः।  
@@ -415,6 +484,11 @@ But it so happened that the chamber where the illustrious Pandavas had their wea
 Summoned by the Brahmana, Arjuna reflected, with a sorrowful heart, Alas, this innocent Brahmana's wealth is being robbed!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ई तपस्वि ब्राह्मणन धनद कळ्ळतनवागिदॆ. अवन कण्णीरन्नु ऒणगिसुवुदु निश्चयवागियु कर्तव्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ह्रियमाणे धने तस्मिन् ब्राह्मणस्य तपस्विनः।  
@@ -434,6 +508,11 @@ Summoned by the Brahmana, Arjuna reflected, with a sorrowful heart, Alas, this i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु द्वारदल्लि निंतु रोदिसुत्तिरुव इवन रक्षणॆयन्नु माडदे इदर उपप्रेक्षणॆयन्नु माडिदरॆ महीपतियु महा अधर्मवन्नु माडिद हागागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +550,11 @@ Summoned by the Brahmana, Arjuna reflected, with a sorrowful heart, Alas, this i
 I should certainly dry up his tears.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु रक्षिसदिद्दरॆ नावॆल्लरू ई लोकदल्लिये अनास्तिक्यरॆंदू, अधर्मिगळॆंदू कुप्रसिद्धरागुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनास्तिक्यं च सर्वेषामस्माकमपि रक्षणे।  
@@ -499,6 +583,11 @@ I should certainly dry up his tears.
 <details><summary>Ganguli</summary>
 
 He hath come to our gate, and is weeping even now. If I do not protect him, the king will be touched with sin in consequence of my indifference; our own irreligiousness will be cited throughout the kingdom, and we shall incur a great sin. If, disregarding the king, I enter the chamber, without doubt I shall be behaving untruthfully towards the monarch without a foe. By entering the chamber, again, I incur the penalty of an exile in the woods. But I must overlook everything. I care not if I have to incur sin by disregarding the king. I care not if I have to go to the woods and die there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनन्नु केळदॆये नानु होदॆनॆंदरॆ निस्संशयवागियू नन्न नृपति अजातशत्रुविगॆ अप्रियवन्नु माडिदंथागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -531,6 +620,11 @@ He hath come to our gate, and is weeping even now. If I do not protect him, the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन गृहवन्नु प्रवेशिसिदरॆ ननगॆ वनवासवागुत्तदॆ. अधर्म अथवा महावनदल्लि नन्न मरण. आदरॆ शरीरनाशक्किंतलू धर्मवे मेलु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -591,6 +685,11 @@ Virtue is superior to the body and lasteth after the body hath perished!'
 <details><summary>Ganguli</summary>
 
 Dhananjaya, arriving at this resolution, entered the chamber and talked with Yudhishthira. Coming out with the bow, he cheerfully told the Brahmana, 'Proceed, O Brahmana, with haste, so that those wretched robbers may not go much ahead of us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ई रीति निश्चयिसिद कुंतीपुत्र धनंजयनु राजन अनुज्ञॆयिल्लदे प्रवेशिसि धनुस्सन्नु तंदु संहृष्ट ब्राह्मणनिगॆ उत्तरिसिदनु: “ब्राह्मण! शीघ्रवागि बा! आ कळ्ळरन्नु हिडियबेकु. आ क्षुद्ररु तुंबा दूर होगिरलिक्किल्ल. ऒट्टिगे होगोण. अवरन्नु हिडिदु निन्न धनवन्नु हिंदिरुगिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -660,6 +759,11 @@ Dhananjaya, arriving at this resolution, entered the chamber and talked with Yud
 I shall accompany thee and restore unto thee thy wealth that hath fallen into the hands of the thieves.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवु धनुस्सन्नु हिडिदु, कवचधरिसि ध्वजयुक्त रथवन्नेरि चोररन्नु बॆन्नट्टि शरगळिंद विध्वंसिसि धनवन्नु गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽनुसृत्य महाबाहुर्धन्वी वर्मी रथी ध्वजी।  
@@ -691,6 +795,11 @@ I shall accompany thee and restore unto thee thy wealth that hath fallen into th
 <details><summary>Ganguli</summary>
 
 Then Dhananjaya, capable of using both his arms with equal skill, armed with the bow and cased in mail and riding in his war-chariot decked with a standard, pursued the thieves, and piercing them with his arrows, compelled them to give up the booty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनिगॆ अदन्नु ऒप्पिसि यशवन्नु पडॆदु वीर पांडव परंतप सव्यसाचियु पुरवन्नु सेरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -734,6 +843,13 @@ Then Dhananjaya, capable of using both his arms with equal skill, armed with the
 Benefiting the Brahmana thus by making over to him his kine, and winning great renown, the hero returned to the capital.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व गुरुगळन्नू अभिवंदिसिदनु मत्तु अवरू अवनिगॆ प्रतिनंदिसिदरु. नंतर अवनु धर्मराजनिगॆ हेळिदनु: “ननगॆ व्रतवन्नु आदेशिसु!
+
+नानु निन्नन्नु नोडि ऒप्पंदवन्नु अतिक्रमिसिद्देनॆ. नावु माडिकॊंड ऒप्पंददंतॆ नानु वनवासक्कॆ तॆरळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मराजमुवाचेदं व्रतमादिश मे प्रभो।  
@@ -767,6 +883,11 @@ Benefiting the Brahmana thus by making over to him his kine, and winning great r
 <details><summary>Ganguli</summary>
 
 Bowing unto all the elders, and congratulated by everybody, Partha at last approached Yudhishthira, and addressing him, said, 'Give me leave, O lord, to observe the vow I took. In beholding thee sitting with Draupadi, I have violated the rule established by ourselves. I shall therefore go into the woods, for this is even our understanding.' Then Yudhishthira, suddenly hearing those painful words, became afflicted with grief, and said in an agitated voice, 'Why!' A little while after, king Yudhishthira in grief said unto his brother Dhananjaya of curly hair who never departed from his vows, these words, 'O sinless one, if I am an authority worthy of regard, listen to what I say.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆले ई अप्रिय वाक्यवन्नु केळिद धर्मराजनु शोकार्तनागि सज्जमाननागि “एकॆ?”ऎंदु उद्गरिसिदनु. नंतर अच्युत भ्राता युधिष्ठिरनु तम्म गुडाकेशनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -814,6 +935,11 @@ Bowing unto all the elders, and congratulated by everybody, Partha at last appro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“अनघ! नानु हिरियवनागिद्देनादरॆ नन्न मतवन्नु केळु. वीर! नीनु अनुप्रवेशिसि ननगेनादरू अप्रियवादुदन्नु माडिद्दीयॆंदरॆ नानु अदॆल्लवन्नू क्षमिसुत्तेनॆ मत्तु अदर सेडन्नु नन्न हृदयदिंद तॆगॆदुबिडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुप्रवेशे यद् वीर कृतवांस्त्वं मम प्रियम्।  
@@ -850,6 +976,11 @@ Bowing unto all the elders, and congratulated by everybody, Partha at last appro
 O hero, full well do I know the reason why thou hadst entered my chamber and didst what thou regardest to be an act disagreeable to me. But there is no displeasure in my mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किरियवनु हिरियवनल्लि प्रवेशिसिदरॆ अपघातवॆनिसुवुदिल्ल. आदरॆ किरियनल्लि हिरियवनु अनुप्रवेशिसिदरॆ अदु विधिलोपकवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुरोरनुप्रवेशो हि नोपघातो यवीयसः।  
@@ -883,6 +1014,11 @@ O hero, full well do I know the reason why thou hadst entered my chamber and did
 <details><summary>Ganguli</summary>
 
 The younger brother may, without fault, enter the chamber where the elder brother sitteth with his wife. It is only the elder brother that acts against the rules of propriety by entering the room where the younger brother sitteth with his wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहु! निल्लु! नन्न वचनदंतॆ माडु. निन्निंद धर्मलोपवू आगलिल्ल मत्तु निन्निंद ननगॆ यावुदे रीतिय अपमानवू आगलिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -924,6 +1060,11 @@ The younger brother may, without fault, enter the chamber where the elder brothe
 <details><summary>Ganguli</summary>
 
 Therefore, O thou of mighty arms, desist from thy purpose. Do what I say. Thy virtue hath sustained no diminution. Thou hast not disregarded me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “धर्मवन्नु कपटदिंद पालिसबेड ऎन्नुवुदन्नु निन्निंदले नानु केळिद्देनॆ. नानु सत्यदिंद विचलितनागुवुदिल्ल. नानु सत्यद आयुधवन्नु धरिसिद्देनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -981,6 +1122,13 @@ _अर्जुन बोले—_ प्रभो! मैंने आपक�
 "Vaisampayana continued, 'Obtaining then the king's permission, Arjuna prepared himself for a forest-life; and he went to the forest to live there for twelve years.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन अनुज्ञॆयंतॆ अवनिगॆ ब्रह्मचर्यद दीक्षॆयन्नु नीडलायितु. अवनु हन्नॆरडु वर्षगळु वनदल्लि वासिसलु हॊरटनु[^bmr_01_205_205_3].”
+
+[^bmr_01_205_205_3]: ब्रह्मचर्यद दीक्षॆ ऎंदरेनु? लैंगिक सुखदिंद दूरविरुवुदे? अथवा इदक्कू हॆच्चिनदे? दक्षिण भारत (कुंभकोण) संपुटदल्लि अर्जुनन वनवासवु हन्नॆरडु ‘तिंगळुगळु’ ऎंदिदॆ. आदरॆ पुणॆय संपुटदल्लि हन्नॆरडु ‘वर्षगळु’ ऎंदिदॆ. ई हन्नॆरडु वर्षगळु मत्तु द्यूतद नंतर हन्नॆरडु वर्षगळु - अंदरॆ ऒट्टु इप्पत्नाल्कु वर्षगळु अर्जुननु वनवासमाडिदने? अर्जुनन जीवनदल्लि तुंबा घटनॆगळु - मगन जन्म, सुभद्रॆयॊंदिगॆ मदुवॆ - ई समयदल्लि नडॆदिद्दुदरिंद ‘तिंगळु’ गळिगिंत ‘वर्षगळे’ बहुषः सरियॆंदु तोरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभ्यनुज्ञाय राजानं वनचर्याय दीक्षितः।  
@@ -990,6 +1138,11 @@ _अर्जुन बोले—_ प्रभो! मैंने आपक�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! राजाकी आज्ञा लेकर अर्जुनने वनवासकी दीक्षा ली और वनमें बारह वर्षोंतक रहनेके लिये वे वहाँसे चल पड़े॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि अर्जुनतीर्थयात्र ऎन्नुव इन्नूराऐदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

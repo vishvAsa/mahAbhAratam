@@ -14,6 +14,11 @@ title_full = "239 कर्ण आदिके द्वारा द्वै�
 
 कर्ण आदिके द्वारा द्वैतवनमें जानेका प्रस्ताव, राजा धृतराष्ट्रकी अस्वीकृति, शकुनिका समझाना, धृतराष्ट्रका अनुमति देना तथा दुर्योधनका प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गोवुगळन्नु ऎणिसलु होगुत्तेवॆंदु दुर्योधननु हेळलु धृतराष्ट्रनु अल्लि हत्तिरदल्लि पांडवरु वासिसुत्तिरुवुदरिंद बेरॆ यारन्नादरू कळुहिसलु सूचिसुवुदु (1-17). अल्लि अनार्य समाचारवु नडॆयुवुदिल्ल, मत्तु अवरु ऎल्लि वासिसुत्तिद्दारो अल्लिगॆ नावु होगुवुदिल्लवॆंदु शकुनियु भरवसॆयित्तनंतर धृतराष्ट्रनु ऒप्पिकॊळ्ळुवुदु (18-22). दुर्योधननु तन्न आप्तरु, पुरजनरु मत्तु सेनॆयॊडनॆ द्वैतवन सरोवरदत्त प्रयाणिसिदुदु (23-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "239 कर्ण आदिके द्वारा द्वै�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "They then all saw king Dhritarashtra, O Janamejaya, and having seen him, enquired after his welfare, and were, in return, asked about their welfare.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! जनमेजय! आग अवरॆल्लरू धृतराष्ट्रनन्नु कंडरु मत्तु राजन सौख्यद कुरितु केळिदरु. राजनू कूड अवरिगॆ मरळि केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 Then a cow-herd named Samanga, who had been instructed beforehand by them, approaching the king, spoke unto him of the cattle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अदक्कू मॊदले तिळिसिद्द समंग ऎंब हॆसरिन गॊल्लनु समीपदल्लिरुव गोवुगळ कुरितु धृतराष्ट्रनिगॆ निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तैर्विहितः पूर्वं समङ्गो नाम बल्लवः।  
@@ -89,6 +104,11 @@ Then a cow-herd named Samanga, who had been instructed beforehand by them, appro
 Then the son of Radha and Sakuni, O king, addressing Dhritarashtra, that foremost of monarchs, said, 'O Kaurava, our cattle-stations are now in a delightful place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अनंतर राधेय मत्तु शकुनियरु जनाधिप पार्थिवश्रेष्ठ धृतराष्ट्रनिगॆ हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तरं च राधेयः शकुनिश्च विशाम्पते।  
@@ -112,6 +132,11 @@ Then the son of Radha and Sakuni, O king, addressing Dhritarashtra, that foremos
 <details><summary>Ganguli</summary>
 
 The time for their tale as also for marking the calves hath come. And, O monarch, this also is an excellent season for thy son to go ahunting!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कौरव! ई समयदल्लि गोशालॆगळिद्द प्रदेशवु रमणीयवागिदॆ. करुगळन्नु ऎणिसुव मत्तु बरॆहाकुव समयवू प्राप्तवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +171,11 @@ It behoveth thee, therefore, to grant permission to Duryodhana to go thither.'
 "Dhritarashtra replied, 'The chase of the deer, as also the examination of cattle is very proper, O child!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्न मगनु बेटॆगॆ होगुवुदक्कू इदु सरियाद समय. दुर्योधननिगॆ होगुवुदक्कॆ अनुमतियन्नु नीडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगया चोचिता राजन्नस्मिन् काले सुतस्य ते।  
@@ -170,6 +200,11 @@ It behoveth thee, therefore, to grant permission to Duryodhana to go thither.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “मगू! बेटॆयाडुवुदू मत्तु गोवुगळन्नु नोडिबरुवुदू ऒळ्ळॆयदु. गोवळरन्नु नंबबारदु ऎंदू नन्न नॆनपिनल्लिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +243,11 @@ _धृतराष्ट्र बोले—_ तात! हिंसक प�
 I think, indeed, that the herdsmen are not to be trusted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ आ नरव्याघ्ररू अल्लिये समीपदल्लिद्दारॆंदु केळिद्देनॆ. आदुदरिंद नीवु स्वयं अल्लिगॆ होगुवुदन्नु ऒप्पुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते तु तत्र नरव्याघ्राः समीप इति नः श्रुतम्।  
@@ -236,6 +276,11 @@ I think, indeed, that the herdsmen are not to be trusted.
 <details><summary>Ganguli</summary>
 
 But we have heard that those tigers among men, the Pandavas, are now staying in the vicinity of those cattle stations. I think, therefore, ye should not go thither yourselves! Defeated by deceitful means they are now living in the deep forest in great suffering. O Radheya, they are mighty warriors and naturally able, they are now devoted to ascetic austerities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राधेय! समर्थरू महारथिगळू आद अवरु मोसदिंद सोलिसल्पट्टु कष्टदिंद अल्लि तपोनिरतरागिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -267,6 +312,11 @@ But we have heard that those tigers among men, the Pandavas, are now staying in 
 <details><summary>Ganguli</summary>
 
 King Yudhishthira will not suffer his wrath to be awakened, but Bhimasena is naturally passionate. The daughter of Yajnasena is energy's self.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनु सिट्टागुवुदिल्ल. आदरॆ भीमसेननादरो कुपितनागुवनु मत्तु यज्ञसेनन मगळु केवल बॆंकियंतॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +355,11 @@ King Yudhishthira will not suffer his wrath to be awakened, but Bhimasena is nat
 Full of pride and folly, ye are certain to give offence. Endued with ascetic merit she will certainly consume you, or perhaps, those heroes, armed with swords and weapons!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दर्पमोहसमन्वितराद नीवु अपराधवन्नॆसगुवुदु खंडित. आग तपस्सिनिंद समन्वितराद अवरु निम्मन्नु सुट्टुबिडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यूयं चाप्यपराध्येयुर्दर्पमोहसमन्विताः ।  
@@ -324,6 +379,11 @@ Full of pride and folly, ye are certain to give offence. Endued with ascetic mer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा, आ वीररु सिट्टिनिंद तुंबिदवरागि, आयुधगळिंद, खड्गगळ सहित तम्म शस्त्रगळ तेजस्सिनिंद निम्मन्नु सुडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +410,11 @@ Full of pride and folly, ye are certain to give offence. Endued with ascetic mer
 Nor, if from force of numbers, ye seek to injure them in any respect, that will be a highly improper act, although, as I think, ye will never be able to succeed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा ऒंदुवेळॆ बहुसंख्यॆयल्लिरुव नीवु अवरन्नु कॊंदरॆ अदु परम अनार्यवॆनिसिकॊळ्ळुत्तदॆ. अदक्कॆ नीवु अशक्तरॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ यूयं बहुत्वात् तानभियात कथंचन।  
@@ -373,6 +438,11 @@ Nor, if from force of numbers, ye seek to injure them in any respect, that will 
 <details><summary>Ganguli</summary>
 
 The mighty-armed Dhananjaya hath returned thence to the forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ महाबाहु धनंजयनु इंद्रलोकदल्लि उळिदुकॊंडु दिव्यास्त्रगळन्नु पडॆदुकॊंडु वनक्कॆ मरळि बंदिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -405,6 +475,11 @@ The mighty-armed Dhananjaya hath returned thence to the forest.
 While unaccomplished in arms, Vivatsu had subjugated the whole earth before. A mighty warrior as he is and accomplished in arms now, will he not be able to slay you all?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ई अस्त्रगळिल्लदॆये बीभत्सुवु पृथ्वियन्नु गॆद्दिद्दनु. ईग कृतास्त्रनाद आ महारथियु पुनः निम्मन्नु कॊल्लदॆये इरुत्तानॆये?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकृतास्त्रेण पृथिवी जिता बीभत्सुना पुरा।  
@@ -428,6 +503,11 @@ While unaccomplished in arms, Vivatsu had subjugated the whole earth before. A m
 <details><summary>Ganguli</summary>
 
 Or, if in obedience to my words, ye behave carefully having repaired thither, ye will not be able to live happily there in consequence of the anxiety ye will feel owing to a state of continued trustlessness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आथवा नन्न मातन्नु केळि अल्लि जागरूकरागिद्दरॆ नीवु अवर मेलिन शंकॆयिंद उद्विग्नरागि वासिसबेकागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +538,11 @@ Or, if in obedience to my words, ye behave carefully having repaired thither, ye
 <details><summary>Ganguli</summary>
 
 Or, some soldier of yours may do some injury to Yudhishthira, and that unpremeditated act will be ascribed to your fault. Therefore, let some faithful men proceed there for the work of tale.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा कॆलवु सैनिकरु युधिष्ठिरनिगॆ अपकारवन्नॆसगिदरॆ, तिळियदे माडिद्दरू, आ कर्मद दोषवु निन्न मेलॆ बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +577,11 @@ I do not think it is proper for thee, Bharata, to go thither thyself."
 "Sakuni said, 'The eldest of the sons of Pandu is cognisant of morality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आदुदरिंद ऎणिसलु आप्तकारिणिगळु यारादरू होगलि! स्वयं नीनु अल्लिगॆ होगुवुदु ननगॆ इष्टवागुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् गच्छन्तु पुरुषाः स्मारणायाप्तकारिणः।  
@@ -522,6 +612,11 @@ I do not think it is proper for thee, Bharata, to go thither thyself."
 He pledged in the midst of the assembly, O Bharata, that he would live for twelve years in the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “भारत! ज्येष्ठ पांडवनु धर्मज्ञ मत्तु हन्नॆरडु वर्षगळु वनदल्लि वासिसुत्तेनॆंदु माडिद प्रतिज्ञॆयन्नु मरॆयुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मज्ञः पाण्डवो ज्येष्ठः प्रतिज्ञातं च संसदि।  
@@ -550,6 +645,11 @@ _शकुनि बोला—_ भारत! ज्येष्ठ पाण�
 <details><summary>Ganguli</summary>
 
 The other sons of Pandu are all virtuous and obedient to Yudhishthira. And Yudhishthira himself, the son of Kunti, will never be angry with us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल पांडवरू आ धर्मचारिणियन्नु अनुसरिसुत्तारॆ. कौंतेय युधिष्ठिरनु नम्म मेलॆ कोप माडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -583,6 +683,11 @@ The other sons of Pandu are all virtuous and obedient to Yudhishthira. And Yudhi
 Indeed, we desire very much to go on a hunting expedition, and will avail of that opportunity for supervising the tale of our cattle. We have no mind to see the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु बेटॆगॆ होगबेकॆन्नुव बयकॆयू तुंबा हॆच्चागिदॆ. गोवुगळन्नु ऎणिसलु बयसुत्तेवॆये हॊरतु पांडवरन्नु काणबेकॆंदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृगयां चैव नो गन्तुमिच्छा संवर्तते भृशम्।  
@@ -606,6 +711,11 @@ Indeed, we desire very much to go on a hunting expedition, and will avail of tha
 <details><summary>Ganguli</summary>
 
 We will not go to that spot where the Pandavas have taken up their residence, and consequently no exhibition of misconduct can possibly arise on our part.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि यावुदे रीतिय अनार्य समाचारवु नडॆयुवुदिल्ल. मत्तु अवरु ऎल्लि वासिसुत्तिद्दारो अल्लिगॆ नावु होगुवुदिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -638,6 +748,11 @@ We will not go to that spot where the Pandavas have taken up their residence, an
 Vaisampayana continued, "Thus addressed by Sakuni, that lord of men, Dhritarashtra, granted permission, but not very willingly, to Duryodhana and his counsellors to go to the place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “शकुनिय ई मातिगॆ जनेश्वर धृतराष्ट्रनु इष्वविल्लदॆये दुर्योधन मत्तु अवन अमात्यरिगॆ अनुज्ञॆयन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः शकुनिना धृतराष्ट्रो जनेश्वरः।  
@@ -661,6 +776,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And permitted by the monarch the Bharata prince born of Gandhari started, accompanied by Karna and surrounded by a large host.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अप्पणॆयन्नु पडॆदु गांधारिय मग भरतश्रेष्ठनु कर्णनॊंदिगॆ महासेनॆयिंद आवृतनागि, दुःशासन, जूजुगार सौबलरॊंदिगॆ, इतर सहोदररु मत्तु सहस्रारु स्त्रीयरॊंदिगॆ हॊरटनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -713,6 +833,11 @@ And he was also accompanied by Dussasana and Suvala's son of great intelligence 
 And as the mighty-armed prince started for beholding the lake that was known by the name of Dwaitavana, the citizens (of Hastina), also accompanied by their wives began to follow him to that forest. Eight thousand cars, thirty thousand elephants, nine thousand horses, and many thousands of foot-soldiers, and shops and pavilions and traders, bards and men trained in the chase by hundreds and thousands followed the prince.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहुवु द्वैतवनद सरोवरवन्नु नोडलु हॊरटाग वनक्कॆ अवनन्नु अनुसरिसि ऎल्ल पौररू पत्नियरन्नु कूडिकॊंडु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं निर्यान्तं महाबाहुं द्रष्टुं द्वैतवनं सरः।  
@@ -732,6 +857,11 @@ And as the mighty-armed prince started for beholding the lake that was known by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎंटु साविर रथगळु, मूवत्तु साविर आनॆगळु, हलवारु साविर पादातिगळु, ऒंभैनूरु कुदुरॆगळु, चक्कडिगळु, माराटद गाडिगळु, वेश्यॆयरु, वर्तकरु, बंदिगळु, मत्तु नूरारु सहस्रारु मृगयाशील जनरु सेरिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -795,6 +925,11 @@ And as the mighty-armed prince started for beholding the lake that was known by 
 And as the king started, followed by this large concourse of people, the uproar that was caused there resembled, O king, the deep tumult of the ranging winds in the rainy season.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आ नृपतिय प्रयाणवु मळॆगालद भिरुगाळियंतॆ महाशब्धवन्नुंटु माडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रयाणे नृपतेः सुमहानभवत् स्वनः।  
@@ -820,6 +955,11 @@ And as the king started, followed by this large concourse of people, the uproar 
 And reaching the lake Dwaitavana with all his followers and vehicles, king Duryodhana took up his quarters at the distance of four miles from it."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वैतवन सरोवरक्कॆ ऎरडु क्रोशमात्रद दूरदल्लि राजा दुर्योधननु वाहनगळॊंदिगॆ बीडु बिट्टनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गव्यूतिमात्रे न्यवसद् राजा दुर्योधनस्तदा।  
@@ -829,6 +969,11 @@ And reaching the lake Dwaitavana with all his followers and vehicles, king Duryo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नगरसे दो कोस दूर जाकर राजा दुर्योधनने पड़ाव डाल दिया। फिर वहाँसे समस्त वाहनोंके साथ द्वैतवन एवं सरोवरकी ओर प्रस्थान किया॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि दुर्योधनप्रस्थानदल्लि इन्नूराइप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -26,6 +26,11 @@ title_full = "186 राजाओंका लक्ष्यवेधके ल
 
 राजाओंका लक्ष्यवेधके लिये उद्योग और असफल होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्पर्धिसलु राजरु ऒंदादुदु; आकाशदल्लि देव-ऋषि-गंधर्व-अप्सरगणगळ बीडु (1-7). कृष्णनु पांडवरन्नु सभॆयल्लि दूरदिंदले नोडि गुरुतिसि बलरामनिगॆ तोरिसुवुदु (8-10). ऎल्ल राजरू स्पर्दॆयल्लि सोललु ब्राह्मणर सभॆयिंद अर्जुननु मेलॆद्दु बंदुदु (11-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,13 @@ title_full = "186 राजाओंका लक्ष्यवेधके ल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तावे अस्त्रबलरॆंब जंबदिंद कुंडल मत्तितर आभरणगळिंद अलंकृतराद युवकरु परस्पर स्पर्धिसलु ऒंदादरु.
+
+रूप, वीर्य, कुल, धर्म मत्तु यौवन दर्पदिंद तुंबिद अवरॆल्लरू हिमालयद मदोन्मत्त गजेंद्रगळंतॆ मुन्नुक्कुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -89,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परस्पररन्नु स्पर्धाभावदिंद नोडुत्ता, कामदल्लि मुळुगॆद्दवरंतॆ, “कृष्णॆयु नन्नवळागुत्ताळॆ!” ऎंदु घोषिसुत्ता तम्म तम्म राज आसनगळिंद ऎद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परस्परं स्पर्धया प्रेक्षमाणाः  
@@ -125,6 +142,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Then those youthful princes adorned with ear-rings, vying with one another and each regarding himself accomplished in arms and gifted with might, stood up brandishing their weapons. And intoxicated with pride of beauty, prowess, lineage, knowledge, wealth, and youth, they were like Himalayan elephants in the season of rut with crowns split from excess of temporal juice. And beholding each other with jealousy and influenced by the god of desire, they suddenly rose up from their royal seats, exclaiming 'Krishna shall be mine.' And the Kshatriyas assembled in that amphitheatre, each desirous of winning the daughter of Drupada, looked like the celestial (of old) standing round Uma, the daughter of the King of mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दृपदात्मजॆयन्नु गॆल्ललु रंगदल्लि सेरिद्द क्षत्रियरु, पर्वतराजकन्यॆ उमॆगागि नॆरॆदिद्द देवगणदंतॆ कंगॊळिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते क्षत्रिया रङ्गगताः समेता  
@@ -154,6 +176,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Afflicted with the shafts of the god of the flowery bow and with hearts utterly lost in the contemplation of Krishna, those princes descended into the amphitheatre for winning the Panchala maiden and began to regard even their best friends with jealousy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कंदर्पन बाणगळिंद पीडितांगरागि, कृष्णॆगागि हृदयगळन्नु कळॆदुकॊंड नरेंद्ररु दृपदात्मजॆगागि रंगक्किळिदु, अल्लि मित्ररन्नू सह शत्रुगळॆंदु परिगणिसि नोडतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कन्दर्पबाणाभिनिपीडिताङ्गाः  
@@ -181,6 +208,11 @@ Afflicted with the shafts of the god of the flowery bow and with hearts utterly 
 <details><summary>Ganguli</summary>
 
 And there came also the celestials on their cars, with the Rudras and the Adityas, the Vasus and the twin Aswins, the Swadhas and all the Marutas, and Kuvera with Yama walking ahead.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यम मत्तु धनेश्वरनन्नु मुंदिट्टुकॊंडु, रुद्र, आदित्य, वसु, अश्विनि, साद्य, मरुत् मॊदलाद ऎल्ल देवगणगळू, दैत्यरु, सुपर्णरु, महाउरगगळु, देवर्षिगळु, गुह्यकरु, चरणरु, विश्वावसु, नारद, पर्वत, गंधर्व प्रमुखरु, मत्तु अप्सरॆयरु विमानगळल्लि बंदु नॆरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +273,11 @@ And there came also the Daityas and the Suparnas, the great Nagas and the celest
 And Halayudha (Valadeva) and Janardana (Krishna) and the chief of the Vrishni, Andhaka, and Yadava tribes who obeyed the leadership of Krishna were also there, viewing the scene. And beholding those elephants in rut--the five (Pandavas)--attracted towards Draupadi like mighty elephants towards a lake overgrown with lotuses, or like fire covered with ashes, Krishna the foremost of Yadu heroes began to reflect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णन हेळिकॆयंतॆ यदुपुंगवरॆल्ल ऒंदे कडॆ कुळितिद्दरु. अल्लिंद वृष्णि मत्तु अंधकरल्लि प्रधान हलायुध-केशवरु सुत्तलू नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हलायुधस्तत्र जनार्दनश्च  
@@ -270,6 +307,11 @@ And Halayudha (Valadeva) and Janardana (Krishna) and the chief of the Vrishni, A
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तगजेंद्ररूपि, भस्मावृतशरीरि हव्यवाहनगळंतिरुव, सरोवरदल्लिरुव पंचपद्मगळंतिरुव पार्थरन्नु यदुप्रवीरनु कंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +347,11 @@ And Halayudha (Valadeva) and Janardana (Krishna) and the chief of the Vrishni, A
 And he said unto Rama (Valadeva), 'That is Yudhishthira; that is Bhima with Jishnu (Arjuna); and those are the twin heroes.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनिगॆ युधिष्ठिर, भीम, जिष्णु, मत्तु वीर अवळिगळन्नु सूचिसिदनु; निधानवागि अवरॆडॆगॆ नोडिद रामनु संतोषदिंद जनार्दनन कडॆ नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशंस रामाय युधिष्ठिरं स  
@@ -332,6 +379,11 @@ And he said unto Rama (Valadeva), 'That is Yudhishthira; that is Bhima with Jish
 <details><summary>Ganguli</summary>
 
 And Rama surveying them slowly cast a glance of satisfaction at Krishna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तम्म नेत्र, मनस्सु मत्तु स्वभावगळन्नु कृष्णॆगागि कळॆदुकॊंड नाना नृपपुत्ररू पौत्ररू ताम्रदंतॆ कॆंपाद मुखवुळ्ळवरागि, तुटियन्नु कच्चुत्ता, तम्म तोळबलवन्नु तोरिसुत्ता, मुंदॆ सागुत्तिरुव द्रौपदियन्नु दुरुगुट्टि नोडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +420,11 @@ And Rama surveying them slowly cast a glance of satisfaction at Krishna.
 Biting their nether lips in wrath, the other heroes there--sons and grandsons of kings--with their eyes and hearts and thoughts set on Krishna, looked with expanded eyes on Draupadi alone without noticing the Pandavas. And the sons of Pritha also, of mighty arms, and the illustrious twin heroes, beholding Draupadi, were all likewise struck by the shafts of Kama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु, महानुभाव पार्थरु मत्तु इब्बरु अवळिगळु द्रौपदियन्नु नोडुत्तले इद्दरु मत्तु अवरॆल्लरू कंदर्पबाणगळिंद गायगॊंडिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पार्थाः पृथुबाहवस्ते  
@@ -402,6 +459,11 @@ Biting their nether lips in wrath, the other heroes there--sons and grandsons of
 And crowded with celestial Rishis and Gandharvas and Suparnas and Nagas and Asuras and Siddhas, and filled with celestial perfumes and scattered over with celestial flowers, and resounding with the kettle-drum and the deep hum of infinite voices, and echoing with the softer music of the flute, the Vina, and the tabor, the cars of the celestials could scarcely find a passage through the firmament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशवु देव, ऋषि, गंधर्व, सुपर्ण, नाग, असुर मत्तु सिद्धरिंद तुंबिकॊंडित्तु मत्तु अल्लल्लि बिसुट दिव्यमालॆगळिंद हॊम्मुत्तिरुव दिव्य सुगंधदिंद तुंबिकॊंडित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवर्षिगन्धर्वसमाकुलं तत्  
@@ -425,6 +487,11 @@ And crowded with celestial Rishis and Gandharvas and Suparnas and Nagas and Asur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुंधुभिगळ महानाद गर्जनॆयिंद अंतरिक्षवु इन्नू इक्कट्टॆनिसुत्तित्तु मत्तु हलवारु विमानगळिंद अदर मार्गगळु कट्टिहोगिद्दवु हागू वेणु मत्तु वीणावादनगळिंद प्रतिध्वनिसुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -466,6 +533,11 @@ And crowded with celestial Rishis and Gandharvas and Suparnas and Nagas and Asur
 <details><summary>Ganguli</summary>
 
 Then those princes--Karna, Duryodhana, Salwa, Salya, Aswatthaman, Kratha, Sunitha, Vakra, the ruler of Kalinga and Banga, Pandya, Paundra, the ruler of Videha, the chief of the Yavanas, and many other sons and grandsons of kings,--sovereigns of territories with eyes like lotus-petals,--one after another began to exhibit prowess for (winning) that maiden of unrivalled beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर क्रमेणवागि कृष्णॆय सलुवागि राजगणदल्लिद्द ऎल्ल नृपरु हॊरबंदरु. आदरॆ आ बिल्लु ऎष्टु गडुसागित्तॆंदरॆ तम्म ऎल्ल शक्तियन्नु बळसियू अवरु आ बिल्लिगॆ दारवन्नु कट्टलु असमर्थरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +593,11 @@ Adorned with crowns, garlands, bracelets, and other ornaments, endued with might
 "And (some amongst) those kings in exerting with swelling lips each according to his strength, education, skill, and energy,--to string that bow, were tossed on the ground and lay perfectly motionless for some time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ गडुसाद बिल्लन्नु बग्गिसुवागले, अदु जोरागि बळुकि नरेंद्ररन्नॆल्ला कॆळगुरुळिसुत्तित्तु, मत्तु धरणीतलदल्लि पेचलाडुत्तिद्द अवरु दीनरू विभग्नचित्तरागियू काणुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् कार्मुकं संहननोपपन्नं  
@@ -565,6 +642,11 @@ Adorned with crowns, garlands, bracelets, and other ornaments, endued with might
 <details><summary>Ganguli</summary>
 
 Their strength spent and their crowns and garlands loosened from their persons, they began to pant for breath and their ambition of winning that fair maiden was cooled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दृढवाद आ बिल्लु जोरागि शब्धमाडुत्ता, अवर अंग मत्तु कुंडलगळन्नु कित्तु चॆल्लितु; कृष्णॆगागि इद्द भावगळॆल्लवू इल्लदंतागि, राजर आ मंडलवु आर्तवागि कंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -875,6 +957,11 @@ Then the great hero Salya, the king of Madra, endued with great strength, in end
 At last when in that assemblage consisting of highly respectable people, all the monarchs had become subjects of derisive talk that foremost of heroes--Jishnu, the son of Kunti--desired to string the bow and placed the arrows on the bow-string.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि नॆरॆदिरुव भ्रांतिगॊंड जनसमूहवु नराधिपर कुरितु निक्षिप्त मातुगळन्नाड तॊडगिरलु, कुंतीसुत वीर जिष्णुवु धनुस्सन्नु सज्जिसलु मत्तु अदक्कॆ शरवन्नेरिसलु ऎद्दनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिंस्तु सम्भ्रान्तजने समाजे  
@@ -925,6 +1012,11 @@ At last when in that assemblage consisting of highly respectable people, all the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह देख देवता और दानवोंके आदरणीय, वृष्णि-वंशके प्रमुख वीर उदारबुद्धि भगवान् श्रीकृष्ण बल-रामजीके साथ उनका हाथ दबाते हुए बड़े प्रसन्न हुए। उन्हें यह विश्वास हो गया कि द्रौपदी अब पाण्डुनन्दन अर्जुनके हाथमें आ गयी। पाण्डवोंने अपना रूप छिपा रखा था, अतः दूसरे कोई राजा या प्रमुख वीर उन्हें पहचान न सके।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि राजपराङ्मुखदल्लि नूराऎप्पत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

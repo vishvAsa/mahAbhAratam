@@ -18,6 +18,11 @@ title_full = "018 जरा राक्षसीका अपना परि�
 
 जरा राक्षसीका अपना परिचय देना और उसीके नामपर बालकका नामकरण होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जरासंधन जन्मकथॆयु मुंदुवरॆदुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "018 जरा राक्षसीका अपना परि�
 <details><summary>Ganguli</summary>
 
 "Krishna continued,--'hearing these words of the king, the Rakshasa woman answered--Blessed be thou, O king of kings. Capable of assuming any form at will. I am a Rakshasa woman called Jara. I am living, O king, happily in thy house, worshipped by all. Every day I wander from house to house of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षसियु हेळिदळु: “राजेंद्र! निनगॆ मंगळवागलि! नानोर्वळु इच्छिसिद देहवन्नु धरिसबल्ल जरा ऎंब हॆसरिन राक्षसि. नानु निन्न राज्यदल्लि ऎल्लरिंद गौरविसल्पट्टु सुखदिंद वासिसुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +165,11 @@ Stationed there I am daily worshipped with scents and flowers, with incense and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धार्मिक नृप! निनगॆ हेगॆ प्रत्युपकार माडलि ऎंदु नित्यवू चिंतिसुत्तिद्दॆ. ईग निन्न पुत्रन ऎरडु अर्धगळन्नु नोडि, ऒट्टुगूडिसिदाग विधिय हेळिकॆयंतॆ कुमारनादनु. महाराज! इदु निन्न भाग्य. इदरल्लि नानु केवल ऒंदु कारण अष्टॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साहं प्रत्युपकारार्थं चिन्तयाम्यनिशं तव।  
@@ -242,6 +257,11 @@ It chanced, O virtuous king, that I beheld the fragmentary bodies of thy son. Wh
 "Krishna continued,--Having spoken these words, O king, Jara disappeared there and then. The king having obtained the child then entered the palace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हेळिदनु: “राजन्! इदन्नु हेळिद अवळु अल्लिये अंतर्धानळादळु. नृपनु तन्न कुमारनन्नु ऎत्तिकॊंडु स्वगृहवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु सा राजंस्तत्रैवान्तरधीयत।  
@@ -274,6 +294,11 @@ _श्रीकृष्ण कहते हैं—_ राजन्! ऐस�
 And the king then caused all the rites of infancy to be performed on that child, and ordered a festival to be observed by his people in Honour of that Rakshasa woman. And the monarch equal unto Brahma himself then bestowed a name on his child.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर नृपनु तन्न बालकनिगॆ माडबेकाद ऎल्ल संस्कारगळन्नू माडि राक्षसिय कुरितु मगधदल्लि महा उत्सववन्नु आज्ञापिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य बालस्य यत् कृत्यं तच्चकार नृपस्तदा।  
@@ -297,6 +322,11 @@ And the king then caused all the rites of infancy to be performed on that child,
 <details><summary>Ganguli</summary>
 
 And he said that because the child had been united by Jara, he should be called (Jarasandha i.e., united by Jara).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ प्रजापतिसम पितनु अवनिगॆ नामकरण माडिदनु. जराळिंद ऒंदादुदरिंद अवन हॆसरु जरासंधनॆंदायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +353,11 @@ And he said that because the child had been united by Jara, he should be called 
 <details><summary>Ganguli</summary>
 
 And the son of the king of Magadha endued with great energy, began to grow up in bulk and strength like a fire into which hath been poured libation of clarified butter. And increasing day by day like the moon in the bright fortnight, the child began to enhance the joy of his parents.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ मगधाधिपतिय मगनादरो महातेजस्सिनिंद आहुतियन्नु हाकिदाग अग्नियु हेगो हागॆ गात्र मत्तु बल संपन्ननागि बॆळॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

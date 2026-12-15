@@ -14,6 +14,11 @@ title_full = "053 भगवान् श्रीकृष्णकी प्र
 
 भगवान् श्रीकृष्णकी प्रातश्चर्या, सात्यकिद्वारा उनका संदेश पाकर भाइयोंसहित युधिष्ठिरका उन्हींके साथ कुरुक्षेत्रमें पधारना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्माभिगमन (1-).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "053 भगवान् श्रीकृष्णकी प्र
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'The slayer of Madhu, retiring to his bed, slept happily. Awaking when half a Yama was wanting to usher in the day, he addressed himself to contemplation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर मधुसूदननु भवनवन्नु प्रवेशिसि मलगिदनु. रात्रियु कळॆयलु इन्नू अर्ध यामविरुवागले अवनु ऎद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Fixing all his senses, he meditated on the eternal Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधवनु ध्यानमार्गवन्नाश्रयिसि सर्वज्ञानगळन्नू कंडु अनंतर सनातनब्रह्मनन्नु ध्यानिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ध्यानपथमाविश्य सर्वज्ञानानि माधवः।  
@@ -89,6 +104,11 @@ Fixing all his senses, he meditated on the eternal Brahma.
 Then a batch of well-trained and sweet-voiced persons, conversant with hymns and the Puranas, began to utter the praises of Vasudeva, that lord of all creatures and creator of the universe. Others, marking time by clapping of hands, began to recite sweet hymns, and vocalists began to sing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग श्रुतिपुराणगळन्नु तिळिदिद्द, विद्यावंत, सुंदर कंठवुळ्ळवरु आ विश्वकर्मि प्रजापति वासुदेवनन्नु स्तुतिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्तुतिपुराणज्ञा रक्तकण्ठाः सुशिक्षिताः।  
@@ -108,6 +128,11 @@ Then a batch of well-trained and sweet-voiced persons, conversant with hymns and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कैगळिंद ताळहाकुत्ता भजनॆ माडुत्तिद्दरु. मधुर कंठदल्लि गायन हाडुत्तिद्दरु. सहस्रारु शंख-आनक-मृदंतगळन्नु मॊळगिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +159,11 @@ Then a batch of well-trained and sweet-voiced persons, conversant with hymns and
 Conch-shells and drums were blown and beaten by thousands. The delightful sound of Vinas, Panavas, and bamboo flutes was heard.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अतिमनोरम वीणॆ-पणव-वेणुगळ ध्वनिगळु, अवन भवनवे संतोषदिंद नगुत्तिदॆयो ऎन्नुवंतॆ बहु विस्तीर्णदवरॆगॆ केळिबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीणापणववेणूनां स्वनश्चातिमनोरमः ।  
@@ -157,6 +187,11 @@ Conch-shells and drums were blown and beaten by thousands. The delightful sound 
 <details><summary>Ganguli</summary>
 
 The spacious mansion of Krishna, in consequence thereof, seemed to laugh with music. In the palace of king Yudhishthira also sweet voices were heard, uttering auspicious wishes, and the sound of songs too and musical instruments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये राजा युधिष्ठिरनल्लियू मंगलकर मधुर वाचन-गीत-वाद्यगळ मेळगळु केळिबंदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +225,11 @@ The spacious mansion of Krishna, in consequence thereof, seemed to laugh with mu
 Then he of Dasarha's race performed his ablutions. Joining his hands, the mighty-armed hero of unfading glory silently recited his secret mantras, and kindling a fire poured libations of clarified butter upon it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक महाबाहु अच्युत दाशार्हनु ऎद्दु, स्नानमाडि, कैमुगिदु रहस्यवागि जपिसि, अग्नियन्नु पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत उत्थाय दाशार्हः स्नातः प्राञ्जलिरच्युतः।  
@@ -215,6 +255,11 @@ Then he of Dasarha's race performed his ablutions. Joining his hands, the mighty
 Giving away a thousand kine unto a thousand Brahmanas all of whom were fully conversant with the four Vedas, he caused them to utter benedictions upon him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर माधवनु नाल्कुवेदगळ विद्वांसराद सहस्र विप्ररिगॆ ऒब्बॊब्बरिगू ऒंदॊंदु साविर गोवुगळन्नु दानमाडि, स्वस्तिवाचन माडिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सहस्रं विप्राणां चतुर्वेदविदां तथा।  
@@ -234,6 +279,11 @@ Giving away a thousand kine unto a thousand Brahmanas all of whom were fully con
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर कृष्णनु मंगलद्रव्यगळन्नु स्पर्षिसि, शुभ्र कन्नडियल्लि तन्नन्नु नोडिकॊंडु, सात्यकिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +316,11 @@ Giving away a thousand kine unto a thousand Brahmanas all of whom were fully con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“शैनेय! होगु! राजनिवेशनक्कॆ होगि महातेजस्वि भीष्मनन्नु काणलु युधिष्ठिरनु सिद्धनागिद्दनॆयो ऎंदु तिळि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ शैनेय जानीहि गत्वा राजनिवेशनम्।  
@@ -289,6 +344,11 @@ Giving away a thousand kine unto a thousand Brahmanas all of whom were fully con
 <details><summary>Ganguli</summary>
 
 Touching next diverse kinds of auspicious articles and beholding himself in a clear mirror, Krishna addressed Satyaki, saying, 'Go, O descendant of Sini, and repairing to Yudhishthira's abode, ascertain whether that king of great energy is dressed for visiting Bhishma.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णन आ मातिनंतॆ सात्यकियु बेगने राज युधिष्ठिरनल्लिगॆ होगि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +376,11 @@ Touching next diverse kinds of auspicious articles and beholding himself in a cl
 At these words of Krishna, Satyaki, proceeding quickly to the royal son of Pandu, said unto him, 'The foremost of cars, belonging to Vasudeva of great intelligence, stands ready, O king, for Janardana will go to see Ganga's son. O righteous king of great splendour, he is waiting for thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! धीमत वासुदेवन श्रेष्ठ रथवु सिद्धवागिदॆ. जनार्दननु आपगेयन समीपक्कॆ होगुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युक्तो रथवरो राजन् वासुदेवस्य धीमतः।  
@@ -339,6 +404,11 @@ At these words of Krishna, Satyaki, proceeding quickly to the royal son of Pandu
 <details><summary>Ganguli</summary>
 
 It behoveth thee now to do what should be done next.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! धर्मराज! कृष्णनु निन्न प्रतीक्षॆयल्लिये इद्दानॆ. इदर नंतर एनन्नु माडबेकागिदॆयो अदन्नु नीनु माडबेकु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +466,13 @@ Thus addressed, Dharma's son Yudhishthira answered as follows.'
 "Yudhishthira said, 'O Phalguna of unrivalled splendour, let my foremost of cars be made ready. We should not be accompanied (today) by the soldiers, but we shall proceed ourselves. That foremost of righteous persons, Bhishma, should not be vexed. Let the guards, therefore, O Dhananjaya, stop today.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अप्रतिमद्युते! फल्गुन! नन्न श्रेष्ठ रथवन्नु सिद्धपडिसु! सैनिकरु यारू होगुवुदिल्ल. नावु मात्र अल्लिगॆ होगोण!
+
+धर्मभृतरल्लि श्रेष्ठ भीष्मनन्नु नावु पीडिसबारदु. आदुदरिंद धनंजय! नम्म हिंदॆ मत्तु मुंदॆ सागुव सेनॆगळु इल्लिये निल्ललि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युज्यतां मे रथवरः फाल्गुनाप्रतिमद्युते ॥ १४ ॥  
@@ -430,6 +507,11 @@ _युधिष्ठिर बोले—_ अनुपम तेजस्व
 <details><summary>Ganguli</summary>
 
 From this day Ganga's son will speak of things that are great mysteries.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदिनिंद गांगेयनु परम गुह्य मातुगळन्नु हेळुत्तानॆ. कौंतेय! आदुदरिंद अल्लिगॆ सामान्य जनरु बंदु सेरुवुदन्नु नानु इच्छिसुवुदिल्ल!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -470,6 +552,11 @@ I do not therefore, O son of Kunti, wish that there should be a miscellaneous ga
 "Vaisampayana continued, 'Hearing these words of the king, Kunti's son Dhananjaya, that foremost of men (went out and coming back) represented unto him that his best of cars stood harnessed for him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नरर्षभ! अवन आ मातन्नु केळि कुंतीपुत्र धनंजयनु श्रेष्ठरथवु सिद्धवागिदॆयॆंदु तिळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद्वाक्यमथाज्ञाय कुन्तीपुत्रो धनंजयः ॥ १७ ॥  
@@ -502,6 +589,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 King Yudhishthira, and the twins, and Bhima and Arjuna, the five resembling the five elements, then proceeded towards Krishna's abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर राजा युधिष्ठिर, यमळरीर्वरु मत्तु भीमार्जुनरु ऐवरु पंचभूतगळोपादियल्लि, ऒंदागि कृष्णन भवनक्कॆ आगमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्टिरो राजा यमौ भीमार्जुनावपि ॥ १८ ॥  
@@ -527,6 +619,11 @@ King Yudhishthira, and the twins, and Bhima and Arjuna, the five resembling the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म पांडवरु बंदकूडले धीमान् कृष्णनू कूड शैनेयनॊडनॆ रथवन्नेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -557,6 +654,11 @@ King Yudhishthira, and the twins, and Bhima and Arjuna, the five resembling the 
 <details><summary>Ganguli</summary>
 
 While the high-souled Pandavas were coming, Krishna of great intelligence, accompanied by the grandson of Sini, mounted on his car. Saluting one another from their cars and each enquiring of the other whether the night had been passed happily by him, those bulls among men proceeded, without stopping on those foremost of cars whose rattle resembled the roar of the clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथदल्लि कुळितु, रात्रियु सुखकरवागित्ते ऎंदु मुंताद संवादगळन्नु गैयुत्ता, गुडुगिनंतॆ मॊळगुत्तिद्द श्रेष्ठरथगळल्लि आ महारथरु प्रयाणिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -590,6 +692,11 @@ While the high-souled Pandavas were coming, Krishna of great intelligence, accom
 Krishna's steeds, viz., Valahaka and Meghapushpa and Saivya and Sugriva were urged by Daruka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मेघपुष्प, बलाहक, सैन्य मत्तु सुग्रीवरॆंब वासुदेवन कुदुरॆगळन्नु दारुकनु नडॆसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलाहकं मेघपुष्पं शैब्यं सुग्रीवमेव च ॥ २१ ॥  
@@ -618,6 +725,11 @@ Krishna's steeds, viz., Valahaka and Meghapushpa and Saivya and Sugriva were urg
 <details><summary>Ganguli</summary>
 
 The animals, urged by him, O king, proceeded, indenting the earth with their hoofs. Endued with great strength and great speed, they flew onwards, devouring the very skies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दारुकनिंद प्रचोदितगॊंड वासुदेवन कुदुरॆगळु गॊरसुगळ अग्रभागदिंद भूमियन्नु गीरुत्ता बहळ बेग धाविसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -651,6 +763,11 @@ The animals, urged by him, O king, proceeded, indenting the earth with their hoo
 Traversing the sacred field of Kuru, the princes proceeded to that spot where the puissant Bhishma on his bed of arrows was lying, surrounded by those great Rishis, like Brahman himself in the midst of the gods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वेगवुळ्ळ महाबलशाली कुदुरॆगळु आकाशवन्ने नुंगिहाकुववो ऎन्नुवंतॆ सागि समस्त धर्मक्कू क्षेत्रवाद कुरुक्षेत्रक्कॆ बंदु तलुपिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते ग्रसन्त इवाकाशं वेगवन्तो महाबलाः ॥ २३ ॥  
@@ -670,6 +787,11 @@ Traversing the sacred field of Kuru, the princes proceeded to that spot where th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवरु देवगणगळॊंदिगॆ इद्द ब्रह्मनंतॆ ब्रह्मर्षिगळॊंदिगॆ शरतल्पदल्लि मलगिद्द प्रभु भीष्मनिद्दल्लिगॆ बंदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -695,6 +817,11 @@ Traversing the sacred field of Kuru, the princes proceeded to that spot where th
 <details><summary>Ganguli</summary>
 
 Then Govinda and Yudhishthira and Bhima and the wielder of Gandiva and the twins and Satyaki, alighting from their vehicles, saluted the Rishis by raising their right hands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग गोविंद, युधिष्ठिर, भीम, गांडीवधन्वि, यमळरु मत्तु सात्यकियरु रथदिंदिळिदु बलगैगळन्नॆत्ति अल्लिद्द ऋषिगळन्नु गौरविसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -729,6 +856,11 @@ Then Govinda and Yudhishthira and Bhima and the wielder of Gandiva and the twins
 Surrounded by them, king Yudhishthira like the moon in the midst of the stars approached Ganga's son like Vasava proceeding towards Brahman. Overcome with fear, the king timidly cast his eyes on the mighty-armed hero lying on his bed of arrows like the Sun himself dropped from the firmament.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नक्षत्रगळिंद परिवृतनाद चंद्रनंतॆ अवरिंद परिवृतनाद राज युधिष्ठिरनु वासवनु ब्रह्मन बळिसारुवंतॆ गांगेयन बळिसारिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तैः परिवृतो राजा नक्षत्रैरिव चन्द्रमाः।  
@@ -756,6 +888,11 @@ Surrounded by them, king Yudhishthira like the moon in the midst of the stars ap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆळगॆ बिद्दिद्द आदित्यनंतॆ शरतल्पदल्लि मलगिद्द अवनन्नु नोडि महाबाहु युधिष्ठिरनु भयदिंद कूडले अवनन्नु ऎदुरिसलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरतल्पे शयानं तमादित्यं पतितं यथा।  
@@ -765,6 +902,11 @@ Surrounded by them, king Yudhishthira like the moon in the midst of the stars ap
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शर-शय्यापर सोये हुए महाबाहु भीष्मजी वैसे ही दिखायी दे रहे थे, मानो सूर्यदेव आकाशसे पृथ्वीपर गिर पड़े हों। युधिष्ठिरने उसी अवस्थामें उनका दर्शन किया। उस समय वे भयसे काँप उठे थे॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि भीष्माभिगमन ऎन्नुव ऐवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "005 इन्द्रकी प्रेरणासे बृह
 
 इन्द्रकी प्रेरणासे बृहस्पतिजीका मनुष्यको यज्ञ न करानेकी प्रतिज्ञा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासनु संवर्त-मरुत्तर कथॆयन्नु मुंदुवरॆसिदुदु (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "005 इन्द्रकी प्रेरणासे बृह
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O best of speakers, how that king became so powerful? And how, O twice-born one, did he obtain so much gold?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मातनाडुववरल्लि श्रेष्ठने! द्विज! आ राजनु ऎष्टु वीर्यवंतनागिद्दनु? अवनिगॆ अष्टॊंदु चिन्नवु हेगॆ दॊरॆयितु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _युधिष्ठिरने पूछा—_ वक्ताओंमे�
 <details><summary>Ganguli</summary>
 
 And where now, O reverend sire, is all his wealth?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! आ द्रव्यवु ईग ऎल्लिदॆ? तपोधन! अदन्नु नावु हेगॆ पडॆदुकॊळ्ळबहुदु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -96,6 +111,11 @@ And, O ascetic, how can we secure the same?'
 "Vyasa thereupon said,--'As the numerous offspring of the Prajapati Daksha, the Asuras and the Celestials challenged each other (to encounter), so in the same way Angira's sons, the exceedingly energetic Vrihaspati and the ascetic, Samvarta, of equal vows, challenged each other, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “मगू! प्रजापति दक्षनिगॆ असुररु मत्तु देवतॆगळॆंब अनेक मक्कळिद्दरु. अवरु परस्पर स्पर्धिसुत्तले इद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असुराश्चैव देवाश्च दक्षस्यासन् प्रजापतेः।  
@@ -119,6 +139,11 @@ _व्यासजीने कहा—_ तात! प्रजापति �
 <details><summary>Ganguli</summary>
 
 Vrihaspati began to worry Samvarta again and again.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये अंगिरसनिगॆ व्रतदल्लि सरिसमराद पुत्ररिब्बरिद्दरु: महातेजस्वी बृहस्पति मत्तु तपोधन संवर्त.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -147,6 +172,11 @@ Vrihaspati began to worry Samvarta again and again.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! बेरॆ बेरॆ इद्द अवरिब्बरू सदा परस्पररल्लि स्पर्धिसुत्तले इद्दरु. बृहस्पतियादरो संवर्तनन्नु पुनः पुनः बाधिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावतिस्पर्धिनौ राजन् पृथगास्तां परस्परम्।  
@@ -170,6 +200,11 @@ Vrihaspati began to worry Samvarta again and again.
 <details><summary>Ganguli</summary>
 
 And constantly troubled by his elder brother, he, O Bharata, renouncing his riches, went to the woods, with nothing to coyer his body save the open sky.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हिरिय अण्णनिंद सततवू पीडिसल्पडुत्तिद्द संवर्तनु संपत्तन्नु तॊरॆदु दिगंबरनागि वनवासवन्नु बयसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +239,11 @@ And constantly troubled by his elder brother, he, O Bharata, renouncing his rich
 (At that time), Vasava having vanquished and destroyed the Asuras, and obtained the sovereignty of the celestial regions had appointed as his priest Angira's eldest son, that best of Brahmanas, Vrihaspati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासवनु ऎल्ल असुररन्नू संहरिसि गॆद्दु लोकद इंद्रत्ववन्नु पडॆदुकॊळ्ळलु अवनु अंगिरसन ज्येष्ठ पुत्र विप्रश्रेष्ठ बृहस्पतियन्नु पुरोहितनन्नागि आरिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वासवोऽप्यसुरान् सर्वान् विजित्य च निपात्य च।  
@@ -235,6 +275,11 @@ And constantly troubled by his elder brother, he, O Bharata, renouncing his rich
 <details><summary>Ganguli</summary>
 
 Formerly Angira was the family-priest of king Karandhama. Matchless among men in might, prowess and character; powerful like unto Satakratu, righteous souled and of rigid vows, O king, he had vehicles, and warrior, and many adherents, and superb and costly bedsteads, produced through dint of meditation by the breath of his mouth. And by his native virtues, the monarch had brought all the princes under his sway.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ वीर्य-नडतॆ-बलगळल्लि लोकगळल्लिये अप्रतिमनागिद्द, शत्रुक्रतुविनंतॆ ओजस्वियू, धर्मात्मनू, संशितव्रतनू आगिद्द राजा करंधमनु आंगिरसन मूलक यज्ञगळन्नु नडॆसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -273,6 +318,11 @@ Formerly Angira was the family-priest of king Karandhama. Matchless among men in
 And having lived as long as he desired, he ascended to the heaven in his corporal embodiment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! करंधमनु ध्यानिसिदॊडनॆये अवन बायियिंद हॊरडुव श्वासदिंद वाहनगळु, योधरु, मत्तु विविध द्रव्यगळु ऎल्लकडॆगळिंद हुट्टुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाहनं यस्य योधाश्च मित्राणि विविधानि च।  
@@ -300,6 +350,13 @@ And having lived as long as he desired, he ascended to the heaven in his corpora
 <details><summary>Ganguli</summary>
 
 And his son named Avikshit--conqueror of foes,--righteous like unto Yayati, brought all the Earth under his dominion. And both in merit and might the king resembled his sire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ नराधिपनु तन्न गुणगळिंद सर्व पार्थिवरन्नू वशदल्लि तंदुकॊंडु, इष्टविद्दष्टु काल जीवंतविद्दु, सशरीररनागि दिवंगतनादनु.
+
+अविक्षितनॆंब हॆसरिन अवन मगनादरो ययातियंतॆ धर्मविदुवागिद्दु इडी भूमियन्ने तन्न वशदल्लिट्टुकॊंडिद्दनु. आ पार्थिवनु गुण मत्तु विक्रमगळल्लि अवन तंदॆयंतॆये इद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +394,11 @@ And his son named Avikshit--conqueror of foes,--righteous like unto Yayati, brou
 He had a son named Marutta, endowed with energy, and resembling Vasava himself. This earth clad in oceans; felt herself drawn towards him. He always used to defy the lord of the celestials; and O son of Pandu, Vasava also defied Marutta.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ मरुत्त ऎंब हॆसरिन, वासवनिगॆ समनागिद्द, वीर्यवान् पुत्रनिद्दनु. अवनु सागरांबरॆ पृथ्वियल्लिये अनुरक्तनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य वासवतुल्योऽभून्मरुत्तो नाम वीर्यवान्।  
@@ -363,6 +425,11 @@ He had a son named Marutta, endowed with energy, and resembling Vasava himself. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुनंदन! आ पार्थिवनु सततवू देवराजनॊडनॆ स्पर्धिसुत्तिद्दनु. वासवनू कूड मरुत्तनॊडनॆ स्पर्धिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पर्धते स स्म सततं देवराजेन नित्यदा।  
@@ -386,6 +453,11 @@ He had a son named Marutta, endowed with energy, and resembling Vasava himself. 
 <details><summary>Ganguli</summary>
 
 And Marutta,--master of Earth--was pure and possessed of perfections. And in spite of his striving, Sakra could not prevail over him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपति शुचि मरुत्तनु अत्यंत गुणवंतनागिद्दनु. प्रयत्नपट्टरू शक्रनु अवनन्नु मीरिसलु शक्यनागिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -413,6 +485,11 @@ And Marutta,--master of Earth--was pure and possessed of perfections. And in spi
 And incapable of controlling him, he riding on the horse, along with the celestials summoning Vrihaspati, spoke to him thus, 'O Vrihaspati, if thou wishest to do what is agreeable to me, do not perform priestly offices for Marutta on behalf of the deities or the ancestral Manes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु मीरिसलु असाध्यनादाग हरिवाहन इंद्रनु देवतॆगळॊंदिगॆ बृहस्पतियन्नु करॆदु अवनिगॆ ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽशक्नुवन् विशेषाय समाहूय बृहस्पतिम्।  
@@ -432,6 +509,11 @@ And incapable of controlling him, he riding on the horse, along with the celesti
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“बृहस्पते! नीनु ऎंदू मरुत्तनिगॆ पुरोहितनागबेड! दैवकर्मवागली अथवा पितृकर्मवागली ननगॆ इष्टवागुवंतॆ नीनु माडुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -496,6 +578,11 @@ Marutta said, "Do thou look with kindness upon me, I bow unto thee, O Indra, by 
 Indra said. "I know thy priest, this highly energetic ascetic, the younger brother of Vrihaspati, at whose invitation I have come to this sacrifice. I am, O monarch, well-pleased with thee and my resentment against thee hath been destroyed."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पते! नानादरो मूरुलोकगळ मत्तु सुरर इंद्रत्ववन्नु पडॆदिरुवॆ. मरुत्तनादरो केवल भूमिय ओर्व ऒडॆय!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि त्रिषु लोकेषु सुराणां च बृहस्पते।  
@@ -515,6 +602,11 @@ Indra said. "I know thy priest, this highly energetic ascetic, the younger broth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मृत्युविल्लद सुराधिपनिगॆ ब्रह्मनागि यागमाडिसुव नीनु हेगॆ ताने एनू शंकॆयिल्लदे मृत्युपरनागिरुव मरुत्तनिगॆ यागमाडिसुवॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +628,11 @@ Indra said. "I know thy priest, this highly energetic ascetic, the younger broth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निनगॆ मंगळवागलि! नीनु नन्नन्नागली अथवा महीपति मरुत्तनन्नागली आरिसिको! मरुत्तनन्नु बिट्टुबिडु अथवा ननगॆ प्रीतिपात्रनागदे इरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मां वा वृणीष्व भद्रं ते मरुत्तं वा महीपतिम्।  
@@ -556,6 +653,11 @@ Indra said. "I know thy priest, this highly energetic ascetic, the younger broth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! देवराजनु हीगॆ हेळलु बृहस्पतियु ऒंदु क्षण आलोचिसि देवराजनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स कौरव्य देवराज्ञा बृहस्पतिः।  
@@ -575,6 +677,11 @@ Indra said. "I know thy priest, this highly energetic ascetic, the younger broth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भूतगळ अधिपतियॆंदु लोकगळु निन्नन्नु प्रतिष्ठापिसिवॆ. नीनु नमुचि, विश्वरूप मत्तु बलरन्नु संहरिसिरुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +710,11 @@ Samvarta said, "If, O prince of the Devas, thou art pleased with us, do thou thy
 Vyasa said, "Thus accosted by the son of Angira, Sakra himself gave directions to all the gods to erect the hall of assembly, and a thousand well-furnished excellent rooms looking grand as in a picture, and speedily to complete the staircase massive and durable, for the ascent of the Gandharvas and Apsaras and to furnish that portion of the sacrificial ground reserved for the dance of the Apsaras, like unto the palace of Indra in the heaven. O king, thus directed, the renowned dwellers of heaven speedily fulfilled the directions of Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! नीनॊब्बने देवतॆगळिगॆ परम संपत्तन्नु पडॆदुकॊट्टवनु. बलसूदन! नीनु भूलोक-स्वर्गलोकगळ पालनॆ-पोषणॆ माडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमाजहर्थ देवानामेको वीरश्रियं पराम्।  
@@ -626,6 +738,11 @@ Vyasa said, "Thus accosted by the son of Angira, Sakra himself gave directions t
 <details><summary>Ganguli</summary>
 
 And then, O king, Indra well-pleased and adored, thus said to king Marutta,--O prince, by associating with thee at this sacrifice, thine ancestors who have gone before thee, as well as the other gods have been highly gratified and have accepted the oblations offered by thee. And now, O king, let the foremost of regenerate beings offer on the sacrificial altar a red bull appertaining to the Fire-god and a sacred and duly consecrated blue bull with a variegated skin, appertaining to the Viswedevas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवगणेश्वर! पाकशासन! निन्न पौरोहित्यवन्नु माडिकॊंड नानु हेगॆ ताने मनुष्य मरुत्तन यज्ञद पौरोहित्यवन्नु माडलि?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -659,6 +776,11 @@ And then, O king, Indra well-pleased and adored, thus said to king Marutta,--O p
 Then, O king, the sacrificial ceremony grew in splendour, wherein the gods themselves collected the food, and Sakra, the lord of the gods, possessed of horses, and worshipped by the Brahmanas, became an assistant at the sacrifice. And then the high-souled Samvarta ascending the altar, and looking radiant as the second embodiment of the blazing fire, loudly addressing the gods with complaisance, offered oblations of clarified butter to the fire with incantation of the sacred hymns. And then the slayer of Vala first drank the Soma juice, and then the assembly of other gods drank Soma. And then in happiness and with the king's permission they returned home and well-pleased and delighted. Then that monarch, the slayer of his enemies, with a delighted heart, placed heaps of gold on diverse spots, and distributing the immense wealth to the Brahmanas, he looked glorious like Kuvera, the god of wealth. And with a buoyant heart, the king filled his treasury with different kinds of wealth, and with the permission of his spiritual preceptor, he returned (to his kingdom) and continued to rule the entire realm extending to the borders of the sea. So virtuous in this world was that king, at whose sacrifice such an enormous quantity of gold vas collected, and now, O prince, thou must collect that gold and worshipping the gods with due rites, do thou perform this sacrifice."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवेश! नन्न ई मातन्नु केळु! मनुष्यर यज्ञवन्नु माडिसुव कार्यवन्नु नानु ऎंदू हिडियुवुदिल्ल. नन्न आश्वासनॆयिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समाश्वसिहि देवेन्द्र नाहं मर्त्यस्य कर्हिचित्।  
@@ -682,6 +804,11 @@ Then, O king, the sacrificial ceremony grew in splendour, wherein the gods thems
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Then the Pandava prince Yudhishthira was delighted on hearing this speech of the son of Satyavati (Vyasa), and desirous of performing his sacrifice with those riches, he held repeated consultations with his ministers."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिरण्यरेतस अग्नियु तण्णगागबहुदु. मेदिनियु तलॆकॆळगागबहुदु. सूर्यनु प्रकाशिसदॆयू इरबहुदु. आदरॆ नन्न सत्यवचनवु सुळ्ळागुवुदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -709,6 +836,11 @@ Vaisampayana continued, "Then the Pandava prince Yudhishthira was delighted on h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बृहस्पतिय मातन्नु केळि शक्रनु मत्सरवन्नु कळॆदुकॊंडनु. बृहस्पतियन्नु प्रशंसॆमाडि तन्न भवनवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिवचः श्रुत्वा शक्रो विगतमत्सरः।  
@@ -718,6 +850,11 @@ Vaisampayana continued, "Then the Pandava prince Yudhishthira was delighted on h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! बृहस्पतिजीकी बात सुनकर इन्द्रका मात्सर्य दूर हो गया और तब वे उनकी प्रशंसा करके अपने घरमें चले गये॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि संवर्तमरुत्तीय ऎन्नुव ऐदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

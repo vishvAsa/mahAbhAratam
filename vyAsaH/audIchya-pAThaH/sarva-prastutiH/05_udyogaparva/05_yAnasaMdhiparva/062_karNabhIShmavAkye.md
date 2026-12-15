@@ -14,6 +14,11 @@ title_full = "062 कर्णकी आत्मप्रशंसा, भी�
 
 कर्णकी आत्मप्रशंसा, भीष्मके द्वारा उसपर आक्षेप, कर्णका सभा त्यागकर जाना और भीष्मका उसके प्रति पुनः आक्षेपयुक्त वचन कहना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पार्थन कुरितु इन्नू केळतॊडगिरुव धृतराष्ट्रनन्नु कडॆगणिसि कौरवर संसदियल्लि दुर्योधननन्नु हर्षगॊळिसुत्ता कर्णनु तन्न पराक्रमवन्नु कॊच्चिकॊळ्ळलु (1-6), भीष्मनु अवनन्नु हीयाळिसिदुदु (7-11). अदक्कॆ नॊंदु कर्णनु “शस्त्रगळन्नु कॆळगिडुत्तेनॆ. युद्धक्कॆ होगुवुदिल्ल. पितामहनु नन्नन्नु सभॆगळल्लि मात्र नोडुत्तानॆ. नीनु सुम्मनादाग भूमियल्लिरुव भूमिपालरु ऎल्लरू नन्न प्रभाववन्नु नोडुत्तारॆ” ऎंदु हेळि सभात्याग माडिदुदु (12-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "062 कर्णकी आत्मप्रशंसा, भी�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Without much minding Dhritarashtra, the son of Vichitravirya who was about to ask of Partha, Karna said unto Dhritarashtra's son these words, cheering up the spirit of the assembled Kurus, 'Coming to know of the false pretence under which I obtained the Brahma weapon of old from Rama, the latter told me,--When thy hour will come thy memory will fail thee in respect of this weapon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पार्थन कुरितु इन्नू केळतॊडगिद वैचित्रवीर्यनन्नु कडॆगणिसि कौरवर संसदियल्लि धृतराष्ट्रपुत्रनन्नु हर्षगॊळिसुत्ता कर्णनु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु सुळ्ळुहेळि आ पुरातन ब्रह्मपुर अस्त्रवन्नु रामनिंद पडॆदॆनॆंदु तिळिद रामनु “निन्न अंतकालदल्लि निनगॆ इदन्नु प्रयोगिसुव विधानवु मरॆतुहोगुत्तदॆ!” ऎंदिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -99,6 +114,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Even for so great an offence I was cursed so lightly by that great Rishi, my preceptor. That great Rishi of fierce energy is capable of consuming even the entire Earth with her seas. By attention and personal bravery, I appeased his heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टॊंदु महा अपराधवन्नॆसगिद्दरू नन्न गुरु महर्षियिंद लघुवागिये शपिसल्पट्टिद्देनॆ. आ तिग्मतेज महर्षियु सागरगळिंदॊडगूडिद ई अवनियन्नू भस्ममाडलु शक्त.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महापराधे ह्यपि यन्न तेन  
@@ -126,6 +146,11 @@ Even for so great an offence I was cursed so lightly by that great Rishi, my pre
 <details><summary>Ganguli</summary>
 
 I have that weapon with me still, and my period is not yet run. I am, therefore, fully competent (to win victory) Let the responsibility be mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्थैर्यदिंद मत्तु पौरुषदिंद नानु अवन शुश्रूषॆ माडि मॆच्चिसिदॆ. आ अस्त्रवु इन्नू नन्नल्लिदॆ. मत्तु नन्न आयस्सु इन्नू मुगिदिल्ल! आदुदरिंद समर्थनागिद्देनॆ. आ भारवु ननगिरलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -162,6 +187,11 @@ I have that weapon with me still, and my period is not yet run. I am, therefore,
 Having obtained the favour of that Rishi, I will slay within the twinkling of an eye the Panchalas, the Karushas, the Matsyas, and the sons of Pritha with their sons and grandsons, and bestow on thee numerous regions won by my weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ऋषिय प्रसाददिंद, कण्णुमुच्चितॆरॆयुवुदरॊळगॆ नानु शस्त्रदिंद पांचाल, करूष, मत्स्यरन्नु, पार्थरन्नु अवर मक्कळु मॊम्मक्कळॊंदिगॆ लोकगळन्नु जयिसि ऒप्पिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निमेषमात्रात् तमृषेः प्रसाद-  
@@ -196,6 +226,11 @@ Having obtained the favour of that Rishi, I will slay within the twinkling of an
 Let the Grandsire and Drona and all the kings stay with thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह, द्रोण मत्तु नरेंद्रमुख्यरॆल्लरू निन्न समीपदल्लिये इरलि. प्रधान सेनॆयन्नु तॆगॆदुकॊंडु होगि पांडवरन्नु संहरिसुत्तेनॆ. आ भारवु ननगिरलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहस्तिष्ठतु ते समीपे  
@@ -223,6 +258,11 @@ Let the Grandsire and Drona and all the kings stay with thee.
 <details><summary>Ganguli</summary>
 
 I will slay the sons of Pritha, marching forth with the chief warriors of my army. Let that task be mine.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळुत्तिद्द अवनिगॆ भीष्मनु हेळिदनु: “एनु हेळुत्तिरुवॆ? निन्न अंत्यवु बंदु बुद्धि कॆट्टिदॆ. प्रधाननु हतनादरॆ ऎल्ल धृतराष्ट्रपुत्ररू हतरागुत्तारॆ ऎंदु निनगॆ तिळिदिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +301,11 @@ Unto him speaking thus, Bhishma said, 'What sayest thou, O Karna? Thy intellect 
 "Karna said, 'Without doubt, the chief of the Vrishnis is even so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+खांडववन्नु सुडुवाग कृष्णनॊब्बन सहायदिंदले धनंजयनु माडिदुदन्नु केळियू कूड, बांधवरॊंदिगॆ निन्नन्नु नीनु नियंत्रिसिकॊळ्ळुवुदु ऒळ्ळॆयदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् खाण्डवं दाहयता कृतं हि  
@@ -289,6 +334,11 @@ Unto him speaking thus, Bhishma said, 'What sayest thou, O Karna? Thy intellect 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव शक्तियन्नु निनगॆ त्रिदशाधिप महात्म भगवान् महेंद्रनु कॊट्टिद्दनो अदन्नू कूड केशवनु चक्रदिंद हॊडॆदु चूरागि भस्मीकृतवागि कॆळगॆ बीळिसुवुदन्नु नोडुवियंतॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -319,6 +369,11 @@ Unto him speaking thus, Bhishma said, 'What sayest thou, O Karna? Thy intellect 
 Further, I admit, that that high-souled one is even more than that.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्ण! याव शरवु सर्पमुखदल्लि हॊळॆयुत्तिरुवुदो, प्रयत्न पट्टु नीनु यावुदन्नु मालॆगळन्नु हाकि पूजिसुत्तिरुवॆयो अदन्नु कूड पांडुपुत्रनु हरित शरगळिंद हॊडॆदु निन्नॊंदिगॆ अदू नाशवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्ते शरः सर्पमुखो विभाति  
@@ -342,6 +397,11 @@ Further, I admit, that that high-souled one is even more than that.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ण! बाण मत्तु भौम (नरक) र हंतक वासुदेवनु किरीटियन्नु रक्षिसुत्तानॆ. प्रगाढ तुमुलदल्लि अवनु निन्नंथह मत्तु निनगिंथलू हॆच्चिन शत्रुगळन्नु हतगॊळिसुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +437,11 @@ Further, I admit, that that high-souled one is even more than that.
 Let, however, the Grandsire listen to the effect of the bit of harsh speech that he hath uttered. I lay down my weapons. The Grandsire will henceforth behold me in court only and not in battle. After thou hast become quiet, the rulers of the earth will behold my prowess in this world.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “वृष्णिपतियु हेळिदंतॆये इद्दानॆ ऎन्नुवुदरल्लि संशयविल्ल. आ महात्मनु अदक्किंतलू हॆच्चिनवनु. आदरॆ पितामहनाडिद ई कठोर मातुगळ परिणामवन्नु केळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं वृष्णिपतिर्यथोक्त-  
@@ -404,6 +469,11 @@ _कर्ण बोला—_ इसमें संदेह नहीं क�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Having said this, that great bowman (Karna), leaving the court went to his own abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शस्त्रगळन्नु कॆळगिडुत्तेनॆ. युद्धक्कॆ होगुवुदिल्ल. पितामहनु नन्नन्नु सभॆगळल्लि मात्र नोडुत्तानॆ. नीनु सुम्मनादाग भूमियल्लिरुव भूमिपालरु ऎल्लरू नन्न प्रभाववन्नु नोडुत्तारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +521,11 @@ _कर्ण बोला—_ इसमें संदेह नहीं क�
 Bhishma, however, O king, addressing Duryodhana in the midst of the Kurus, and laughing aloud, said, 'How truly doth the Suta's son keep his promise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि आ महाधनुष्मंतनु सभॆयन्नु तॊरॆदु स्व-भवनक्कॆ तॆरळिदनु. राजन्! भीष्मनादरो कुरुगळ मध्यदल्लि जोरागि नक्कु दुर्योधननिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवमुक्त्वा स महाधनुष्मान्  
@@ -474,6 +549,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सूतपुत्रनु तन्न प्रतिज्ञॆयन्नु सत्यवागिसुत्तानल्लवे? भीमसेननु नोडुत्तिद्दंतॆ व्यूह-प्रतिव्यूहगळ शिरगळन्नु कत्तरिसि लोकक्षयवन्नुंटुमाडुत्तेनॆ मत्तु अवंति, कलिंग, जयद्रथर ध्वजगळ मध्यदल्लि बाह्लीकनन्नु निल्लिसि नानु सदा शत्रुगळ हत्तुसाविर योधरन्नु संहरिसुत्तेनॆ ऎंदु हेळिद अवनु तन्न आ जवाब्धारियन्नु हेगॆ निर्वहिसुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +624,11 @@ Why having repeatedly given his pledge, saying,--The kings of Avanti and Kalinga
 Having distributed his divisions in counter-array and scattering heads by thousands, behold the havoc committed by Bhimasena. Indeed, that moment, when, representing himself as a Brahmana unto the holy and blameless Rama, Vikartana's son obtained that weapon, that vile wretch lost both his virtue and asceticism.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनिंद्य, भगवंत रामननिगॆ ब्राह्मणनॆंदु हेळि आ अस्त्रवन्नु पडॆदागले आ अधम पुरुष वैकर्तनन धर्म तपस्सुगळु नष्टवागि होगिद्दवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदैव रामे भगवत्यनिन्द्ये  
@@ -584,6 +669,11 @@ Having distributed his divisions in counter-array and scattering heads by thousa
 O king of kings, when Bhishma said this after Karna had gone away giving up his weapons, Duryodhana, that foolish son of Vichitravirya's son, addressed Santanu's son in these words.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शस्त्रगळन्नु बिसुटु हॊरटुहोद कर्णन कुरितु भीष्मनु नृपतिगळिगॆ हेळलु बुद्धियिल्लद, वैचित्रवीर्यन मग दुर्योधननु शांतनवनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथोक्तवाक्ये नृपतीन्द्र भीष्मे  
@@ -595,6 +685,11 @@ O king of kings, when Bhishma said this after Karna had gone away giving up his 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनमेजय! जब भीष्मजीने ऐसी बात कही और कर्ण हथियार फेंककर चला गया, उस समय मन्दबुद्धि धृतराष्ट्रपुत्र दुर्योधनने शान्तनुनन्दन भीष्मसे इस प्रकार कहा॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि कर्णभीष्मवाक्यदल्लि अरवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -18,6 +18,11 @@ title_full = "204 विदुरजीकी सम्मति—द्रो�
 
 विदुरजीकी सम्मति—द्रोण और भीष्मके वचनोंका ही समर्थन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्म-द्रोणर सलहॆयन्नु स्वीकरिसबेकॆंदु विदुरनु धृतराष्ट्रनिगॆ हेळुवुदु (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "204 विदुरजीकी सम्मति—द्रो�
 (Viduragamana Parva continued)
 
 "Vaisampayana said, 'After Drona had ceased, Vidura spoke, saying, 'O monarch, thy friends without doubt, are saying unto thee what is for thy good. But as thou art unwilling to listen to what they say, their words scarcely find a place in thy ears.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “राजन्! निन्न बांधवरु निनगॆ श्रेयस्सन्नु तरुव मातुगळन्ने आडिद्दारॆ ऎन्नुवुदरल्लि संशयविल्ल. आदरॆ केळलिक्कॆ मनस्सिल्लदिरुववरिगॆ आ मातुगळु ऒळ्ळॆयदॆनिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,13 @@ _विदुरजी बोले—_ राजन्! आपके (हित
 What that foremost one of Kuru's race, viz., Bhishma, the son of Santanu, hath said, is excellent and is for thy good. But thou dost not listen to it. The preceptor Drona also hath said much that is for thy good which however Karna, the son of Radha, doth not regard to be such. But, O king, reflecting hard I do not find any one who is better a friend to thee than either of these two lions among men (viz., Bhishma and Drona), or any one who excels either of them in wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! कुरुसत्तम भीष्म शांतनवनु निन्न हितक्कागिये आ मातुगळन्नाडिदनु. आदरॆ नीनु अवुगळन्नु स्वीकरिसलिल्ल.
+
+द्रोणनू कूड निन्न हितवन्नुद्देशिसि बहळष्टु मातनाडिदनु. आदरॆ अवुगळु निनगॆ हितकारकवॆंदु राधासुत कर्णनु स्वीकरिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रियं हितं च तद् वाक्यमुक्तवान् कुरुसत्तमः।  
@@ -93,6 +110,11 @@ What that foremost one of Kuru's race, viz., Bhishma, the son of Santanu, hath s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आदरॆ नन्न योचनॆयल्लि ई इब्बरु पुरुषसिंहरन्नु बिट्टु बेरॆ यारू निन्न सुहृदयरल्लि उत्तमरॆंदु काणुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -124,6 +146,11 @@ What that foremost one of Kuru's race, viz., Bhishma, the son of Santanu, hath s
 These two, old in years, in wisdom, and in learning, always regard thee, O king, and the sons of Pandu with equal eyes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरिब्बरू वयस्सिनल्लि, प्रज्ञॆयल्लि, मत्तु कलिकॆयल्लि वृद्धरागिद्दारॆ. राजेंद्र! मत्तु इवरिगॆ निन्न मत्तु पांडुसुतरु इब्बरू ऒंदे.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमौ हि वृद्धौ वयसा प्रज्ञया च श्रुतेन च।  
@@ -147,6 +174,11 @@ These two, old in years, in wisdom, and in learning, always regard thee, O king,
 <details><summary>Ganguli</summary>
 
 Without doubt, O king of Bharata's race, they are both, in virtue and truthfulness, not inferior to Rama, the son of Dasaratha, and Gaya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! धर्मदल्लियागली सत्यदल्लियागली अवरीर्वरू दाशरथि राम मत्तु गयनिगिंथ कडिमॆयिल्ल ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +205,11 @@ Without doubt, O king of Bharata's race, they are both, in virtue and truthfulne
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ऎंदू अवरु निनगॆ अश्रेय सलहॆयन्नागली अथवा निनगॆ यावुदे अपकृतवन्नॆसगिद्दुदन्नु नीनु कंडिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +241,11 @@ Without doubt, O king of Bharata's race, they are both, in virtue and truthfulne
 Never before did they give thee any evil advice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! हागिद्दाग ईग एकॆ ई सत्यपराक्रमि पुरुषव्याघ्ररु निनगॆ अश्रेय सलहॆयन्नु नीडुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ पुरुषव्याघ्रावनागसि नृपे त्वयि।  
@@ -227,6 +269,11 @@ Never before did they give thee any evil advice.
 <details><summary>Ganguli</summary>
 
 Thou also, O monarch, hast never done them any injury.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! लोकदल्ले प्रज्ञावंत ई नरश्रेष्ठरु निन्न विषयदल्लि ऎंदू विरुद्ध मातुगळन्नाडुवुदिल्ल. कुरुनंदन! इदु नन्न मूलभूत योचनॆयागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +301,11 @@ Thou also, O monarch, hast never done them any injury.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई इब्बरु धर्मज्ञरु तम्म वैयक्तिक लाभक्कोस्कर यावुदे ऒंदु पक्षद परवागि मातनाडुवुदिल्ल. भारत! निन्न परम श्रेयस्सन्ने मनस्सिनल्लि इट्टुकॊंडिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -292,6 +344,15 @@ Why should, therefore, these tigers among men, who are ever truthful, give thee 
 O scion of Kuru's rate, this is my firm conviction that these two, acquainted with all rules of morality, will never, tempted by wealth, utter anything betraying a spirit of partisanship. What they have said, O Bharata, I regard highly beneficial to thee. Without doubt, O monarch, the Pandavas are thy sons as much as Duryodhana and others are. Those ministers, therefore, that give thee any counsel fraught with evil unto the Pandavas, do not really look to thy interests. If there is any partiality in thy heart, O king, for thy own children, they who by their counsel seek to bring it out, certainly do thee no good. Therefore, O king, these illustrious persons endued with great splendour, have not I think, said anything that leadeth to evil. Thou, however, dost not understand it. What these bulls among men have said regarding the invincibility of the Pandavas is perfectly true. Think not otherwise of it, O tiger among men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! दुर्योधनरे मॊदलादवरु निनगॆ हेगॆ पुत्ररो हागॆ पांडवरू कूड निन्न पुत्ररु. राजन्! इदरल्लि यावुदे संशयविल्ल.
+
+ऒंदु वेळॆ निन्न मंत्रिगळु अविवेकदिंद पांडवरिगॆ श्रेयस्सागद सलहॆगळन्नु नीडिदरॆ, अवरु विशेषवागि निन्न श्रेयस्सन्नु परिगणिसुत्तिल्ल ऎन्नुवुदु स्पष्ट.
+
+राजन्! अथवा, निन्न हृदयदल्लि निन्न मक्कळ मेले विशेष प्रीतियिद्दरॆ, निन्न ऒळगिद्द अदन्नु बहिरंगपडिसुवुदरिंद निनगॆ श्रेयस्सागुवुदिल्ल ऎन्नुवुदू खंडित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद्धि परमं श्रेयो मन्येऽहं तव भारत।  
@@ -323,6 +384,11 @@ O scion of Kuru's rate, this is my firm conviction that these two, acquainted wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! हागिद्दरॆ, ई महात्म महाद्युतिगळिब्बरू बहिरंगवागि मातनाडदे इद्दरू निन्न निर्धारगळु ऎंदू बदलावणॆयागलारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +425,11 @@ O scion of Kuru's rate, this is my firm conviction that these two, acquainted wi
 Blest be thou!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! पांडवरन्नु गॆल्लुवुदु अशक्य ऎन्नुव ई पुरुषर्षभर मातु सत्य. इन्नु निनगॆ मंगळवागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चाप्यशक्यतां तेषामाहतुः पुरुषर्षभौ ।  
@@ -389,6 +460,11 @@ Blest be thou!
 Can the handsome Dhananjaya, the son of Pandu, using the right and the left hand with equal activity, be vanquished in battle even by Maghavat himself?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! श्रीमान्, परंतप, पांडव सव्यसाचियन्नु संग्रामदल्लि मघवतनिगू कूड गॆल्ललु हेगॆ शक्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं हि पाण्डवः श्रीमान् सव्यसाची धनंजयः।  
@@ -414,6 +490,11 @@ Can the handsome Dhananjaya, the son of Pandu, using the right and the left hand
 Can the great Bhimasena of strong arms possessing the might of ten thousand elephants, be vanquished in battle by the immortals themselves?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु, साविर आनॆगळ बलवन्नुळ्ळ महा भीमसेननन्नु, अमररू कूड हेगॆ युद्धदल्लि जयिसलु शक्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीमसेनो महाबाहुर्नागायुतबलो महान् ।  
@@ -433,6 +514,11 @@ Can the great Bhimasena of strong arms possessing the might of ten thousand elep
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये यमसुतरंतिरुव युद्ध कृति यमळरन्नु जीवंतविरलु इच्छिसुववनु हेगॆ रणदल्लि गॆल्ललु साध्य?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -461,6 +547,11 @@ Who also that desireth to live can overcome in battle the twins (Nagula and Saha
 How too can the eldest one of the Pandavas in whom patience, mercy, forgiveness, truth, and prowess always live together, be vanquished?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारल्लि धृति, अनुक्रोश, क्षमॆ, सत्य मत्तु पराक्रमगळु नित्यवू नॆलॆसिरुवॆयो आ पांडवश्रेष्ठनन्नु रणदल्लि हेगॆ जयिसबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्मिन् धृतिरनुक्रोशः क्षमा सत्यं पराक्रमः।  
@@ -484,6 +575,11 @@ How too can the eldest one of the Pandavas in whom patience, mercy, forgiveness,
 <details><summary>Ganguli</summary>
 
 They who have Rama (Valadeva) as their ally, and Janardana (Krishna) as their counsellor, and Satyaki as their partisan, have already defeated everybody in war.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार पक्षधरनागि रामनिद्दानॆयो, यार मंत्रियागि जनार्दननिद्दानॆयो, मत्तु यार पक्षदल्लि सात्यकिय बॆंबलविदॆयो अवरु गॆल्लदे इरुववरु इन्नु यारिद्दारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -511,6 +607,13 @@ They who have Rama (Valadeva) as their ally, and Janardana (Krishna) as their co
 <details><summary>Ganguli</summary>
 
 They who have Drupada for their father-in-law, and Drupada's sons--the heroic brothers, viz., Dhristadyumna and others of Prishata's race for their brothers-in-law, are certainly invincible. Remembering this, O monarch, and knowing that their claim to the kingdom is even prior to thine, behave virtuously towards them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मावनन्नागि द्रुपदनन्नु पडॆद मत्तु दृष्टद्युम्नने मॊदलाद पार्षत द्रुपदात्मजरन्नु बावंदिरन्नागि हॊंदिद अवरन्नु गॆल्ललु हेगॆ साद्य?
+
+भारत! अवरन्नु गॆल्लुवुदु अशक्य मत्तु धर्मद प्रकार अवरु मॊदले ई राज्यद दायादिगळु ऎंदु तिळिदु अवरॊंदिगॆ ऒळ्ळॆयदागि नडॆदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +654,11 @@ They who have Drupada for their father-in-law, and Drupada's sons--the heroic br
 <details><summary>Ganguli</summary>
 
 The stain of calumny is on thee, O monarch, in consequence of that act of Purochana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुरोचनन कृत्यदिंद निनगाद निर्दिग्ध अयशवन्नु अवर मेलॆ अनुग्रहमाडुवुदर मूलक नीने शुद्धपडिसिको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -608,6 +716,11 @@ Wash thyself of it now, by a kindly behaviour towards the Pandavas. This kindly 
 We had formerly warred with king Drupada; if we can now secure him as an ally, it will strengthen our party.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ महाराज द्रुपदनू कूड वैरवन्नु साधिसुत्तिद्दनु. अवन संबधद मूलक निन्न पक्षवन्नु वृद्धिपडिसिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रुपदोऽपि महान् राजा कृतवैरश्च नः पुरा।  
@@ -633,6 +746,11 @@ We had formerly warred with king Drupada; if we can now secure him as an ally, i
 The Dasarhas, O king, are numerous and strong. Know where Krishna is, all of them must be, and where Krishna is, there victory also must be!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! बहुसंख्यॆयल्लिरुव दाशार्हरु बलवंतरु. अवरु कृष्णनिद्दल्ले इरुत्तारॆ मत्तु ऎल्लि कृष्णनिरुवनो अल्लिये जय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलवन्तश्च दाशार्हा बहवश्च विशाम्पते।  
@@ -652,6 +770,11 @@ The Dasarhas, O king, are numerous and strong. Know where Krishna is, all of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! समाचरदिंद तडॆयबहुदाद ई युद्धवन्नु कैगॊळ्ळुव यारु ताने विधिय शापक्कॊळगागिल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -678,6 +801,11 @@ The Dasarhas, O king, are numerous and strong. Know where Krishna is, all of the
 O king, who, unless cursed by the gods, would seek, to effect that by means of war which can be effected by conciliation?
 
 Hearing that the sons of Pritha are alive, the citizens and other subjects of the realm have become exceedingly glad and eager for beholding them. O monarch, act in a way that is agreeable to them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नगर मत्तु ग्रामीण जनरु पार्थरु जीवंतविद्दारॆ ऎंदु केळिद्दारॆ मत्तु अवरन्नु नोडलु कातररागिद्दारॆ. राजन्! अवरिगॆ आ संतोषवन्नु नीडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -715,6 +843,11 @@ Hearing that the sons of Pritha are alive, the citizens and other subjects of th
 Duryodhana and Karna and Sakuni, the son of Suvala, are sinful, foolish and young; listen not to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन, कर्ण, मत्तु शकुनि सौबलरु अधर्मयुक्त दुष्प्रज्ञ बालकरागिद्दारॆ. अवर मातुगळंतॆ माडबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनश्च कर्णश्च शकुनिश्चापि सौबलः।  
@@ -740,6 +873,11 @@ Duryodhana and Karna and Sakuni, the son of Suvala, are sinful, foolish and youn
 Possessed of every virtue thou art I long ago told thee, O monarch that for Duryodhana's fault, the subjects of this kingdom would be exterminated.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणवंत राजन्! दुर्योधनन अपराधदिंद ई राज्यवु विनाशवागुत्तदॆ ऎंदु नानु निनगॆ हिंदॆये हेळिद्दॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तमेतत् पुरा राजन् मया गुणवतस्तव।  
@@ -749,6 +887,11 @@ Possessed of every virtue thou art I long ago told thee, O monarch that for Dury
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भूपाल! आप गुणवान् हैं। आपसे तो मैंने पहले ही यह कह दिया था कि दुर्योधनके अपराधसे निश्चय ही यह समस्त प्रजा नष्ट हो जायगी॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि विदुरागमनपर्वदल्लि विदुरवाक्यदल्लि नूरातॊंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "042 वसिष्ठापवाहतीर्थकी उत�
 
 वसिष्ठापवाह तीर्थकी उत्पत्तिके प्रसंगमें विश्वामित्रका क्रोध और वसिष्ठजीकी सहनशीलता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वसिष्ठापवाह चरित्रॆ (1-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "042 वसिष्ठापवाहतीर्थकी उत�
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "Why is the current of (the tirtha known by the name of) Vasishthapavaha so rapid? For what reason did the foremost of rivers bear away Vasishtha?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “वसिष्ठापवाहदल्लि सरस्वतियु एकॆ भीमवेगदल्लि प्रवहिसुत्ताळॆ? यावकारणक्कागि आ सरितश्रेष्ठॆयु ऋषि वसिष्ठनन्नु तेलिसिकॊंडु होदळु?
+
+प्रभो! महाप्राज्ञ! याव कारणदिंद अल्लि वैरवुंटायितु? इदर कुरितु हेळु. निन्न मातुगळन्नु ऎष्टु केळिदरू तृप्तियागुत्तिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -86,6 +98,11 @@ What, O lord, was the cause of the dispute between Vasishtha and Vishvamitra? Qu
 Vaishampayana said, "A great enmity arose between Vishvamitra and Vasishtha, O Bharata, due to their rivalry in respect of ascetic austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! तपस्सिनल्लि परस्परर स्पर्धॆयुंटादुदरिंद विश्वामित्र मत्तु ऋषि वसिष्ठरल्लि तुंबा वैरवु बॆळॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रस्य विप्रर्षेर्वसिष्ठस्य च भारत।  
@@ -106,6 +123,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सरस्वतिय पूर्वदिक्किन स्थाणुतीर्थवु वसिष्ठन महा आश्रमवागित्तु. नदिय पश्चिमदल्लि धीमत विश्वामित्रन आश्रमवित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमो वै वसिष्ठस्य स्थाणुतीर्थेऽभवन्महान्।  
@@ -125,6 +147,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अल्लिये स्थाणुवु महातपस्सन्नु तपिसिद्दनु. अल्लि अवनु माडिद घोर तपस्सिन कुरितु मनीषिणरु ईगलू वर्णिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -149,6 +176,11 @@ _वैशम्पायनजीने कहा—_ भारत! तपस�
 <details><summary>Ganguli</summary>
 
 The high abode of Vasishtha was in the tirtha called Sthanu on the eastern bank of the Sarasvati. On the opposite bank was the asylum of the intelligent Vishvamitra. There, in that tirtha, O monarch, Sthanu (Mahadeva) had practised the austerest penances. Sages still speak of those fierce feats. Having performed a sacrifice there and worshipped the river Sarasvati, Sthanu established that tirtha there. Hence it is known by the name Sthanu-tirtha, O lord.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! भगवान् स्थाणुवु सरस्वतियन्नु पूजिसि अल्लि स्थापिसिदुदरिंद आ तीर्थवु स्थाणुतीर्थवॆंदायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -176,6 +208,11 @@ The high abode of Vasishtha was in the tirtha called Sthanu on the eastern bank 
 In that tirtha, the celestials had, in days of yore, O king, installed Skanda, that slayer of the enemies of the gods, in the supreme command of their army.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अल्लिये सर्व सुररू सुरारि स्कंदनन्नु महा सेनापतियागि अभिषेकिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तीर्थे सुराः स्कन्दमभ्यषिञ्चन्नराधिप।  
@@ -195,6 +232,11 @@ In that tirtha, the celestials had, in days of yore, O king, installed Skanda, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदे सरस्वती तीर्थदल्लि महामुनि विश्वामित्रनु उग्र तपस्सिनिंद वसिष्ठनन्नु विचलितनन्नागिसिदनु. अदर कुरितु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +264,11 @@ In that tirtha, the celestials had, in days of yore, O king, installed Skanda, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! तपोधन विश्वामित्र-वसिष्ठरिब्बरू दिननित्यवू उग्र तपस्सन्नु माडुत्ता स्पर्धिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रवसिष्ठौ तावहन्यहनि भारत ।  
@@ -241,6 +288,11 @@ In that tirtha, the celestials had, in days of yore, O king, installed Skanda, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तानु अधिकवागि तपिसुत्तिद्दरू महामुनि विश्वामित्रनु वसिष्ठन तेजस्सन्नु नोडि चिंतापरनादनु. आ धर्मनित्यनल्लि ई योचनॆयु मूडितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +322,11 @@ In that tirtha, the celestials had, in days of yore, O king, installed Skanda, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ई सरस्वतियु अतिवेगदिंद कूडले तपोधन जपिश्रेष्ठ वसिष्ठनन्नु नन्न समीपक्कॆ करॆतरुत्ताळॆ. इल्लिगॆ बंद द्विजश्रेष्ठनन्नु नानु संहरिसुत्तेनॆ. इदरल्लि संशयवे इल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य बुद्धिरियं ह्यासीद् धर्मनित्यस्य भारत।  
@@ -292,6 +349,11 @@ In that tirtha, the celestials had, in days of yore, O king, installed Skanda, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति निश्चयिसिद महामुनि विश्वामित्रनु क्रोधदिंद कण्णुगळन्नु कॆंपुमाडिकॊंडु सरितश्रेष्ठॆ सरस्वतियन्नु स्मरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं निश्चित्य भगवान् विश्वामित्रो महामुनिः।  
@@ -311,6 +373,11 @@ In that tirtha, the celestials had, in days of yore, O king, installed Skanda, t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्वामित्र मुनियु तन्नन्नु ध्यानिसुत्तिद्दानॆंदू आ महावीर्यनु महाकोपदिंदिद्दानॆंदू तिळिद भामिनी सरस्वतियु व्याकुलगॊंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -335,6 +402,11 @@ In that tirtha, the celestials had, in days of yore, O king, installed Skanda, t
 <details><summary>Ganguli</summary>
 
 Unto that tirtha of the Sarasvati, the great Rishi Vishvamitra, by the aid of his austere penances, brought Vasishtha. Listen to that history. The two ascetics Vishvamitra and Vasishtha, O Bharata, every day challenged each other very earnestly in respect of the superiority of their penances. The great Muni Vishvamitra, burning (with jealousy) at sight of the energy of Vasishtha, began to reflect on the matter. Though devoted to the performance of his duties, this, however, is the resolution, O Bharata, that he formed: 'This Sarasvati shall quickly bring, by force of her current, that foremost of ascetics, Vasishtha, to my presence. After he shall have been brought hither, I shall, without doubt, slay that foremost of regenerate ones.' Having settled this, the illustrious and great Rishi Vishvamitra with eyes red in wrath, thought of that foremost of rivers. Thus remembered by the ascetic, she became exceedingly agitated. The fair lady, however, repaired to that Rishi of great energy and great wrath. Pale and trembling, Sarasvati, with joined hands appeared before that foremost of sages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विवर्णळागि नडुगुत्ता सरस्वतियु कैमुगिदु मुनिवर विश्वामित्रन बळि उपस्थितळादळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -368,6 +440,11 @@ Unto that tirtha of the Sarasvati, the great Rishi Vishvamitra, by the aid of hi
 Indeed, the lady was much afflicted with grief, even like a woman who has lost her mighty lord. And she said unto that best of sages, 'Tell me what is there that I shall do for thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीरनन्नु कळॆदुकॊंड नारियंतॆ तुंबा दुःखितळागिद्द अवळु “एनु माडबेकु?” ऎंदु मुनिसत्तमनिगॆ केळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतवीरा यथा नारी साभवद् दुःखिता भृशम्।  
@@ -391,6 +468,11 @@ Indeed, the lady was much afflicted with grief, even like a woman who has lost h
 <details><summary>Ganguli</summary>
 
 Filled with rage, the ascetic said unto her, 'Bring hither Vasishtha without delay, so that I may slay him.' Hearing these words the river became agitated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“वसिष्ठनन्नु शीघ्रदल्लिये इल्लिगॆ करॆता! अवनन्नु इंदु संहरिसुत्तेनॆ!” ऎंदु क्रुद्ध मुनियु अवळिगॆ हेळलु, अदन्नु केळिद नदियु व्यथितळादळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -418,6 +500,11 @@ Filled with rage, the ascetic said unto her, 'Bring hither Vasishtha without del
 With joined hands the lotus-eyed lady began to tremble exceedingly in fear like a creeper shaken by the wind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कमलदंतह कण्णुळ्ळ अवळु कैमुगिदु सुंटरगाळिगॆ सिलुकिद लतॆयंतॆ भीतळागि नडुगुत्ता विव्यथळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राञ्जलिं तु ततः कृत्वा पुण्डरीकनिभेक्षणा।  
@@ -441,6 +528,13 @@ With joined hands the lotus-eyed lady began to tremble exceedingly in fear like 
 <details><summary>Ganguli</summary>
 
 Beholding the great river in that plight, the ascetic said unto her, 'Without any scruple, bring Vasishtha unto my presence!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु होगदे इन्नू कैमुगिदु नडुगुत्ता निंतिरुवुदन्नु नोडि क्रुद्ध विश्वामित्रनु “वसिष्ठनन्नु शीघ्रवागि इल्लिगॆ करॆता!” ऎंदु पुनः हेळिदनु.
+
+भारत! इब्बर शापगळिंदलू भीतळाद सरित श्रेष्ठॆयु मुंदेनागुवुदु ऎंदु चिंतिसतॊडगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -468,6 +562,11 @@ Beholding the great river in that plight, the ascetic said unto her, 'Without an
 <details><summary>Ganguli</summary>
 
 Hearing these words of his, and knowing the evil he intended to do, and acquainted also with the prowess of Vasishtha that was unrivalled on earth, she repaired to Vasishtha and informed him of what the intelligent Vishvamitra had said unto her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ सरितश्रेष्ठॆयु वसिष्ठन बळिहोगि धीमंत विश्वामित्रनु हेळिदुदॆल्लवन्नू अवनिगॆ तिळिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -505,6 +604,11 @@ Hearing these words of his, and knowing the evil he intended to do, and acquaint
 Fearing the curse of both, she trembled repeatedly. Indeed, her heart was on the grievous curse (that either of them might pronounce on her). She stood in terror of both.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इब्बर शापदिंदलू भीतळागि पुनः पुनः नडुगुत्तिद्द अवळु ऋषिय महाशापद कुरितु बहळवागि चिंतिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभयोः शापयोर्भीता वेपमाना पुनः पुनः।  
@@ -530,6 +634,11 @@ Fearing the curse of both, she trembled repeatedly. Indeed, her heart was on the
 Seeing her pale and plunged in anxiety, the righteous-souled Vasishtha, that foremost of men, O king, said these words unto her.
 
 "Vasishtha said, 'O foremost of rivers, save thyself!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कृशळू, विवर्णळू, चिंतासमान्वितळू आद अवळन्नु नोडि नररल्लिये श्रेष्ठ धर्मात्मा वसिष्ठनु हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +671,11 @@ Seeing her pale and plunged in anxiety, the righteous-souled Vasishtha, that for
 O thou of rapid current, bear me away, otherwise Vishvamitra will curse thee. Do not feel any scruple.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सरितश्रेष्ठे! मॊदलु निन्न रक्षणॆ माडिकॊळ्ळबेकु. शीघ्रवागि हरिदु नन्नन्नु अवनिरुवल्लिगॆ तेलिसिकॊंडु होगु. इल्लवादरॆ विश्वामित्रनु निन्नन्नु शपिसबहुदु. इदर कुरितु नीनु विचार माडबेड!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाह्यात्मानं सरिच्छ्रेष्ठे वह मां शीघ्रगामिनी।  
@@ -585,6 +699,11 @@ _वसिष्ठ बोले—_ सरिताओंमें श्रे
 <details><summary>Ganguli</summary>
 
 Hearing these words of that compassionate Rishi, the river began to think, O Kauravya, as to what course would be best for her to follow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! कृपाशीलन आ मातन्नु केळिद नदी सरस्वतियु “एनु माडिदरॆ ऒळ्ळेयदादीतु?” ऎंदु चिंतिसतॊडगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -612,6 +731,11 @@ Hearing these words of that compassionate Rishi, the river began to think, O Kau
 Even these were the thoughts that arose in her mind: 'Vasishtha showeth great compassion for me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळल्लि ई विचारवु हुट्टिकॊंडितु: “वसिष्ठनु नन्न मेलॆ अतीव दयॆयन्नु माडिद्दानॆ. अवनिगॆ हितवाद कार्यवन्नु नानू ईग माडबेकागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याश्चिन्ता समुत्पन्ना वसिष्ठो मय्यतीव हि।  
@@ -633,6 +757,13 @@ Even these were the thoughts that arose in her mind: 'Vasishtha showeth great co
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न तीरदल्लि जपिसुत्तिद्द मत्तु हवनगैयुत्तिद्द ऋषिसत्तम कौशिकनन्नु नोडि सरस्वतियु योचिसिदळु.
+
+इदे समयवॆंदु तिळिदु सरित श्रेष्ठॆ सरस्वतियु वेगदिंद वसिष्ठन आश्रमवन्ने कॊच्चिकॊंडु होदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -661,6 +792,11 @@ Even these were the thoughts that arose in her mind: 'Vasishtha showeth great co
 It is proper for me that I should serve him.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न इडी आश्रमवे तेलिकॊंडु होगुत्तिरुवुदरिंद मैत्रावरुणि वसिष्ठनिगॆ याव तॊंदरॆयू आगलिल्ल. राजन्! अदरिंद तृप्त वसिष्ठनु सरस्वतियन्नु ई रीति स्तुतिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन कूलापहारेण मैत्रावरुणिरौह्यत ।  
@@ -684,6 +820,11 @@ It is proper for me that I should serve him.'
 <details><summary>Ganguli</summary>
 
 Beholding then that best of Rishis, (Vasishtha) engaged in silent recitation (of mantras) on her bank, and seeing Kusika's son (Vishvamitra) also engaged in homa, Sarasvati thought, 'Even this is my opportunity.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सरस्वती! पितामहन सरोवरदिंद हरिदुबंदिरुवॆ. निन्न उत्तम नीरिनिंद जगत्तॆल्लवू व्याप्तवागिदॆ. देवी! नीने आकाशदल्लि हरिदु मेघगळल्लि नीरन्नु तुंबिसुवॆ! हागॆ सर्व नीरू नीने आगिरुवॆ. निन्निंदले नावु वेदाध्ययन माडबहुदागिदॆ. नीनु पुष्टि, द्युति, कीर्ति, सिद्धि, वृद्धि मत्तु उमा. नीने वाणी, नीने स्वाहा! निन्निंदले ई जगत्तु नडॆयुत्तिदॆ. नीने ऎल्ल प्राणिगळल्लियू चतुर्विधॆयागि वासिसुत्तिरुवॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,6 +913,11 @@ Then that foremost of rivers, by her current, washed away one of her banks. In w
 Thus praised by that great Rishi, Sarasvati, O king, speedily bore that Brahmana towards the asylum of Vishvamitra and repeatedly represented unto the latter the arrival of the former. Beholding Vasishtha thus brought before him by Sarasvati, Vishvamitra, filled with rage, began to look for a weapon wherewith to slay that brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महर्षियिंद हीगॆ स्तुतिसल्पडुत्तिद्द सरस्वतियु वेगदिंद आ विप्रनन्नु विश्वामित्रन आश्रमद कडॆ कॊंडॊय्दु अवनु बंदिरुवुदन्नु मुनि विश्वामित्रनिगॆ निवेदिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सरस्वती राजन् स्तूयमाना महर्षिणा ॥ ३३ ॥  
@@ -801,6 +947,11 @@ Thus praised by that great Rishi, Sarasvati, O king, speedily bore that Brahmana
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सरस्वतियु अवनन्नु करॆतंदिरुवुदन्नु नोडिद विश्वामित्रनु कोपसमन्वितनागि वसिष्ठनन्नु कॊल्ललु आयुधवन्नु हुडुकतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमानीतं सरस्वत्या दृष्ट्वा कोपसमन्वितः।  
@@ -825,6 +976,11 @@ Thus praised by that great Rishi, Sarasvati, O king, speedily bore that Brahmana
 <details><summary>Ganguli</summary>
 
 Seeing him filled with wrath, the river from fear of (witnessing and aiding in) a brahmana's slaughter, quickly bore Vasishtha away to her eastern bank once more. She thus obeyed the words of both, although she deceived the son of Gadhi by her act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु क्रुद्धनागिरुवुदन्नु नोडि ब्रह्महत्यॆय भयदिंद आ नदियु वसिष्ठनन्नु पूर्वदिक्किनॆडॆगॆ तेलिसिकॊंडु होदळु. अवळु इब्बर मातिनंतॆयू माडिदळु. आदरॆ गाधिजनु मात्र वंचितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -855,6 +1011,13 @@ Seeing him filled with wrath, the river from fear of (witnessing and aiding in) 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिसत्तम वसिष्ठनन्नु तेलिसिकॊंडु होदुदन्नु नोडि संक्रुद्धनाद असहनशील विश्वामित्रनु इंतॆंदनु:
+
+“सरितश्रेष्ठे! कल्याणी! नन्नन्नु वंचिसि पुनः हिंदिरुगिद नीनु रक्तवाहिनियागि राक्षसगणक्कॆ अत्यंत प्रियळागु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -889,6 +1052,11 @@ Seeing him filled with wrath, the river from fear of (witnessing and aiding in) 
 <details><summary>Ganguli</summary>
 
 Seeing that best of Rishis, Vasishtha, borne away, the vindictive Vishvamitra, filled with wrath, addressed Sarasvati. saying, 'Since, O foremost of rivers, thou hast gone away, having deceived me, let thy current be changed into blood that is acceptable to Rakshasas.' Then, cursed by the intelligent Vishvamitra, Sarasvati flowed for a whole year, bearing blood mixed with water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीमत विश्वामित्रनिंद शपितळाद सरस्वतियु ऒंदु वर्षकाल रक्त-मिश्रित नीरागि हरिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -927,6 +1095,11 @@ Seeing that best of Rishis, Vasishtha, borne away, the vindictive Vishvamitra, f
 The gods, the Gandharvas, and the Apsaras, beholding the Sarasvati reduced to that plight, became filled with great sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरस्वतियु हागागिद्दुदन्नु नोडि ऋषि-देवतॆ-गंधर्वरु, मत्तु हागॆये अप्सरॆयरु अत्यंत दुःखितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथर्षयश्च देवाश्च गन्धर्वाप्सरसस्तदा ॥ ४० ॥  
@@ -958,6 +1131,11 @@ The gods, the Gandharvas, and the Apsaras, beholding the Sarasvati reduced to th
 For this reason, O king, the tirtha came to be called Vasishthapravaha on earth. The foremost of rivers, however, once more got back her own proper condition."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! हीगॆ वसिष्ठापवाहवु लोकदल्लि प्रख्यातवायितु. आ सरित श्रेष्ठॆयु पुनः तन्न मार्गदल्लिये हरियतॊडगिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वसिष्ठापवाहो लोके ख्यातो जनाधिप ॥ ४१ ॥  
@@ -967,6 +1145,11 @@ For this reason, O king, the tirtha came to be called Vasishthapravaha on earth.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नरेश्वर! इस प्रकार वह स्थान जगत्‌में वसिष्ठापवाहके नामसे विख्यात हुआ। वसिष्ठजीको बहानेके पश्चात् सरिताओंमें श्रेष्ठ सरस्वती फिर अपने पूर्व मार्गपर ही बहने लग गयी॥४१-४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां सारस्वतोपाख्यान ऎन्नुव नल्वत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

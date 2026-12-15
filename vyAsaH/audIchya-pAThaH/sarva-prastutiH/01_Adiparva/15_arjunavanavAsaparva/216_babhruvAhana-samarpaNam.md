@@ -20,6 +20,11 @@ title_full = "216 वर्गाकी प्रार्थनासे अर
 
 वर्गाकी प्रार्थनासे अर्जुनका शेष चारों अप्सराओंको भी शापमुक्त करके मणिपूर जाना और चित्रांगदासे मिलकर गोकर्णतीर्थको प्रस्थान करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु ऐवरु अप्सरॆयरिगू शापविमोचनॆ माडिदुदु (1-23).  अर्जुननु मणलूरपुरक्कॆ होगि अल्लि पत्नि चित्रांगदॆ मत्तु मग बभ्रुवाहननन्नु कंडु तीर्थयात्रॆयन्नु मुंदुवरॆसिदुदु (24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "216 वर्गाकी प्रार्थनासे अर
 (Arjuna-vanavasa Parva continued)
 
 "Vaisampayana said, 'Varga continued, 'We were then, O foremost one of Bharata's race, deeply distressed at this curse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वर्गॆयु हेळिदळु: “भरतसत्तम! व्यथितराद नावॆल्लरू आ तपोधन, अच्युत विप्रन शरणु होदॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +77,11 @@ _वर्गा बोली—_ भरतवंशके महापुरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“नम्म रूप, यौवन, मत्तु कंदर्पनिंद दर्पितराद नावु ई अयुक्त कार्यवन्नॆसगिद्देवॆ. द्विज! नम्मन्नु क्षमिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपेण वयसा चैव कन्दर्पेण च दर्पिताः।  
@@ -90,6 +105,11 @@ _वर्गा बोली—_ भरतवंशके महापुरु
 <details><summary>Ganguli</summary>
 
 We sought to propitiate that Brahmana of ascetic wealth that departed not from his vow. Addressing him, we said, 'Inflated with a sense of our beauty and youth, and urged by the god of desire, we have acted very improperly. It behoveth thee, O Brahmana, to pardon us!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! नम्म साविन कालबंदिदॆयॆंदे नावु संशितात्म निन्नन्नु प्रलोभिसिसलु बंदिरुवंतिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +136,11 @@ We sought to propitiate that Brahmana of ascetic wealth that departed not from h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ धर्मचिंतकरु स्त्रीयरन्नु कॊल्लबारदॆंदु हेळुत्तारॆ. आदुदरिंद धर्मज्ञनाद नीनु धर्मप्रकारवागि नम्मन्नु हिंसिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +178,11 @@ We sought to propitiate that Brahmana of ascetic wealth that departed not from h
 Truly, O Brahmana, it was death to us that we had at all come hither to tempt thee of rigid vows and ascetic wealth. The virtuous, however, have said that women should never be slain. Therefore grow thou in virtue. It behoveth thee not to slay us so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळ मित्र धर्मज्ञने ब्राह्मणनॆंदु हेळुत्तारॆ. मनीषिगळ ई कल्याणकर मातन्नु सत्यवन्नागिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतेषु धर्मज्ञ मैत्रो ब्राह्मण उच्यते।  
@@ -188,6 +218,11 @@ Truly, O Brahmana, it was death to us that we had at all come hither to tempt th
 O thou that art conversant with virtue, it hath been said that a Brahmana is ever the friend of every creature. O thou of great prosperity, let this speech of the wise become true.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिष्टरु शरणुबंद प्रपन्नरन्नु पालिसुत्तारॆ. नावु निन्न शरणु बंद प्रपन्नरु. नीनु नम्मन्नु क्षमिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरणं च प्रपन्नानां शिष्टाः कुर्वन्ति पालनाम्।  
@@ -219,6 +254,11 @@ O thou that art conversant with virtue, it hath been said that a Brahmana is eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! ई मातुगळन्नु केळिद रविसोमसमप्रभ शुभकर्मि धर्मात्म ब्राह्मणनु प्रसन्ननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स धर्मात्मा ब्राह्मणः शुभकर्मकृत्।  
@@ -247,6 +287,13 @@ _वैशम्पायनजी कहते हैं—_ वीरवर! �
 <details><summary>Ganguli</summary>
 
 The eminent always protect those that seek protection at their hands. We seek thy protection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “नूरु, साविर, ऎन्नुव शब्धगळु यावागलू अक्षयवाचकगळु[^bmr_01_209_209_1]. आदरॆ नन्न शत परिमाणवु अक्षयवाचकवल्ल.
+
+[^bmr_01_209_209_1]: साधारणवागि नूरॆंदरॆ ऎष्टु नूरु बेकादरू आगबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -286,6 +333,11 @@ _ब्राह्मण बोले—_ ‘शत’ और ‘शतसह�
 It behoveth thee to grant us pardon.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावाग नीवु मॊसळॆगळागि पुरुषरन्नु नीरिगॆ ऎळॆयुत्तीरो आग पुरुषसत्तमनोर्वनु निम्मन्नु जलदिंद मेलक्कॆ ऎळॆदाग नीवु ऎल्लवरू अदे स्थळदल्लि पुनः स्वरूपवन्नु हॊंदुत्तीरि. ई हिंदॆ नानु ऎंदू हास्यक्कागियू सुळ्ळन्नु हेळिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा च वो ग्राहभूता गृह्णन्तीः पुरुषाञ्जले।  
@@ -313,6 +365,11 @@ It behoveth thee to grant us pardon.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंदिनिंद ई ऎल्ल तीर्थगळू नारी तीर्थगळॆंब हॆसरिनिंद ख्याति हॊंदुत्तवॆ. अवुगळु मनीषिगळिगॆ पुण्य मत्तु पावनगळॆनिसुत्तवॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +406,11 @@ It behoveth thee to grant us pardon.'
 "Vaisampayana continued, 'Varga then addressing Arjuna, finished her discourse, saying, 'Hearing these words of the Brahmana, we saluted him with reverence and walked round him. Leaving that region we came away with heavy hearts, thinking as we proceeded, 'Where shall we all soon meet with that man who will give us back our own shapes (after our transformation)?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वर्गॆयु हेळिदळु: “नंतर नावु आ विप्रन प्रदक्षिणॆ माडि, अभिवंदिसि अवनिंद बीळ्कॊंडु, दुःखितरागि “नम्म स्वद्रूपवन्नु पुनः नीडुव आ नरनु यारु? अवन हॆसरेनु? अवनु यावाग बरुत्तानॆ?” ऎंदु चिंतिसिदॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिवाद्य तं विप्रं कृत्वा चापि प्रदक्षिणम्।  
@@ -376,6 +438,11 @@ _वर्गा कहती है—_ भारत! तदनन्तर उ
 As we were thinking of it, in almost a moment, O Bharata, we beheld even the eminent celestial Rishi Narada. Beholding that Rishi of immeasurable energy, our hearts were filled with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! नावु हीगॆ चिंतिसुत्तिरुवाग तक्षणवे महाभाग देवर्षि नारदनन्नु कंडॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ता वयं चिन्तयित्वैव मुहूर्तादिव भारत।  
@@ -401,6 +468,11 @@ As we were thinking of it, in almost a moment, O Bharata, we beheld even the emi
 Saluting him with reverence, O Partha, we stood before him, with blushing faces.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! आ देवर्षि अमितद्युतियन्नु कंडु नावॆल्लरू हृष्टरागि अवनन्नु अभिनंदिसि व्यथित मुखिगळागि निंतॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सम्प्रहृष्टाः स्म तं दृष्ट्‌वा देवर्षिममितद्युतिम्।  
@@ -420,6 +492,11 @@ Saluting him with reverence, O Partha, we stood before him, with blushing faces.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नम्म दुःखद मूलवन्नु केळिदनु मत्तु नावु अवनिगॆ ऎल्लवन्नू हेळिदॆवु. अदन्नु केळिद अवनु नमगॆ ई मातुगळन्नु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +521,11 @@ Saluting him with reverence, O Partha, we stood before him, with blushing faces.
 <details><summary>Ganguli</summary>
 
 He asked of us the cause of our sorrow and we told him all. Hearing what had happened the Rishi said, 'In the low-lands bordering on the southern ocean, there are five regions of sacred water. They are delightful and eminently holy. Go ye thither without delay.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“दक्षिण सागर तटदल्लि ऐदु तीर्थगळिवॆ. तडमाडदे आ पुण्य रमणीय स्थळक्कॆ होगिरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +553,13 @@ He asked of us the cause of our sorrow and we told him all. Hearing what had hap
 <details><summary>Ganguli</summary>
 
 That tiger among men, Dhananjaya, the son of Pandu of pure soul, will soon deliver you, without doubt, from this sad plight.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ पुरुषव्याघ्र पांडव धनंजयनु बरुत्तानॆ मत्तु आ शुद्धात्मनु निस्संशयवागियू निम्मन्नु निम्म कष्टदिंद बिडुगडॆ माडुत्तानॆ.”
+
+अनघ! वीर! अवन मातुगळन्नु केळि नावॆल्लरू इल्लिगॆ बंदॆवु. निन्निंद नानु बिडुगडॆहॊंदिदॆ ऎन्नुवुदु सत्य.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -503,6 +592,11 @@ That tiger among men, Dhananjaya, the son of Pandu of pure soul, will soon deliv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नन्न अन्य सखियरु इन्नू जलदल्लि इद्दारॆ. वीर! ई ऎल्लरन्नू बिडुगडॆगॊळिसुव शुभ कर्मवन्नु माडु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतास्तु मम ताः सख्यश्चतस्रोऽन्या जले श्रिताः।  
@@ -533,6 +627,11 @@ That tiger among men, Dhananjaya, the son of Pandu of pure soul, will soon deliv
 O hero, hearing the Rishi's words, all of us came hither. O sinless one, true it is that I have today been delivered by thee. But those four friends of mine are still within the other waters here. O hero, do a good deed by delivering them also.'
 
 "Vaisampayana continued, 'Then, O monarch, that foremost of the Pandavas, endued with great prowess, cheerfully delivered all of them from that curse. Rising from the waters they all regained their own forms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विशांपते! नंतर वीर्यवान् पांडवश्रेष्ठनु आपत्तिनल्लिद्द आ ऎल्ल दीनात्मरन्नू बिडुगडॆगॊळिसिदनु
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -567,6 +666,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Those Apsaras then, O king, all looked as before.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अप्सरॆयरु नीरिनिंद मेलॆद्दु तम्म रूपवन्नु पडॆदरु मत्तु हिंदिनंतॆये काणतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थाय च जलात् तस्मात् प्रतिलभ्य वपुः स्वकम्।  
@@ -590,6 +694,11 @@ Those Apsaras then, O king, all looked as before.
 <details><summary>Ganguli</summary>
 
 Freeing those sacred waters (from the danger for which they had been notorious), and giving the Apsaras leave to go where they chose, Arjuna became desirous of once more beholding Chitrangada. He, therefore, proceeded towards the city of Manipura.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ तीर्थगळन्नु शुद्धगॊळिसि अनुज्ञॆयन्नु पडॆदु प्रभुवु चित्रांगदॆयन्नु नोडलु मणलूरपुरक्कॆ पुनः होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -617,6 +726,13 @@ Freeing those sacred waters (from the danger for which they had been notorious),
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवळल्लि राज बभ्रुवाहननु पुत्रनागि जनिसिद्दनु. अवनन्नु नोडि पांडवनु गोकर्णक्कॆ होदनु[^bmr_01_209_209_2].”
+
+[^bmr_01_209_209_2]: मुंदॆ अश्वमेधिक पर्वदल्लि अर्जुननु चित्रांगदॆयल्लि हुट्टिद बभ्रुवाहननन्नु गुरितिसुवुदे इल्ल. मगनन्नु नोडलु होगिद्दनॆंदरॆ अवनिगॆ स्वल्पवादरू नॆनपिरबेकागित्तु! कन्नड भारत दर्शनद संपुटदल्लि पार्थनु चित्रवाहननिगॆ हेळिद ई श्लोकविदॆ: चित्रांगदायाः शुल्कं त्वं गृहाण बभ्रुवाहनं। अनेन च भविष्यामि ऋणान्मुक्तो नराधिप।। अर्थात् - “नराधिपने! चित्रांगदॆगागि नानु कॊडबेकागिद्द कन्याशुल्करूपवागि ई बभ्रुवाहननन्नु स्वीकरिसु. इदरिंद नानु ऋणमुक्तनागुत्तेनॆ.” ई संपुटदल्लि अर्जुननु चित्रांगदॆगॆ इंदप्रस्थक्कॆ करॆयिसिकॊळ्ळुत्तेनॆ ऎंदु भरवसॆयन्नु नीडुव विषयवू इदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -866,6 +982,11 @@ Seeing Chitrangada once more, Arjuna proceeded, O monarch, towards the spot call
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह भगवान् शंकरका आदिस्थान है और दर्शनमात्रसे मोक्ष देनेवाला है। पापी मनुष्य भी वहाँ जाकर निर्भय पद प्राप्त कर लेता है॥३५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि तीर्थग्राहविमोचन ऎन्नुव इन्नूराऒंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

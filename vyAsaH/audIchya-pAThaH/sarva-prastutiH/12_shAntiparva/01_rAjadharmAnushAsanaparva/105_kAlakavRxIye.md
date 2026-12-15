@@ -14,6 +14,11 @@ title_full = "105 कालकवृक्षीय मुनिके द्व
 
 कालकवृक्षीय मुनिके द्वारा गये हुए राज्यकी प्राप्तिके लिये विभिन्न उपायोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कालकवृक्षीयनु कळॆदुहोद राज्यप्राप्तिगॆ विविध उपायगळन्नु वर्णिसिदुदु  (1-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "105 कालकवृक्षीय मुनिके द्व
 <details><summary>Ganguli</summary>
 
 "The sage said, 'If, on the other hand, O Kshatriya, thou thinkest that thou hast any prowess still, I shall discourse to thee about that line of policy which thou mayst adopt for recovering thy kingdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुनियु हेळिदनु: “निन्नल्लि क्षत्रिय पौरुषवु स्वल्पवादरू इरुवुदादरॆ राज्यप्राप्तिगागि निनगॆ राजनीतियन्नु हेळुत्तेनॆ. निल्लु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _मुनिने कहा—_ राजकुमार! यदि तुम 
 If thou canst follow that line of policy and seek to exert thyself, thou canst still recover thy prosperity. Listen attentively to all that I say unto thee in detail. If thou canst act according to those counsels, thou mayst yet obtain vast wealth, indeed, thy kingdom and kingly power and great prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हेळिदंतॆ नीनु माडि कार्यरूपक्कॆ तरुवुदादरॆ निनगॆ ऎल्लवन्नू बिडदंतॆ तत्त्वतः हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां चेच्छक्नोषि निर्मातुं कर्म चैव करिष्यसि।  
@@ -90,6 +105,11 @@ If thou canst follow that line of policy and seek to exert thyself, thou canst s
 If thou likest it, O king, tell me, for then I shall speak to thee of that policy.'
 
 "The king said, 'Tell me, O holy one, what thou wishest to say. I am willing to hear and act according to thy counsels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु हेळिदंतॆ आचरिसिदरॆ महा संपत्तन्नु पडॆदुकॊळ्ळुवॆ. राज्य, राजन मंत्रिमंडल, अथवा पुनः महा ऐश्वर्य ऎल्लवन्नू पडॆदुकॊळ्ळुवॆ. राजन्! इदु निनगॆ इष्टवादरॆ हेळु. अदन्नु हेळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +147,11 @@ If thou likest it, O king, tell me, for then I shall speak to thee of that polic
 <details><summary>Ganguli</summary>
 
 Let this my meeting with thee today be fruitful of consequences (to myself).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्रनु हेळिदनु: “भगवन्! प्रभो! निन्नॊडनॆ आद ई समागमवु अमोघवादुदु. इंदु नानु निन्न शरणु बंदिद्देनॆ. अवश्यवागि राजनीतियन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +196,17 @@ _राजाने कहा—_ प्रभो! आप अवश्य उस
 "The sage said, 'Renouncing pride and desire and ire and joy and fear, wait upon thy very foes, humbling thyself and joining thy hands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनियु हेळिदनु: “दंभ, मान , क्रोध, हर्ष, मत्तु भयवन्नु तॊरॆदु कैमुगिदु नमस्करिसुत्ता शत्रुविन सेवॆमाडु. [^bmr_12_106_106_1] [^bmr_12_106_106_2] [^bmr_12_106_106_3]
+
+[^bmr_12_106_106_1]: दंभं (भारत दर्शन).
+
+[^bmr_12_106_106_2]: कामं (भारत दर्शन).
+
+[^bmr_12_106_106_3]: अप्यमित्राणि सेवस्य (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हित्वा दम्भं च कामं च क्रोधं हर्षं भयं तथा॥५॥  
@@ -202,6 +238,13 @@ _मुनिने कहा—_ राजन्! तुम दम्भ, क�
 <details><summary>Ganguli</summary>
 
 Do thou serve Janaka the ruler of Mithila, always performing good and pure deeds. Firmly devoted to truth, the king of Videha will certainly give thee great wealth. Thou shalt then become the right arm of that king and obtain the trust of all persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम शौच कर्मगळिंद सत्यसंगर विदेहराजनन्नु आराधिसु. अवनु निनगॆ वृत्तियन्नु नीडबहुदु. [^bmr_12_106_106_4]
+
+[^bmr_12_106_106_4]: वित्तं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +287,13 @@ Do thou serve Janaka the ruler of Mithila, always performing good and pure deeds
 As a consequence of this, thou shalt then succeed in obtaining many allies possessed of courage and perseverance, pure in behaviour, and free from the seven principal faults. A person of restrained soul and having his senses under control, by adhering to his duties, succeeds in raising himself and gladdening others. Honoured by Janaka possessed of intelligence and prosperity, thou shalt certainly become the right arm of that ruler and enjoy the confidence of all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग नीनु सर्वभूतगळिगू प्रमाणभूतनागुवॆ. ऎल्लरिगू आश्रयनागुवॆ. आग निनगॆ शुद्धहृदयराद, दुर्व्यसनगळिंद रहितराद उत्साहशाली सहायकरु लभिसुत्तारॆ.
+
+शास्त्रगळंतॆ नडॆदुकॊंडु संयतात्मनू जितेंद्रियनू आगिरुववनु तन्नन्नु ताने अभिवृद्धिगॊळिसिकॊळ्ळुत्तानॆ मत्तु प्रजॆगळन्नू संतोषगॊळिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सहायान् सोत्साहाल्ँलप्स्यसेऽव्यसनान् शुचीन्।  
@@ -281,6 +331,11 @@ As a consequence of this, thou shalt then succeed in obtaining many allies posse
 <details><summary>Ganguli</summary>
 
 Having then mustered a large force and held consultations with good ministers, do thou cause disunion among thy foes and, setting them against one another, break them all like a person breaking a vilwa with a vilwa. Or, making peace with the foes of thy foe, destroy the latter's power. Thou shalt then cause thy foe to be attached to such good things as are not easily attainable, to beautiful women and cloths, beds and seats and vehicles, all of very costly kinds, and houses, and birds and animals of diverse species, and juices and perfumes and fruits, so that thy foe may be ruined of himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ दृतिमत श्रीमंत जनकनिंद सत्कृतनाद नीनु सर्वभूतगळ विश्वासक्कॆ पात्रनागुवॆ मत्तु ऎल्लरू निन्नन्नु अत्यंत गौरवदिंद स्वीकरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -326,6 +381,13 @@ Having then mustered a large force and held consultations with good ministers, d
 If one's foe be thus managed, or if indifference is to be shown towards him, one that is desirous of acting according to good policy, should never suffer that foe to know it at all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर सुहृदयर बलवन्नु पडॆदु, उत्तम सलहॆगाररिंद सलहॆगळन्नु पडॆदुकॊंडु अंतरंगद व्यक्तिगळ मूलकवे शत्रुगळन्नु भेदिसबेकु. बिल्वद कायन्नु बिल्वद कायियिंदले ऒडॆयुवंतॆ शत्रुगळ सहयोगदिंदले शत्रुगळन्नु नाशमाडु. शत्रुविन शत्रुविनॊडनॆ ऒप्पंदमाडिकॊंडादरू निन्न शत्रुविन बलवन्नु ध्वंसमाडु.
+
+अथवा अलभ्यवाद सुंदर स्त्रीयरु, चादरगळु, शय्यासनगळु, महाबॆलॆबाळुव सौधगळु, पक्षि-मृगगळिंद हुट्टिद रस-गंध-फलगळु इवे मॊदलादवुगळिंद शत्रुविन मनस्सन्नु आकर्षिसि आसक्तनाद शत्रुवन्नु ताने संहरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परैर्वा संविदं कृत्वा बलमप्यस्य घातय ॥ ११ ॥  
@@ -364,6 +426,11 @@ If one's foe be thus managed, or if indifference is to be shown towards him, one
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मित्रन सोगन्नु हाकिकॊंडु व्यसनक्कॆ सिक्किहाकिकॊळ्ळबारदॆंदु अवनन्नु तडॆयलू प्रयत्निसबेकु. संदर्भानुसारवागि अवनिगॆ यावरीतिय संशयवू बरद रीतियल्लि इदन्नु माडबेकु. कॆलवॊम्मॆ उदासीननागियू इद्दुबिडबबेकु. उपेक्षॆ माडबेकु. शत्रुविगॆ विनयनागिये नडॆदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्येवं प्रतिषेद्धव्यो यद्युपेक्षणमर्हति ।  
@@ -392,6 +459,15 @@ If one's foe be thus managed, or if indifference is to be shown towards him, one
 <details><summary>Ganguli</summary>
 
 Following the behaviour that is approved by the wise, do thou enjoy every kind of pleasure in the dominions of thy foe, and imitating the conduct of the dog, the deer, and the crow, behave, with apparent friendship, towards thy enemies. Cause them to undertake achievements that are mighty and difficult to accomplish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु बुद्धिवंतर विश्वासक्कॆ पात्रनागि परमशत्रुविन राज्यदल्लि कागॆयु बॆळ्ळगिदॆ[^bmr_12_106_106_6] ऎंदु हेळुवंतॆ ऒळ्ळॆयदन्नु कॆट्टद्दॆंदू कॆट्टद्दन्नु ऒळ्ळॆयदॆंदू हेळुत्ता अनर्थकारी कार्यगळन्नु प्रयोजनकारिगळॆंदु हेळुत्ता मित्रनंतॆये वासिसु. [^bmr_12_106_106_5]
+
+[^bmr_12_106_106_6]: व्याख्यानकाररु श्वाच एतश्च काकश्च तेषामिमी धर्माः श्वेतकाकीयाः। ऎंदु निर्वचन माडि हीगॆ अर्थैसिरुत्तारॆ: नायियु परकीयर विषयदल्लि जागरूकवागिरुवंतॆ शत्रुगळ विषयदल्लि जागरूकनागिरुत्ता, जिंकॆयु स्वल्पवे शब्दवादरू भयगॊळ्ळुवंतॆ शत्रुविन विषयदल्लि भयदिंदिरुत्ता कागॆयु ऒंदॆडॆ कुळितु ऎल्लवन्नू वीक्षिसुवंतॆ राज्यद परिस्थितियन्नु सूक्ष्मदृष्टियिंद अडिगडिगू अवलोकिसुत्ता, अर्थशून्य मातुगळिंद राजनॊडनॆ मित्रधर्मवन्नु पालिसुत्ता कालकळॆयुत्तिरु (भारत दर्शन).
+
+[^bmr_12_106_106_5]: रमस्व (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -426,6 +502,11 @@ Following the behaviour that is approved by the wise, do thou enjoy every kind o
 See also that they engage in hostilities with powerful enemies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्करवाद महाकार्यवन्नु प्रारंभिसुवंतॆ ऒत्तायिसबेकु. बलवंत शत्रुगळन्नु नदीबंधदंतॆ विरोधिसलु सलहॆ नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आरम्भांश्चास्य महतो दुश्चरांश्च प्रयोजय।  
@@ -456,6 +537,11 @@ See also that they engage in hostilities with powerful enemies.
 Drawing their attention to pleasant gardens and costly beds and seats, do thou, by offering such objects of enjoyment, drain thy enemy's treasury.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजकोशवन्नु उद्यानगळु, महावॆच्चद शयन-आसनगळु मॊदलाद भोगसुखगळिगे व्ययवागुवंतॆ माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यानानि महार्हाणि शयनान्यासनानि च।  
@@ -479,6 +565,11 @@ Drawing their attention to pleasant gardens and costly beds and seats, do thou, 
 <details><summary>Ganguli</summary>
 
 Advising thy enemy to perform sacrifices and make gifts, do thou gratify the Brahmanas. The latter, (having received those presents through thy hands), will do good to thee in return (by performing penances and Vedic rites), and devour thy enemy like wolves. Without doubt, a person of righteous deeds obtains a high end.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्नु प्रशंसिसि अवर मूलक अवनु दॊड्ड-दॊड्ड यज्ञ-दानगळल्लि तॊडगुवंतॆ माडबेकु. अवरिगॆ प्रियवादुदन्नु माडिदरॆ आ ब्राह्मणरु तोळगळंतॆ अवन ऐश्वर्यवन्नु कबळिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -511,6 +602,11 @@ Advising thy enemy to perform sacrifices and make gifts, do thou gratify the Bra
 By such deeds men succeed in earning regions of the most felicity in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यशीलनु परम गतियन्नु पडॆयुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल. कौसल्य! राजकोशवु बरिदागलु अवनु शत्रुगळ वशनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं पुण्यशीलः प्राप्नोति परमां गतिम्।  
@@ -536,6 +632,11 @@ By such deeds men succeed in earning regions of the most felicity in heaven.
 If the treasury of thy foes be exhausted (by either righteous or unrighteous deeds), every one of them, O prince of Kosala, may be reduced to subjection. The treasury is the root of felicity in heaven and victory on earth. It is in consequence of their treasuries that the foes enjoy such happiness. The treasury, therefore, should by every means be drained.
 
 Do not applaud Exertion in the presence of thy foe but speak highly of Destiny.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजकोशवन्नु धर्म-अधर्म कार्यगळॆरडक्कू बळसि बरिदुमाडिदरॆ बलवु बॊक्कसवन्नु अवलंबिसिरुवुदरिंद शत्रुगळु हर्षितरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -568,6 +669,11 @@ Do not applaud Exertion in the presence of thy foe but speak highly of Destiny.
 Without doubt, the man who relies too much on acts appertaining to the worship of the gods soon meets with destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सेनॆगळन्नु ऒट्टुगूडिसुवंतह मानुष कर्मगळन्नु निंदिसुत्ता यज्ञ-यागादि देवकार्यगळिगे राजकोशवन्नु बळसुवंतॆ सलहॆनीडबेकु. देवकार्यगळिगॆ वॆच्चमाडि अवनु बेगने विनाशहॊंदुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलार्थमूलं व्युच्छिद्येत् तेन नन्दन्ति शत्रवः।  
@@ -598,6 +704,11 @@ Without doubt, the man who relies too much on acts appertaining to the worship o
 Cause thy enemy to perform the great sacrifice called Viswajit and divest him by that means of all his possessions. Through this thy object will be fulfilled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु सर्ववन्नू बळसि विश्वजितु यज्ञवन्नु माडुवंतॆ प्रेरेपिसबेकु. अनंतर नीनु अर्थसिद्धियन्नु पडॆदुकॊळ्ळुत्तीयॆ. आग नीनु कष्टदल्लिरुव महात्म, त्यागधर्मविदु, संन्यासिय कुरितु वर्णिसबेकु. अवन उपदेशदंतॆ राजनु राज्यवन्नु त्यजिसि अनामयनागबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं दैवपरः क्षिप्रमेव विनश्यति।  
@@ -624,6 +735,11 @@ Cause thy enemy to perform the great sacrifice called Viswajit and divest him by
 <details><summary>Ganguli</summary>
 
 Thou mayst then inform thy enemy of the fact that the best men in his kingdom are being oppressed (with exactions for refilling the exhausted treasury), and indicate some eminent ascetic conversant with the duties of Yoga (who will wean thy foe from all earthly possessions). The enemy will then desire to adopt renunciation and retire into the woods, solicitous of salvation. Thou shall then, with the aid of drugs prepared by boiling highly efficacious herbs and plants, and of artificial salts, destroy the elephants and steeds and men (of thy enemy's dominions).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदू साध्यवागदिद्दल्लि सर्वशत्रुविनाशकवॆंब सिद्धौषदियन्नु प्रयोगिसि अवनल्लिरुव आनॆ-कुदुरॆ-पादतिगळॆल्लवन्नू वंचिसि कॊल्लबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -670,6 +786,11 @@ Thou mayst then inform thy enemy of the fact that the best men in his kingdom ar
 These and many other well-devised schemes are available, all connected with fraud. An intelligent person can thus destroy the population of a hostile kingdom with poison.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपात्मज! अधर्मवन्नॆसगलु हिंजरियद मनुष्यनिगागि इवे मॊदलाद अनेक वंचनायुक्त उपायगळन्नु हेळिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवो दम्भयोगाः सुचिन्तिताः।  
@@ -679,6 +800,11 @@ These and many other well-devised schemes are available, all connected with frau
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजकुमार! अपने मनको वशमें रखनेवाला पुरुष यदि धर्मविरुद्ध आचरण करना सह सके तो ये तथा और भी बहुत-से भलीभाँति सोचे हुए कपटपूर्ण प्रयोग हैं, जो उसके द्वारा किये जा सकते हैं॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि कालकवृक्षीय ऎन्नुव नूराआरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

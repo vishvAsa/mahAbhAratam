@@ -14,6 +14,11 @@ title_full = "027 ब्राह्मणत्वके लिये तपस
 
 ब्राह्मणत्वके लिये तपस्या करनेवाले मतङ्गकी इन्द्रसे बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मण्यवन्नु हेगॆ पडॆयुवुदॆंब युधिष्ठिरन प्रश्नॆगॆ भीष्मनु मतंगन कथॆयन्नु उदाहरिसुत्तानॆ (1-6). ओर्व ब्राह्मणन साकुमगनागि ब्राह्मणनॆंदे तिळिदुकॊंडिद्द मतंगनिगॆ कत्तॆयॊंदु “नीनु ब्राह्मणियल्लि शूद्रनिंद हुट्टिद चंडाल” ऎंदु हेळिदुदु (7-16). इदन्नु केळिद मतंगनु ब्राह्मण्यवन्नु पडॆयलु महातपस्सन्नाचिरिसिदुदु (17-22). वरवन्नु नीडलु बंदिद्द इंद्रनु आ वरवु चंडालनिगॆ प्राप्तियागुवुदिल्ल ऎन्नुवुदु (23-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,11 @@ title_full = "027 ब्राह्मणत्वके लिये तपस
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou O grandsire, art endued with wisdom and knowledge of the scriptures, with conduct and behaviour, with diverse kinds of excellent attributes, and also with years. Thou art distinguished above others by intelligence and wisdom and penances. I shall, therefore, O thou that art the foremost of all righteous men, desire to address enquiries to thee respecting Righteousness. There is not another man, O king, in all the worlds, who is worthier of being questioned on such subjects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “धर्मभृतरल्लि श्रेष्ठ! नीनु बुद्धि, विद्यॆ, सदाचार शील, वयस्सु मत्तु सर्व गुणगळिंद समृद्धनागिरुवॆ. आदुदरिंद धर्मद कुरितु निन्नल्लि केळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +88,11 @@ _युधिष्ठिरने पूछा—_ धर्मात्मा�
 O best of kings, how may one, if he happens to be a Kshatriya or a Vaisya or a Sudra, succeed in acquiring the status of a Brahmana?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! ऒंदु वेळॆ क्षत्रिय अथवा वैश्य अथवा शूद्रनु ब्राह्मण्यवन्नु पडॆयबेकॆंदरॆ अवरु हेगॆ अदन्नु पडॆदुकॊळ्ळबहुदु ऎन्नुवुदन्नु ननगॆ हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियो यदि वा वैश्यः शूद्रो वा राजसत्तम।  
@@ -103,6 +118,11 @@ O best of kings, how may one, if he happens to be a Kshatriya or a Vaisya or a S
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सिनिंद अथवा महा कर्मगळिंद अथवा शास्त्रज्ञानगळिंद ब्राह्मणत्ववन्नु पडॆयबहुदे? अदन्नु ननगॆ हेळु पितामह!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -146,6 +166,11 @@ O best of kings, how may one, if he happens to be a Kshatriya or a Vaisya or a S
 It behoveth thee to tell me the means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “मगू युधिष्ठिर! क्षत्रियादि मूरू वर्णदवरिगॆ ब्राह्मण्यवु दुष्प्राप्यवु. एकॆंदरॆ ब्राह्मण्यत्ववु सर्वभूतगळिगू श्रेष्ठ स्थानवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मण्यं तात दुष्प्राप्यं वर्णैः क्षत्रादिभिस्त्रिभिः।  
@@ -165,6 +190,11 @@ _भीष्मजीने कहा—_ तात युधिष्ठिर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! जीववु हलवारु योनिगळल्लि पुनः पुनः जन्मवन्नु ताळि यावुदो ऒंदु कालदल्लि ब्राह्मणयोनियल्लि हुट्टुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -191,6 +221,11 @@ _भीष्मजीने कहा—_ तात युधिष्ठिर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! इदक्कॆ संबंधिसि पुरातन इतिहासवागिरुव मतंग मत्तु ऒंदु हॆण्णु कत्तॆय नडुवॆ नडॆद संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -214,6 +249,11 @@ _भीष्मजीने कहा—_ तात युधिष्ठिर
 <details><summary>Ganguli</summary>
 
 Is it by penances the most austere, or by religious acts, or by knowledge of the scriptures, that a person belonging to any of the three inferior orders succeeds in acquiring the status of a Brahmana?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! ओर्व ब्राह्मणनिगॆ मतंग ऎंब हॆसरिन साकुमगनिद्दनु. सर्वगुणगळिंद समुदितनागिद्द अवनन्नु ब्राह्मणनॆंदे ऎल्लरू मन्निसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +281,11 @@ Is it by penances the most austere, or by religious acts, or by knowledge of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! परंतप! ऒम्मॆ तंदॆय आज्ञानुसारवागि अवनु यज्ञमाडिसलु शीघ्रवागि होगुव कत्तॆयन्नु कट्टिद रथदल्लि कुळितु पक्कद ऊरिगॆ हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स यज्ञकारः कौन्तेय पित्रोत्सृष्टः परंतप।  
@@ -265,6 +310,11 @@ Is it by penances the most austere, or by religious acts, or by knowledge of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! कत्तॆयु इन्नू ऎळॆयदागित्तु. आदुदरिंद अदु रथवन्नु तन्न तायिय कडॆये ऎळॆदुकॊंडु होगुत्तित्तु. मतंगनु चावटियिंद अदर मूगिन मेलॆ पुनः पुनः हॊडॆयुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -296,6 +346,11 @@ Is it by penances the most austere, or by religious acts, or by knowledge of the
 Do tell me this, O grandsire!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मगनिगॆ आगिद्द तीव्र गायवन्नु नोडि तायि कत्तॆयु मगनन्नु समाधानगॊळिसुत्ता हेळितु: “मगू! दुःखिसबेड! बंडियल्लि चांडालनु कुळितिद्दानॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तीव्रं व्रणं दृष्ट्वा गर्दभी पुत्रगृद्धिनी।  
@@ -315,6 +370,11 @@ Do tell me this, O grandsire!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनल्लि क्रौर्यविरुवुदिल्ल. ऎल्लर मेलू मित्रभाववन्नु हॊंदिरुववने ब्राह्मणनॆंदु हेळुत्तारॆ. सर्वभूतगळ मेलू शासनमाडुव आचार्यनु हेगॆ ताने हॊडॆयुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -340,6 +400,11 @@ Do tell me this, O grandsire!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु पापप्रकृतियुळ्ळवनागिरुवुदरिंद बालकनाद निन्न मेलॆ दयॆयन्नु तोरिसुत्तिल्ल. इवनु तन्न योनियंतॆये नडॆदुकॊळ्ळुत्तिद्दानॆ. हुट्टिन स्वभाववे यावागलू मनोभाववन्नु नियंत्रिसुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -375,6 +440,11 @@ Do tell me this, O grandsire!'
 "Brahmana continued, 'Thus addressed by the she-ass, Matanga retraced his way homewards.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायिगत्तॆय आ दारुण मातन्नु केळि मतंगनु कूडले रथदिंद इळिदु रासभिगॆ उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् श्रुत्वा मतङ्गस्तु दारुणं रासभीवचः।  
@@ -401,6 +471,11 @@ Do tell me this, O grandsire!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कल्याणी रासभिये! नन्न तायियन्नु दूषिसुत्तिरुववळे! रासभि! नन्नन्नु चंडालनॆंदु हेगॆ तिळिदिरुवॆ? बेगने ननगॆ हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि रासभि कल्याणि माता मे येन दूषिता।  
@@ -420,6 +495,13 @@ Do tell me this, O grandsire!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु चंडालनॆंदु यारिंद निनगॆ तिळियितु? यावुदरिंद ब्राह्मण्यवु नाशवागुत्तदॆ? महाप्राज्ञॆ! यथावत्तागि मत्तु संपूर्णवागि हेळु!” [^bmr_13_028_28_1]
+
+[^bmr_13_028_28_1]: कथं मां वेत्ति चंडालं ब्राह्मण्यं येन नश्यते।   (भारतदर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +536,13 @@ Do tell me this, O grandsire!'
 <details><summary>Ganguli</summary>
 
 Seeing him return, his father said,--I had employed thee in the difficult task of gathering the requisites of my intended sacrifice. Why hast thou come back without having accomplished thy charge? Is it the case that all is not right with thee?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गर्दभियु हेळिदळु: “ब्राह्मणियल्लि शूद्र क्षौरिकनिंद नीनु हुट्टिरुवॆ. आदुदरिंद नीनु हुट्टिनल्लि चंडाल[^bmr_13_028_28_2]. इदरिंदले निन्न ब्राह्मण्यवु नाशवायितु.”
+
+[^bmr_13_028_28_2]: ब्राह्मण्यां वृषलेन यः ऎंदु ब्राह्मणियल्लि शूद्रनिंद हुट्टिदवनु चंडालनॆंदु अमरकोशदल्लियू इदॆ. (भारतदर्शन)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,6 +583,11 @@ _गदही बोली—_ मतंग! तू यौवनके मदस
 "Matanga said, 'How can he who belongs to no definite order of birth, or to an order that is very low be regarded as all right and happy?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि मतंगनादरो तन्न मनॆयकडॆ हॊरटनु. अवनु बंदिरुवुदन्नु नोडि तंदॆयु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो मतङ्गस्तु प्रतिप्रायाद् गृहं प्रति।  
@@ -513,6 +607,11 @@ _गदही बोली—_ मतंग! तू यौवनके मदस
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु निन्नन्नु यज्ञद गुरुकार्यदल्लि नियुक्तगॊळिसिद्दॆनु. नीनु एकॆ हिंदिरुगि बंदिरुवॆ? नीनु कुशलवागिद्दीयॆ ताने?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -549,6 +648,13 @@ _गदही बोली—_ मतंग! तू यौवनके मदस
 How, O father, can that person be happy whose mother is stained?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मतंगनु हेळिदनु: “चंडाल योनियल्लि हुट्टिदवनु हेगॆ कुशलियागिरबहुदु? तंदॆये! अंथह तायियल्लि हुट्टिदवनु हेगॆ कुशलियागिरबहुदु? [^bmr_13_028_28_3]
+
+[^bmr_13_028_28_3]: अंत्ययोनिरयोनिर्वा कथं स कुशली भवेत्।   (भारतदर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्त्ययोनिरयोनिर्वा कथं स कुशली भवेत्।  
@@ -573,6 +679,11 @@ _मतंगने कहा—_ पिताजी! जो चाण्डा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆये! नानु शूद्रनिंद ब्राह्मणियल्लि हुट्टिदवनॆंदु आ अमानुषी गार्दभियु ननगॆ हेळितु. आदुदरिंद नानु महा तपस्सन्नु तपिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +716,11 @@ _मतंगने कहा—_ पिताजी! जो चाण्डा�
 O father, this she-ass, who seems to be more than a human being, tells me that I have been begotten upon a Brahmani woman by a Sudra. I shall, for this reason, undergo the severest penances.--Having said these words to his father, and firmly resolved upon what he had said he proceeded to the great forest and began to undergo the austerest of penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆगॆ हीगॆ हेळि आ कृतनिश्चयियु महारण्यक्कॆ होगि महा तपस्सन्नु तपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा स पितरं प्रतस्थे कृतनिश्चयः।  
@@ -634,6 +750,11 @@ O father, this she-ass, who seems to be more than a human being, tells me that I
 <details><summary>Ganguli</summary>
 
 Setting himself to the performance of those penances for the purpose of happily acquiring the status of a Brahmana, Matanga began to scorch the very deities by the severity of his asceticism.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदे जन्मदल्लिये सुलभवागि ब्राह्मणत्ववन्नु पडॆयबेकॆंब उद्देशदिंद तपस्सन्नाचरिसि जगत्तन्ने सुडुत्तिद्द तपसान्वित मंतगनिगॆ हरिवाहन इंद्रनु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -691,6 +812,11 @@ Unto him thus engaged in penances, the chief of the celestials, viz., Indra, app
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मतंग! मनुष्य भोगगळन्नु बिसुटु तपस्सन्नेकॆ तपिसुत्तिरुवॆ? निल्लु! निनगॆ वरवन्नु नीडुत्तेनॆ. निनगिष्टवादुदन्नु केळिको! पडॆयलु ऎष्टे असाध्यवागिद्दरू नीनु बयसुव ऎल्लवन्नू बेगने हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरं ददामि ते हन्त वृणीष्व त्वं यदिच्छसि।  
@@ -719,6 +845,11 @@ Unto him thus engaged in penances, the chief of the celestials, viz., Indra, app
 <details><summary>Ganguli</summary>
 
 Do thou name the boons thou desirest. Do not delay, but tell me what is in thy breast.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मतंगनु हेळिदनु: “ब्राह्मण्यवन्नु बयसिये नानु ई तपस्सन्नु आरंभिसिद्देनॆ. आ वरवन्नु पडॆदॊडनॆये नानु हॊरटुहोगुत्तेनॆ. इदे नानु निन्निंद बेडुव वर!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -753,6 +884,11 @@ Even if that be unattainable, I shall yet bestow it on thee.'
 "Matanga said, 'Desirous of attaining to the status of Brahmana I have begun to practise these penances. After having obtained it, I shall go home. Even this is the boon solicited by me.'
 
 "Bhishma continued, 'Hearing these words of his, Purandara said unto him. The status of a Brahmana, O Matanga, which thou desirest to acquire is really unattainable by thee. It is true, thou desirest to acquire it, but then it is incapable of acquisition by persons begotten on uncleansed souls.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि पुरंदरनु हेळिदनु: “अकृतात्मरिगू अप्राप्तवाद ब्राह्मण्यवन्नु नीनु प्रार्थिसुत्तिद्दीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -806,6 +942,11 @@ _भीष्मजी कहते हैं—_ भारत! मतंगक�
 O thou of foolish understanding, thou art sure to meet with destruction if thou persistest in this pursuit. Desist, therefore, from this vain endeavour without any delay.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लिये श्रेष्ठवादुदु तपस्सिनिंद दॊरॆयुवुदिल्ल. आ अग्र्यवन्नु प्रार्थिसुत्तिरुवॆयादुदरिंद बेगने नीनु विनाशहॊंदुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेष्ठतां सर्वभूतेषु तपोऽर्थं नातिवर्तते।  
@@ -836,6 +977,11 @@ O thou of foolish understanding, thou art sure to meet with destruction if thou 
 This object of thy desire, viz., the status of a Brahmana, which is the foremost of everything, is incapable of being won by penances. Therefore, by coveting that foremost status, thou wilt incur sure destruction. One born as a Chandala can never attain to that status which is regarded as the most sacred among the deities and Asuras and human beings!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु, असुररु मत्तु मनुष्यरु यावुदन्नु परम पवित्रवॆंदु तिळिदुकॊंडिद्दारो अदु चंडालयोनियल्लि हुट्टिदवनिगॆ ऎंदू दॊरॆयुवुदिल्ल!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवतासुरमर्त्येषु यत् पवित्रं परं स्मृतम्।  
@@ -845,6 +991,11 @@ This object of thy desire, viz., the status of a Brahmana, which is the foremost
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘देवताओं, असुरों और मनुष्योंमें भी जो परम पवित्र माना गया है उस ब्राह्मणत्वको चाण्डालयोनिमें उत्पन्न हुआ मनुष्य किसी तरह नहीं पा सकता’॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि इंद्रमतंगसंवाद ऎन्नुव इप्पत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

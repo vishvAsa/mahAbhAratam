@@ -14,6 +14,11 @@ title_full = "143 भूरिश्रवाका अर्जुनको उ
 
 भूरिश्रवाका अर्जुनको उपालम्भ देना, अर्जुनका उत्तर और आमरण अनशनके लिये बैठे हुए भूरिश्रवाका सात्यकिके द्वारा वध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इन्नॊब्बनॊडनॆ युद्धमाडुत्तिद्दागि अदृश्यनागि बाहुवन्नु तुंडरिसिद अर्जुननन्नु निंदिसि भूरिश्रवनु प्रायोपवेश माडिदुदु (1-19). अर्जुननु भूरिश्रवनिगॆ उत्तरिसिदुदु (20-30). प्रायोपवेश माडिद्द भूरिश्रवनन्नु सात्यकियु वधिसिदुदु (31-52).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "143 भूरिश्रवाका अर्जुनको उ
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'That arm (of Bhurisravas) decked with Angada and the sword in its grasp (thus cut off), fell down on the earth to the great grief of all living creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “खड्गवन्नु हिडिदिद्द अवन अंगद सुशोभित उत्तम बाहुवु जीवलोकगळिगॆ तुंबा दुःखवन्नु नीडुत्ता भूमिय मेलॆ बिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ राजन्! भूरिश्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदृश्यनागिद्द किरीटियिंद हॊडॆयल्पट्टु कत्तरिसल्पट्ट आ बाहुवु ऐदु हॆडॆगळुळ्ळ सर्पदंतॆ वेगदिंद भूमिय मेलॆ बिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रहरिष्यन् हृतो बाहुरदृश्येन किरीटिना।  
@@ -82,6 +97,11 @@ _संजय कहते हैं—_ राजन्! भूरिश्र�
 <details><summary>Ganguli</summary>
 
 Indeed, that arm, which was to have cut off Satyaki's head itself, cut off by the unseen Arjuna, quickly dropped down on the earth, like a snake of five heads. The Kuru warrior, beholding himself incapacitated by Partha abandoned his hold on Satyaki and wrathfully reproved the son of Pandu.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न कॆलसवन्नु पार्थनु व्यर्थगॊळिसिदुदन्नु नोडि कौरवनु सात्यकियन्नु बिट्टु क्रोधदिंद पांडवनन्नु निंदिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +151,11 @@ Indeed, that arm, which was to have cut off Satyaki's head itself, cut off by th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कौंतेय! काणिसिकॊळ्ळदे, निन्नॊडने युद्धमाडुत्तिरदिद्द नन्न बाहुवन्नु कत्तरिसि नीनु ईग अत्यंत क्रूरकर्मवन्नु माडिरुवॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृशंसं बत कौन्तेय कर्मेदं कृतवानसि।  
@@ -161,6 +186,11 @@ _भूरिश्रवा बोले—_ कुन्तीकुमार!
 "Bhurisravas said, 'Thou hast, O son of Kunti, done a cruel and heartless deed, since without being engaged with me, thou hast, unseen by me, cut off my arm. Shalt thou not have to say unto Yudhishthira, the royal son of Dharma, even this, viz., 'Bhurisravas, while otherwise engaged, was slain by me in battle?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज धर्मपुत्र युधिष्ठिरनिगॆ एनॆंदु हेळुवॆ? रणदल्लि नन्निंदागि भूरिश्रवनु हतनादनु. एनु माडलि ऎंदे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किं नु वक्ष्यसि राजानं धर्मपुत्रं युधिष्ठिरम्।  
@@ -186,6 +216,11 @@ _भूरिश्रवा बोले—_ कुन्तीकुमार!
 Wert thou taught this use of weapons by the high-souled Indra or by Rudra, O Partha, or by Drona, or by Kripa? Thou art, in this world, better acquainted with the rules about the use of weapons than all others. Why then hast thou cut off in battle the arm of a warrior who was not engaged with thee?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म साक्षात् इंद्रनु इदन्ने निनगॆ उपदेशिसिद्दने? पार्थ! रुद्र अथवा द्रोण अथवा कृपरु ई अस्त्रविद्यॆयन्ने निनगॆ नीडिदरे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदमिन्द्रेण ते साक्षादुपदिष्टं महात्मना।  
@@ -205,6 +240,11 @@ Wert thou taught this use of weapons by the high-souled Indra or by Rudra, O Par
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु निन्नदाद क्षत्रियधर्मवन्नु लोकदल्लि इतररिगिंत अधिकवागि तिळिदुकॊंडिद्दीयॆ. रणदल्लि निन्नॊडनॆ युद्धमाडुत्तिरदवनन्नु नीनु हेगॆ प्रहरिसिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -229,6 +269,11 @@ Wert thou taught this use of weapons by the high-souled Indra or by Rudra, O Par
 <details><summary>Ganguli</summary>
 
 The righteous never strike him that is heedless, or him that is terrified, or him that is made carless, or him that beggeth for life or protection, of him that hath fallen into distress.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अजागरूकतॆयिंद इरुववरन्नु, भीतरादवरन्नु, विरथरादवरन्नु, याचिसुत्तिरुववरन्नु, व्यसनदल्लिरुववरन्नु मनस्विगळु प्रहरिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +301,11 @@ The righteous never strike him that is heedless, or him that is terrified, or hi
 Why, then, O Partha, hast thou perpetrated such an extremely unworthy deed that is sinful, that is worthy only of a low wretch, and that is practised by only a wicked bloke!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीचरु आचरिसुव, असत्पुरुषरु तम्मदागिसिकॊळ्ळुवंत ई सुदुष्कर्म कर्मवन्नु पार्थ! नीनु हेगॆ माडिबिट्टॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं तु नीचाचरितमसत्पुरुषसेवितम् ।  
@@ -281,6 +331,11 @@ Why, then, O Partha, hast thou perpetrated such an extremely unworthy deed that 
 A respectable person, O Dhananjaya, can easily accomplish a deed that is respectable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनंजय! आर्यरिगॆ ऒळ्ळॆयदन्नु माडुवुदु तुंबा सुलभवॆंदु हेळुत्तारॆ. अंतॆये भुवियल्लि आर्यरिगॆ अनार्यकर्मवन्नु माडुवुदु अष्टे कष्टवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्येण सुकरं त्वाहुरार्यकर्म धनंजय।  
@@ -300,6 +355,11 @@ A respectable person, O Dhananjaya, can easily accomplish a deed that is respect
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! मनुष्यनु यारु यारॊडनॆ ऎल्लॆल्लि नडॆदुकॊळ्ळुत्तानो अवर नडतॆगळन्ने तन्नदागिसिकॊळ्ळुत्तानॆ ऎन्नुवुदु ननगॆ निन्नल्लि काणुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +391,11 @@ A respectable person, O Dhananjaya, can easily accomplish a deed that is respect
 A deed, however, that is disrespectable becomes difficult of accomplishment by a person that is respectable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजवंशदल्लि, अदरल्लू विशेषवागि, कौरवरल्लि जनिसिद, उत्तमवागि नडॆदुकॊंडु बंदिरुव नीनु हेगॆ ताने क्षत्रधर्मवन्नु मीरि वर्तिसिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं हि राजवंश्यस्त्वं कौरवेयो विशेषतः।  
@@ -350,6 +415,11 @@ A deed, however, that is disrespectable becomes difficult of accomplishment by a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेयनिगोस्कर नीनु माडिद ई अति क्षुद्र कार्यदल्लि वसुदेवन अभिप्रायवु इद्दे इदॆ. नीनागिये इदन्नु माडिरलिक्किल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +444,11 @@ A deed, however, that is disrespectable becomes difficult of accomplishment by a
 <details><summary>Ganguli</summary>
 
 A man quickly catches the behaviour of those with whom and amongst whom he moves.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अजागरुकनागिरुव, इन्नॊब्बनॊडनॆ युद्धमाडुत्तिरुववनिगॆ ई रीतिय व्यसनवन्नु कृष्णसखनल्लदे बेरॆ यारुताने इंदु कॊडबल्लरु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +482,11 @@ A man quickly catches the behaviour of those with whom and amongst whom he moves
 This is seen in thee, O Partha! Being of royal lineage and born, especially, in Kuru's race, how hast thou fallen off from the duties of a Kshatriya, although thou wert of good behaviour and observant of excellent vows.
 
 This mean act that thou hast perpetrated for the sake of the Vrishni warrior, is without doubt, conformable to Vâsudeva's counsels. Such an act does not suit one like thee. Who else, unless he were a friend of Krishna's, would inflict such a wrong upon lone that is heedlessly engaged with another in battle? The Vrishnis and the Andhakas are bad Kshatriyas, ever engaged in sinful deeds, and are, by nature, addicted to disreputable behaviour. Why, O Partha, hast thou taken them as model?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! वृष्णि-अंधकरु संस्कारहीनरु. हिंसॆयन्ने माडुववरु. स्वभावदल्लि निंद्यरु. अवरन्नु नीनु हेगॆ ताने प्रमाणभूतरॆंदु माडिकॊंडॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -815,6 +895,11 @@ Thou shouldst rather rebuke thy own self, since thou didst not take care of thys
 "Sanjaya continued, 'Thus addressed (by Arjuna), the mighty-armed and illustrious Bhurisravas, bearing the device of the sacrificial stake on his banner, abandoning Yuyudhana, desired to die according to the vow of Praya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि महाबाहु महायशस्वि यूपकेतुवु युयुधाननन्नु बिट्टु रणदल्लि प्रायोपवेशमाडिदनु67.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो महाबाहुर्यूपकेतुर्महायशाः ।  
@@ -843,6 +928,11 @@ _संजय कहते हैं—_ राजन्! अर्जुनक�
 <details><summary>Ganguli</summary>
 
 Distinguished by many righteous deeds, he spread with his left hand a bed of arrows, and desirous of proceeding to the region of Brahman, committed his senses to the care of the deities presiding over them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुण्यलक्षणनु तन्न ऎडगैयिंद बाणगळन्नु हरडि, ब्रह्मलोकवन्नु पडॆदुकॊळ्ळबेकॆंब इच्छॆयिंद प्राणगळन्नु प्राणगळल्लि आहुतियन्नागित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -881,6 +971,11 @@ Distinguished by many righteous deeds, he spread with his left hand a bed of arr
 Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thinking of (the mantras in) the great Upanishad, Bhurisravas, betaking himself to Yoga, ceased to speak.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु योगयुक्त मुनियागि सूर्यनल्लि दृष्टियन्निरिसि प्रसन्न शुभ्र मनस्सिनल्लि महा उपनिषत्तन्नु ध्यानिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्ये चक्षुः समाधाय प्रसन्नं सलिले मनः।  
@@ -906,6 +1001,11 @@ Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ सर्व सेनॆगळ जनरू कृष्ण-धनंजयरन्नु निंदिसतॊडगिदरु मत्तु आ पुरुषर्षभनन्नु प्रशंसिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स सर्वसेनायां जनः कृष्णधनंजयौ।  
@@ -925,6 +1025,11 @@ Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ निंदिसल्पट्टरू कृष्णरीर्वरु एनॊंदु अप्रियवादुदन्नू हेळलिल्ल. हागॆ अवरु प्रशंसिसुत्तिद्दरू यूपकेतननु हर्षगॊळ्ळलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -949,6 +1054,11 @@ Fixing his gaze on the sun, and setting his cleansed heart on the moon, and thin
 <details><summary>Ganguli</summary>
 
 Then all the persons in the entire army began to speak ill of Krishna and Dhananjaya and applauded Bhurisravas, that bull among men. Though censured, the two Krishnas, however, spoke not a word disagreeable (to the dying hero). The stake-bannered Bhurisravas also, though thus applauded, felt no joy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! निन्न पुत्ररु हागॆ मातनाडुत्तिरलु मत्तु भूरिश्रवसनु हागॆ मातनाडिदुदन्नू धनंजयनु मनस्सिनल्लि सहिसिकॊळ्ळलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -976,6 +1086,11 @@ Then all the persons in the entire army began to speak ill of Krishna and Dhanan
 Then Pandu's son Dhanajaya, called also Phalguna, incapable of bearing thy sons speaking in that strain, as also of putting up with their words and the words of Bhurisravas, O Bharata, in grief and without an angry heart, and as if for reminding them all, said these words, 'All the kings are acquainted with my great vow, viz., that no one shall succeed in slaying anybody that belongs to our side, as long as the latter is within the range of my shafts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आदरॆ मनस्सिनिंद क्रुद्धनागदे, हिंदिन मातुगळन्नु स्मरिसिकॊळ्ळुत्तिरुवंतॆ पांडुतनय फल्गुननु आक्षेपिसुवंतॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंक्रुद्धमना वाचः स्मारयन्निव भारत।  
@@ -995,6 +1110,11 @@ Then Pandu's son Dhanajaya, called also Phalguna, incapable of bearing thy sons 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न ई महाव्रतवु ऎल्ल राजरिगू तिळिदे इदॆ. नन्न बाणवु होगबल्लष्टु दूरदवरॆगॆ नन्नवरन्नु कॊल्ललु यारिगू शक्यविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1019,6 +1139,11 @@ Then Pandu's son Dhanajaya, called also Phalguna, incapable of bearing thy sons 
 <details><summary>Ganguli</summary>
 
 Remembering this, O stake-bannered one, it behoveth thee not to censure me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यूपकेतुवे! नन्न इदन्नु तिळिदुकॊंडू नन्नन्नु नीनु निंदिसबारदु. धर्मवन्नु तिळियदॆये इतररन्नु निंदिसुवुदु युक्तवल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,6 +1172,11 @@ Remembering this, O stake-bannered one, it behoveth thee not to censure me.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि खड्गवन्नु मेलॆत्ति वृष्णिवीरनन्नु कॊल्ललु बंदवन बाहुगळन्नु नानु कत्तरिसुवुदु नन्न धर्म. निंदनीयवादुदल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्तशस्त्रस्य हि रणे वृष्णिवीरं जिघांसतः।  
@@ -1070,6 +1200,11 @@ Remembering this, O stake-bannered one, it behoveth thee not to censure me.
 <details><summary>Ganguli</summary>
 
 Without knowing rules of morality, it is not proper for one to censure others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! शस्त्रगळन्नु कळॆदुकॊंडिद्द, विरथनागिद्द, कवचवन्नु कळॆदुकॊंडिद्द अभिमन्युवन्नु वधिसिदुदु याव धार्मिकवादुदॆंदु गौरविसबेकु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1238,6 +1373,11 @@ _अर्जुनने कहा—_ उस क्षत्रिय-धर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थनु हीगॆ हेळलु भूरिश्रवनु तन्न तलॆयिंद भूमियन्नु स्पर्षिसि बलगैयन्नु ऎडगैयन्नु ऎत्तिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स पार्थेन शिरसा भूमिमस्पृशत्।  
@@ -1266,6 +1406,11 @@ _अर्जुनने कहा—_ उस क्षत्रिय-धर�
 <details><summary>Ganguli</summary>
 
 Thus addressed by Partha, Bhurisravas touched the ground with his left arm the right one (that had been lopped off). The stake-bannered Bhurisravas, O king of dazzling effulgence, having heard those words of Partha, remained silent, with his head hanging down.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! पार्थन ई मातन्नु केळि महाद्युति यूपकेतुवु मुखकॆळगॆ माडिकॊंडु सुम्मनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1298,6 +1443,11 @@ Thus addressed by Partha, Bhurisravas touched the ground with his left arm the r
 Then Arjuna said, 'O eldest brother of Sala, equal to what I bear to king Yudhishthira the Just, or Bhima, that foremost of all mighty persons, or Nakula, or Sahadeva, is the love I bear to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “शलाग्रज! धर्मराज, मातनाडुववरल्लि श्रेष्ठ भीम, मत्तु नकुल-सहदेवरल्लि ऎष्टु प्रीतियिदॆयो अष्टे प्रीतियु ननगॆ निन्न मेलू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या प्रीतिर्धर्मराजे मे भीमे च बलिनां वरे।  
@@ -1323,6 +1473,11 @@ _उस समय अर्जुनने कहा—_ शलके बड़�
 Commanded by me as also by the illustrious Krishna, repair thou to the region of the righteous, even where Sivi, the son of Usinara, is.' [^g7_7_142_3_n1]
 
 [^g7_7_142_3_n1]: Generally, to die, abstaining from all food. It is a method of freeing the soul from the body by Yoga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म कृष्णन मत्तु नन्न अनुज्ञातनागि शिबि-औशीनररु होगिरुव पुण्यकृतर लोकगळिगॆ होगु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1400,6 +1555,11 @@ _भगवान् श्रीकृष्ण बोले—_ निरन्
 "Sanjaya continued, 'Set free by Somadatta's son, the grandson of Sini, rising up, drew his sword and desired to cut off the head of the high-souled Bhurisravas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “आग सौमदत्तियिंद विमुक्तनाद शैनेयनु खड्गवन्नॆळॆदु आ महात्मन शिरस्सन्नु कत्तरिसलु निर्धरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थितः स तु शैनेयो विमुक्तः सौमदत्तिना।  
@@ -1424,6 +1584,11 @@ _संजय कहते हैं—_ राजन्! सोमदत्त�
 <details><summary>Ganguli</summary>
 
 Indeed, Satyaki desired to slay the sinless Bhurisravas, the eldest brother of Sala, that giver of plenty in sacrifices who was staying with his, senses withdrawn from battle, who had already been almost slain by the son of Pandu, who was sitting with his arm lopped off and who resembled on that account a trunkless elephant.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्रनिंद हॊडॆयल्पट्ट, प्रमत्तनागिद्द भूरिदक्षिण, शलाग्रज अकल्मशनन्नु संहरिसलु सात्यकियु इच्छिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1460,6 +1625,11 @@ Indeed, Satyaki desired to slay the sinless Bhurisravas, the eldest brother of S
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सॊंडिलुकत्तरिसल्पट्ट आनॆयंतॆ भुजवु तुंडागि कुळितिद्द, रणदल्लि पार्थनिंद बाहुवु कत्तरिसल्पडलु प्रायोपविष्टनागिद्द कौरवेंद्रन शिरवन्नु सात्ककियु, सर्वसेनॆगळू दुर्मनस्सुगळिंद कूगि निंदिसुत्तिरलु, महात्म कृष्ण मत्तु पार्थरु तडॆयुत्तिद्दरू, भीम, चक्ररक्षकरिब्बरु, अश्वत्थाम, कृप, कर्ण, वृषसेन, सैंधवनू कूड कूगि तडॆयुत्तिद्दरू, खड्गदिंद कत्तरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1519,6 +1689,11 @@ Indeed, Satyaki desired to slay the sinless Bhurisravas, the eldest brother of S
 All the warriors loudly censured him (for his intention). But deprived of reason, and forbidden by Krishna and the high-souled Partha, Bhima, and the two protectors of the two wheels (of Arjuna's car, viz., Yudhamanyu and Uttamaujas), and Aswatthaman, and Kripa and Karna, and Vrishasena, and the ruler of the Sindhus also, and while the soldiers were yet uttering shouts of disapproval, Satyaki stew Bhurisravas while in the observance of his vow. Indeed, Satyaki, with his sword, cut off the head of the Kuru warrior who had been deprived of his arm by Partha and who was then sitting in Praya for freeing his soul from the body. The warriors did not applaud Satyaki for that act of his in slaying that perpetuator of Kuru's race who had before been almost slain by Partha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननिंद मॊदले हतनाद कुरूद्वहनन्नु कॊंद सात्यकिय आ कर्मवन्नु सेनॆगळु गौरविसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभ्यनन्दन्त सैन्यानि सात्यकिं तेन कर्मणा।  
@@ -1557,6 +1732,11 @@ The Siddhas, the Charanas, and the men there present, as also the gods, beholdin
 [^g7_7_142_7_n1]: Literally, 'near the place assigned for the sacrificial butter.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सिद्ध-चारण-मानवरु युद्धदल्लि प्रायगतनागि हतनाद सहस्राक्षन सम भूरिश्रवसनन्नु नोडि पूजिसिदरु. अवन कर्मगळ कुरितु देवतॆगळू विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्राक्षसमं चैव सिद्धचारणमानवाः ।  
@@ -1584,6 +1764,11 @@ The Siddhas, the Charanas, and the men there present, as also the gods, beholdin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितु सैनिकरल्लि अनेक पक्षवादगळु नडॆदवु. “इदु वार्ष्णेयन अपराधवल्ल. हेगॆ आगबेकित्तो हागॆये आयितु. आदुदरिंद ई विषयदल्लि यारू कोपगॊळ्ळुव कारणविल्ल. क्रोधवु मनुष्यर दुःखवन्नु हॆच्चिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1613,6 +1798,11 @@ The Siddhas, the Charanas, and the men there present, as also the gods, beholdin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीरनादनु हतनागले बेकु. अदरल्लि विचार माडुवुदेनिदॆ? धात्रुवे इवन मृत्युवन्नु आहवदल्लि सात्यकिगॆ वहिसिद्दिरबहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1645,6 +1835,11 @@ The Siddhas, the Charanas, and the men there present, as also the gods, beholdin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सात्यकियु हेळिदनु: “कॊल्लबेड! कॊल्लबेड! ऎंदु यारॆल्ल हेळुत्तिद्दीरो नीवु अधर्मिष्ठरागिद्दुकॊंडु धर्मद कुरितु वादमाडुववरु. धर्मद सोगिनल्लिरुववरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हन्तव्यो न हन्तव्य इति यन्मां प्रभाषत।  
@@ -1664,6 +1859,11 @@ _सात्यकि बोले—_ धर्मका चोला पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुभद्रॆय मग बालकनु शस्त्रगळन्नु कळॆदुकॊंडिद्दाग युद्धदल्लि निम्मिंद हतनादनल्ल! आग निम्म धर्मवु ऎल्लि होगित्तु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1691,6 +1891,11 @@ _सात्यकि बोले—_ धर्मका चोला पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु संग्रामदल्लि बहळवागि पीडिसि जीविसिरुवागले कोपदिंद ऒदॆयुववनन्नु यारे आगिरलि - मुनिय व्रतदल्लिद्दरू - संहरिसुत्तेनॆंदु नानु प्रतिज्ञॆ माडिद्दॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1725,6 +1930,11 @@ _सात्यकि बोले—_ धर्मका चोला पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भुजवन्नॆत्ति नन्नन्नु संहरिसलु अवनु बरलु नोडुत्तिद्दरू कूड नानु मृतनादॆनॆंदे नीवु तिळिदुकॊंडिरि. इदु निम्म बुद्धिय चाकचक्यतॆयिरबहुदु. कुरुपुंगवरे! अवनिगॆ नानु प्रतीकारवन्नु माडिरुवुदु युक्तवे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चेष्टमानं प्रतीघाते सभुजं मां सचक्षुषः ॥ ६३ ॥  
@@ -1754,6 +1964,11 @@ _सात्यकि बोले—_ धर्मका चोला पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थनु नन्न मेलिन स्नेहदिंद तन्न प्रतिज्ञॆयन्नु रक्षिसि खड्गदिंदिद्द अवन बाहुवन्नु कत्तरिसिदनु. इदरिंद नानु वंचितनागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत् तु पार्थेन मां दृष्ट्वा प्रतिज्ञामभिरक्षता।  
@@ -1773,6 +1988,11 @@ _सात्यकि बोले—_ धर्मका चोला पह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आगुवंथहुदु हागॆये आगुत्तदॆ. दैववे अदन्नु हागॆ माडिसुत्तदॆ. ई संग्रामदल्लि इवनु हतनादनु. इदरल्लि अधर्मवादद्दादरू एनिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1807,6 +2027,11 @@ _सात्यकि बोले—_ धर्मका चोला पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ भुवियल्लि वाल्मीकियु ई गीतवन्नु श्लोकदल्लि हेळिद्दनु: अमित्ररन्नु पीडिसुव कर्तव्यवे सरियॆंदु68!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि चायं पुरा गीतः श्लोको वाल्मीकिना भुवि।  
@@ -1834,6 +2059,11 @@ _सात्यकि बोले—_ धर्मका चोला पह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “महाराज! हीगॆ हेळलु सर्व कौरव पांडवरू एनन्नू हेळदे मनस्सिनल्लिये अवनन्नु गौरविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते महाराज सर्वे कौरवपुङ्गवाः।  
@@ -1855,6 +2085,11 @@ _संजय कहते हैं—_ महाराज! सात्यक�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महा यागगळल्लि मंत्रगळिंद पूतनागिद्द आ यशस्वि भूरिसहस्रदन, अरण्यक्कॆ होद मुनियंतॆ कुळितिद्द अवन वधॆयन्नु अल्लिद्द यारू अभिनंदिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1886,6 +2121,11 @@ _संजय कहते हैं—_ महाराज! सात्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वरद शूरन नीलकेशवुळ्ळ, पारिवाळदंतॆ कॆंपाद कण्णुळ्ळ शिरवन्नु अश्वमेधद कुदुरॆय शिरवन्नु कत्तरिसि हविर्धाननद नडुवॆ इडुवंतॆ इडलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुनीलकेशं वरदस्य तस्य  
@@ -1915,6 +2155,11 @@ _संजय कहते हैं—_ महाराज! सात्यक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाहवदल्लि शस्त्रद तेजस्सिनिंद हतनागि पूतनाद आ वरद वरार्हनु श्रेष्ठ देहवन्नु तॊरॆदु धर्मदिंद पृथ्वियन्नू आकाशवन्नू अतिक्रमिसि ऊर्ध्वलोकक्कॆ प्रयाणिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेजसा शस्त्रकृतेन पूतो  
@@ -1926,6 +2171,11 @@ _संजय कहते हैं—_ महाराज! सात्यक�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वरदायक तथा वर पानेके योग्य भूरिश्रवाने उस महायुद्धमें शस्त्रके तेजसे पवित्र हो अपने उत्तम शरीरका परित्याग करके उत्कृष्ट धर्मके द्वारा पृथ्वी और आकाशको लाँघकर ऊर्ध्वलोकमें गमन किया॥७२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि भूरिश्रववध ऎन्नुव नूराहदिनॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

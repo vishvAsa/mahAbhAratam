@@ -14,6 +14,11 @@ title_full = "048 अभिमन्युद्वारा अश्वके�
 
 अभिमन्युद्वारा अश्वकेतु, भोज और कर्णके मन्त्री आदिका वध एवं छः महारथियोंके साथ घोर युद्ध और उन महारथियोंद्वारा अभिमन्युके धनुष, रथ, ढाल और तलवारका नाश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रोणन सूचनॆयंतॆ षण्महारथरु अभिमन्युविन धनुस्सन्नु तुंडरिसि विरथनन्नागिसिदुदु (1-34). खड्ग-गुराणिगळन्नु हिडिदु आकाशवन्नेरिद अभिमन्युविन आयुधगळन्नु तुंडरिसलु अवनु पुनः भूमिगिळिदु रथचक्रवन्नु हिडिदु पदातियागिये युद्धवन्नु मुंदुवरिसिदुदु (35-40).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "048 अभिमन्युद्वारा अश्वके�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Phalguni's son once more pierced Karna in the car with a barbed arrow, and for angering him still further, he pierced him with fifty other shafts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “पुनः फाल्गुनियु कर्णन किविगळिगॆ डॊंकाद शरदिंद हॊडॆदनु. अवनु इन्नू तुंबा कोपगॊंडु ऐवत्तु शरगळिंद अवनन्नु हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राधेयनू अष्टे बाणगळिंद अवनन्नु प्रहरिसिदनु. भारत! सर्वांगगळल्लि बाणगळिंद चुच्चल्पट्टिद्द अभिमन्युवु आग बहळवागि शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिविव्याध राधेयस्तावद्भिरथ तं पुनः।  
@@ -92,6 +107,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनू कूड क्रुद्धनागि कर्णनु गायगॊंडु रक्तवन्नु सुरिसुवंतॆ माडिदनु. शूर कर्णनू कूड शरगळिंद गायगॊंडु रक्तदिंद तोय्दु बहळवागि शोभिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -125,6 +145,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 The son of Radha pierced Abhimanyu in return with as many shafts. Covered all over with arrows, Abhimanyu, then, O sire, looked exceedingly beautiful. Filled with rage, he caused Karna also to be bathed in blood. Mangled with arrows and covered with blood, the brave Karna also shone greatly. Both of them pierced with arrows, both bathed in blood, those illustrious warriors then resembled a couple of flowering Kinsukas. The son of Subhadra then slew six of Karna's brave counsellors, conversant with all modes of warfare, with their steeds and charioteers and cars. As regards other great bowmen Abhimanyu fearlessly pierced each of them in return, with ten arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरु महात्मरू शरगळिंद चुच्चल्पट्टु, रक्तदिंद तोय्दु हूबिट्ट मुत्तुगद मरगळंतॆ कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावुभौ शरचित्राङ्गौ रुधिरेण समुक्षितौ।  
@@ -144,6 +169,11 @@ The son of Radha pierced Abhimanyu in return with as many shafts. Covered all ov
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग सौभद्रनु कर्णन शूररू चित्रयोधिगळू आद आरु सचिरवरन्नु अवर अश्व-सूत-ध्वज-रथगळॊंदिगॆ संहरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -168,6 +198,11 @@ The son of Radha pierced Abhimanyu in return with as many shafts. Covered all ov
 <details><summary>Ganguli</summary>
 
 That feat of his seemed highly wonderful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तॆ संभ्रांतनागदे इतर महेष्वासरन्नु हत्तु हत्तु शरगळिंद हॊडॆदनु. अदॊंदु अद्भुतवागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +230,11 @@ That feat of his seemed highly wonderful.
 Slaying next the son of the ruler of the Magadhas, Abhimanyu, with six straight shafts, slew the youthful Aswaketu with his four steeds and charioteer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः अवनु आरु जिह्मगगळिंद मागधन मगनन्नु हॊडॆदु कुदुरॆगळु मत्तु सारथिगळॊंदिगॆ अश्वकेतुवन्नु उरुळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मागधस्य तथा पुत्रं हत्वा षड्भिरजिह्मगैः।  
@@ -218,6 +258,11 @@ Slaying next the son of the ruler of the Magadhas, Abhimanyu, with six straight 
 <details><summary>Ganguli</summary>
 
 Then slaying, with a sharp razor-headed arrow, the Bhoja prince of Martikavata, bearing the device of an elephant (on his banner), the son of Arjuna uttered a loud shout and began to scatter his shafts on all sides.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आनॆय ध्वजवन्नु हॊंदिद्द मार्तिकावतद राज भोजनन्नु क्षुरप्रदिंद संहरिसि शरगळन्नु प्रयोगिसुत्ता सिंहनादगैदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +290,11 @@ Then slaying, with a sharp razor-headed arrow, the Bhoja prince of Martikavata, 
 Then the son of Duhsasana pierced the four steeds of Abhimanyu with four shafts, his charioteer with one and Abhimanyu himself with ten.
 
 The son of Arjuna, then, piercing Duhsasana's son with ten fleet shafts, addressed him in a loud tone and with eyes red in wrath, said, 'Abandoning the battle, thy sire hath fled like a coward. It is well thou knowest how to fight. Thou shalt not, however, escape today with life.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुःशासनन मगनु अवन नाल्कु कुदुरॆगळन्नु नाल्करिंद, सूतनन्नु ऒंदरिंद मत्तु हत्तरिंद अर्जुनन मगनन्नु हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -278,6 +328,11 @@ The son of Arjuna, then, piercing Duhsasana's son with ten fleet shafts, address
 Saying these words unto him, Abhimanyu sped a long arrow, well polished by smith's hand, at his foe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कार्ष्णियु दौःशासनियन्नु एळु आशुगगळिंद हॊडॆदु क्रोधदिंद कॆंपाद कण्णुगळुळ्ळवनागि जोरागि कूगि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दौःशासनिं कार्ष्णिर्विद्ध्वा सप्तभिराशुगैः।  
@@ -304,6 +359,11 @@ Saying these words unto him, Abhimanyu sped a long arrow, well polished by smith
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न तंदॆयु हेडियंतॆ हेगॆ युद्धवन्नु बिट्टु होदनो हागॆ नीनू सह युद्धमाडलु कलितिरुवॆयल्लवे? आदरॆ इंदु निन्नन्नु जीवसहितवागि बिडुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता तवाहवं त्यक्त्वा गतः कापुरुषो यथा।  
@@ -327,6 +387,11 @@ Saying these words unto him, Abhimanyu sped a long arrow, well polished by smith
 <details><summary>Ganguli</summary>
 
 The son of Drona cut that arrow with three shafts of his own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि अवनु कम्मारनिंद परिष्कृत नाराचवन्नु अवन मेलॆ प्रयोगिसलु द्रौणियु अदन्नु मूरु बाणगळिंद कत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -353,6 +418,11 @@ The son of Drona cut that arrow with three shafts of his own.
 <details><summary>Ganguli</summary>
 
 Leaving Aswatthaman alone, Arjuna's son struck Salya, in return, fearlessly pierced him in the chest with highly nine shafts, equipped with vulture's feathers. That feat seemed highly wonderful. The son of Arjuna then cut off Salya's bow and slew both his Parshni charioteers. Abhimanyu then pierced Salya himself with six shafts made wholly of iron.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आर्जुनियु अवन ध्वजवन्नु कत्तरिसि मूररिंद शल्यनन्नु हॊडॆदनु. अवनन्नु शल्यनु ऒंभत्तु हद्दिन गरिगळन्नुळ्ळ शरगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -387,6 +457,11 @@ Leaving Aswatthaman alone, Arjuna's son struck Salya, in return, fearlessly pier
 Thereupon, the latter, leaving that steedless car, mounted another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्जुनियु अवन ध्वजवन्नु तुंडरिसि, पार्श्वरक्षकरिब्बरन्नू संहरिसि, आरु लोहमय बाणगळिंद शल्यनन्नु प्रहरिसिदनु. अवनु बेरॆये रथवन्नेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यार्जुनिर्ध्वजं छित्त्वा हत्वोभौ पार्ष्णिसारथी ॥ १४ ॥  
@@ -417,6 +492,11 @@ Thereupon, the latter, leaving that steedless car, mounted another.
 <details><summary>Ganguli</summary>
 
 Abhimanyu then slew five warriors., named Satrunjaya, and Chandraketu, and Mahamegba, and Suvarchas, and Suryabhasa. He then pierced Suvala's son. The latter piercing Abhimanyu with three arrows, said unto Duryodhana, 'Let us all together grind this one, else, fighting singly with us he will slay us all. O king, think of the means of slaying this one, taking counsel with Drona and Kripa and others.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर शत्रुंजय, चंद्रकेतु, मेघवेग, सुवर्चस मत्तु सौर्यभास ई ऐवरन्नु संहरिसि, सौबलनन्नु हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +535,11 @@ The Karna, the son of Vikartana, said unto Drona, 'Abhimanyu grindeth us all.
 Tell us the means by which we may slay him.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सौबलनु अवनन्नु मूरु बाणगळिंद हॊडॆदु दुर्योधननिगॆ हेळिदनु: “इवनु नम्मल्लि ऒब्बॊब्बरन्ने आरिसिकॊंडु संहरिसुव मॊदलु नावॆल्लरू ऒट्टागि सेरि इवनन्नु संहरिसोण!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्व एनं विमथ्नीमः पुरैकैकं हिनस्ति नः।  
@@ -478,6 +563,13 @@ Tell us the means by which we may slay him.'
 <details><summary>Ganguli</summary>
 
 Thus addressed, the mighty bowman, Drona, addressing them all, said, 'Observing him with vigilance, have any of you been able to detect any defeat in this youth? He is careening in all directions. Yet have any of you been able to detect today the least hole in him? Behold the lightness of hand and quickness of motion of this lion among men, this son of Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वैकर्तन कर्णनू कूड द्रोणनॊडनॆ इदर कुरिते केळिदनु: “इवनु सर्वरन्नू कॊल्लुव मॊदले इवनन्नु वधिसुव उपायवन्नु हेळि.”
+
+आग महेष्वास द्रोणनु अवरॆल्लरिगॆ उत्तरिसिदनु: “कुमारनल्लि यावुदे रीतिय स्वल्प दोषवू इल्लदिरुवुदन्नु नीवु नोडिदिरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +608,11 @@ Thus addressed, the mighty bowman, Drona, addressing them all, said, 'Observing 
 In the track of his car, only his bow drawn to a circle can be seen, so quickly is he aiming his shafts and so quickly is he letting them off.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न तंदॆयंतॆ इंदु ऎल्ल दिक्कुगळल्लियू संचरिसुत्तिरुव ई पांडवेय नरसिंहन शीघ्रतॆयन्नु नोडिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्ति वास्यान्तरं किंचित् कुमारस्याथ पश्यत।  
@@ -540,6 +637,11 @@ In the track of his car, only his bow drawn to a circle can be seen, so quickly 
 <details><summary>Ganguli</summary>
 
 Indeed, this slayer of hostile heroes, viz., the son of Subhadra, gratifieth me although he afflicteth my vital breath and stupefieth me with shafts. Even the mightiest car-warriors, filled with wrath, are unable to detect any flaw in him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथमार्गगळल्लि इवन धनुर्मंडलवे काणुत्तदॆ. इवनु शीघ्रवागि विशिखॆगळन्नु संधानमाडुत्तानॆ मत्तु बिडुत्तानॆ कूड!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -573,6 +675,11 @@ Indeed, this slayer of hostile heroes, viz., the son of Subhadra, gratifieth me 
 <details><summary>Ganguli</summary>
 
 The son of Subhadra, therefore, careering on the field of battle, gratifieth me greatly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सायकगळिंद नन्न प्राणगळन्नु संकटगॊळिसि मोहितनन्नागिसुत्तिद्दरू परवीरह सौभद्रनु बारि बारिगू ननगॆ हर्षवन्नु नीडुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -610,6 +717,13 @@ The son of Subhadra, therefore, careering on the field of battle, gratifieth me 
 I do not see that in battle there is any difference between the wielder of Gandiva himself and this one of great lightness of hand, filling all the points of the horizon with his mighty shafts.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि संचरिसुत्तिरुव ई सौभद्रनु ननगॆ अतियाद आनंदवन्नु नीडुत्तिद्दानॆ. इवनिंद गायगॊंड महारथरू कूड इवनल्लि दोषवन्नु काणुवुदिल्ल.
+
+रणदल्लि हस्त लाघवदिंद ऎल्ल दिक्कुगळन्नू बाणगळिंद मुच्चुत्तिरुव इवनु मत्तु गांडीवधन्विय नडुवॆ याव व्यत्यासवन्नू नानु काणत्तिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरं यस्य संरब्धा न पश्यन्ति महारथाः।  
@@ -644,6 +758,11 @@ Hearing these words, Karna, afflicted with the shafts of Arjuna's son, once more
 Terrible as they are and possessed of the energy of fire, these arrows are weakening my heart.' The preceptor then, slowly and with a smile, said unto Karna, 'Abhimanyu is young, his prowess is great. His coat of mail is impenetrable. This one's father had been taught by me the method of wearing defensive armour.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आर्जुनिय शरगळिंद पीडितनागुत्तिद्द कर्णनु पुनः द्रोणनिगॆ हेळिदनु: “अभिमन्युविनिंद पीडितनागिद्दरू ओडिहोगबारदॆंदु निंतिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कर्णः पुनर्द्रोणमाहार्जुनिशराहतः ॥ २४ ॥  
@@ -670,6 +789,11 @@ Terrible as they are and possessed of the energy of fire, these arrows are weake
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई तेजस्वी कुमारन परमदारुण घोर पावकन तेजस्सुळ्ळ शरगळु इंदु नन्न हृदयवन्नु सीळुत्तिवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -707,6 +831,15 @@ Terrible as they are and possessed of the energy of fire, these arrows are weake
 This subjugator of hostile towns assuredly knoweth the entire science (of wearing armour).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनिगॆ आचार्यनु नगुत्तिरुवंतॆ मॆल्लगॆ हेळिदनु: “इवन कवचवु अभेद्यवादुदु. इवनिन्नू युवक. तन्न पराक्रमवन्नु बहुबेग प्रकटिसुव सामर्थ्यवुळ्ळवनु.
+
+इवन तंदॆगॆ नानु कवचधारणविधियन्नु हेळिकॊट्टिद्दॆनु. अदन्ने संपूर्णवागि ई परपुरंजयनु तिळिदुकॊंडिद्दानॆ ऎन्नुवुदु सत्य.
+
+आदरॆ एकाग्रचित्तवुळ्ळवरु इवन धनुस्सन्नू शिंजिनियन्नू बाणगळिंद कत्तरिसलु साध्यविदॆ. अनंतर कुदुरॆगळ कडिवाणगळन्नु कत्तरिसि अवुगळन्नू पार्श्वसारथिगळन्नू संहरिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभेद्यमस्य कवचं युवा चाशुपराक्रमः।  
@@ -734,6 +867,11 @@ This subjugator of hostile towns assuredly knoweth the entire science (of wearin
 With shafts well shot, you can, however, cut off his bow, bow-string, the reins of his steeds, the steeds themselves, and two Parshni charioteers. O mighty bowman, O son of Radha, if competent, do this. Making him turn back from the fight (by this means), strike him then.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेष्वास! राधेय! सध्यवादरॆ इदन्नु माडु! हीगॆ इवनन्नु विमुखनागुवंतॆ माडि नंतर अवन मेलॆ प्रहरण माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीषूंश्च हयांश्चैव तथोभौ पार्ष्णिसारथी।  
@@ -757,6 +895,11 @@ With shafts well shot, you can, however, cut off his bow, bow-string, the reins 
 <details><summary>Ganguli</summary>
 
 With his bow in hand he is incapable of being vanquished by the very gods and the Asuras together. If you wish, deprive him of his car, and divest him of his bow.'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धनुस्सिनॊंदिरुव इवनन्नु गॆल्ललु सुरासुररिगू शक्यविल्ल. आदुदरिंद इच्छिसुवॆयादरॆ इवनन्नु विरथनन्नागियू धनुस्सु इल्लदवनन्नागियू माडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -786,6 +929,13 @@ With his bow in hand he is incapable of being vanquished by the very gods and th
 Hearing these words of the preceptor, Vikartana's son Karna quickly cut off, by means of his shafts, the bow of Abhimanyu, as the latter was shooting with great activity. He, of Bhoja's race (viz., Kritavarman) then slew his steeds, and Kripa slew his two Parshni charioteers. The others covered him with showers of arrows after he had been divested of his bow. Those six great car-warriors, with great speed, when speed was so necessary, ruthlessly covered that carless youth, fighting single-handed with them, with showers of arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आचार्यन आ मातन्नु केळि वैकर्तन कर्णनु त्वरॆमाडि शीघ्र बाणगळिंद आ लघुहस्तन धनुस्सन्नु कत्तरिसिदनु.
+
+आग भोज कृतवर्मनु अवन कुदुरॆगळन्नू, गौतमनु पार्श्वसारथिगळन्नु संहरिसिदरु. उळिदवरु धनुस्सन्नु कळॆदुकॊंडिद्द अवनन्नु शरवर्षगळिंद मुच्चिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरथं विधनुष्कं च कुरुष्वैनं यदीच्छसि।  
@@ -808,6 +958,11 @@ Hearing these words of the preceptor, Vikartana's son Karna quickly cut off, by 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवसर माडबेकागिद्द आ समयदल्लि षण्महारथरु त्वरॆमाडि विरथनागिद्द एकाकियागिद्द बालकनन्नु निष्करुणॆयिंद शरवर्षगळिंद मुच्चिबिट्टरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +996,11 @@ Hearing these words of the preceptor, Vikartana's son Karna quickly cut off, by 
 Bowless and carless, with an eye, however, to his duty (as a warrior), handsome Abhimanyu, taking up a sword and a shield, jumped into the sky.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ चिन्नधन्वि विरथ श्रीमाननु स्वधर्मवन्नु अनुसरिसि खड्ग-गुराणिगळन्नु हिडिदु आकाशक्कॆ हारिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च्छिन्नधन्वा विरथः स्वधर्ममनुपालयन् ॥ ३४ ॥  
@@ -870,6 +1030,11 @@ Bowless and carless, with an eye, however, to his duty (as a warrior), handsome 
 <details><summary>Ganguli</summary>
 
 Displaying great strength and great activity, and describing the tracks called Kausika and others, the son of Arjuna fiercely coursed through the sky, like the prince of winged creatures (viz., Garuda.). 'He may fall upon me sword in hand,' with such thoughts, those mighty bowmen, were on the lookout for the laches of Abhimanyu, and began to pierce him in that battle, with their gaze turned upwards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कैशिकादि मार्गगळिंदलू लघुत्व मत्तु बलदिंद आर्जुनियु पक्षियंतॆ आकाशदल्लि चॆन्नागि संचरिसबल्लवनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -903,6 +1068,11 @@ Displaying great strength and great activity, and describing the tracks called K
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+खड्गवन्नु हिडिदिरुव अवनु नन्न मेलॆये बीळुत्तानॆ ऎंदु समरदल्लि महेष्वासरु भाविसिकॊंडु मेलॆ नोडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मय्येव निपतत्येष सासिरित्यूर्ध्वदृष्टयः ॥ ३६ ॥  
@@ -932,6 +1102,11 @@ Displaying great strength and great activity, and describing the tracks called K
 <details><summary>Ganguli</summary>
 
 Then Drona of mighty energy, that conqueror of foes with a sharp arrow quickly cut off the hilt, decked with gems, of Abhimanyu's sword.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रोणनु अवन मुष्टियल्लिद्द मणिमय हिडियिद्द खड्गवन्नु कत्तरिसिदनु. राधेयनु निशित बाणगळिंद अवन उत्तम गुराणियन्नु सीळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -964,6 +1139,11 @@ Then Drona of mighty energy, that conqueror of foes with a sharp arrow quickly c
 <details><summary>Ganguli</summary>
 
 Radha's son Karna, with sharp shafts, cut off his excellent shield. Deprived of his sword and shield thus, he came down, with sound limbs, from the welkin upon the earth. Then taking up a car-wheel, he rushed in wrath against Drona.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खड्ग-गुराणिगळन्नु कळॆदुकॊंडु, संपूर्ण अंगगळल्लि बाणगळिंद चुच्चल्पट्टिद्द अवनु पुनः भूमिगिळिदनु. अल्लिद्द चक्रवन्ने हिडिदु क्रुद्धनागि द्रोणन कडॆ धाविसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1002,6 +1182,11 @@ Radha's son Karna, with sharp shafts, cut off his excellent shield. Deprived of 
 His body bright with the dust of car-wheels, and himself holding the car-wheel in his upraised arms, Abhimanyu looked exceedingly beautiful, and imitating Vasudeva (with his discus), became awfully fierce for a while in that battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग चक्रद धूळु मत्तु कांतियिंद शोभितांगनागिद्द अवनु चक्रवन्नु ऎत्ति हिडितु अतीववागि प्रकाशिसुत्तिद्दनु. रणदल्लि वासुदेवन नडुगॆयन्ने अनुकरिसुत्तिद्द अभिमन्युवु ऒंदु क्षण घोरनागि कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चक्ररेणूज्ज्वलशोभिताङ्गो  
@@ -1031,6 +1216,11 @@ His body bright with the dust of car-wheels, and himself holding the car-wheel i
 His robes dyed with the blood flowing (from his wounds), his brow formidable with the wrinkles visible thereon, himself uttering loud leonine roars, lord Abhimanyu of immeasurable might, staying in the midst of those kings, looked exceedingly resplendent on the field of battle.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरियुत्तिद्द रक्तदिंद अवन वस्त्रगळु कॆंपागिद्दवु. गंटिक्किकॊंडिद्द अवन हुब्बुगळ मध्यवु स्पष्टवागि काणुत्तिरलु अवनु सिंहनादगैदनु. रणदल्लि नृपवरर मध्यदल्लि आ प्रभु, अमित बलशालि, अभिमन्युवु तुंबा विराजिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्रुतरुधिरकृतैकरागवस्त्रो  
@@ -1042,6 +1232,11 @@ His robes dyed with the blood flowing (from his wounds), his brow formidable wit
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अभिमन्युके वस्त्र उसके शरीरसे बहनेवाले एकमात्र रुधिरके रंगमें रँग गये थे। भौंहें टेढ़ी होनेसे उसका मुख-मण्डल सब ओरसे कुटिल प्रतीत होता था और वह बड़े जोर-जोरसे सिंहनाद कर रहा था। ऐसी अवस्थामें प्रभावशाली अनन्त बलवान् अभिमन्यु उस रणक्षेत्रमें पूर्वोक्त नरेशोंके बीचमें खड़ा होकर अत्यन्त प्रकाशित हो रहा था॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्वदल्लि अभिमन्युविरथकरण ऎन्नुव नल्वत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

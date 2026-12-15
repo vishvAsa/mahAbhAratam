@@ -18,6 +18,11 @@ title_full = "038 वासुकिकी बहिन जरत्कारु
 
 वासुकिकी बहिन जरत्कारुका जरत्कारु मुनिके साथ विवाह करनेका निश्चय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+एलापत्रनु शापविमोचनॆय उपायवन्नु तिळिसिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "038 वासुकिकी बहिन जरत्कारु
 (Astika Parva continued)
 
 "Sauti said, 'Hearing the respective speeches of all the snakes, and hearing also the words of Vasuki, Elapatra began to address them, saying, 'That sacrifice is not one that can be prevented.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “ऎल्ल नागगळु अवरवर मातुगळन्नु हेळिदुदन्नु मत्तु वासुकिय ई मातुगळन्नु केळिद एलापत्रनु अवरन्नुद्देशिसि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _उग्रश्रवाजी कहते हैं—_ शौनकजी
 <details><summary>Ganguli</summary>
 
 Nor is king Janamejaya of the Pandava race from whom this fear proceedeth, such that he can be hindered. The person, O king, who is afflicted by fate hath recourse to fate alone; nothing else can be his refuge. Ye best of snakes, this fear of ours hath fate for its root. Fate alone must be our refuge in this. Listen to what I say. When that curse was uttered, ye best of snakes, in fear I lay crouching on the lap of our mother. Ye best of snakes, and O lord (Vasuki) of great splendour, from that place I heard the words the sorrowing gods spake unto the Grandsire. The gods said, 'O Grandsire, thou god of gods who else than the cruel Kadru could thus, after getting such dear children, curse them so, even in thy presence? And, O Grandsire, by thee also hath been spoken, with reference to those words of hers, 'Be it so.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“विधिविहितवाद ई यज्ञवन्नागली अथवा नम्मॆल्लर ई महाभयक्कॆ कारणवागबल्ल पांडवेय जनमेजयनन्नागली तडॆयलु साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -103,6 +118,11 @@ Nor is king Janamejaya of the Pandava race from whom this fear proceedeth, such 
 <details><summary>Ganguli</summary>
 
 We wish to know the reason why thou didst not prevent her.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! दैव पीडित पुरुषनु दैववन्नु मात्र मॊरॆहॊगबेके विनः बेरॆ यावुदू अवन रक्षणॆगॆ बरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -143,6 +163,13 @@ We wish to know the reason why thou didst not prevent her.'
 <details><summary>Ganguli</summary>
 
 Brahman replied, 'The snakes have multiplied. They are cruel, terrible in form and highly poisonous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पन्नगसत्तमरे! नम्मॆल्लर ई भयवू कूड दैवदत्तवादद्दु. दैवद आश्रयवु मात्र नमगिरुव दारि. नन्न ई मातुगळन्नु केळि.
+
+पन्नगसत्तमरे! नम्म कुरितु शापवन्नु उच्छरिसिदाग नानु भयदिंद तायिय तॊडॆयमेलेरि कुळितुकॊंडॆ. आग नानु देवप्रभुवु “इदु बहळ तीक्ष्णवादद्दु! तीक्ष्णवादद्दु!” ऎंदु हेळुवुदन्नु केळिदॆ. आग आ महाद्युतिगळु दुःखार्तरागि पितामहन बळि होगि हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +229,11 @@ Brahman replied, 'The snakes have multiplied. They are cruel, terrible in form a
 From desire of the good of my creatures, I did not prevent Kadru then.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “पितामह! देवदेव! कद्रुवन्नु बिट्टु इन्नु याव तायियु प्रिय पुत्ररन्नु हडॆदु अवरन्ने ई रीति तीक्ष्णवागि निन्न मुंदॆये शपिसबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 का हि लब्ध्वा प्रियान् पुत्राञ्छपेदेवं पितामह।  
@@ -228,6 +260,11 @@ _देवता बोले—_ पितामह! देवदेव! ती
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! नीनू कूड हागॆये आगलि ऎंदु हेळिद्दुदन्नु केळिदॆवु. नीनु अदन्नु तडॆहिडियदे इरलु कारणवन्नु तिळिय बयसुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -269,6 +306,11 @@ _देवता बोले—_ पितामह! देवदेव! ती
 Those poisonous serpents and others who are sinful, biting others for no faults, shall, indeed, be destroyed, but not they who are harmless and virtuous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “तीक्ष्णरू भीमवीर्यरू आद विषभरित नागगळु बहळवागिद्दारॆ. प्रजॆगळॆल्लर हितासक्तियिंद नानु अवळन्नु तडॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहवः पन्नगास्तीक्ष्णा घोररूपा विषोल्बणाः।  
@@ -299,6 +341,11 @@ _ब्रह्माजीने कहा—_ इन दिनों भय�
 And hear also, how, when the hour comes, the snakes may escape this dreadful calamity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु सदा कच्चुव प्रवृत्तियन्नु हॊंदिद्दारो, सण्ण सण्ण विषयक्कू कच्चुत्तारो, हॆच्चिन विषवन्नु हॊंदिरुवरो अंथह पापचारिगळु मात्र विनाश हॊंदुत्तारॆ. धर्मचारिगळल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये दन्दशूकाः क्षुद्राश्च पापाचारा विषोल्बणाः।  
@@ -323,6 +370,11 @@ And hear also, how, when the hour comes, the snakes may escape this dreadful cal
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ कालवु बंदाग नागगळु तम्म ई महाभयदिंद हेगॆ मोक्षवन्नु हॊंदुत्तारॆ ऎन्नुवुदन्नु केळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +401,11 @@ And hear also, how, when the hour comes, the snakes may escape this dreadful cal
 There shall be born in the race of the Yayavaras a great Rishi known by the name of Jaratkaru, intelligent, with passions under complete control.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यायावर कुलदल्लि जरत्कारुवॆंदु ख्यातिगॊळ्ळुव तेजस्वियू नियतेंद्रियनू धीमंतनू आद महान् ऋषियॊब्बनु हुट्टुत्तानॆ
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यायावरकुले धीमान् भविष्यति महानृषिः।  
@@ -373,6 +430,11 @@ There shall be born in the race of the Yayavaras a great Rishi known by the name
 <details><summary>Ganguli</summary>
 
 That Jaratkaru shall have a son of the name of Astika. He shall put a stop to that sacrifice. And those snakes who shall be virtuous shall escape therefrom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जरत्कारुविनल्लि जनिसुव अवन पुत्र आस्तीकनॆंब हॆसरिन महातपस्वियु ई यज्ञवन्नु निल्लिसि धार्मिक नागगळ बिडुगडॆमाडुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,6 +473,11 @@ That Jaratkaru shall have a son of the name of Astika. He shall put a stop to th
 The gods said, 'O thou truth-knowing one, on whom will Jaratkaru, that foremost Muni, gifted with great energy and asceticism, beget that illustrious son?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “देव! आ मुनिप्रवर महातपस्वि जरत्कारुविन महात्म वीर्यवंत पुत्रनु यारल्लि जनिसुत्तानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स मुनिप्रवरो ब्रह्मञ्जरत्कारुर्महातपाः ।  
@@ -439,6 +506,11 @@ _देवताओंने पूछा—_ ब्रह्मन्! वे �
 <details><summary>Ganguli</summary>
 
 Brahma answered, 'Gifted with great energy, that best Brahmana shall beget a son possessed of great energy on a wife of the same name as his.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “देवतॆगळे! आ वीर्यवंत द्विजसत्तमनु तन्न हॆसरन्ने हॊंदिरुव पत्नियल्लि तन्न हागॆये वीर्यवंत मगनन्नु पडॆयुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +582,11 @@ Vasuki, the king of the snakes, hath a sister of the name of Jaratkaru; the son,
 And the lord Brahman, having said so unto the gods, went to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+एलापत्रनु हेळिदनु: “देवतॆगळु पितामहनिगॆ “हागॆये आगलि” ऎंदु हेळलु देवतॆगळिगॆ इदन्नॆल्ल हेळिद देव पितामहनु हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तं देवाः पितामहमथाब्रुवन्।  
@@ -544,6 +621,11 @@ _एलापत्र कहते हैं—_ यह सुनकर दे�
 O Vasuki, I see before me that sister of thine known by the name of Jaratkaru. For relieving us from fear, give her as alms unto him (i.e., the Rishi), Jaratkaru, of excellent vows, who shall roam abegging for a bride. This means of release hath been heard of by me!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुकि! जरत्कारुवॆंदु ख्यातळागिरुव निन्न तंगियन्नु नोडुत्तिद्देनॆ. नागगळ भयवन्नु निवारिसलोसुग अवळन्नु पत्निगागि भिक्षॆबेडुत्ता तिरुगुत्तिरुव आ सुव्रत मुनिगॆ कॊडु. अदे नमगॆ मोक्षदायकवॆंदु केळिद्देनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमेवं प्रपश्यामि वासुके भगिनीं तव।  
@@ -555,6 +637,11 @@ O Vasuki, I see before me that sister of thine known by the name of Jaratkaru. F
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अतः नागराज वासुके! मैं तो ऐसा समझता हूँ कि आप नागोंका भय दूर करनेके लिये कन्याकी भिक्षा माँगनेवाले, उत्तम व्रतका पालन करनेवाले महर्षि जरत्कारुको अपनी जरत्कारु नामवाली यह बहिन ही भिक्षारूपमें अर्पित कर दें। उस शापसे छूटनेका यही उपाय मैंने सुना है॥१८-१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतद आदिपर्वदल्लि आस्तीकपर्वदल्लि एलापत्रवाक्य ऎन्नुव मूवत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

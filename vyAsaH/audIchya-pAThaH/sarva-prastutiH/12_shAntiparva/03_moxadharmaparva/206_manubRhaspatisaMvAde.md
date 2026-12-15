@@ -14,6 +14,11 @@ title_full = "206 परमात्मतत्त्वका निरूप�
 
 परमात्मतत्त्वका निरूपण—मनु-बृहस्पति-संवादकी समाप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परमात्म तत्त्वनिरूपणॆ (1-32).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "206 परमात्मतत्त्वका निरूप�
 <details><summary>Ganguli</summary>
 
 "Manu said, 'When the fivefold attributes are united with the five senses and the mind, then is Brahma seen by the individual like a thread passing through a gem. As a thread, again, may lie within gold or pearl or a coral or any object made of earth, even so one's soul, in consequence of one's own acts, may live within a cow, a horse, a man, an elephant, or any other animal, or within a worm or an insect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुवु हेळिदनु: “शब्दवे मॊदलाद ऐदु विषययुक्तवाद ऐदु ज्ञानेंद्रियगळु मनस्सिनॊडनॆ सेरिकॊंडाग मणिगळिंद पोणितवाद दारदंतिरुव परमात्मनन्नु मानवनु साक्षात्करिसिकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _मनुजी कहते हैं—_ बृहस्पते! जिस 
 The good deeds an individual performs in a particular body produce rewards that the individual enjoys in that particular body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे दारवु सुवर्णद मणिगळल्लियू, मुत्तुगळल्लियू, हवळगळल्लियू, मण्णिन मणिगळल्लियू मत्तु बॆळ्ळिय मणिगळल्लियू पोणिसल्पट्टु विराजिसुवंतॆ ऒब्बने परमात्मनु गोवुगळल्लियू, कुदुरॆगळल्लियू, मनुष्यरल्लियू, आनॆगळल्लियू, मृगगळल्लियू, कीट-पतंगादिगळल्लियू व्याप्तनागिरुत्तानॆ. विषयासक्तनाद जीवात्मनु तन्न कर्मफलगळिगनुसारवागि बेरॆ बेरॆ शरीरगळन्नु धारणॆमाडुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदेव च यथा सूत्रं सुवर्णे वर्तते पुनः।  
@@ -90,6 +105,11 @@ The good deeds an individual performs in a particular body produce rewards that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जीवनु याव याव शरीरगळल्लि याव याव कर्मगळन्नु माडिरुत्तानो अवे शरीरगळिंद अदे कर्मगळ फलवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येन येन शरीरेण यद्यत्कर्म करोत्ययम्।  
@@ -109,6 +129,11 @@ The good deeds an individual performs in a particular body produce rewards that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदे विधद सारविरुव भूमियु हेगॆ तन्नल्लि बित्तिद बीजक्कनुगुणवागि विधविधद सस्यगळन्नु नीडुत्तदॆयो हागॆ बुद्धियु एकरसवागि परमात्मनिंदले प्रकाशितवाद चैतन्यवन्नु पडॆदिद्दरू हिंदॆ माडिद कर्मवन्ने सदा अनुसरिसुत्तिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -133,6 +158,11 @@ The good deeds an individual performs in a particular body produce rewards that 
 <details><summary>Ganguli</summary>
 
 A soil, apparently drenched with one particular kind of liquid, supplies to each different kind of herb or plant that grows on it the sort of juice it requires for itself. After the same manner, the Understanding, whose course is witnessed by the soul, is obliged to follow the path marked out by the acts of previous lives. From knowledge springs desire. From desire springs resolution. From resolution flows action. From action proceed fruits (i.e., consequences, good and bad).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनिगॆ मॊदलु विषयगळ अरिवागुत्तदॆ. नंतर बयकॆय वस्तुगळन्नु पडॆयबेकॆन्नुव अभिलाषॆयुंटागुत्तदॆ. बळिक आ वस्तुवन्नु हेगादरू माडि पडॆदुकॊळ्ळलेबेकॆंब संकल्पवागि कार्यवु प्रारंभवागुत्तदॆ. अनंतर कर्मदिंद फलवु दॊरकुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +191,11 @@ A soil, apparently drenched with one particular kind of liquid, supplies to each
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+फलवु कर्मात्मकवॆंदू कर्मवु ज्ञेयात्मकवॆंदू तिळियबेकु. ज्ञेयवु ज्ञानात्मकवॆंदू ज्ञानवु सदसदात्मकवॆंदू तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 फलं कर्मात्मकं विद्यात् कर्म ज्ञेयात्मकं तथा।  
@@ -184,6 +219,11 @@ A soil, apparently drenched with one particular kind of liquid, supplies to each
 <details><summary>Ganguli</summary>
 
 Fruits, therefore, are dependent on actions as their cause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञान, फल, ज्ञेय मत्तु कर्मगळु अंत्यवादाग उळिदुकॊळ्ळुव दिव्य ज्ञानफलवे ज्ञेयस्वरूप परमात्मनॆंदु तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -219,6 +259,11 @@ Actions have the understanding for their cause. The understanding has knowledge 
 They that are devoid of wisdom, and whose understandings are devoted to worldly possessions never behold that which exists in the Soul itself. Water is superior to the Earth in extension; Light is superior to Water; Wind is superior to Light; Space is superior to Wind; Mind is superior to Space; Understanding is superior to Mind; Time is superior to Understanding. The divine Vishnu, whose is this universe, is superior to Time. That god is without beginning, middle, and end.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महातत्त्ववन्नु परम योगिगळु मात्र नोडबल्लरु. गणबुद्धिगळाद अबुद्धरु तम्मल्लिये इरुव परमात्मनन्नु नोडलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महद्धि परमं भूतं यत् प्रपश्यन्ति योगिनः।  
@@ -242,6 +287,11 @@ They that are devoid of wisdom, and whose understandings are devoted to worldly 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्विय रूपक्किंतलू जलद रूपवु महत्तरवादुदु. जलक्किंतलू तेजस्सु महत्तरवादुदु मत्तु तेजस्सिगिंतलू वायुवु महत्तरवादुदु. वायुविगिंतलू आकाशवु महत्तरवादुदु. आकाशक्किंतलू महत्तरवादुदु मनस्सु. मनस्सिगिंतलू बुद्धियु महत्तरवादुदु. बुद्धिगिंतलू कालवु महत्तरवादुदॆंदु हेळुत्तारॆ. कालक्किंतलू भगवाणन् विष्णुवु महत्तरनु. ई जगत्तॆल्लवू अवनद्दे. आ देवनिगॆ आदि मध्य अंत्यगळिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +332,11 @@ They that are devoid of wisdom, and whose understandings are devoted to worldly 
 In consequence of his being without beginning, middle, and end, he is Unchangeable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनादित्वदिंद, अमध्यत्वदिंद मत्तु अनंतत्त्वदिंद अवनु अव्ययनु. अंत्यवागुवुदक्कॆ मात्र ऎल्ल तरहद दुःखगळुंतागुत्तवॆ ताने? अंत्यवे इल्लदवनिगॆ दुःखवॆल्लिंद? ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादित्वादमध्यत्वादनन्तत्वाच्च सोऽव्ययः ।  
@@ -301,6 +356,11 @@ In consequence of his being without beginning, middle, and end, he is Unchangeab
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्ने परब्रह्म ऎन्नुत्तारॆ. अवने परमधामनॆंदु हेळुत्तारॆ. अवनन्नु तिळिदु कालविषयदिंद मुक्तनादवनु मोक्षवन्ने हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +385,11 @@ In consequence of his being without beginning, middle, and end, he is Unchangeab
 <details><summary>Ganguli</summary>
 
 He transcends all sorrow, for sorrow has limits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुणगळिंद कालवे मॊदलादवुगळु प्रकाशितगॊळ्ळुत्तवॆ. आदरॆ निर्गुणदिंद अवॆल्लक्किंतलू परम श्रेष्ठवादुदु प्रकाशितगॊळ्ळुत्तदॆ. निवृत्तिलक्षणवे गुणगळन्नु अंत्यगॊळिसुव धर्मवॆंदु हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -352,6 +417,11 @@ He transcends all sorrow, for sorrow has limits.
 That Vishnu hath been called the Supreme Brahma. He is the refuge or object of what is called the Highest. Knowing Him, they that are wise, freed from everything that owns the power of Time, attain to what is called Emancipation. All these (that we perceive) are displayed in attributes. That which is called Brahma, being without attributes, is superior to these. Abstention from acts is the highest religion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋग्यजुस्सामगळु शरीरगळन्ने आश्रयिसिवॆ. अवु साधकन नालिगॆय मेलॆये इरुत्तवॆ. आदरॆ प्रयत्निसदे इद्दरॆ अवु नाशवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋचो यजूंषि सामानि शरीराणि व्यपाश्रिताः।  
@@ -375,6 +445,11 @@ That Vishnu hath been called the Supreme Brahma. He is the refuge or object of w
 <details><summary>Ganguli</summary>
 
 That religion is sure to lead to deathlessness (Emancipation).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ परब्रह्मपरमात्म वस्तुवु वेदगळंतॆ शरीरवन्ने आश्रयिसिद्दरू अदन्नु प्रयत्नदिंद तिळिदुकॊळ्ळलु साध्यविल्ल. एकॆंदरॆ अदक्कॆ आदि, मध्य, अंत्यगळिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -404,6 +479,11 @@ The Richs, the Yajuses, and the Samans, have for their refuge the body. They flo
 Without beginning, middle, or end, Brahma cannot be acquired by exertion (like to what is necessary for the acquirement of the Vedas). The Richs, the Samans, the Yajuses have each a beginning. Those that have a beginning have also an end. But Brahma is said to be without beginning. And because Brahma hath neither beginning nor end, it is said to be infinite and unchangeable. In consequence of unchangeableness, Brahma transcends all sorrow as also all pairs of opposites. Through unfavourable destiny, through inability to find out the proper means, and through the impediments offered by acts, mortals succeed not in beholding the path by which Brahma may be reached.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋग्वेदक्कॆ आदियिदॆ. साम-यजुर्वेदगळिवॆ आदिगळिवॆयॆंदु हेळिद्दारॆ. आदियिद्दवुगळिगॆ अंत्यविरुवुदु दृष्टवागिदॆ. आदरॆ ब्रह्मवस्तुविगॆ मात्र आदियिदॆयॆंदु हेळिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋचामादिस्तथा साम्नां यजुषामादिरुच्यते ।  
@@ -423,6 +503,11 @@ Without beginning, middle, or end, Brahma cannot be acquired by exertion (like t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनादित्वदिंदागि मत्तु अनंतत्वदिंदागि ब्रह्मवस्तुवु अनंतवु मत्तु अव्ययवु. अव्ययवागिरुवुदरिंद अदु निर्द्वंद्ववु. द्वंद्वगळिल्लदे इरुवुदरिंद अदु ऎल्लक्किंत श्रेष्ठवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +540,11 @@ Without beginning, middle, or end, Brahma cannot be acquired by exertion (like t
 In consequence of attachment to worldly possessions, of a vision of the joys of the highest heaven, and of coveting something other than Brahma, men do not attain to the Supreme. Others beholding worldly objects covet their possession. Desirous of such objects, they have no longing for Brahma in consequence of its transcending all attributes. How shall he that is attached to attributes which are inferior, arrive at a knowledge of him that is possessed of attributes that are superior? It is by inference that one can arrive at a knowledge of Him that transcends all this in attributes and form. By subtile intelligence alone can we know Him. We cannot describe Him in words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु चर्मद कण्णुगळिगॆ काणुवंथाद्दल्ल. सामान्यरिगॆ अदु काणुवुदिल्ल. फलगळन्नुद्देशिसि कर्ममाडुवुदरिंद साधारण मनुष्यरिगॆ  आ परमपदवन्नु पडॆयुव दारियु काणुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदृष्टतोऽनुपायाच्च प्रतिसंधेश्च कर्मणः ।  
@@ -481,6 +571,11 @@ In consequence of attachment to worldly possessions, of a vision of the joys of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विषयगळ संसर्गवे शाश्वतवॆंदु मनस्सिगॆ काणुवुदरिंद हागू मनस्सु परमात्मनल्लदे बेरॆयदन्नु आकांक्षिसुवुदरिंद अदक्कॆ परमात्मनु काणुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषयेषु च संसर्गाच्छाश्वतस्य च दर्शनात्।  
@@ -506,6 +601,11 @@ In consequence of attachment to worldly possessions, of a vision of the joys of 
 The mind is seizable by the mind, the eye by eye.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव याव विषयगुणगळन्नु नोडुत्तारो अदन्ने जनरु पडॆयलु बयसुत्तारॆ. परमात्मनन्नु पडॆदुकॊळ्ळलु बयसुवुदिल्ल. गुणार्थिगळु निर्गुणनन्नु काणलिक्कागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणान् यदिह पश्यन्ति तदिच्छन्त्यपरे जनाः।  
@@ -525,6 +625,11 @@ The mind is seizable by the mind, the eye by eye.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तुच्छगुणगळन्नु हॊंदिदवुगळल्लि आसक्तियादवनिगॆ परम श्रेष्ठ गुणगळु हेगॆ अर्थवागुत्तवॆ? अल्लल्लि उत्तम गुणगळु कंडुबरुवुदरिंद अवुगळिगॆ कारणनादवनु इरबेकॆंदु अनुमानदिंदले तिळियबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -546,6 +651,11 @@ The mind is seizable by the mind, the eye by eye.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूक्ष्ममनस्सिनिंद तिळियबहुदादुदन्नु मातुगळिंद वर्णिसलु शक्यविल्ल. मनस्सिनिंदले मनस्सन्नु ग्रहिसबेकु. मत्तु दर्शनदिंदले दर्शनवन्नु काणबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूक्ष्मेण मनसा विद्मो वाचा वक्तुं न शक्नुमः।  
@@ -565,6 +675,11 @@ The mind is seizable by the mind, the eye by eye.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानदिंद बुद्धियन्नु निर्मलगॊळिसि, बुद्धियिंद मनस्सन्नु निर्मलगॊळिसि, मनस्सिनिंद इंद्रियग्रामगळन्नु निर्मलगॊळिसिद नंतर अनंतनन्नु काणुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +708,11 @@ The mind is seizable by the mind, the eye by eye.
 By knowledge the understanding can be purified of its dross.
 
 The understanding may be employed for purifying the mind. By the mind should the senses be controlled. Achieving all this, one may attain to the Unchangeable. One who has, by contemplation, become freed from attachments, and who has been enriched by the possession of a discerning mind, succeeds in attaining to Brahma which is without desire and above all attributes. As the wind keeps away from the fire that is embedded within a piece of wood, even so persons that are agitated (by desire for worldly possessions) keep away from that which is Supreme. Upon the destruction of all earthly objects, the mind always attains to That which is higher than the Understanding; while upon their separation the mind always acquires that which is below the Understanding. That person, who, in conformity with the method already described, becomes engaged in destroying earthly objects, attains to absorption into the body of Brahma. Though the Soul is unmanifest; yet when clothed with qualities, its acts become unmanifest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धिप्रवीणनू मनोबलयुक्तनू आदवनु समस्त बयकॆगळिगू अतीतनाद निर्गुणत्ववन्नु पडॆदुकॊळ्ळुत्तानॆ. इंधनदल्लिरुव अग्नियन्नु बॆळगिसलु असमर्थनाद वायुवु कट्टिगॆयन्नु बिट्टुहोगुवंतॆ बुद्धि-मनस्सुगळु सुदृढवागिल्लदवरु परमात्मनन्नु तिळियलु असमर्थरागिये शरीरवन्नु त्यजिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -630,6 +750,13 @@ The understanding may be employed for purifying the mind. By the mind should the
 When dissolution (of the body) comes, it once more becomes manifest. The Soul is really inactive. It exists, united with the senses that are productive of either happiness or sorrow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शम-दमादि गुणयुक्तनागि विषयसुखगळिंद इंद्रियगळन्नु हिंतॆगॆदुकॊंडवन मनस्सु-बुद्धिगळु सदा परमात्मनल्लि नॆलॆसिरुत्तदॆ. इदे विधियिंद प्रवृत्तनादवनु सत्त्व-रजो-तमगुणगळन्नु कळॆदुकॊंडु ब्रह्मशरीरियागुत्तानॆ. [^bmr_12_199_199_1]
+
+[^bmr_12_199_199_1]: गुणापाये (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुणादाने विप्रयोगे च तेषां  
@@ -659,6 +786,11 @@ When dissolution (of the body) comes, it once more becomes manifest. The Soul is
 United with all the senses and endued with body, it takes refuge in the five primal elements. Through want of power, however, it fails to act when deprived of force by the Supreme and Unchangeable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषनु अव्यक्तात्मनु. कर्मगळु व्यक्तवादवुगळु. अंत्यकालदल्लि अवनु अव्यक्तत्ववन्ने हॊंदुत्तानॆ. वृद्धि-क्षयगळन्नु हॊंदुत्तिरुव इंद्रियगळॊंदिगॆ कामरूपियादाग अवनु संसारक्कॆ मत्तॆ मत्तॆ हिंदिरुगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तात्मा पुरुषो व्यक्तकर्मा  
@@ -682,6 +814,11 @@ United with all the senses and endued with body, it takes refuge in the five pri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व इंद्रियगळिंद कूडि देहवन्नु पडॆदु पंचभूतगळन्नु आश्रयिसि काम्यकर्मगळल्ले तॊडगिरुववनु परम अव्ययद कुरितु योचिसदे साक्षात्कारदिंद वंचितनागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -710,6 +847,11 @@ United with all the senses and endued with body, it takes refuge in the five pri
 <details><summary>Ganguli</summary>
 
 No man sees the end of the earth but knows this, viz., that the earth's end Will surely come.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु भूमिय कॊनॆयन्नु काणदे इद्दरू अदक्कॊंदु कॊनॆयु इदॆ ऎन्नुवुदन्नु तिळिदुको. समुद्रदल्लि दारिदप्पि होगुत्तिरुव नौकॆयन्नु गाळियु ऒंदल्ला ऒंदु दिन दडक्कॆ तलुपिसुवंतॆ ज्ञानवु संसारसागरदल्लि अलॆयुत्तिरुववरन्नु ऒंदल्ल ऒंदु दिन पारुमाडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -741,6 +883,11 @@ No man sees the end of the earth but knows this, viz., that the earth's end Will
 Man, agitated here (by attachments), is surely led to his last refuge like the wind leading a vessel tossed on the sea to a safe harbour at last. The Sun, spreading his rays, becomes the possessor of an attribute, (viz., the lighter of the world): withdrawing his rays (at the hour of setting), he once more becomes an object divested of attributes. After the same manner, a person, abandoning all distinctions (attachments), and betaking himself to penances, at last enters the indestructible Brahma which is divested of all attributes. By discerning Him who is without birth, who is the highest refuge of all righteous persons, who is self-born, from whom everything springs and unto whom all things return, who is unchangeable, who is without beginning, middle, and end, and who is certainty's self and supreme, a person attains to immortality (Emancipation).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिवाकरनु गुणगळन्नु पडॆदुकॊंडु नंतर तन्न रश्मिमंडलवन्नु हिंतॆगॆदुकॊंडु हेगॆ निर्गुणनागुत्तानो हागॆ मुनियू कूड गुणविशेषगळन्नु तॊरॆदु निर्गुण अव्यय ब्रह्मनन्नु प्रवेशिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवाकरो गुणमुपलभ्य निर्गुणो  
@@ -765,6 +912,11 @@ Man, agitated here (by attachments), is surely led to his last refuge like the w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लिंदलू बंदिरद, पुण्यवंतरिगॆ परम गतियाद, स्वयंभु, सृष्टि-लयकर्त, अव्यय, सनातन, अमृत, अव्ययपदद ज्ञानवन्नु पडॆदु मनुष्यनु परममोक्षवन्नु हॊंदुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनागतं सुकृतवतां परां गतिं  
@@ -776,6 +928,11 @@ Man, agitated here (by attachments), is surely led to his last refuge like the w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो कहींसे आया हुआ नहीं है, नित्य विद्यमान है, पुण्यवानोंकी परमगति है, स्वयम्भू (अजन्मा) है, सबकी उत्पत्ति और प्रलयका स्थान है, अविनाशी एवं सनातन है, अमृत, अविकारी एवं अचल है, उस परमात्माका ज्ञान प्राप्त करके मनुष्य परममोक्षको प्राप्त कर लेता है॥३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मनुबृहस्पतिसंवाद ऎन्नुव नूरातॊंभत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "059 नलमें कलियुगका प्रवेश �
 
 नलमें कलियुगका प्रवेश एवं नल और पुष्करकी द्यूतक्रीडा, प्रजा और दमयन्तीके निवारण करनेपर भी राजाका द्यूतसे निवृत्त नहीं होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कलियु नल-पुष्कररन्नु प्रवेशिसि, अवरिब्बरन्नू द्यूतदल्लि तॊडगिसि, मत्तरन्नागिसिदुदु (1-10). द्यूतवन्नु निल्लिसलु प्रयत्निसिदरू, बहळ मासगळु नडॆद द्यूतदल्लि नलनु सोलुत्ता बंदुदु (11-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "059 नलमें कलियुगका प्रवेश �
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'Having made this compact with Dwapara, Kali came to the place where the king of the Nishadhas was.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “ई रीति द्वापरन जॊतॆ ऒप्पंद माडिकॊंड कलियु राज नैषधनिरुवल्लिगॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 And always watching for a hole, he continued to dwell in the country of the Nishadhas for a long time. And it was in the twelfth year that Kali saw a hole. For one day after answering the call of nature, Naishadha touching water said his twilight prayers, without having previously washed his feet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नैषधनल्लि चिरवागि वासिसुव सलुवागि नित्यवू अवकाशवन्नु अपेक्षिसुत्तिद्द कलियु हन्नॆरडनॆय वर्षगळ नंतर अवकाशवन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नित्यमन्तरप्रेप्सुर्निषधेष्ववसच्चिरम् ।  
@@ -94,6 +109,11 @@ And always watching for a hole, he continued to dwell in the country of the Nish
 And it was through this (omission) that Kali entered his person.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ नैषधनु मूत्रविसर्जनॆ माडि पादगळन्नु तॊळॆयदॆये संध्यावंदनॆ माडिदाग कलियु अवनन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृत्वा मूत्रमुपस्पृश्य संध्यामन्वास्त नैषधः।  
@@ -122,6 +142,11 @@ And it was through this (omission) that Kali entered his person.
 <details><summary>Ganguli</summary>
 
 And having possessed Nala, he appeared before Pushkara, and addressed him, saying, 'Come and play at dice with Nala. Through my assistance thou wilt surely win at the play.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नलनन्नु प्रवेशिसिद अवनु पुष्करन समीप होगि “पुष्कर! नलनॊट्टिगॆ जूजन्नाडु बा” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +189,11 @@ And having possessed Nala, he appeared before Pushkara, and addressed him, sayin
 And defeating king Nala and acquiring his kingdom, do thou rule the Nishadhas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नन्न सहायदिंद नीनु निर्दिष्टवागि नलनन्नु द्यूतदल्लि गॆल्लुत्तीयॆ. राज! नृप नलनन्नु सोलिसि निषधवन्नु गॆल्लु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्षद्यूते नलं जेता भवान् हि सहितो मया।  
@@ -187,6 +217,11 @@ And defeating king Nala and acquiring his kingdom, do thou rule the Nishadhas.'
 <details><summary>Ganguli</summary>
 
 Thus exhorted by Kali, Pushkara went to Nala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कलिय ई मातुगळंतॆ पुष्करनु नलनल्लिगॆ होदनु. कलियादरू गोवुगळ होरियागि पुष्करनन्नु सेरिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +260,11 @@ Thus exhorted by Kali, Pushkara went to Nala.
 And Dwapara also approached Pushkara, becoming the principal die called Vrisha. And appearing before the warlike Nala, that slayer of hostile heroes, Pushkara, repeatedly said, 'Let us play together with dice.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परवीरह पुष्करनु नलन बळिसारि सहोदरनिगॆ - “होरिगळॊंदिगॆ जूजाडोण!” - ऎंदु पुनः पुनः हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसाद्य तु नलं वीरं पुष्करः परवीरहा।  
@@ -249,6 +289,11 @@ And Dwapara also approached Pushkara, becoming the principal die called Vrisha. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामन राजनु समाह्वानवन्नु बेड ऎन्नदे, वैदर्भियु नोडुत्तिद्दंतॆये इदु जूजाडुव समयवॆंदु निर्धरिसिबिट्टनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -280,6 +325,13 @@ And Dwapara also approached Pushkara, becoming the principal die called Vrisha. 
 <details><summary>Ganguli</summary>
 
 Thus challenged in the presence of Damayanti, the lofty-minded king could not long decline it. And he accordingly fixed the time for the play. And possessed by Kali, Nala began to lose, in the game, his stakes in gold, and silver, and cars with the teams thereof, and robes. And maddened at dice, no one amongst his friends could succeed in dissuading that represser of foes from the play that went on.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कलियिंद आविष्टगॊंड नलनु हिरण्य, सुवर्ण, रथगळु मत्तु वस्त्रगळन्नु द्यूतदल्लि सोतनु.
+
+जूजिन मत्तिनल्लि हुच्चागि बिट्टिद्द मत्तु प्रज्ञॆये इल्लदे जूजाडुत्तिद्द अवनन्नु तडॆयलु अवन सुहृदयरु यारू शक्तरागिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -322,6 +374,11 @@ Thus challenged in the presence of Damayanti, the lofty-minded king could not lo
 And thereupon, O Bharata, the citizens in a body, with the chief councillors, came thither to behold the distressed monarch and make him desist.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अनंतर सर्व पौरजनरू मंत्रिगळन्नॊडगूडि राजनन्नु नोडि अवन रोगवन्नु निवारिसलु बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पौरजनाः सर्वे मन्त्रिभिः सह भारत।  
@@ -345,6 +402,11 @@ And thereupon, O Bharata, the citizens in a body, with the chief councillors, ca
 <details><summary>Ganguli</summary>
 
 And the charioteer coming to Damayanti spake to her of this, saying, 'O lady, the citizens and officers of the state wait at the gate.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु बंदु दमयंतिगॆ निवेदिसिदनु: “सर्व पौरजनरू द्वारदल्लि कार्यक्कॆंदु निंतिद्दारॆ. धर्मार्थदर्शिनि राजन व्यसनवन्नु सहिसलागदे ऎल्ल प्रजॆगळू बंदु निंतिद्दारॆ ऎंदु नैषधनिगॆ निवेदिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +459,11 @@ Do thou inform the king of the Nishadhas that the citizens have come here, unabl
 Thereupon Bhima's daughter, overwhelmed with grief and almost deprived of reason by it, spake unto Nala in choked accents, 'O king, the citizens with the councillors of state, urged by loyalty, stay at the gate desirous of beholding thee. It behoveth thee to grant them an interview.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शोकदिंद हतचेतनळाद भैमियु दुःखदिंद नडुगुत्ता, बाष्पगळिंदॊडगूडिद मातुगळन्नु नैषधनिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा बाष्पकलया वाचा दुःखेन कर्शिता।  
@@ -435,6 +502,17 @@ Thereupon Bhima's daughter, overwhelmed with grief and almost deprived of reason
 But the king, possessed by Kali, uttered not a word in reply unto his queen of graceful glances, uttering thus her lamentations. And at this, those councillors of state as also the citizens, afflicted with grief and shame, returned to their homes, saying, 'He liveth not.' And, O Yudhishthira, it was thus that Nala and Pushkara gambled together for many months, the virtuous Nala being always worsted.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राज! राजभक्ति पुरस्कृत सर्व पौरजनरू मंत्रिगळन्नॊडगॊंडु निन्नन्नु काणलु बंदु द्वारदल्लि निंतिद्दारॆ. नीनु अवरन्नु काणबेकु!” ऎंदु पुनः पुनः केळिकॊंडळु.
+
+आदरॆ कलियिंद आविष्टनागिद्द राजनु आ रुचिरापांगि सुमध्यमळिगॆ ऎनन्नू हेळलिल्ल.
+
+अनंतर मंत्रिगळ सहित सर्व पुरवासिगळु “अवनु इल्लि इल्लवे इल्ल!” ऎन्नुत्ता दुःखार्त व्रीडितरागि मनॆगळिगॆ तॆरळिदरु.
+
+युधिष्ठिर! ई रीति पुष्कर मत्तु नलन ई द्यूतवु बहळ मासगळु नडॆयितु मत्तु पुण्यश्लोकनु सोलुत्ता बंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजन् पौरजनो द्वारि त्वां दिदृक्षुरवस्थितः।  
@@ -451,6 +529,11 @@ But the king, possessed by Kali, uttered not a word in reply unto his queen of g
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘महाराज! पुरवासी प्रजा राजभक्तिपूर्वक आपसे मिलनेके लिये समस्त मन्त्रियोंके साथ द्वारपर खड़ी है। आप उन्हें दर्शन दें।’ दमयन्तीने इन वाक्योंको बार-बार दुहराया। मनोहर नयनप्रान्तवाली विदर्भ-कुमारी इस प्रकार विलाप करती रह गयी, परंतु कलियुगसे आविष्ट हुए राजाने उससे कोई बाततक न की। तब वे सब मन्त्री और पुरवासी दुःखसे आतुर और लज्जित हो यह कहते हुए अपने-अपने घर चले गये कि ‘यह राजा नल अब राज्यपर अधिक समयतक रहनेवाला नहीं है।’ युधिष्ठिर! पुष्कर और नलकी वह द्यूतक्रीडा कई महीनोंतक चलती रही। पुण्यश्लोक महाराज नल उसमें हारते ही जा रहे थे॥१५—१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि नलद्यूत ऎन्नुव ऐवत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

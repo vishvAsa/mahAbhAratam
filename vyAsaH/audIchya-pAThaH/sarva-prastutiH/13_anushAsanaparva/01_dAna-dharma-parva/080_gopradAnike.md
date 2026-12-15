@@ -14,6 +14,11 @@ title_full = "080 गौओं तथा गोदानकी महिमा"
 
 गौओं तथा गोदानकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+गो मत्तु गोदानद महत्व (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "080 गौओं तथा गोदानकी महिमा"
 <details><summary>Ganguli</summary>
 
 "Vasishtha said, 'Kine are yielders of ghee and milk. They are the sources of ghee and they have sprung from ghee. They are rivers of ghee, and eddies of ghee. Let kine ever be in my house! Ghee is always my heart. Ghee is even established in my navel. Ghee is in every limb of mine. Ghee resides in my mind. Kine are always at my front. Kine are always at my rear. Kine are on every side of my person. I live in the midst of kine!--Having purified oneself by touching water, one should, morning and evening, recite these Mantras every day. By this, one is sure to be cleansed of all the sins one may commit in course of the day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वसिष्ठनु हेळिदनु: “मनुष्यनु सदा प्रातः मत्तु सायंकालगळल्लि आचमन माडि इदन्नु जपिसबेकु: “घृतक्षीरप्रदॆ, घृतयोनी, घृतोद्भवॆ, घृतनदि मत्तु घृतद चिलुमॆ गोवे नीनु सदा नन्न मनॆयल्लिरु. नन्न हृदयदल्लि घृतवु सदा नॆलॆसिरलि. घृतवु नन्न नाभियल्लि प्रतिष्ठितगॊळ्ळलि. घृतवु नन्न सर्व अंगगळल्लिरलि. घृतवु नन्न मनस्सिनल्लि नॆलॆसिरलि. गोवुगळु नित्यवू नन्न ऎदुरिरलि. गोवुगळु नन्न हिंदॆ इरलि. गोवुगळु नन्न सुत्तलू इरलि. नानु गोवुगळ मध्यॆ वासिसुवंतागलि.” इदन्नु प्रतिदिन जपिसुववनु दिनविडी माडिद पापदिंद मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _वसिष्ठजी कहते हैं—_ राजन्! मनु�
 They who make gifts of a thousand kine, departing from this world, proceed to the regions of the Gandharvas and the Apsaras where there are many palatial mansions made of gold and where the celestial Ganga, called the current of Vasu, runs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साविर गोवुगळन्नु दानमाडिदवरु सुवर्ण प्रासादगळिरुव, स्वर्गगंगॆयु हरियुव मत्तु गंधर्व-अप्सरॆयरिरुव स्वर्गलोकक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रासादा यत्र सौवर्णा वसोर्धारा च यत्र सा।  
@@ -101,6 +116,11 @@ They who make gifts of a thousand kine, departing from this world, proceed to th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+साविर गोवुगळन्नु दानमाडिदवरु बॆण्णॆये कॆसरागिरुव, हाले नीरागिरुव मत्तु मॊसरे पाचिसंकुलवागिरुव नदियु हरियुवल्लिगॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नवनीतपङ्काः क्षीरोदा दधिशैवलसंकुलाः ।  
@@ -120,6 +140,11 @@ They who make gifts of a thousand kine, departing from this world, proceed to th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यथाविधियागि नूरु साविर गोवुगळन्नु दानमाडिदवरु परम वृद्धियन्नु हॊंदि गोलोकदल्लि मॆरॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -144,6 +169,11 @@ They who make gifts of a thousand kine, departing from this world, proceed to th
 <details><summary>Ganguli</summary>
 
 Givers of a thousand kine repair thither where run many rivers having milk for their water, cheese for their mire, and curds for their floating moss. That man who makes gifts of hundreds of thousands of kine agreeably to the ritual laid down in the scriptures, attains to high prosperity (here) and great honours in Heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंथह मनुष्यनु तन्न मातापितृगळु ई ऎरडू कडॆय हत्तु-हत्तु पीळिगॆगळ वरॆगिन पितामहरन्नु पुण्यलोकगळिगॆ तलुपिसुत्तानॆ मत्तु तन्न कुलवन्नू उद्धरिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -171,6 +201,13 @@ Givers of a thousand kine repair thither where run many rivers having milk for t
 <details><summary>Ganguli</summary>
 
 Such a man causes both his paternal and maternal ancestors to the tenth degree to attain to regions of great felicity, and sanctifies his whole race. Kine are sacred. They are the foremost of all things in the world. They are verily the refuge of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गोविन समप्रमाणद ऎळ्ळिन गोवन्नु माडि दानमाडुववनु अथवा अष्टे प्रमाणद पानीयवन्नु[^bmr_13_079_79_1] दानमाडुववनु यमलोकदल्लि यावुदे रीतिय यातनॆगळन्नु अनुभविसुवुदिल्ल.
+
+[^bmr_13_079_79_1]: पानीयदाता ऎंब पदक्कॆ जलधेनु ऎंब अनुवादवू इदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +244,11 @@ Such a man causes both his paternal and maternal ancestors to the tenth degree t
 They are the mothers of the very deities. They are verily incomparable. They should be dedicated in sacrifices. When making journeys, one should proceed by their right (i.e., keeping them to one's left).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोवु ऎल्लदक्किंतलू अधिक पवित्रवु. जगत्तिन आधारवु. देवतॆगळ मातॆयु. अदर महिमॆयु अप्रमेयवु. अदन्नु सादरदिंद सन्मानिसबेकु. अदन्नु ऎडभागक्कॆ बिट्टुकॊंडु नडॆयबेकु. समयनोडि अदन्नु सत्पात्रनिगॆ दानमाडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पवित्रमग्र्यं जगतः प्रतिष्ठा  
@@ -236,6 +278,11 @@ They are the mothers of the very deities. They are verily incomparable. They sho
 Ascertaining the proper time, they should be given away unto eligible persons. By giving away a Kapila cow having large horns, accompanied by a calf and a vessel of white brass for milking her, and covered with a piece of cloth, one succeeds in entering, freed from fear, the palace of Yama that is so difficult to enter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उद्द कोडुगळिरुव मत्तु करुविरुव कपिल धेनुवन्नु वस्त्रगळन्नु हॊदिसि हालुकरॆयुव पात्रॆगळॊंदिगॆ दानमाडुववनु यमराजन दुर्गम सभॆयन्नु निर्भयनागि प्रवेशिसबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धेनुं सवत्सां कपिलां भूरिशृंगीं  
@@ -261,6 +308,11 @@ Ascertaining the proper time, they should be given away unto eligible persons. B
 <details><summary>Ganguli</summary>
 
 One should always recite this sacred Mantra, viz.,--Kine are of beautiful form. Kine are of diverse forms. They are of universal form. They are the mothers of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“सुरूपी बहुरूपी विश्वरूपी गोमातॆयु नन्न बळि बरलि” ऎंदु नित्यवू प्रार्थिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -294,6 +346,11 @@ One should always recite this sacred Mantra, viz.,--Kine are of beautiful form. 
 O, let kine approach me!--There is no gift more sacred than the gift of kine. There is no gift that produces more blessed merit. There has been nothing equal to the cow, nor will there be anything that will equal her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोदानक्किंत पुण्यकर दानविल्ल. गोदानदिंद दॊरॆयुव पुण्यदष्टु फलवु इतर दानगळिंद दॊरॆयुवुदिल्ल. मत्तु लोकगळल्लि गोविगिंत विशिष्टवाद बेरॆ जीवियु इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नातः पुण्यतरं दानं नातः पुण्यतरं फलम्।  
@@ -317,6 +374,11 @@ O, let kine approach me!--There is no gift more sacred than the gift of kine. Th
 <details><summary>Ganguli</summary>
 
 With her skin, her hair, her horns, the hair of her tail, her milk, and her fat,--with all these together,--the cow upholds sacrifice. What thing is there that is more useful than the cow?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चर्म, रोम, कोडु, बाल, हालु मत्तु मेधस्सु इवुगळिंद अदु यज्ञवन्नु निर्वहिसुत्तदॆ. आदुदरिंद अदक्किंतलू श्रेष्ठवाद इन्नॊंदु जीववु यावुदिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +406,11 @@ With her skin, her hair, her horns, the hair of her tail, her milk, and her fat,
 Bending my head unto her with reverence, I adore the cow who is the mother of both the Past and the Future, and by whom the entire universe of mobile and immobile creatures is covered. O best of men, I have thus recited to thee only a portion of the high merits of kine. There is no gift in this world that is superior to the gift of trine. There is also no refuge in this world that is higher than kine.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जगत्तिन स्थावरजंगमगळॆल्लवन्नू व्यापिसिरुव आ गोमातॆगॆ शिरसा नमस्करिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यया सर्वमिदं व्याप्तं जगत् स्थावरजंगमम्।  
@@ -365,6 +432,11 @@ Bending my head unto her with reverence, I adore the cow who is the mother of bo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरवर! इदो नानु गोवुगळ गुणवर्णनॆय साहित्यद ऒंदु चिक्क अंशवन्नु मात्र निनगॆ हेळिद्देनॆ. गोदानक्किंत हॆच्चिन याव दानवू इल्ल. मत्तु अदक्कॆ समान बेरॆ याव आश्रयवू इल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +474,13 @@ Bending my head unto her with reverence, I adore the cow who is the mother of bo
 [^g13_13_80_2_n1]: Bhumidah is literally, a giver of land. King Saudasa, the commentator explains, was known by the name of Bhumidah in consequence of his liberality in the matter of giving away land unto the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महर्षि वसिष्ठन ई मातन्नु केळि महात्मा नियतात्मवान् भूमिप सौदासनु “इदु उत्तम पुण्यकार्यवु” ऎंदु योचिसि द्विजरिगॆ अनेक गोवुगळन्नु दानमाडि, पुण्य लोकगळन्नु पडॆदुकॊंडनु.” [^bmr_13_079_79_2]
+
+[^bmr_13_079_79_2]: भोमिदो (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरमिदमिति भूमिदो विचिन्त्य  
@@ -413,6 +492,11 @@ Bending my head unto her with reverence, I adore the cow who is the mother of bo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ महर्षि वसिष्ठके ये वचन सुनकर भूमिदान करनेवाले संयतात्मा महामना राजा सौदासने ‘यह बहुत उत्तम पुण्यकार्य है’ ऐसा सोचकर ब्राह्मणोंको बहुत-सी गौएँ दान दी। इससे उन्हें उत्तम लोकोंकी प्राप्ति हुई॥१७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि गोप्रदानिक ऎन्नुव ऎप्पत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

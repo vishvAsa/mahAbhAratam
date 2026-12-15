@@ -14,6 +14,11 @@ title_full = "032 व्यासजीका अनेक युक्तिय
 
 व्यासजीका अनेक युक्तियोंसे राजा युधिष्ठिरको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रायश्चित्तविधि (1-24)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "032 व्यासजीका अनेक युक्तिय
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Unto king Yudhishthira who still remained speechless and plunged in grief, the island-born Vyasa, that great ascetic, conversant with truths of religion, spoke again."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “शोकिसुत्ता सुम्मने कुळितिद्द राजा युधिष्ठिरनिगॆ धर्मतत्त्वज्ञ तपस्वी कृष्णद्वैपायननु इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राजीवलोचन! प्रजॆगळन्नु पालिसुवुदु राजर धर्म. नित्यवू धर्मवन्नु अनुसरिसुववने लोकदल्लि धर्मद प्रमाणनागिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजानां पालनं धर्मो राज्ञां राजीवलोचन।  
@@ -94,6 +109,11 @@ _व्यासजी बोले—_ कमलनयन युधिष्ठ
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'O thou of eyes like lotus petals, the protection of subjects is the duty of kings. Those men that are always observant of duty regard duty to be all powerful. Do thou, therefore, O king, walk in the steps of thy ancestors. With. Brahmanas, penances are a duty. This is the eternal ordinance of the Vedas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पितृ-पितामहर दारियन्नु अनुसरिसु. ब्राह्मणर नित्य धर्मवेनॆन्नुवुदन्नु वेदवे निश्चयिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +146,11 @@ _व्यासजी बोले—_ कमलनयन युधिष्ठ
 Penances, therefore, O bull of Bharata's race, constitute the eternal duty of Brahmanas. A Kshatriya is the protector of all persons in respect of their duties. That man who, addicted to earthly possessions, transgresses wholesome restraints, that offender against social harmony, should be chastised with a strong hand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! अदर कुरिताद प्रमाणगळु शाश्वतवागि वेददल्लिवॆ. ब्राह्मणद धर्मवॆल्लवन्नू क्षत्रियनु रक्षिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रमाणं ब्राह्मणानां शाश्वतं भरतर्षभ।  
@@ -145,6 +170,11 @@ Penances, therefore, O bull of Bharata's race, constitute the eternal duty of Br
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव मनुष्यनु विषयासक्तनागि ब्राह्मणर धर्मवन्नु उल्लंघिसुत्तानॆयो अंथह लोकयात्राविघातकनन्नु क्षत्रियनु ऎरडु बाहुगळिंदलू दमनमाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +200,11 @@ Penances, therefore, O bull of Bharata's race, constitute the eternal duty of Br
 <details><summary>Ganguli</summary>
 
 That insensate person who seeks to transgress authority, be he an attendant, a son, or even a saint, indeed,--all men of such sinful nature, should by every means be chastised or even killed. That king who conducts himself otherwise incurs sin. He who does not protect morality when it is being disregarded is himself a trespasser against morality.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोहवशनागि यारु प्रमाणविरुव धर्मवन्नु प्रमाणविल्लद्दु ऎंदु साधिसुत्तानॆयो अवनु सेवकने आगिरलि, मगने आगिरलि, तपस्विये आगिरलि, अथवा बेरॆ यारे आगिरलि, सर्व उपायगळिंद आ पापियन्नु दमनमाडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +239,11 @@ That insensate person who seeks to transgress authority, be he an attendant, a s
 The Kauravas were trespassers against morality. They have, with their followers, been slain by thee. Thou hast been observant of the duties of thy own order. Why then, O son of Pandu, dost thou indulge in such grief?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदक्कॆ विरुद्धवागि नडॆदुकॊळ्ळुव राजनु दोषवन्नु हॊंदुत्तानॆ. नशिसिहोगुत्तिरुव धर्मवन्नु याव राजनु रक्षिसुवुदिल्लवो अवनू कूड धर्महंतकनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतोऽन्यथा वर्तमानो राजा प्राप्नोति किल्बिषम् ॥ ७ ॥  
@@ -235,6 +275,11 @@ The Kauravas were trespassers against morality. They have, with their followers,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! स्वधर्मदल्लि नडॆदुकॊळ्ळुत्तिद्द नीनु धर्महंतकरन्नु अवर अनुयायिगळॊंदिगॆ संहरिसिद्दीयॆ. इदक्कॆ एकॆ शोकिसुत्तिरुवॆ? राजनु तन्न शत्रुगळन्नु संहरिसबेकु मत्तु प्रजॆगळन्नु धर्मपूर्वकवागि रक्षिसबेकु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +324,11 @@ The king should slay those that deserve death, make gifts to persons deserving o
 "Yudhishthira said, 'I do not doubt the words that fall from thy lips, O thou of great ascetic merit!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “तपोधन! सर्वधर्मगळन्नु तिळिदिरुववरल्लि श्रेष्ठ! नीनु समग्र धर्मगळन्नू प्रत्यक्षवागि कंडिरुवॆ. नीवु हेळुव मातिनल्लि ननगॆ स्वल्पवू शंकॆयिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तेऽभिशंके वचनं यद् ब्रवीषि तपोधन।  
@@ -302,6 +352,11 @@ _युधिष्ठिर बोले—_ सम्पूर्ण धर्
 <details><summary>Ganguli</summary>
 
 Everything appertaining to morality and duty is well known to thee, O foremost of all persons conversant with morality and duty! I have, however, for the sake of kingdom, caused many persons to be slain! Those deeds, O Brahmana, are burning and consuming me!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! राज्यद कारणदिंदागि नानु अवध्यराद अनेकरन्नु संहरिसिद्देनॆ. ई अकार्यदिंदले नानु सुडुत्तिद्देनॆ. तपिसुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +394,11 @@ Everything appertaining to morality and duty is well known to thee, O foremost o
 "Vyasa said, 'O Bharata, is the Supreme Being the doer, or is man the doer? Is everything the result of Chance in the world, or are the fruits that we enjoy or suffer, the results of (previous) action?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “भारत! आगिहोदुदक्कॆ ईश्वरने कर्तनिरबहुदु अथवा पुरुषने कर्तनिरबहुदु. अदु आकस्मिकवागि आदुदागिरबहुदु अथवा माडिद कर्मगळ फलवे आगिरबहुदु ऎंदु स्मृतिगळु हेळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईश्वरो वा भवेत् कर्ता पुरुषो वापि भारत।  
@@ -367,6 +427,11 @@ _व्यासजीने कहा—_ भरतनन्दन! जो ल�
 <details><summary>Ganguli</summary>
 
 If man, O Bharata, does all acts, good or bad, being urged thereto by the Supreme Being, then the fruits of those acts should attach to the Supreme being himself. If a person cuts down, with an axe, a tree in forest, it is the person that incurs the sin and not the axe by any means.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! ईश्वरन नियोगदंतॆये मनुष्यनु ऒळ्ळॆय-कॆट्ट कर्मगळन्नु माडुत्तानॆ. वनदल्लि कॊडलियिंद मरवन्नु कडियुव मनुष्यनिगॆ पाप तगलुवुदे हॊरतु कॊडलिगॆ ऎंदू पापवु तगलुवुदिल्ल. अदरंतॆ पुरुषनु माडिद कर्मगळ फलगळॆल्लवू ईश्वरनिगे सल्लुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -425,6 +490,11 @@ If man, O Bharata, does all acts, good or bad, being urged thereto by the Suprem
 Or, if it be said that, the axe being only the material cause, the consequence of the act (of cutting) should attach to the animate agent (and not to the inanimate tool), then the sin may be said to belong to the person that has made the axe. This, however, can scarcely be true. If this be not reasonable, O son of Kunti, that one man should incur the consequence of an act done by another, then, guided by this, thou shouldst throw all responsibility upon the Supreme Being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा कॊडलियन्नु तयारिसिद पुरुषने अदन्नु हिडिदवन कर्मगळ फलवन्नु पडॆयुत्तानॆ ऎन्नबहुदल्लवे?57
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा तदुपादानात् प्राप्नुयात् कर्मणः फलम्।  
@@ -449,6 +519,11 @@ Or, if it be said that, the axe being only the material cause, the consequence o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! आदरॆ ऒब्बनु माडिद कार्यक्कॆ मत्तॊब्बनन्नु हॊणॆगारनन्नागिसुवुदु सरियल्ल. आदुदरिंद कर्मगळ फलगळन्नु ईश्वरनल्लिये इरिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +553,11 @@ Or, if it be said that, the axe being only the material cause, the consequence o
 <details><summary>Ganguli</summary>
 
 If, again, man be himself the agent of all his acts virtuous and sinful, then Supreme Director there is none, and, therefore, whatever thou hast done cannot bring evil consequences on thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा पुरुषने शुभाशुभ कर्मगळ कर्तनॆंदुकॊंडरू ईग नीनु माडिदुदु अशुभकर्मवॆंदु तिळिदुकॊळ्ळबेकागिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +590,11 @@ If, again, man be himself the agent of all his acts virtuous and sinful, then Su
 No one, O king, can ever turn away from that which is destined.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऎंदू यारू विधिनियमवन्नु उल्लंघिसि कार्यगळन्नु माडुवुदिल्ल. आदुदरिंद कॊडलियन्नु तयारिसिदवनिगू कॊडलियन्नु हिडिदु वृक्षवन्नु कत्तरिसिद पुरुषनिगू पापविल्लवॆंदु तिळियबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि कश्चित् क्वचिद् राजन् दिष्टं प्रतिनिवर्तते।  
@@ -534,6 +619,11 @@ No one, O king, can ever turn away from that which is destined.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ऒंदु वेळॆ लोकवु आकस्मिकवागि अथवा स्वाभाविकवागिये नडॆयुत्तदॆ ऎंदु तिळिदुकॊंडरू हिंदिन कर्मगळल्लियू मुंदॆ माडुव कर्मगळल्लियू अशुभवॆन्नुवुदु एनू इल्ल58.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -563,6 +653,11 @@ No one, O king, can ever turn away from that which is destined.
 <details><summary>Ganguli</summary>
 
 If, again, Destiny be the result of the acts of former lives, then no sin can attach to one in this life even as the sin of cutting down a tree cannot touch the maker of the axe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग लोकदल्लि शुभ-पाप कर्मगळ निर्णयविदॆ. इदक्कागिये लोकदल्लि राजन दंडवु सदा सिद्धवागिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -595,6 +690,13 @@ If, again, Destiny be the result of the acts of former lives, then no sin can at
 <details><summary>Ganguli</summary>
 
 If thou thinkest it is chance only that acts in the world, then such an act of destruction could never happen nor will ever happen. If it is necessary to ascertain what is good and what is evil in the world, attend to the scriptures. In those scriptures it has been laid down that kings should stand with the rod of chastisement uplifted in their hands. I think, O Bharata, that acts, good and bad, are continually revolving here as a wheel, and men obtain the fruits of those acts, good or bad, that they do. One sinful act proceeds from another. Therefore, O tiger among kings, avoid all evil acts and do not thus set thy heart upon grief. Thou shouldst adhere, O Bharata, to the duties, even if reproachable, of thy own order. This self-destruction, O king, does not look well in thee. Expiations, O king, have been ordained for (evil) acts. He that is alive can perform them, but he that dies fails in their performance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगिद्दरू लोकदल्लि शुभाशुभकर्मगळु चक्रदंतॆ सुत्तुत्तले इरुत्तवॆ. आ कर्मगळिगॆ तक्कंतॆ कर्मगळन्नु माडिदवरु शुभाशुभ फलगळन्नु पडॆयुत्तारॆंदु नन्न अभिप्राय.
+
+राजशार्दूल! शुभकर्मगळिगॆ फलवु निश्चय. इदे सत्यवागिरुवाग नीनु मनस्सिन शोकवन्नु त्यजिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -634,6 +736,11 @@ If thou thinkest it is chance only that acts in the world, then such an act of d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! स्वधर्मदल्लि नडॆदुकॊळ्ळुववनिगू अपवादवॆन्नुवुदु इद्दे इरुत्तदॆ. ई रीतिय आत्मपरित्यागवु निनगॆ शोभिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वधर्मे वर्तमानस्य सापवादेऽपि भारत।  
@@ -662,6 +769,11 @@ If thou thinkest it is chance only that acts in the world, then such an act of d
 <details><summary>Ganguli</summary>
 
 Therefore, O king without laying down thy life, perform those expiatory acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! ऎल्ल कर्मगळिगू प्रायश्चित्तवॆन्नुवुदु इद्दे इदॆ. शरीरविद्दवनु ई प्रायश्चित्तगळन्नु माडिकॊळ्ळबहुदु. शरीरवन्नु त्यजिसुवुदु पराभवहॊंदिदंतॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -702,6 +814,11 @@ If thou dost not perform them thou mayst have to repent in the next world.' [^g1
 [^g12_12_32_4_n4]: The manner in which this great battle has been brought about shows evidence of design and not mere Chance. Nilakantha reads hatam which is evidently wrong. There can be no doubt that the correct reading is hatham.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! नीनु जीवितनागिद्दरॆ प्रायश्चित्तवन्नु माडिकॊळ्ळबहुदु. प्रायश्चित्तगळन्नु माडिकॊळ्ळदे मरणहॊंदिदरॆ नीनु लोकांतरगळल्लियू परितपिसबेकागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् राजन् जीवमानस्त्वं प्रायश्चित्तं करिष्यसि।  
@@ -711,6 +828,11 @@ If thou dost not perform them thou mayst have to repent in the next world.' [^g1
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतवंशी नरेश! यदि जीवित रहोगे तो उन कर्मोंका प्रायश्चित्त कर लोगे और यदि प्रायश्चित्तके बिना ही मर गये तो परलोकमें तुम्हें संतप्त होना पड़ेगा॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि प्रायश्चित्तविधि ऎन्नुव मूवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

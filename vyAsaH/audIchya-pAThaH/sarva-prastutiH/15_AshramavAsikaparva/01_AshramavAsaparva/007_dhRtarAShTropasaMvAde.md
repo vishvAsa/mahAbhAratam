@@ -14,6 +14,11 @@ title_full = "007 युधिष्ठिरको धृतराष्ट्�
 
 युधिष्ठिरको धृतराष्ट्रके द्वारा राजनीतिका उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनिगॆ धृतराष्ट्रन उपदेश (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "007 युधिष्ठिरको धृतराष्ट्�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O lord of Earth, I shall do as thou biddest me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “राजसत्तम! युधिष्ठिर! संधि मत्तु युद्धगळ विषयगळल्लि ऎरडु कारणगळन्नू, मूरु विधद उपायगळन्नू, अनेक प्रकारगळन्नू तिळिदुकॊंडिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _धृतराष्ट्रने कहा—_ नृपश्रेष्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! निन्नदे बलाबलगळन्नु तिळिदुकॊंडु शत्रुवु निनगिंतलू बलिष्टनागिद्दरॆ गौरविसबेकु. तुष्टपुष्ट सेनॆयुळ्ळवनु बलशालि ऎन्नुवुदन्नु नॆनपिनल्लिट्टुकॊंडिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -79,6 +94,11 @@ _धृतराष्ट्रने कहा—_ नृपश्रेष्�
 O foremost of kings, I should be further instructed by thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! संधिय कालदल्लि विपरीत नियमगळन्नु विधिसुत्तारॆ. अनिवार्यवागि बलिष्टनॊडनॆ युद्धमाडबेकागि बंदाग पलायनमाडुवुदे सूक्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पर्युपासनकाले तु विपरीतं विधीयते।  
@@ -98,6 +118,11 @@ O foremost of kings, I should be further instructed by thee.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग शत्रुगळिगॆ व्यसनगळन्नुंटुमाडबेकु मत्तु अवरल्लि बिरुकन्नुंटुमाडबेकु. कर्शन, भीषण मत्तु बहुविनाशी युद्ध – इवुगळन्नू बळसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -122,6 +147,11 @@ O foremost of kings, I should be further instructed by thee.
 <details><summary>Ganguli</summary>
 
 Bhishma has ascended to Heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शास्त्रविशारद नृपतियु युद्धक्कॆ हॊरडुव मॊदलु तन्न मत्तु शत्रुविन मूरु शक्तिगळ कुरितु योचिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +179,11 @@ Bhishma has ascended to Heaven.
 The slayer of Madhu has departed (for Dwaraka). Vidura and Sanjaya also will accompany thee to the forest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! उत्साहशक्ति, प्रभुशक्ति मत्तु मंत्रशक्ति इवुगळिंद संपन्ननाद राजनु शत्रुविन मेलॆ आक्रमणिसबहुदु. ई मूरू शक्तिगळु इल्लदिद्दरॆ आक्रमिसलु होगबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्साहप्रभुशक्तिभ्यां मन्त्रशक्त्या च भारत।  
@@ -174,6 +209,11 @@ The slayer of Madhu has departed (for Dwaraka). Vidura and Sanjaya also will acc
 Who else, therefore, than thee will teach me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विजयवन्नु अपेक्षिसुव राजनु सैन्यबल, धनबल, मित्रबल, अरण्यद बल, सेवकर बल मत्तु शिल्पिगळ बल इवुगळन्नु संग्रहिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आददीत बलं राजा मौलं मित्रबलं तथा।  
@@ -193,6 +233,11 @@ Who else, therefore, than thee will teach me?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवुगळल्लि मित्रबल मत्तु धनबलगळु विशिष्टवादवुगळु. शिल्पिबल मत्तु वेतनवन्नु कॊट्टु इट्टुकॊंडिरुव सेनॆगळु समान ऎंदु नन्न अभिप्राय.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -217,6 +262,11 @@ Who else, therefore, than thee will teach me?
 <details><summary>Ganguli</summary>
 
 Those instructions which thou imparted today, desirous of doing good to me, I shall certainly follow, O lord of Earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! चारबल मत्तु भृत्यबलगळु परस्पर समनागिये इरुत्तवॆ. अनेक वर्षगळिगॊम्मॆ युद्धकालवु सन्निहितवागुवुदरिंद राजनु ई ऎल्ल विषयगळन्नू तिळिदुकॊंडिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +294,11 @@ Those instructions which thou imparted today, desirous of doing good to me, I sh
 Be thou assured of this, O king.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! कौरव्य! बहुरूपी आपत्तुगळन्नु तिळिदुकॊंडिरबेकु. अवुगळन्नु प्रत्येक प्रत्येकवागि हेळुवॆनु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आपदश्चापि बोद्धव्या बहुरूपा नराधिप।  
@@ -263,6 +318,11 @@ Be thou assured of this, O king.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पांडुनंदन! आपत्तिन विकल्पगळु बहळ. नृपनु साम-दानादि उपायगळिंद अवुगळन्नु सदा उपशमनगॊळिसुत्तिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +344,11 @@ Be thou assured of this, O king.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+परंतप! देश-कालगळ अनुकूलतॆगळन्नु विवेचिसि आरु राजबलगळिंद कूडिरुव, आत्मगुणगळ बलदिंदलू इरुव राजनु विजययात्रॆयन्नु कैगॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यात्रां गच्छेद् बलैर्युक्तो राजा सद्भिः परंतप।  
@@ -303,6 +368,11 @@ Be thou assured of this, O king.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हृष्ट-पुष्ट सेनॆयन्नु पडॆदिरुव राजनु दुर्बलनागिरदिद्दरॆ युद्धक्कॆ योग्यवल्लद ऋतुविनल्लियू शत्रुविनॊडनॆ युद्धमाडबल्लनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +395,11 @@ Be thou assured of this, O king.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनादवनु शत्रुविन विनाशक्कागि बत्तळिकॆगळे बंडॆगळंतिरुव, कुदुरॆ-रथगळे प्रवाहरूपदल्लिरुव, ध्वजगळॆंब वृक्षगळिंद कूडिद तीरप्रदेशवाद, पदाति-गजसेनॆगळे कॆसरिन रूपदल्लिरुव नदियन्नु हरिय बिडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +428,11 @@ Be thou assured of this, O king.'
 "Vaisampayana continued, 'Thus addressed by king Yudhishthira the just, of great intelligence, the royal sage, Dhritarashtra, O chief of the Bharatas, wished to obtain the king's permission (about his retirement to the forest).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! विभो! आग युक्तियन्नुपयोगिसि सेनॆयन्नु शकट, पद्म अथवा वज्र व्यूहगळल्लि रचिसबेकु. शुक्रन वेद शास्त्रदल्लि इदर कुरितु हेळल्पट्टिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपपत्त्या शकटं पद्मवज्रं च भारत।  
@@ -372,6 +452,11 @@ Be thou assured of this, O king.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुप्तचारर मूलक शत्रुसैन्यद बलाबलगळन्नु तिळिदुकॊंडु, तन्न सैन्यद बलवन्नू परीक्षिसिकॊंडु, तन्न भूमियल्लागली शत्रुविन भूमियल्लागली युद्धवन्नु आरंभिसबेकु. राजनु पारितोषकगळ मूलक सैनिकरन्नु संतुष्टिगॊळिसबेकु. सैन्यक्कॆ बलिष्ठरादवरन्नु सेरिसिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +483,11 @@ Be thou assured of this, O king.'
 And he said, 'Cease, O son, great has been my toil.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न बलाबलगळन्नु चॆन्नागि तिळिदुकॊंड नंतर शत्रुविनॊडनॆ साम-दानादि उपायगळिंद संधियन्नादरू माडिकॊळ्ळबहुदु अथवा युद्धवन्नादरू माडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलं प्रसादयेद् राजा निक्षिपेद् बलिनो नरान्।  
@@ -417,6 +507,11 @@ And he said, 'Cease, O son, great has been my toil.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! सर्वथा ई शरीरवन्नु रक्षिसिकॊळ्ळबेकु. ई शरीरद मूलकवे इहलोक परलोकगळॆरडरल्लियू तनगॆ श्रेयस्सन्नु साधिसिकॊळ्ळुवुदु राजन कर्तव्यवागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +533,11 @@ And he said, 'Cease, O son, great has been my toil.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! ई शुभ मातुगळंतॆ ई लोकदल्लि यारु प्रजॆगळन्नु धर्मदिंद पालिसुत्तारो अवरु मरणानंतर स्वर्गवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतन्महाराज राजा सम्यक् समाचरन्।  
@@ -457,6 +557,11 @@ And he said, 'Cease, O son, great has been my toil.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! मगू! इह-परगळल्लियू सुखवन्नु हॊंदलु नीनु हीगॆ नित्यवू प्रजाहितदल्लिये वर्तिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -478,6 +583,11 @@ And he said, 'Cease, O son, great has been my toil.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! भीष्म, कृष्ण मत्तु विदुररु निनगॆ ई मॊदले हेळिद्दारॆ. निन्न मेलिन प्रीतियिंद नानू कॆलवु विषयगळन्नु हेळुवुदु अवश्यवॆंदु भाविसि हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मेण सर्वमुक्तोऽसि कृष्णेन विदुरेण च।  
@@ -497,6 +607,11 @@ And he said, 'Cease, O son, great has been my toil.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूरिदक्षिण! इवॆल्लवन्नू यथान्यायवागि माडु. इदरिंद नीनु प्रजॆगळिगू प्रियनागुवॆ मत्तु स्वर्गद सुखवन्नू पडॆयुवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -518,6 +633,11 @@ And he said, 'Cease, O son, great has been my toil.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+साविर अश्वमेधवन्नु माडुव राजनिगॆ लभिसुव फलवू धर्मदिंद प्रजॆगळन्नु रक्षिसुववनिगॆ लभिसुव फलवू ऒंदे आगिरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अश्वमेधसहस्रेण यो यजेत् पृथिवीपतिः।  
@@ -527,6 +647,11 @@ And he said, 'Cease, O son, great has been my toil.'
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो राजा एक हजार अश्वमेध-यज्ञोंका अनुष्ठान करता है अथवा दूसरा जो नरेश धर्मपूर्वक प्रजाका पालन करता है, उन दोनोंको समान फल प्राप्त होता है॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि धृतराष्ट्रोपदेश ऎन्नुव हन्नॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

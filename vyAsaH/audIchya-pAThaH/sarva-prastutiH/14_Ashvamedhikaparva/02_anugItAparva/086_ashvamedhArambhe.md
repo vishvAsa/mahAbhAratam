@@ -14,6 +14,11 @@ title_full = "086 राजा युधिष्ठिरका भीमसे
 
 राजा युधिष्ठिरका भीमसेनको राजाओंकी पूजा करनेका आदेश और श्रीकृष्णका युधिष्ठिरसे अर्जुनका संदेश कहना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु युधिष्ठिरनिगॆ अर्जुननित्त संदेशवन्नु तिळिसिदुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "086 राजा युधिष्ठिरका भीमसे
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Beholding those kings--lords of Earth--all conversant with the Vedas, arrive, king Yudhishthira, addressing Bhimasena, said,--'O chief of men, let proper honours be paid to these kings who have come (to my sacrifice), for these foremost of men are all worthy of the highest honours.' Thus addressed by king Yudhishthira of great fame Pandu's son Bhimasena of mighty energy did as he was enjoined, assisted by the twins.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “वेदविद राजरू पृथ्वीश्वररू आगमिसिरुवुदन्नु नोडि राजा युधिष्ठिरनु भीमसेननिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“इल्लिगॆ आगमिसिरुव नरव्याघ्र जगदीश्वररॆल्लरू पूजिसल्पडलि! ई नरेश्वररु पूजार्हरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपयाता नरव्याघ्रा य एते पृथिवीश्वराः।  
@@ -78,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! महातेजस्वि भीमसेननु नकुल-सहदेवरॊंदिगॆ यशस्वि नरेंद्रनु हेळिदंतॆये माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +124,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 The foremost of all men, viz., Govinda, came there, accompanied by the Vrishnis, and with Valadeva in the van. He was accompanied by Yuyudhana and Pradyumna and Gada, and Nisatha and Samvo and Kritavarman.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सर्वप्राणधारिगळल्लि श्रेष्ठनाद गोविंदनु धर्मज बलदेवनन्नु मुंदॆमाडिकॊंडु युयुधान सात्यकि, प्रद्युम्न, गद, निशठ, सांब मत्तु कृतवर्मरॊंदिगॆ अल्लिगॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +158,11 @@ The foremost of all men, viz., Govinda, came there, accompanied by the Vrishnis,
 The mighty car-warrior Bhima offered them the most reverential worship. Those princes then entered the palaces, adorned with gems, that were assigned to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभुज भीमनु अवरिगॆ कूड परम पूजॆयन्नु माडिदनु. आ नरर्षभरु रत्नखचित अरमनॆगळन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषामपि परां पूजां चक्रे भीमो महारथः।  
@@ -156,6 +186,11 @@ The mighty car-warrior Bhima offered them the most reverential worship. Those pr
 <details><summary>Ganguli</summary>
 
 At the end of a conversation he had with Yudhishthira, the slayer of Madhu referred to Arjuna who had been emaciated in consequence of many fights. The son of Kunti repeatedly asked Krishna, that chastiser of foes, about Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन समीपदल्लि मातनाडुत्तिद्द मधुसूदननु कॊनॆयल्लि बहुसंग्रामगळिंद कृशनागिरुव अर्जुनन कुरितु मातनाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +218,11 @@ At the end of a conversation he had with Yudhishthira, the slayer of Madhu refer
 Unto Dharma's son, the lord of all the universe began to speak about Jishnu, the son of Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धर्मराज कौंतेयनु अरिंदम सहोदर जिष्णुविन कुरितु पुनः पुनः केळलु जगत्पति कृष्णनु अवनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं पप्रच्छ कौन्तेयः पुनः पुनररिंदमम्।  
@@ -206,6 +246,11 @@ Unto Dharma's son, the lord of all the universe began to speak about Jishnu, the
 <details><summary>Ganguli</summary>
 
 'O king, a confidential agent of mine residing in Dwaraka came to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नृप! ननगॆ आप्तनाद मत्तु द्वारकॆयल्लिये वासिसुत्तिद्द पुरुषनोर्वनु ननगॆ पांडवश्रेष्ठ अर्जुननु अनेक संग्रामगळल्लि होराडि कृशनागिरुवनॆंदु ननगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +284,11 @@ Unto Dharma's son, the lord of all the universe began to speak about Jishnu, the
 He had seen Arjuna, that foremost of Pandu's sons. Indeed, the latter has been very much emaciated with the fatigue of many battles. O puissant monarch, that agent of mine informed me that the mighty-armed hero is very near to us. Do thou set thyself to accomplish thy Horse-sacrifice.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! कौंतेय! आ महाबाहुवु समीपदल्लिये इरुवनॆंदू अवनु ननगॆ हेळिदनु. अश्वमेधद सिद्धिगागि माडबेकाद कार्यगळन्नु माडु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समीपे च महाबाहुमाचष्ट च मम प्रभो।  
@@ -262,6 +312,11 @@ He had seen Arjuna, that foremost of Pandu's sons. Indeed, the latter has been v
 <details><summary>Ganguli</summary>
 
 Thus addressed, king Yudhishthira the just, said unto him,--'By good luck, O Madhava, Arjuna comes back safely. I desire to ascertain from thee, O delighter of the Yadavas, what has been said in this matter by that mightiest of heroes among the song of Pandu.' Thus addressed by king Yudhishthira the just, the lord of the Vrishnis and the Andhakas, that foremost of eloquent men, said these words unto that monarch of righteous soul,--'My agent, recollecting the words of Partha, reported them thus to me, O great king,--Yudhishthira, O Krishna, should be told these words of mine when the time comes. O chief of the Kauravas. many kings will come (to thy sacrifice). When they arrive, high honours should be paid unto them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ प्रतियागि धर्मराज युधिष्ठिरनु इंतॆंदनु: “माधव! सौभाग्यवशात् जिष्णुवु कुशलनागिये हिंदिरुगुत्तिद्दानॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +344,11 @@ Thus addressed, king Yudhishthira the just, said unto him,--'By good luck, O Mad
 This would, indeed, be worthy for us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यदुनंदन! पांडवर बलाग्रणियु एनादरू संदेशवन्नु कळुहिसिद्दरॆ अदन्नु निन्निंद केळ बयसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदिदं संदिदेशास्मिन् पाण्डवानां बलाग्रणीः।  
@@ -314,6 +374,11 @@ This would, indeed, be worthy for us.
 O giver of honours, the king should further be informed at my request that he should do what is necessary for preventing a carnage similar to what took place at the time of presenting the Arghya (on the occasion of the Rajasuya-sacrifice). Let Krishna also approve of this. Let not.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! हीगॆ हेळलु वृष्णि-अंधकर पति वाग्मियु धर्मात्म युधिष्ठिरनिगॆ उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो धर्मराजेन वृष्ण्यन्धकपतिस्तदा ।  
@@ -333,6 +398,11 @@ O giver of honours, the king should further be informed at my request that he sh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाराज! आ पुरुषनु ननगॆ “कृष्ण! सकालदल्लि अर्जुनन ई मातन्नू युधिष्ठिरनिगॆ तिळिसबेकु” ऎंदु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -354,6 +424,11 @@ O giver of honours, the king should further be informed at my request that he sh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“ऎल्ल कडॆगळिंद राजरु कौरवर कडॆ बरुत्तिद्दारॆ. अवरल्लि ऒब्बॊब्बरन्नू यथोचितावागि सत्करिसुवुदु नम्म कर्तव्यवागिदॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आगमिष्यन्ति राजानः सर्वे वै कौरवर्षभ।  
@@ -373,6 +448,11 @@ O giver of honours, the king should further be informed at my request that he sh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मानद! इदर नंतर “राजसूय यागद अर्घ्यप्रदानद समयदल्लि नडॆद दुर्घटनॆयु पुनः उंटागबारदु” ऎंब विज्ञापनॆयन्नू अवनु नन्नल्लि माडिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -405,6 +485,11 @@ O giver of honours, the king should further be informed at my request that he sh
 O king, through the ill-feeling of kings, the people be slaughtered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“आ राजनु इदन्ने माडबेकागिदॆ. अदक्कॆ निन्न बॆंबलवू बेकु. राजर परस्पर द्वेषदिंद पुनः प्रजॆगळु विनाशहॊंदबारदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्तुमर्हति तद् राजा भवांश्चाप्यनुमन्यताम्।  
@@ -428,6 +513,11 @@ O king, through the ill-feeling of kings, the people be slaughtered.
 <details><summary>Ganguli</summary>
 
 My man further reported, O king, these words of Dhananjaya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपते! कौंतेय! इदक्कू हॊरतागि आ पुरुषनु धनंजयन अन्य संदेशवन्नू हेळिदनु. अदन्नु हेळुत्तेनॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -455,6 +545,11 @@ My man further reported, O king, these words of Dhananjaya.
 Listen as I repeat them, 'O monarch, the ruler of Manipura, my dear son Vabhruvahana, will come at the sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नम्म यज्ञक्कॆ मणिपूरद नृपति नन्न प्रीतिय मग महातेजस्वि बभ्रुवाहननु बरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपायास्यति यज्ञं नो मणिपूरपतिर्नृपः।  
@@ -478,6 +573,11 @@ Listen as I repeat them, 'O monarch, the ruler of Manipura, my dear son Vabhruva
 <details><summary>Ganguli</summary>
 
 Do thou honour him duly for my sake. O puissant one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! अवनु नन्न भक्तनू नन्नल्लि नित्यवू अनुरक्तनागिरुवुदरिंद ननगोस्करवागि नीनु अवनन्नु विधिवत्तागि गौरविसबेकु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -511,6 +611,11 @@ Do thou honour him duly for my sake. O puissant one.
 He is always attached and deeply devoted to me.'--Hearing these words, king Yudhishthira the just, approved of them and said as follows.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु केळि धर्मराज युधिष्ठिरनु आ वाक्यवन्नु अभिनंदिसुत्ता हीगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतद् वचनं श्रुत्वा धर्मराजो युधिष्ठिरः।  
@@ -520,6 +625,11 @@ He is always attached and deeply devoted to me.'--Hearing these words, king Yudh
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनका यह संदेश सुनकर धर्मराज युधिष्ठिरने उसका हृदयसे अभिनन्दन किया और इस प्रकार कहा॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अश्वमेधारंभ ऎन्नुव ऎंभत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

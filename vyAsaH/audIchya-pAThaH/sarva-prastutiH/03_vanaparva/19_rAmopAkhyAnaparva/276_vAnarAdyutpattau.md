@@ -14,6 +14,11 @@ title_full = "276 देवताओंका ब्रह्माजीके 
 
 देवताओंका ब्रह्माजीके पास जाकर रावणके अत्याचारसे बचानेके लिये प्रार्थना करना तथा ब्रह्माजीकी आज्ञासे देवताओंका रीछ और वानरयोनिमें संतान उत्पन्न करना एवं दुन्दुभी गन्धर्वीका मन्थरा बनकर आना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देवतॆगळु, सिद्धरु, महर्षिगळु ब्रह्मन शरणु होगलु विष्णुवु अवतरिसि रावणनन्नु वधिसुव कार्यवन्नु माडुवनॆंदू, देवतॆगळू कूड अवतरिसि अवनिगॆ सहाय माडबेकॆंदु हेळुवुदु (1-7). देव-गंधर्वर अंशावतरण (8-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "276 देवताओंका ब्रह्माजीके 
 <details><summary>Ganguli</summary>
 
 "Markandeya said, 'Then the Brahmarshis, the Siddhas and the Devarshis, with Havyavaha as their spokesman, sought the protection of Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग ब्रह्मर्षिगळु, सिद्धरु मत्तु देव राजर्षिगळु हव्यवाहननन्नु मुंदिट्टुकॊंडु ब्रह्मन शरणु होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,13 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>Ganguli</summary>
 
 And Agni said, 'That powerful son of Visrava, the Ten-headed cannot be slain on account of thy boon! Endued with great might he oppresseth in every possible way the creatures of the earth. Protect us, therefore, O adorable one! There is none else save thee to protect us!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु हेळिदनु: “विश्रवसन मग महाबलशाली दशग्रीवनन्नु नीनु हिंदॆ वरदानदिंद अवध्यनन्नागि माडिद्दीयॆ.
+
+ईग आ महाबलनु सर्व प्रजॆगळन्नू द्वेषकार्यगळिंद बाधिसुत्तिद्दानॆ. भगवन्! अवनिंद नम्मन्नु रक्षिसु! बेरॆ याव रक्षकनन्नू नावु तिळियॆवु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -122,6 +139,11 @@ _अग्निदेव बोले—_ भगवन्! आपने पह�
 "Brahma said, 'O Agni, he cannot be conquered in battle by either the gods or the Asuras! I have already ordained that which is needful for that purpose. Indeed his death is near!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “विभावसो! युद्धदल्लि अवनन्नु गॆल्ललु देवासुररिगू साध्यविल्ल. आदरू इवन निग्रहक्कॆंदु कार्यवु विहितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न स देवासुरैः शक्यो युद्धे जेतुं विभावसो।  
@@ -145,6 +167,11 @@ _ब्रह्माजीने कहा—_ अग्ने! देवत�
 <details><summary>Ganguli</summary>
 
 Urged by me, the four-headed God hath already been incarnate for that object. Even Vishnu, that foremost of smiters will achieve that object!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदक्कागिये नन्न नियोगदंतॆ अवतारवन्नु तळॆदिरुव प्रहरिगळल्लि श्रेष्ठ चतुर्भुज विष्णुवु इदे कार्यवन्नु माडुत्तानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -177,6 +204,11 @@ Urged by me, the four-headed God hath already been incarnate for that object. Ev
 "Markandeya continued, 'Then the Grandsire also asked Sakra, in their presence, 'Be thou, with all the celestials, born on earth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “अवर सन्निधियल्लि पितामहनु ई वाक्यवन्नु हेळिदनु: “सर्वदेवगणगळॊंदिगॆ महीतलदल्लि अवतरिसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहस्ततस्तेषां संनिधौ शक्रमब्रवीत् ।  
@@ -200,6 +232,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>Ganguli</summary>
 
 And beget ye on monkeys and bears, heroic sons possessed of great strength and capable of assuming any form at will as allies of Vishnu!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विष्णुविन सहायक्कागि करडिगळल्लि मत्तु वानररल्लि ऎल्लरू वीररू, कामरूपिगळू मत्तु बलान्वितरू आद मक्कळन्नु हुट्टिसिरि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -233,6 +270,11 @@ And beget ye on monkeys and bears, heroic sons possessed of great strength and c
 And at this, the gods, the Gandharvas and the Danavas quickly assembled to take counsel as to how they should be born on earth according to their respective parts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देव, गंधर्व, दानवरु ऎल्लरू संतोषदिंद भाग भागवागि भूमियल्लि अवतरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भागानुभागेन देवगन्धर्वपन्नगाः ।  
@@ -264,6 +306,11 @@ And at this, the gods, the Gandharvas and the Danavas quickly assembled to take 
 And in their presence the boon-giving god commanded a Gandharvi, by name Dundubhi saying, 'Go there for accomplishing this object!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर ऎदुरिनल्लिये वरद देवनु देवकार्यसिद्धिगागि दुंदुभी ऎंब हॆसरिन गंधर्विगॆ आदेशवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां समक्षं गन्धर्वीं दुन्दुभीं नाम नामतः।  
@@ -287,6 +334,11 @@ And in their presence the boon-giving god commanded a Gandharvi, by name Dundubh
 <details><summary>Ganguli</summary>
 
 And Dundubhi hearing these words of the Grandsire was born in the world of men as the hunchbacked Manthara.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामहन वचनवन्नु केळि गंधर्वि दुंदुभियु मनुष्यलोकदल्लि मंथरा ऎंब कुब्जॆयागि जनिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +366,13 @@ And Dundubhi hearing these words of the Grandsire was born in the world of men a
 <details><summary>Ganguli</summary>
 
 And all the principal celestials, with Sakra and others begot offspring upon the wives of the foremost of monkeys and bears. And those sons equalled their sires in strength and fame. And they were capable of splitting mountain peaks and their weapons were stones and trees of the Sala and the Tala species. And their bodies were hard as adamant, and they were possessed of very great strength. And they were all skilled in war and capable of mustering any measure of energy at will.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रने मॊदलाद ऎल्ल सुरसत्तमरू वानर मत्तु करडिगळ श्रेष्ठ स्त्रीयरल्लि तम्मिंदले मक्कळन्नु हुट्टिसिदरु.
+
+अवरॆल्लरू यशस्सु मत्तु बलदल्लि तम्म तंदॆयरन्नु अनुसरिसिदरु मत्तु गिरिशृंगगळल्लि शाल, ताल मत्तु शिलायुधगळन्नु हिडिदु वासिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -346,6 +405,11 @@ And all the principal celestials, with Sakra and others begot offspring upon the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वज्रदंतॆ कठिनरागिद्द अवरॆल्लरू प्रवाहदल्लिद्द नदियंतॆ बलशालिगळागिद्दरु, ऎल्लरू बयसिदष्टु वीर्यवंतरागिद्दरु मत्तु ऎल्लरू युद्ध विशारदरागिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वज्रसंहननाः सर्वे सर्वे चौघबलास्तथा।  
@@ -376,6 +440,11 @@ And all the principal celestials, with Sakra and others begot offspring upon the
 And they were equal to a thousand elephants in might, and they resembled the wind in speed. And some of them lived wherever they liked, while others lived in forests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्तियल्लि आनॆगळ हिंडिगॆ समनागिद्दरु मत्तु वेगदल्लि वायुवेगक्कॆ समनागिद्दरु. कॆलवरु तमगॆ इष्टवादल्लि वासिसिदरु मत्तॆ कॆलवरु वनगळल्लि वासिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागायुतसमप्राणा वायुवेगसमा जवे ।  
@@ -404,6 +473,11 @@ And they were equal to a thousand elephants in might, and they resembled the win
 <details><summary>Ganguli</summary>
 
 And the adorable Creator of the Universe, having ordained all this, instructed Manthara as to what she would have to do. And Manthara quick as thought, understood all his words, and went hither and thither ever engaged in fomenting quarrels."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति अवॆल्लवू नडॆयुवंतॆ माडि भगवान् लोकभावननु याव याव कार्यवन्नु हेगॆ हेगॆ माडबेकॆंदु मंथरॆगॆ बोधिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +511,11 @@ And the adorable Creator of the Universe, having ordained all this, instructed M
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु आ मातन्नु अर्थमाडिकॊंडु मनोवेगदल्लि इल्लिंद अल्लिगॆ होगि हागॆये वैरत्ववन्नु हुट्टिसलु तॊडगिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तद्वचः समाज्ञाय तथा चक्रे मनोजवा।  
@@ -446,6 +525,11 @@ And the adorable Creator of the Universe, having ordained all this, instructed M
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वह मनके समान वेगसे चलनेवाली थी। उसने ब्रह्माजीकी बातको अच्छी तरह समझकर उसके अनुसार ही कार्य किया। वह इधर-उधर घूम-फिरकर वैरकी आग प्रज्वलित करनेमें लग गयी॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि द्रौपदीहरण पर्वदल्लि रामोपाख्यानदल्लि वानरादिगळ उत्पत्तियल्लि इन्नूराअरवत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

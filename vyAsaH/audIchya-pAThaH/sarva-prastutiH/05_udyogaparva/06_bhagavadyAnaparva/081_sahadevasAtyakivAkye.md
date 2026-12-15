@@ -14,6 +14,11 @@ title_full = "081 युद्धके लिये सहदेव तथा �
 
 युद्धके लिये सहदेव तथा सात्यकिकी सम्मति और समस्त योद्धाओंका समर्थन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“ऒंदु वेळॆ कुरुगळु पांडवरॊंदिगॆ शांतियन्नु इच्छिसिदरू कूड नीनु अवरॊंदिगॆ युद्धवे नडॆयुवंतॆ माडबेकु” ऎंदु सहदेवनु कृष्णनिगॆ हेळलु (1-4), “ई शूर माद्रीसुतनु याव मातन्नु हेळिदनो अदे सर्वयोधर मत” ऎंदु सात्यकियु सहदेवनन्नु अनुमोदिसिदुदु (5-9).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "081 युद्धके लिये सहदेव तथा �
 <details><summary>Ganguli</summary>
 
 "Sahadeva said, 'What hath been said by the king is, indeed, eternal virtue, but thou, O chastiser of foes, shouldst act, in such a way that war may certainly happen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहदेवनु हेळिदनु: “अरिंदम! राजनु एनु हेळिदनो अदु सनातन धर्म. हागिद्दरू युद्धवे नडॆयुव हागॆ माडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _सहदेव बोले—_ शत्रुदमन श्रीकृष
 Even if the Kauravas express their desire for peace with the Pandavas, still, O thou of Dasarha's race, provoke thou a war with them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशार्ह! ऒंदु वेळॆ कुरुगळु पांडवरॊंदिगॆ शांतियन्नु इच्छिसिदरू कूड नीनु अवरॊंदिगॆ युद्धवे नडॆयुवंतॆ माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि प्रशममिच्छेयुः कुरवः पाण्डवैः सह।  
@@ -89,6 +104,11 @@ Even if the Kauravas express their desire for peace with the Pandavas, still, O 
 Having seen, O Krishna, the princess of Panchala brought in that plight into the midst of the assembly, how can my wrath be appeased without the slaughter of Suyodhana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुयोधनन वधॆयागदे पांचालियन्नु सभॆगॆ ऎळॆतंदु काडिसिदुदन्नु नोडिद नन्न ई सिट्टु हेगॆ शांतगॊळ्ळुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं नु दृष्ट्वा पाञ्चालीं तथा कृष्ण सभागताम्।  
@@ -108,6 +128,11 @@ Having seen, O Krishna, the princess of Panchala brought in that plight into the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! ऒंदु वेळॆ भीमार्जुनरिब्बरू मत्तु धर्मराजनू धार्मिकरागिद्दरॆ, नानु धर्मवन्नु तॊरॆदु युद्धदल्लि अवरॊंदिगॆ होराडलु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +177,11 @@ If, O Krishna, Bhima and Arjuna and king Yudhishthira the just are disposed to b
 "Satyaki said, 'The high-souled Sahadeva, O thou of mighty arms, hath spoken the truth. The rage I feel towards Duryodhana can be appeased only by his death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सात्यकियु हेळिदनु: “महाबाहो! महामति सहदेवनु सत्यवन्ने नुडिदिद्दानॆ. दुर्योदनन वधॆयिंद मात्र अवन मेलॆ ननगिरुव कोपवु शांतवागुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यमाह महाबाहो सहदेवो महामतिः।  
@@ -182,6 +212,11 @@ _सात्यकिने कहा—_ महाबाहो! परम ब�
 Dost thou not remember the rage thou too hadst felt upon beholding in the woods the distressed Pandavas clad in rags and deer-skins?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वनदल्लि चीरजिनगळन्नु धरिसि दुःखितरागिद्द पांडवरन्नु नोडि निनगू कूड कोपवुंटागित्तु ऎंदु निनगॆ तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न जानासि यथा दृष्ट्वा चीराजिनधरान् वने।  
@@ -205,6 +240,11 @@ Dost thou not remember the rage thou too hadst felt upon beholding in the woods 
 <details><summary>Ganguli</summary>
 
 Therefore, O foremost of men, all the warriors assembled here unanimously subscribe to what the heroic son of Madri, fierce in battle, hath said!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषोत्तम! आदुदरिंद ई शूर पुरुषर्षभ माद्रीसुतनु याव मातन्नु हेळिदनो अदे सर्वयोधर मत!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -237,6 +277,11 @@ Therefore, O foremost of men, all the warriors assembled here unanimously subscr
 "Vaisampayana continued, 'At these words of the high-souled Yuyudhana, a leonine roar was set up by all the warriors assembled there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महामति युयुधाननु हीगॆ मातन्नाडलु अल्लि ऎल्ल योधरिंद भयंकर सिंहनादवु मॊळगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं वदति वाक्यं तु युयुधाने महामतौ।  
@@ -262,6 +307,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And all the heroes, highly applauding those words of Satyaki, praised him, saying, 'Excellent! Excellent!' And anxious to fight, they all began to express their joy.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ला कडॆयिंद ऎल्लरू आ वीरन मातन्नु गौरविसि “साधु! साधु!” ऎंदु कूगुत्ता शैनियन्नु हर्षगॊळिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वे हि सर्वशो वीरास्तद्वचः प्रत्यपूजयन्।  
@@ -271,6 +321,11 @@ And all the heroes, highly applauding those words of Satyaki, praised him, sayin
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 युद्धकी इच्छा रखनेवाले उन सभी वीरोंने साधु-साधु कहकर सात्यकिका हर्ष बढ़ाते हुए उनके वचनकी सर्वथा भूरि-भूरि प्रशंसा की॥९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि सहदेवसात्यकिवाक्य ऎन्नुव ऎप्पत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

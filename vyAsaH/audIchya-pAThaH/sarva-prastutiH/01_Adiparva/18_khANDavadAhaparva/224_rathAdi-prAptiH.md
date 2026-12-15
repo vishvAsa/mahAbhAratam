@@ -26,6 +26,11 @@ title_full = "224 अग्निदेवका अर्जुन और श�
 
 अग्निदेवका अर्जुन और श्रीकृष्णको दिव्य धनुष, अक्षय तरकस, दिव्य रथ और चक्र आदि प्रदान करना तथा उन दोनोंकी सहायतासे खाण्डववनको जलाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अग्नियु वरुणनिंद उत्तम रथवन्नू, अर्जुननिगॆ गांडीव धनुस्सु मत्तु ऎरडु अक्षय बत्तळिकॆगळन्नू, कृष्णनिगॆ सुदर्शन चक्रवन्नू, कौमोदकी ऎन्नुव गदॆयन्नू कॊडिसिदुदु; कृष्णार्जुनरु सिद्धरादुदु (1-30). अग्नियु खांडववन्नु सुडलु प्रारंभिसिदुदु (31-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,11 @@ title_full = "224 अग्निदेवका अर्जुन और श�
 (Khandava-daha Parva continued)
 
 "Vaisampayana, said, 'Thus addressed by Arjuna, the smoke-bannered Hutasana, desirous of an interview with Varuna, recollected that son of Aditi,--that deity protecting one of the points of the heavens and having his home in the water and ruling that element.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “इदन्नु केळिद धूमकेतु भगवान् हुताशननु लोकपाल वरुणनन्नु नोडबेकॆंदु आ उदकवासि जलेश्वर आदित्यनन्नु नॆनॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +86,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Varuna, knowing that he was thought of by Pavaka, immediately appeared before that deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन योचनॆयन्नु तिळिद अवनु पावकनिगॆ काणिसिकॊंडनु. धूमकेतुवु लोकपालकरल्लि नाल्कनॆयवनाद रक्षक महेश्वर जलेश्वरनन्नु पूजिसि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -138,6 +153,11 @@ The smoke-bannered celestial welcoming with reverence the ruler of the waters, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“राज सोमनु निनगॆ ऒम्मॆ नीडिद्द धनुस्सु, ऎरडु बत्तळिकॆगळु मत्तु कपिलक्षणद रथवन्नु शीघ्रदल्लिये इवरीर्वरिगॆ कॊडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमेन राज्ञा यद् दत्तं धनुश्चैवेषुधी च ते।  
@@ -161,6 +181,11 @@ The smoke-bannered celestial welcoming with reverence the ruler of the waters, t
 <details><summary>Ganguli</summary>
 
 Partha will achieve a great task with Gandiva, and Vasudeva also with the discus! Give both, therefore, unto me today.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ गांडीवदिंद पार्थनु ऒंदु सुमहत्तर कार्यवन्नु नॆरवेरिसुत्तानॆ. ननगोस्करवागि वासुदेवनिगॆ चक्रवन्नु नीडु. “इवुगळन्नु कॊडुत्तेनॆ” ऎंदु वरुणनु पावकनिगॆ उत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -194,6 +219,11 @@ Partha will achieve a great task with Gandiva, and Vasudeva also with the discus
 Hearing these words, Varuna replied unto Pavaka, saying, 'Well, I am giving them.' He then gave that wonderful jewel of a bow that was endued with great energy. That bow was the enhancer of fame and achievements, and was incapable of being injured by any weapon. It was the chief of all weapons, and the grinder of them all. And it was the smiter of hostile armies and was alone equal to a hundred thousand bows. It was the multiplier of kingdoms, and was variegated with excellent colours. It was well-adorned, and beautiful to behold, and without a mark of weakness or injury anywhere. And it was always worshipped both by the celestials and the Gandharvas.
 
 Varuna also gave two inexhaustible quivers, and he also gave a car furnished with celestial weapons and whose banner bore a large ape. Yoked unto that car were steeds white as silver of the fleecy clouds, and born in the region of the Gandharvas, and decked with golden harness, and resembling in fleetness the wind or the mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ अद्भुत, महावीर्य, यशस्सु मत्तु कीर्तिगळन्नु हॆच्चिसुव, ऎल्ल शस्त्रगळिगू अनादृष, सर्वशस्त्र प्रमथि, सर्वायुध महामात्रवाद, परसेनॆयन्नु तत्तरिसुव, ऒंदे ऒंदु लक्षक्कॆ समनाद, राष्ट्रविवर्धक, रत्नगळिंद अलंकृत, सुंदर बण्णद, नुणुपाद, यावुदेरीतिय गायगळु इल्लद, अनादिकालदिंदलू देव-दानव-गंधर्वरिंद पूजित, आ धनुरत्नवन्नू, हागॆये अक्षय बत्तळिकॆयन्नू, दिव्याश्वगळिंद कूडिद, गंधर्वर बॆळ्ळिय बण्णद कुदुरॆगळिंद ऎळॆयल्पडुव, कपिप्रवर केतनवन्नु हॊंदिद्द, हेम मालॆगळिंद अलंकृत, आकाशदल्लि मोडगळंतॆ काणुव, वायु अथवा मनोवेगवन्नु हॊंदिद रथवन्नु नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +304,11 @@ And it was equipped with implement of war, and was incapable of being vanquished
 Its splendour, like that of the sun, was so great that no one could gaze at it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु सर्वोपकरणगळिंद युक्तवागित्तु, देवदानवरिंद अजेयवागित्तु, हॊळॆयुत्तित्तु मत्तु सर्वभूतमनोहर महाघोषवन्नु नीडुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुराभ्रप्रतीकाशैर्मनोवायुसमैर्जवे ।  
@@ -299,6 +334,11 @@ Its splendour, like that of the sun, was so great that no one could gaze at it.
 <details><summary>Ganguli</summary>
 
 It was the very car from which the lord Soma had vanquished the Danavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रवियंतॆ रूपवन्नू वर्णिसलसाध्यवाद आ रथवन्नु भुवनप्रभु प्रजापति विश्वकर्मनु तन्न तपस्सिनिंद सृष्टिसिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +376,11 @@ It was the very car from which the lord Soma had vanquished the Danavas.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभु सोमनु अदन्नु एरि दानवरन्नु जयिसिद्दनु. आनॆ अथवा मेघवन्नु होलुत्तिद्द अदु तन्न सौंदर्यदिंद ज्वलिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नवमेघप्रतीकाशं ज्वलन्तमिव च श्रिया।  
@@ -372,6 +417,13 @@ It was the very car from which the lord Soma had vanquished the Danavas.
 Resplendent with beauty, it looked like an evening cloud reflecting the effulgence of the setting sun. It was furnished with an excellent flag-staff of golden colour and great beauty. And there sat upon that flag-staff a celestial ape of form fierce like that of a lion or a tiger. Stationed on high, the ape seemed bent upon burning everything it beheld.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ श्रेष्ठ रथदल्लि शक्रन आयुधदंतिद्द बंगारदिंद माडल्पट्ट, सुंदर उत्तम शुभ ध्वजवॊंदु निंतित्तु.
+
+अदर मेलॆ सिंहशार्दूल लक्षणगळिंद कूडिद, इन्नेनु घर्जिसुत्तानो ऎन्नुवंतिरुव दिव्य वानरनु शोभिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तापनीया सुरुचिरा ध्वजयष्टिरनुत्तमा ।  
@@ -397,6 +449,11 @@ Resplendent with beauty, it looked like an evening cloud reflecting the effulgen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ध्वजद मेलॆ विविध महा भूतगळु वासिसुत्तिद्दु तम्म नाददिंद रिपुसैन्यगळन्नु मूर्छितगॊळिसुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +487,11 @@ Resplendent with beauty, it looked like an evening cloud reflecting the effulgen
 <details><summary>Ganguli</summary>
 
 And upon the (other) flags were various creatures of large size, whose roars and yells caused the enemy's soldiers to faint.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ पार्थनु नानापताकगळिंद शोभित उत्तम रथवन्नु प्रदक्षिणॆमाडि देवतॆगळिगॆ वंदिसि, कवच-खड्गगळन्नु धरिसि, बॆरळु-कैगळिगॆ कट्टि सन्नद्धनागि, पुण्यवंतनु विमानवन्नु एरुवंतॆ, रथवन्नु एरिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +536,15 @@ And upon the (other) flags were various creatures of large size, whose roars and
 <details><summary>Ganguli</summary>
 
 Then Arjuna, accoutred in mail and armed with the sword, and his fingers cased in leathern gloves, walking round that excellent car adorned with numerous flags and bowing unto the gods, ascended it like a virtuous man riding in the celestial car that bears him to heaven. And taking up that celestial and first of bows created by Brahman of old and called Gandiva, Arjuna was filled with joy. And bowing unto Hutasana, Partha endued with great energy, took up the bow and strung it forcibly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ब्रह्मनिंद निर्मित दिव्य श्रेष्ठ धनु गांडीववन्नु कैगॆत्ति हिडिद अर्जुननु मुदितनादनु.
+
+हुताशननन्नु नमस्करिसि वीर्यवाननु धनुस्सिगॆ शिंजनियन्नु बलवागि बिगिदनु.
+
+बलशालि पांडवनु तन्न धनुस्सिगॆ नीडिद ठेंकारवन्नु केळिदवर मनस्सु तत्तरिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +592,11 @@ Then Arjuna, accoutred in mail and armed with the sword, and his fingers cased i
 Those who heard the noise that was made while the mighty Pandava strung that bow, quaked with fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रथवन्नू, धनुवन्नू मत्तु ऎरडु अक्षय बत्तळिकॆगळन्नू पडॆद कौंतेयनु संतोषगॊंडु मुंदिरुव कार्यक्कॆ उत्सुकनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्ध्वा रथं धनुश्चैव तथाक्षय्ये महेषुधी ॥ २२ ॥  
@@ -564,6 +640,13 @@ Those who heard the noise that was made while the mighty Pandava strung that bow
 And having obtained that car and that bow, and the two inexhaustible quivers, the son of Kunti became glad and thought himself competent to assist at the task. And Pavaka then gave unto Krishna a discus with an iron pole attached to a hole in the centre. And it was a fiery weapon and became his favourite. Having obtained that weapon, Krishna also became equal to the task. Pavaka then, addressing Krishna, said, 'With this, O slayer of Madhu, thou shalt be able without doubt to vanquish in battle even foes that are not human. With this weapon, without doubt, thou shalt be superior in battle to men and gods, and Rakshasas and Pisachas, and Daityas and Nagas. And thou shalt certainly be able with this to smite all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर पावकनु कृष्णनिगॆ वज्रनाभ चक्रवन्नु नीडिदनु. अवनू कूड तनगॆ अत्यंत प्रियवाद आ भीषण अस्त्रवन्नु पडॆदु शक्तिसमन्वितनागि तयारादनु.
+
+पावकनु हेळिदनु: “मधुसूदन! इदरिंद नीनु अमानुषरन्नू रणदल्लि गॆल्लुत्तीयॆ ऎन्नुवुदरल्लि संशयविल्ल. इदरिंद नीनु यारन्ने आगलि - मनुष्य, देव, राक्षस, पिशाचि, दैत्य, नाग मत्तु इतररन्नू सदा सोलिसुत्तीयॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आग्नेयमस्त्रं दयितं स च कल्योऽभवत् तदा।  
@@ -598,6 +681,11 @@ And having obtained that car and that bow, and the two inexhaustible quivers, th
 And, O Madhava, hurled by thee in battle at thy foes, this weapon will irresistibly slay the enemy and again come back into thy hands.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! रणदल्लि नीनु ऎष्टु बारि इदन्नु बिट्टरू अदु वैरिगळन्नु संहरिसि पुनः निन्न कै बंदु सेरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षिप्तं क्षिप्तं रणे चैतत् त्वया माधव शत्रुषु।  
@@ -628,6 +716,11 @@ And, O Madhava, hurled by thee in battle at thy foes, this weapon will irresisti
 And the lord Varuna, after this, gave unto Krishna a mace, of name Kaumodaki, capable of slaying every Daitya and producing, when hurled, a roar like that of the thunder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरुणनु हरिगॆ गुडुगिनंतॆ गर्जिसबल्ल, घोर दैत्यर अंतकारिणियागिद्द, कौमोदकी ऎंब हॆसरिन गदॆयन्नू नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरुणश्च ददौ तस्मै गदामशनिनिःस्वनाम्।  
@@ -653,6 +746,11 @@ And the lord Varuna, after this, gave unto Krishna a mace, of name Kaumodaki, ca
 <details><summary>Ganguli</summary>
 
 Then Arjuna and Achyuta, filled with joy said unto Pavaka, 'O exalted one, furnished with weapons and knowing their use, possessed of cars with flags and flagstaffs, we are now able to fight with even all the celestials and the Asuras (together), let alone the wielder of the thunderbolt desirous of fighting for the sake of the Naga (his friend Takshaka).' Arjuna also said, 'O Pavaka, while Hrishikesa, endued with abundant energy, moves on the field of battle with this discus in hand, there is nothing in the three worlds that he will not be able to consume by hurling this weapon. Having obtained the bow Gandiva and this couple of inexhaustible quivers I also am ready to conquer in battle the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर प्रहृष्ट कृष्ण-पांडवरु पावकनिगॆ हेळिदरु: “भगवन्! अस्त्रगळन्नु पडॆदु शस्त्रसंपन्नरागि रथ मत्तु ध्वजगळन्नू पडॆदु सुरासुररॆल्लरॊडनॆयू युद्धमाडलु उत्सुकरागिद्देवॆ. पन्नगनिगागि एकांगियागि युद्धमाडलु सिद्धनिरुव इंद्रनेनंतॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -701,6 +799,11 @@ Then Arjuna and Achyuta, filled with joy said unto Pavaka, 'O exalted one, furni
 Therefore, O lord, blaze thou forth as thou likest, surrounding this large forest on every side.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “वीर्यवान् वार्ष्णेयनु युद्धदल्लि चक्रास्त्रवन्नु प्रयोगिसिदनॆंदरॆ जनार्दननु गॆल्ललिक्कागदे इरुव एनू ई मूरु लोकगळल्लि इल्लदंतागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चक्रपाणिर्हृषीकेशो विचरन् युधि वीर्यवान्।  
@@ -721,6 +824,11 @@ _अर्जुन बोले—_ अग्निदेव! सबकी इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न ई गांडीव धनुस्सु मत्तु ई ऎरडु अक्षय बत्तळिकॆगळिंद नानू कूड युद्धदल्लि लोकगळन्नु गॆल्लबल्लॆ ऎंब उत्साहविदॆ पावक!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -745,6 +853,11 @@ _अर्जुन बोले—_ अग्निदेव! सबकी इ�
 <details><summary>Ganguli</summary>
 
 We are quite able to help thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभु! ईग महा प्रज्वालॆगळिंद निनगिष्ट बंदहागॆ ई अरण्यवन्नु सुत्तुवरॆ. नावु ई कार्यदल्लि सहभागिगळागलु सिद्धरिद्देवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -775,6 +888,11 @@ We are quite able to help thee.'
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Thus addressed both by Dasarha and Arjuna, the illustrious god then put forth his most energetic form, and prepared to consume the forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अर्जुन मत्तु दाशार्हन ई मातुगळन्नु केळिद भगवाननु तन्न तेजस्वि रूप धारणमाडि अरण्यवन्नु सुडलु प्रारंभिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -809,6 +927,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Surrounding it on all sides with his seven flames, he began to consume the forest of Khandava, exhibiting his all-consuming form like that at the end of the Yuga (cycle).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कडॆगळिंदलू सुत्तुवरॆदु तन्न एळु ज्वालॆगळ मूलक आ कृद्धनु खांडववन्नु सुडुत्तिरलु युगवे अंत्यवागुत्तिदॆयो ऎन्नुवंतॆ तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतः परिवार्याथ सप्तार्चिर्ज्वलनस्तथा ।  
@@ -837,6 +960,11 @@ Surrounding it on all sides with his seven flames, he began to consume the fores
 <details><summary>Ganguli</summary>
 
 And, O bull of Bharata's race, surrounding that forest and catching it from all sides with a roar like that of the clouds, Agni made every creature within it tremble.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! भारत! आ वनवन्नु सुत्तुवरॆदु मेलॆरगि मळॆगालद मोडगळ गुडुगिनंतॆ गर्जिसुत्ता भुगिलॆद्दु सर्वभूतगळन्नू सुडुत्तिरुव आ वनवु कांचन महाद्युति नगेंद्र मेरुविनंतॆ तोरुत्तित्तु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -880,6 +1008,11 @@ And, O Bharata, that burning forest then looked resplendent like the king of mou
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भारत! उस जलते हुए खाण्डववनका स्वरूप ऐसा जान पड़ता था, मानो सूर्यकी किरणोंसे व्याप्त पर्वतराज मेरुका सम्पूर्ण कलेवर उद्दीप्त हो उठा हो॥३७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि खांडवदाहपर्वदल्लि गांडीवप्रदान ऎन्नुव इन्नूरा हदिनारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

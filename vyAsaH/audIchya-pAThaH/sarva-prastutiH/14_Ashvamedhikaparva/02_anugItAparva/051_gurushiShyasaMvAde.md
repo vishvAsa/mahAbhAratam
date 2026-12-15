@@ -14,6 +14,11 @@ title_full = "051 तपस्याका प्रभाव, आत्मा�
 
 तपस्याका प्रभाव, आत्माका स्वरूप और उसके ज्ञानकी महिमा तथा अनुगीताका उपसंहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-48). “इदन्ने नानु युद्धद समयदल्लि निनगॆ हेळिद्दॆ!” ऎंदु हेळि कृष्णनु अर्जुननॊडनॆ हस्तिनापुरक्कॆ हॊरटिदुदु (49-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "051 तपस्याका प्रभाव, आत्मा�
 <details><summary>Ganguli</summary>
 
 "Brahmana said, 'Since the mind is the ruler of these five elements, in the matter of controlling and bringing them forth, the mind, therefore, is the soul of the elements. The mind always presides over the great elements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “मनस्सु पंचभूतगळ ईश्वरवु हेगो हागॆ सृष्टि मत्तु नियमगळल्लि पंचभूतगळ आत्मवू मनस्से आगिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! ज�
 The understanding proclaims power, and is called the Kshetrajna. The mind yokes the senses as a charioteer yokes good steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंच महाभूतगळ नित्य आश्रयवू मनस्से आगिदॆ. बुद्धियन्नु ऐश्वर्यवॆंदू, इवॆल्लवन्नू क्षेत्रज्ञनॆंदू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधिष्ठाता मनो नित्यं भूतानां महतां तथा।  
@@ -107,6 +122,11 @@ The understanding proclaims power, and is called the Kshetrajna. The mind yokes 
 The senses, the mind, and the understanding are always joined to the Kshetrajna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निपुण सारथियु पळगिद कुदुरॆगळन्नु हतोटियल्लिट्टुकॊंडिरुवंतॆ मनस्सु ऎल्ल इंद्रियगळन्नू तन्न हतोटियल्लिट्टुकॊंडिरुत्तदॆ. इंद्रियगळु, मनस्सु मत्तु बुद्धि इवुगळु सदा क्षेत्रज्ञनन्नु सेरिकॊंडिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि मनो युङ्क्ते सदश्वानिव सारथिः।  
@@ -132,6 +152,11 @@ The senses, the mind, and the understanding are always joined to the Kshetrajna.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाभूतगळन्नु कट्टिद, बुद्धिय नियंत्रणदल्लिरुव रथवन्नेरि भूतात्मनु ऎल्लकडॆ तिरुगुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महदश्वसमायुक्तं बुद्धिसंयमनं रथम् ।  
@@ -156,6 +181,11 @@ The senses, the mind, and the understanding are always joined to the Kshetrajna.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियग्रामगळन्नु कट्टिरुव, मनस्से सारथियागिरुव, बुद्धिये चावटियागिरुव ई देहवु नित्यवू महा ब्रह्ममय रथवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -187,6 +217,11 @@ The senses, the mind, and the understanding are always joined to the Kshetrajna.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई ब्रह्ममय रथवन्नु सदा तिळिदुकॊंडिरुववने धीर. अवनु सर्वलोकगळल्लियू मोहितनागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +257,11 @@ The senses, the mind, and the understanding are always joined to the Kshetrajna.
 The individual soul, mounting the chariot to which big steeds are yoked and which has the understanding for the reins, drives about on all sides. With all the senses attached to it (for steeds), with the mind for the charioteer, and the understanding for the eternal reins, exists the great Brahman-car. Verily, that man endued with learning and wisdom who always understands the Brahman-car in this way, is never overwhelmed by delusion in the midst of all entities. This forest of Brahman begins with the Unmanifest and ends with gross objects. It includes mobile and immobile entities, and receives light from the radiance of the sun and the moon, and is adorned with planets and constellations. It is decked, again, on all sides with nets of rivers and mountains. It is always embellished likewise by diverse kinds of waters. It is the means of subsistence for all creatures. It is, again, the goal of all living creatures. In that forest the Kshetrajna always moves about.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई जगत्तु ऒंदु ब्रह्मवनवु. अव्यक्त प्रकृतिये इदर आदियु. विशेषवे अंत्यवु. स्थावर संकुलगळु ई वनदल्लि तुंबिकॊंडिवॆ. चंद्र-सूर्यरे इदक्कॆ बॆळकु नीडुत्तारॆ. ग्रह-नक्षत्र मंडलगळु इदर अलंकार. नदी-पर्वतजालगळिंद ऎल्लकडॆगळल्लि विभूषितगॊंडिदॆ. विविध तीर्थगळिंद सततवू समलंकृतगॊंडिदॆ. सर्वभूतगळ जीवदायकवू सर्वप्राणगळ सद्गतिप्रदवू आगिदॆ. ई ब्रह्मवनदल्लि नित्यवू क्षेत्रज्ञनु संचरिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तादि विशेषान्तं सहस्थावरजङ्गमम् ।  
@@ -251,6 +291,11 @@ The individual soul, mounting the chariot to which big steeds are yoked and whic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रळयदल्लि ई लोकदल्लिरुव स्थावर-चरगळॆल्लवू मॊदलु पंचमहाभूतगळ गुणगळल्लि लीनवागुत्तवॆ. अनंतर गुणगळु पंचभूतगळल्लियू, पंचभूतगळु मूल प्रकृतियल्लियू लीनवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +335,11 @@ The individual soul, mounting the chariot to which big steeds are yoked and whic
 Whatever entities exist in this world, mobile and immobile, are the very first to be dissolved away. After this (are dissolved) those qualities which compose all entities. After the qualities (are dissolved) the five elements. Such is the gradation of entities. Gods, men, Gandharvas, Pisachas, Asuras, and Rakshasas, have all sprung from Nature, and not from actions, not from a cause.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु, मनुष्यरु, गंधर्वरु, पिशाच-असुर-राक्षसरु ऎल्लरू स्वभावतः सृष्टिसल्पट्टरे हॊरतु यावुदे क्रियॆ-कारणगळिंदागि अल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवा मनुष्या गन्धर्वाः पिशाचासुरराक्षसाः।  
@@ -315,6 +365,11 @@ Whatever entities exist in this world, mobile and immobile, are the very first t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विश्ववन्नु सृष्टिसुव मरीचि मॊदलाद विप्ररु सागरद अलॆगळंतॆ पंचमहाभूतगळिंद पुनः पुनः हुट्टुत्तिरुत्तारॆ. मत्तु यथाकालदल्लि पंचभूतगळल्लि प्रलयवागुत्तारॆ कूड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +402,11 @@ Whatever entities exist in this world, mobile and immobile, are the very first t
 The Brahmanas, who are creators of the universe, are born here again and again. All that springs from them dissolves, when the time comes, in those very five great elements like billows in the ocean. All the great elements are beyond those elements that compose the universe. He that is released from those five elements goes to the highest goal.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्ववन्नु सृष्टिसुव भूतगळु पंचमहाभूतगळन्नु सेरुत्तवॆ. पंचमहाभूतगळू मुक्तगॊंडु प्रजापतियन्नु सेरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वसृग्भ्यस्तु भूतेभ्यो महाभूतास्तु सर्वशः।  
@@ -377,6 +437,11 @@ The Brahmanas, who are creators of the universe, are born here again and again. 
 The puissant Prajapati created all this by the mind only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवन्नू प्रभु प्रजापतियु तपस्सिनिंदले सृष्टिसिदनु. हागॆये ऋषिगळू कूड तपस्सन्नु तपिसिये इदन्नु तिळिदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजापतिरिदं सर्वं मनसैवासृजत् प्रभुः।  
@@ -405,6 +470,11 @@ The puissant Prajapati created all this by the mind only.
 <details><summary>Ganguli</summary>
 
 After the same manner Rishis attained to the status of deities by the aid of penance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+फलमूलगळन्ने तिंदु जीविसुव सिद्धरु समाहितरागि तपस्सन्नु आचरिसिये मूरू लोकगळन्नु मॊदलिनिंद कडॆयवरॆगू प्रत्यक्षवागि काणुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,6 +508,11 @@ After the same manner Rishis attained to the status of deities by the aid of pen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+औषधि मत्तु अन्य आरोग्यसाधकगळू समस्तवाद नाना विद्यॆगळू तपस्सिनिंदले सिद्धिगॊळ्ळुत्तवॆ. साधनॆये तपस्सिन मूल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 औषधान्यगदादीनि नानाविद्याश्च सर्वशः ।  
@@ -457,6 +532,11 @@ After the same manner Rishis attained to the status of deities by the aid of pen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हॊंदलु असाध्यवागिरुवुदन्नु, अतिकष्टवागिरुवुदन्नु, ऎदुरिसलु असाध्यवादुदन्नु, यावुदरॊंदिगॆ संबंधवन्नु हॊंदलु कष्टकरवागिरुवुदो अवॆल्लवन्नू तपस्सिनिंद साधिसिकॊळ्ळबहुदु. एकॆंदरॆ तपस्सन्नु अतिक्रमिसलु साध्यविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -490,6 +570,11 @@ After the same manner, those who have achieved perfection, who were capable of t
 One that drinks alcoholic liquors, one that slays a Brahmana, one that steals, one that destroys a foetus, one that violates one's preceptor's bed, becomes cleansed of such sin by penance well performed. Human beings, Pitris, deities, (sacrificial) animals, beasts and birds, and all other creatures mobile and immobile, by always devoting themselves to penances, become crowned with success by penance alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरॆयन्नु कुडिदवनु, ब्रह्महत्यॆयन्नु माडिदवनु, कळ्ळनु, भ्रूणहत्यॆयन्नु माडिदवनु मत्तु गुरुपत्नियॊडनॆ समागम माडिदवनु उत्तम तपस्सन्नु तपिसुवुदरिंद पापगळिंद मुक्तरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुरापो ब्रह्महा स्तेयी भ्रूणहा गुरुतल्पगः।  
@@ -515,6 +600,11 @@ One that drinks alcoholic liquors, one that slays a Brahmana, one that steals, o
 <details><summary>Ganguli</summary>
 
 In like manner, the deities, endued with great powers of illusion, have attained to Heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरु, पितृगळु, देवतॆगळु, पशुगळु, मृग-पक्षिगळु मत्तु इरुव अन्य स्थावर-जंगमगळू कूड नित्यवू तपःपरायणरागिद्दरॆ तपस्सिनिंदले सिद्धियन्नु पडॆयुत्तारॆ. महाभाग देवतॆगळू कूड तपस्सिनिंदले स्वर्गक्कॆ होदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +634,11 @@ In like manner, the deities, endued with great powers of illusion, have attained
 Those who without idleness perform acts with expectations, being full of egoism, approach the presence of Prajapati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आलस्यविल्लदे अहंकार समायुक्तरागि कर्मगळन्नु श्रद्धॆयिंद माडुववरु प्रजापतिय बळि होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीर्युक्तानि कर्माणि कुर्वते ये त्वतन्द्रिताः।  
@@ -563,6 +658,11 @@ Those who without idleness perform acts with expectations, being full of egoism,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुद्धवाद ध्यानयोगदिंद ममकार-अहंकारगळिल्लदे महात्मरु महांतवाद उत्तम लोकगळन्नु पडॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +687,11 @@ Those who without idleness perform acts with expectations, being full of egoism,
 <details><summary>Ganguli</summary>
 
 Those high-souled ones, however, who are devoid of mineness and freed from egoism through the pure contemplation of Yoga, attain to the great and highest regions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ध्यानयोगदल्लिद्दुकॊंडु सदा प्रसन्नमनस्करागिरुववरु सुखद राशियागिरुव अव्यक्त परमात्मनन्नु प्रवेशिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -617,6 +722,11 @@ Those high-souled ones, however, who are devoid of mineness and freed from egois
 <details><summary>Ganguli</summary>
 
 Those who best understand the self, having attained to Yoga contemplation and having their minds always cheerful, enter into the unmanifest accumulation of happiness. Those persons who are freed from the idea of mineness as also from egoism and who are reborn after having attained to the fullness of Yoga contemplation, enter (when they depart from such life) into the highest region reserved for the great, viz., the Unmanifest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ध्यानयोगदल्लिद्दुकॊंडु ममकार-अहंकारगळिल्लदे कार्यमाडुववरु अव्यक्तवू महांतवू आद उत्तम लोकवन्नु प्रवेशिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -655,6 +765,11 @@ Those who best understand the self, having attained to Yoga contemplation and ha
 Born from that same unmanifest (principle) and attaining to the same once more, freed from the qualities of Darkness and Passion, and adhering to only the quality of Goodness, one becomes released from every sin and creates all things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः अव्यक्तदिंदले हुट्टि केवल सत्यगुणवन्नाश्रयिसि समयज्ञनागिद्दुकॊंडु तम मत्तु रजोगुणगळिंद निर्मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तादेव सम्भूतः समसंज्ञां गतः पुनः।  
@@ -683,6 +798,11 @@ Born from that same unmanifest (principle) and attaining to the same once more, 
 <details><summary>Ganguli</summary>
 
 Such a one should be known to be Kshetrajna in perfection. He that knows him, knows the Veda. Attaining to pure knowledge from (restraining) the mind, the ascetic should sit self-restrained. One necessarily becomes that on which one's mind is set. This is an eternal mystery. That which has the unmanifest for its beginning and gross qualities for its end, has been said to have Ne-science for its indication. But do you understand that whose nature is destitute of qualities? Of two syllables is Mrityu (death); of three syllable is the eternal Brahman. Mineness is death, and the reverse of mineness is the eternal. Some men who are led by bad understanding applaud action.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वपापगळिंद विमुक्तनागि सर्व विकारगळन्नू त्यजिसिदवनन्ने क्षेत्रज्ञनॆंदु तिळियबेकु. आ क्षेत्रज्ञनन्नु तिळिदवने वेदविदु ऎंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -715,6 +835,11 @@ Such a one should be known to be Kshetrajna in perfection. He that knows him, kn
 Those, however, that are numbered among the high-souled ancients never applaud action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनियु चित्तवन्नु चित्तदिंद पडॆदुकॊंडु अदरल्लिये संलग्ननागिरुत्तानॆ. चित्तवु यावुदरल्लि इदॆयो अदे रूपवन्नु अदु पडॆदुकॊळ्ळुत्तदॆ. इदु सनातन रहस्यवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्तं चित्तादुपागम्य मुनिरासीत संयतः।  
@@ -739,6 +864,11 @@ Those, however, that are numbered among the high-souled ancients never applaud a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रकृतियिंद हिडिदु महाभूतादि हदिनारु तत्त्वगळन्नू अविद्यालक्षणवॆन्नुत्तारॆ. इवुगळल्लि गुणगळु सेरिकॊंडिरुवुदरिंदले इवन्नु हागॆ करॆयुत्तारॆंदु तिळियिरि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -765,6 +895,11 @@ Those, however, that are numbered among the high-souled ancients never applaud a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडु अक्षरगळु मृत्युवागुत्तवॆ. मूरु अक्षरगळु शाश्वत ब्रह्मवागुत्तदॆ. ’मम’ ऎन्नुवुदु मृत्युवागुत्तदॆ. ’न मम’ ऎन्नुवुदु शाश्वतवागिरुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्व्यक्षरस्तु भवेन्मृत्युस्त्र्यक्षरं ब्रह्म शाश्वतम्।  
@@ -788,6 +923,11 @@ Those, however, that are numbered among the high-souled ancients never applaud a
 <details><summary>Ganguli</summary>
 
 By action is a creature born with body which is made up of the sixteen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु मंदबुद्धि नररु काम्य कर्मवन्ने प्रशंसिसुत्तारॆ. आदरॆ तिळिद महात्मरु काम्य कर्मवन्नु प्रशंसिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -815,6 +955,11 @@ By action is a creature born with body which is made up of the sixteen.
 (True) Knowledge swallows up Purusha (Self with consciousness of body). Even this is what is highly acceptable to eaters of Amrita. Therefore, those whose vision extends to the other end (of the ocean of life) have no attachment for actions. This Purusha, however, is full of knowledge and not full of action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काम्य कर्मदिंद जंतुवु हदिनारु विकारगळिंद कूडिद स्थूलशरीरवन्नु धरिसि जन्मताळुत्तानॆ. अविद्यॆयु पुरुषनन्नु सृष्टिसुत्तदॆ. ई अविद्यॆयु अमृतसेविगळाद देवतॆगळन्नु हिडियुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा जायते जन्तुर्मूर्तिमान् षोडशात्मकः।  
@@ -839,6 +984,11 @@ By action is a creature born with body which is made up of the sixteen.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद कॆलवु पारदर्शिगळु कर्मगळल्लि निःस्नेहाभावदिंदिरुत्तारॆ. ई पुरुषनु विद्यामयने हॊरतु कर्ममयनल्ल ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -891,6 +1041,11 @@ By action is a creature born with body which is made up of the sixteen.
 He dies not who understands Him that is immortal, immutable, incomprehensible, eternal and indestructible--Him that is the restrained Soul and that transcends all attachments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनादियू, अमृतनू, नित्यनू, अविचारिणियू आद आत्मवन्नु हिडिदुकॊंडवनु, ई कारणगळिंद तानू कूड इंद्रियातीतनू, अमृतनू, नित्यनू आगिबिडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपूर्वमकृतं नित्यं य एनमविचारिणम्।  
@@ -922,6 +1077,11 @@ He dies not who understands Him that is immortal, immutable, incomprehensible, e
 He who thus understands the Soul to which there is nothing prior which is uncreated, immutable, unconquered, and incomprehensible even to those that are eaters of nectar, certainly becomes himself incomprehensible and immortal through these means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वसंकल्पगळन्नू तॊरॆदु आत्मनन्नु आत्मनल्लिये तॊडगिसिकॊंडिरुववनु यावुदन्नु तिळिदरॆ बेरॆ यावुदन्नू तिळियबेकागिल्लवो आ शुभ ब्रह्मनन्नु तिळिदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयोज्य सर्वसंस्कारान् संयम्यात्मानमात्मनि ।  
@@ -946,6 +1106,11 @@ He who thus understands the Soul to which there is nothing prior which is uncrea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्त्वद प्रसन्नतॆयिंदले प्रसादवन्नु पडॆयुत्तानॆ. स्वप्नदर्शनदंतॆ ध्यानयोगदल्लिरुवाग आत्मदर्शनवागुवुदे ई प्रसादद लक्षणवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -975,6 +1140,11 @@ He who thus understands the Soul to which there is nothing prior which is uncrea
 <details><summary>Ganguli</summary>
 
 Expelling all impressions and restraining the Soul in the Soul, he understands that auspicious Brahman than which nothing greater exists. Upon the understanding becoming clear, he succeeds in attaining to tranquillity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानपरिनिष्ठराद मुक्तर मार्गवे इदु. सर्व प्रवृत्तिगळल्लि अवरु परिणामगळु हुट्टुवुदन्नु काणुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1007,6 +1177,11 @@ Expelling all impressions and restraining the Soul in the Soul, he understands t
 The indication of tranquillity is like what takes place in a dream. This is the goal of these emancipated ones who are intent on knowledge. They behold all those movements which are born of successive developments. This is the goal of those who are unattached to the world, This is the eternal usage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे असक्तरु होगुव मार्ग. इदे सनातन धर्म. इदु ज्ञानवंतरु हॊंदुव मार्ग. इदु अनिंदितवाद नडतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा गतिर्विरक्तानामेष धर्मः सनातनः।  
@@ -1032,6 +1207,11 @@ The indication of tranquillity is like what takes place in a dream. This is the 
 This is the acquisition of men of knowledge. This is the uncensured mode of conduct. This goal is capable of being attained by one that is alike to all creatures, that is without attachment, that is without expectations, and that looks equally on all things.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लि समनागिद्दुकॊंडु निःस्पृहनू, आसॆगळिल्लदवनू, सर्वत्र समदर्शिनियू आदवनु मात्र ई गतियन्नु पडॆयलु शक्य.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समेन सर्वभूतेषु निःस्पृहेण निराशिषा।  
@@ -1051,6 +1231,11 @@ This is the acquisition of men of knowledge. This is the uncensured mode of cond
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षिसत्तमरे! इवॆल्लवन्नू नानु निमगॆ हेळिद्देनॆ. क्षिप्रवागि इवन्नु आचरणॆगॆ तन्नि. आग निमगॆ सिद्धियु दॊरॆयुत्तदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1084,6 +1269,11 @@ I have now declared everything to you, ye foremost of regenerate Rishis. Do you 
 "The preceptor continued, 'Thus addressed by the preceptor Brahma, those high-souled sages acted accordingly and then attained to many regions (of great felicity). Do thou also, O blessed one, duly act according to the words of Brahma as declared by me, O thou of pure soul. Thou wilt then attain to success.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवु हेळिदनु: “गुरु ब्रह्मनु मुनिगळिगॆ हीगॆ हेळलु आ महात्मरु अवनु हेळिदंतॆये माडि उत्तम लोकगळन्नु पडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तास्ते तु मुनयो गुरुणा ब्रह्मणा तथा।  
@@ -1107,6 +1297,11 @@ _गुरुने कहा—_ बेटा! ब्रह्माजीक�
 <details><summary>Ganguli</summary>
 
 "Vasudeva said,--'Thus instructed in the principles of high religion by the preceptor, the pupil, O son of Kunti, did everything accordingly, and then attained to Emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभाग! शुद्धात्मन्! नानु हेळिरुव ब्रह्मन वचनवन्नु श्रद्धॆयिंद आचरिसु. निनगॆ सिद्धियुंटागुत्तदॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1140,6 +1335,11 @@ _गुरुने कहा—_ बेटा! ब्रह्माजीक�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “कौंतेय! गुरुवु ई उत्तम धर्मवन्नु शिष्यनिगॆ हेळलु, शिष्यनु अवॆल्लवन्नू माडि मोक्षवन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तदा शिष्यो गुरुणा धर्ममुत्तमम्।  
@@ -1163,6 +1363,11 @@ _श्रीकृष्णने कहा—_ अर्जुन! गुर�
 <details><summary>Ganguli</summary>
 
 Having done all that he should have done, the pupil, O perpetuator of Kuru's race, attained to that seat repairing whither one has not to grieve.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलोद्वह! आ शिष्यनु कृतकृत्यनागि ऎल्लिगॆ होदरॆ यारू शोकिसबेकागिल्लवो अंतह ब्रह्मपदवन्नु पडॆदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1197,6 +1402,11 @@ Having done all that he should have done, the pupil, O perpetuator of Kuru's rac
 "Vasudeva said, 'I am the preceptor, O mighty-armed one, and know that the mind is my pupil.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “कृष्ण! जनार्दन! विभो! आ ब्राह्मणनु यारागिद्दनु? अवन शिष्यनु यारागिद्दनु? नानु केळुव ई प्रश्नॆगॆ उत्तरिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को न्वसौ ब्राह्मणः कृष्ण कश्च शिष्यो जनार्दन।  
@@ -1225,6 +1435,11 @@ _अर्जुनने पूछा—_ जनार्दन श्रीक
 <details><summary>Ganguli</summary>
 
 Through my affection for thee, O Dhananjaya, I have related this mystery to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “धनंजय! महाबाहो! नाने आ गुरुवु. नन्न मनस्से आ शिष्य ऎंदु तिळि. निन्न मेलिन प्रीतियिंद ई रहस्यवन्नु निनगॆ हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1257,6 +1472,11 @@ _श्रीकृष्णने कहा—_ महाबाहो! मै�
 If thou hast any love for me, O perpetuator of Kuru's race, do thou then, after having heard these instructions relating to the Soul, always act duly (according to them), O thou of excellent vows. Then when this religion has been duly practised, O mower of foes, thou wilt become freed from all thy sins and attain to absolute emancipation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलोद्वह! सुव्रत! निनगॆ नन्न मेलॆ प्रीतियिरुवुदादरॆ केळिद ई आध्यात्मविद्यॆयन्नु नित्यवू चॆन्नागि आचरिसु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयि चेदस्ति ते प्रीतिर्नित्यं कुरुकुलोद्वह।  
@@ -1281,6 +1501,11 @@ If thou hast any love for me, O perpetuator of Kuru's race, do thou then, after 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुनंदन! ई धर्मवन्नु नीनु उत्तमवागि आचरिसिद्दे आदरॆ सर्वपापगळिंदलू विशुद्धात्मनागि केवल मोक्षवन्नु हॊंदुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1318,6 +1543,11 @@ If thou hast any love for me, O perpetuator of Kuru's race, do thou then, after 
 Formerly, when the hour of battle came, this very religion, O thou of mighty arms, was declared by me (to thee)! Do thou, therefore, set thy mind on it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! हिंदॆ युद्धकालवु बंदिद्दाग निनगॆ इदन्ने उपदेशिसिद्दॆनु. आदुदरिंद ईगलादरू इदन्नु मनन माडिको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वमप्येतदेवोक्तं युद्धकाल उपस्थिते ।  
@@ -1346,6 +1576,11 @@ Formerly, when the hour of battle came, this very religion, O thou of mighty arm
 <details><summary>Ganguli</summary>
 
 And now, O chief of Bharata's race, it is long since that I saw the lord my sire. I wish to see him again, with thy leave, O Phalguna!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! विभो! फल्गुन! नन्न तंदॆयन्नु नोडि बहळ समयवायितु. निन्न सम्मतियिद्दरॆ नानु अवनन्नु काणलु बयसुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1385,6 +1620,13 @@ And now, O chief of Bharata's race, it is long since that I saw the lord my sire
 "Vaisampayana continued, 'Unto Krishna who had said so, Dhananjaya said in reply,--We shall go to-day from this town to the city called after the elephant. Meeting king Yudhishthira of virtuous soul there, and informing him (of thy intention) thou shalt then repair to thy own city!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कृष्णनु हीगॆ हेळलु धनंजयनु  उत्तरिसिदनु: “कृष्ण! गजसाह्वय नगरक्कॆ इंदे होगोण!
+
+अल्लि राजा धर्मात्म युधिष्ठिरनन्नु संधिसि, आ दुर्धर्षन अनुज्ञॆयन्नु पडॆदु निन्न पुरिगॆ नीनु प्रयाणिसबहुदु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवचनं कृष्णं प्रत्युवाच धनंजयः।  
@@ -1396,6 +1638,11 @@ And now, O chief of Bharata's race, it is long since that I saw the lord my sire
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! भगवान् श्रीकृष्णकी बात सुनकर अर्जुनने कहा—‘श्रीकृष्ण! अब हमलोग यहाँसे हस्तिनापुरको चलें। वहाँ धर्मात्मा राजा युधिष्ठिरसे मिलकर और उनकी आज्ञा लेकर आप अपनी पुरीको पधारें’॥५१-५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव ऐवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

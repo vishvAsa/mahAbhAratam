@@ -14,6 +14,11 @@ title_full = "129 धृतराष्ट्रका गान्धारी�
 
 धृतराष्ट्रका गान्धारीको बुलाना और उसका दुर्योधनको समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णन मातन्नु केळि धृतराष्ट्रनु दुर्योधनन्नु सरिदारिगॆ तरलु सभॆगॆ गांधारियन्नु करॆयिसिद्दुदु (1-8). गांधारियु दुर्योधननिगॆ सभॆगॆ बरलु हेळि कळुहिसि, इदक्कॆल्ल नीने जवाब्धारनॆंदु धृतराष्ट्रनन्नु निंदिसिदुदु (9-15). दुर्योधननु सभॆगॆ हिंदिरुगलु गांधारियु अवनिगॆ हितवचनगळन्नाडिदुदु (16-53).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "129 धृतराष्ट्रका गान्धारी�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Hearing these words of Krishna, king Dhritarashtra lost no time in addressing Vidura, who was conversant with all dictates of virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कृष्णन मातन्नु केळि जनेश्वर धृतराष्ट्रनु सर्वधर्मज्ञ  विदुरनिगॆ अवसरदल्लि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And the king said, 'Go, O child, unto Gandhari, possessed of great wisdom and foresight and bring her hither. With her I will solicit this wicked-hearted (son of mine).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अय्या! होगु! महाप्राज्ञॆ, दीर्घदर्शिनी गांधारियन्नु करॆदुकॊंडु बा! अवळ सहायदिंद नानु ई दुर्मतियन्नु सरिदारिगॆ तरुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ तात महाप्राज्ञां गान्धारीं दीर्घदर्शिनीम्।  
@@ -83,6 +98,11 @@ And the king said, 'Go, O child, unto Gandhari, possessed of great wisdom and fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु आ दुरात्म दुष्टचेतसनन्नु शांतिगॊळिसिदरॆ ई सुहृदयि कृष्णन वचनदंतॆ नावु नडॆदुकॊळ्ळबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -109,6 +129,11 @@ And the king said, 'Go, O child, unto Gandhari, possessed of great wisdom and fo
 If she can pacify this wicked wretch, of evil heart, we may yet be able to act according to the words of our friend Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु सरियाद मातुगळन्नाडि लोभदिंद तुंबिद, दुर्बुद्धि, दुष्ट सहायकरन्नु हॊंदिद इवनिगॆ सरियाद दारियन्नु तोरिसलु समर्थळादाळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपि लोभाभिभूतस्य पन्थानमनुदर्शयेत् ।  
@@ -132,6 +157,11 @@ If she can pacify this wicked wretch, of evil heart, we may yet be able to act a
 <details><summary>Ganguli</summary>
 
 It may be that speaking words in recommendation of peace, she may yet succeed in pointing out the right path to this fool, afflicted by avarice and having wicked allies, If she can dispel this great and dreadful calamity (about to be) occasioned by Duryodhana, it will then conduce to the attainment and preservation of happiness and peace for ever and ever.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळु दुर्योधननु माडि तरुव ई महा घोर व्यसनवन्नु निल्लिसि नमगॆ अव्ययवाद चिररात्रिय योगक्षेमगळन्नु तरबहुदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +194,11 @@ It may be that speaking words in recommendation of peace, she may yet succeed in
 Hearing these words of the king, Vidura, at Dhritarashtra's command, brought (thither) Gandhari, possessed of great foresight. And Dhritarashtra then addressed Gandhari and said, 'Behold, O Gandhari, this thy son of wicked soul, transgressing all my commands, is about to sacrifice both sovereignty and life in consequence of his lust for sovereignty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन मातन्नु केळि विदुरनु धृतराष्ट्रन शासनदंतॆ दीर्घदर्शिनी गांधारियन्नु करॆतंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञस्तु वचनं श्रुत्वा विदुरो दीर्घदर्शिनीम्।  
@@ -189,6 +224,11 @@ Hearing these words of the king, Vidura, at Dhritarashtra's command, brought (th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “गांधारि! इगो निन्न ई दुरात्म मगनु नन्न शासनवन्नु मीरि नडॆयुत्तिद्दानॆ. ऐश्वर्यलोभदिंद इद्द ऐश्वर्यवन्नू जीववन्नू नगॆगीडु माडुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष गान्धारि पुत्रस्ते दुरात्मा शासनातिगः।  
@@ -212,6 +252,11 @@ _उस समय धृतराष्ट्रने कहा—_ गान�
 <details><summary>Ganguli</summary>
 
 Of wicked soul and little understanding, he hath, like one of uncultivated mind, left the court, with his sinful counsellors, disregarding his superiors and setting at naught the words of his well-wishers.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिष्टाचारविल्लद मर्यादॆयिल्लद आ मूढनु सुहृदयर मातन्नु निरादरिसि पापि दुरात्मरॊडनॆ सभॆयिंद हॊर होगिद्दानॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -244,6 +289,11 @@ Of wicked soul and little understanding, he hath, like one of uncultivated mind,
 "Vaisampayana said, 'Hearing these words of her husband, that princess of great fame, Gandhari, desirous of what was highly beneficial, said these words, 'Bring hither, without loss of time, that kingdom-coveting, sick son of mine. He that is of uncultivated heart and sacrificeth both virtue and profit, doth not deserve to govern a kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पतिय मातन्नु केळि यशस्विनी, राजपुत्री, गांधारियु महाश्रेयस्करवादुदन्नु बयसि ई मातन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा भर्तृवचनं श्रुत्वा राजपुत्री यशस्विनी।  
@@ -269,6 +319,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राज्यवन्नाळलु बयसुव मगनन्नु कूडले बरहेळि! एकॆंदरॆ धर्मार्थगळन्नु कळॆदुकॊंडवनु राज्यवन्नु आळलु शक्यनल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -298,6 +353,11 @@ _गान्धारीने कहा—_ महाराज! राज्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्र! ई विषयदल्लि नीने हॆच्चु निंदनॆगॊळबेकादवनु. मगन मेलिन प्रीतियिंद अवनु पापियॆंदु तिळिदू अवन मनस्सन्नु अनुसरिसुत्ता बंदिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं ह्येवात्र भृशं गर्ह्यो धृतराष्ट्र सुतप्रियः ॥ ११ ॥  
@@ -324,6 +384,11 @@ _गान्धारीने कहा—_ महाराज! राज्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इंदु काम-क्रोधगळिंद प्रलब्धनागि हुच्चुहिडिदिरुव अवनन्नु बलात्कारवागि नीनु हिंदॆ तरलु अशक्यनागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष काममन्युभ्यां प्रलब्धो लोभमास्थितः ॥ १२ ॥  
@@ -349,6 +414,11 @@ _गान्धारीने कहा—_ महाराज! राज्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु ई राज्यवन्नु मूढ, हुडुगुबुद्धिय, दुरात्म, दुष्टर सहायपडॆदिरुव, लुब्धनिगॆ कॊडुवंथह फलवन्नु बॆळॆयिसिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +447,13 @@ _गान्धारीने कहा—_ महाराज! राज्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ याव महामतियु तन्नवरल्लिये उंटाद भेदवन्नु कडॆगणिसियानु? नीने स्वजनरल्लि ऒडकन्नु तंदरॆ शत्रुगळु संतोषपडुवुदिल्लवे?
+
+महाराज! साम-दानगळिंद आपत्तन्नु निल्लिसबहुदादाग यारु ताने तन्नवरन्नु दंडदिंद हॊडॆयुत्तारॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -421,6 +498,11 @@ For all that, however, Duryodhana, who is destitute of humility hath, by every m
 "Vaisampayana continued, 'Kshattri then, and at Dhritarashtra's command, and of his mother's also, once more caused vindictive Duryodhana to enter the court.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रन शासनदंतॆ मत्तु तायिय वचनदंतॆ क्षत्तनु पुनः अमर्षण दुर्योधननन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शासनाद् धृतराष्ट्रस्य दुर्योधनममर्षणम् ।  
@@ -444,6 +526,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Expectant of his mother's words, the prince re-entered the court, with eyes red as copper from wrath, and breathing heavily as a snake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तायियु एनु हेळुवळॆंदु निरीक्षिसिद्द अवनु कॆंपु कण्णुगळुळ्ळवनागि, कोपदिंद हाविनंतॆ भुसुगुट्टुत्ता पुनः सभॆयन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +558,11 @@ Expectant of his mother's words, the prince re-entered the court, with eyes red 
 And beholding her son, who was treading in a wrong path, enter the court, Gandhari rebuked him severely and said these words for bringing about peace.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हाराडुत्तिद्द तन्न मगनु प्रवेशिसिदुदन्नु कंडु गांधारियु बैयुत्ता ई समर्थ मातुगळन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रविष्टमभिप्रेक्ष्य पुत्रमुत्पथमास्थितम् ।  
@@ -494,6 +586,11 @@ And beholding her son, who was treading in a wrong path, enter the court, Gandha
 <details><summary>Ganguli</summary>
 
 "Gandhari said, 'O Duryodhana, attend, O dear son, to these words of mine that are beneficial to thee as also to all thy followers,--words that thou art competent to obey and that will conduce to thy happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मगने! दुर्योधन! निन्न मत्तु निन्न जॊतॆयिरुववर हितक्कागि मत्तु मुंदॆ सुखवागलॆंदु हेळुव नन्न ई मातुगळन्नु अर्थमाडिको!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +648,11 @@ O Duryodhana, obey thou the words of thy well-wishers, those words, viz., which 
 If thou makest peace, thou wouldst by that render homage to Bhishma, to thy father, to me, and to all thy well-wishers with Drona at their head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु शांतियन्नुंटुमाडुवुदर मूलक भीष्मन, तंदॆय, नन्न मत्तु द्रोणने मॊदलाद सुहृदयरिगॆ गौरववन्नु नीडुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मस्य तु पितुश्चैव मम चापचितिः कृता।  
@@ -581,6 +683,11 @@ If thou makest peace, thou wouldst by that render homage to Bhishma, to thy fath
 O thou of great wisdom, nobody, O best of the Bharatas, succeedeth by his own desire alone in acquiring and keeping or enjoying a kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! भरतर्षभ! केवल स्व-इच्छॆयंतॆ राज्यवन्नु पडॆयुवुदक्कागली, रक्षिसुवुदक्कागली अथवा भोगिसुवुदक्कागली साध्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि राज्यं महाप्राज्ञ स्वेन कामेन शक्यते।  
@@ -606,6 +713,11 @@ O thou of great wisdom, nobody, O best of the Bharatas, succeedeth by his own de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ इंद्रियगळन्नु वशदल्लिट्टुकॊंडिरदवनु तन्न राज्यवन्नु बहुकाल इट्टुकॊळ्ळुवुदिल्ल. विजितात्म, मेधाविये राज्यवन्नु चॆन्नागि पालिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -637,6 +749,11 @@ O thou of great wisdom, nobody, O best of the Bharatas, succeedeth by his own de
 One that hath not his senses under control, cannot enjoy sovereignty for any length of time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काम-क्रोधगळु पुरुषनन्नु अर्थ-धर्मगळिंद दूर ऎळॆदॊय्युत्तवॆ. ई इब्बरु शत्रुगळन्नु सोलिसि राजनु महियन्नु गॆल्लुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कामक्रोधौ हि पुरुषमर्थेभ्यो व्यपकर्षतः।  
@@ -660,6 +777,11 @@ One that hath not his senses under control, cannot enjoy sovereignty for any len
 <details><summary>Ganguli</summary>
 
 He that hath his soul under control and is endued with great intelligence, can rule a kingdom. Lust and wrath wean away a man from his possessions and enjoyments. Conquering these foes first, a king bringeth the earth under his subjection. Sovereignty over men is a great thing. Those that are of wicked souls may easily desire to win a kingdom, but they are not competent to retain a kingdom (when won). He that desireth to obtain extensive empire must bind his senses to both profit and virtue, for if the senses are restrained, intelligence increaseth, like fire that increaseth when fed with fuel.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकेश्वरत्ववू प्रभुत्ववू महत्तरवादवुगळु. दुरात्मरु राज्यवन्नु पडॆदरू आ स्थानवन्नु बहुकाल रक्षिसिकॊळ्ळलु शक्यरिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -689,6 +811,11 @@ If not controlled, these can even slay their possessor, like unbroken and furiou
 One that seeketh to conquer his counsellors without conquering his own self, and to conquer foes without conquering his counsellors, is soon vanquished himself and is ruined. He who conquereth his own self first, taking it for a foe, will not seek in vain to conquer his counsellors and enemies afterwards.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महत्तरवादुदन्नु बयसुववनु इंद्रियगळन्नु अर्थ-धर्मगळ नियंत्रणदल्लिरिसिकॊंडिरबेकु. इंधनगळन्नु सुडुवुदरिंद बॆंकियु हॆच्चु उरियुवंतॆ इंद्रियगळन्नु नियंत्रिसुवुदरिंद बुद्धियु बॆळॆयुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि महत्प्रेप्सुर्नियच्छेदर्थधर्मयोः ।  
@@ -713,6 +840,11 @@ One that seeketh to conquer his counsellors without conquering his own self, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवुगळन्नु कटुवागि नियंत्रिसदे इद्दरॆ इवु विधेयवल्लद पळगिसल्पडदे इरुव कुदुरॆगळु दुर्बल सारथियिरुव रथवन्नु हेगो हागॆ विनाशद दारिगॆ ऎळॆदॊय्युत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +871,11 @@ One that seeketh to conquer his counsellors without conquering his own self, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु तानु गॆल्लदे अमात्यरन्नु गॆल्ललु बयसुववनु तन्नन्नू अमात्यरन्नू गॆल्लदे अवशनागि नाशहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविजित्य य आत्मानममात्यान् विजिगीषते।  
@@ -764,6 +901,11 @@ One that seeketh to conquer his counsellors without conquering his own self, and
 Prosperity worshippeth greatly that person who hath conquered his senses and his counsellors, who inflicteth punishments on transgressors, who acteth after deliberation, and who is possessed of wisdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ यारु देशरूपदल्लिरुव आत्मवन्ने मॊदलु गॆल्लुत्तारो अवरु अमात्यरु मत्तु मित्ररन्नु पडॆयुवुदरल्लि सोलुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मानमेव प्रथमं द्वेष्यरूपेण योजयेत्।  
@@ -783,6 +925,11 @@ Prosperity worshippeth greatly that person who hath conquered his senses and his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळन्नु वशदल्लिट्टुकॊंडिरुववनन्नु, अमात्यरन्नु गॆद्दिरुवुववनन्नु, उल्लंघिसुववरन्नु धृढवागि शिक्षिसुववरन्नु, परिशीलिसि कॆलसमाडुववरन्नु, मत्तु धीररन्नु श्रीयु अत्यंतवागि सेविसुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -807,6 +954,11 @@ Prosperity worshippeth greatly that person who hath conquered his senses and his
 <details><summary>Ganguli</summary>
 
 Lust and wrath that dwell in the body are deprived of their strength by wisdom, like a couple of fishes ensnared in a net with close holes. Those two in consequence of which the gods shut the gates of heaven against one, who freed from worldly propensities is desirous of going thither, are excited by lust and wrath.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रंध्रगळु मुच्चल्पट्ट जालदल्लि सिलुकिद ऎरडु मीनुगळंतॆ प्रज्ञानिय शरीरदल्लिरुव काम-क्रोधगळु शक्तियन्नु कळॆदुकॊळ्ळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -837,6 +989,11 @@ Lust and wrath that dwell in the body are deprived of their strength by wisdom, 
 <details><summary>Ganguli</summary>
 
 That king who knoweth well how to conquer lust and wrath and avarice and boastfulness and pride, can own the sovereignty of the whole earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काम, क्रोध, लोभ, दंभ मत्तु दर्पगळन्नु गॆल्ललु चॆन्नागि तिळिदिरुव भूमिपनु इडी महियन्नु आळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -900,6 +1057,11 @@ That king who knoweth well how to conquer lust and wrath and avarice and boastfu
 That king who is desirous of gaining wealth and virtue and vanquishing his enemies, should always be engaged in controlling his passions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रिय निग्रहदल्लि सततवू निरतनागिरुव नृपनु अर्थ-धर्मगळन्नु पडॆदु शत्रुगळन्नु सोलिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सततं निग्रहे युक्त इन्द्रियाणां भवेन्नृपः।  
@@ -919,6 +1081,11 @@ That king who is desirous of gaining wealth and virtue and vanquishing his enemi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+काम क्रोधगळिंद तुंबि यारु तन्नवरॊडनॆ अथवा इतररॊडनॆ सुळ्ळागि नडॆदुकॊळ्ळुत्तानो अवनिगॆ सहायकरे इरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -950,6 +1117,11 @@ That king who is desirous of gaining wealth and virtue and vanquishing his enemi
 Influenced by lust, or from wrath, he that behaveth deceitfully towards his own kinsmen or others, can never win many allies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगने! ऒंदागिरुव, महाप्राज्ञ, शूर, अरिगळन्नु सदॆबडियुव पांडवरॊडनॆ नीनु भूमियन्नु सुखवागि भोगिसबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकीभूतैर्महाप्राज्ञैः शूरैररिनिबर्हणैः ।  
@@ -975,6 +1147,11 @@ Influenced by lust, or from wrath, he that behaveth deceitfully towards his own 
 Uniting thyself with those chastisers of foes--the heroic sons of Pandu--who are all endued with great wisdom, thou canst, O son, enjoy the earth in happiness.
 
 What Bhishma, the son of Santanu, and that mighty car-warrior, Drona, have told thee is, O son, quite true,--Krishna and Dhananjaya are invincible. Seek thou, therefore, the protection of this mighty-armed one, this one that is not worried by exertion, for if Kesava becometh gracious, both sides will be happy. That min, who is not obedient to the wishes of wise and learned friends, always seeking his prosperity, only gladdeneth his enemies. O son, there is no good in battle, no virtue, no profit. How can it bring happiness then?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगने! भीष्म शांतनव मत्तु महारथि द्रोणनू कूड हेळिदंतॆ कृष्ण-पांडवरु अजेयरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1008,6 +1185,11 @@ What Bhishma, the son of Santanu, and that mighty car-warrior, Drona, have told 
 Even victory is not always certain. Do not set thy heart, therefore, on battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई अक्लिष्टकारिणि, महाबाहु कृष्णन शरणु होगु. केशवनु प्रसन्ननादरॆ ऎरडू पक्षगळिगू सुखवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रपद्यस्व महाबाहुं कृष्णमक्लिष्टकारिणम् ।  
@@ -1039,6 +1221,11 @@ Even victory is not always certain. Do not set thy heart, therefore, on battle.
 O thou of great wisdom, Bhishma and thy father and Vahlika (formerly) gave unto the Pandavas their share (of the kingdom) from fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्थवन्नु बयसुव याव नरनु सुहृदयिगळ, प्राज्ञर मत्तु विद्यावंतर मातिनंतॆ नडॆयुवुदिल्लवो अवनु शत्रुगळिगॆ आनंदवन्नु नीडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुहृदामर्थकामानां यो न तिष्ठति शासने।  
@@ -1058,6 +1245,11 @@ O thou of great wisdom, Bhishma and thy father and Vahlika (formerly) gave unto 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगने! युद्धदल्लि कल्याणविल्ल, धर्मार्थगळिल्ल. सुखवु ऎल्लिंद? यावागलू विजयवू निश्चितवादुदल्ल. आदुदरिंद युद्धद कुरितु योचिसबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1082,6 +1274,11 @@ O thou of great wisdom, Bhishma and thy father and Vahlika (formerly) gave unto 
 <details><summary>Ganguli</summary>
 
 O chastiser of foes, never think of disunion with them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! ऒडकिन भयदिंद बीष्म, महाप्राज्ञनाद निन्न तंदॆ मत्तु बाह्लीकरु पांडुपुत्ररिगॆ कॊट्टिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1115,6 +1312,11 @@ O chastiser of foes, never think of disunion with them.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ईग निन्नल्लिरुवुदु, नीनु नोडिरुवुदु आ शांतिय फल. आ शूररु कंटकरन्नॆल्ल नाशगॊळिसिरुव ई भूमियन्नु नीनु भोगिसुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चैतत्प्रदानस्य फलमद्यानुपश्यसि ।  
@@ -1146,6 +1348,11 @@ O chastiser of foes, never think of disunion with them.
 Thou beholdest today the fruit of that (peaceful) cession in the fact of thy sovereignty over the whole earth, with all its thorns removed by those heroes. Give, O chastiser of foes, unto the son of Pandu what is their due. If thou wishest to enjoy, with the counsellors even half (the empire), let their share then be given unto them. Half the earth is sufficient to yield the means of support unto thee and thy counsellors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! यथोचितवागिरुवुदन्नु पांडुपुत्ररिगॆ कॊट्टुबिडु. इष्टपट्टरॆ अमात्यरॊंदिगॆ अर्ध भूमियन्नु भोगिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रयच्छ पाण्डुपुत्राणां यथोचितमरिंदम ।  
@@ -1169,6 +1376,11 @@ Thou beholdest today the fruit of that (peaceful) cession in the fact of thy sov
 <details><summary>Ganguli</summary>
 
 By acting according to the words of thy well-wishers, thou wilt, O Bharata, win great fame.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न अमात्यरॊंदिगॆ जीवन माडलु अर्ध भूमियु साकु. भारत! सुहृदर मातिनंतॆ नडॆदुकॊंडरॆ यशस्सन्नु पडॆयुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1196,6 +1408,11 @@ By acting according to the words of thy well-wishers, thou wilt, O Bharata, win 
 A quarrel with the sons of Pandu who are all endued with prosperity, who have their souls under complete control, who are possessed of great intelligence and have conquered their passions, will only divest thee of thy great prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगने! श्रीमंतरागिरुव, आत्मवन्नु नियंत्रिसिकॊंडिरुव, बुद्धिवंतराद, जितेंद्रियराद पांडवरॊंदिगॆ जगळवाडि नीनु महा सुखदिंद वंचितनागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीमद्भिरात्मवद्भिस्तैर्बुद्धिमद्भिर्जितेन्द्रियैः ।  
@@ -1221,6 +1438,11 @@ A quarrel with the sons of Pandu who are all endued with prosperity, who have th
 Dispelling the wrath of all thy well-wishers, rule thou thy kingdom as becometh thee, giving, O bull of Bharata's race, unto the sons of Pandu the share that belongeth to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! सुहृदयर कोपवन्नु तडॆदु यथोचितवागि पांडुपुत्ररिगॆ अवर भागवन्नु कॊट्टु राज्यवन्नु आळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निगृह्य सुहृदां मन्युं शाधि राज्यं यथोचितम्।  
@@ -1244,6 +1466,11 @@ Dispelling the wrath of all thy well-wishers, rule thou thy kingdom as becometh 
 <details><summary>Ganguli</summary>
 
 O son, persecution of the sons of Pandu for full thirteen years hath been enough.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु ई हदिमूरु वर्षगळु काडिद्दुदु साकु. महाप्राज्ञ! काम-क्रोधगळिंद उरियुवुदन्नु  शमनगॊळिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1276,6 +1503,11 @@ O son, persecution of the sons of Pandu for full thirteen years hath been enough
 Augmented by lust and wrath, quench (that fire) now, O thou of great wisdom. Thou that covetest the wealth of the Pandavas are not a match for them, nor this Suta's son, who is exceedingly wrathful, nor this thy brother Dussasana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यार संपत्तन्नु निन्नदागिरिसिकॊंडिरुवॆयो आ पार्थरन्नु ऎदुरिसलु नीनागली, क्रुद्धनाद सूतपुत्रनागली, निन्न तम्म दुःशासननागली शक्तरिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चैष शक्तः पार्थानां यस्त्वमर्थमभीप्ससि।  
@@ -1306,6 +1538,11 @@ Augmented by lust and wrath, quench (that fire) now, O thou of great wisdom. Tho
 Indeed, when Bhishma and Drona and Kripa and Karna and Bhimasena and Dhananjaya and Dhrishtadyumna will be enraged, the population of the earth will be exterminated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म, द्रोण, कृप, कर्ण, भीमसेन, धनंजय मत्तु धृष्टद्युम्नरु कुपितरादरॆ ऎल्ल प्रजॆगळू इल्लवागुवुदु खंडित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भीष्मे द्रोणे कृपे कर्णे भीमसेने धनंजये।  
@@ -1329,6 +1566,11 @@ Indeed, when Bhishma and Drona and Kripa and Karna and Bhimasena and Dhananjaya 
 <details><summary>Ganguli</summary>
 
 Under the influence of wrath, do not, O son, exterminate the Kurus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगने! क्रोधद वशदल्लि बंदु कुरुगळन्नु कॊल्लिसबेड.  निन्निंदागि पांडवरु भूमियल्लिरुव ऎल्लरन्नू वधिसदिरलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1361,6 +1603,11 @@ Under the influence of wrath, do not, O son, exterminate the Kurus.
 Let not the wide earth be destroyed for thy sake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूढ! भीष्म, द्रोण, कृप मॊदलादवरु सर्व शक्तियन्नू उपयोगिसि निन्न परवागि होराडुत्तारॆ ऎंदु नीनु तिळिदुकॊंडिद्दीयॆ. आदरॆ अदु हागॆ आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च त्वं मन्यसे मूढ भीष्मद्रोणकृपादयः।  
@@ -1384,6 +1631,11 @@ Let not the wide earth be destroyed for thy sake.
 <details><summary>Ganguli</summary>
 
 Of little understanding as thou art, thou thinkest that Bhishma, and Drona, and Kripa, all others will fight (for thee) with all their might. That will never happen, for as regards these, that are endued with self-knowledge, their affection towards the Pandavas and yourselves is equal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆंदरॆ विजितात्मराद इवरिगॆ निन्न मेलॆ मत्तु पांडवर मेलॆ इरुव प्रीतियु समनादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1411,6 +1663,11 @@ Of little understanding as thou art, thou thinkest that Bhishma, and Drona, and 
 If for the sake of the sustenance they have obtained from the king (Dhritarashtra), they consent to yield up their very lives, they will not yet be able to cast angry glances upon king Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ इवरु राजपिंडद भयदिंद जीवनवन्नु मुडुपागिट्टरू अवरु राज युधिष्ठिरन मुखवन्नु नेरवागि नोडलाररु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजपिण्डभयादेते यदि हास्यन्ति जीवितम्।  
@@ -1436,6 +1693,11 @@ If for the sake of the sustenance they have obtained from the king (Dhritarashtr
 It is never seen in this world that men acquire wealth by avarice. Give up thy avarice then, O son, and desist, O bull of Bharat's race.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! लोभदिंद संपत्तन्नु गळिसुव नररु इल्लि कंडुबरुवुदिल्ल. आदुदरिंद मगने! लोभवन्नु तडॆदु शांतनागु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न लोभादर्थसम्पत्तिर्नराणामिह दृश्यते ।  
@@ -1445,6 +1707,11 @@ It is never seen in this world that men acquire wealth by avarice. Give up thy a
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘तात भरतश्रेष्ठ! इस संसारमें केवल लोभ करनेसे किसीको धनकी प्राप्ति होती नहीं दिखायी देती; अतः लोभसे कुछ सिद्ध होनेवाला नहीं है। तुम पाण्डवोंके साथ संधि कर लो’॥५४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गांधारीवाक्यदल्लि नूराइप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

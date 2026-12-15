@@ -26,6 +26,11 @@ title_full = "001 युधिष्ठिरको सान्त्वना 
 
 युधिष्ठिरको सान्त्वना देनेके लिये भीष्मजीके द्वारा गौतमी ब्राह्मणी, व्याध, सर्प, मृत्यु और कालके संवादका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मादिगळ संहारक्कॆ कारणनाद तनगॆ शांतियॆन्नुवुदे इल्लवागिदॆ ऎंदु दुःखित युधिष्ठिरनु हेळलु (1-7) भीष्मनु मृत्यु-गौतम्यादिगळ संवादवन्नु उदाहरिसि तम्मदे कर्मगळिगनुसारवागि कालन वशरागि युद्धदल्लि पार्थिवरु मडिदरॆंदू, अदक्कॆ युधिष्ठिरनु कारणनल्लवॆंदु संतविसिदुदु (8-76).
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -73,6 +78,11 @@ OM! HAVING BOWED down unto Narayana, and Nara the foremost of male beings, and u
 "Yudhishthira said, 'O grandsire, tranquillity of mind has been said to be subtile and of diverse forms. I have heard all thy discourses, but still tranquillity of mind has not been mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! सूक्ष्मवाद शांतिय कुरितु बहुविधाकारवागि हेळिद्दीयॆ. आदरॆ इदन्नु माडियू नन्न हृदयक्कॆ शांतियु इल्लवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शमो बहुविधाकारः सूक्ष्म उक्तः पितामह।  
@@ -97,6 +107,11 @@ _युधिष्ठिरने कहा—_ पितामह! आपन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! इदर सलुवागि नीनु बहुविधवागि शांतिय कुरितु हेळिरुवॆ. बहुविधगळिंद शांतियन्नु पडॆयबहुदादरू ताने माडिद कर्मगळिंद याव शांतियु दॊरॆयबल्लदु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +143,11 @@ _युधिष्ठिरने कहा—_ पितामह! आपन�
 In this matter, various means of quieting the mind have been related (by thee), O sire, but how can peace of mind be secured from only a knowledge of the different kinds of tranquillity, when I myself have been the instrument of bringing about all this?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! शरगळिंद चुच्चल्पट्टु तीव्र गायगॊंडिरुव निन्नन्नु नोडि नन्न दुष्कृतगळ कुरिते चिंतिसुत्तिरुव ननगॆ शांतियु दॊरॆयदागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शराचितशरीरं हि तीव्रव्रणमुदीक्ष्य च।  
@@ -152,6 +172,11 @@ In this matter, various means of quieting the mind have been related (by thee), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! गरिकादि धातुगळन्नु सुरिसुत्तिरुव पर्वतदंतॆ रक्तदिंद तोय्दुहोगिरुव निन्न अंगांगगळन्नु नोडि मळॆयल्लि सिलुकि मुदुडिहोगुत्तिरुव कमलदंतॆ नानु मुदुडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +206,11 @@ In this matter, various means of quieting the mind have been related (by thee), 
 <details><summary>Ganguli</summary>
 
 Beholding thy body covered with arrows and festering with bad sores, I fail to find, O hero, any peace of mind, at the thought of the evils I have wrought.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितामह! नन्न सलुवागि रणाजिरदल्लि शत्रुगळिंद निनगॆ मत्तु पुत्र-बांधवरॊंदिगॆ अन्य नृपतिगळिगॆ ई अवस्थॆयुंटायितु ऎंदरॆ इदक्किंतलू कष्टतरवादुदु बेरॆ एनिदॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +261,11 @@ Beholding thy body covered with arrows and festering with bad sores, I fail to f
 <details><summary>Ganguli</summary>
 
 Beholding thy body, O most valiant of men, bathed in blood, like a hill overrun with water from its springs, I am languishing with grief even as the lotus in the rainy season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! नावु मत्तु धार्तराष्ट्ररु काल मत्तु कोपवशानुगरागि ई निंदित कर्मवन्नु माडिदुदरिंद याव गतियन्नु हॊंदुत्तेवॆयो!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,6 +326,11 @@ What can be more painful than this, that thou, O grandsire, hast been brought to
 <details><summary>Ganguli</summary>
 
 O lord of men, I think the son of Dhritarashtra is fortunate in that he doth not behold thee in this state. But I, who am the cause of thy death as well as of that of our friends, am denied all peace of mind by beholding thee on the bare earth in this sorry condition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाने निन्न संहारकनु मत्तु हागॆये सुहृदरन्नु वधिसिदवनु. भूमिय मेलॆ दुःखितनागि मलगिरुव निन्नन्नु नोडि ननगॆ शांतिये दॊरॆयुत्तिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -446,6 +486,11 @@ O king, if thou wishest to do me good, do thou then instruct me in such a way th
 "Bhishma replied, 'Why, O fortunate one, dost thou consider thy soul, which is dependent (on God and Destiny and Time) to be the cause of thy actions? The manifestation of its inaction is subtle and imperceptible to the senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “महाभाग! परतंत्रनागिरुव नीनु हेगॆ ताने निन्नन्नु इदक्कॆ कारणनॆंदु काणुत्तिद्दीयॆ? कर्मवे इदक्कॆ सूक्ष्मवू अतींद्रियवू आद कारणवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परतन्त्रं कथं हेतुमात्मानमनुपश्यसि ।  
@@ -474,6 +519,11 @@ _भीष्मजी कहते हैं—_ महाभाग! तुम 
 <details><summary>Ganguli</summary>
 
 In this connection is cited the ancient story of the conversation between Mrityu and Gautami with Kala and the Fowler and the serpent.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद ई मृत्यु-गौतमि-काल-व्याध मत्तु पन्नगगळ संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -506,6 +556,11 @@ In this connection is cited the ancient story of the conversation between Mrityu
 There was, O son of Kunti, an old lady of the name of Gautami, who was possessed of great patience and tranquillity of mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! गौतमी ऎंब हॆसरिन शांतस्वभावद वृद्धॆयु तन्न पुत्रनु सर्पदिंद कच्चल्पट्टु मरणहॊंदिदुदन्नु नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गौतमी नाम कौन्तेय स्थविरा शमसंयुता।  
@@ -525,6 +580,11 @@ There was, O son of Kunti, an old lady of the name of Gautami, who was possessed
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग कुपितनाद अर्जुनक ऎंब हॆसरिन व्याधनु आ सर्पवन्नु नॆणॆयिंद कट्टि अदन्नु गौतमिय समीपक्कॆ तंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -551,6 +611,11 @@ There was, O son of Kunti, an old lady of the name of Gautami, who was possessed
 One day she found her son dead in consequence of having been bitten by a serpent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अवळिगॆ हीगॆ हेळिदनु: “महाभागे! ई नीच सर्पवे निन्न मगनन्नु कॊंदिदॆ. इदन्नु हेगॆ कॊल्लबेकॆंदु बेगनॆ हेळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चाब्रवीदयं ते स पुत्रहा पन्नगाधमः।  
@@ -570,6 +635,11 @@ One day she found her son dead in consequence of having been bitten by a serpent
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु बॆंकियल्लि हाकले? अथवा तुंडुतुंडागि कत्तरिसले? बालकनन्नु कॊंद ई पापियु हॆच्चुकाल बदुकिरबारदु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -608,6 +678,11 @@ An angry fowler, by name Arjunaka, bound the serpent with a string and brought i
 "Gautami replied, 'Do thou, O Arjunaka of little understanding, release this serpent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमियु हेळिदळु: “अर्जुनक! ई मूढबुद्धियन्नु तॊरॆ! इदन्नु नीनु वधिसबेड! यावुदु हेगॆ नडॆयबेको अदु हागॆये नडॆयुत्तदॆ. इदन्नु तिळियदे यारु ताने तन्नन्नु पापदिंद भारवुळ्ळवनन्नागि माडिकॊळ्ळुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विसृजैनमबुद्धिस्त्वमवध्योऽर्जुनक त्वया ।  
@@ -632,6 +707,11 @@ _गौतमी बोली—_ अर्जुनक! छोड़ दे इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि धर्मदिंद हगुरवादवरु समुद्रदल्लिन नौकॆयंतॆ ई भवसागरवन्नु दाटुत्तारॆ. पापदिंद भारवागिरुववरु नीरिनल्लि शस्त्रवु मुळुगिहोगुवंतॆ बेगने मुळुगिहोगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +744,11 @@ _गौतमी बोली—_ अर्जुनक! छोड़ दे इ
 <details><summary>Ganguli</summary>
 
 It doth not deserve death at thy hands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु कॊल्लुवुदरिंद नन्न मगनु जीवितनागुवुदिल्ल. इदु बदुकिद्दरॆ निनगागुव हानियादरू एनु? प्राणदिंद ई सर्पवन्नु बिट्टुबिट्टरॆ नम्मल्लि यारु ताने अनंतवाद मृत्युलोकक्कॆ होगुत्तारॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -700,6 +785,11 @@ It doth not deserve death at thy hands.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “गुणागुणगळन्नु तिळिदिरुव देवि! कष्टदल्लि ऎल्लरू दुःखदिंद भारवाद मनस्सुळ्ळवरागुत्तारॆ ऎंदु तिळिदिद्देनॆ. इंतह उपदेशगळु स्वस्थचित्तरादवरिगॆ मात्र हिडिसुत्तवॆ. निन्न दुःखद निवारणॆगागिये ई क्षुद्र सर्पवन्नु कॊल्लुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानाम्यहं देवि गुणागुणज्ञे  
@@ -732,6 +822,11 @@ _व्याधने कहा—_ गुण और अवगुणको ज�
 <details><summary>Ganguli</summary>
 
 Who is so foolish as to disregard the inevitable lot that awaits him and burdening himself with such folly sink into sin?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शोकिसुववरु कालयोगवन्नु त्यजिसुत्तारॆ. अर्थविदरु शुचियागिरुवुदन्नु सद्यवे त्यजिसुत्तारॆ. नित्यवू शोकिसुववरिगॆ श्रेयस्सु क्षीणवागुत्तदॆ. आदुदरिंद इदन्नु कॊंदु निन्न शोकवन्नु तॊरॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -777,6 +872,11 @@ Those that have made themselves light by the practice of virtuous deeds, manage 
 "Gautami replied, 'People like us are never afflicted by (such misfortune). Good men have their souls always intent on virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमियु हेळिदळु: “नम्मंथवरिगॆ यावुदे हानिगळिंद पीडॆयॆनिसुवुदिल्ल. सज्जनरु सततवागि धर्मदल्लिये निरतरागिरुत्तारॆ. ई बालकनु नित्यवू इरुववनागिरलिल्ल. धर्मवे इवनन्नु हुट्टिसितु. नानल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तिर्नैवं विद्यतेऽस्मद्विधानां  
@@ -803,6 +903,11 @@ _गौतमी बोली—_ अर्जुनक! हम-जैसे ल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरिगॆ कोपवॆंबुवुदिरुवुदिल्ल. हागिद्दाग अवरु बेरॆयवरिगॆ कोपद यातनॆयन्नु हेगॆ नीडबल्लरु? साधु! अदुदरिंद मृदुत्वदिंद ई हावन्नु क्षमिसि बिट्टुबिडु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +946,11 @@ _गौतमी बोली—_ अर्जुनक! हम-जैसे ल
 The death of the boy was predestined: therefore, I am unable to approve of the destruction of this serpent. Brahmanas do not harbour resentment, because resentment leads to pain. Do thou, O good man, forgive and release this serpent out of compassion.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “इदन्नु कॊल्लुवुदरिंद अव्यय श्रेयस्सिन लाभवागुत्तदॆ. बलवंतरिंद पडॆद लाभवे प्रशस्तवादुदु. कालदिंद दॊरॆयुव लाभवे निजवाद लाभवु. ई कुत्सित सर्पवन्नु कॊंदरॆ निनगॆ अंथह श्रेयस्सु दॊरॆयुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हत्वा लाभः श्रेय एवाव्ययः स्या-  
@@ -874,6 +984,11 @@ _व्याधने कहा—_ देवि! इस सर्पको म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमियु हेळिदळु: “शत्रुवन्नु बंधिसि कॊल्लुवुदरिंद याव लाभवु दॊरॆयुत्तदॆ? कैगॆ सिक्किद शत्रुवन्नु बिट्टुबिडदे इद्दरॆ याव शांतियु दॊरॆयुत्तदॆ? सौम्य! याव कारणदिंद नानु ई हावन्नु क्षमिसबारदु? अथवा याव कारणक्कागि नानु इदर बिडुगडॆगॆ प्रयत्निसबारदु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1029,11 @@ _गौतमी बोली—_ अर्जुनक! शत्रुको �
 "The fowler replied, 'Let us earn great and inexhaustible merit hereafter by killing (this creature), even as a man acquires great merit, and confers it on his victim sacrificed as well, by sacrifice upon the altar.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “गौतमि! इदॊंदन्नु कॊंदु अनेक जीवगळन्नु रक्षिसबहुदु. अनेक जीविगळन्नु कॊंदु ऒंदे जीवियन्नु रक्षिसबारदु. अपराधिगळन्नु धर्मविदरु त्यजिसुत्तारॆ. नीनू कूड ई पापि सरीसृपवन्नु संहरिसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मादेकाद् बहवो रक्षितव्या  
@@ -947,6 +1067,11 @@ _व्याधने कहा—_ गौतमी! इस एक सर्प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गौतमियु हेळिदळु: “लुब्धक! ई हावन्नु कॊल्लुवुदरिंद नन्न पुत्रनु जीवितनागुत्तानॆ ऎन्नुवुदु सुळ्ळु! इदन्नु वधिसुवुदरिंद दॊरॆयुव अन्य लाभगळन्नू नानु काणुत्तिल्ल. लुब्धक! आदुदरिंद ई सर्पवन्नु जीवंत बिट्टुबिडु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -987,6 +1112,11 @@ _गौतमी बोली—_ व्याध! इस सर्पके म
 Merit is acquired by killing an enemy: by killing this despicable creature, thou shalt acquire great and true merit hereafter.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “वृत्रनन्नु संहरिसि देवराजनु श्रेष्ठतॆगॆ भागियादनु. देव शूलियु यज्ञवन्नु संहरिसि अदर भागवन्नु पडॆदुकॊंडनु. नीनू कूड देवतॆगळ ई नडतॆयंतॆ माडु. शंकॆगॊळगागदे ई सर्पवन्नु बेगने कॊल्लु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्रं हत्वा देवराट् श्रेष्ठभाग् वै  
@@ -1019,6 +1149,11 @@ _व्याधने कहा—_ देवि! वृत्रासुर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भुजगद कुरितु लुब्धकनु ऎष्टे हेळिदरू महाभागॆ गौतमियु पापवन्नॆसगलु मनस्सुमाडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असकृत् प्रोच्यमानापि गौतमी भुजगं प्रति।  
@@ -1042,6 +1177,11 @@ _भीष्मजी कहते हैं—_ राजन्! व्या�
 <details><summary>Ganguli</summary>
 
 "Gautami replied, 'What good is there in tormenting and killing an enemy, and what good is won by not releasing an enemy in our power?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग बंधनदिंद पीडितगॊंडु निधानवागि उसिराडुत्तिद्द आ सर्पवु अत्यंत कष्टदिंद मंदस्वरदल्लि मनुष्यवाणियल्लि हेळितु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1095,6 +1235,11 @@ Therefore, O thou of benign countenance, why should we not forgive this serpent 
 "The serpent said, 'O foolish Arjunaka, what fault is there of mine?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“बालिश अर्जुनक! इदरल्लि नन्न दोषवेनिदॆ? नानादरो अस्वतंत्रनु. मृत्युवे नन्नन्नु विवशगॊळिसि ई कार्यक्कॆ प्रेरेपिसितु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को न्वर्जुनक दोषोऽत्र विद्यते मम बालिश।  
@@ -1119,6 +1264,11 @@ _सर्पने कहा—_ ओ नादान अर्जुनक! इ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मृत्युविन मातिनंतॆये नानु इवनन्नु कच्चिदॆनु. कोपदिंदल्ल अथवा कामदिंदलू अल्ल. लुब्ध! इदरल्लि पापवेनादरू इद्दरॆ अदु मृत्युविनद्दु. नन्नदल्ल ऎंदु तिळि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1155,6 +1305,11 @@ _सर्पने कहा—_ ओ नादान अर्जुनक! इ
 I have no will of my own, and am not independent.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “ऒंदुवेळॆ नीनु अन्यन अधीननागि ई पापवन्नु माडिद्दरॆ नीनू कूड इदर कारणनागुत्तीयॆ. आदुदरिंद नीनू कूड अपराधियागुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यन्यवशगेनेदं कृतं ते पन्नगाशुभम्।  
@@ -1179,6 +1334,11 @@ _व्याधने कहा—_ ओ सर्प! यद्यपि तू
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पन्नग! मण्णिन मडिकॆयन्नु माडुवाग दंड मत्तु चक्रादिगळ पात्रवु हेगो हागॆ ई बालकन मृत्युविगॆ नीनू कारणनागुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1212,6 +1372,11 @@ Mrityu sent me on this errand. By his direction have I bitten this child, and no
 "The fowler said, 'If thou hast done this evil, led thereto by another, the sin is thine also as thou art an instrument in the act.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पन्नग! पापि यारे इरलि नन्न पालिगॆ अवनु वध्य. भुजंगम! नीनू अपराधियागिरुवॆ. एकॆंदरॆ इवन वधॆगॆ निन्नन्नु नीने कारणनॆंदु हेळिकॊंडिद्दीयॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किल्बिषी चापि मे वध्यः किल्बिषी चासि पन्नग।  
@@ -1236,6 +1401,13 @@ Mrityu sent me on this errand. By his direction have I bitten this child, and no
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “मण्णिन मडिकॆयन्नु तयारिसुवाग दंड-चक्रादिगळु हेगॆ कुंबारन पराधीनरो[^bmr_13_001_1_1] हागॆ नानु कूड इल्लि मृत्युविन पराधीननागिद्देनॆ. आदुदरिंद नन्नन्नु दूषिसुवुदु सरियल्ल.
+
+[^bmr_13_001_1_1]: दंड मत्तु चक्रगळु अस्वतंत्र वस्तुगळु. तावागिये याव कार्यगळन्नू माडलु होगुवुदिल्ल. कुंबारनु तिरुगिसिदंतॆ अवु तिरुगुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1265,6 +1437,13 @@ _सर्पने कहा—_ व्याध! जैसे मिट्‌�
 <details><summary>Ganguli</summary>
 
 As in the making of an earthen vessel the potter's wheel and rod and other things are all regarded as causes, so art thou, O serpent, (cause in the production of this effect). He that is guilty deserves death at my hands. Thou, O serpent, art guilty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा दंड-चक्रगळु अन्योन्यर प्रयोजकरु ऎंदु निन्न मतवादरॆ अन्योन्यर प्रचोदनॆयिंद कार्य-कारणगळल्लि संदेहवुंटागुत्तदॆ[^bmr_13_001_1_2].
+
+[^bmr_13_001_1_2]: परस्पर प्रचोदनॆयिरुवुदरिंद इदरल्लि कार्यवु यावुदु? कारणवु यावुदु? कार्यक्कॆ मुख्य कारणव्यावुदु? ऎंबुदरल्लि संदेहवुंटागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1297,6 +1476,11 @@ As in the making of an earthen vessel the potter's wheel and rod and other thing
 Indeed, thou confessest thyself so in this matter!'
 
 "The serpent said, 'As all these, viz., the potter's wheel, rod, and other things, are not independent causes, even so I am not an independent cause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई संदर्भदल्लि नन्न दोषवेनू इल्ल. नानु वध्यनल्ल. नानु पापियू अल्ल. नन्नन्नु पापियॆंदु अभिप्रायपडुवॆयादरॆ इवन मृत्युविगॆ कारणवाद ऎल्ल कारणसमूहगळू पापिगळु ऎंदागुत्तवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1340,6 +1524,11 @@ Indeed, thou confessest thyself so in this matter!'
 Therefore, this is no fault of mine, as thou shouldst grant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “ऒंदु वेळॆ नीनु ई अपराधद कारणनू अल्ल अथवा कर्तनू अल्ल ऎंदु तिळिदुकॊंडरू ई बालकन विनाशवु निन्निंदले अगिदॆयल्लवे? आदुदरिंद नीनु वध्य ऎंदु नन्न मत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणं यदि न स्याद् वै न कर्ता स्यास्त्वमप्युत।  
@@ -1364,6 +1553,11 @@ _व्याधने कहा—_ सर्प! यदि मान भी �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पन्नग! कार्यवन्नु माडियू कर्तनु दोषियल्ल ऎंदादरॆ हेगॆ ताने दोषियन्नु वधिसुत्तारॆ? नीनु अधिकवागि मातनाडुत्तिद्दीयॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1408,6 +1602,15 @@ _व्याधने कहा—_ सर्प! यदि मान भी �
 Shouldst thou think otherwise, then these are to be considered as causes working in unison with one another. For thus working with one other, a doubt arises regarding their relation as cause and effect. Such being the case, it is no fault of mine, nor do I deserve death on this account, nor am I guilty of any sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “कारणवु इरलि अथवा इल्लदिरलि, कार्यवु आगिये आगुत्तदॆ[^bmr_13_001_1_3]. अदुदरिंद बालकन साविगॆ नानु विशेषतः कारणनॆंदु हेळुव कारणविल्ल.
+
+[^bmr_13_001_1_3]: कॊडलियन्नु तॆगॆदुकॊळ्ळुवुदु, मेलक्कॆत्तुवुदु, मत्तु प्रहरिसुवुदु इवॆल्लवू छेदनक्रियॆगॆ कारणगळागुत्तवॆ. ऎरडु रॆंबॆगळु परस्पर संघर्षिसि बॆंकियु हुट्टि वनवु सुट्टुहोदरॆ रॆंबॆगळु संघर्षिसलु अगोचरवाद गाळिये कर्तृवॆन्नबहुदु. आदरॆ गाळिगॆ रॆंबॆगळन्नु संघर्षिसुव कार्यविरलिल्ल अथवा वनवन्नु सुडुव उद्देशविरलिल्ल.  हागॆये ननगू बालकनन्नु कच्चुव कार्यवू इरलिल्ल. उद्देशवू इरलिल्ल.
+
+लुब्धक! ऒंदुवेळॆ तत्त्वतः नाने कारणनॆंदु निन्न मतवागिद्दरॆ ई बालकन मृत्युविनल्लि अन्यनु नन्नन्नु प्रयोगिसिद्दानॆ ऎन्नुवुदन्नु तिळिदुको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्याभावे क्रिया न स्यात् सत्यसत्यपि कारणे।  
@@ -1442,6 +1645,11 @@ _सर्पने कहा—_ व्याध! प्रयोजक (प्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “दुर्बुद्धे! पन्नगाधम! बालकनन्नु कॊंदवने! क्रूरकर्मवन्नु माडिदवने! ननगॆ नीनु वध्यनागिरुवॆ. सायबारदॆंदु नीनु बहळ मातनाडुत्तिद्दीयॆयल्लवे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यस्त्वं मम दुर्बुद्धे बालघाती नृशंसकृत्।  
@@ -1475,6 +1683,11 @@ _व्याधने कहा—_ खोटी बुद्धिवाले
 <details><summary>Ganguli</summary>
 
 Or, if thou thinkest that there is sin (in even such causation), the sin lies in the aggregate of causes.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “लुब्धक! यज्ञदल्लि हविस्सुगळिंद होममाडुव ऋत्विजनिगॆ हेगॆ अदर फलवु इल्लि अथवा परलोकदल्लि दॊरकुवुदिल्लवो हागॆ ननगू कूड ई बालक मृत्युविन फलवागली शिक्षॆयागली दॊरकबारदु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1518,6 +1731,11 @@ _सर्पने कहा—_ व्याध! जैसे यजमान�
 "The fowler said, 'If thou art neither the prime cause nor the agent in this matter, thou art still the cause of the death (of his child). Therefore, thou dost deserve death in my opinion. If, O serpent, thou thinkest that when an evil act is done, the doer is not implicated therein, then there can be no cause in this matter; but having done this, verily thou deservest death. What more dost thou think?'
 
 "The serpent said, 'Whether any cause exists or not, no effect is produced without an (intermediate) act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “तानु मृत्युविनिंद चोदितनागि बालकनन्नु कच्चिदॆ ऎंदु सर्पवु नुडियुत्तिरलु अल्लिगॆ मृत्युवे बंदु सर्पक्कॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1565,6 +1783,11 @@ Therefore, causation being of no moment in either case, my agency only as the ca
 "Bhishma continued, 'The serpent directed by Mrityu having said this, Mrityu himself appeared there and addressing the serpent spoke thus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पन्नग! कालनिंद प्रेरितनाद नानु निन्नन्नु प्रचोदिसिदॆनु. ई शिशुविन प्राणवु नाशवागलु नीनागली नानागली कारणरल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रचोदितोऽहं कालेन पन्नग त्वामचूचुदम्।  
@@ -1595,6 +1818,11 @@ _मृत्युने कहा—_ सर्प! कालसे प्र�
 "Mrityu said, 'Guided. by Kala, I, O serpent, sent thee on this errand, and neither art thou nor am I the cause of this child's death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवे! मोडगळन्नु अल्लिंदिल्लिगॆ सॆळॆदाडुव वायुविन वशदल्लि मोडगळु हेगो हागॆ नानु कालन वशानुगनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वायुर्जलधरान् विकर्षति ततस्ततः।  
@@ -1618,6 +1846,11 @@ _मृत्युने कहा—_ सर्प! कालसे प्र�
 <details><summary>Ganguli</summary>
 
 Even as the clouds are tossed hither and thither by the wind, I am like the clouds, O serpent, influenced by Kala. All attitudes appertaining to Sattwa or Rajas, or Tamas, are provoked by Kala, and operate in all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसिक, सात्विक मत्तु तामस गुणगळिरुव ऎल्ल जंतुगळू कालदिंदले हुट्टुत्तवॆ मत्तु कालाधीनवागिये वर्तिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1650,6 +1883,11 @@ Even as the clouds are tossed hither and thither by the wind, I am like the clou
 All creatures, mobile and immobile, in heaven, or earth, are influenced by Kala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवे! दिवियल्लिरुव अथवा भुवियल्लिरुव जंगम-स्थावरगळॆल्लवू कालात्मकवु. ई जगत्ते कालात्मकवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जङ्गमाः स्थावराश्चैव दिवि वा यदि वा भुवि।  
@@ -1673,6 +1911,11 @@ All creatures, mobile and immobile, in heaven, or earth, are influenced by Kala.
 <details><summary>Ganguli</summary>
 
 The whole universe, O serpent, is imbued with this same influence of Kala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लिरुव प्रवृत्तिगळु, निवृत्तिगळु मत्तु अवुगळ विकृतगळु ऎल्लवू कालात्मकवॆंदु हेळल्पट्टिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1706,6 +1949,11 @@ The whole universe, O serpent, is imbued with this same influence of Kala.
 <details><summary>Ganguli</summary>
 
 All acts in this world and all abstentions, as also all their modifications, are said to be influenced by Kala, Surya, Soma, Vishnu, Water, Wind, the deity of a hundred sacrificer, Fire, Sky, Earth, Mitra and Parjanya, Aditi, and the Vasus, Rivers and Oceans, all existent and non-existent objects, are created and destroyed by Kala. Knowing this, why dost thou, O serpent, consider me to be guilty?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पन्नग! आदित्य, चंद्रम, विष्णु, आप, वायु, शतक्रतु, अग्नि, आकाश, पृथ्वि, मित्र, औषधगळु, वसुगळु, सरित, सागर, सृष्टि मत्तु प्रळय इवॆल्लवू कालनिंदले सृष्टिसल्पडुत्तवॆ मत्तु अवनिंदले हिंदॆ सॆळॆयल्पडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1750,6 +1998,11 @@ If any fault attaches to me in this, thou also wouldst be to blame.'
 "The serpent said, 'I do not, O Mrityu, blame thee, nor do I absolve thee from all blame. I only aver that I am directed and influenced (in my actions) by thee. If any blame attaches to Kala, or, if it be not desirable to attach any blame to him, it is not for me to scan the fault. We have no right to do so. As it is incumbent on me to absolve myself from this blame, so it is my duty to see that no blame attaches to Mrityu.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवे! इदन्नु तिळिदु नीनु नन्नन्नु हेगॆ दोषयुक्तनॆंदु हेळुत्तीयॆ? ऒंदु वेळॆ दोषवु नन्नल्लिदॆ ऎंदादरॆ नीनू कूड दोषयुक्तनागुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ज्ञात्वा कथं मां त्वं सदोषं सर्प मन्यसे।  
@@ -1775,6 +2028,11 @@ If any fault attaches to me in this, thou also wouldst be to blame.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “मृत्युवे! निन्नन्नु निर्दोषी अथवा दूषितनॆंदु नानु हेळुत्तिल्ल. निन्निंद नानु प्रचोदितगॊंडॆ ऎंदु मात्र हेळुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्दोषं दोषवन्तं वा न त्वां मृत्यो ब्रवीम्यहम्।  
@@ -1795,6 +2053,11 @@ _सर्पने कहा—_ मृत्यो! मैं तुम्ह�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि कालन दोषविरबहुदु अथवा इल्लदॆयू इरबहुदु. आदरू इल्लि दोषियु यारॆंदु नानु परीक्षिसुत्तिल्ल. हागॆ माडलु ननगॆ अधिकारवू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि काले तु दोषोऽस्ति यदि तत्रापि नेष्यते।  
@@ -1814,6 +2077,11 @@ _सर्पने कहा—_ मृत्यो! मैं तुम्ह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु ई दोषदिंद हेगॆ बिडुगडॆगॊळिसिकॊळ्ळबेकु ऎन्नुवुदे नन्न कार्यवागिदॆ. मृत्युविन दोषवू इल्लवॆंदरॆ अदु ननगॆ प्रयोजनवे आयितु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1845,6 +2113,11 @@ _सर्पने कहा—_ मृत्यो! मैं तुम्ह�
 "Bhishma continued, 'Then the serpent, addressing Arjunaka, said--Thou hast listened to what Mrityu has said.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग सर्पवु अर्जुनकनिगॆ हेळितु: “मृत्युवु आडित मातन्नु नीनु केळिरुवॆ. ईगलादरू निरपराधियाद नन्नन्नु कट्टि संतापगॊळिसुवुदु सरियल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्पोऽथार्जुनकं प्राह श्रुतं ते मृत्युभाषितम्।  
@@ -1869,6 +2142,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “भुजंगम! निन्न मत्तु मृत्युविन मातुगळन्नु केळिदॆ. पन्नग! आदरॆ इष्टरिंदले नीनु दोषियल्लवॆंदु सिद्धवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1895,6 +2173,11 @@ _व्याधने कहा—_ पन्नग! मैंने मृत�
 Therefore, it is not proper for thee to torment me, who am guiltless, by tying me with this cord.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई बालकन विनाशदल्लि नीनु मत्तु मृत्यु इब्बरू कारणगळागिरुविरि. निम्मिब्बरन्नू कारणरॆंदु तिळियुत्तेनॆ. कारणवल्लदुदन्नु कारणवॆंदु तिळियुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मृत्युस्त्वं चैव हेतुर्हि बालस्यास्य विनाशने।  
@@ -1919,6 +2202,11 @@ Therefore, it is not proper for thee to torment me, who am guiltless, by tying m
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संतरिगॆ दुःखवन्नुंटुमाडुव क्रूर दुरात्म मृत्युविगॆ धिक्कार! ई पापक्कॆ कारणनाद पापि निन्नन्नू नानु वधिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1948,6 +2236,11 @@ Therefore, it is not proper for thee to torment me, who am guiltless, by tying m
 <details><summary>Ganguli</summary>
 
 "The fowler said, 'I have listened to thee, O serpent, as well as to the words of Mrityu, but these, O serpent, do not absolve thee from all blame. Mrityu and thyself are the causes of the child's death. I consider both of you to be the cause and I do not call that to be the cause which is not truly so. Accursed be the wicked and vengeful Mrityu that causes affliction to the good. Thee too I shall kill that art sinful and engaged, in sinful acts!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृत्युवु हेळिदनु: “नाविब्बरू अस्वतंत्ररु. कालन वशदल्लिरुववरु. अवन इष्टदंतॆ माडुववरु. इदन्नु नीनु चॆन्नागि परिशीलिसिद्दे आदरॆ नम्मिब्बरल्लि यारन्नू अपराधियॆंदु नीनु भाविसुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1985,6 +2278,13 @@ _मृत्युने कहा—_ व्याध! हम दोनों 
 "Mrityu said, 'We both are not free agents, but are dependent on Kala, and ordained to do our appointed work. Thou shouldst not find fault with us if thou dost consider this matter thoroughly.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्याधनु हेळिदनु: “मृत्यु-पन्नगगळे! ऒंदुवेळॆ नीविब्बरू कालवशरागिद्दरॆ ई विषयदल्लि हर्ष-क्रोधगळु हेगॆ उंटागुत्तिवॆ[^bmr_13_001_1_4] ऎन्नुवुदन्नु तिळियबयसुत्तेनॆ.”
+
+[^bmr_13_001_1_4]: तटस्थनागिद्दु उपकारियाग बयसिद नन्न मेलॆ प्रीतियू अपकारिगळाद निम्म मेलॆ क्रोधवू जनरिगॆ हेगॆ उंटागुत्तिद्दितु? ऎल्लवू कालाधीनवॆंदे भाविसिदरॆ लोकदल्लि राग-द्वेषगळिगॆ अवकाशवे इरुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युवामुभौ कालवशौ यदि मे मृत्युपन्नगौ।  
@@ -2018,6 +2318,11 @@ _व्याधने कहा—_ मृत्यु और सर्प! य
 <details><summary>Ganguli</summary>
 
 "The fowler said, 'If ye both, O serpent and Mrityu, be dependent on Kala, I am curious to know how pleasure (arising from doing good) and anger (arising from doing evil) are caused.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मृत्युवु हेळिदनु: “लुब्धक! इल्लि एनॆल्ल नडॆयुत्तदॆयो अ सर्ववू कालदिंद प्रचोदितगॊळ्ळुत्तवॆ. कालद कुरितु ई मॊदले नानु निनगॆ हेळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2054,6 +2359,11 @@ _मृत्युने कहा—_ व्याध! जगत्‌मे�
 <details><summary>Ganguli</summary>
 
 "Mrityu said, 'Whatever is done is done under the influence of Kala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लुब्धक! आदुदरिंद नाविब्बरू कालन वशवागिरुवॆवु. अवन इष्टदंतॆ माडुववरु. यावुदे कारणक्कू नम्मन्नु दोषिगळॆंदु तीर्मानिसबारदु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2095,6 +2405,11 @@ I have said it before, O fowler, that Kala is the cause of all and that for this
 "Kala said, 'Neither Mrityu, nor this serpent, nor I, O fowler, am guilty of the death of any creature. We are merely the immediate exciting causes of the event. O Arjunaka, the Karma of this child formed the exciting cause of our action in this matter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आ धर्मार्थसंशयवु उंटागिद्दाग अल्लिगॆ कालने आगमिसि पन्नग, मृत्यु मत्तु अर्जुनकरिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपगम्य कालस्तु तस्मिन् धर्मार्थसंशये।  
@@ -2124,6 +2439,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कालनु हेळिदनु: “लुब्धक! नानागली, मृत्युवागली अथवा पन्नगवागली ई बालकन मरणद विषयदल्लि दोषिगळल्ल. नावु ऒब्बरिगॊब्बरु प्रचोदनॆयन्नू नीडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2161,6 +2481,11 @@ _कालने कहा—_ व्याध! न तो मैं, न यह
 There was no other cause by which this child came by its death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुनक! ई बालकनु माडिद कर्मवे नम्मॆल्लरिगू प्रचोदकवागिदॆ. ई बालकन विनाशक्कॆ बेरॆ यारू कारणरल्ल. स्वकर्मदिंदले अवनु वधिसल्पट्टिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकरोद् यदयं कर्म तन्नोऽर्जुनक चोदकम्।  
@@ -2180,6 +2505,11 @@ There was no other cause by which this child came by its death.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु याव कर्मगळन्नु माडिद्दनो अदक्कॆ अनुसारवागि निधन हॊंदिद्दानॆ. अवन विनाशक्कॆ अवन कर्मगळे कारण. नावॆल्लरू नम्म कर्मगळ वशरागिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2204,6 +2534,11 @@ There was no other cause by which this child came by its death.
 <details><summary>Ganguli</summary>
 
 It was killed as a result of its own Karma. It has met with death as the result of its Karma in the past. Its Karma has been the cause of its destruction. We all are subject to the influence of our respective Karma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र-पौत्रादिगळंतॆ कर्मवु कर्तृवन्नु सदा अनुसरिसिकॊंडे बरुत्तदॆ. कर्मवे सुख-दुःखादिगळ संबंधसूचकवागिदॆ. लोकदल्लि नावु अन्योन्यरन्नु हेगॆ प्रचोदिसुत्तिरुत्तीवो हागॆ कर्मगळू नम्मन्नु प्रचोदिसुत्तिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2242,6 +2577,11 @@ It was killed as a result of its own Karma. It has met with death as the result 
 Karma is an aid to salvation even as sons are, and Karma also is an indicator of virtue and vice in man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंबारनु हेगॆ मण्णिन मुद्दॆयिंद तनगिष्टवादुदन्नु माडिकॊळ्ळुवनो हागॆ मानवनु तानु माडिद कर्मगळिगनुसारवागि ऎल्लवन्नू पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मृत्पिण्डतः कर्ता कुरुते यद् यदिच्छति।  
@@ -2261,6 +2601,11 @@ Karma is an aid to salvation even as sons are, and Karma also is an indicator of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बिसिलु-नॆरळुगळु हेगॆ ऒंदक्कॊंदु सेरिकॊंडिरुत्तवॆयो हागॆ कर्म मत्तु कर्तृवु सेरिकॊंडे इरुत्तारॆ. मनुष्यनु तन्न कर्मगळिगॆ बद्धनागिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2285,6 +2630,11 @@ Karma is an aid to salvation even as sons are, and Karma also is an indicator of
 <details><summary>Ganguli</summary>
 
 We urge one another even as acts urge one another. As men make from a lump of clay whatever they wish to make, even so do men attain to various results determined by Karma. As light and shadow are related to each other, so are men related to Karma through their own actions. Therefore, neither art thou, nor am I, nor Mrityu, nor the serpent, nor this old Brahmana lady, is the cause of this child's death.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानागली, मृत्युवागली, सर्पवागली, नीनागली अथवा ई वृद्ध ब्राह्मणियागली ई शिशुविन मृत्युविगॆ कारणरल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2312,6 +2662,11 @@ We urge one another even as acts urge one another. As men make from a lump of cl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! अवनु हीगॆ हेळलु ब्राह्मणी गौतमियु स्वकर्मदिंदले लोकवु नडॆयुत्तदॆयॆंदु तिळिदु अर्जुनकनिगॆ हेळिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2354,6 +2709,11 @@ We urge one another even as acts urge one another. As men make from a lump of cl
 He himself is the cause here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कालनागली, सर्पवागली अथवा मृत्युवागली इदक्कॆ कारणरल्ल. स्वकर्मदिंदले ई बालकनु कालनिंद मृतनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव कालो न भुजगो न मृत्युरिह कारणम्।  
@@ -2379,6 +2739,11 @@ _गौतमीने कहा—_ व्याध! न यह काल, न 
 Upon Kala, O king, expounding the matter in this way, Gautami, convinced in her mind that men suffer according to their actions, spoke thus to Arjunaka.'
 
 "Gautami said, 'Neither Kala, nor Mrityu, nor the serpent, is the cause in this matter. This child has met with death as the result of its own Karma. I too so acted (in the past) that my son has died (as its consequence). Let now Kala and Mrityu retire from this place, and do thou too, O Arjunaka, release this serpent.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानू कूड अंथह कर्मवन्नु माडिद्दुदरिंद ई नन्न मगनु मृतनादनु. काल मत्तु मृत्युगळु हॊरटुहोगलि. अर्जुनक! ई हावन्नु बिट्टुबिडु!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2411,6 +2776,11 @@ Upon Kala, O king, expounding the matter in this way, Gautami, convinced in her 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अनंतर मृत्यु, काल मत्तु पन्नगगळु हेगॆ बंदिद्दरो हागॆ हॊरटुहोदरु. अर्जुनकनु विरोषगॊंडनु. हागॆये गौतमियू शोकवन्नु तॊरॆदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो यथागतं जग्मुर्मृत्युः कालोऽथ पन्नगः।  
@@ -2434,6 +2804,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 <details><summary>Ganguli</summary>
 
 "Bhishma continued, 'Then Kala and Mrityu and the serpent went back to their respective destinations, and Gautami became consoled in mind as also the fowler. Having heard all this, O king, do thou forego all grief, and attain to peace of mind. Men attain to heaven or hell as the result of their own Karma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! मनुजर्षभ! इदन्नु केळि शांतियन्नु हॊंदु. इन्नू चिंतापरनागबेड. स्वकर्मदिंद ऎल्लरू लोकगळन्नु पडॆयुत्तारॆ ऎन्नुवुदन्नु तिळिदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2472,6 +2847,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 This evil has neither been of thy own creation, nor of Duryodhana's. Know this that these lords of Earth have all been slain (in this war) as a result of acts of Kalas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थ! इदन्नु नीनागली दुर्योधननागली माडलिल्ल. ई पार्थिवरु अवर कर्मगळिगनुसारवागि कालदिंदले हतरादरॆंदु तिळि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव त्वया कृतं कर्म नापि दुर्योधनेन वै।  
@@ -2502,6 +2882,11 @@ This evil has neither been of thy own creation, nor of Duryodhana's. Know this t
 Vaisampayana said, "Having heard all this, the powerful and virtuous Yudhishthira became consoled in mind, and again enquired as follows."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ई मातन्नु केळि महातेजस्वि युधिष्ठिरनु विगतज्वरनादनु. आ धर्मविदुवु पुनः प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतद् वचनं श्रुत्व बभूव विगतज्वरः।  
@@ -2511,6 +2896,11 @@ Vaisampayana said, "Having heard all this, the powerful and virtuous Yudhishthir
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! भीष्मकी यह बात सुनकर महातेजस्वी धर्मज्ञ राजा युधिष्ठिरकी चिन्ता दूर हो गयी; तथा उन्होंने पुनः इस प्रकार प्रश्न किया॥८३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि गौतमीलुब्धकव्यालमृत्युकालसंवाद ऎन्नुव मॊदलने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

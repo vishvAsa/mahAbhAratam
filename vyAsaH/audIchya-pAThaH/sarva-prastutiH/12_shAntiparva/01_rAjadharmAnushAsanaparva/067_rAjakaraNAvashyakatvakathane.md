@@ -14,6 +14,11 @@ title_full = "067 राष्ट्रकी रक्षा और उन्�
 
 राष्ट्रकी रक्षा और उन्नतिके लिये राजाकी आवश्यकताका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मनुराजकरणोपन्यास (1-37).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "067 राष्ट्रकी रक्षा और उन्�
 "Yudhishthira said, 'Thou hast said what the duties are of the four modes of the life and the four orders. Tell me now, O grandsire, what are the principal duties of a kingdom.'
 
 "Bhishma said, 'The (election and) coronation of a king is the first duty of a kingdom. A kingdom in which anarchy prevails becomes weak and is soon afflicted by robbers. In kingdoms torn by anarchy, righteousness cannot dwell. The inhabitants devour one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! नाल्कु आश्रमगळ कुरितू मत्तु नाल्कु वर्णगळ कुरितू नीनु हेळिद्दीयॆ. ईग राष्ट्रद मुख्य कर्तव्यवेनॆंदु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _राजा युधिष्ठिरने कहा—_ पितामह
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजनन्नु अभिषेकिसुवुदे राष्ट्रद मुख्य कर्तव्य. राजनिल्लद राष्ट्रवु बलहीनवागुत्तदॆ. दस्युगळ वशवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राष्ट्रस्यैतत् कृत्यतमं राज्ञ एवाभिषेचनम्।  
@@ -97,6 +112,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! राष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनिल्लद राष्ट्रदल्लि धर्मवु उळियुवुदिल्ल. परस्पररन्नु नुंगिहाकुत्तारॆ. अराजकतॆयन्नु सर्वथा धिक्करिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -128,6 +148,11 @@ _भीष्मजी बोले—_ युधिष्ठिर! राष�
 An anarchy is the worst possible of states. The Srutis declare that in crowning a king, it is Indra that is crowned (in the person of the king). A person who is desirous of prosperity should worship the king as he should worship Indra himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळु राजनन्नु वरणमाडिदाग इंद्रनन्ने अवरु वरणमाडिदंतॆ ऎंब शृतिवाक्यविदॆ. आदुदरिंद श्रेयस्सन्नु इच्छिसुववरु राजनन्नु इंद्रनॆंदु तिळिदे पूजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रमेव प्रवृणुते यद्राजानमिति श्रुतिः।  
@@ -147,6 +172,11 @@ An anarchy is the worst possible of states. The Srutis declare that in crowning 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनिल्लद राष्ट्रदल्लि वैदिक धर्मवु वासिसुवुदिल्ल. राजनिल्लद राष्ट्रदल्लि अग्नियु हविस्सुगळन्नु ऒय्युवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +199,11 @@ An anarchy is the worst possible of states. The Srutis declare that in crowning 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनिल्लदिरुव अथवा राजनु हतनागिरुव राष्ट्रवन्नु बलवत्तर राज्यार्थियु आक्रमणिसिदरॆ अवनन्नु पूजिसि स्वागतिसुवुदे राष्ट्रद जनरिगॆ उत्तमवादुदु ऎंब सलहॆयिदॆ. अराजकतॆय पापक्किंत हॆच्चिन पापवु इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +234,11 @@ An anarchy is the worst possible of states. The Srutis declare that in crowning 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु अवरन्नु ऒळ्ळॆयदागिये नोडिकॊळ्ळबहुदु. समग्रवू कुशलवागबहुदु. कोपिष्ठनाद बलवाननु राष्ट्रवन्नु निःशेषवन्नागियू माडबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स चेत् समनुपश्येत समग्रं कुशलं भवेत्।  
@@ -224,6 +264,13 @@ An anarchy is the worst possible of states. The Srutis declare that in crowning 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुलभवागि हालुकॊडद गोवन्नु बहळवागि काडिसि हालुकरॆयुत्तारॆ. हागॆये सुलभवागि हालुकॊडुव गोवन्नु याव रीतियल्लियू काडिसुवुदिल्ल[^bmr_12_067_67_1].
+
+[^bmr_12_067_67_1]: प्रजॆगळु विनम्ररागिद्दरॆ सुखवागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयांसं लभते क्लेशं या गौर्भवति दुर्दुहा।  
@@ -247,6 +294,11 @@ An anarchy is the worst possible of states. The Srutis declare that in crowning 
 <details><summary>Ganguli</summary>
 
 No one should dwell in kingdoms torn by anarchy. Agni does not convey (to the gods) the libations that are poured upon him in kingdoms where anarchy prevails. If a powerful king approaches kingdoms weakened by anarchy, from desire of annexing them to his dominions, the people should go forward and receive the invader with respect. Some conduct would be consistent with wise counsels. There is no evil greater than anarchy. If the powerful invader be inclined to equity, everything will be right. If, on the other hand, he be engaged, he may exterminate all. That cow which cannot be easily milked has to suffer much torture. On the other hand, that cow which is capable of being easily milked, has not to suffer any torture whatever. The wood that bends easily does not require to be heated. The tree that bends easily, has not to suffer any torture (at the hands of the gardener). Guided by these instances, O hero, men should bend before those that are powerful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यावुदु कायिसदॆये बग्गुवुदो अदन्नु कायिसुवुदिल्ल. स्वयं बग्गिरुव कोलन्नु यारू पुनः बग्गिसलु प्रयत्निसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +326,11 @@ No one should dwell in kingdoms torn by anarchy. Agni does not convey (to the go
 The man that bends his head to a powerful person really bends his head to Indra. For these reasons, men desirous of prosperity should (elect and) crown some person as their king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई उपमॆगळंतॆ बुद्धिवंतनु बलिष्टनादवनिगॆ बग्गि नडॆयबेकु. बलिष्ठनिगॆ विनम्रनागिरुववनु इंद्रनिगॆ प्रमाणमाडिदंतॆये आगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतयोपमया वीर संनमेत बलीयसे।  
@@ -297,6 +354,11 @@ The man that bends his head to a powerful person really bends his head to Indra.
 <details><summary>Ganguli</summary>
 
 They who live in countries where anarchy prevails cannot enjoy their wealth and wives. During times of anarchy, the sinful man derive great pleasure by robbing the wealth of other people. When, however, his (ill-got) wealth is snatched by others, he wishes for a king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सततवू एळ्गॆयन्नु बयसुववरिगॆ राजनन्नु पडॆयुवुदे कर्तव्य. राजनिल्लदिरुव राष्ट्रदवरिगॆ तम्म धनदिंदागली पत्नियिंदागली याव प्रयोजनवू इरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +391,11 @@ They who live in countries where anarchy prevails cannot enjoy their wealth and 
 It is evident, therefore, that in times of anarchy the very wicked even cannot be happy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनिल्लदिरुव देशदल्लि पापिगळु परवित्तवन्नु अपहरिसिये संतोषदिंदिरुत्तारॆ. आदरॆ अवनिगिंतलू बलिष्ठनु अदन्नु अवनिंद कसिदुकॊळ्ळलु बंदाग अवनू राजनन्ने बयसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीयते हि हरन् पापः परवित्तमराजके।  
@@ -348,6 +415,11 @@ It is evident, therefore, that in times of anarchy the very wicked even cannot b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनिल्लद देशदल्लि पापिगळिगू क्षेमवॆन्नुवुदिरुवुदिल्ल. ऒब्बनद्दन्नु इब्बरु अपहरिसुत्तारॆ. इब्बरद्दन्नु इन्नु अनेकरु सेरि अपहरिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +446,11 @@ It is evident, therefore, that in times of anarchy the very wicked even cannot b
 The wealth of one is snatched away by two. That of those two is snatched away by many acting together. He who is not a slave is made a slave. Women, again, are forcibly abducted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दासरल्लदवरन्नु दासरन्नागि माडलागुत्तदॆ. स्त्रीयरन्नु बलात्कारवागि अपहरिसलागुत्तदॆ. ई कारणगळिंदले देवतॆगळु प्रजापालकरन्नु सृष्टिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदासः क्रियते दासो ह्रियन्ते च बलात् स्त्रियः।  
@@ -393,6 +470,11 @@ The wealth of one is snatched away by two. That of those two is snatched away by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि दंडधारकनाद राजनॆन्नुवनु इल्लदे होगिद्दरॆ दॊड्ड मीनुगळु सण्ण मीनुगळन्नु तिंदुहाकुवंतॆ ई भूमियल्लि दुर्बलरन्नु बलवंतरु नाशपडिसुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -417,6 +499,11 @@ The wealth of one is snatched away by two. That of those two is snatched away by
 <details><summary>Ganguli</summary>
 
 For these reasons the gods created kings for protecting the people.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ अराजकतॆयिंदागि प्रजॆगळु नीरिनल्लिरुव मीनुगळंतॆ परस्पर दुर्बलरन्नु तिंदु नाशहॊंदिदरॆंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +532,13 @@ For these reasons the gods created kings for protecting the people.
 <details><summary>Ganguli</summary>
 
 If there were no king on earth for wielding the rod of chastisement, the strong would then have preyed on the weak after the manner of fishes in the water. In hath been heard by us that men, in days of old, in consequence of anarchy, met with destruction, devouring one another like stronger fishes devouring the weaker ones in the water. It hath been heard by us that a few amongst them then, assembling together, made certain compacts, saying, 'He who becomes harsh in speech, or violent in temper, he who seduces or abducts other people's wives or robs the wealth that belongs to others, should be cast off by us.' For inspiring confidence among all classes of the people, they made such a compact and lived for some time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अळिदुळिदवरु ऒंदागि तम्म ऒळितिगागि ई नियमगळन्नु माडिकॊंडरॆंदु केळिद्देवॆ: “नम्मल्लि यारु क्रूरवागि मातनाडुववरो, अत्यंत कठोरवागि शिक्षिसुववरो, इतरर स्त्रीयन्नु सेरुवरो मत्तु परर स्वत्तन्नु अपहरिसुवरो अवरॆल्लरन्नू बहिष्करिसोण!”
+
+हीगॆ विश्वासार्थवागि नियममाडिकॊंडु सर्व वर्णदवरू दुष्टरन्नु दूरमाडि कॆलवु समय सुखदिंदले इद्दरु. आदरॆ आ ऒप्पंदवु हॆच्चुकाल निल्ललिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +573,11 @@ If there were no king on earth for wielding the rod of chastisement, the strong 
 <details><summary>Ganguli</summary>
 
 Assembling after some time they proceeded in affliction to the Grandsire, saying, 'Without a king, O divine lord, we are going to destruction. Appoint some one as our king. All of us shall worship him and he shall protect us.' Thus solicited, the Grandsire asked Manu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग दुःखपीडितराद अवरु ऒट्टिगे पितामहन बळिहोगि हेळिदरु: “भगवन्! ऒडॆयनिल्लदे नावु विनाशहॊंदुत्तिद्देवॆ. यारु शासमाडलु समर्थनो, यारन्नु नावु पूजिसबल्लॆवो यारु नम्मन्नु परिपालिसुववनो अंथह राजनन्नु तोरिसु!” आग भगवाननु मनुविगॆ राजनागुवंतॆ निर्देशिसिदनु. आदरॆ मनुवु आ प्रजॆगळन्नु स्वीकरिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +646,11 @@ Assembling after some time they proceeded in affliction to the Grandsire, saying
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुवु हेळिदनु: “जनरु माडुव पापकर्मगळ विषयवागि नानु बहळ भयपडुत्तेनॆ. राज्यभारमाडुवुदु अत्यंत कष्टकरवादुदु. अदरल्लियू नित्यवू मिथ्याचारदल्लि तॊडगिरुव मनुष्यर मेलॆ अधिकार नडॆसुवुदु अत्यंत कठिनवादुदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बिभेमि कर्मणः पापाद् राज्यं हि भृशदुस्तरम्।  
@@ -573,6 +677,11 @@ _मनु बोले—_ भगवन्! मैं पापकर्मस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग प्रजॆगळु अवनिगॆ हेळिदरु: “हॆदरबेड! पापकर्मिगळ पापवु राजनिगॆ तगलुवुदिल्ल. निन्न भंडारवन्नु वृद्धिगॊळिसलु ऐवत्तरल्लि ऒंदु हसुवन्नू, ऐवत्तरल्लि ऒंदु सुवर्ण नाण्यवन्नू, धान्यद हत्तने ऒंदु भागवन्नू कॊडुत्तेवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +723,13 @@ Manu, however, did not assent to the proposal. [^g12_12_67_2_n1]
 "Bhishma continued, 'The inhabitants of the earth then said unto him, 'Do not fear. The sins that men commit will touch those only that commit them (without staining thee in the least). For the increase of thy treasury, we will give thee a fiftieth part of our animals and precious metals and a tenth part of our grain. When our maidens also will become desirous of wedding, we shall, when the question comes up, give thee the most beautiful ones among them. Those amongst men who will become the foremost of all in the use of weapons and in riding animals and driving vehicles, shall proceed behind thee like the deities behind Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेंद्रनन्नु देवतॆगळु हेगो हागॆ प्रधान पुरुषरु प्रमुख शस्त्रगळन्नु हिडिदु निन्नन्नु अनुसरिसि बरुत्तारॆ. [^bmr_12_067_67_2]
+
+[^bmr_12_067_67_2]: भारत दर्शनदल्लि ई श्लोकद मॊदलु इन्नॊंदु श्लोकार्धविदॆ: कन्यां शुल्के चारुरूपां विवाहेषूद्यतासु च। अर्थात्: विवाहयोग्य कन्यॆयरल्लि अतिसुंदरियागिरुववळन्नु निनगॆ शुल्कवागि कॊडुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुखेन शस्त्रपत्रेण ये मनुष्याः प्रधानतः।  
@@ -644,6 +760,11 @@ Manu, however, did not assent to the proposal. [^g12_12_67_2_n1]
 With thy strength enhanced in this way, and becoming invincible and possessed of great prowess, thou wilt be our king and protect us happily like Kuvera protecting the Yakshas and the Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ बलशालियू, प्रतापवंतनू, अन्यरिगॆ ऎदुरिसलु असाध्यनू आगि नीनु नैरृतरन्नु कुबेरनु हेगो हागॆ नम्मॆल्लरन्नू सुखवागि रक्षिसुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वं जातबलो राजा दुष्प्रधर्षः प्रतापवान्।  
@@ -669,6 +790,11 @@ With thy strength enhanced in this way, and becoming invincible and possessed of
 A fourth part of the merit which men will earn under thy protection will be thine. Strengthened by that merit so easily obtained by thee, do thou protect us, O king, like He of a hundred sacrifices protecting the deities. Like the Sun scorching everything with his rays, go out for winning victories. Crush the pride of foes and let righteousness always triumph (in the world).' Thus addressed by those inhabitants of the earth, Manu, possessed of great energy, proceeded, accompanied by a large force.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनिंद सुरक्षितराद प्रजॆगळु ऎष्टु धर्मदल्लि नडॆदुकॊळ्ळुत्तारो आ धर्मद नाल्कनॆय ऒंदु भागवु निन्न पालागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं च धर्मं चरिष्यन्ति प्रजा राज्ञा सुरक्षिताः।  
@@ -689,6 +815,11 @@ A fourth part of the merit which men will earn under thy protection will be thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सुखवागि लब्धवागुव आ महा धर्मदिंद भावितनागि देवतॆगळन्नु शतुक्रतुवु हेगो हागॆ नम्मन्नु सर्वतः रक्षिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन धर्मेण महता सुखं लब्धेन भावितः।  
@@ -708,6 +839,11 @@ A fourth part of the merit which men will earn under thy protection will be thin
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्यनंतॆ शत्रुगळन्नु सुडुत्ता विजययात्रॆगॆ हॊरडु. शत्रुगळ मानवन्नु ऒडॆदुहाकु. सदा धर्मवु जयिसलि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -739,6 +875,11 @@ A fourth part of the merit which men will earn under thy protection will be thin
 Of high descent, he seemed then to blaze with prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु महातेजस्सिनिंद महा सेनॆयिंद सुत्तुवरॆयल्पट्टु महाभिजनसंपन्ननागि तेजस्सिनिंद प्रज्वलिसुत्ता हॊरटनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स निर्ययौ महातेजा बलेन महता वृतः।  
@@ -766,6 +907,11 @@ Beholding the might of Manu, like the gods eyeing the might of Indra, the inhabi
 "Those, O Yudhishthira, those men on earth who desire prosperity should first elect and crown a king for the protection of all. Like disciples humbling themselves in the presence of the preceptors or the gods in the presence of Indra, all men should humble themselves before the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महेंद्रन महिमॆयन्नु नोडि देवतॆगळु हेगो हागॆ अवन आ महिमॆयन्नु नोडि बॆदरि सर्वरू स्वधर्मदल्लि निरतरागिरलु निश्चयिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य दृष्ट्वा महत्त्वं ते महेन्द्रस्येव देवताः।  
@@ -790,6 +936,11 @@ Beholding the might of Manu, like the gods eyeing the might of Indra, the inhabi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बळिक मनुवु मळॆगरॆयुव मेघदंतॆ पापिगळन्नु उपशमनगॊळिसुत्ता, ऎल्लकडॆ ऎल्लरन्नू स्वकर्मदल्लि तॊडगिसुत्ता इडी भूमियल्लि संचरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -816,6 +967,11 @@ Beholding the might of Manu, like the gods eyeing the might of Indra, the inhabi
 One that is honoured by his own people becomes an object of regard with his foes also, while one that is disregarded by his own is overridden by foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ भूमियल्लि अभिवृद्धियन्नु बयसुव मानवरु ऎल्लक्किंतलू मॊदलु प्रजानुग्रहद कारणक्कागि राजनन्नु नियोजिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ये भूतिमिच्छेयुः पृथिव्यां मानवाः क्वचित्।  
@@ -835,6 +991,11 @@ One that is honoured by his own people becomes an object of regard with his foes
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिष्यरु सदा गुरुवन्नु हेगो हागॆ मत्तु देवतॆगळु सहस्राक्षनन्नु हेगो हागॆ प्रजॆगळु राजन बळिसारि नमस्करिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -859,6 +1020,11 @@ One that is honoured by his own people becomes an object of regard with his foes
 <details><summary>Ganguli</summary>
 
 If the king be overridden by his foes, all his subjects become unhappy. Therefore, umbrellas and vehicles and outward ornaments, and viands, and drinks, and mansions, and seats, and beds, and all utensils for use and show, should be assigned to the king. By such means the king will succeed in discharging his duties of protection (the better) and become irresistible. He should speak with smiles. Addressed sweetly by others, he should address others sweetly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वजनरिंद सत्कृतनादवनन्नु इतररू कूड गौरविसुत्तारॆ. स्वजनरिंदले तिरस्कृतनादवनन्नु इतररू अनादरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -886,6 +1052,11 @@ If the king be overridden by his foes, all his subjects become unhappy. Therefor
 <details><summary>Ganguli</summary>
 
 Grateful (to those that serve him), firmly devoted (to those that deserve his respect), and with passions under control, he should give unto others their due.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळिंद पराजितनाद राजनु सर्वरिगू असुखवन्नु तरुत्तानॆ. आदुदरिंद राजनिगॆ चत्र, वाहन, वस्त्रगळु, आभरणगळु, भोजन, अन्य पानीयगळु मत्तु गृहगळन्नु नीडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -923,6 +1094,11 @@ Grateful (to those that serve him), firmly devoted (to those that deserve his re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रजॆगळिंद रक्षितनाद राजनु इतररिगॆ दुराधर्षनागुत्तानॆ. नगुमुखदिंदले प्रजॆगळॊंदिगॆ मातनाडुत्तानॆ. राजनादवनु प्रजॆगळिगॆ मधुर मातुगळिंदले उत्तरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गोप्ता तस्माद् दुराधर्षः स्मितपूर्वाभिभाषिता।  
@@ -948,6 +1124,11 @@ Grateful (to those that serve him), firmly devoted (to those that deserve his re
 Looked upon by others he should look at them mildly, sweetly, and handsomely.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनादवनु प्रजॆगळिगॆ कृतज्ञनागिरबेकु. प्रजॆगळल्लि दृढ भक्तियन्निट्टुकॊंडिरबेकु. अवरॊंदिगॆ हंचिकॊळ्ळबेकु. जितेंद्रियनागिरबेकु. तन्न कडॆ नोडुववरन्नु तानू नोडबेकु. मृदुवागिरबेकु. माधुर्यदिंद मत्तु सरळतॆयिंद मातनाडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतज्ञो दृढभक्तिः स्यात् संविभागी जितेन्द्रियः।  
@@ -957,6 +1138,11 @@ Looked upon by others he should look at them mildly, sweetly, and handsomely.'
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजा उपकार करनेवालोंके प्रति कृतज्ञ और अपने भक्तोंपर सुदृढ़ स्नेह रखनेवाला हो। उपभोगमें आनेवाली वस्तुओंको यथायोग्य विभाजन करके उन्हें काममें ले। इन्द्रियोंको वशमें रखे। जो उसकी ओर देखे, उसे वह भी देखे एवं स्वभावसे ही मृदु, मधुर और सरल हो॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि राष्ट्रदल्लि राजनन्नु माडिकॊळ्ळुव अवश्यकतॆय कथन ऎन्नुव अरवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

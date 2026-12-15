@@ -18,6 +18,11 @@ title_full = "080 शुक्राचार्यका वृषपर्व�
 
 शुक्राचार्यका वृषपर्वाको फटकारना तथा उसे छोड़कर जानेके लिये उद्यत होना और वृषपर्वाके आदेशसे शर्मिष्ठाका देवयानीकी दासी बनकर शुक्राचार्य तथा देवयानीको संतुष्ट करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+देवयानियु शर्मिष्ठॆयन्नु दासियन्नागिसिकॊळ्ळुवुदु (1-15). देवयानियु मदुवॆयागि ऎल्लि होगुत्ताळो अल्लिगू बरुवॆनॆंदु शर्मिष्ठॆयु ऒप्पिकॊळ्ळुवुदु (16-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "080 शुक्राचार्यका वृषपर्व�
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Then Kavya, the foremost of Bhrigu's line, became angry himself. And approaching Vrishaparvan where the latter was seated, began to address him without weighing his words, 'O king,' he said, 'sinful acts do not, like the Earth, bear fruit immediately!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग कुपितनाद भृगुश्रेष्ठ काव्यनु आसीननागिद्द वृषपर्वनल्लिगॆ बंदु एनन्नू विचारमाडदॆये हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! अधर्मद नडवळिकॆयु भूमियंतॆ तक्षणवे फलवन्नीडुवुदिल्ल. अदर फलवु क्रमेणवागि तन्नल्लि अथवा पुत्रनल्लि अथवा मॊम्मक्कळल्लि काणिसिकॊळ्ळुत्तदॆ. ऒळ्ळॆयदागि तिंद ऊटवन्नु हॊट्टॆयु हेगॆ जीर्णिसिकॊळ्ळुत्तदॆयो हागॆ पापद फलवन्नू निश्वयवागि जीर्णिसिकॊळ्ळबेकागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -137,6 +152,11 @@ But gradually and secretly do they extirpate their doers. Such fruit visiteth ei
 Like rich food they can never be digested.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मनॆयल्लिद्दु नन्न शुष्रूशॆयल्लि निरतनाद अपापशील धर्मज्ञ विप्र आंगीरस कचनन्नु नीनु कॊल्लिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (अधीयानं हितं राजन् क्षमावन्तं जितेन्द्रियम्।)  
@@ -179,6 +199,11 @@ And because ye slew the Brahmana Kacha, the grandson of Angiras, who was virtuou
 "Vrishaparvan then said, 'O son of Bhrigu, never have I attributed want of virtue, of falsehood, to thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वधार्हनल्लदवन वधॆगैदुदक्कागि मत्तु नन्न मगळन्नु नोयिसिदुदक्कागि वृषपर्व! निन्नन्नु मत्तु निन्न बंधुगळन्नु नानु त्यजिसुत्तेनॆ. राजन्! इन्नु निन्न ई राज्यदल्लि इरलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वधादनर्हतस्तस्य वधाच्च दुहितुर्मम ।  
@@ -206,6 +231,11 @@ And because ye slew the Brahmana Kacha, the grandson of Angiras, who was virtuou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दैत्य! नानु सुळ्ळु प्रलापनॆमाडुत्तिद्देनॆंदु तिळियबेड. निन्न तप्पुगळन्नु तडॆ हिडियुवुदर बदलु मुंदुवरिसिकॊंडु होगुत्तिद्दीयॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +285,11 @@ And because ye slew the Brahmana Kacha, the grandson of Angiras, who was virtuou
 Indeed, virtue and truth ever dwell in thee. Be kind to me!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृषपर्वनु हेळिदनु: “भार्गव! नीनु ऎंदू अधर्मद मत्तु सुळ्ळिन मातनाडिद्दुदु ननगॆ गॊत्तिल्ल. निन्नल्लि धर्म मत्तु सत्य इवॆरडू इवॆ. भगवन्! नन्न मेलॆ करुणॆतोरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (यदि ब्रह्मन् घातयामि यदि वाऽऽक्रोशयाम्यहम्।  
@@ -280,6 +315,11 @@ _वृषपर्वा बोले—_ ब्रह्मन्! यदि �
 <details><summary>Ganguli</summary>
 
 O Bhargava, if, leaving us, thou really goest hence, we shall then go into the depths of the ocean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भार्गव! निजवागियू नीनु नम्मन्नु बिट्टु होदरॆ नमगॆ समुद्रद अडियन्नु सेरुवुदर हॊरताद बेरॆ मार्गवे इल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +388,11 @@ Indeed, there is nothing else for us to do.'
 "Sukra then replied, 'Ye Asuras, whether ye go into the depths of the ocean or fly away to all directions. I care little. I am unable to bear my daughter's grief. My daughter is ever dear to me. My life dependeth on her. Seek ye to please her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “असुररे! समुद्रदल्लादरू मुळुगि अथवा दिक्कापालागि ओडिहोगि. नन्न प्रीतिय मगळिगाद निंदनॆयन्नु ननगॆ सहिसलागुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रं प्रविशध्वं वा दिशो वा द्रवतासुराः।  
@@ -380,6 +425,11 @@ _शुक्राचार्यने कहा—_ असुरो! तु�
 As Vrihaspati ever seeketh the good of Indra, so do I always seek thine by my ascetic merits.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानियन्नु संतोषदिंदिडुवुदर मेलॆये नन्न जीवनवु निंतिदॆ. बृहस्पतियु इंद्रन योगक्षेमवन्नु हेगॆ नोडिकॊळ्ळुत्तानो हागॆ नानु सदा नन्न मगळ योगक्षेमवन्नु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसाद्यतां देवयानी जीवितं यत्र मे स्थितम्।  
@@ -408,6 +458,11 @@ As Vrihaspati ever seeketh the good of Indra, so do I always seek thine by my as
 <details><summary>Ganguli</summary>
 
 "Vrishaparvan then said, 'O Bhargava, thou art the absolute master of whatever is possessed by the Asura chiefs in this world-their elephants, kine and horses, and even my humble self!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृषपर्वनु हेळिदनु: “भार्गव! ई असुरेंद्रर ऎल्ल संपत्तिगू - नन्नन्नू सेरि ई भूमि, आनॆगळु, कुदुरॆगळु, गोवुगळू - ऎल्लक्कू नीने ऒडॆय.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +505,11 @@ _वृषपर्वा बोले—_ भृगुनन्दन! अस�
 <details><summary>Ganguli</summary>
 
 "Sukra then answered, 'If it is true, O great Asura, that I am the lord of all the wealth of the Asuras, then go and gratify Devayani.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “महासुर! दैत्येंद्रर ऎल्ल संपत्तिगू नानु ऒडॆयनॆंदादरॆ देवयानियन्नु नीनु संतुष्टगॊळिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -519,6 +579,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “भार्गव! तंदे! ऒंदुवेळॆ नीने राजन मत्तु अवन सर्वस्वद ऒडॆयनॆंदादरॆ अदन्नु स्वयं राजने नन्न मुंदॆ बंदु हेळलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि त्वमीश्वरस्तात राज्ञो वित्तस्य भार्गव।  
@@ -551,6 +616,11 @@ _तब देवयानीने कहा—_ तात! यदि आप �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वृशपर्वनु हेळिदनु: “शुचिस्मिते! देवयानी! नीनु बयसिद ऎल्ल बयकॆगळन्नू अदॆष्टे दुर्लभवागिद्दरू नानु पूरैसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं काममभिकामासि देवयानि शुचिस्मिते।  
@@ -575,6 +645,11 @@ _वृषपर्वा बोले—_ पवित्र मुसकान
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “ऒंदु साविर दासियरॊंदिगॆ शर्मिष्ठॆयू नन्न दासियागलॆंदु बयसुत्तेनॆ. नन्न तंदॆयु नन्नन्नु कॊट्टल्लिगू अवळु नन्नन्नु अनुसरिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -609,6 +684,11 @@ _देवयानीने कहा—_ मैं चाहती हूँ, 
 <details><summary>Ganguli</summary>
 
 Let her also accomplish what Devayani wisheth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृषपर्वनु हेळिदनु: “संग्रहीत्रि! ऎद्दु होगि शर्मिष्ठॆयन्नु बेगनॆ करॆदु ता. देवयानियु बयसिदंतॆ अवळु नडॆदुकॊळ्ळलि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -656,6 +736,11 @@ _यह सुनकर वृषपर्वाने धायसे कहा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग आ धात्रियु शर्मिष्ठॆयल्लि होगि हेळिदळु: “भद्रे शर्मिष्ठे! ऎद्देळु. निन्नवरिगॆ ऒळितन्नु माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो धात्री तत्र गत्वा शर्मिष्ठां वाक्यमब्रवीत्।  
@@ -679,6 +764,11 @@ _वैशम्पायनजी कहते हैं—_ तब धाय�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'The maid-servant then repaired to Sarmishtha and told her, 'O amiable Sarmishtha, rise and follow me. Accomplish the good of thy relatives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवयानियिंद प्रचोदित ब्राह्मणनु तन्न शिष्यरन्नु बिट्टु होगुवुदरल्लिद्दानॆ. अनघे! नीनु अवळु बयसिद हागॆ नडॆदुकॊळ्ळबेकागिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -720,6 +810,11 @@ Urged by Devayani, the Brahmana (Sukra) is on the point of leaving his disciples
 "Vaisampayana continued, 'Commanded by her father, then, Sarmishtha, accompanied by a thousand maidens, soon came, in a palanquin, out of her father's excellent mansion. And approaching Devayani she said, 'With my thousand maids, I am thy waiting-maid! And I shall follow thee where thy father may give thee away.' Devayani replied, 'I am the daughter of one who chanteth the praises of thy father, and who beggeth and accepteth alms; thou, on the other hand, art the daughter of one who is adored.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयु हेळिदळु: “इंदु अवळु एनन्ने बयसिदरू अदरंतॆ नडॆदुकॊळ्ळलु सिद्धळिद्देनॆ. नन्न कारणदिंदागि शुक्र मत्तु देवयानियरु हॊरटु होगबारदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं सा कामयते कामं करवाण्यहमद्य तम्।  
@@ -754,6 +849,11 @@ _शर्मिष्ठा बोली—_ यदि इस प्रका�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “तक्षणवे अवळु तन्न तंदॆय आज्ञॆयंतॆ सहस्र दासिकन्यॆयरॊडगॊंडु आ उत्तम अरमनॆयन्नु बिट्टु बंदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कन्यासहस्रेण वृता शिबिकया तदा।  
@@ -782,6 +882,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 How canst thou be my waiting-maid?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयु हेळिदळु: “ई सहस्र दासिकन्यॆरॊडनॆ नानु निन्न परिचारिकॆयागि निन्न तंदॆयु निन्नन्नु ऎल्लिगॆ कॊडुत्तानो अल्लिगू हिंबालिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -814,6 +919,11 @@ _शर्मिष्ठा बोली—_ देवयानी! मैं �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानियु हेळिदळु: “बेडुव, स्तुतिसुव बंदिय मगळु नानु. स्तुतिसल्पडुववन मगळाद नीनु हेगॆ नन्न दासियागबल्लॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्तुवतो दुहिताहं ते याचतः प्रतिगृह्णतः।  
@@ -842,6 +952,11 @@ _देवयानीने कहा—_ अरी! मैं तो स्त
 <details><summary>Ganguli</summary>
 
 "Sarmishtha answered, 'One must by all means contribute to the happiness of one's afflicted relatives. Therefore shall I follow thee wherever thy father may give thee away.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयु हेळिदळु: “एनादरू माडि आर्तराद नन्नवरिगॆ सुखवन्नु तरलु बयसुत्तेनॆ. आदुदरिंद निन्न तंदॆयु निन्नन्नु ऎल्लिगॆ कॊडुत्तानो अल्लिगॆ नानु अनुसरिसुवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -888,6 +1003,11 @@ _शर्मिष्ठा बोली—_ जिस किसी उपा�
 "Vaisampayana continued, 'That best of Brahmanas, of great reputation, thus addressed by his daughter, then, entered the Asura capital in the gladness of his heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नृपश्रेष्ठ! ई रीति वृषपर्वन मगळु तन्न दासियाद नंतर देवयानियु तन्न तंदॆगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिश्रुते दासभावे दुहित्रा वृषपर्वणः।  
@@ -912,6 +1032,11 @@ _वैशम्पायनजी कहते हैं—_ नृपश्र
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“तंदॆ द्विजसत्तम! नानु संतुष्ठळागि पुरवन्नु प्रवेशिसुत्तिद्देनॆ. निन्न विद्याबल मत्तु विज्ञानवु अमोघवॆंदु ईग ननगॆ तिळियितु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -948,6 +1073,11 @@ _देवयानी बोली—_ पिताजी! अब मैं न
 And the Danavas worshipped him with great reverence.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगळ ई मातुगळन्नु केळि संतुष्ठनाद महायशस्वि द्विजश्रेष्ठनु तन्न पुत्रियॊंदिगॆ सर्व दानवरिंद आदरगॊंडु पुरवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो दुहित्रा स द्विजश्रेष्ठो महायशाः।  
@@ -957,6 +1087,11 @@ And the Danavas worshipped him with great reverence.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! अपनी पुत्री देवयानीके ऐसा कहनेपर महायशस्वी द्विजश्रेष्ठ शुक्राचार्यने समस्त दानवोंसे पूजित एवं प्रसन्न होकर नगरमें प्रवेश किया॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

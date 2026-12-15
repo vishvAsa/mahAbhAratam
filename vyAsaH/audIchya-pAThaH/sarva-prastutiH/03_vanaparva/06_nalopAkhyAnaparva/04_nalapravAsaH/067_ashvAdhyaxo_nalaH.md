@@ -14,6 +14,11 @@ title_full = "067 राजा नलका ऋतुपर्णके यह�
 
 राजा नलका ऋतुपर्णके यहाँ अश्वाध्यक्षके पदपर नियुक्त होना और वहाँ दमयन्तीके लिये निरन्तर चिन्तित रहना तथा उनकी जीवलसे बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नलनु ऋतुपर्णनल्लिगॆ होगि, वार्ष्णेयन जॊतॆ बाहुकनागि सेरिकॊळ्ळुवुदु (1-7); दमयंतियन्नु नॆनॆदु शोकिसुवुदु (8-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "067 राजा नलका ऋतुपर्णके यह�
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'After the snake had vanquished, Nala, the ruler of the Nishadhas, proceeded, and on the tenth day entered the city of Rituparna. And he approached the king, saying, 'My name is Vahuka. There is no one in this world equal to me in managing steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “ई रीति नागवु अंतर्धाननाद नंतर नैषध नलनु हॊरटु हत्तु दिनगळ नंतर ऋतुपर्णन नगरवन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _बृहदश्व मुनि कहते हैं—_ कर्को�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु राजन बळि होगि हेळिदनु: “नानु बाहुक! अश्वगळन्नु ओडिसुवुदरल्लि नन्न सरिसाटियाद इन्नॊब्बनु ई पृथ्वियल्लिये इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स राजानमुपातिष्ठद् बाहुकोऽहमिति ब्रुवन्।  
@@ -91,6 +106,11 @@ _बृहदश्व मुनि कहते हैं—_ कर्को�
 My counsel also should be sought in matters of difficulty and in all affairs of skill. I also surpass others in the art of cooking.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल कष्टगळल्लि, नैपुण्यतॆ बेकागुव विषयगळल्लि नन्न सलहॆयन्नु पडॆयबहुदु. ऎल्लदक्कू विशेषवागि नानु अडुगॆ माडुवुदन्नू तिळिदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थकृच्छ्रेषु चैवाहं प्रष्टव्यो नैपुणेषु च।  
@@ -114,6 +134,11 @@ My counsel also should be sought in matters of difficulty and in all affairs of 
 <details><summary>Ganguli</summary>
 
 In all those arts that exists in this world, and also in every thing difficult of accomplishment, I will strive to attain success, O Rituparna, do thou maintain me.' And Rituparna replied, 'O Vahuka, stay with me! May good happen to thee. Thou wilt even perform all this. I have always particularly desired to be driven fast.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नू इतर कुशल मत्तु दुष्कर कर्मगळन्नु निर्वहिसलु प्रयत्निसुत्तेनॆ. ऋतुपर्ण! नन्नन्नु निन्नल्लि इरुसिको.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +171,11 @@ In all those arts that exists in this world, and also in every thing difficult o
 Do thou concert such measures that my steeds may become fleet. I appoint thee the superintendent of my stables.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋतुपर्णनु हेळिदनु: “बाहुक! नीनु इल्लिये इरु. निनगॆ मंगळवागलि. ई ऎल्ल कॆलसगळन्नू नीनु माडबहुदु. ननगॆ यावागलू वेगवागि प्रयाणमाडलु विशेष अभिरुचियिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वस बाहुक भद्रं ते सर्वमेतत् करिष्यसि।  
@@ -165,6 +195,11 @@ _ऋतुपर्णने कहा—_ बाहुक! तुम्हा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न कुदुरॆगळु शीघ्रवागि ओडुवहागॆ तयारि माडु. नीनु नन्न अश्वाध्यक्षनागिरु मत्तु निन्न वेतनवु नूरु नूरु. वार्ष्णेय मत्तु जीवलरु इंदिनिंद नित्यवू निन्न जॊतॆयल्लिये कॆलसमाडुवरु. बाहुक! नीनु अवरॊंदिगॆ रमिसुत्ता नन्नल्लिये वासवागिरु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +269,11 @@ Both Varshneya and Jivala shall always be under thy direction. Thou wilt live pl
 "Vrihadaswa continued, 'Thus addressed by the king, Nala began to dwell in the city of Rituparna, treated with respect and with Varshneya and Jivala as his companions. And residing there, the king (Nala), remembering the princess of Vidarbha, recited every evening the following sloka: 'Where lieth that helpless one afflicted with hunger and thirst and worn with toil, thinking of that wretch? And upon whom also doth she now wait?' And once as the king was reciting this in the night, Jivala asked him saying, 'O Vahuka, whom dost thou lament thus daily? I am curious to hear it. O thou blest with length of days, whose spouse is she whom thus lamentest?' Thus questioned, king Nala answered him, saying, 'A certain person devoid of sense had a wife well-known to many.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “हीगॆ हेळल्पट्ट नलनु अल्लिये ऋतुपर्णन नगरियल्लि वार्ष्णेय जीवलरॊंदिगॆ सत्कारगॊंडु वासिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो नलस्तेन न्यवसत् तत्र पूजितः।  
@@ -254,6 +294,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि वासिसुत्तिरुवाग राजनु वैदर्भिय कुरितु चिंतिसुत्तले इद्दनु मत्तु यावागलू प्रति संजॆ ई ऒंदु श्लोकवन्नु हेळुत्तिद्दनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै तत्रावसद् राजा वैदर्भीमनुचिन्तयन्।  
@@ -273,6 +318,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“हसिवॆ बायारिकॆगळिंद बळलिरुव तपस्विनी! नीनु ऎल्लि मलगिरबहुदु? आ मंदबुद्धियन्नु स्मरिसुत्ता नीनु यार सेवॆयन्नु माडुत्तिरुवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -304,6 +354,11 @@ _बृहदश्व मुनि कहते हैं—_ राजन्! 
 That wretch was false in his promises.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रात्रिवेळॆयल्लि हीगॆ हेळुत्तिद्द राजनल्लि जीवलनु केळिदनु: “बाहुक! नित्यवू यार कुरितु शोकिसुत्तिद्दीयॆ ऎंदु तिळियलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ब्रुवन्तं राजानं निशायां जीवलोऽब्रवीत्।  
@@ -325,6 +380,11 @@ That wretch was false in his promises.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राज नलनु अवनिगॆ हेळिदनु: “ओर्व नारिय मंदप्रज्ञ पतियारो ऒब्बनु अवळ कुरितु बहळष्टु चिंतिसुत्तिद्द.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +418,13 @@ That wretch was false in his promises.
 For some reason that wicked person was separated from her. Separated from her, that wretch wandered about oppressed with woe, and burning with grief he resteth not by day or night.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदो कारणदिंद आ मंदबुद्धियु अवळिंद बेरॆयादनु मत्तु अगलिद आ मंदात्मनु दुःखपीडितनागि हीगॆ भ्रमिसुत्तिरुवनु.
+
+अवळिल्लदे दिन रात्रि शोकदिंद दहिसुत्तिद्द अवनु सायंकालदल्लि अवळन्नु स्मरिसुत्ता ऒंदु श्लोकवन्नु हाडुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रयुक्तः स मन्दात्मा भ्रमत्यसुखपीडितः।  
@@ -382,6 +449,11 @@ For some reason that wicked person was separated from her. Separated from her, t
 <details><summary>Ganguli</summary>
 
 And at night, remembering her, he singeth this sloka. Having wandered over the entire world, he hath at last found a refuge, and undeserving of the distress that hath befallen him, passeth his days, thus remembering his wife. When calamity had overtaken this man, his wife followed him into the woods. Deserted by that man of little virtue, her life itself is in danger.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नॆल्ला तिरुगि अवनिगॆ ऎल्लियो एनो दॊरकितु. अल्लि अनर्हनाद अवनु दुःखिसुत्ता अवळन्नु यावागलू स्मरिसुत्तिरुवनु. आ नारियादरू अपायकारियाद वनक्कू आ पुरुषनन्नु हिंबालिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -415,6 +487,11 @@ And at night, remembering her, he singeth this sloka. Having wandered over the e
 <details><summary>Ganguli</summary>
 
 Alone, without knowledge of ways, ill able to bear distress, and fainting with hunger and thirst, the girl can hardly protect her life. And, O friend, she hath been deserted by that man of small fortune and having little sense, with the wide and terrible forest, ever abounding in beasts of prey'--
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अल्पपुण्यदवनिंद त्यजिसल्पट्ट अवळु जीवंतविरुवुदे दुष्कर. अवळु ऒंटि बालकि. मार्गगळन्नु तिळियदवळु. विषयगळल्लि अनुभवविल्लदवळु. हसिदवळु. बायारिदवळु. अंथवळु इन्नू जीवंतविरुवुदु दुष्कर.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -454,6 +531,13 @@ Alone, without knowledge of ways, ill able to bear distress, and fainting with h
 "Thus remembering Damayanti, the king of the Nishadhas continued to live unknown in the abode of that monarch!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू प्राणिगळु ओडाडुत्तिरुव अति दारुण वनदल्लि अवळ अल्पपुण्य, मंदप्रज्ञ पतियिंद त्यक्तळादळु.”
+
+ई रीति राज नैषधनु दमयंतियन्नु अनुस्मरिसुत्ता राजन निवेशनदल्लि अज्ञातवासवन्नु वासिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुत्पिपासापरीताङ्गी दुष्करं यदि जीवति।  
@@ -466,6 +550,11 @@ Alone, without knowledge of ways, ill able to bear distress, and fainting with h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘भूख और प्याससे उसके अंग व्याप्त हो रहे थे। उस दशामें परित्यक्त होकर वह यदि जीवित भी हो तो भी उसका जीवित रहना बहुत कठिन है। आर्य जीवल! अत्यन्त भयंकर विशाल वनमें जहाँ नित्य-निरन्तर हिंसक जन्तु विचरते रहते हैं, उस मन्दबुद्धि एवं मन्दभाग्य पुरुषने उसका त्याग कर दिया था।’ इस प्रकार निषधनरेश राजा नल दमयन्तीका निरन्तर स्मरण करते हुए राजा ऋतुपर्णके यहाँ अज्ञातवास कर रहे थे॥१८-१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि नलविलाप ऎन्नुव अरवत्त्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

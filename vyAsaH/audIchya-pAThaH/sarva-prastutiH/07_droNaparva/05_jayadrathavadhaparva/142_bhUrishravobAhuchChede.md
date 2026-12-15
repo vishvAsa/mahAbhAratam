@@ -14,6 +14,11 @@ title_full = "142 भूरिश्रवा और सात्यकिका
 
 भूरिश्रवा और सात्यकिका रोषपूर्वक सम्भाषण और युद्ध तथा सात्यकिका सिर काटनेके लिये उद्यत हुए भूरिश्रवाकी भुजाका अर्जुनद्वारा उच्छेद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भूरिश्रव-सात्यकियर वाग्युद्ध (1-18). सात्यकि-भूरिश्रवर युद्ध (19-41). सात्यकियन्नु उळिसलोसुग कृष्णन सूचनॆयंतॆ अर्जुननु खड्गवन्नु हिडिदिद्द भूरिश्रवन बाहुवन्नु कत्तरिसिदुदु (42-62).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "142 भूरिश्रवा और सात्यकिका
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Beholding Satwata, invincible in battle coming (towards Arjuna), Bhurisravas, in rage, O king, suddenly advanced towards him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “राजन्! युद्धदुर्मद सात्वतनु मेलॆ बीळुत्तिरुवुदन्नु नोडिद भूरिश्रवनु क्रोधदिंद अवनन्नु ऒम्मॆले आक्रमणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,13 @@ _संजय कहते हैं—_ राजन्! रणदुर्म�
 He of Kuru's race, then, O king, addressing that bull of Sini's race, said, 'By luck it, is thou that hast today come within the range of my vision. Today in this; battle, I obtain the wish I had always cherished. If thou dost not flee away from battle, thou wilt not escape me with life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महाबाहु कौरव्यनु शिनिपुंगवनिगॆ हेळिदनु: “इंदु निन्नन्नु पडॆदॆ! ऒळ्ळॆयदायितु इंदु नीनु कण्णिगॆ बिद्दॆ!
+
+बहळ समयदिंद बयसुत्तिद्द ननगॆ इंदु संयुगदल्लि दॊरकिद्दीयॆ! इंदु रणवन्नु बिट्टु होगदे इद्दरॆ नीनु नन्निंद जीवंत होगलारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीन्महाराज कौरव्यः शिनिपुङ्गवम् ।  
@@ -98,6 +115,11 @@ He of Kuru's race, then, O king, addressing that bull of Sini's race, said, 'By 
 Slaying thee today in fight, thou that art ever proud of thy heroism, I will, O thou of Dasarha's race, gladden the Kuru king Suyodhana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दाशार्ह! शूरनॆंदु नित्यवू अभिमानियागिरुव निन्नन्नु इंदु समरदल्लि कॊंदु कुरुराज सुयोधननन्नु हर्षगॊळिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य त्वां समरे हत्वा नित्यं शूराभिमानिनम्।  
@@ -121,6 +143,11 @@ Slaying thee today in fight, thou that art ever proud of thy heroism, I will, O 
 <details><summary>Ganguli</summary>
 
 Those heroes, viz., Kesava and Arjuna, will today together behold thee lying on the field of battle, scorched with my arrows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु रणदल्लि नन्न बाणगळिंद दग्धनागि धरणीतलदल्लि बिद्द निन्नन्नु वीरद केशव-अर्जुनरु ऒट्टिगे नोडलिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +175,11 @@ Those heroes, viz., Kesava and Arjuna, will today together behold thee lying on 
 Hearing that thou hast been slain by me, the royal son of Dharma, who caused thee to penetrate into this host, will today be covered with shame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नीनु नन्निंत हतनादॆयॆंदु केळि सेनॆयन्नु प्रवेशिसलु हेळिद राजा धर्मसुतनु सद्यदल्लिये नाचिगॆपडुववनिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य धर्मसुतो राजा श्रुत्वा त्वां निहतं मया।  
@@ -171,6 +203,11 @@ Hearing that thou hast been slain by me, the royal son of Dharma, who caused the
 <details><summary>Ganguli</summary>
 
 Pritha's son, Dhananjaya, will today behold my prowess when he sees thee slain and lying on the earth, covered with gore.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु नीनु रक्तदल्लि तोय्दु हतनागि भूमियमेलॆ मलगिरलु पार्थ धनंजयनु नन्न विक्रमवन्नु तिळिदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +241,11 @@ Pritha's son, Dhananjaya, will today behold my prowess when he sees thee slain a
 This encounter with thee hath always been desired by me, like the encounter of Sakra with Vali in the battle between the gods and the Asuras in days of old.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ देवासुरर युद्धदल्लि शक्रनु बलियॊंदिगॆ युद्धमाडिदंतॆ निन्नॊडनॆ युद्धमाडबेकॆंब बहुकालद नन्न अभिलाषॆयु इंदु पूरैसलिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिराभिलषितो ह्येष त्वया सह समागमः।  
@@ -227,6 +269,11 @@ This encounter with thee hath always been desired by me, like the encounter of S
 <details><summary>Ganguli</summary>
 
 Today I will give thee dreadful battle, O Satwata! Thou shalt thence truly understand (the measure of) my energy, might, and manliness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सात्वत! इंदु निनगॆ महाघोर युद्धवन्नु नीडुत्तेनॆ. आग निनगॆ नन्न बलपौरुषवेनॆंदु तिळियुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +301,11 @@ Today I will give thee dreadful battle, O Satwata! Thou shalt thence truly under
 Slain by me in battle, thou shalt today proceed to the abode of Yama, like Ravana's son (Indrajit) slain by Lakshmana, the younger brother of Rama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामानुज लक्ष्मणनिंद रावणियु हेगॆ यमलोकक्कॆ कळुहिसल्पट्टनो हागॆ इंदु नीनू कूड रणदल्लि नन्निंद हतनागि यमलोकक्कॆ होगुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य संयमनीं याता मया त्वं निहतो रणे।  
@@ -277,6 +329,11 @@ Slain by me in battle, thou shalt today proceed to the abode of Yama, like Ravan
 <details><summary>Ganguli</summary>
 
 Today, Krishna and Partha and king Yudhishthira the Just, O thou of Madhu's race, witnessing thy slaughter will, without doubt, be overcome with despondency and will give up battle. Causing thy death today, O Madhava, with keen shafts, I will gladden the wives of all those that have been slain by thee in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! इंदु नीनु हतनागलु कृष्ण, पार्थ मत्तु धर्मराजरु निरुत्साहरागि रणवन्नु तॊरॆयुवुदु खंडित.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -304,6 +361,11 @@ Today, Krishna and Partha and king Yudhishthira the Just, O thou of Madhu's race
 Having come within the scope of my vision, thou shalt not escape, like a small deer from within the range of a lion's vision.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! निशित सायकगळिंद इंदु निनगॆ पूजॆगैदु निन्निंद रणदल्लि हतरादवर स्त्रीयरिगॆ आनंदवन्नुंटुमाडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य तेऽपचितिं कृत्वा शितैर्माधव सायकैः।  
@@ -323,6 +385,11 @@ Having come within the scope of my vision, thou shalt not escape, like a small d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! सिंहद आहारवागि बंद क्षुद्रमृगवु हेगो हागॆ नन्न दृष्टिय परिधियल्लि बंदिरुव नीनु बिडुगडॆ हॊंदलारॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +414,11 @@ Having come within the scope of my vision, thou shalt not escape, like a small d
 <details><summary>Ganguli</summary>
 
 Hearing these words of his, Yuyudhana, O king, answered him with a laugh, saying, 'O thou of Kuru's race, I am never inspired with fear in battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! युयुधाननादरो अवनिगॆ नगुत्ता उत्तरिसिदनु: “कौरवेय! युद्धदल्लि ननगॆ भयवॆंबुदे गॊत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -374,6 +446,11 @@ Hearing these words of his, Yuyudhana, O king, answered him with a laugh, saying
 Thou shalt not succeed in terrifying me with thy words only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संग्रामदल्लि यारु नन्नन्नु निरायुधनन्नागि माडुत्तारो अवरे नन्नन्नु संहरिसबल्लरु. बहळ वर्षगळ वरॆगॆ नन्नन्नु संहरिसदिद्द नीनु इंदु संयुगदल्लि कॊल्ललारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं भीषयितुं शक्यो वाङ्‌मात्रेण तु केवलम्।  
@@ -397,6 +474,11 @@ Thou shalt not succeed in terrifying me with thy words only.
 <details><summary>Ganguli</summary>
 
 He will slay me in battle who will succeed in disarming me. He that will slay me in battle will slay (foes) for all time to come. What is the use of such idle and long-winded boast in words? Accomplish in deed what thou sayest. Thy words seem to be as fruitless as the roar of autumnal clouds. Hearing, O hero, these roars of thine, I cannot restrain my laughter. Let that encounter, O thou of Kuru's race, which has been desired by thee so long, take place today. My heart, O sire, inspired as it is with the desire of an encounter with thee, cannot brook any delay. Before slaying thee, I shall not abstain from the fight, O wretch.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सॊक्किनिंद हेळिद बहळ मातुगळन्नु कर्मदल्लि माडितोरिसु. शरदृतुविन मोडद गुडुगिनंतॆ निन्न ई कूगाटवु निष्फलवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -424,6 +506,11 @@ He will slay me in battle who will succeed in disarming me. He that will slay me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! निन्न ई गर्जनॆयन्नु केळि ननगॆ नगु बरुत्तिदॆ. कौरव! बहुकालदिंद नीनु बयसुत्तिरुव ई युद्धवु इंदु नडॆयलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शारदस्येव मेघस्य गर्जितं निष्फलं हि ते।  
@@ -448,6 +535,11 @@ He will slay me in battle who will succeed in disarming me. He that will slay me
 <details><summary>Ganguli</summary>
 
 Rebuking each other in such words, those two bulls among men, both excited with great wrath, struck each other in battle, each being desirous of taking the other's life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या पुरुषाधम! निन्नॊडनॆ युद्धमाडलु बयसिद नन्न मतियु त्वरॆमाडुत्तिदॆ. निन्नन्नु कॊल्लदे नानिंदु हिंदिरुगुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -476,6 +568,11 @@ Rebuking each other in such words, those two bulls among men, both excited with 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ अन्योन्यरन्नु वाग्बाणगळिंद गायगॊळिसुत्ता आ नरपुंगवरु परम क्रुद्धरागि परस्परर प्राणगळन्नु तॆगॆयलु बयसि रणरंगदल्लि होराडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -506,6 +603,11 @@ Rebuking each other in such words, those two bulls among men, both excited with 
 <details><summary>Ganguli</summary>
 
 Those great bowmen both endued with great might, encountered each other in battle, each challenging the other, like two wrathful elephants in rut for the sake of a she-elephant in her season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ इब्बरु नरव्याघ्र योधरु रणदल्लि स्पर्धिसुत्ता हॆण्णानॆगॆ मदोत्कट सलगगळॆरडु संक्रुद्धरागि होराडुवंतॆ परस्परर मेलॆ ऎरगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +641,11 @@ Those great bowmen both endued with great might, encountered each other in battl
 And those two chastisers of foes, viz., Bhurisravas and Satyaki, poured upon each other dense showers of arrows like two masses of clouds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरिंदम भूरिश्रव मत्तु सात्यकियरु भयंकर मोडगळंतॆ परस्परर मेलॆ शरवर्षगळन्नु सुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूरिश्रवाः सात्यकिश्च ववर्षतुररिंदमौ ॥ २१ ॥  
@@ -568,6 +675,11 @@ And those two chastisers of foes, viz., Bhurisravas and Satyaki, poured upon eac
 <details><summary>Ganguli</summary>
 
 Then Somadatta's son, having shrouded the grandson of Sini with swift coursing shafts, once more pierced the latter, O chief of the Bharatas, with many keen shafts, from desire of slaying him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! सौमदत्तियादरो शैनेयनन्नु आशुगगळिंद मुच्चि संहरिसलु बयसि निशित शरगळिंद हॊडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +713,11 @@ Then Somadatta's son, having shrouded the grandson of Sini with swift coursing s
 Having pierced Satyaki with ten shafts, Somadatta's son sped many other keen shafts at that bull amongst the Sinis, from a desire of compassing his destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नू बेरॆ हत्तरिंद सात्यकियन्नु हॊडॆदु, आ शिनिपुंगवनन्नु कॊल्ललु निशित बाणगळन्नु बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशभिः सात्यकिं विद्ध्वा सौमदत्तिरथापरान् ॥ २३ ॥  
@@ -630,6 +747,11 @@ Having pierced Satyaki with ten shafts, Somadatta's son sped many other keen sha
 <details><summary>Ganguli</summary>
 
 Satyaki, however, O lord, cut off, with the power of his weapons, all those keen shafts of Bhurisravas, O king, in the welkin, before, in fact, any of them could reach him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! प्रभो! आ तीक्ष्ण विशाखगळु बरुवुदरॊळगॆ अंतरिक्षदल्लिये सात्यकियु अस्त्रगळिंद तुंडरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -663,6 +785,11 @@ Satyaki, however, O lord, cut off, with the power of his weapons, all those keen
 Those two heroes, those two warriors that enhanced the fame of the Kurus and the Vrishnis respectively, both of noble lineage, thus poured upon each other their arrowy showers. Like two tigers fighting with their claws or two huge elephants with their tusks they mangled each other with shafts and darts, such as car-warriors may use.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरु-वृष्णियर यशस्करराद, उत्तम कुलदल्लि जनिसिदवरू आद आ वीररिब्बरू मत्तॆ परस्परर मेलॆ शरवर्षगळन्नु सुरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ पृथक् शस्त्रवर्षाभ्यामवर्षेतां परस्परम् ॥ २५ ॥  
@@ -688,6 +815,11 @@ Those two heroes, those two warriors that enhanced the fame of the Kurus and the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎरडु हुलिगळु तम्म उगुरुगळिंद मत्तु महागजगळु तम्म दंतगळिंद हेगो हागॆ अवरिब्बरू रथशक्तिगळिंद मत्तु विशिखगळिंद अन्योन्यरन्नु गायगॊळिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -718,6 +850,11 @@ Those two heroes, those two warriors that enhanced the fame of the Kurus and the
 <details><summary>Ganguli</summary>
 
 Mangling each other's limbs, and with blood issuing out of their wounds, those two warriors engaged in a gambling match in which their lives were at the stake, checked and confounded each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देहगळन्नु जर्झरिसुत्ता, गायगळिंद रक्तवन्नु सुरिसुत्ता अवरिब्बरू अन्योन्यर प्राणगळन्नु पणवागिट्टु जूजाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -751,6 +888,11 @@ Mangling each other's limbs, and with blood issuing out of their wounds, those t
 Those heroes of excellent feats, those enhancers of the fame of the Kurus and the Vrishnis, thus fought with each other, like two leaders of elephantine herds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ इब्बरु उत्तमकर्मिगळु कुरु-वृष्णि यशस्कररु परस्पररॊंदिगॆ आनॆगळ हिंडिन सलगगळंतॆ होराडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुत्तमकर्माणौ कुरुवृष्णियशस्करौ ॥ २८ ॥  
@@ -780,6 +922,11 @@ Those heroes of excellent feats, those enhancers of the fame of the Kurus and th
 <details><summary>Ganguli</summary>
 
 Indeed, those warriors, both coveting the highest region, both cherishing the desire of very soon attaining the region of Brahman, thus roared at each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परम स्थान ब्रह्मलोकवन्ने बयसिद्द अवरु अन्योन्यरन्नु कॊल्ललु बयसि बहळ काल युद्धमाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -813,6 +960,11 @@ Indeed, those warriors, both coveting the highest region, both cherishing the de
 Indeed, Satyaki and Somadatta's son continued to cover each other with their arrowy showers in the sight of the Dhartarashtras filled with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सात्यकि-सौमदत्तियरु परस्पररन्नु शरवृष्टिगळिंद सुरिसि मुच्चिसि नोडुत्तिरुव धार्तराष्ट्रर संतोषवन्नु हॆच्चिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्यकिः सौमदत्तिश्च शरवृष्ट्या परस्परम् ॥ ३० ॥  
@@ -842,6 +994,11 @@ Indeed, Satyaki and Somadatta's son continued to cover each other with their arr
 <details><summary>Ganguli</summary>
 
 And the people there witnessed that encounter between those two foremost of warriors who were fighting like two leaders of elephantine herds for the sake of a she-elephant in her season.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॆण्णानॆय सलुवागि गुंपुगळ ऒडॆतनवन्नु हॊंदिरुव ऎरडु सलगगळु सॆणॆसाडुवंतॆ परस्पररॊडनॆ सॆणसाडुत्तिद्द आ सेनापतिगळन्नु नोडुत्ता निंतुबिट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -875,6 +1032,11 @@ And the people there witnessed that encounter between those two foremost of warr
 Then each slaying the other's steeds and cutting off the other's bow, those car-less combatants encountered each other with swords in a dreadful fight. Taking up two beautiful and large and bright shields made of bull's hide, and two naked swords, they careered on the field.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परस्परर कुदुरॆगळन्नु संहरिसि धनुस्सन्नु कत्तरिसि अवरु विरथरन्नागिसि महारणदल्लि ऒट्टिगॆ होराडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यस्य हयान् हत्वा धनुषी विनिकृत्य च ॥ ३२ ॥  
@@ -904,6 +1066,11 @@ Then each slaying the other's steeds and cutting off the other's bow, those car-
 <details><summary>Ganguli</summary>
 
 Stalking in circles and in diverse other kinds of courses duly, those grinders of foes excited with rage, frequently struck each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎत्तिन चर्मदिंद माडिद चित्रित विशाल शुभ गुराणियन्नु इब्बरू हिडिदु कत्तियन्नु ऒरॆयिंद तॆगॆदु समरदल्लि संचरिसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -936,6 +1103,11 @@ Stalking in circles and in diverse other kinds of courses duly, those grinders o
 <details><summary>Ganguli</summary>
 
 Armed with swords, clad in bright armour, decked with cuirass and Angadas, those two famous warriors showed diverse kinds of motion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! खड्गगळन्नू, बण्णद गुराणिगळन्नु हिडिदु बंगारद अंगद भूषित आ रणोत्कट अरिमर्दनरिब्बरू विविध मार्ग-मंडलगळल्लि संचरिसुत्ता अन्योन्यरन्नु प्रहरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1032,6 +1204,13 @@ They wheeled about on high and made side-thrusts, and ran about, and rushed forw
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! परस्पररॊडनॆ सॆणॆसाडि, ऒंदु क्षण विश्रांति पडॆदु सर्व सेनॆगळु नोडुत्तिद्दंतॆ आ वीररु पुनः होराड तॊडगिदरु.
+
+खड्गगळिंद गुराणिगळन्नु कत्तरिसि विशाल खड्गगळन्नु ऎसॆदु आ पुरुषव्याघ्ररु बाहु युद्धदल्लि तॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तमिव राजेन्द्र समाहत्य परस्परम्।  
@@ -1059,6 +1238,11 @@ They wheeled about on high and made side-thrusts, and ran about, and rushed forw
 And those chastisers of foes began to strike each other with their swords.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशाल ऎदॆय, नीळ भुजगळ, बाहुयुद्धकुशलराद अवरिब्बरू कब्बिणद परिघगळंतिद्द बाहुगळिंद परस्पररन्नु प्रहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यूढोरस्कौ दीर्घभुजौ नियुद्धकुशलावुभौ ।  
@@ -1078,6 +1262,11 @@ And those chastisers of foes began to strike each other with their swords.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शिक्षाबलदिंद कूडिद अवर भुजाघात60, निग्रह61-प्रग्रह62गळु सर्वयोधरिगू हर्षवन्नुंटुमाडुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1109,6 +1298,11 @@ And those chastisers of foes began to strike each other with their swords.
 And each of them looked eagerly for the dereliction of the other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ नरश्रेष्ठरु समरदल्लि युद्धमाडुत्तिरुवाग वर्जायुधक्कू पर्वतक्कू तागुव हागॆ महा भयंकर शब्धवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तयोर्नृवरयो राजन् समरे युध्यमानयोः।  
@@ -1138,6 +1332,11 @@ And each of them looked eagerly for the dereliction of the other.
 And both of those heroes leapt beautifully and both showed their skill in that battle, began also to make skilful passes at each other, and having struck each other, O king, those heroes took rest for a moment in the sight of all the troops. Having with their swords cut in pieces each other's beautiful shield, O king, decked with a hundred moons, those tigers among men, engaged themselves in a wrestling encounter. Both having broad chests, both having long arms, both well-skilled in wrestling, they encountered each other with their arms of iron that resembled spiked maces. And they struck each other with their arms, and seized each other's arms, and each seized with his arms the other's neck. And the skill they had acquired by exercise, contributed to the joy of all the warriors that stood as spectators of the encounter. And as those heroes fought with each other, O king, in that battle, loud and terrible were the sounds produced by them, resembling the fall of the thunder upon the mountain breast.
 
 Like two elephants encountering each other with the end of their tusks, or like two bulls with their horns, those two illustrious and foremost warriors of the Kuru and the Satwata races, fought with each other, sometimes binding each other with their arms, sometimes striking each other with their heads, sometimes intertwining each other's legs, sometimes slapping their armpits, sometimes pinching each other with their nails, sometimes clasping each other tightly, sometimes twining their legs round each other's loins, sometimes rolling on the ground, sometimes advancing, sometimes receding, sometimes rising up, and sometimes leaping up.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आनॆगळु दंतगळ तुदियिंद, महा होरिगळु कोडिन तुदियिंद हेगो हागॆ आ कुरु-सात्वत पुंगव महात्मरु सॆणसाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1219,6 +1418,11 @@ Indeed, those two and thirty kinds of separate manoeuvres that characterise enco
 "When Satwata's weapons were exhausted during his engagement with Bhurisravas, Vâsudeva said unto Arjuna, 'Behold that foremost of all bowmen, viz., Satyaki, engaged in battle, deprived of car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सात्वतनु आयुधगळन्नु कळॆदुकॊंडु युद्धमाडुत्तिरलु वासुदेवनु अर्जुननिगॆ हेळिदनु: “सर्वधनुर्धररल्लि श्रेष्ठनादवनु रणदल्लि विरथनागि युद्धमाडुत्तिरुवुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीणायुधे सात्वते युध्यमाने  
@@ -1245,6 +1449,11 @@ Indeed, those two and thirty kinds of separate manoeuvres that characterise enco
 <details><summary>Ganguli</summary>
 
 He hath entered the Bharata host, having pierced through it, following in thy wake, O son of Pandu!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! भारत! निन्न हिंदॆये भारती सेनॆयन्नु प्रवेशिसि इवनु महावीर्यदिंद ऎल्ल भारतरॊंदिगॆ युद्धमाडुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1299,6 +1508,11 @@ He hath fought with all the Bharata warriors of great energy.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आयासगॊंडिरुव योधश्रेष्ठनन्नु युद्धाकांक्षि भूरिदक्षिणनु तडॆदिरुवनु. अर्जुन! इदु समानर युद्धवल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिश्रान्तं युधां श्रेष्ठं सम्प्राप्तो भूरिदक्षिणः।  
@@ -1327,6 +1541,11 @@ He hath fought with all the Bharata warriors of great energy.
 <details><summary>Ganguli</summary>
 
 The giver of large sacrificial presents, viz., Bhurisravas, hath encountered that foremost of warriors while tired with fatigue. Desirous of battle, Bhurisravas is about to encounter. Then that warrior invincible in battle, viz., Bhurisravas, excited with wrath, vigorously struck Satyaki, O king, like an infuriated elephant striking an infuriated compeer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग भूरिश्रवनु क्रुद्धनागि युददुर्मद सात्यकियन्नु मदिसिद आनॆयु इन्नॊंदु मदिसिद आनॆयन्नु हेगो हागॆ प्रयत्नपूर्वकवागि प्रहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1365,6 +1584,11 @@ The giver of large sacrificial presents, viz., Bhurisravas, hath encountered tha
 Those two foremost of warriors, both upon their cars, and both excited with wrath, fought on, king, Kesava, and Arjuna witnessing their encounter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! क्रुद्धराद आ योधमुख्यर युद्धवन्नु समरदल्लि रथस्थरागि केशवार्जुनरु नोडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथस्थयोर्द्वयोर्युद्धे क्रुद्धयोर्योधमुख्ययोः ।  
@@ -1390,6 +1614,11 @@ Those two foremost of warriors, both upon their cars, and both excited with wrat
 Then the mighty-armed Krishna, addressing Arjuna, said, 'Behold, that tiger among the Vrishnis and the Andhakas has succumbed to Somadatta's son. Having achieved the most difficult feats, exhausted with exertion, he hath been deprived of his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहु कृष्णनु अर्जुननिगॆ पुनः हेळिदनु: “वृष्णि-अंधकर व्याघ्रनु सौमदत्तिय वशनागिरुवुदन्नु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कृष्णो महाबाहुरर्जुनं प्रत्यभाषत।  
@@ -1413,6 +1642,11 @@ Then the mighty-armed Krishna, addressing Arjuna, said, 'Behold, that tiger amon
 <details><summary>Ganguli</summary>
 
 O Arjuna, protect Satyaki, thy heroic disciple. See that foremost of men may not, for thy sake, O tiger among men, succumb to Bhurisravas, devoted to sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुष्कर कर्मगळन्नु माडि बळलि भूमिगॆ कुसिदिरुव निन्न शूर शिष्य सात्यकियन्नु पालिसु अर्जुन!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1446,6 +1680,11 @@ O Arjuna, protect Satyaki, thy heroic disciple. See that foremost of men may not
 O puissant one, speedily do what is needed.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! विभो! निनगागि होराडुत्तिरुव इवनु यज्ञशील63न वशनागदंतॆ प्रयत्निसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वशं यज्ञशीलस्य गच्छेदेष वरोऽर्जुन।  
@@ -1470,6 +1709,11 @@ O puissant one, speedily do what is needed.'
 <details><summary>Ganguli</summary>
 
 Dhananjaya, with a cheerful heart addressing Vâsudeva, said, 'Behold, that bull amongst the Rurus and that foremost one among the Vrishnis are sporting with each other, like a huge elephant mad with rage sporting with a mighty lion in the forest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग संतोषदिंद धनंजयनु वासुदेवनिगॆ हेळिदनु: “सिंहराजनु वनदल्लि गजराजनॊंदिगॆ सॆणसाडुवंतॆ वृष्णिप्रवीरनॊडनॆ आटवाडुत्तिरुव कुरुपुंगवनन्नु नोडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1510,6 +1754,11 @@ Dhananjaya, with a cheerful heart addressing Vâsudeva, said, 'Behold, that bull
 While Dhananjaya the son of Pandu was thus speaking, loud cries of oh and alas arose among the troops, O bull of Bharata's race, since the mighty-armed Bhurisravas, exerting vigorously struck Satyaki and brought him down upon the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ महाबाहु भूरिश्रवनु सात्यकियन्नु कुक्कि नॆलक्कॆ कॆडवलु सेनॆगळल्लि महा हाहाकारवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं भाषमाणे तु पाण्डवे वै धनंजये ॥ ५७ ॥  
@@ -1545,6 +1794,11 @@ _संजय कहते हैं—_ भरतश्रेष्ठ! पा�
 And like a lion dragging an elephant, that foremost one of Kuru's race, viz., Bhurisravas, that giver of profuse presents at sacrifices, dragging that foremost one amongst the Satwatas, looked resplendent in that battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ भूरिदक्षिण64नु सिंहवॊंदु आनॆयन्नु हेगो हागॆ युद्धदल्लि सात्वतप्रवरनन्नु गिरगिरनॆ तिरुगिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स सिंह इव मातङ्गं विकर्षन् भूरिदक्षिणः।  
@@ -1564,6 +1818,11 @@ And like a lion dragging an elephant, that foremost one of Kuru's race, viz., Bh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग रणदल्लि भूरिश्रवनु ऒरॆयिंद खड्गवन्नु ऎळॆदु तॆगॆदु, अवन मुडियन्नु हिडिदु कालिनिंद ऎदॆगॆ ऒदॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1636,6 +1895,11 @@ And like a lion dragging an elephant, that foremost one of Kuru's race, viz., Bh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हागॆ आहवदल्लि ऎळॆदाडल्पडुत्तिद्द सात्वतनन्नु नोडि वासुदेवनु इन्नॊम्मॆ अर्जुननिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं तथा परिकृष्यन्तं दृष्ट्वा सात्वतमाहवे।  
@@ -1655,6 +1919,11 @@ And like a lion dragging an elephant, that foremost one of Kuru's race, viz., Bh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! वृष्णि-अंधकर व्याघ्र, धनुर्विद्यॆयल्लि निनगिंथ कडिमॆयिल्लद निन्न शिष्यनु सौमदत्तिय वशनागिरुवुदन्नु नोडु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1679,6 +1948,11 @@ And like a lion dragging an elephant, that foremost one of Kuru's race, viz., Bh
 <details><summary>Ganguli</summary>
 
 Then Bhurisravas in that encounter, drawing his sword from the scabbard, seized Satyaki by the hair of his head and struck him at the chest with his feet. Bhurisravas then was about to cut off from Satyaki's trunk his head decked with ear-rings. For sometime, the Satwata hero rapidly whirled his head with the arm of Bhurisravas that held it by the hair, like a potter's wheel whirled round with the staff. Beholding Satwata thus dragged in battle by Bhurisravas. Vâsudeva once more, O king, addressed Arjuna and said, 'Behold, that tiger among the Vrishnis and the Andhakas, that disciple of thine, O mighty-armed one, not inferior to thee in bowmanship, hath succumbed to Somadatta's son. O Partha, since Bhurisravas is thus prevailing over the Vrishni hero, Satyaki, of prowess incapable of being baffled, the very name of the latter is about to be falsified.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! रणदल्लि भूरिश्रवनु वार्ष्णेय सत्यविक्रम सात्यकियन्नु मीरिसिदनॆंदरॆ विक्रमवॆंबुदे असत्यवागिबिडुत्तदॆ65.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1706,6 +1980,11 @@ Then Bhurisravas in that encounter, drawing his sword from the scabbard, seized 
 Thus addressed by Vâsudeva the mighty-armed son of Pandu, mentally worshipped Bhurisravas in that battle, saying, 'I am glad that, Bhurisravas, that enhancer of the fame of the Kurus, is dragging Satyaki in battle, as if in sport.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि महाबाहु वासुदेवनु हीगॆ हेळलु पांडवनु मनस्सिनल्लिये भूरिश्रवनन्नु प्रशंसिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तो महाबाहुर्वासुदेवेन पाण्डवः ।  
@@ -1725,6 +2004,11 @@ Thus addressed by Vâsudeva the mighty-armed son of Pandu, mentally worshipped B
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“कुरुगळ कीर्तिवर्धननु सात्वतश्रेष्ठनन्नु ऎळॆदाडि रणक्रीडॆयाडुवंतिद्दानॆ. अरण्यदल्लि सिंहवु महा आनॆयॊंदन्नु हेगो हागॆ अवनु वृष्णिवीररल्लि श्रेष्ठ सात्यकियन्नु ऎळॆदाडुत्तिद्दानॆ. अवनन्नु इन्नू कॊल्लदे नन्न संतोषवन्नु हॆच्चिसुत्तिद्दानॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1781,6 +2065,11 @@ Without slaying Satyaki that foremost one among the heroes of the Vrishni race, 
 Mentally applauding the Kuru warrior thus, O king, the mighty-armed Arjuna, the son of Pritha, replied unto Vasudeva, saying, 'My eyes having rested upon of the Sindhus, I could not, O Madhava, see Satyaki.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ मनस्सिनल्लिये कौरवनन्नु गौरविसि पार्थ महाबाहु अर्जुननु वासुदेवनिगॆ उत्तरिसिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तु मनसा राजन् पार्थः सम्पूज्य कौरवम्।  
@@ -1806,6 +2095,11 @@ Mentally applauding the Kuru warrior thus, O king, the mighty-armed Arjuna, the 
 I shall, however, for the sake of that Yadava warrior, achieve a most difficult feat.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“सैंधवनल्लिये आसक्तनागि गुरियिट्टिरुव नानु इवनन्नु नोडलिल्ल माधव! इदु ऒळ्ळॆय कॆलसवल्लदिद्दरू66 नानु इदन्नु यादवनिगागि माडुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सैन्धवे सक्तदृष्टित्वान्नैनं पश्यामि माधवम्।  
@@ -1829,6 +2123,11 @@ I shall, however, for the sake of that Yadava warrior, achieve a most difficult 
 <details><summary>Ganguli</summary>
 
 Having said these words, in obedience to Vâsudeva, the son of Pandu, fixed on Gandiva a sharp razor-headed arrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि वासुदेवन मातिनंतॆ माडुत्ता पांडवनु पत्रियिंद खड्गवन्नु हिडिदिद्द यज्ञशीलन बाहुवन्नु कत्तरिसिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1867,6 +2166,11 @@ That arrow, shot by Partha's hand and resembling a meteor flashing down from the
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनकी भुजाओंसे छोड़े गये उस क्षुरप्रने आकाशसे गिरी हुई बहुत बड़ी उल्काके समान उन यज्ञशील भूरिश्रवाकी बाजूबंदविभूषित (दाहिनी) भुजाको खड्‌गसहित काट गिराया॥७२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि जयद्रथवध पर्वदल्लि भूरिश्रवबाहुच्छेद ऎन्नुव नूराहदिनेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

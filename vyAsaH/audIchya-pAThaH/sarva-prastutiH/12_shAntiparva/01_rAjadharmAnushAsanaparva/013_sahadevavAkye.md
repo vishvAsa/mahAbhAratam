@@ -14,6 +14,11 @@ title_full = "013 सहदेवका युधिष्ठिरको मम
 
 सहदेवका युधिष्ठिरको ममता और आसक्तिसे रहित होकर राज्य करनेकी सलाह देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सहदेवनु युधिष्ठिरनिगॆ ममतॆ मत्तु आसक्तिरहितनागि राज्याभारमाडलु सलहॆयन्नु नीडुवुदु (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "013 सहदेवका युधिष्ठिरको मम
 <details><summary>Ganguli</summary>
 
 "Sahadeva said, 'By casting off all external objects only, O Bharata, one does not attain to success. By casting off even mental attachments, the attainment of success is doubtful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहदेवनु हेळिदनु: “भारत! बाह्यद्रव्यगळन्नु त्यजिसुवुदरिंद सिद्धियागुवुदिल्ल. शारीरिक द्रव्यगळाद अहंकार-ममकारगळन्नु तॊरॆयुवुदरिंद सिद्धियुंटागबहुदु अथवा आगदॆयू इरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _सहदेव बोले—_ भरतनन्दन! केवल बा�
 Let that religious merit and that happiness which are his who has cast off external objects but whose mind still internally covets them, be the portion of our foes!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाह्यद्रव्यगळिंद विहीननागि शारीरिक द्रव्यगळल्लि आसक्तियिरुववन धर्मवु यावुदो मत्तु अंथवनिगॆ याव सुखवु दॊरॆयुवुदो अदु नम्म शत्रुगळ धर्म-सुखगळागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्यद्रव्यविमुक्तस्य शारीरेष्वनुगृध्यतः ।  
@@ -94,6 +109,11 @@ Let that religious merit and that happiness which are his who has cast off exter
 <details><summary>Ganguli</summary>
 
 On the other hand, let that religious merit and that happiness which are his who governs the earth, having cast off all internal attachments also, be the portion of our friends.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शारीरिक द्रव्यगळन्नु त्यजिसि पृथ्वियन्नु आळुववन धर्मवु यावुदो मत्तु अंथवनिगॆ याव सुखवु दॊरॆयुवुदो आ धर्म-सुखगळु नम्म आत्मीयरद्दागलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -121,6 +141,11 @@ On the other hand, let that religious merit and that happiness which are his who
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मम” ऎन्नुव ऎरडक्षरगळन्नु अनुसंधान माडुवुदरिंद मृत्युवुंटागुत्तदॆ. “न मम” ऎंब मूरक्षरगळन्नु अनुसंधानमाडुवुदरिंद शाश्वत ब्रह्मलोकवु प्राप्तवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +175,11 @@ On the other hand, let that religious merit and that happiness which are his who
 <details><summary>Ganguli</summary>
 
 The word mama (mine), consisting of two letters, is Death's self; white the opposite word na-mama (not mine), consisting of three letters, is eternal Brahma. Brahma and death, O king, entering invisibly into every soul, without doubt, cause all creatures to act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई ब्रह्म-मृत्युगळु भूतगळ आत्मदल्लिये अदृश्यरागि इद्दुकॊंडु परस्परर विरुद्धवागि होराडुत्तिरुत्तवॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +212,11 @@ The word mama (mine), consisting of two letters, is Death's self; white the oppo
 If this being, O Bharata, that is called Soul, be not ever subject to destruction, then by destroying the bodies of creatures one cannot be guilty of slaughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ई सत्त्ववु अविनाशी ऎंदु नियमविरुवुदरिंद जीविगळ शरीरवन्नु कत्तरिसिदरू आ सत्त्वक्कॆ हिंसॆयागुवुदिल्ल ऎंदल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अविनाशोऽस्य सत्त्वस्य नियतो यदि भारत।  
@@ -206,6 +241,11 @@ If this being, O Bharata, that is called Soul, be not ever subject to destructio
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ शरीरदॊंदिगॆ सत्त्ववु हुट्टुत्तदॆ मत्तु अदरॊंदिगॆ विनाशवू आगुत्तदॆ ऎंदु तिळिदुकॊंडरॆ नावु माडुव क्रियॆगळॆल्लवू व्यर्थवे ऎंदायितल्लवे?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -235,6 +275,11 @@ If this being, O Bharata, that is called Soul, be not ever subject to destructio
 <details><summary>Ganguli</summary>
 
 If, on the other hand, the soul and the body of a being are born or destroyed together, so that when the body is destroyed the soul also is destroyed, then the way (prescribed in the scriptures) of rites and acts would be futile.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद तिळिदवनु एकांतवन्नु त्यजिसि नम्म पूर्वजरु मत्तु अवर पूर्वजरु हागू सत्पुरुषरु अनुसरिसुव मार्गवन्ने अनुसरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -312,6 +357,13 @@ Behold, O Bharata, the hearts and the outward forms of all creatures to be but m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्थावर-जंगमगळॊडनॆ इडी पृथ्वियन्नु पडॆदरू याव नृपनु अदन्नु भोगिसुवुदिल्लवो अंथवन जीवनवु संपूर्णवागि निष्फलवे सरि. [^bmr_12_013_13_1]
+
+[^bmr_12_013_13_1]: दक्षिणात्य पाठदल्लि इदक्कॆ मॊदलु ई ऎरडु अधिक श्लोकगळिवॆ: स्वायंभुवेन मनुना तथान्यैश्चक्रवर्तिभिः।   यद्ययं ह्यधमः पंथाः कस्मात्तैस्तैर्निषेवितः।।   कृतत्रेतादियुक्तानि गणवंति च भारत।   युगानि बहुशस्तैश्च भुक्तयमवनी नृप।।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लब्ध्वापि पृथिवीं कृत्स्नां सहस्थावरजंगमाम्।  
@@ -348,6 +400,11 @@ Behold, O Bharata, the hearts and the outward forms of all creatures to be but m
 Thou art my sire, thou art my protector, thou art my brother, and thou art my senior and preceptor.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! वनदल्लि वासवागिरलि अथवा वन्यपदार्थगळिंद जीवन नडॆसुत्तिरलि – यार ममतॆयु द्रव्यगळ मेलिरुवुदो अवनु मृत्युवशनादंतॆये सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा वसतो राजन् वने वन्येन जीवतः।  
@@ -371,6 +428,11 @@ Thou art my sire, thou art my protector, thou art my brother, and thou art my se
 <details><summary>Ganguli</summary>
 
 It behoveth thee, therefore, to forgive these incoherent utterances in sorrow of a woe-stricken person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! जीविगळ हॊरगिन मत्तु ऒळगिन स्वभाववन्नु नोडु. अवुगळ भावगळन्नु तिळिदवनु महाभयदिंद मुक्तनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -397,6 +459,11 @@ It behoveth thee, therefore, to forgive these incoherent utterances in sorrow of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीने नन्न तंदॆ, तायि, अण्ण मत्तु गुरु. दुःखदिंद प्रलपिसुत्तिरुव ई आर्तनन्नु नीनु क्षमिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -429,6 +496,11 @@ True or false, this that has been uttered by are, O lord of earth, has been utte
 [^g12_12_13_1_n3]: The meaning entirely depends upon the word Swabhavam, manifestation of self. In the second line, if Vrittam be read for Bhutam the sense would remain unaltered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतसत्तम! पृथ्वीपालक! केवल भक्तियिंद नानु निजवागिरुव अथवा सुळ्ळागिरुव ई मातुगळन्नाडिद्देनॆंदु नीनु तिळिदुकॊळ्ळबेकु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथ्यं वा यदि वातथ्यं यन्मयैतत् प्रभाषितम्।  
@@ -438,6 +510,11 @@ True or false, this that has been uttered by are, O lord of earth, has been utte
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतवंशभूषण भूपाल! मैंने जो कुछ भी कहा है, वह यथार्थ हो या अयथार्थ, आपके प्रति भक्ति होनेके कारण ही ये बातें मेरे मुँहसे निकली हैं, यह आप अच्छी तरह समझ लें॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि सहदेववाक्य ऎन्नुव हदिमूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

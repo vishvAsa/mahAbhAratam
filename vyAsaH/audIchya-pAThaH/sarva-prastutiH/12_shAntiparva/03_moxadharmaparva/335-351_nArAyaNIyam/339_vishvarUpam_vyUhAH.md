@@ -14,6 +14,11 @@ title_full = "339 "
 
 श्वेतद्वीपमें नारदजीको भगवान्‌का दर्शन, भगवान्‌का वासुदेव-संकर्षण आदि अपने व्यूह स्वरूपोंका परिचय कराना और भविष्यमें होनेवाले अवतारोंके कार्योंकी सूचना देना और इस कथाके श्रवण-पठनका माहात्म्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+श्वेतद्वीपदल्लि नारदनिगॆ भगवंतन दर्शन (1-16); भगवंतनिंद वासुदेव-संकर्षणादि व्यूहरूपगळ परिचय (17-27); भविष्यदल्लि आगुव अवतारगळ सूचनॆ (28-100); कथाश्रवणद महिमॆ (101-124).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "339 "
 "Narada said, Salutations to thee, O God of gods, O thou that art freed from all acts!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ अवनु गुह्य यथार्थ नामगळिंद स्तुतिसलु विश्वरूपधर भगवाननु नारद मुनिगॆ काणिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्तुतः स भगवान् गुह्यैस्तथ्यैश्च नामभिः।  
@@ -61,6 +71,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ प्रभुवु कॆलवॊंदॆडॆ चंद्रनंतॆये विशुद्धात्मनागिद्दरॆ इन्नु कॆलवॆडॆ चंद्रनन्नू मीरिद्दनु. कॆलवॆडॆ अग्निय बण्णवन्नु हॊंदिद्दरॆ इन्नु कॆलवॆडॆ नक्षत्रद छायॆयू इद्दितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -84,6 +99,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवॆडॆ गिळिय बण्णगळिद्दरॆ कॆलवॆडॆ स्पटिकद प्रभॆयित्तु. इन्नू कॆलवॆडॆ नीलांजनद कप्पिनिंद कूडिद्दरॆ कॆलवॆडॆ बंगारद प्रभॆयिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुकपत्रनिभः किंचित् किंचित्स्फटिकसंनिभः ।  
@@ -106,6 +126,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवॆडॆ नूतन चिगुरुगळ वर्णगळिद्दरॆ इन्नू कॆलवॆडॆ बिळिय बण्णविद्दितु. कॆलवॊंदॆडॆ सुवर्णवर्णर्णविद्दरॆ कॆलवु कडॆ वैडूर्यदंतॆये तोरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रवालाङ्कुरवर्णश्च श्वेतवर्णस्तथा क्वचित् ।  
@@ -125,6 +150,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन कॆलवु शरीरगळु नीलवैडूर्यगळंतिद्दरॆ इन्नु कॆलवु इंद्रनीलदंतॆ हॊळॆयुत्तिद्दवु. कॆलवु नविलिन कुत्तिगॆय बण्णवन्नु तळॆदिद्दरॆ इन्नु कॆलवु मुत्तिन मालॆयंतॆ कांतियुक्तवागिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +183,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 Thou art he who is divested of all attributes, who is the Witness of all the worlds, who is called Kshetrajna, who is the foremost of all Beings, who is Infinite, who is called Purusha, who is the great Purusha, who is the foremost of all Purushas, who is the soul of the three attributes, who is called the Foremost, who is Amrita (nectar), who is called Immortal, who is called Ananta (Sesha), who is Space, who is without beginning, who is both Manifest and Unmanifest as existent and not-existent things, who is said to have his home in Truth, who is the first of gods (Narayana), who is the giver of wealth (or of the fruits of acts), identified with Daksha and other Lords of the Creation, who is the Aswattha and other big trees, who is the four-headed Brahman, who is the Lord of all created Beings, who is the Lord of Speech, who is the Lord of the universe (or Indra), who is the all-pervading Soul, who is the Sun, who is the breath called Prana, who is the Lord of the waters (viz., Varuna), who is identifiable with the Emperor or the King, who is identifiable with the Regents of the several points of the compass, who is the refuge of the universe when it is dissolved in the final destruction, who is Undisplayed (unrevealed), who is the giver of the Vedas unto Brahman, who is identifiable with the sacrifices and Vedic studies achieved by Brahmanas with the aid of their bodies, who is identifiable with the four principal orders of the deities, who is every one of those four orders, who is possessed of effulgence, who is possessed of great effulgence, who is he unto whom the seven largest offerings in sacrifices are presented with the Gayatri and other sacred mantras, who is Yama, who is Chitragupta and the other attendants of Yama, who is called the wife of Yama, who is that order of the deities called Tushita, who is that other order called Mahatushita, who is the universal grinder (Death), who is desire and all diseases that have been created for aiding the advent of Death, who is health and freedom from disease, who is subject to desire and passions, who is free from the influence of desire and passions, who is Infinite as exhibited in species and forms, who is he that is chastised, who is he that is the chastiser, who is all the lesser sacrifices (like Agnihotra and others), who is all the larger sacrifices (like those called Brahma, etc.), who is all the Ritwijas, who is the origin of all sacrifices (viz., the Vedas), who is fire, who is the very heart of all sacrifices (viz., the mantras and hymns uttered in them), who is he that is hymned in sacrifices, who takes those shares of the sacrificial offerings that are presented to him, who is the embodiment of the five sacrifices, who is the maker of the five sections or divisions of time (viz., day, night, month, season and year), who is incapable of being understood except by those scriptures that are called Pancharatra, who never shrinks from anything, who is unvanquished, who is only Mind (without a physical frame), who is known only by name, who is the Lord of Brahman himself, who has completed all the vows and observances mentioned in the Vedas, who is the Hansa (bearer of the triple stick), who is the Parama-hansa (divested of stick), who is the foremost of all sacrifices, who is Sankhya-yoga, who is the embodiment of the Sankhya philosophy, who dwells in all Jivas, who lives in every heart, who resides in every sense, who floats on the ocean-water, who lives in the Vedas, who lies on the lotus (the image of the egg whence the universe has sprung), who is the Lord of the universe, and whose troops go everywhere for protecting his worshippers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई वर्णगळिंद बहुविधद रूपगळल्लि आ सनातननु बॆळगुत्तिद्दन्नु. अवनिगॆ सहस्र कण्णुगळिद्दवु. नूरु तलॆगळिद्दवु. सहस्र पादगळिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +224,13 @@ Thou art he who is divested of all attributes, who is the Witness of all the wor
 <details><summary>Ganguli</summary>
 
 Thou takest birth as all creatures. Thou art the origin of the universe (of all creatures). Thy mouth is fire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहस्र हॊट्टॆगळु बाहुगळिद्द अवनु कॆलवॆदे अव्यक्तनागिद्दनु. अवन ऒंदु मुखदिंद ॐकारवू मत्तुअ दन्नु अनुसरिसि सावित्त्रियू हॊरहॊम्मुत्तित्तु.
+
+ऎल्लवन्नू तन्न वशदल्लिट्टुकॊंडिरुव देव हरि नारायणनु उळिद वक्त्रगळिंद चतुर्वेदगळु मत्तु आरण्यकगळन्नु पठिसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +271,11 @@ Thou takest birth as all creatures. Thou art the origin of the universe (of all 
 Thou art that fire which courses through the waters of the ocean, issuing out all the while from an Equine head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ देवेश यज्ञपतियु आग तन्नकै गळल्लि यज्ञवेदियन्नू, कमंडलुवन्नू, दर्भॆगळन्नू, मणिरत्नगळन्नू, मृगचर्मवन्नू, काष्ठदंडवन्नू, प्रज्वलिसुत्तिद्द यज्ञेश्वरनन्नु हिडिदिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेदिं कमण्डलुं शुभ्रान् मणीनुपानहौ कुशान्।  
@@ -257,6 +304,11 @@ Thou art that fire which courses through the waters of the ocean, issuing out al
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ प्रसन्न परमेश्वरनन्नु प्रसन्नात्मा द्विजसत्तम नारदनु मौनदिंदले तलॆबागि वंदिसिदनु. आग आदिदेव अव्ययनु तलॆबागि नमस्करिसुत्तिद्द नारदनिगॆ हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +373,11 @@ Thou art the sanctified butter that is poured into the sacrificial fire.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महर्षिगळाद एकत, द्वित मत्तु त्रितरु नन्नन्नु नोडलु बयसि ई प्रदेशवन्नु तलुपिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकतश्च द्वितश्चैव त्रितश्चैव महर्षयः।  
@@ -346,6 +403,11 @@ _श्रीभगवान् बोले—_ देवर्षे! मह�
 <details><summary>Ganguli</summary>
 
 Thou art the car-driver (fire or heat that impels the body and causes it to live and grow).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अवरिगॆ नानु काणिसलिल्ल. नन्नल्लि एकांतिक भक्तियन्निट्ट श्रेष्ठर हॊरतागि यारू नन्नन्नु काणुवुदिल्ल. आदरॆ नीनु नन्नल्लि एकांतिक भक्तियन्निट्टुरुवॆ ऎंदु तिळिदिदॆदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +443,11 @@ Thou art the car-driver (fire or heat that impels the body and causes it to live
 Thou art Vashat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्विज! धर्मन मनॆयल्लि हुट्टिरुव आ श्रेष्ठरु नन्नदे शरीरगळु. बंद हागॆये हिंदिरुगि अवरन्नु नीनु सततवू भजिसि साधिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममैतास्तनवः श्रेष्ठा जाता धर्मगृहे द्विज।  
@@ -402,6 +469,11 @@ Thou art Vashat.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्र! नन्निंद बयसुव वरवन्नु केळु. विश्वमूर्तियू अव्ययनू आद नानु इंदु निन्नमेलॆ प्रसन्ननागिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -430,6 +502,11 @@ Thou art Vashat.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “भगवन्! देव! इंदु नन्न तपस्सु, यम-नियमगळ फलवु दॊरकितु. ईग निन्नन्नु नानु नोडुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य मे तपसो देव यमस्य नियमस्य च।  
@@ -451,6 +528,11 @@ _नारदजीने कहा—_ देव! जब मैंने आप
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सनातन भगवान् विश्वदृक् सिंह सर्वमूर्ति महाप्रभु निन्नन्नु कंडॆ ऎन्नुवुदे नन्न अत्यंत वरवागिदॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -479,6 +561,11 @@ _नारदजीने कहा—_ देव! जब मैंने आप
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “हीगॆ परमेष्ठिज नारदनिगॆ काणिसिकॊंडु भगवंतनु पुनः हेळिदनु: “नारद! कूडले होगु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं संदर्शयित्वा तु नारदं परमेष्ठिनम्।  
@@ -501,6 +588,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न भक्तरागिरुव ई चंद्रवर्चसरु इंद्रिय रहितरू निराहाररू आगिद्दारॆ. इवरु नन्नन्ने एकाग्ररागि ध्यानिसुत्तिद्दारॆ. अवर ई ध्यानक्कॆ विघ्नवुंटागबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इमे ह्यनिन्द्रियाहारा मद्भक्ताश्चन्द्रवर्चसः ।  
@@ -522,6 +614,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नन्न एकांत भक्तरागिद्द ई महाभागरु तमो-रज गुणगळिंद विमुक्तरागि निःसंशयवागि नन्नन्नु प्रवेशिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -561,6 +658,15 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु कण्णुगळिंद नोडलिक्कागुवुदिल्लवू, यारन्नु त्वचॆयिंद स्पर्शिसलागुवुदिल्लवो, यारन्नु घ्राणेंद्रियदिंद आघ्राणिसलु साध्यविल्लवो, यावनु रसनेंद्रियदिंद अतीतनागिरुवनो, सत्त्व-रजस्-तमोगुणगळु यार बळिसारलारवो मत्तु यारु सर्वदल्लियू इद्दुकॊंडु साक्षियागिरुवनो अवनन्ने लोकद आत्मवॆंदु हेळुत्तारॆ.
+
+भूतग्रामगळिंद उंटागिरुव शरीरगळु नाशहॊंदिदरू यावुदु विनाशवागुवुदिल्लवो आ अज, नित्य, शाश्वत, निर्गुण, निष्कल, इप्पत्नाल्कु तत्त्वगळिगू अतीतनागिरुव इप्पत्तैदनॆयवनु निष्क्रिय पुरुष. अवनन्नु ज्ञानदृष्टियिंद मात्र काणबहुदु ऎंदु हेळुत्तारॆ.
+
+द्विजसत्तम! यारन्नु प्रवेशिसि मुक्तरागुत्तारो अवने वासुदेव सनातन परमात्मनॆंदु तिळिदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न दृश्यश्चक्षुषा योऽसौ न स्पृश्यः स्पर्शनेन च।  
@@ -591,6 +697,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नारद! यारन्नु शुभाशुभ कर्मगळु ऎंदू अंटिकॊळ्ळदिरुव आ देवन  महात्मॆ महिमॆगळन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्य देवस्य माहात्म्यं महिमानं च नारद।  
@@ -612,6 +723,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व शरीरगळल्लिद्दुकॊंडु चलिसुव सत्त्व, रजस् मत्तु तमस्सुगळन्नु गुणगळॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +751,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षेत्रज्ञनु ई गुणगळन्नु भुंजिसुवने हॊरतु इवु ऎंदू अवनन्नु अनुभविसुवुदिल्ल. एकॆंदरॆ अवनु निर्गुणनु. गुणगळन्नु भोगिसुववनु. गुणगळन्नु सृष्टिसिदवनु. मत्तु गुणगळिगिंतलू अधिकनादवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतान्‌ गुणांस्तु क्षेत्रज्ञो भुङ्क्ते नैभिः स भुज्यते।  
@@ -656,6 +777,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवर्षे! जगत्तु प्रतिष्ठवागिरुव पृथिवी तत्त्ववु जलतत्त्वदल्लि लीनवागुत्तदॆ. जलतत्त्ववु ज्योतितत्त्वदल्लि लीनवागुत्तदॆ. मत्तु ज्योतितत्त्ववु वायुतत्त्वदल्लि लीनवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -684,6 +810,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 Thou art the syllable Om.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वायुवु आकाशदल्लि प्रलयवागुत्तदॆ. आकाशवु मनस्सिनल्लि प्रलयवागुत्तदॆ. परम भूतवाद मनस्सु अव्यक्तदल्लि प्रलयवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 खे वायुः प्रलयं याति मनस्याकाशमेव च।  
@@ -705,6 +836,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! अव्यक्तवु निष्क्रिय पुरुषनल्लि प्रलयवागुत्तदॆ. सनातन पुरुषनिगिंत उत्कृष्टवादुदु बेरॆ यावुदू इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -728,6 +864,11 @@ Thou art the syllable Om.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ सनातन पुरुष वासुदेवनन्नु बिट्टरॆ ई जगत्तिनल्लि नित्यवागिरुव याव स्थावर जंगम भूतवू इल्ल. महाबल वासुदेवनु सर्वभूतगळल्लियू इरुव आत्मभूत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं हि नास्ति जगति भूतं स्थावरजङ्गमम्।  
@@ -749,6 +890,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्वि, वायु, आकाश, आप मत्तु ऐदनॆयदागि ज्योति ई महाभूतगळु सेरिकॊंडाग शरीरवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -772,6 +918,11 @@ Thou art the syllable Om.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! आग अदन्नु अदृश्य लघुविक्रम प्रभुवु उत्पन्न शरीरवन्नु प्रवेशिसि, चलिसुवंतॆ माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते समेता महात्मानः शरीरमिति संज्ञितम्।  
@@ -794,6 +945,11 @@ Thou art the syllable Om.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धातुगळाद पंचभूतगळ समागमविल्लदे याव शरीरवू उत्पन्नवागुवुदिल्ल. ब्रह्मन्! जीवविल्लदे ई पंचभूतगळु चलिसुवुदू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्पन्न एव भवति शरीरं चेष्टयन् प्रभुः।  
@@ -815,6 +971,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ जीववन्नु शेष अथवा प्रभु संकर्षण ऎंदु करॆयुत्तारॆ. तन्न कर्मगळिंद संकर्षणनु सनत्कुमारत्ववन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -839,6 +1000,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संक्षयदल्लि सर्वभूतगळू यावुदरल्लि प्रलयहॊंदुत्तवॆयो अदे सर्वभूतगळ मनस्सु. अदन्नु प्रद्युम्न ऎंदु करॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -866,6 +1032,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रद्युम्ननिंद हुट्टिदवनु कर्त, कार्य मत्तु कारण कूड/ अवनिंद जगत्तिन स्थावरजंगमगळॆल्लवू हुट्टिकॊळ्ळुत्तवॆ. सर्वकर्मगळल्लि व्यक्तियागिरुववने ईशान अथवा अनिरुद्ध.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1091,13 @@ Thou art the syllable Om.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निर्गुणात्मकनाद भगवान् क्षेत्रज्ञनु वासुदेव मत्तु जीववे प्रभु भगवान् संकर्षण ऎंदु तिळि.
+
+संकर्षणनिंदाद प्रद्युम्ननन्नु मनोभूत ऎंदु हेळुत्तारॆ. प्रद्युम्ननिंदाद अनिरुद्धनादरो अहंकार महेश्वरनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वासुदेवो भगवान् क्षेत्रज्ञो निर्गुणात्मकः।  
@@ -952,6 +1130,11 @@ Thou art the syllable Om.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नारद! सकल जगत्तू, स्थावरजंगमगळू, जीव-प्रकृति, सत्-असत् ऎल्लवू नन्निंदले हुट्टुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तः सर्वं सम्भवति जगत् स्थावरजङ्गमम्।  
@@ -973,6 +1156,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न भक्तरु नन्नन्नु प्रवेशिसि मुक्तरागुत्तारॆ. नाने आ तिळियबेकागिरुव इप्पत्तैदनॆयवनाद निष्क्रिय पुरुष.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -997,6 +1185,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु निर्गुण. निष्कल, निर्द्वंद्व. मत्तु निष्परिग्रह. निनगॆ काणिसिकॊंड मात्रक्कॆ नानु रूपवन्नु पडॆदवनु ऎंदु तिळियबारदु. इच्छिसिदरॆ मुहूर्तमात्रदल्लि अदृश्यनागबल्ल नानु ईश. जगत्तिन गुरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1026,6 +1219,13 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारद! याव नन्न विश्वरूपवन्नु नीनु काणुत्तिद्दीयो अदु नन्निंदले सृष्टिसल्पट्ट मायॆ. नानु सर्वभूतगुणगळिंदलू कूडिरुवॆनॆंदु नीनु नन्नन्नु तिळिदुकॊळ्ळबारदु. नानु निनगॆ नाल्कु मूर्तिगळ कुरितागि ऎल्लवन्नू हेळिद्देनॆ.
+
+मुने! श्वेतद्वीपद महाभाग नररु नन्नल्लिये अनन्यभक्तियन्निट्टुकॊंड सिद्धरु. तम-रजोगुणगळिंद विमुक्तराग अवरु नन्नन्ने प्रवेशिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1057,6 +1257,11 @@ Thou art the syllable Om.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नारद! नाने कर्त. कार्य, मत्तु कारणनू कूड. नानु जीव ऎंब हॆसरिनिंदलू करॆयल्पडुत्तेनॆ. नन्नल्लिये जीववु नॆलॆसिदॆ. आदरॆ जीवनन्नु नोडिबिट्टॆनॆंब बुद्धियु मात्र निनगॆ उंटागदिरलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मयैतत् कथितं सम्यक् तव मूर्तिचतुष्टयम् ॥ ४६ ॥  
@@ -1087,6 +1292,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! नानु सर्वव्यापि. भूतग्रामगळ अंतरात्मकनु. भूतग्रामगळ शरीरगळु नशिसिदरू नानु नाशवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1128,6 +1338,11 @@ Thou art the syllable Om.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकगळ आदि चतुर्मुख अनिर्वचनीय सनातन देव ब्रह्मने हिरण्यगर्भ. अवनु नन्न अनेक कार्यगळन्नु चिंतिसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यगर्भो लोकादिश्चतुर्वक्त्रोऽनिरुक्तगः ।  
@@ -1148,6 +1363,11 @@ Thou art the syllable Om.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न बलभागदल्लि उपस्थितरागिरुव एकादश रुद्ररन्नु नोडु. हागॆये नन्न ऎडभागदल्लि समास्थितरागिरुव द्वादश आदित्यरन्नु नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ललाटाच्चैव मे रुद्रो देवः क्रोधाद् विनिःसृतः।  
@@ -1167,6 +1387,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरोत्तमराद अष्टवसुगळु नन्न मुंदॆ इरुवुदन्नु नोडु. नन्न हिंभागदल्लिरुव नासत्य मत्तु दस्ररॆंब वैद्यरन्नु नोडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1189,6 +1414,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वप्रजापतिगळन्नू, सप्त ऋषिगळन्नू, वेदगळु, यज्ञगळु मत्तु नूरारु अमृत औषधिगळन्नु नोडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1213,6 +1443,13 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सुगळन्नू, नाना विधद यम-नियमगळन्नू, अष्टगुणैश्वर्यगळू ऒंदे मूर्तिमत्तागि निंतिरुवुदन्नु नोडु.
+
+नन्नल्लि नॆलॆसिरुव श्री, लक्ष्मी, कीर्ति, पर्वतगळिंद कूडिरुव पृथ्वि, वेदगळ मातॆ देवी सरस्वति इवरन्नु नोडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1244,6 +1481,11 @@ Thou art the syllable Om.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नारद! नक्षत्रगळल्लि श्रेष्ठ केचर ध्रुवनन्नु नोडु. मेघगलू, समुद्रगळू, सरोवरगळू मत्तु हागॆये नदिगळन्नू नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अम्भोधरान् समुद्रांश्च सरांसि सरितस्तथा।  
@@ -1263,6 +1505,13 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्तम! नाल्कु प्रकारद पितृगणगळु मूर्तिमंतरागिरुवुदन्नु नोडु. शरीरगळिल्लदिरुव मूरु गुणगळु मूर्तिमत्तागि नन्नल्लिरुवुदन्नु नोडु.
+
+मुने! देवकारक्किंतलू पितृकार्यवु श्रेष्ठवादुदु. देवतॆगळिगू मत्तु पितृगळिगू नानॊब्बने एकमात्र पितृअगिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1284,6 +1533,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु हयग्रीवरूपवन्नु धरिसि समुद्रद वायुव्यदिक्किनल्लिद्दुकॊंडु शद्धयान्वितरागि उत्तम होममाडिद हव्य कव्यगळन्नु कुडियुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1312,6 +1566,11 @@ Thou art the syllable Om.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नन्निंदले सृष्टनाद ब्रह्मनु ननगागि नन्नदे यज्ञवन्नु माडिदनु. अदरिंद प्रीतनाद नानु अवनिगॆ ई अनुत्तम वरगळन्नित्तॆनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मया सृष्टः पुरा ब्रह्मा मां यज्ञमयजत् स्वयम् ॥ ६० ॥  
@@ -1338,6 +1597,11 @@ Thou art the syllable Om.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“प्रतियॊंदु कल्पद आदियल्लियू नीनु नन्न पुत्रनागिये हुट्टुत्तीयॆ. प्रतियॊंदु कल्पदल्लियू निनगे लोकाध्यक्षत्ववु दॊरॆयुत्तदॆ. “अहंकार कर्ता” ऎन्नुव पर्याय नामवू निनगागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1375,6 +1639,13 @@ Thou art the syllable Om.
 Thou art Penances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु माडित्त मर्यादॆगळन्नु यारू अतिक्रमिसुवुदिल्ल. ब्रह्मन्! नीनु वरगळन्नु बयसुववरिगॆ वरदनू आगुत्तीयॆ.
+
+तपोधन! महाभाग! सतत संशितव्रत! सुरासुरगणगळ, ऋषिगळ, पितृगळ मत्तु विविध भूतगळ उपास्यनागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वं चैव वरदो ब्रह्मन् वरेप्सूनां भविष्यसि।  
@@ -1397,6 +1668,11 @@ Thou art Penances.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुरकार्यगळिगागि नानु नित्यवू प्रादुर्भविसुत्तिरुत्तेनॆ. ब्रह्मन्! आग नानु निन्न अनुशासनदल्लिरुत्तेनॆ. आग मगनन्नु हेगो हागॆ नीनु नन्नन्नु नियोजिसिकॊळ्ळबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रादुर्भावगतश्चाहं सुरकार्येषु नित्यदा ।  
@@ -1416,6 +1692,11 @@ Thou art Penances.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अमिततेजस्वि ब्रह्मनिगॆ इवे मॊदलाद अन्य सुंदर अनेक वरगळन्नु वरगळन्नित्तु प्रीतनागि परम निवृत्तनादॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1437,6 +1718,11 @@ Thou art Penances.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वधर्मगळिंद निवृत्तियन्नु हॊंदुवुदे परम निवृत्तियॆंदु तिळियल्पट्टिदॆ. आदुदरिंद सर्वांगनिवृत्तनागि निवृत्तियन्नु आश्रयिसि संचरिसुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वाणं सर्वधर्माणां निवृत्तिः परमा स्मृता।  
@@ -1456,6 +1742,11 @@ Thou art Penances.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सांख्यद निश्चित-निश्चयगळन्नु तिळिदिरुव आचार्यरु नाने आ विद्यासहायवंत आदित्यस्थ सनातन कपिलनॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1477,6 +1768,11 @@ Thou art Penances.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! चंदगळल्लि स्तुतिसल्पट्टिरुव भगवान् हिरण्यगर्भनु नाने. योगशास्त्रगळल्लि शब्दितनागिरुव योगगतियू नाने.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिरण्यगर्भो भगवानेष च्छन्दसि सुष्टुतः।  
@@ -1496,6 +1792,11 @@ Thou art Penances.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शाश्वतनाद नानु ईग व्यक्तरूपवन्नु धरिसि दिवियल्लि निंतिद्देनॆ. सहस्र चतुर्युगगळ अंत्यदल्लि पुनः नानु स्थावर-जंगम भूतगळॆल्लवन्नू नन्न आत्मदल्लि इरिसिकॊंडु जगत्तन्नु संहरिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1537,6 +1838,11 @@ Thou art Penances.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! आग विद्यॆयॊडनॆ एकाकियागि विहरिसुत्तिरुत्तेनॆ. अनंतर अदे विद्यॆयिंद पुनः सर्व जगत्तन्नू सृष्टिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो भूयो जगत् सर्वं करिष्यामीह विद्यया।  
@@ -1563,6 +1869,11 @@ Thou art Penances.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न ई नाल्कु मूर्तिगळल्लि नाल्कनॆयवनाद वासुदेवनु अव्यय शेषनन्नु सृष्टिसुत्तानॆ. अवनन्ने संकर्षण ऎंदू करॆयुत्तारॆ. संकर्षणनु प्रद्युम्ननन्नु सृष्टिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स हि संकर्षणः प्रोक्तः प्रद्युम्नं सोऽप्यजीजनत्।  
@@ -1583,6 +1894,11 @@ Thou art Penances.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रद्युम्ननिंद पुनः नाने अनिरुद्धनागि हुट्टुतेनॆ. पुनः पुनः आगुव ई सृष्टियु नन्नदे आगिदॆ. हागॆये अनिरुद्धनिंद कमलोद्भव ब्रह्मनु हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिरुद्धात् तथा ब्रह्मा तन्नाभिकमलोद्भवः।  
@@ -1602,6 +1918,11 @@ Thou art Penances.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनिंद चर-स्थावर सर्वभूतगळू उत्पन्नवागुत्तवॆ. प्रतियॊंदु कल्पद आदियल्लियू पुनः पुनः ई रीतिय सृष्टियु नडॆयुत्तिरुत्तदॆ ऎन्नुवुदन्नु तिळि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1626,6 +1947,11 @@ Thou art Penances.
 <details><summary>Ganguli</summary>
 
 Thou art Mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गगनदल्लि सूर्यन उदय-अस्तगळु हेगॆ आगुत्तवॆयो हागॆ मत्तु अमितद्युति कालनु हेगॆ अस्तनाद सूर्यनन्नु पुनः बलदिंद सॆळॆदु तरुत्तानो हागॆ सर्वभूतगळ हितक्कागि नानु नशिसिहोद पृथ्विनन्नु बलदिंद उद्धरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1747,6 +2073,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सागरवन्ने ऒड्याणवन्नागि पडॆदिरुव मत्तु सर्व प्राणिगळिंद निबिडवागिरुव भूमियु नष्टवादाग नानु वराह रूपवन्नु ताळि अदन्नु स्वस्थानक्कॆ तरुत्तेनॆ. बलगर्वितनाद दैत्य हिरण्याक्षनन्नु संहरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मग्नां महार्णवे घोरे भाराक्रान्तामिमं पुनः॥)  
@@ -1774,6 +2105,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः सुरकार्यक्कागि नरसिंहन रूपवन्नु ताळि यज्ञघ्न दितिनंदन हिरण्यकशिपुवन्नु संहरिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1807,6 +2143,11 @@ _श्रीभगवान् बोले—_ महामुनि नार
 Thou sanctifiest the sacrificial butter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विरोचनन बलवान् पुत्र महासुर बलियु शक्रनन्नु स्वराज्यदिंद भ्रष्टनन्नागि माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरोचनस्य बलवान् बलिः पुत्रो महासुरः ॥ ७९ ॥  
@@ -1835,6 +2176,11 @@ Thou sanctifiest the sacrificial butter.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलियु त्रैलोक्यगळन्नु अपहरिसलु मत्तु शचीपतियु विमुखनागलु नानु कश्यपनिंद अदितियल्लि हन्नॆरडनॆय पुत्रनागि हुट्टुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1913,6 +2259,11 @@ Thou art the Dikgajas (Elephants) that are sanctioned in the four cardinal point
 Thou art the first three mantras of the Rig Veda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारद! अनंतर नानु अमिततेजस्वी शक्रनिगॆ राज्यवन्नु कॊडिसुत्तेनॆ. मत्तु देवतॆगळन्नु अवरवर स्थानगळल्लि स्थापिसुत्तेनॆ. बलियन्नू कूड पातालतलवासिनियन्नागि माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दद्यान्मयि सम्प्रीतः प्रतिषिद्धश्च मन्त्रिभिः।  
@@ -1972,6 +2323,11 @@ Thou art the first three mantras of the Rig Veda.
 Thou art the protector of the several orders of men (viz., Brahmanas, Kshatriyas, Vaisyas, and Sudras).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+त्रेतायुगदल्लि नानु भृगुकुलोद्वह रामनागुत्तेनॆ मत्तु बलवाहनगळिंद समृद्धवागिरुव क्षत्रियरन्नु संहरिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रेतायुगे भविष्यामि रामो भृगुकुलोद्वहः।  
@@ -1991,6 +2347,11 @@ Thou art the protector of the several orders of men (viz., Brahmanas, Kshatriyas
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+त्रेत मत्तु द्वापर युगगळ संधियल्लि दाशरथि रामनागि जगत्पतियागुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2017,6 +2378,11 @@ Thou art the protector of the several orders of men (viz., Brahmanas, Kshatriyas
 Thou art the five fires (beginning with Garhapatya).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रजापतिय मक्कळाद द्वित मत्तु एकत ऎंब ऋषिगळु त्रितनिगॆ द्रोहवन्नॆसगुवुदरिंद वैरूप्यवन्नु पडॆदु वानरत्ववन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रितोपघाताद् वैरूप्यमेकतोऽथ द्वितस्तथा ।  
@@ -2036,6 +2402,11 @@ Thou art the five fires (beginning with Garhapatya).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विज! अवरिब्बर कुलगळल्लि हुट्टिदवरु वनौकसरागुत्तारॆ. अवरु सुरकार्यदल्लि नन्न सहायकरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2057,6 +2428,11 @@ Thou art the five fires (beginning with Garhapatya).
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर राक्षसराज पुलस्त्यन कुलपांसन लोककंटक रावणनन्नु अवन गणगळॊंदिगॆ युद्धदल्लि संहरिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2088,6 +2464,11 @@ Thou art the five fires (beginning with Garhapatya).
 <details><summary>Ganguli (vv. 89–90)</summary>
 
 Thou art He who has thrice ignited the sacrificial fire called Nachi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वापर मत्तु कलियुगळ संधियल्लि, द्वापरद अंत्यदल्लि, कंसन वधॆगागि मथुरॆयल्लि नन्न प्रादुर्भाववागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2148,6 +2529,11 @@ Thou art He who has thrice ignited the sacrificial fire called Nachi.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग नानु अनेक देवकंटक दानवरन्नु संहरिसि कुशस्थलियल्लि द्वारका पुरियल्लि नन्न निवासस्थानवन्नागि माडिकॊळ्ळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राहं दानवान् हत्वा सुबहून् देवकण्टकान् ॥ ९० ॥  
@@ -2181,6 +2567,13 @@ Thou art He who has thrice ignited the sacrificial fire called Nachi.
 Thou art the refuge of the six limbs (viz., the Vedas). Thou art the foremost of those Brahmanas that are employed in singing the Samans in sacrifices and other religious rites. Thou art Pragjyotish, and thou art he who sings the first Saman. Thou art the observer of those vows that depend upon the Vedas and that are observed by singers of Samanas. Thou art the embodiment of the Upanishad, called by the name of Atharvasiras.
 
 Thou art he who is the topic of the five foremost of scriptures (viz., those that appertain to the worship of Surya, of Sakti, of Ganesa, of Siva, and of Vishnu).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरियल्लि वासिसुत्तिरुवाग अदितिगॆ अप्रियवादुदन्नु माडुत्तिरुव भूमिपुत्र नरक, मुर मत्तु पीठरॆंब दानवरन्नु संहरिसुत्तेनॆ.
+
+आ दानवोत्तमरन्नु संहरिसि नानाधन समृद्धवाद रम्य प्राग्ज्योतिषपुरवन्ने कुशस्थलिगॆ तंदुबिडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2235,6 +2628,11 @@ Thou art he who is the topic of the five foremost of scriptures (viz., those tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नॊडनॆ युद्धक्कॆ बरुव बाणासुरन प्रियरू हितैषिगळू आद, देवलोकनमस्कृतराद शंकर मत्तु महासेनरन्नु पराजयगॊळिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महेश्वरमहासेनौ बाणप्रियहितैषिणौ ॥ ९३ ॥  
@@ -2261,6 +2659,11 @@ Thou art he who is the topic of the five foremost of scriptures (viz., those tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर बलिय पुत्र सहस्र बाहुगळ बाणनन्नु गॆद्दु सौभनिवासिगळॆल्लरन्नू नाशगॊळिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुतं बलेर्जित्वा बाणं बाहुसहस्रिणम् ॥ ९४ ॥  
@@ -2286,6 +2689,11 @@ Thou art he who is the topic of the five foremost of scriptures (viz., those tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! गर्गन तेजस्सिनिंद कूडिरुव कालयवननॆंदु ख्यातनागुववन वधॆयू नन्निंदले नडॆयुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2317,6 +2725,11 @@ Thou art he who is the topic of the five foremost of scriptures (viz., those tha
 <details><summary>Ganguli</summary>
 
 Thou art called the preceptor that subsists only on the froth of water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गिरिव्रजदल्लि बलवान् सर्वराजरिगॆ विरोधकनाद समृद्धनाद असुर भूमिपालनागुत्तानॆ. नन्न बुद्धिकौशलदिंदले अवन वधॆयू आगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2351,6 +2764,11 @@ Thou art called the preceptor that subsists only on the froth of water.
 <details><summary>Ganguli (vv. 98–110)</summary>
 
 Thou art a Valikhilya.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्विय सर्वराजरू सेनॆगळॊंदिगॆ सेरिदाग वासवियॊब्बने नन्न सुसाहायकनागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2393,6 +2811,11 @@ Thou art a Valikhilya.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग जनरॆल्लरू “लोकहितार्थक्कागि महर्षिगळू ईश्वररू ळाद नर-नारयणरु क्षत्रियर विनाशकार्यदल्लि तॊडगिरुवरु” ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं लोका वदिष्यन्ति नरनारायणावृषी।  
@@ -2413,6 +2836,11 @@ Thou art a Valikhilya.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्तम! वसुधॆयु बयसिदंतॆ अवळ भारवन्नु कडिमॆमाडि सर्वसात्वतमुख्यर मत्तु द्वारकॆय घोर स्वबंधुविनाशरूपवाद घोरकर्मवन्नु माडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2440,6 +2868,11 @@ Thou art a Valikhilya.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चतुर्मूर्तिधननाद नानु ई अपरिमेय कर्मगळन्नु माडि ब्रह्मनिंद सत्कृतनागि नन्नदे लोकक्कॆ हिंदिरुगुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2497,6 +2930,11 @@ Thou art a Valikhilya.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! हंस मत्तु हयग्रीवरागियू नानु प्रादुर्भविसुत्तेनॆ. वेदशृतिगळ नष्टवादगलॆल्ला नानु अवुगळन्नु उद्धरिसुत्तेनॆ. नाने हिंदॆ कृतयुगदल्लि वेदसहितवाद श्रुतिगळन्नु प्रकटपडिसिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा वेदश्रुतिर्नष्टा मया प्रत्याहृता पुनः।  
@@ -2516,6 +2954,11 @@ Thou art a Valikhilya.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ नीनु पुराणगळल्लि मुगिदुहोगिरुव नन्न अवतारगळ कुरितु केळिरबहुदु. नन्न अनेक उत्तम अवतारगळु आगि होगिवॆ. लोककार्यगळन्नु पूरैसि अवु पुनः नन्न प्रकृतियन्ने सेरिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2537,6 +2980,11 @@ Thou art a Valikhilya.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनन्यभक्तिभाव बुद्धिगळिंद कूडिरुव निनगॆ इंदु याव विश्वरूपदर्शनवागिदॆयो आ दिव्य दर्शनवु ब्रह्मनिगू प्राप्तवागिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2564,6 +3012,11 @@ Thou art a Valikhilya.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! सत्तम! नन्नल्लि अनन्य भक्तियन्निट्टिरुव निनगॆ रहस्यगळॊंदिगॆ हिंदाद मत्तु मुंदॆ नडॆयुव नन्न अवतारगळ कुरितु ऎल्लवन्नू हेळिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2596,6 +3049,11 @@ Thou art a Valikhilya.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि आ भगवान् देव विश्वमूर्तिधर अव्ययनु अल्लिये अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स भगवान् देवो विश्वमूर्तिधरोऽव्ययः ॥ १०९ ॥  
@@ -2622,6 +3080,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महतेजस्वि नारदनादरो तानु बयसिद अनुग्रगवन्नु पडॆदुकॊंडु नर-नारायणरन्नु नोडलु बदरिकाश्रमक्कॆ तॆरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2654,6 +3117,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 Thou art the embodiment of him who has not fallen away from Yoga. Thou art the embodiment of correctness of judgment of reasoning. Thou art the beginning of the Yugas, thou art the middle of the Yugas and thou art their end. Thou art Akhandala (Indra). Thou art the two Rishis Prachina-garbha and Kausika. Thou art Purusthuta, thou art Puruhuta, thou art the artificer of the universe. Thou hast the universe for thy form.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! नारायणन मुखदिंद हॊरहॊम्मिद, नाल्कुवेदगळिंद कूडिरुव, सांख्ययोग सिद्धांतवन्नॊळगॊंडिरुव, पंचरात्र ऎंदु करॆयल्पट्टिरुव ई महोपनिषत्तन्नु नारदनु ब्रह्मसदनदल्लि श्वेतद्वीपदल्लि तानु हेगॆ नोडिदनो मत्तु केळिदनो हागॆये पुनः प्रवचनमाडिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2696,6 +3164,11 @@ Thou art the embodiment of him who has not fallen away from Yoga. Thou art the e
 Thy motions are infinite. Thy bodies are infinite; thou art without end and without beginning, and without middle. Thy middle is unmanifest. Thy end is unmanifest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “धीमंत नारायणन ई महात्मॆयु अत्याश्चर्यमयवादुदु. ब्रह्मनु नारदनिंद इदन्नु केळबेकादरॆ अवनिगॆ इदक्कू मॊदलु ई विषयवु तिळिदिरलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतदाश्चर्यभूतं हि माहात्म्यं तस्य धीमतः ॥ ११३ ॥  
@@ -2722,6 +3195,11 @@ _युधिष्ठिरने पूछा—_ पितामह! बु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवान् पितामहनादरो नारायणनिंद हुट्टिदवनु. अवनिगॆ नंतरदवनु. आ अमिततेजस्विगॆ नारायणन प्रभाववु हेगॆ तिळिदिरलिल्ल?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2760,6 +3238,11 @@ _युधिष्ठिरने पूछा—_ पितामह! बु�
 Thou hast vows for thy abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजेंद्र! इदूवरॆगॆ नूरारु सहस्रारु महाकल्पगळू सृष्टि प्रलयगळू आगि होगिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महाकल्पसहस्राणि महाकल्पशतानि च ॥ ११५ ॥  
@@ -2790,6 +3273,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! सृष्टिय आदियल्लि प्रभु ब्रह्मने प्रजॆगळन्नु सृष्टिमाडुववनु ऎंदु हेळल्पट्टिदॆ. तन्न उत्पत्तिगॆ कारणभूतनाद देवश्रेष्ठ परमात्म ईशान नारायणन महात्मॆयन्नु इदक्किंतलू अधिकवागिये तिळिदिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जानाति देवप्रवरं भूयश्चातोऽधिकं नृप।  
@@ -2815,6 +3303,11 @@ _भीष्मजीने कहा—_ राजेन्द्र! अब�
 Thou residest in the ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मसदनदल्लि बंदु सेरिद्द अन्य सिद्धसंघगळिगॆ ई वेदसम्मित पुराणवन्नु ब्रह्मनु नारदन मूलक केळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये त्वन्ये ब्रह्मसदने सिद्धसंघाः समागताः।  
@@ -2837,6 +3330,13 @@ Thou residest in the ocean.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! भावितात्मराद आ सिद्धर मूलक सूर्यनु इदन्नु केळि नंतर तन्नन्ने अनुसरिसि बरुत्तिद्द अरवत्तारु साविर भावितात्म ऋषिगळिगॆ ऋषिगळिगॆ इदन्नु हेळिदनु.
+
+सूर्यन मुंदॆ यारु होगुत्तिद्दरो आ ऎल्ल शुद्धांतःकरणरिगॆ सूर्यनु ई दिव्य महात्मॆयन्नु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2869,6 +3369,11 @@ Thou residest in the ocean.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! सूर्यनन्ने अनुसरिसुव आ महात्म ऋषिगळु ई उत्तम विषयवन्नु मेरुपर्वतदल्लि सेरिद्द देवतॆगळिगॆ हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूर्यानुगामिभिस्तात ऋषिभिस्तैर्महात्मभिः ॥ १२१ ॥  
@@ -2895,6 +3400,11 @@ Thou residest in the ocean.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! देवतॆगळ बळियिंद इदन्नु द्विज असितनु केळिदनु. आ मुनिसत्तमनु इदन्नु पितृगळिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानां तु सकाशाद् वै ततः श्रुत्वासितो द्विजः ॥ १२२ ॥  
@@ -2920,6 +3430,11 @@ Thou residest in the ocean.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अय्या! नन्न तंदॆ शंतनुवु इदन्नु ननगॆ हेळिदनु. नानु केळिदुदन्नु निनगॆ हेळिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2953,6 +3468,11 @@ Thou residest in the ocean.
 Thou hast thy home in Fame, in Penances, in Self-restraint, in Prosperity, in Knowledge, in grand Achievements, and in Everything belonging to the universe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुररागली, मुनिगळागली यार्यारु ई पुराणवन्नु केळिदरो अवरॆल्लरू पुनः पुनः परमात्मनन्नु पूजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मयापि श्रुत्वा च कीर्तितं तव भारत।  
@@ -2983,6 +3503,11 @@ Thou hast thy home in Fame, in Penances, in Self-restraint, in Prosperity, in Kn
 <details><summary>Ganguli</summary>
 
 Thou art Vasudeva. Thou art the grantor of every wish. Thou art Hanuman that bore Rama on his shoulders. Thou art the great Horse-sacrifice. Thou takest thy share of offerings made in great sacrifices. Thou art the grantor of boons, of happiness, of wealth. Thou art devoted to Hari., Thou art Restraint of the senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! ई आर्षेय आख्यानवु पारंपरागतवागि बंदिदॆ. वासुदेवन भक्तरल्लदवरिगॆ नीनु ऎंदू इदन्नु उपदेशिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3043,6 +3568,11 @@ Thou art vows and observances.
 Thou art mortifications, thou art severe mortifications, thou art very severe mortifications. Thou art he who observes vows and religious and other pious rites. Thou art freed from all errors. Thou art a Brahmacharin. Thou tookest birth in the womb of Prisni. Thou art he from whom have flowered all Vedic rites and acts. Thou art unborn. Thou pervadest all things. Thy eyes are on all things. Thou must not be apprehended by the senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नन्निंद नीनु याव अन्य नूरारु आख्यानगळन्नु केळिरुवॆयो अवुगळ धर्मसारवन्नु इदु ऎत्ति हेळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तोऽन्यानि च ते राजन्नुपाख्यानशतानि वै ॥ १२६ ॥  
@@ -3072,6 +3602,11 @@ Thou art mortifications, thou art severe mortifications, thou art very severe mo
 <details><summary>Ganguli</summary>
 
 Thou art not subject to deterioration.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सुरासुररु हेगॆ मथिसि अमृतवन्नु मेलॆत्तिदरो अदे रीति हिंदॆ विप्ररु ई कथामृतवन्नु मेलॆत्तिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3107,6 +3642,13 @@ Thou art not subject to deterioration.
 Thou art possessed of great puissance. Thy body is inconceivably vast. Thou art holy, thou art beyond the ken of logic or argument. Thou art unknowable. Thou art the foremost of Causes. Thou art the Creator of all creatures and thou art their destroyer. Thou art the possessor of vast powers of illusion. Thou art called Chittrasikhandin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नित्यवू इदन्नु पठिसुव अथवा केळुव नरनु अनन्य भक्तियिंद कूडिदवनागि नारायणनॊंदिगॆ एकांतभाववन्नु हॊंदुत्तानॆ.
+
+अवनु श्वेत महाद्वीपवन्नु तलुपि चंद्रप्रभॆय नरनागि  आ सहस्रार्चिष देवनन्नु प्रवेशिसुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्चेदं पठते नित्यं यश्चेदं शृणुयान्नरः ॥ १२८ ॥  
@@ -3136,6 +3678,11 @@ Thou art possessed of great puissance. Thy body is inconceivably vast. Thou art 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई कथॆयन्नु मॊदलिनिंद केळुववनु संकष्टदिंद मत्तु रोगगळिंद विमुक्तनागुत्तानॆ. इदर कुरितु जिज्ञासॆमाडुववनु बयसिद्दन्नु पडॆदुकॊळ्ळुत्तानॆ मत्तु भक्तनु परम गतियन्नु हॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3168,6 +3715,11 @@ Thou art possessed of great puissance. Thy body is inconceivably vast. Thou art 
 Thou art the giver of boons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनू कूड सततवू पुरुषोत्तमनन्नु अर्चिसु. अवने संपूर्ण जगत्तिन माता, पिता मत्तु गुरु कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वयापि सततं राजन्नभ्यर्च्यः पुरुषोत्तमः ॥ १३१ ॥  
@@ -3193,6 +3745,11 @@ Thou art the giver of boons.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! महाबाहो! ब्रह्मण्य देव भगवान् सनातन महाबाहु जनार्दननु निन्न मेलॆ प्रीतनागलि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3230,6 +3787,11 @@ Thou art the giver of boons.
 Thou art the taker of thy share of the sacrificial offerings. Thou hast obtained the merit of all sacrifices. Thou art he who has been freed from all doubts, Thou art omnipresent. Thou art of the form of a Brahmana. Thou art fond of Brahmanas. Thou hast the universe for thy form. Thy form is very vast. Thou art the greatest friend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “जनमेजय! ई श्रेष्ठ आख्यानवन्नु केळि धर्मराजनु मत्तु अवन ऎल्ल सहोदररू नारायणन परम भक्तरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैतदाख्यानवरं धर्मराड् जनमेजय ॥ १३३ ॥  
@@ -3256,6 +3818,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! नित्यवू जपदल्लिये निरतरागि “आ भगवंत पुरुषनिंद ऎल्लवू जयिसल्पट्टिदॆ” ऎंब जयवाणियन्नु हेळुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3288,6 +3855,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Thou art kind to all thy worshippers. Thou art the great deity of the Brahmanas. I am thy devoted disciple.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न परम गुरुगळाद मुनि कृष्णद्वैपायनरू कूड निरंतरवागि नारायणन मंत्रवन्नु जपिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो ह्यस्माकं गुरुश्रेष्ठः कृष्णद्वैपायनो मुनिः ॥ १३५ ॥  
@@ -3317,6 +3889,11 @@ Thou art kind to all thy worshippers. Thou art the great deity of the Brahmanas.
 <details><summary>Ganguli (vv. 136–137)</summary>
 
 I am desirous of beholding thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु अंतरिक्ष मार्गदल्लि अमृताशय क्षीरसागरक्कॆ होगि देवेशनन्नु पूजिसि पुनः आश्रमक्कॆ बरुत्तिद्दरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3447,6 +4024,11 @@ _सूतपुत्र बोले—_ शौनक! वैशम्पा�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 आप सब लोग विधिवत् हवन करके उत्तम यज्ञोंद्वारा उन सनातन परमेश्वरका यजन करें। यह परम्परासे प्राप्त हुआ उत्तम आख्यान मेरे पिताने पहले-पहल मुझसे कहा था॥१४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्व दल्लि मोक्षधर्म पर्वदल्लि नारायणीय ऎन्नुव मुन्नूराइप्पत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

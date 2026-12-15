@@ -14,6 +14,11 @@ title_full = "041 विपुलका देवराज इन्द्रस
 
 विपुलका देवराज इन्द्रसे गुरुपत्नीको बचाना और गुरुसे वरदान प्राप्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+रुचियन्नु बयसि सुंदर रूपवन्नु तळॆदु बंद इंद्रनन्नु विपुलनु लज्जितनन्नागि माडि कळुहिसिदुदु (1-27). देवशर्मनिंद वरगळन्नु पडॆदु विपुलनु तपस्सन्नाचरिसिदुदु (28-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "041 विपुलका देवराज इन्द्रस
 <details><summary>Ganguli</summary>
 
 'Bhishma said, One day the chief of the celestials assuming a form of celestial beauty, came to the retreat of the Rishi, thinking that the opportunity he had been expecting had at last come.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अनंतर ऒम्मॆ इदे अवकाशवॆंदु देवेंद्रनु दिव्यरूपद वेषवन्नु धरिसि आश्रमक्कॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _भीष्मजी कहते हैं—_ राजन्! तदनन�
 Verily, O king, having assumed a form unrivalled for comeliness and exceedingly tempting to women and highly agreeable to look at, Indra entered the ascetic's asylum.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! अप्रतिम रूपवन्नु माडिकॊंडु अत्यंत सुंदरनागि लोभगॊळिसुत्ता आ आश्रमवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रूपमप्रतिमं कृत्वा लोभनीयं जनाधिप।  
@@ -99,6 +114,11 @@ Verily, O king, having assumed a form unrivalled for comeliness and exceedingly 
 <details><summary>Ganguli</summary>
 
 He saw the body of Vipula staying in a sitting posture, immovable as a stake, and with eyes destitute of vision, like a picture drawn on the canvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनु पटदल्लिरुव चित्रदंतॆ निश्चेष्टवागिद्द मत्तु स्तब्धनयनवागिद्द विपुलन शरीरवन्नु नोडिदनु. हागॆये सुंदरांगी, पीनश्रोणिपयोधरॆ, पद्मपत्रविशालाक्षि, पूर्णचंद्रनंथह मुखविद्द रुचियन्नू नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +171,11 @@ And he saw also that Ruchi was seated there, adorned with eyes whose ends were e
 Her eyes were large and expansive like the petals of the lotus, and her face was as beautiful and sweet as the moon at full.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆले अवनन्नु नोडि अवन रूपदिंद विस्मितळाद अवळु मेलॆद्दु निंतुकॊळ्ळलु मत्तु यारॆंदु केळलु इच्छिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा तमालोक्य सहसा प्रत्युत्थातुमियेष ह।  
@@ -174,6 +199,11 @@ Her eyes were large and expansive like the petals of the lotus, and her face was
 <details><summary>Ganguli</summary>
 
 Seeing Indra come in that guise, the lady wished to rise up and offer him a welcome. Her wonder having been excited at the unrivalled beauty of form which the person possessed, she very much wished to ask him as to who he was. Although, however, she wished to rise up and offer him a welcome, yet her limbs having been restrained by Vipula who was dwelling within her, she failed, O king, to do what she wished. In fact, she was unable to move from the place where she sat. The chief of the celestials then addressed her in agreeable words uttered with a sweet voice. Indeed, he said, 'O thou of sweet smiles, know that I am Indra, arrived here for thy sake! Know, O sweet lady, that I am afflicted by the deity of desire provoked by thoughts of thee! O thou of beautiful brows, I have come to thy presence. Time wears off.' These words that Indra spoke were heard by the ascetic Vipula. Remaining within the body of his preceptor's wife, he saw everything that occurred.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेलेळलु बयसिदंतॆ आ सतियन्नु विपुलनु हिडिदुकॊंडनु. मनुष्येंद्र! अवन हिडितदल्लिद्द अवळिगॆ हंदाडलू आगलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +231,11 @@ Seeing Indra come in that guise, the lady wished to rise up and offer him a welc
 The lady of faultless beauty, though she heard what Indra said, was, however, unable to rise up for welcoming or honouring the chief of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवेंद्रनु परम मधुरवाणियिंद तिळिसुत्ता हेळिदनु: “शुचिस्मिते! निनगागि बंदिरुव देवेंद्रनु नानॆंदु तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तामाबभाषे देवेन्द्रः साम्ना परमवल्गुना।  
@@ -220,6 +255,11 @@ The lady of faultless beauty, though she heard what Indra said, was, however, un
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न कुरिताद संकल्पदिंद उद्भविसिरुव ई कामवु नन्नन्नु पीडिसुत्तिदॆ. सुभ्रु! आदुदरिंदले नानु निन्न बळि बंदिद्देनॆ. इन्नु तडमाडबेड! समयवु कळॆदुहोगुत्तिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -244,6 +284,11 @@ The lady of faultless beauty, though she heard what Indra said, was, however, un
 <details><summary>Ganguli</summary>
 
 Her senses restrained by Vipula, she was unable to utter a word in reply.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुपत्निय शरीरदल्लिद्द मुनि विपुलनु हागॆ मातनाडुत्तिद्द शक्रनन्नु केळिदनु मत्तु सुराधिपनन्नु नोडिदनु कूड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -277,6 +322,11 @@ Her senses restrained by Vipula, she was unable to utter a word in reply.
 That scion of Bhrigu's race, of mighty energy, judging from the indications afforded by the body of his preceptor's wife that she was not unwilling to receive Indra with kindness, restrained her limbs and senses all the more effectually, O king, by his Yoga-powers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! विपुलनिंद विष्टब्धळागिद्द आ अनिंदितॆगॆ मेलेळलिक्कू आगलिल्ल मत्तु एनन्नु हेळलिक्कू आगलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न शशाक च सा राजन् प्रत्युत्थातुमनिन्दिता।  
@@ -296,6 +346,11 @@ That scion of Bhrigu's race, of mighty energy, judging from the indications affo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! गुरुपत्निय आकारवन्नु तिळिदुकॊंड आ भृगूद्वहनु तन्न महातेजस्वी योगबलदिंद अवळन्नु हिडिदिट्टुकॊंडनु. योगबंधनदिंद अवळ सर्व इंद्रियगळन्नू बंधिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +383,11 @@ That scion of Bhrigu's race, of mighty energy, judging from the indications affo
 <details><summary>Ganguli</summary>
 
 With Yoga-bonds he bound up all her senses. Beholding her seated without any indication of agitation on her person, the lord of Sachi, abashed a little, once more addressed that lady who was stupefied by the Yoga-powers of her husband's disciple, in these words, 'Come, come, O sweet lady!' Then the lady endeavoured to answer him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! योगबलमोहितळाद अवळु निर्विकारळागिरुवुदन्नु नोडि नाचिकॊंड शचीपतियु पुनः अवळिगॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -365,6 +425,13 @@ With Yoga-bonds he bound up all her senses. Beholding her seated without any ind
 Vipula, however restrained the words that she intended to utter. The words, therefore, that actually escaped her lips (under the influence of Vipula) were.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मेलॆद्दु बेग बा” ऎंदु अवनु हेळलु रुचियु अवनिगॆ प्रत्युत्तरवन्नीयलु प्रयत्निसिदळु. आदरॆ गुरुपत्निय मातन्नु विपुलनु बदलायिसिदनु.
+
+चंद्रोपमवागिद्द अवळ सुंदर मुखदिंद संस्कारविभूषितवाद “भो! निन्न आगमनद कारणवेनु?” ऎंब वाणियु हॊरबिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तां वाचं गुरोः पत्न्या विपुलः पर्यवर्तयत्।  
@@ -388,6 +455,11 @@ Vipula, however restrained the words that she intended to utter. The words, ther
 <details><summary>Ganguli</summary>
 
 'What is the reason of thy coming hither?' These words adorned with grammatical refinements, issued out of her mouth that was as beautiful as the moon. Subject to the influence of another, she uttered these words, but became rather ashamed for uttering them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परवशळागिद्द अवळु आ मातन्नु आडि बहळवागि नाचिकॊंडळु. पुरंदरनू कूड संत्रस्तनागि दुःखितनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -417,6 +489,11 @@ Vipula, however restrained the words that she intended to utter. The words, ther
 Hearing her, Purandara became exceedingly cheerless.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आ वैकृत्यवन्नु गमनिसिद देवराज सहस्राक्षनु तन्न दिव्य दृष्टियिंद नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरन्दरश्च तत्रस्थो बभूव विमना भृशम्।  
@@ -443,6 +520,13 @@ Hearing her, Purandara became exceedingly cheerless.
 <details><summary>Ganguli</summary>
 
 Observing that awkward result, the chief of the celestials, O monarch, adorned with a thousand eyes saw every thing with his spiritual eye. He then beheld the ascetic staying within the body of the lady. Indeed, the ascetic remained within the body of his preceptor's wife like an image or reflection on a mirror. Beholding the ascetic endued with the terrible might of penances, Purandara, O monarch, fearing the Rishi's curse, trembled in fright.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळ शरीरद ऒळगॆ गोचरनागिद्द आ मुनियन्नु नोडिदनु. गुरुपत्निय शरीरदल्लिद्द अवनु प्रतिबिंबदंतॆ कंडनु.
+
+विभो! घोर तपस्सिनिंद युक्तनाद अवनन्नु नोडि पुरंदरनु शापभीतियिंद पीडितनागि नडुगतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -479,6 +563,11 @@ Vipula then, possessed of high ascetic might, left the body of his preceptor's w
 [^g13_13_41_1_n1]: Pura has little force here, implying 'first'. In the first place, know that I have come to thee,
 
 [^g13_13_41_1_n2]: Ladies spoke in Prakrita and not in Sanskrit. The latter is refined, the former is unrefined. Hence Indra's surprise at hearing Sanskrit words from the lady's lips.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुमहातप विपुलनादरो गुरुपत्नियन्नु बिट्टु तन्न शरीरवन्नु प्रवेशिसि भीतनागिद्द शक्रनिगॆ इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -518,6 +607,11 @@ Vipula then, possessed of high ascetic might, left the body of his preceptor's w
 "Vipula said, 'O wicked-souled Purandara, O thou of sinful mind, O wretch that hast no control over thy senses, neither the deities nor human beings will worship thee for any length of time! Hast thou forgotten it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अजितेंद्रिय! पापात्म! कामात्मक पुरंदर! देवतॆगळु मत्तु मनुष्यरु हॆच्चुकाल निन्नन्नु पूजिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजितेन्द्रिय दुर्बुद्धे पापात्मक पुरन्दर।  
@@ -541,6 +635,11 @@ _विपुलने कहा—_ ‘पापात्मा पुरन्
 <details><summary>Ganguli</summary>
 
 O Sakra,--does it not still dwell in thy remembrance,--that Gautama had cursed thee in consequence of which thy body became disfigured with a thousand sex-marks, which, owing to the Rishi's compassion, were afterwards changed into organs of vision?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शरीरदाद्यंत योनिगळिंद परिचिह्नितनागि गौतमनिंद बिडुगडॆ हॊंदिदुदु निनगॆ नॆनपिल्लवे? अदु निन्न मनस्सिनल्लि उळिदुकॊंडिल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +670,11 @@ O Sakra,--does it not still dwell in thy remembrance,--that Gautama had cursed t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु बालिशमतियु, अकृतात्मनु मत्तु अस्थिरनु ऎंदु ननगॆ तिळिदिदॆ. मूढ! नानु इवळन्नु रक्षिसुत्तिद्देनॆ. पापि! ऎल्लिंद बंदिद्दीयो अल्लिगॆ हॊरटुहोगु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -603,6 +707,11 @@ O Sakra,--does it not still dwell in thy remembrance,--that Gautama had cursed t
 I know that thou art of an exceedingly foolish understanding, that thy soul is uncleansed, and that thou art of an exceedingly unstable mind! O fool, know that this lady is being protected by me. O sinful wretch, go back to that place whence thou tamest. O thou of foolish soul, I do not consume thee today into ashes with my energy. Verily, I am filled with compassion for thee. It is for this that I do not, O Vasava, wish to burn thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूढात्म! इंदु नानु निन्नन्नु नन्न तेजस्सिनिंद दहिसुवुदिल्ल. वासव! कृपॆमाडबेकॆंदु निन्नन्नु भस्ममाडलु बयसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहं त्वामद्य मूढात्मन् दहेयं हि स्वतेजसा।  
@@ -622,6 +731,11 @@ I know that thou art of an exceedingly foolish understanding, that thy soul is u
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नन्न धीमान् गुरुवु घोरतपस्वियु. पापचेतसनाद निन्नन्नु नोडि इंदु क्रोधदिंद उरियुव कण्णुगळिंद निन्नन्नु सुट्टुहाकबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -654,6 +768,11 @@ I know that thou art of an exceedingly foolish understanding, that thy soul is u
 My preceptor, endued with great intelligence, is possessed of terrible might. With eyes blazing with wrath, he would, if he saw thee, have burnt thy sinful self today. Thou shouldst not, O Sakra, do like this again.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्र! पुनः इंतह कर्तव्यवन्नु माडबारदु. द्विजरन्नु नीनु गौरविसबेकु. ब्रह्मबलदिंद पीडितनागि सुत-अमात्यरॊंदिगॆ नाशहॊंदबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैवं तु शक्र कर्तव्यं पुनर्मान्याश्च ते द्विजाः।  
@@ -683,6 +802,11 @@ My preceptor, endued with great intelligence, is possessed of terrible might. Wi
 <details><summary>Ganguli</summary>
 
 The Brahmanas should be regarded by thee. See that thou dost not, with thy sons and counsellors, meet with destruction, afflicted by the might of the Brahmanas. Thou thinkest that thou art an immortal and that, therefore, art at liberty to proceed in this way. Do not, however, disregard the Brahmanas. Know that there is nothing unattainable by penance.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“नानु अमरनागिद्देनॆ” ऎंब बुद्धियिंद नीनु ई रीतियागि वर्तिसुत्तिद्दीयॆ. नम्मन्नु अपमानिसबेड. तपस्सिनिंद असाध्यवादुदु यावुदू इल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -721,6 +845,11 @@ The Brahmanas should be regarded by thee. See that thou dost not, with thy sons 
 "Bhishma continued, 'Hearing these words of the high-souled Vipula, Sakra without saying anything, and overwhelmed with shame, made himself invisible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म विपुलन आ मातन्नु केळि शक्रनु नाचिकॊंडु एनन्नू मातनाडदे अल्लिये अंतर्धाननादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् श्रुत्वा वचनं शक्रो विपुलस्य महात्मनः।  
@@ -752,6 +881,11 @@ _भीष्मजी कहते हैं—_ युधिष्ठिर! �
 A moment after he had gone away, Devasarman of high ascetic merit, having accomplished the sacrifice he had intended to perform, came back to his own asylum.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हॊरटु होद स्वल्प समयदल्लिये महातपस्वी देवशर्मनु बयसिद यज्ञवन्नु माडि तन्न अश्रमक्कॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तयाते तस्मिंस्तु देवशर्मा महातपाः।  
@@ -775,6 +909,11 @@ A moment after he had gone away, Devasarman of high ascetic merit, having accomp
 <details><summary>Ganguli</summary>
 
 When his preceptor came back, Vipula, who had done an agreeable deed, gave, unto him his wife of faultless beauty whom he had successfully protected against the machinations of Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! गुरुवु बरलु प्रियकर्मवन्नु माडिद्द विपुलनु तानु रक्षिसिद गुरुविन पत्नि अनिंदितॆयन्नु अवनिगॆ ऒप्पिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -802,6 +941,11 @@ When his preceptor came back, Vipula, who had done an agreeable deed, gave, unto
 Of tranquil soul and full of reverence for his preceptor, Vipula respectfully saluted him and stood in his presence with a fearless heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवन्नु नमस्करिसि गुरुवत्सल शांतात्मा विपुलनु हिंदिनंतॆये याव शंकॆयू इल्लदे अवन सेवॆयल्लि निरतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य च शान्तात्मा स गुरुं गुरुवत्सलः।  
@@ -827,6 +971,11 @@ Of tranquil soul and full of reverence for his preceptor, Vipula respectfully sa
 After his preceptor had rested a while and when he was seated with his wife on the same seat, Vipula represented unto him everything that Sakra had done.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्रांतिपडॆदु पत्नियॊंदिगॆ कुळितुकॊंडिरुवाग अवनिगॆ विपुलनु शक्रनु माडिदुदर कुरितु निवेदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्ताय ततस्तस्मै सहासीनाय भार्यया।  
@@ -850,6 +999,11 @@ After his preceptor had rested a while and when he was seated with his wife on t
 <details><summary>Ganguli</summary>
 
 Hearing these words of Vipula, that foremost of Munis, endued with great prowess, became highly gratified with him for his conduct and disposition, his penances, and his observances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि प्रतापवान् मुनियु विपुलन शील-वर्तनॆगळिंद मत्तु तपस्सु-नियमगळिंद संतुष्टनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -883,6 +1037,11 @@ Hearing these words of Vipula, that foremost of Munis, endued with great prowess
 Observing Vipula's conduct towards himself--his preceptor--and his devotion also, and noting his steadiness in virtue, the puissant Devasarman exclaimed, "Excellent, excellent!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुरुवॊंदिगॆ विपुलनु नडॆदुकॊंडिद्दुदु, तन्नल्लि अवनिगिद्द भक्ति, मत्तु धर्मदल्लि अवन स्थिरतॆ इवुगळन्नु नोडि देवशर्मनु “साधु! साधु!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपुलस्य गुरौ वृत्तिं भक्तिमात्मनि तत्प्रभुः।  
@@ -906,6 +1065,11 @@ Observing Vipula's conduct towards himself--his preceptor--and his devotion also
 <details><summary>Ganguli</summary>
 
 The righteous-souled Devasarman, receiving his virtuous disciple with a sincere welcome, honoured him with a boon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ धर्मपरायण शिष्यनन्नु प्रतिनंदिसि गुरुवत्सल धर्मात्मनु वरगळिंद अवनन्नु संतोषपडिसिदनु. गुरुविनिंद अनुज्ञॆयन्नु पडॆदु विपुलनु अनुत्तम तपस्सन्नु आचरिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -964,6 +1128,11 @@ Indeed, Vipula, steady in virtue obtained from his preceptor the boon that he wo
 Devasarman also, of severe penances, with his spouse, began from that day to live in those solitary woods, perfectly fearless of him who had slain Vala and Vritra.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये महातपस्वी देवशर्मनू कूड भार्यॆयॊडनॆ बलवृत्तनिंद निर्भयनागि विजन वनदल्लि संचरिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव देवशर्मापि सभार्यः स महातपाः।  
@@ -973,6 +1142,11 @@ Devasarman also, of severe penances, with his spouse, began from that day to liv
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महा तपस्वी देवशर्मा भी बल और वृत्रासुरका वध करनेवाले इन्द्रसे निर्भय हो पत्नीसहित उस निर्जन वनमें विचरने लगे॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि विपुलोपाख्यान ऎन्नुव नल्वत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -18,6 +18,11 @@ title_full = "075 दक्ष, वैवस्वत मनु तथा उन
 
 दक्ष, वैवस्वत मनु तथा उनके पुत्रोंकी उत्पत्ति; पुरूरवा, नहुष और ययातिके चरित्रोंका संक्षेपसे वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भरतवंशावळि (1-20). पौरवंशावळि (21-46).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -41,6 +46,11 @@ title_full = "075 दक्ष, वैवस्वत मनु तथा उन
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'Hear now, as I recite the recorded genealogy, that is sacred and subservient to religion, profit and pleasure, of these royal sages--Daksha, the lord of creation, Manu, the son of Surya, Bharata, Ruru, Puru, and Ajamidha. I shall also recite to thee, O sinless one, the genealogies of the Yadavas and of the Kurus and of the king of the Bharata line. These genealogies are sacred and their recitation is a great act of propitiation. That recitation conferreth wealth, fame and long life. And, O sinless one, all these I have named shone in their splendour and were equal unto the great Rishis in energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनघ! ईग नानु निनगॆ धन्यतॆयन्नू यशस्सन्नू आयुस्सन्नू नीडुव, दक्ष प्रजापति, वैवस्वत मनु, भरत, कुरु, पुरु, मत्तु अजमीडरे मॊदलादवरन्नॊळगॊंड, बहळ कालदिंदलू मुंदुवरॆदु बंद, यादव, पौरव मत्तु भारतर पुण्यकर वंशावळियन्नु हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -86,6 +96,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 "Prachetas had ten sons who were all devoted to asceticism and possessed of every virtue. They burnt, of old, by the fire emanating from their mouths, several plants of poisonous and innumerable large trees that had covered the Earth and became a source of great discomfort to man.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रचेतसनिगॆ हत्तु पुत्ररिद्दरु; ऎल्लरू अतीव तेजस्सु मत्तु कांतियन्नु हॊंदिद्दरु. तेजस्सिनल्लि महर्षिगळ समनागिद्दरु. संतर प्रकार अवरु मानवर पूर्वजरु. हिंदॆ इवरॆल्लरू मिंचिनल्लि सुट्टु भस्मवादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेजोभिरुदिताः सर्वे महर्षिसमतेजसः ॥ ३ ॥  
@@ -125,6 +140,11 @@ _वैशम्पायनजी कहते हैं—_ निष्पा
 After these ten, was born another named Daksha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई प्राचेतसरिंद दक्षनु हुट्टिदनु. पुरुषव्याघ्र! लोकपितामह दक्षनिंद प्रजॆगळॆल्लरू हुट्टिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेभ्यः प्राचेतसो जज्ञे दक्षो दक्षादिमाः प्रजाः।  
@@ -148,6 +168,11 @@ After these ten, was born another named Daksha.
 <details><summary>Ganguli</summary>
 
 It is from Daksha that all creatures have sprung. Therefore is he, O tiger among men, called the Grandfather. Born of Prachetas the Muni Daksha, uniting himself with Virini, begat a thousand sons of rigid vows, all like himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुनि दक्ष प्राचेतसनु वीरिण्यळ जॊतॆ कूडि तन्नंथह सहस्र संशितव्रत पुत्ररन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -178,6 +203,11 @@ It is from Daksha that all creatures have sprung. Therefore is he, O tiger among
 <details><summary>Ganguli</summary>
 
 And Narada taught these thousand sons of Daksha the excellent philosophy of Sankhya as a means of salvation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दक्षन ई साविर सुतर समितिगॆ नारदनु मोक्षवन्नु नीडुव उत्तम सांख्य ज्ञानवन्नु नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -213,6 +243,11 @@ And Narada taught these thousand sons of Daksha the excellent philosophy of Sank
 <details><summary>Ganguli</summary>
 
 And, O Janamejaya, the lord of creation, Daksha, then, from the desire of making creatures, begat fifty daughters. And he made all of them his appointed daughters (so that their sons might be his sons also for the performance of all religious acts).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! प्रजापति दक्षनु तन्न ऐवत्तु पुत्रियरन्नु प्रजोत्पत्तिगॆ तॊडगिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -251,6 +286,11 @@ And, O Janamejaya, the lord of creation, Daksha, then, from the desire of making
 And he bestowed ten of his daughters on Dharma, and thirteen on Kasyapa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रियरल्लि हत्तन्नु धर्मनिगॆ, हदिमूरन्नु कश्यपनिगॆ, ऒंभत्तन्नु कालनिगॆ मत्तु इप्पत्तेळन्नु चंद्रनिगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददौ दश स धर्माय कश्यपाय त्रयोदश।  
@@ -278,6 +318,11 @@ And he bestowed ten of his daughters on Dharma, and thirteen on Kasyapa.
 And he gave twenty-seven to Chandra, who are all engaged in indicating time. And Kasyapa, the son of Marichi, begat on the eldest of his thirteen wives, the Adityas, the celestials endued with great energy and having Indra as their head and also Vivaswat (the Sun). And of Vivaswat was born the lord Yama. And Martanda (Vivaswat) also begat another son after Yama, gifted with great intelligence and named Manu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारीचि कश्यपनु तन्न हदिमूरु दाक्षायणि पत्नियरल्लि विवस्वत मत्तु इंद्रने मॊदलाद वीर्यसंपन्न आदित्यरन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयोदशानां पत्नीनां या तु दाक्षायणी वरा।  
@@ -299,6 +344,11 @@ And he gave twenty-seven to Chandra, who are all engaged in indicating time. And
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! विवस्वतनिगॆ प्रभु वैवस्वत यमनु मगनागि जनिसिदनु. मत्तु मार्तंडनु यमन पुत्रनागि जनिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -336,6 +386,11 @@ And he gave twenty-seven to Chandra, who are all engaged in indicating time. And
 And Manu was endued with great wisdom and devoted to virtue. And he became the progenitor of a line.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभु मार्तंडनिगॆ धीमंत मनुवु सुतनागि जनिसिदनु. मनुविन वंशदल्लि जनिसिदवरन्नु मानवरॆंदु परिगणिसुत्तेवॆ. ब्राह्मण, क्षत्रिय मत्तु इतर ऎल्ल मानवरू मनुविनिंदले जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मात्मा स मनुर्धीमान् यत्र वंशः प्रतिष्ठितः।  
@@ -359,6 +414,11 @@ And Manu was endued with great wisdom and devoted to virtue. And he became the p
 <details><summary>Ganguli</summary>
 
 And in Manu's race have been born all human beings, who have, therefore, been called Manavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिंद ब्राह्मणत्व मत्तु क्षात्रत्वद समागमवायितु. मनुविनल्लि जनिसिद ब्राह्मणरु वेदाध्ययनदल्लि तॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -388,6 +448,11 @@ And in Manu's race have been born all human beings, who have, therefore, been ca
 <details><summary>Ganguli</summary>
 
 And it is of Manu that all men including Brahmanas, Kshatriyas, and others have been descended, and are, therefore, all called Manavas. Subsequently, O monarch, the Brahmanas became united with the Kshatriyas. And those sons of Manu that were Brahmanas devoted themselves to the study of the Vedas. And Manu begat ten other children named Vena, Dhrishnu, Narishyan, Nabhaga, Ikshvaku, Karusha, Saryati, the eighth, a daughter named Ila, Prishadhru the ninth, and Nabhagarishta, the tenth. They all betook themselves to the practices of Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुविगॆ हत्तु क्षत्रधर्म परायण महाबलशालि मक्कळिद्दरॆंदु हेळुत्तारॆ: वेन, धृष्णु, नरिषंत, नाभाग, इक्ष्वाकु, करूष्मथ, शर्याति, ऎंटनॆयवळु मगळु इला, ऒंभत्तनॆयवनु पृषघ्न, मत्तु हत्तनॆयवनु नाभागारिष्ठ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -436,6 +501,13 @@ And it is of Manu that all men including Brahmanas, Kshatriyas, and others have 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवरल्लदॆ मनुविगॆ ऐवत्तु पुत्ररु भूमियल्लिद्दरु मत्तु अवरॆल्लरू अन्योन्यरॊडनॆ जगळवाडि विनाशरादरु ऎंदु हेळुत्तारॆ.
+
+इलॆयिंद विद्वान् पुरूरवनु जनिसिदनु. अवन तायि मत्तु तंदॆ इब्बरू अवळे ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्योन्यभेदात् ते सर्वे विनेशुरिति नः श्रुतम्।  
@@ -464,6 +536,11 @@ And it is of Manu that all men including Brahmanas, Kshatriyas, and others have 
 <details><summary>Ganguli</summary>
 
 Besides these, Manu had fifty other sons on Earth. But we heard that they all perished, quarrelling with one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरूरवनु हदिमूरु समुद्र द्वीपगळन्नु आळिदनु. आ महायशनु मनुष्यनागिद्दरू सदा अमानुषर संगदल्लिये इरुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +581,11 @@ Besides these, Manu had fifty other sons on Earth. But we heard that they all pe
 The learned Pururavas was born of Ila. It hath been heard by us that Ila was both his mother and father. And the great Pururavas had sway over thirteen islands of the sea. And, though a human being, he was always surrounded by companions that were superhuman. And Pururavas intoxicated with power quarrelled with the Brahmanas and little caring for their anger robbed them of their wealth. Beholding all this Sanatkumara came from the region of Brahman and gave him good counsel, which was, however, rejected by Pururavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर्योन्मत्त पुरूरवनु अवर क्रोधवन्नु अल्लगळॆदु विप्ररॊंदिगॆ जगळवाडि विप्रर संपत्तन्नु अपहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमानुषैर्वृतः सत्त्वैर्मानुषः सन् महायशाः।  
@@ -531,6 +613,11 @@ The learned Pururavas was born of Ila. It hath been heard by us that Ila was bot
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु नोडिद सनत्कुमारनु ब्रह्मलोकदिंद बंदु राजनिगॆ उत्तम सलहॆगळन्नु नीडिदरू अवनु अवुगळन्नु स्वीकरिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -582,6 +669,17 @@ The learned Pururavas was born of Ila. It hath been heard by us that Ila was bot
 Then the wrath of the great Rishis was excited, and the avaricious monarch, who intoxicated with power, had lost his reason, was immediately destroyed by their curse.
 
 "It was Pururavas who first brought from the region of the Gandharvas the three kinds of fire (for sacrificial purpose). And he brought thence, the Apsara Urvasi also. And the son of Ila begat upon Urvasi six sons who were called Ayus, Dhimat, Amavasu and Dhridhayus, and Vanayus, and Satayus. And it is said that Ayus begat four sons named Nahusha, Vriddhasarman, Rajingaya, and Anenas, on the daughter of Swarbhanu. And, O monarch, Nahusha, of all the sons of Ayus, being gifted with great intelligence and prowess ruled his extensive kingdom virtuously.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कृद्ध महर्षिगळु इत्त शापवु मदबलदिंद बुद्धिकळॆदुकॊंडिद्द लोभान्वित नराधिपनन्नु नाशपडिसितु.
+
+ऊर्वशियॊडनॆ गंधर्व लोकदल्लि वासिसुत्तिद्द ई विराटने क्रियाविधिगळल्लि बळसुव मूरु विधद अग्निगळन्नु तंदवनु.
+
+अवनु ऊर्वशियल्लि आरु मक्कळन्नु पडॆदनु: आयुस्, धीमान्, दृढायुष्, अमावसु, वनायुश् मत्तु शृतायुश्.
+
+आयुसनु स्वर्भानुविन मगळिनिंद नाल्कु पुत्ररन्नु पडॆदनु: नहुष, वृद्धशर्म, रजिंरंभ मत्तु अनेनस.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -636,6 +734,15 @@ Then the wrath of the great Rishis was excited, and the avaricious monarch, who 
 And king Nahusha supported evenly the Pitris, the celestials, the Rishis, the Brahmanas, the Gandharvas, the Nagas, the Rakshasas, the Kshatriyas, and the Vaisyas. And he suppressed all robber-gangs with a mighty hand. But he made the Rishis pay tribute and carry him on their backs like bests of burden.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आयुसन पुत्ररल्लि नहुषनु धीमंत मत्तु सत्यपराक्रमियागिद्दु आ पृथिवीपतियु सुमहत्तर धर्मदिंद राज्यवन्नाळिदनु.
+
+नहुषनु पितृ, देवतॆ, ऋषि, विप्र, गंधर्व, उरग, राक्षस इवरॆल्लरन्नू मत्तु ब्राह्मण, क्षत्रिय, वैश्यरॆल्लरन्नू परिपालिसिदनु.
+
+आ वीर्यवंतनु दस्युगळ गुंपुगळन्नु नाशपडिसि अवरु ऋषिगळिगॆ करवन्नु कॊडुवंतॆ माडिदनु; मत्तु अवरु पशुगळ रीति भारवन्नु हॊरुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्यं शशास सुमहद् धर्मेण पृथिवीपते।  
@@ -670,6 +777,13 @@ And king Nahusha supported evenly the Pitris, the celestials, the Rishis, the Br
 <details><summary>Ganguli</summary>
 
 And, conquering the very gods by the beauty of his person, his asceticism, prowess, and energy, he ruled as if he were Indra himself. And Nahusha begat six sons, all of sweet speech, named Yati, Yayati, Sanyati, Ayati, and Dhruva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न तेजस्सु, तपस्सु, विक्रम मत्तु ओजस्सिनिंद दिवौकसरन्नु मीरि इंद्रनंतॆ राज्यवाळिदनु.
+
+नहुषनु आरु प्रियवास पुत्ररिगॆ जन्मवित्तनु: यति, ययाति, संयाति, आयाति, पांच मत्तु उद्धव.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -718,6 +832,11 @@ And, conquering the very gods by the beauty of his person, his asceticism, prowe
 Yati betaking himself to asceticism became a Muni like unto Brahman himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाहुष ययातियु सत्यपराक्रमि साम्राटनागि महियन्नु पालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिर्नाहुषः सम्राडासीत् सत्यपराक्रमः ।  
@@ -743,6 +862,13 @@ Yati betaking himself to asceticism became a Muni like unto Brahman himself.
 <details><summary>Ganguli</summary>
 
 Yayati became a monarch of great prowess and virtue. He ruled the whole Earth, performed numerous sacrifices, worshipped the Pitris with great reverence, and always respected the gods. And he brought the whole world under his sway and was never vanquished by any foe. And the sons of Yayati were all great bowmen and resplendent with every virtue.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न अति शक्तियिंद पितृगळन्नु मत्तु देवतॆगळन्नु सदा अर्चिसुत्ता अपराजित ययातियु सर्व प्रजॆगळन्नू प्रीतियिंद पालिसिदनु.
+
+महाराज! देवयानि मत्तु शर्मिष्ठॆयरल्लि हुट्टिद अवन पुत्ररॆल्लरू महेष्वासरू सुगुणरू आगिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,6 +898,11 @@ Yayati became a monarch of great prowess and virtue. He ruled the whole Earth, p
 And, O king, they were begotten upon (his two wives) Devayani and Sarmishtha. And of Devayani were born Yadu and Turvasu, and of Sarmishtha were born Drahyu, Anu, and Puru.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यदु मत्तु तुर्वासु देवयानियल्लि जनिसिदरु. शर्मिष्ठॆयल्लि द्रुहु, अनु मत्तु पुरु जनिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवयान्यामजायेतां यदुस्तुर्वसुरेव च ।  
@@ -795,6 +926,11 @@ And, O king, they were begotten upon (his two wives) Devayani and Sarmishtha. An
 <details><summary>Ganguli</summary>
 
 And, O king, having virtuously ruled his subjects for a long time, Yayati was attacked with a hideous decrepitude destroying his personal beauty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! बहळ काल धर्मदिंद प्रजॆगळन्नु पालिसिद नाहुषनु रूपनाशिनि महाघोर वृद्धाप्यवन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -827,6 +963,11 @@ And, O king, having virtuously ruled his subjects for a long time, Yayati was at
 And attacked by decrepitude, the monarch then spoke, O Bharata, unto his sons Yadu and Puru and Turvasu and Drahyu and Anu these words, 'Ye dear sons, I wish to be a young man and to gratify my appetites in the company of young women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वृद्धाप्यवन्नु हॊंदिद राजनु तन्न पुत्रराद यदु, पुरु, तुर्वसु, द्रुहु मत्तु अनुरल्लि केळिकॊंडनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जराभिभूतः पुत्रान् स राजा वचनमब्रवीत्।  
@@ -850,6 +991,11 @@ And attacked by decrepitude, the monarch then spoke, O Bharata, unto his sons Ya
 <details><summary>Ganguli</summary>
 
 Do you help me therein.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पुत्ररे! यौवनवन्नु पडॆदु युव युवतियरॊंदिगॆ कामदिंद विहरिसलु बयसुत्तेनॆ. इदरल्लि ननगॆ सहाय माडि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -887,6 +1033,11 @@ Do you help me therein.'
 To him his eldest son born of Devayani then said, 'What needest thou, O king? Dost thou want to have your youth?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग देवयानिय हिरिय मग यदुवु हेळिदनु: “नम्म यौवनवन्नु पडॆदु नीनेनु माडुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं पुत्रो दैवयानेयः पूर्वजो वाक्यमब्रवीत्।  
@@ -917,6 +1068,11 @@ To him his eldest son born of Devayani then said, 'What needest thou, O king? Do
 Yayati then told him, 'Accept thou my decrepitude, O son!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “नन्न वृद्धाप्यवन्नु स्वीकरिसु. नीनु नीडुव यौवनदिंद नानु विषय सुखवन्नु हॊंदुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिरब्रवीत् तं वै जरा मे प्रतिगृह्यताम्।  
@@ -936,6 +1092,11 @@ Yayati then told him, 'Accept thou my decrepitude, O son!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु दीर्घ यज्नवन्नु यजिसुत्तिरुवाग मुनि उशासननिंद शापवन्नु पडॆदु कामसुखवन्नु अनुभविसुव ऎल्ल सामर्थ्यवन्नू कळॆदुकॊंडॆनु. पुत्ररे ईग निम्म यौवनदिंद नानु सुखवन्नु हॊंदबल्लॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -972,6 +1133,11 @@ Yayati then told him, 'Accept thou my decrepitude, O son!
 With thy youth I would enjoy myself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नवराद निम्मल्लि यारादरू ऒब्बरु नन्न ई वृद्धाप्य मत्तु देहवन्नु पडॆदु राज्यवन्नु आळि. हॊस यौवनवन्नु हॊंदिद नानु नन्न कामसुखवन्नु पडॆयुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मामकेन शरीरेण राज्यमेकः प्रशास्तु वः।  
@@ -1002,6 +1168,13 @@ With thy youth I would enjoy myself.
 <details><summary>Ganguli</summary>
 
 During the time of a great sacrifice I have been cursed by the Muni Usanas (Sukra).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यदु मॊदलादवरु यारू अवन ई मातुगळन्नु स्वीकरिसदे इरुवाग किरिय सत्यपराक्रमि पुरुवु हेळिदनु:
+
+“राजन्! हॊस यौवन मत्तु देहवन्नु स्वीकरिसु. नानु निन्न वृद्धाप्यवन्नु पडॆदु निन्न आज्ञॆयंतॆ राज्यवन्नु आळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1041,6 +1214,11 @@ During the time of a great sacrifice I have been cursed by the Muni Usanas (Sukr
 O son, I would enjoy myself with your youth. Take any of you this my decrepitude and with my body rule ye my kingdom. I would enjoy myself with a renovated body. Therefore, ye my sons, take ye my decrepitude.' But none of his sons accepted his decrepitude.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ राजर्षियु तन्न तपोवीर्य बलदिंद तन्न वृद्धाप्यवु महात्म पुत्रनिगॆ तगलुवंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स राजर्षिस्तपोवीर्यसमाश्रयात् ।  
@@ -1066,6 +1244,11 @@ O son, I would enjoy myself with your youth. Take any of you this my decrepitude
 Then his youngest son Puru said unto him, 'O king, enjoy thyself thou once again with a renovated body and returned youth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुविन वयस्सन्नु पडॆदु राजनु युवकनादनु मत्तु ययातिय वयस्सन्नु पडॆद पुरुवु राज्यवन्नाळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौरवेणाथ वयसा राजा यौवनमास्थितः।  
@@ -1089,6 +1272,11 @@ Then his youngest son Puru said unto him, 'O king, enjoy thyself thou once again
 <details><summary>Ganguli</summary>
 
 I shall take thy decrepitude and at thy command rule thy kingdom.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒंदु साविर वर्षगळु कळॆदनंतर इन्नू अतृप्त कामियागिद्द अपराजित ययातियु पुत्र पुरुवन्नुद्देशिसि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1370,6 +1558,11 @@ It is only when man doth not commit any sin in respect of any living thing, in t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“मगने! नीने नन्न निजवाद वारसु, निन्निंदले नन्न वंशवु मुंदुवरॆयुत्तदॆ. इदु पौरववंशवॆंदु लोकगळल्लॆल्ला ख्यातियागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वया दायादवानस्मि त्वं मे वंशकरः सुतः।  
@@ -1402,6 +1595,17 @@ It is only when man doth not commit any sin in respect of any living thing, in t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर आ नृपशार्दूलनु पुरुविगॆ राज्याभिषेकवन्नु माडि हलवु वर्षगळ नंतर कालधर्मक्कॊळगादनु.”
+
+
+
+
+
+[^]: सहितः ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स नृपशार्दूल पूरुं राज्येऽभिषिच्य च।  
@@ -1413,6 +1617,12 @@ It is only when man doth not commit any sin in respect of any living thing, in t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ नृपश्रेष्ठ! तदनन्तर पूरुका राज्याभिषेक करनेके पश्चात् राजा ययातिने अपनी पत्नियोंके साथ भृगुतुंग पर्वतपर जाकर सत्कर्मोंका अनुष्ठान करते हुए वहाँ बड़ी भारी तपस्या की। इस प्रकार दीर्घकाल व्यतीत होनेके बाद स्त्रियोंसहित निराहार व्रत करके उन्होंने स्वर्गलोक प्राप्त किया॥५७-५८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎप्पत्तनॆय अध्यायवु. सप्ततितमोऽध्यायः।।  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

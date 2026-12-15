@@ -69,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 With soft and modest voices they uttered the praises of Yudhishthira, of Bhima and Arjuna, and of the two sons of Madri. And they said, 'Worthy of all praise art thou. O blessed princess of Panchala, that waitest by the side of those foremost of men even like Gautami by the side of the (seven) Rishis. Thy acts and vows have borne their fruits, O lady!' In this strain, O monarch, the ladies praised the princess Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “अय्या! ब्राह्मणरु ई लोकदल्लि ननगॆ सदा अर्चनीयरागिद्दारॆ. इवरु भूमियल्लि संचरिसुव देवतॆगळु! इवरु कुपितरादरॆ इवर मातुगळु विषवागिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणास्तात लोकेऽस्मिन्नर्चनीयाः सदा मम।  
@@ -98,6 +103,11 @@ _श्रीकृष्ण बोले—_ तात! इस संसार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या महाबाहो! हिंदॆ कृतयुगदल्लि चार्वाकनॆंब राक्षसनु बदरियल्लि अनेक वर्षगळु तपस्सन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा कृतयुगे राजंश्चार्वाको नाम राक्षसः।  
@@ -123,6 +133,11 @@ _श्रीकृष्ण बोले—_ तात! इस संसार�
 In consequence of those praises, O Bharata, and their speeches with one another, and the shouts of joy (uttered by the men'), the city became filled with a loud uproar. Having passed through the streets with such behaviour as befitted him, Yudhishthira then entered the beautiful palace (of the Kurus) adorned with every ornament. The people belonging to the city and the provinces, approaching the palace, uttered speeches that were agreeable to his ears, 'By good luck, O foremost of kings, thou hast vanquished thy enemies, O slayer of foes! By good luck, thou hast recovered thy kingdom through virtue and prowess. Be, O foremost of kings, our monarch for a hundred years, and protect thy subjects virtuously like Indra protecting the denizens of heaven.' Thus adored at the palace-gate with blessed speeches, and accepting the benedictions uttered by the Brahmanas from every side, the king, graced with victory and the blessings of the people, entered the palace that resembled the mansion of Indra himself, and then descended from his car. Entering the apartments, blessed Yudhishthira approached the household gods and worshipped them with gems and scents and floral wreaths. Possessed of great fame and prosperity, the king came out once more and beheld a number of Brahmanas waiting with auspicious articles in their hands (for pronouncing benedictions on him). Surrounded by those Brahmanas desirous of uttering benedictions on him, the king looked beautiful like the spotless moon in the midst of the stars. Accompanied by his priest Dhaumya and his eldest uncle, the son of Kunti cheerfully worshipped, with due rites, those Brahmanas with (gift of) sweets, gems, and gold in profusion, and kine and robes, O monarch, and with diverse other articles that each desired. Then loud shouts of 'This is a blessed day' arose, filling the entire welkin, O Bharata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! ब्रह्मनु अवनिगॆ वरवन्नु केळिकॊळ्ळुवंतॆ पुनः पुनः ऒत्तायिसलु अवनु सर्वभूतगळिंदलू अभयवन्नु वरवन्नागि केळिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वरेण च्छन्द्यमानश्च ब्रह्मणा च पुनः पुनः।  
@@ -142,6 +157,11 @@ In consequence of those praises, O Bharata, and their speeches with one another,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग जगत्पभुवु द्विजरिगॆ अवमानमाडदे इद्दरॆ सर्वभूतगळिंदलू अभयवागलि ऎंदु अवनिगॆ आ उत्तम वरवन्नु इत्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -166,6 +186,11 @@ In consequence of those praises, O Bharata, and their speeches with one another,
 <details><summary>Ganguli</summary>
 
 Sweet to the ear, that sacred sound was highly gratifying to the friends and well-wishers (of the Pandavas). The king heard that sound uttered by those learned Brahmanas and that was as loud and clear as the sound of a flock of swans. He listened also to the speeches, fraught with melodious words and grave import, of those persons well conversant with the Vedas. Then, O king, the peal of drums and the delightful blare of conchs, indicative of triumph, arose.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ वरवन्नु पडॆदु पापि तीव्रकर्मि महाबलि अमितविक्रमि राक्षसनु देवतॆगळन्नू परितपिसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +218,11 @@ Sweet to the ear, that sacred sound was highly gratifying to the friends and wel
 A little while after when the Brahmanas had become silent, a Rakshasa of the name of Charvaka, who had disguised himself as a Brahmana, addressed the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राक्षसन बलदिंद पीडितराद देवतॆगळु ऒट्टागि अवन वधॆगागि ब्रह्मनल्लि केळिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवाः समेताश्च ब्रह्माणमिदमब्रुवन्।  
@@ -218,6 +248,11 @@ A little while after when the Brahmanas had become silent, a Rakshasa of the nam
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अव्यव देवनु आग अवरिगॆ हेळिदनु: “अदर कुरितु नानु ईगले निर्धरिसिद्देनॆ. बेगने इवन मरणवागलिदॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +284,11 @@ A little while after when the Brahmanas had become silent, a Rakshasa of the nam
 He was a friend of Duryodhana and stood therein the garb of a religious mendicant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु दुर्योधननॆंब राजन सखनागुवनु. अवन स्नेहपाशद बंधनक्कॊळगागि इवनु ब्राह्मणरन्नु अपमानिसुवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा दुर्योधनो नाम सखास्य भविता नृषु।  
@@ -272,6 +312,11 @@ He was a friend of Duryodhana and stood therein the garb of a religious mendican
 <details><summary>Ganguli</summary>
 
 With a rosary, with a tuft of hair on his head, and with the triple staff in his hand, he stood proudly and fearlessly in the midst of all those Brahmanas that had come there for pronouncing benedictions (upon the king), numbering by thousands, O king, and all of whom were devoted to penances and vows. That wicked wight, desirous of evil unto the high-souled Pandavas and without having consulted those Brahmanas, said these words unto the king.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवन विरुद्धाचरणॆय वाक्शल्यदिंद अपमानितराद ब्राह्मणरु कोपदिंद तम्म वाग्बलगळिंद इवनन्नु सुडुत्तारॆ. आग ई पापियु नाशहॊंदुत्तानॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -307,6 +352,11 @@ With a rosary, with a tuft of hair on his head, and with the triple staff in his
 "Vaisampayana continued, 'These Brahmanas then, insensate with rage, uttered the sound Hun. Cleansed of all sins, they censured the sinful Rakshasa and slew him there (with that very sound). Consumed by the energy of those utterers of Brahma, Charvaka fell down dead, like a tree with all its sprouts blasted by the thunder of Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! आ राक्षस चार्वाकने इंदु हीगॆ ब्रह्मदंडदिंद हतनागि बिद्दिद्दानॆ. नृपतिश्रेष्ठ! इदक्कागि शोकिसबेड!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एष निहतः शेते ब्रह्मदण्डेन राक्षसः।  
@@ -326,6 +376,11 @@ With a rosary, with a tuft of hair on his head, and with the triple staff in his
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! क्षत्रियधर्मदिंद निन्न ज्ञातिबांधव महात्म वीर क्षत्रिय पुंगवरु स्वर्गस्थरागिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -352,6 +407,11 @@ With a rosary, with a tuft of hair on his head, and with the triple staff in his
 Duly worshipped, the Brahmanas went away, having gladdened the king with their benedictions. The royal son of Pandu also, with all his friends, felt great happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु ईग कल्याणकर कर्तव्यगळन्नु माडु. अच्युत! शोकदिंद दुर्बलनागबेड! शत्रुगळन्नु संहरिसु! प्रजॆगळन्नु रक्षिसु! मत्तु द्विजरन्नु पालिसु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स त्वमातिष्ठ कार्याणि मा तेऽभूद् ग्लानिरच्युत।  
@@ -361,6 +421,11 @@ Duly worshipped, the Brahmanas went away, having gladdened the king with their b
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अच्युत! अब आप अपने कर्तव्यका पालन करें। आपके मनमें ग्लानि न हो। आप शत्रुओंको मारिये, प्रजाकी रक्षा कीजिये और ब्राह्मणोंका आदर सत्कार करते रहिये॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि चार्वाकवधॆ ऎन्नुव मूवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

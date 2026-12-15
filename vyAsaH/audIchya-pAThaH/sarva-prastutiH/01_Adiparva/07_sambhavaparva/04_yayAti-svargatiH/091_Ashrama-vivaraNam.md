@@ -18,6 +18,11 @@ title_full = "091 ययाति और अष्टकका आश्रम�
 
 ययाति और अष्टकका आश्रमधर्मसम्बन्धी संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अष्टक मत्तु ययातियर संवाद (1-17)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -606,6 +611,11 @@ When the Muni taketh food like wine and other animals, i. e., without providing 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जब संन्यासी मुनि गाय-बैलोंकी तरह मुखसे ही आहार ग्रहण करता है, हाथ आदिका भी सहारा नहीं लेता, तब उसके द्वारा ये सब लोक जीत लिये गये समझे जाते हैं और वह मोक्षकी प्राप्तिके लिये समर्थ समझा जाता है॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

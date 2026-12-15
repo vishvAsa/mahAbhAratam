@@ -14,6 +14,11 @@ title_full = "087 कर्ण और अर्जुनका द्वैर�
 
 कर्ण और अर्जुनका द्वैरथयुद्धमें समागम, उनकी जय-पराजयके सम्बन्धमें सब प्राणियोंका संशय, ब्रह्मा और महादेवजीद्वारा अर्जुनकी विजय-घोषणा तथा कर्णकी शल्यसे और अर्जुनकी श्रीकृष्णसे वार्ता
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पुत्र वृषसेनन मरणदिंद कोप-शोकान्वितनाद कर्णनु अर्जुननन्नु द्वैरथयुद्धक्कॆ आह्वानिसिदुदु (1-2). कर्णार्जुनर द्वंद्वयुद्धवन्नु नोडलु, इब्बरन्नू प्रोत्साहिसि कुरु-पांडवर सेनॆगळु अवरिब्बरन्नू सुत्तुवरॆदु तुमुलशब्धगळन्नुंटुमाडिदुदु (3-12). परस्पररन्नु ऎदुरिसिद कर्णार्जुनर वर्णनॆ (13-29). अवरिब्बरल्लि यारिगॆ जयवागुवुदॆंदु भिन्नाभिप्रायविद्द सर्वलोकगळू ऒब्बॊब्बर पक्षवन्नु वहिसिकॊळ्ळुवुदु (30-42). कर्णार्जुनर युद्धवन्नु वीक्षिसलु बंद ब्रह्मनन्नु इंद्रनु केळलु कृष्णार्जुनरिगे जयवॆंदु ब्रह्मनु हेळिदुदु (43-61). कर्णार्जुनर युद्धारंभ, शल्य-कर्णर मत्तु कृष्णार्जुनर संवाद (62-83).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "087 कर्ण और अर्जुनका द्वैर�
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'Beholding Vrishasena slain, Karna, filled with grief and rage, shed tears from his eyes for the death of his son.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “वृषसेननु हतनादुदन्नु कंडु कूडले शोक-कोप समन्वितनाद वृष कर्णनु ऎरडू कण्णुगळिंद शोकोद्भव कण्णीरन्नु सुरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _संजय कहते हैं—_ महाराज! जब कर्ण
 Endued with great energy, with eyes red as copper from rage, Karna proceeded in the face of his foe, having summoned Dhananjaya to battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कोपदिंद रक्ताक्षनागिद्द तेजस्वि कर्णनु रथदल्लि कुळितु शत्रुगळ अभिमुखवागि तॆरळि धनंजयनन्नु युद्धक्कॆ आह्वानिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथेन कर्णस्तेजस्वी जगामाभिमुखो रिपुम्।  
@@ -87,6 +102,11 @@ Endued with great energy, with eyes red as copper from rage, Karna proceeded in 
 <details><summary>Ganguli</summary>
 
 Then those two cars, both possessed of solar effulgence and covered with tiger-skins, when they came together, looked like two suns close to each other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्याघ्रचर्म आच्छादित सूर्यसंकाश रथगळल्लि कुळितिद्द अवरिब्बरू ऎदुरुबदिरागिरुव ऎरडु सूर्यरंतॆ कंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ Then those two cars, both possessed of solar effulgence and covered with tiger-s
 Both having white steeds and both crushers of foes, those two great bowmen, those two warriors possessed of solar effulgence, looked resplendent like the sun and the moon in the firmament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्वेताश्वरागिद्द अवरिब्बरु पुरुषादित्य अरिमर्दन महात्मरु दिवियल्लि चंद्र-आदित्यरंतॆ शोभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वेताश्वौ पुरुषौ दिव्यावास्थितावरिमर्दनौ ।  
@@ -137,6 +162,11 @@ Both having white steeds and both crushers of foes, those two great bowmen, thos
 <details><summary>Ganguli</summary>
 
 Beholding those two warriors that resembled Indra and Virochana's son (Vali) carefully preparing for battle for the conquest of the three worlds, all creatures were filled with wonder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मारिष! अवरिब्बरन्नु नोडि सर्वभूतगळू इंद्र वैरोचनरु त्रैलोक्यविजयक्कॆ निंतिद्दाग हेगो हागॆ विस्मितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +194,11 @@ Beholding those two warriors that resembled Indra and Virochana's son (Vali) car
 <details><summary>Ganguli</summary>
 
 Seeing those two warriors rushing towards each other with the clatter of car-wheels the twang of bows, the sound of palms, the whizz of arrows, and leonine shouts, and seeing also their standards, viz., that of Karna bearing the elephant's rope and that of Partha bearing the ape, approach each other, all the lords of the earth became filled with wonder.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथघोषगळिंदलू, मौर्विगळ टेंकारगळिंदलू, चप्पाळॆय शब्धगळिंदलू, बाणगळ सीत्कारगळिंदलू, शंखगळ शब्धगळिंदलू किरीटिय वानरध्वज मत्तु कर्णन आनॆय हग्गद चिह्नॆय ध्वजगळ ऎरडु रथगळू युद्धदल्लि संसक्तवादुदन्नु नोडि महीक्षितरु विस्मितनादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +236,11 @@ Seeing those two warriors rushing towards each other with the clatter of car-whe
 Seeing those two car-warriors engaged with each other, O Bharata, all the kings uttered leonine shouts and cheered them repeatedly with applause.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आ ऎरडु महारथरू ऒंदॆडॆयल्लि युद्धमाडलु तॊडगिदुदन्नु नोडि पार्थिवरु सिंहनादगैदरु मत्तु पुष्कलवागि साधु! साधु! ऎंदु घोषिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ रथौ सम्प्रसक्तौ तु दृष्ट्वा भारत पार्थिवाः।  
@@ -224,6 +264,11 @@ Seeing those two car-warriors engaged with each other, O Bharata, all the kings 
 <details><summary>Ganguli</summary>
 
 Beholding that single combat between Partha and Karna, thousands of combatants there slapped their armpits and waved their garments on the air.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बरु द्वैरथयुद्धदल्लि तॊडगिद्दारॆंदु केळिद योधरु ऎल्लकडॆगळिंद बंदु भुजगळन्नु तट्टिकॊळ्ळुत्ता अंगवस्त्रगळन्नु हारिसि महा तुमुलशब्धवन्नुंटुमाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -257,6 +302,11 @@ Beholding that single combat between Partha and Karna, thousands of combatants t
 The Kauravas beat their musical instruments and blew their numerous conchs for gladdening Karna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनिगॆ हर्षवन्नुंटुमाडलु अल्लिगॆ कुरुगळु वाद्यगळिंद कूडिकॊंडु बंदु पुष्कलवागि शंखगळन्नूदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजघ्नुः कुरवस्तत्र वादित्राणि समन्ततः।  
@@ -282,6 +332,11 @@ The Kauravas beat their musical instruments and blew their numerous conchs for g
 Similarly, all the Pandavas, for gladdening Dhananjaya, caused every point of the compass to resound with the blasts of their trumpets and conchs.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये पांडवरॆल्लरू धनंजयनन्नु हर्षगॊळिसलु तूर्य शंखनिनादगळिंद ऎल्ल दिक्कुगळन्नू मॊळगिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव पाण्डवाः सर्वे हर्षयन्तो धनंजयम्।  
@@ -305,6 +360,11 @@ Similarly, all the Pandavas, for gladdening Dhananjaya, caused every point of th
 <details><summary>Ganguli</summary>
 
 With those leonine shouts and slaps on armpits and other loud cries and roars of brave warriors, tremendous became the noise there on the occasion of that encounter between Karna and Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णार्जुनर आ समागमदल्लि वीरर सिंहनाद, चप्पाळॆ मत्तु कूगाटगळिंद सर्वत्र कोलाहलवुंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +417,11 @@ With those leonine shouts and slaps on armpits and other loud cries and roars of
 People beheld those two tigers among men, those two foremost of car-warriors, stationed on their cars, each armed with his formidable bow, each equipped with arrows and darts, and each owning a lofty standard. Both were clad in mail, both had scimitars tied to their belts, both had white steeds, and both were adorned with excellent conchs. One had Krishna for driver on his car, and the other had Shalya. Both of them were great car-warriors and both looked alike. Both possessed of leonine necks and long arms, the eyes of both were red, and both were adorned with garlands of gold. Both were armed with bows that seemed to flash like lightning, and both were adorned with wealth of weapons. Both had yak-tails for being fanned therewith, and both were decked with white umbrellas held over them. Both had excellent quivers and both looked exceedingly handsome. The limbs of both were smeared with red sandal-paste and both looked like infuriated bulls. Both were broad-necked like the lion, both were broad-chested, and both endued with great strength.
 
 Challenging each other, O king, each desired to slay the other. And they rushed against each other like two mighty bulls in a cow-pen. They were like a couple of infuriated elephants or of angry mountains or of infant snakes of virulent poison or of all-destroying Yamas. Enraged with each other like Indra and Vritra, they looked like the sun and the moon in splendour.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रथस्थरागिद्द महाचाप-शर-शक्ति-गदायुधगळन्नु हिडिद आ रथिगळल्लि श्रेष्ठ पुरुषव्याघ्ररिब्बरन्नु, कवचगळन्नु धरिसिद्द, खड्गगळन्नु कट्टिकॊंडिद्द, श्वेताश्वराद, शंखगळिंद सुशोभितरागिद्द, श्रेष्ठ बत्तळिकॆगळिंद संपन्नरागिद्द, सुंदररागि काणुत्तिद्द अवरिब्बरन्नू, कॆंपाद रक्तदिंद लेपितरागिद्द, मदिसिद होरिगळंतिद्द, सर्पद विषदंतॆ प्रखररागिद्द, कालांतक यमरंतिद्द, इंद्र-वृत्ररंतॆ क्रुद्धरागिद्द, सूर्यचंद्रर समप्रभॆयुळ्ळ, युगांतदल्लि कूडिकॊळ्ळुव क्रूर महाग्रहगळंतिद्द, देवगर्भराद, देवसमराद, रूपदल्लि देवतुल्यराद, समेतरागिद्द पुरुषव्याघ्रराद कर्ण-धनंजयरन्नु नोडि विस्मितरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +516,11 @@ Filled with wrath, they resembled two mighty planets risen for the destruction o
 <details><summary>Ganguli</summary>
 
 Both armed with superior weapons, and both well-practised in battle, both made the welkin resound with the slaps on their armpits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इब्बरू श्रेष्ठ अयुधगळन्नु धरिसिद्दरु. इब्बरू युद्धमाडि बळलिद्दरु, इब्बरू बाहुशब्धगळिंद नभस्तलवन्नु मॊळगिसुत्तिद्दरु. इब्बरू बल मत्तु पौरुष कर्मगळल्लि विश्रुतरागिद्दरु. इब्बरू युद्धदल्लि शंबर मत्तु अमरराजरंतॆ काणुत्तिद्दरु. इब्बरू युद्धदल्लि कार्तवीर्यन मत्तु दाशरथिय समनागिद्दरु. इब्बरू वीर्यदल्लि विष्णुविन समनागिद्दरु मत्तु युद्धदल्लि भवन समनागिद्दरु. इब्बर कुदुरॆगळू श्वेतवर्णद्दागिद्दवु. रथगळु श्रेष्ठवागिद्दवु. अवरिब्बर सारथिगळू महाबलशालिगळु मत्तु प्रमुखरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -553,6 +623,11 @@ Both had white steeds, O king, and both were borne on foremost of cars. Both of 
 Beholding, O monarch, those two great car-warriors looking resplendent on their cars, the bands of Siddhas and Charanas that came there became filled with wonder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! विराजिसुत्तिरुव आ महारथरन्नु कंडु सिद्धचारणसंघगळिगॆ विस्मयवुंटायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो दृष्ट्वा महाराज राजमानौ महारथौ।  
@@ -578,6 +653,11 @@ Beholding, O monarch, those two great car-warriors looking resplendent on their 
 The Dhartarashtras then, O bull of Bharata's race, with their troops, encompassed the high-souled Karna, that ornament of battle, without losing any time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग बेगने सेनॆगळॊंदिगॆ धार्तराष्ट्ररु आहवशोभी महात्म कर्णनन्नु सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव पुत्रास्ततः कर्णं सबला भरतर्षभ।  
@@ -601,6 +681,11 @@ The Dhartarashtras then, O bull of Bharata's race, with their troops, encompasse
 <details><summary>Ganguli</summary>
 
 Similarly the Pandavas headed by Dhrishtadyumna, filled with joy, encompassed that high-souled Partha who was unrivalled in battle. Karna became the stake, O monarch, of thy army in that battle, while Partha became the stake of the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये धृष्टद्युम्नपुरोगम पांडवरु हृष्टरागि युद्धदल्लि अप्रतिमनाद महात्म पार्थनन्नु सुत्तुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -679,6 +764,11 @@ The soldiers of both sides were as members of that assembly and became the spect
 Indeed, as regards the parties engaged in that game of battle, either victory or defeat was certain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! रणवॆंब जूजिनल्लि निन्नवरिगॆ कर्णनु पणवादनु. हागॆये युद्धदल्लि पांडवेयरिगॆ पार्थनु पणवादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावकानां रणे कर्णो ग्लहो ह्यासीद् विशाम्पते।  
@@ -705,6 +795,11 @@ Indeed, as regards the parties engaged in that game of battle, either victory or
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंदु सभासदरागि यारिद्दरो अवरे इंदु प्रेक्षकरागिद्दरु. पणवन्निट्टिद्द अवरल्लि ऒब्बरिगॆ जय मत्तु इन्नॊब्बरिगॆ पराजयवु निश्चयवादुदागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त एव सभ्यास्तत्रासन् प्रेक्षकाश्चाभवन् स्म ते।  
@@ -724,6 +819,11 @@ Indeed, as regards the parties engaged in that game of battle, either victory or
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रणमूर्धनियल्लि निंतिरुव नम्मवरु मत्तु पांडवर नडुवॆ अवरिब्बर विजय अथवा पराजयद कुरिताद द्यूतवु प्रारंभवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -750,6 +850,11 @@ Indeed, as regards the parties engaged in that game of battle, either victory or
 Those two then, Karna and Arjuna, for victory or the reverse, began the match between ourselves and the Pandavas both standing on the field of battle. Skilled in fight, the two heroes, O monarch, in that encounter, became highly enraged with each other and wished to slay each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! समरदल्लि आ इब्बरु युद्धशालिगळू अन्योन्यरॊडनॆ कुपितरागि अन्योन्यरन्नु जयिसलु बयसि ऎदुराळिगळागि निंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तु स्थितौ महाराज समरे युद्धशालिनौ।  
@@ -773,6 +878,11 @@ Those two then, Karna and Arjuna, for victory or the reverse, began the match be
 <details><summary>Ganguli</summary>
 
 Desiring to take each other's life, like Indra and Vritra, O lord, they faced each other like two mighty comets of terrible form.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्र-वृत्ररंतॆ अवरिब्बरू अन्योन्यरन्नु प्रहरिसलु उत्सुकरागिद्दरु. धूमग्रहगळाद महा राहु-केतुगळंतॆ भयंकर रूपगळन्नु तळॆदिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -806,6 +916,11 @@ Desiring to take each other's life, like Indra and Vritra, O lord, they faced ea
 Then in the sky, differences and disputes, accompanied with revilings, arose among the creatures there, O bull of Bharata's race, on the subject of Karna and Arjuna. All the inhabitants of the world, O sire, were heard to differ amongst themselves.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! मारिष! आग अंतरिक्षदल्लिद्दवरल्लि कर्णार्जुनरल्लि यारु विजयिगळागुवरॆन्नुव विषयदल्लि विवादगळू भिन्नाभिप्रायगळू उंटागलु अवर भिन्न अभिप्रायद मातुगळू सर्वलोकगळिगू सर्व दिक्कुगळल्लियू केळिबरुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्तरिक्षे साक्षेपा विवादा भरतर्षभ।  
@@ -830,6 +945,11 @@ Then in the sky, differences and disputes, accompanied with revilings, arose amo
 <details><summary>Ganguli</summary>
 
 The gods, the Danavas, the Gandharvas, the Pishacas, the Snakes, the Rakshasas, adopted opposite sides in that encounter between Karna and Arjuna. The welkin, O monarch, with all the stars, became anxious on Karna's account, while the wide earth became so on Partha's account, like the mother for her son. The rivers, the seas, the mountains, O best of men, the trees, the deciduous plants and herbs, took the side of the diadem-decked Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णार्जुनर आ समागमदल्लि देव-दानव-गंधर्वरू पिशाच-उरग-राक्षसरू ऒंदॊंदु पक्षवन्नु हिडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -859,6 +979,11 @@ The gods, the Danavas, the Gandharvas, the Pishacas, the Snakes, the Rakshasas, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नक्षत्रगळॊंदिगॆ नभवु व्यग्रळागि कर्णन पक्षवन्नु वहिसिदळु. मातॆयंतिद्द विशाल भूमियु मग पार्थन पक्षवन्नु वहिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यौरासीत् सूतपुत्रस्य पक्षे मातेव धिष्ठिता ॥ ३८ ॥  
@@ -884,6 +1009,11 @@ The gods, the Danavas, the Gandharvas, the Pishacas, the Snakes, the Rakshasas, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम! सागर-सरित्तुगळू, गिरिगळू, वृक्ष-औषधगळू किरीटियन्नु आश्रयिसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -914,6 +1044,11 @@ The gods, the Danavas, the Gandharvas, the Pishacas, the Snakes, the Rakshasas, 
 <details><summary>Ganguli</summary>
 
 The Asuras, Yatudhanas, the Guhyakas, O scorcher of foes, and ravens and other rangers of the sky, sided with Karna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! असुररू, यातुधानरू, गुह्यकरू, खेचररू, पक्षिगळू कर्णन पक्षवन्नु सेरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -951,6 +1086,11 @@ The Asuras, Yatudhanas, the Guhyakas, O scorcher of foes, and ravens and other r
 <details><summary>Ganguli</summary>
 
 All the gems and precious jewels, the four Vedas with the histories as the fifth, the Upavedas, the Upanishads, with all their mysteries, and the compilations, and Vasuki, and Citrasena, and Takshaka, and Upatakshaka, and all the mountains, and all the offspring of Kadru with their children, all the great snakes endued with poison, and the Nagas, took the side of Arjuna. Airavata and his children, the offspring of Surabhi, the offspring of Vaisali, and the Bhogins sided with Arjuna. The smaller snakes all sided with Karna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रत्नगणिगळु, सर्व वेद-आख्यान-पंचमगळू, रहस्यगळु मत्तु संग्रहगळॊंदिगॆ समस्त वेद-उपनिषत्तुगळू, वासुकि, चित्रसेन, तक्षक, उपतक्षक, पर्वतगळु, कद्रुविन सर्प पीळिगॆगळु, महारोषवुळ्ळ विषयुक्त नागगळु अर्जुनन पक्षवन्नु सेरिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -996,6 +1136,13 @@ All the gems and precious jewels, the four Vedas with the histories as the fifth
 Wolves and wild stags and all kinds of auspicious animals and birds were, O king, for victory to Partha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऐरावतरु, सौरभेयरु, हॆडॆगळुळ्ळ वैशालेयरु अर्जुनन पक्षदवरादरु. क्षुद्र सर्पगळु कर्णन पक्षक्कॆ सेरिदवु.
+
+राजन्! ईहामृगगळु, व्यालमृगगळु, मंगळसूचक मृगळु, पक्षिगळु ऎल्लवू पार्थन विजयवन्नु बयसि अवन पक्षवन्ने सेरिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईहामृगा व्यालमृगा माङ्गल्याश्च मृगद्विजाः ॥ ४५ ॥  
@@ -1035,6 +1182,11 @@ Wolves and wild stags and all kinds of auspicious animals and birds were, O king
 The Vasus, the Maruts, the Sadhyas, the Rudras, the Vishvedevas and the Ashvinis, and Agni and Indra and Soma and Pavana, and the ten points of the compass, became the partisans of Dhananjaya, while all the Adityas sided with Karna. The vaishyas, the shudras, the Sutas, and those castes that were of a mixed origin, all, O king, adopted the side of Radha's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वसुगळु, मरुतरु, साध्यरु, रुद्ररु, विश्वेदेवरु, अश्विनिगळु, अग्नि-इंद्ररु, सोम, पवन मत्तु हत्तु दिक्कुगळु धनंजयन पक्षवन्नु सेरिदरु. आदरॆ आदित्यरु कर्णन पक्षदवरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसवो मरुतः साध्या रुद्रा विश्वेऽश्विनौ तथा ॥ ४६ ॥  
@@ -1072,6 +1224,11 @@ The Vasus, the Maruts, the Sadhyas, the Rudras, the Vishvedevas and the Ashvinis
 <details><summary>Ganguli</summary>
 
 The celestials, however, with the pitris, and with all that were numbered with them as also with their followers, and Yama and Vaishravana and Varuna were on the side of Arjuna. The brahmanas, the kshatriyas, the sacrifices, and those gifts called dakshinas, were for Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृगळॊंदिगॆ देवतॆगळु गणगळॊंदिगॆ अर्जुनन कडॆयवरादरु. यम, वैश्रवण, वरुणरू अर्जुनन कडॆयवरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1136,6 +1293,11 @@ The pretas, and pishacas, many carnivorous animals and birds, the rakshasas with
 <details><summary>Ganguli</summary>
 
 The gandharvas headed by Tumvuru, O king, were on the side of Arjuna. With the offspring of Pradha and Mauni, the several classes of gandharvas and apsaras, and many wise sages, having for their vehicles wolves and stags and elephants and steeds and cars and foot, and clouds and the wind, came there for witnessing the encounter between Karna and Arjuna.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! देव-ब्रह्मर्षि-नृपर्षिगणगळु पांडवन कडॆयायितु. हागॆये तुंबुरु प्रमुख गंधर्वरू, मौनेयरॊंदिगॆ प्रावेयरू, गंधर्वाप्सर गणगळू अर्जुनन कडॆयवरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1280,6 +1442,11 @@ The gandharvas headed by Tumvuru, O king, were on the side of Arjuna. With the o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तोळगळॊंदिगॆ हुलिये मॊदलाद दुष्टप्राणिगळू, रथ-पदातिगळू, मेघ-वायुगळन्नु वाहनवन्नागिसिकॊंड मनीषिगळू कर्णार्जुनर आ समागमवन्नु नोडलु सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईहामृगाः पक्षिगणा द्विपाश्वरथपत्तिभिः ।  
@@ -1312,6 +1479,11 @@ The gandharvas headed by Tumvuru, O king, were on the side of Arjuna. With the o
 <details><summary>Ganguli</summary>
 
 The gods, the danavas, the gandharvas, the nagas, the yakshas, the birds, the great rishis versed in the Vedas, the pitris that subsist upon the gifts called svadha, and asceticism and the sciences, and the (celestial) herbs with diverse virtues, came, O monarch, and took up their stations in the welkin, making a great noise.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! देव-दानव-गंधर्वरू, नाग-यक्ष-पक्षिगळू, वेदविद महर्षिगळू, स्वधाभुज पितृगळू, नानारूपगळल्लिद्द तपस्सु, विद्यॆ, औषधिगळू अंतरिक्षदल्लि नॆरॆदु आनंदिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1347,6 +1519,11 @@ The gods, the danavas, the gandharvas, the nagas, the yakshas, the birds, the gr
 <details><summary>Ganguli</summary>
 
 Brahman, with the regenerate rishis and the Lords of creatures, and Bhava himself on his car, came to that part of the welkin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षिगळॊडनॆ प्रजापति ब्रह्मनु भवनॊंदिगॆ दिव्य यानदल्लि आ प्रदेशक्कॆ आगमिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1601,6 +1778,11 @@ Beholding the Self-born Lord of Creation (viz., Brahman), the gods urged him, sa
 O Selfborn one, say but the word, let the success of these two be equal."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयंभु प्रजापतियु बंदुदन्नु नोडि देवतॆगळु “देव! निनगॆ नमस्कार! ई ऎब्बरु नरसिंहरल्लि विजयवु समनागिरलि!’ ऎन्नलु अदन्नु केळिद मघवनु पितामहनिगॆ नमस्करिसि “कर्णार्जुनर विनाशदिंद अखिल जगत्तन्नू नाशपडिसदिरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदुपश्रुत्य मघवा प्रणिपत्य पितामहम् ॥ ६६ ॥  
@@ -1630,6 +1812,11 @@ O Selfborn one, say but the word, let the success of these two be equal."
 <details><summary>Ganguli</summary>
 
 Hearing these words, Maghavat, bowing down unto the Grandsire, represented this unto that god of gods, that foremost one of all intelligent beings, saying, "Formerly it was said by thy holy self that the two Krishnas are always sure to win victory. Let it be (now) as thou then saidest. Be gratified with me, O holy one!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयंभो! निनगॆ नमस्कार! इवरिब्बर विजयवू समवागिरलि ऎंदु हेळु! नीनु हेळिदंतॆये आगलि. निनगॆ नमस्कार! भगवन्! नन्न मेलॆ प्रसीदनागु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1663,6 +1850,11 @@ Hearing these words, Maghavat, bowing down unto the Grandsire, represented this 
 <details><summary>Ganguli</summary>
 
 At this, Brahman and Isana replied unto the chief of the celestials, saying, 'The victory of the high-souled Vijaya is certain, of that Savyasaci who gratified the eater of sacrificial libations in the forest of Khandava and who, coming to heaven, rendered assistance to thee, O Sakra!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ब्रह्मेशनु त्रिदशेश्वरनिगॆ ई मातन्नाडिदनु: “महात्म विजयनिगे विजयवॆन्नुवुदु निश्चितवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1782,6 +1974,11 @@ He must always be victorious, without doubt.
 He by whom the high-souled and holy god having the bull on his standard was gratified, why should not he, O thou of a hundred eyes, be victorious,--he, that is, who hath for the driver of his car that Lord of the universe, Vishnu himself?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु मनस्वि. बलशालि. शूर. अस्त्रगळन्नु कलितिद्दानॆ मत्तु तपोधननु. आ महातेजस्वियु धनुर्वेदवन्नु संपूर्णवागि धरिसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य चक्रे स्वयं विष्णुः सारथ्यं जगतः प्रभुः।  
@@ -1852,6 +2049,11 @@ Possessed of great energy of mind and great strength, Partha is a hero, accompli
 When the two Krishnas are excited with wrath, they show regard for nothing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई महात्मनु आगबहुदन्नू अतिक्रमिसबल्लनु. इवनेनादरू आगुवंथहुदन्नु अतिक्रमिसिदरॆ लोकगळ नाशवु निश्चितवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिक्रमेच्च माहात्म्याद् दिष्टमप्यर्थपर्ययम् ।  
@@ -1880,6 +2082,11 @@ When the two Krishnas are excited with wrath, they show regard for nothing.
 <details><summary>Ganguli</summary>
 
 These two bulls among beings are the Creators of all real and unreal things.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई कृष्णरिब्बरु क्रुद्धरादरॆ लोकदल्लि याव व्यवस्थॆयू उळियुवुदिल्ल. शोभिसुत्तिरुव इवरिब्बरु पुरुषर्षभरू सततवागि सृष्टिसुत्तिरुत्तारॆ. इवरु पुराणराद नरनारायण ऋषिसत्तमरु. इवरु यार नियंत्रणक्कू ऒळपडदवरु. निर्भीतराद ई परंतपरु ऎल्लवन्नू नियंत्रिसुववरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1966,6 +2173,11 @@ All the gods and all creatures walk behind them. The entire universe exists in c
 Let him, with Drona and Bhishma, be worshipped in heaven, for Vikartana's son is brave and is a hero.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर शूर पुरुषर्षभ वैकर्तन कर्णनु मुख्य लोकगळिगॆ होगलि. अवनु भीष्मनॊंदिगॆ वसुगळ लोकक्कागली अथवा द्रोणनॊंदिगॆ मरुतर लोकक्कागली होगलि अथवा नागलोकक्कागली होगलि! आदरॆ विजयवु कृष्णरिब्बरदागुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णो लोकानयं मुख्यानाप्नोतु पुरुषर्षभः।  
@@ -2014,6 +2226,11 @@ Let the victory, however, belong to the two Krishnas."
 <details><summary>Ganguli</summary>
 
 After those two foremost ones among the gods (Brahman and Isana), said so, the deity of a 1,000 eyes, worshipping those words of Brahman and Isana and saluting all creatures himself said, "Ye have heard what has been said by the two gods for the benefit of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवदेवरिब्बरू इदन्नु हेळलु सहस्राक्षनु सर्वभूतगळन्नू आमंत्रिसि हेळिदनु: “ब्रह्म-ईशानर शासनगळन्नु नीवु केळिदिरि. जगत्तिन हितक्कागि ई भगवंतरिब्बरू हेळिदंतॆये आगुत्तदॆ. अदल्लदे बेरॆ आगुवुदे इल्ल. आदुदरिंद नीवु निश्चिंतरागिरि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2068,6 +2285,13 @@ It will be even so and not otherwise. Stay ye then, with cheerful hearts."
 Hearing these words of Indra, all creatures, O sire, became filled with wonder and applauded, O king, that deity. The celestials then showered diverse kinds of fragrant flowers and blew their trumpets.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मारिष! राजन्! इंद्रन ई मातन्नु केळि सर्वभूतगळू विस्मितरागि कृष्णार्जुनरन्नु पूजिसतॊडगिदवु.
+
+देवतॆगळु अवर मेलॆ सुगंधद्रव्यगळन्नॆरचिदरु. नानारूपद पुष्पवृष्टियन्नु सुरिसिदरु. देवतूर्यगळन्नु बारिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति श्रुत्वेन्द्रवचनं सर्वभूतानि मारिष।  
@@ -2093,6 +2317,11 @@ Hearing these words of Indra, all creatures, O sire, became filled with wonder a
 <details><summary>Ganguli</summary>
 
 Indeed, the gods, the Danavas and the Gandharvas all waited there for witnessing that matchless single combat between those two lions among men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महारथिगळाद, श्वेतहयराद, युक्तकेतुगळागिद्द, महास्वनरागिद्द आ इब्बरु नरसिंहर द्वैरथयुद्धवन्नु नोडलु देव-दानव-गंधर्वरॆल्लरू नॆरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2151,6 +2380,11 @@ The two cars, O king, upon which Karna and Arjuna were stationed, had white stee
 And both had excellent standards, and both produced a loud rattle. Many foremost of heroes, approaching the brave Vasudeva and Arjuna as also Shalya and Karna, began each to blow his conch. The battle then commenced (between the two warriors), overwhelming all timid persons with fear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि सेरिद्द लोकवीररु प्रत्येक प्रत्येकवागि शंखगळन्नूदिदरु. भारत! वीरराद वासुदेव-अर्जुनरू, कर्ण-शल्यरू शंखगळन्नूदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समागता लोकवीराः शंखान् दध्मुः पृथक् पृथक्।  
@@ -2176,6 +2410,11 @@ And both had excellent standards, and both produced a loud rattle. Many foremost
 Fiercely they challenged each other like Sakra and Samvara.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शक्र-शंबररंतॆ अन्योन्यरॊडनॆ स्पर्धिसुत्तिद्द आ वीरर नडुवॆ हेडिगळन्नु नडुगिसबल्ल युद्धवु प्रारंभवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् भीरुसंत्रासकरं युद्धं समभवत्तदा।  
@@ -2195,6 +2434,11 @@ Fiercely they challenged each other like Sakra and Samvara.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परस्परररन्नु क्रोधदिंद नोडुत्तिरुव मालॆगळुळ्ळ अवर रथगळ मेलिद्द ऎरडु महाग्रहगळंथह ध्वजगळु शोभिसिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2221,6 +2465,11 @@ Fiercely they challenged each other like Sakra and Samvara.
 The standards of the two heroes, perfectly bright, looked exceedingly beautiful on their cars, like the planets Rahu and Ketu risen in the firmament at the time of the universal dissolution.
 
 The elephant's rope on Karna's banner, looking like a snake of virulent poison and made of jewels and gems and exceedingly strong and resembling the bow of Indra, looked resplendent (as it waved in the air).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्पदंतिद्द आनॆय हग्गद चिह्नॆयुळ्ळ, रत्नसारमयवागिद्द, दृढवागिद्द, पुरंधरन धनुस्सिनंतिद्द कर्णन ध्वजवु विराजिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2254,6 +2503,11 @@ The elephant's rope on Karna's banner, looking like a snake of virulent poison a
 That foremost of apes, again, belonging to Partha, with jaws wide open and terrible, and difficult of being gazed at, like the sun himself, inspired fear by his formidable teeth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थन कपिश्रेष्ठनादरो बायिकळॆदु कोरॆदाडॆगळिंद भयंकरनागि, सूर्यनु हेगो हागॆ नोडलू असाध्यनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कपिश्रेष्ठस्तु पार्थस्य व्यादितास्य इवान्तकः।  
@@ -2281,6 +2535,13 @@ That foremost of apes, again, belonging to Partha, with jaws wide open and terri
 The impetuous Ape on the standard of the wielder of Gandiva, becoming desirous of battle, rushed from his station and fell upon Karna's standard. Endued with great impetuosity, the Ape, darting forward, struck the elephant's rope with his nails and teeth, like Garuda falling upon a snake. Decked with rows of little bells, hard as iron, and resembling the fatal noose (in the hands of Yama or Varuna), the elephant's rope, filled with wrath, closed with the Ape. Thus in that fierce single combat between those two heroes, which was the result of what had been settled at the time of the match at dice, their standards first battled with each other.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवधन्विय ध्वजदल्लिद्द हनुमंतनु युद्धाभिलाषियागि कर्णध्वजवन्नेरि जोरागि गर्जिसिदनु.
+
+महावेगदिंद हारि आ कपियु आनॆयकक्षद ध्वजवन्नु गरुडनु सर्पवन्नु हेगो हागॆ उगुरुगळिंद परचि हल्लुगळिंद कच्चिहाकलु प्रारंभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युद्धाभिलाषुको भूत्वा ध्वजो गाण्डीवधन्वनः।  
@@ -2302,6 +2563,11 @@ The impetuous Ape on the standard of the wielder of Gandiva, becoming desirous o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+किंकिणिगळन्ने आभरणगळन्नागुळ्ळ कालपाशदंतिद्द उक्किन आनॆय कक्षवु संक्रुद्धवागि महाकपियन्नु आक्रमणिसितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2326,6 +2592,11 @@ The impetuous Ape on the standard of the wielder of Gandiva, becoming desirous o
 <details><summary>Ganguli</summary>
 
 Meanwhile the steeds of the one neighed at the steeds of the other.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरिब्बर नडुवॆ द्वैरथयुद्धद द्यूतवु नडॆयुत्तिरलु ध्वजगळॆरडु मत्तु अवर कुदुरॆगळु कुदुरॆगळॊडनॆ हेषारव माडि युद्धमाडुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2359,6 +2630,11 @@ Meanwhile the steeds of the one neighed at the steeds of the other.
 The lotus-eyed Keshava pierced Shalya with his keen glances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुंडरीकाक्षनु शल्यनन्नु तन्न सायकदंतह दृष्टियिंद हॊडॆयुत्तिद्दनु. अवनू कूड पुंडरीकाक्षनन्नु हागॆये नोडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हया हयानभ्यहेषन् स्पर्धमानाः परस्परम्।  
@@ -2382,6 +2658,11 @@ The lotus-eyed Keshava pierced Shalya with his keen glances.
 <details><summary>Ganguli</summary>
 
 The latter also cast similar glances at the former.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि वासुदेवने नयनसायकगळिंद शल्यनन्नु गॆद्दनु. कुंतीपुत्र धनंजयनू कूड कर्णनन्नु दृष्टियुद्धदल्लि गॆद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2413,6 +2694,11 @@ Vasudeva, however, vanquished Shalya with those glances of his, while Dhananjaya
 Then the Suta's son, smilingly addressing Shalya, said, "If Partha by any means slays me in battle today, tell me truly, O friend, what thou wilt do after that." Shalya answered, saying, "If thou art slain, I myself will slay both Krishna and Dhananjaya."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग सूतपुत्रनु मंदहासपूर्वकवागि मातनाडुत्ता शल्यनिगॆ हेळिदनु: “सखा! रणदल्लि पार्थनेनादरू नन्नन्नु संहरिसिदरॆ अदर नंतर नीनु एनु माडुत्तीयॆ? सत्यवन्ने ननगॆ हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णं चाप्यजयद् दृष्ट्या कुन्तीपुत्रो धनंजयः।  
@@ -2439,6 +2725,11 @@ Then the Suta's son, smilingly addressing Shalya, said, "If Partha by any means 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “कर्ण! रणदल्लि इंदु श्वेतवाहननु निन्नन्नु संहरिसिद्दे आदरॆ नानु एकरथनागि माधव-पांडवरिब्बरन्नू संहरिसुत्तेनॆ!””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2472,6 +2763,11 @@ Once more the ruler of the Madras said, "If, O Karna, the white steeded Arjuna s
 "Sanjaya continued, 'Arjuna also asked Govinda a similar question. Krishna, however, smiling, said unto Partha these words of grave import, "The Sun himself may fall down from his place, the Earth herself may split into a 1,000 fragments; fire itself may become cold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अदेरीति अर्जुननू कूड गोविंदनन्नु केळिदनु. आग जोरागि नक्कु कृष्णनिगॆ ई परमवचनवन्नित्तनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेव तु गोविन्दमर्जुनः प्रत्यभाषत।  
@@ -2497,6 +2793,11 @@ _संजय कहते हैं—_ राजन्! इसी प्रक
 Still Karna will not be able to slay thee, O Dhananjaya!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“दिवाकरनु तानिरुव स्थळदिंद च्युतनागि बीळबहुदु. महासागरवु बत्तिहोगबहुदु. अग्नियु शीतलनागबहुदु. आदरॆ कर्णनु धनंजयनन्नु संहरिसलारनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पतेद् दिवाकरः स्थानाच्छुष्येदपि महोदधिः।  
@@ -2516,6 +2817,11 @@ Still Karna will not be able to slay thee, O Dhananjaya!
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ लोकस्थितिये व्यत्यासहॊंदि हागेनादरू आगि होदरॆ नन्न ई तोळुगळिंदले युद्धदल्लि नानु कर्णनन्नू शल्यनन्नू संहरिसुत्तेनॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2540,6 +2846,11 @@ Still Karna will not be able to slay thee, O Dhananjaya!
 <details><summary>Ganguli</summary>
 
 If, however, any such occurrence takes place, know then that the destruction of the universe will be at hand.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णन ई मातन्नु केळि नगुत्ता कपिकेतन अर्जुननु अक्लिष्टकारिणि कृष्णनिगॆ उत्तरिसिदनु: “जनार्दन! ई कर्ण-शल्यरु ननगॆ कूड पर्याप्तरल्ल!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2569,6 +2880,11 @@ If, however, any such occurrence takes place, know then that the destruction of 
 As regards myself, I will, using my bare arms, slay both Karna and Shalya in battle." Hearing these words of Krishna, the ape-bannered Arjuna, smiling, replied unto Krishna who was never fatigued with exertion, saying, "Shalya and Karna, united together, are not a match for myself alone, O Janardana! Thou shalt today, O Krishna, behold Karna with his standard and banners with Shalya and his car and steeds, with his umbrella and armour and darts and shafts and bow, cut in pieces with my shafts in battle. Thou shalt today behold him with his car and steeds and darts and armour and weapons, reduced to dust like a tree in the forest crushed by a tusker. Today the widowhood of the wives of Radha's son is at hand. Verily, they must have in their (last night's) dreams seen signs of approaching evil, O Mahadeva! Verily, thou shalt today see the wives of Karna become widows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न शरगळिंद इंदु शल्य, रथ, कुदुरॆगळु, पताकॆ, ध्वज, च्छत्र, कवच, शक्ति-शर-कार्मुकगळॊडनॆ कर्णनु अनेक भागगळागि कत्तरिसिल्पडुवुदन्नु नीनु नोडुवॆयंतॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम तावदपर्याप्तौ कर्णशल्यौ जनार्दन।  
@@ -2590,6 +2906,11 @@ As regards myself, I will, using my bare arms, slay both Karna and Shalya in bat
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु इवनन्नु रथ-कुदुरॆ-शक्ति-कवच-आयुधगळॊंदिगॆ नाशपडिसदे हिंदॆ इवनु वैरदिंद कृष्णॆयन्नु नोडि हेगॆ नक्कनो अदर कोपवु शांतवागुवुदिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2673,6 +2994,11 @@ I cannot restrain my wrath at what was done before now by this fool of little fo
 Today, O Govinda, thou shalt behold Karna crushed by me like a tree with its load of flowers crushed by an infuriated elephant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंद! अरण्यदल्लि मदिसिद आनॆयु पुष्पितवाद दॊड्ड वृक्षवन्नु मथिसिबिडुवंतॆ कर्णनन्नु पुडिपुडि माडुवुदन्नु नीनु इंदु नोडुवियंतॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य द्रष्टासि गोविन्द कर्णमुन्मथितं मया।  
@@ -2696,6 +3022,11 @@ Today, O Govinda, thou shalt behold Karna crushed by me like a tree with its loa
 <details><summary>Ganguli</summary>
 
 Today, O slayer of Madhu, thou shalt, after Karna's fall, hear those sweet words, 'By good luck, O thou of Vrishni's race, victory hath been thine!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! जनार्दन! इंदु नीनु आ मधुर मातुगळन्नु केळुवॆ. इंदु नीनु अभिमन्युविन तायियन्नू निन्न तंदॆय तंगि कुंतियन्नू प्रहृष्टनागि संतविसुत्तीयॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2748,6 +3079,11 @@ Thou shalt today comfort the mother of Abhimanyu with a lighter heart for having
 Today thou shalt, O Madhava, comfort Krishna of tearful face and king Yudhishthira the just with words sweet as nectar."'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! इंदु नीनु अमृतकल्पवाद मातुगळिंद कण्णीरुतुंबिद कृष्णॆयन्नू, धर्मराज युधिष्टिरनन्नू संतविसुत्तीयॆ!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य बाष्पमुखीं कृष्णां सान्त्वयिष्यसि माधव।  
@@ -2757,6 +3093,11 @@ Today thou shalt, O Madhava, comfort Krishna of tearful face and king Yudhishthi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘माधव! आज आप मुखपर आँसुओंकी धारा बहानेवाली द्रुपदकुमारी कृष्णा तथा पाण्डुनन्दन युधिष्ठिरको अमृतके समान मधुर वचनोंद्वारा सान्त्वना प्रदान करेंगे’॥११७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि कर्णपर्वदल्लि कर्णार्जुनसमागमे द्वैरथ ऎन्नुव अरवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

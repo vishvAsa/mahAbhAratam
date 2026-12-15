@@ -20,6 +20,11 @@ title_full = "161 भीमसेनको राक्षसके पास �
 
 भीमसेनको राक्षसके पास भेजनेके विषयमें युधिष्ठिर और कुन्तीकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुंतिय योजनॆयन्नु केळि युधिष्ठिरनु तन्न असंतोषवन्नु व्यक्तपडिसुवुदु (1-11). कुंतियु तानु माडलिच्छिसिरुवुदर कारणवन्नु तिळिसिदाग युधिष्ठिरनु ऒप्पिकॊळ्ळुवुदु (12-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "161 भीमसेनको राक्षसके पास �
 (Vaka-vadha Parva continued)
 
 "Vaisampayana said, 'After Bhima had pledged himself to accomplish the task, saying, 'I will do it,' the Pandavas, O Bharata, returned home with the alms they had obtained during the day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! माडुत्तेनॆ ऎंदु भीमनु प्रतिज्ञॆयन्नित्त नंतर भिक्षॆयन्नु तॆगॆदुकॊंडु ऎल्ल पांडवरू मरळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,11 @@ Then Yudhishthira, the son of Pandu from Bhima's countenance alone, suspected th
 "Yudhishthira said, 'What rash act hast thou done, O mother!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्र युधिष्ठिरनु भीमन तोरिकॆयिंदले एनो रहस्यविदॆयॆंदु तिळिदुकॊंडु तन्न तायि ऒब्बळन्ने कूरिसिकॊंडु प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकारेणैव तं ज्ञात्वा पाण्डुपुत्रो युधिष्ठिरः।  
@@ -98,6 +113,11 @@ Then Yudhishthira, the son of Pandu from Bhima's countenance alone, suspected th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भीमपराक्रमि भीमनु एनन्नु माडलु उत्सुकनागिद्दानॆ? अवनु एनन्नो माडलु बयसुत्तिद्दानॆ मत्तु अदक्कॆ निन्न अनुमतियिद्दंतिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -136,6 +156,11 @@ _युधिष्ठिर बोले—_ माँ! ये भयंकर 
 It is difficult of being performed and almost amounteth to suicide!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “नन्न हेळिकॆयंतॆ ई परंतपनु ब्राह्मणनिगागि ऒंदु महाकार्यवन्नु माडि ई नगरवन्नु बिडुगडॆमाडलिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ममैव वचनादेष करिष्यति परंतपः।  
@@ -171,6 +196,11 @@ _कुन्तीने कहा—_ बेटा! शत्रुओंक�
 The learned never applaud the abandonment of one's own child.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “इदॆंतह तीक्ष्ण दुष्कर साहस कार्यवन्नॆसगिदॆ! साधुगळु पुत्र परित्यागवन्नु प्रशंसिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिदं साहसं तीक्ष्णं भवत्या दुष्करं कृतम्।  
@@ -190,6 +220,11 @@ _युधिष्ठिरने कहा—_ माँ! आपने यह 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+परसुतन सलुवागि स्वसुतनन्नु त्यजिसलु हेगॆ इच्छिसुवॆ? निन्न पुत्रन त्यागगैदु नीनु लोकावृत्तिय विरुद्ध नडॆयुत्तिद्दीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -214,6 +249,11 @@ _युधिष्ठिरने कहा—_ माँ! आपने यह 
 <details><summary>Ganguli</summary>
 
 Why dost thou, O mother, wish to sacrifice thy own child for the sake of another's?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन बाहुगळ आश्रयवन्ने हॊंदि नावॆल्लरू सुख निद्दॆयन्नु माडबल्लॆवु मत्तु कॆट्टजनरिंद अपहृत राज्यवन्नु पुनः हिंदॆ तॆगॆदुकॊळ्ळुवुदक्कू इवने सहायमाडुववनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +281,11 @@ Why dost thou, O mother, wish to sacrifice thy own child for the sake of another
 Thou hast, O mother, by this abandonment of thy child, acted not only against the course of human practices but also against the teachings of the Vedas, That Bhima, relying on whose arms we sleep happily in the night and hope to recover the kingdom of which we have been deprived by the covetous son of Dhritarashtra, that hero of immeasurable energy, remembering whose prowess Duryodhana and Sakuni do not sleep a wink during the whole night and by whose prowess we were rescued from the palace of lac and various other dangers, that Bhima who caused the death of Purochana, and relying on whose might we regard ourselves as having already slain the sons of Dhritarashtra and acquired the whole earth with all her wealth, upon what considerations, O mother, hast thou resolved upon abandoning him?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अमितौजसन वीर्यदिंदागि दुर्योधननू चिंतॆगॊळगागुत्तानॆ मत्तु अवनिंदागि शकुनियू सेरि ऎल्लरू दुःखदिंद निद्दॆ माडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य दुर्योधनो वीर्यं चिन्तयन्नमितौजसः।  
@@ -260,6 +305,11 @@ Thou hast, O mother, by this abandonment of thy child, acted not only against th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ वीरन धैर्यदिंदले नावु जतुगृह मत्तु इतर आपत्तुगळिंद तप्पिसिकॊंडॆवु मत्तु पुरोचननु सत्तुहोद.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -282,6 +332,13 @@ Thou hast, O mother, by this abandonment of thy child, acted not only against th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन धैर्यद आसरॆयल्लिये नावु धृतराष्ट्रजरन्नु कॊंदु ई वसुपूर्णॆ वसुंधरॆयन्नु पडॆयुत्तेवॆ ऎंदु अंदुकॊंडिद्देवॆ.
+
+इंथ अवनन्नु परित्यागमाडबेकॆंबुदु निन्न बुद्धिगॆ हेगादरू बंदितु? दुःखदिंद निन्न बुद्धियु तॊळॆदु होगि बुद्धियिल्लदवळंतॆ आगिल्ल तानॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +367,11 @@ Thou hast, O mother, by this abandonment of thy child, acted not only against th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “युधिष्ठिर! वृकोदरन विषयदल्लि संतापपडबेड. नानु बुद्धि दौर्बल्यदिंद ई निश्चयवन्नु तॆगॆदुकॊंडिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर न संतापस्त्वया कार्यो वृकोदरे।  
@@ -331,6 +393,11 @@ _कुन्तीने कहा—_ युधिष्ठिर! तुम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! ई विप्रन मनॆयल्लि नावु सुखवागि वासिसुत्तिद्देवॆ. मगू! अदक्कॆ प्रतिक्रियॆयागि नानु इदन्नु परिगणिसुत्तिद्देनॆ. इंथह पुरुषनिगॆ ऎष्टु माडिदरू साकागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +425,11 @@ _कुन्तीने कहा—_ युधिष्ठिर! तुम�
 <details><summary>Ganguli</summary>
 
 Hast thou been deprived of thy reason?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जतुगृहदल्लि भीमन महा विक्रांत मत्तु हिडिंबन वधॆयन्नु नोडि ननगॆ वृकोदरनल्लि विश्वासवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +463,11 @@ Hast thou been deprived of thy reason?
 Hath thy understanding been clouded by the calamities thou hast undergone?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमन बाहुगळ बलवु आनॆगळ ऒंदु दॊड्ड गुंपिगॆ समनागिदॆ. अदे बाहुगळिंद आनॆगळंतिरुव प्रतियॊब्ब निम्मॆल्लरन्नू वारणावतदिंद हॊत्तु तंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बाह्वोर्बलं हि भीमस्य नागायुतसमं महत्।  
@@ -419,6 +496,11 @@ Hath thy understanding been clouded by the calamities thou hast undergone?'
 <details><summary>Ganguli</summary>
 
 "On hearing these words of her son, Kunti said, 'O Yudhishthira, thou needst not be at all anxious on account of Vrikodara. I have not come to this resolve owing to any weakness of understanding.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृकोदरनष्टु बलशालियादवनु बेरॆ यारू इदक्कॆ मॊदलू इरलिल्ल इन्नुमुंदॆयू इरुवुदिल्ल. अवनु युद्धदल्लि श्रेष्ठ यारन्नू, स्वयं वज्रधरनन्नू ऎदुरिसबल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -452,6 +534,11 @@ Hath thy understanding been clouded by the calamities thou hast undergone?'
 Respected by him, and with our sorrows assuaged, we have, O son, been living in the house of this Brahmana, unknown to the sons of Dhritarashtra. For requiting, O son, that Brahmana, I have resolved to do this. He, indeed, is a man upon whom good offices are never lost. The measure of his requital becometh greater than the measure of the services he receiveth. Beholding the prowess of Bhima on the occasion of (our escape from) the house of lac, and from the destruction also of Hidimva, my confidence in Vrikodara is great. The might of Bhima's arms is equal unto that of ten thousand elephants.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन देहवु ऎष्टु गट्टियिदॆयॆंदरॆ - हिंदॆ हुट्टिद कॆलवे समयदल्लि अवनु नन्न तॊडॆयिंद पर्वतद कॆळगॆ बिद्दाग अवनु तन्न देहदिंद शिलॆयन्नु ऒडॆदु पुडिमाडिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातमात्रः पुरा चैव ममाङ्कात् पतितो गिरौ।  
@@ -475,6 +562,11 @@ Respected by him, and with our sorrows assuaged, we have, O son, been living in 
 <details><summary>Ganguli</summary>
 
 It was, therefore, that he succeeded in carrying you all, each heavy as an elephant, from Varanavata. There is no one on earth equal unto Bhima in might; he may even overcome that foremost of warriors, the holder of the thunderbolt himself. Soon after his birth he fell from my lap on the breast of the mountain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडव! भीमन बलवन्नु नॆनपिसिकॊंड नानु संपूर्ण प्रज्ञॆयल्लिद्दॆ. आदुदरिंदले नानु ई ब्राह्मणनिगॆ प्रतीकारवन्नु माडलु मनस्सुमाडिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -507,6 +599,11 @@ It was, therefore, that he succeeded in carrying you all, each heavy as an eleph
 By the weight of his body the mass of stone on which he fell down broke in pieces. From this also, O son of Pandu, I have come to know Bhima's might. For this reason have I resolved to set him against the Brahmana's foe. I have not acted in this from foolishness or ignorance or from motive of gain. I have deliberately resolved to do this virtuous deed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु नानु लोभ अथवा अज्ञान अथवा मोहदिंद निर्धरिसलिल्ल. बुद्दिपूर्वकवागि धर्म पूरकवागिये नानु इदन्नु निश्चयिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेदं लोभान्न चाज्ञानान्न च मोहाद् विनिश्चितम्।  
@@ -530,6 +627,11 @@ By the weight of his body the mass of stone on which he fell down broke in piece
 <details><summary>Ganguli</summary>
 
 By this act, O Yudhishthira, two objects will be accomplished; one is a requital of the services rendered by the Brahmana and the other is the acquisition of high religious merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई रीतियल्लि ऎरडु उद्देशगळन्नु पूरैसबहुदु: नम्म वसतिगॆ प्रतीकार मत्तु अति दॊड्ड धर्मवन्नु पालिसुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -560,6 +662,11 @@ By this act, O Yudhishthira, two objects will be accomplished; one is a requital
 <details><summary>Ganguli</summary>
 
 It is my conviction that the Kshatriya who rendereth help unto a Brahmana in anything acquireth regions of bliss hereafter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनिगॆ यावुदे विषयदल्लि यावुदे रीतियल्लि सहायवन्नु माडुव क्षत्रियनिगॆ शुभ लोकगळु प्राप्तवागुत्तवॆ ऎंदु केळिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -593,6 +700,11 @@ It is my conviction that the Kshatriya who rendereth help unto a Brahmana in any
 So also a Kshatriya who saveth the life of a Kshatriya achieveth that great fame in this world as in the other. A Kshatriya rendering help unto a Vaisya also on this earth certainly acquires world-wide popularity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नॊब्ब क्षत्रियनन्नु साविनिंद बिडुगडॆमाडिद क्षत्रियनिगॆ विपुल कीर्ति मत्तु लोकगळु इल्लि मत्तु परदल्लि दॊरॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियस्यैव कुर्वाणः क्षत्रियो वधमोक्षणम्।  
@@ -612,6 +724,11 @@ So also a Kshatriya who saveth the life of a Kshatriya achieveth that great fame
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि वैश्यनिगॆ सहायमाडुव क्षत्रियनु कूड सर्व लोकगळल्लि प्रजॆगळ प्रीतियन्नु अनुभविसुत्तानॆ ऎन्नुवुदु सत्य.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -638,6 +755,11 @@ So also a Kshatriya who saveth the life of a Kshatriya achieveth that great fame
 One of the kingly tribe should protect even the Sudra who cometh to him for protection. If he doeth so, in his next life he receiveth his birth in a royal line, commanding prosperity and the respect of other kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शरणार्थियागि बंद शूद्रनन्नु बिडुगडॆ माडिद राजनु राजसत्कृतनागि श्रीमंत कुलदल्लि जन्मवन्नु ताळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूद्रं तु मोचयेद् राजा शरणार्थिनमागतम्।  
@@ -661,6 +783,11 @@ One of the kingly tribe should protect even the Sudra who cometh to him for prot
 <details><summary>Ganguli</summary>
 
 O scion of Puru's race, the illustrious Vyasa of wisdom acquired by hard ascetic toil told me so in bygone days. It is therefore, that I have resolved upon accomplishing this.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवनंदन! ई रीति आ भगवान् व्यासनु हिंदॆ हेळुत्तिद्दनु. इदु निजवागियू विवेकद मातुगळु. आदुदरिंद नानु इदन्नु माडलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

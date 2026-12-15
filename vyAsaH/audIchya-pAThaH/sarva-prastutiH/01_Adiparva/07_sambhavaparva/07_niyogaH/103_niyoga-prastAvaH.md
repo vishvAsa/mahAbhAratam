@@ -18,6 +18,11 @@ title_full = "103 सत्यवतीका भीष्मसे राज्
 
 सत्यवतीका भीष्मसे राज्यग्रहण और संतानोत्पादनके लिये आग्रह तथा भीष्मके द्वारा अपनी प्रतिज्ञा बतलाते हुए उसकी अस्वीकृति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कुलसंतानक्कागि संतापदिंद सत्यवतियु विचित्रवीर्यन विधवॆयरन्नु कूडुवंतॆ भीष्मनल्लि केळिकॊळ्ळुवुदु (1-11). भीष्मनु तन्न प्रतिज्ञॆयन्नु मुरियुवुदिल्लवॆंदू, कुलसंतानक्कॆ बेरॆ मार्गगळिवॆयॆंदू हेळुवुदु (12-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -43,6 +48,15 @@ title_full = "103 सत्यवतीका भीष्मसे राज्
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'The unfortunate Satyavati then became plunged in grief on account of her son. And after performing with her daughters-in-law the funeral rites of the deceased, consoled, as best she could, her weeping daughters-in-law and Bhishma, that foremost of all wielders of weapons. And turning her eyes to religion, and to the paternal and maternal lines (of the Kurus), she addressed Bhishma and said 'The funeral cake, the achievements, and the perpetuation of the line of the virtuous and celebrated Santanu of Kuru's race, all now depend on thee. As the attainment of heaven is inseparable from good deeds, as long life is inseparable from truth and faith, so is virtue inseparable from thee. O virtuous one, thou art well-acquainted, in detail and in the abstract, with the dictates of virtue, with various Srutis, and with all the branches of the Vedas; know very well that thou art equal unto Sukra and Angiras as regards firmness in virtue, knowledge of the particular customs of families, and readiness of inventions under difficulties. Therefore, O foremost of virtuous men, relying on thee greatly, I shall appoint thee in a certain matter. Hearing me, it behoveth thee to do my bidding. O bull among men, my son and thy brother, endued with energy and dear unto thee, hath gone childless to heaven while still a boy. These wives of thy brother, the amiable daughters of the ruler of Kasi, possessing beauty and youth, have become desirous of children. Therefore, O thou of mighty arms, at my command, raise offspring on them for the perpetuation of our line. It behoveth thee to guard virtue against loss. Install thyself on the throne and rule the kingdom of the Bharatas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! मॊम्मक्कळन्नु बेडुत्तिद्द दीन, कृपण सत्यवतियु तन्न सॊसॆयरन्नु कूडि मगन कर्मगळन्नु नॆरवेरिसिदळु.
+
+धर्म, पितृवंश मत्तु मातृवंशगळ कुरितु योचिसिद आ मानिनियु महाभाग गांगेयनिगॆ हेळिदळु:
+
+“धर्मनित्य शंतनु मत्तु यशस्वि कौरव्यन पिंड, कीर्ति मत्तु संतानवु निन्नन्नवलंबिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -87,6 +101,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शुभकर्मवन्नु माडुवुदरिंद स्वर्गोपगमनवु ऎष्टु खंडितवो, सत्यदिंद दीर्घायुस्सु ऎष्टु खंडितवो अष्टे निन्निंद धर्मवू कूड खंडित.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा कर्म शुभं कृत्वा स्वर्गोपगमनं ध्रुवम्।  
@@ -110,6 +129,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Wed thou duly a wife. Plunge not thy ancestors into hell.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मज्ञ! नीनु धर्मवन्नु पूर्तियागि मत्तु बिडिबिडियागि अरितिरुवॆ. विविध शृति-वेदगळॆल्लवन्नू तिळिदिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +166,11 @@ Wed thou duly a wife. Plunge not thy ancestors into hell.'
 "Vaisampayana continued, 'Thus addressed by his mother and friends and relatives, that oppressor of foes, the virtuous Bhishma, gave this reply conformable to the dictates of virtue, 'O mother, what thou sayest is certainly sanctioned by virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्नल्लि नानु शुक्र आंगिरसरल्लिरुव धार्मिक नडवळिकॆ, कुलाचार दृष्टि, मत्तु कष्टदल्लि परिहार इवॆल्लवन्नू कंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यवस्थानं च ते धर्मे कुलाचारं च लक्षये।  
@@ -161,6 +190,11 @@ Wed thou duly a wife. Plunge not thy ancestors into hell.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्न दुःखगळन्नु होगलाडिसबल्लॆ ऎन्नुव नंबिकॆयिंद धर्मवादिगळल्लि श्रेष्ठ निन्नल्लि नानु ऒंदु कार्यवन्नु वहिसुत्तेनॆ. अदन्नु केळि माडिकॊडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +230,15 @@ Wed thou duly a wife. Plunge not thy ancestors into hell.'
 But thou knowest what my vow is in the matter of begetting children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न मग निन्न भ्रात वीर्यवंतनु निनगॆ बहु प्रियनागिद्दनु. पुरुषर्षभ! मक्कळिल्लदॆ बाल्यदल्लिये अवनु स्वर्गवन्नु सेरिदनु.
+
+भारत! रूपयौवनसंपन्न शुभांगि निन्न तम्मन राणियराद काशिराजसुतॆयरु पुत्ररन्नु बयसुत्तारॆ.
+
+महाभाग! कुलसंतानक्कागि अवरल्लि मक्कळन्नु पडॆ. इदन्नु नन्न हेळिकॆयंतॆ धर्मवॆंदु तिळिदु माडिकॊडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम पुत्रस्तव भ्राता वीर्यवान् सुप्रियश्च ते।  
@@ -223,6 +266,11 @@ But thou knowest what my vow is in the matter of begetting children.
 <details><summary>Ganguli</summary>
 
 Thou knowest also all that transpired in connection with thy dower.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राज्याभिषेकवन्नु माडिकॊंडु भारतदेशवन्नु आळु. धर्मपूर्वक मदुवॆयागु. निन्न पितामहरु मुळुगिहोगदंतॆ नोडिको.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -255,6 +303,11 @@ Thou knowest also all that transpired in connection with thy dower.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न तायि सहृदयियिंद ई मातुगळन्नु केळिद परंतप धर्मात्मनु ई धार्मिक उत्तरवन्नित्तनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथोच्यमानो मात्रा स सुहृद्भिश्च परंतपः।  
@@ -281,6 +334,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 O Satyavati, I repeat the pledge I once gave, viz., I would renounce three worlds, the empire of heaven, anything that may be greater than that, but truth I would never renounce.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“तायि! नीनु हेळिद्दुदु परम धर्म ऎन्नुवुदरल्लि संशयवे इल्ल. आदरू नानु मक्कळन्नु पडॆयुवुदिल्ल ऎंदु कैगॊंड परम प्रतिज्ञॆयू निनगॆ तिळिदिदॆ. निन्न वधुशुल्कवन्नु कॊडुव समयदल्लि नडॆदुदॆल्लवू निनगॆ तिळिदे इदॆ. सत्यवति! अंदिन सत्यवन्ने इंदु नानु पुनः हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +377,11 @@ O Satyavati, I repeat the pledge I once gave, viz., I would renounce three world
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु त्रैलोक्यवन्नु, राज्यवन्नु, देवतॆगळन्नु, अथवा इवॆल्लक्कू अधिकवादद्दन्नु परित्यजिसियेनु. आदरॆ सत्यवन्नु ऎंदू परित्यजिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परित्यजेयं त्रैलोक्यं राज्यं देवेषु वा पुनः।  
@@ -342,6 +405,11 @@ O Satyavati, I repeat the pledge I once gave, viz., I would renounce three world
 <details><summary>Ganguli</summary>
 
 The earth may renounce its scent, water may renounce its moisture, light may renounce its attribute of exhibiting forms, air may renounce its attribute of touch, the sun may renounce his glory, fire, its heat, the moon, his cooling rays, space, its capacity of generating sound, the slayer of Vritra, his prowess, the god of justice, his impartiality; but I cannot renounce truth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्वियु तन्न सुगंधवन्नु, नीरु तन्न रुचियन्नु त्यजिसबहुदु. ज्योतियु तन्न रूपवन्नु त्यजिसबहुदु अथवा वायुवु स्पर्षगुणवन्नु त्यजिसबहुदु. सूर्यनु तन्न प्रभॆयन्नु अथवा दूमकेतुवु तन्न उष्णतॆयन्नु त्यजिसबहुदु. आकाशवु शब्धवन्नु त्यजिसबहुदु, अथवा चंद्रनु तन्न शीतगुणवन्नु त्यजिसबहुदु. इंद्रनु तन्न पराक्रमवन्नु मत्तु धर्मराजनु तन्न धर्मवन्ने त्यजिसबहुदु. आदरॆ नानु ऎंदू नन्न सत्यवन्नु त्यजिसुवुदिल्ल ऎन्नुवुदु नन्न दृढ निश्चय.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -421,6 +489,15 @@ The earth may renounce its scent, water may renounce its moisture, light may ren
 Thus addressed by her son endued with wealth of energy, Satyavati said unto Bhishma, 'O thou whose prowess is truth, I know of thy firmness in truth. Thou canst, if so minded, create, by the help of thy energy, three worlds other than those that exist. I know what thy vow was on my account. But considering this emergency, bear thou the burden of the duty that one oweth to his ancestors. O punisher of foes, act in such a way that the lineal link may not be broken and our friends and relatives may not grieve.' Thus urged by the miserable and weeping Satyavati speaking such words inconsistent with virtue from grief at the loss of her son, Bhishma addressed her again and said, 'O Queen, turn not thy eyes away from virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न भूरिद्रविणतेजस मगनु ई रीति हेळिदाग, माता सत्यवतियु भीष्मनिगॆ हेळिदळु:
+
+“परम सत्यपराक्रमि! नीनु सत्यदल्लिये निरतनागिद्दीयॆंदु नानु तिळिदिद्देनॆ. नीनु इच्छिसिदरॆ निन्न ई तेजस्सिनिंद बेरॆये मूरु लोकगळन्नु सृष्टिसबल्लॆ.
+
+ननगोस्कर नीनु आ भाषॆगळन्नु कॊट्टिद्दीयॆ ऎंदू नानु तिळिदिद्देनॆ. आदरॆ पितामहरिगॊदगिरुव ई आपद्धर्मवन्नू नोडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (तन्न जात्वन्यथा कुर्यां लोकानामपि संक्षये।  
@@ -462,6 +539,11 @@ Thus addressed by her son endued with wealth of energy, Satyavati said unto Bhis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरु परंतप! कुलतंतु मत्तु धर्मद पराभववागद हागॆ, सुहृदयरिगॆ संतोषवन्नु तरुव हागॆ नडॆदुको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा ते कुलतन्तुश्च धर्मश्च न पराभवेत्।  
@@ -485,6 +567,11 @@ Thus addressed by her son endued with wealth of energy, Satyavati said unto Bhis
 <details><summary>Ganguli</summary>
 
 O, destroy us not.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति पुत्ररु बेकॆंब हसिविनिंद बेडि हलुबि धर्मद हॊरतागि मातनाडुत्तिद्द अवळिगॆ भीष्मनु पुनः हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +613,11 @@ Breach of truth by a Kshatriya is never applauded in our treatises on religion. 
 "It was thus that the line of Vali was perpetuated, in days of old, by a great Rishi. And it was thus also that many mighty bowmen and great car-warriors wedded to virtue, sprung in the Kshatriya race from the seed of Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राज्ञि! धर्मद कुरितु योचिसु. इल्लवादरॆ सर्ववू विनाशवागुत्तदॆ. सत्यक्कॆ च्युतियन्नु तरुवुदु क्षतियर धर्मवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञि धर्मानवेक्षस्व मा नः सर्वान् व्यनीनशः।  
@@ -545,6 +637,11 @@ Breach of truth by a Kshatriya is never applauded in our treatises on religion. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राज्ञि! शंतनुविन संतानवु भूमियल्लि अक्षयवागिसबल्ल, सनातन क्षात्रधर्मद कुरितु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -571,6 +668,11 @@ Breach of truth by a Kshatriya is never applauded in our treatises on religion. 
 Hearing this, O mother, do as thou likest, as regards the matter in hand.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद नीनु निन्न प्राज्ञ पुरोहितरॊंदिगॆ त्रैलोक्यगळिगू कुशलवन्नुंटुमाडुव ई आपद्धर्मवन्नु स्वीकरिसबहुदु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा तं प्रतिपद्यस्व प्राज्ञैः सह पुरोहितैः।  
@@ -580,6 +682,11 @@ Hearing this, O mother, do as thou likest, as regards the matter in hand.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उसे आपद्धर्मके निर्णयमें कुशल विद्वान् पुरोहितोंसे सुनकर और लोकतन्त्रकी ओर भी देखकर निश्चय करो॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि भीष्मसत्यवती संवादवॆन्नुव तॊंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

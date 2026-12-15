@@ -14,6 +14,11 @@ title_full = "048 बदरपाचनतीर्थकी महिमाक�
 
 बदरपाचनतीर्थकी महिमाके प्रसंगमें श्रुतावती और अरुन्धतीके तपकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बदरिपाचन तीर्थक्षेत्र महात्मॆ (1-61).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "048 बदरपाचनतीर्थकी महिमाक�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Rama (as already said) then proceeded to the tirtha called Vadarapachana where dwelt many ascetics and Siddhas. There the daughter of Bharadwaja, unrivalled on earth for beauty, named Sruvavati, practised severe austerities. She was a maiden who led the life of a Brahmacharini.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर रामनु कन्यॆ धृतव्रतॆ तपस्विनियु सिद्धियन्नु पडॆद श्रेष्ठ बदरपाचन तीर्थक्कॆ होदनु.
+
+विभो! भुवियल्लिये अप्रतिम रूपवतियाद स्रुचावती ऎंब हॆसरिन भारद्वाजन मगळॊब्बळिद्दळु. आ कुमारियु ब्रह्मचारिणियागिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 That beautiful damsel, observing diverse kinds of vows, practised the austerest of penances, moved by the desire of obtaining the Lord of the celestials for her husband.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! देवराजने तन्न पतियॆंदु निश्चयिसिद आ भामिनियु अनेक नियमयुक्त उग्र तपस्सन्नु तपिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपश्चचार सात्युग्रं नियमैर्बहुभिर्वृता ।  
@@ -93,6 +110,11 @@ That beautiful damsel, observing diverse kinds of vows, practised the austerest 
 Many years passed away, O perpetuator of Kuru's race, during which that damsel continually observed those diverse vows exceedingly difficult of being practised by women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुकुलोद्वह! स्त्रीयरिगॆ अनुष्ठान माडलु दुष्करवाद अनेक नियमगळन्नु पालिसुत्ता अवळु अनेक वर्षगळन्नु अल्लिये कळॆदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समास्तस्या व्यतिक्रान्ता बह्व्यः कुरुकुलोद्‌वह।  
@@ -116,6 +138,11 @@ Many years passed away, O perpetuator of Kuru's race, during which that damsel c
 <details><summary>Ganguli</summary>
 
 The adorable chastiser of Paka at last became gratified with her in consequence of that conduct and those penances of hers and that high regard she showed for him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! अवळ तपस्सु, नडतॆ मत्तु परम भक्तिगळिगॆ भगवान् पाकशासननु प्रीतनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +176,11 @@ The adorable chastiser of Paka at last became gratified with her in consequence 
 The puissant Lord of the celestials then came to that hermitage, having assumed the form of the high-souled and regenerate Rishi Vasishtha. Beholding that foremost of ascetics, Vasishtha, of the austerest penances, she worshipped him, O Bharata according to the rites observed by ascetics. Conversant with vows, the auspicious and sweet-speeched damsel addressed him, saying, 'O adorable one, O tiger among ascetics, tell me thy commands, O lord! O thou of excellent vows, I shall serve thee according to the measure of my might!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभु त्रिदशाधिपतियु महात्म विप्रर्षि वसिष्ठन रूपवन्नु धरिसि अवळ आश्रमक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आजगामाश्रमं तस्यास्त्रिदशाधिपतिः प्रभुः ।  
@@ -174,6 +206,11 @@ The puissant Lord of the celestials then came to that hermitage, having assumed 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ उग्रतपस्वि तपस्विगळल्लि श्रेष्ठ वसिष्ठनन्नु नोडि अवळु मुनिगळिगॆ उचितवाद विधिगळिंद सत्करिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -204,6 +241,13 @@ I will not, however, give thee my hand, in consequence of my regard for Shakra!
 I am seeking to please Shakra, the lord of the three worlds, with vows and rigid observances and ascetic penances!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नियमगळन्नु तिळिदिद्द आ प्रियंवदॆ कल्याणियु “भगवन्! मुनिशार्दूल! अप्पणॆयेनु प्रभो!” ऎंदळु.
+
+“सुव्रत! इंदु निनगॆ यथाशक्तियागि ऎल्लवन्नू कॊडुत्तेनॆ. शक्रन मेलिन भक्तियिंद निनगॆ नन्न कैयन्नु मात्र ऎंदू कॊडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच नियमज्ञा च कल्याणी सा प्रियंवदा।  
@@ -225,6 +269,11 @@ I am seeking to please Shakra, the lord of the three worlds, with vows and rigid
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधन! व्रत-नियम-तपस्सुगळिंद आ त्रिभुवनेश्वर शक्रनन्नु तृप्तगॊळिसबेकागिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -251,6 +300,11 @@ I am seeking to please Shakra, the lord of the three worlds, with vows and rigid
 Thus addressed by her, the illustrious god, smiling as he cast his eyes on her, and knowing her observances, addressed her sweetly, O Bharata, saying, 'Thou practisest penances of the austerest kind!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवळु हीगॆ हेळलु भगवान् देवनु नसुनगुत्ता अवळन्नु नोडि नियमज्ञॆयाद अवळन्नु संतविसुवंतॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तो भगवान् देवः स्मयन्निव निरीक्ष्य ताम्।  
@@ -271,6 +325,11 @@ Thus addressed by her, the illustrious god, smiling as he cast his eyes on her, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सुव्रते! नीनु उग्र तपस्सन्नु माडुत्तिरुवॆयॆंदु ननगॆ तिळिदिदॆ. कल्याणी! नीनु अदन्नु याव कारणदिंद आरंभिसिरुवॆयॆन्नुवुदू ननगॆ हृद्गतवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +364,13 @@ Thus addressed by her, the illustrious god, smiling as he cast his eyes on her, 
 This is known to me, O thou of excellent vows!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरानने! अवॆल्लवू हेगागबेको हागॆये आगुत्तदॆ. तपस्सिनिंद ऎल्लवू दॊरॆयुत्तवॆ. ऎल्लवू तपस्सिन मेलॆये निंतिवॆ.
+
+शुभानने! देवतॆगळ दिव्य स्थानगळू कूड तपस्सिनिंदले प्राप्तवागुत्तवॆ. महा सुखक्कॆ तपस्से मूल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपसा लभ्यते सर्वं यथाभूतं भविष्यति ॥ १३ ॥  
@@ -334,6 +400,11 @@ This is known to me, O thou of excellent vows!
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! इल्लि घोर तपस्सन्नाचरिसि देहवन्नु तॊरॆदु मानवरु देवत्ववन्नु पडॆयुत्तारॆ. नन्न ई मातन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति कृत्वा तपो घोरं देहं संन्यस्य मानवाः।  
@@ -359,6 +430,13 @@ This is known to me, O thou of excellent vows!
 <details><summary>Ganguli</summary>
 
 That object also, cherished in thy heart, for the attainment of which thou strivest, O auspicious one, shall, O thou of beautiful face, be accomplished for thee!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभव्रते! सुभगे! इगो ई ऐदु बदरी (ऎलची) हण्णुगळन्नु बेयिसु!” हीगॆ हेळि भगवान् बलसूदननु हॊरटु होदनु.
+
+हागॆ आ कल्याणिगॆ सलहॆयन्नित्तु, अल्लिये स्वल्प दूरदल्लिद्द श्रेष्ठ तीर्थदल्लि मिंदु जपवन्नु जपिसिदनु. महाराज! आ तीर्थवु मूरु लोकगळल्लि इंद्रतीर्थवॆंदु प्रख्यातवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -389,6 +467,11 @@ That object also, cherished in thy heart, for the attainment of which thou striv
 Everything is attainable by penances. Everything rests on penances. All those regions of blessedness, O thou of beautiful face, that belong to the gods can be obtained by penances. Penances are the root of great happiness. Those men that cast off their bodies after having practised austere penances, obtain the status of gods, O auspicious one! Bear in mind these words of mine! Do thou now, O blessed damsel, boil these five jujubes, O thou of excellent vows!' Having said these words, the adorable slayer of Vala went away, taking leave, to mentally recite certain mantras at an excellent tirtha not far from that hermitage. That tirtha came to be known in the three worlds after the name of Indra, O giver of honours!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळन्नु परीक्षिसलोसुग विभुधाधिप भगवान् पाकशासननु आ ऎलचीहण्णुगळु बेयदंतॆ माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रतीर्थेति विख्यातं त्रिषु लोकेषु मानद।  
@@ -416,6 +499,11 @@ Everything is attainable by penances. Everything rests on penances. All those re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! राजशर्दूल! आग आ शुचिसंवीतॆ-बळलिकॆयिल्लद-महाव्रतॆयु मौनवन्नु धरिसि बॆंकिय मेलिट्टु आ ऎलचीहण्णुगळन्नु बेयिसुवुदरल्लि तत्परळादळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -453,6 +541,11 @@ Indeed, it was for the purpose of testing the damsel's devotion that the Lord of
 restraining speech and with attention fixed on it, she sat to her task without feeling any fatigue. Even thus that damsel of high vows, O tiger among kings, began to boil those jujubes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! अवुगळन्नु बेयिसुत्ता बहळ समय कळॆयितु. आदरू अवुगळु बेयलिल्ल. ऒंदु दिनवे कळॆदुहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः पचन्त्याः सुमहान् कालोऽगात् पुरुषर्षभ।  
@@ -479,6 +572,11 @@ restraining speech and with attention fixed on it, she sat to her task without f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळल्लिद्द कट्टिगॆगळॆल्लवू बॆंकियल्लि सुट्टुहोदवु. कट्टिगॆगळिल्लवॆन्नुवुदन्नु नोडिद अवळु तन्न शरीरवन्ने सुडलु तॊडगिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हुताशनेन दग्धश्च यस्तस्याः काष्ठसंचयः।  
@@ -502,6 +600,11 @@ restraining speech and with attention fixed on it, she sat to her task without f
 <details><summary>Ganguli</summary>
 
 As she sat employed in her task, O bull among men, day was about to wane, but yet those jujubes showed no signs of having been softened. The fuel she had there was all consumed. Seeing the fire about to die away owing to want of fuel, she began to burn her own limbs. The beautiful maiden first thrust her feet into the fire. The sinless damsel sat still while her feet began to be consumed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ चारुदर्शनॆ अनघॆयु तन्न पादगळन्ने मुंदॆचाचि बॆंकियल्लिट्टु उरिसि हण्णुगळन्नु बेयिसतॊडगिदळु. कालुगळु सुट्टुहोगलु, मॊणकालुगळन्नु चाचिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +631,11 @@ As she sat employed in her task, O bull among men, day was about to wane, but ye
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महर्षि वसिष्ठनिगॆ प्रियवन्नुंटुमाडलोसुग आ अनिंदितॆयु चरणगळु सुट्टुहोगुव दुःखद कुरितु स्वल्पवू चिंतिसलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -655,6 +763,11 @@ The auspicious damsel, bearing those words of the great Rishi in her mind, began
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ आ कृत्यवन्नु नोडि प्रीतनाद त्रिभुवनेश्वरनु तन्न निजस्वरूपदल्लि आ कन्यॆगॆ संदर्शनवन्नित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ तत्‌ कर्म दृष्ट्वास्याः प्रीतस्त्रिभुवनेश्वरः।  
@@ -688,6 +801,13 @@ The auspicious damsel, bearing those words of the great Rishi in her mind, began
 For this, however, the maiden did not feel the slightest pain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुरश्रेष्ठनु आ दृढव्रतॆ कन्यॆगॆ हेळिदनु: “शुभे! निन्न भक्ति-तपस्सु-नियमगळिंद नानु प्रीतनागिद्देनॆ.
+
+आदुदरिंद शुभे! नीनु बयसिदुदॆल्लवू कैगूडुत्तवॆ. महाभागॆ! देहवन्नु तॊरॆदु नीनु त्रिदिवदल्लि नन्नॊडनॆ वासिसुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उवाच च सुरश्रेष्ठस्तां कन्यां सुदृढव्रताम्।  
@@ -717,6 +837,11 @@ Beholding this act of hers, the Lord of the three worlds became highly satisfied
 The chief of the celestials then addressed that maiden of very austere vows saying, 'I am pleased at thy devotion, thy penances, and thy vows! The wish, therefore, O auspicious one, that thou cherishest shall be accomplished! Casting off thy body, O blessed one, thou shalt in heaven live with me! This hermitage, again, shall become the foremost of tirthas in the world, capable of cleansing from every sin, O thou of fair eye-brows, and shall be known by the name of Vadarapachana. It shall be celebrated in the three worlds and shall be praised by great Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुभ्रु! ई श्रेष्ठ तीर्थवु सर्वपापगळन्नू कळॆयुव बदरपाचनवॆंब हॆसरिनिंद लोकदल्लि स्थिरवागिरुत्तदॆ. मूरु लोकगळल्लियू विख्यात ई तीर्थदल्लि ब्रह्मर्षिगळू स्नानमाडिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं च ते तीर्थवरं स्थिरं लोके भविष्यति।  
@@ -741,6 +866,11 @@ The chief of the celestials then addressed that maiden of very austere vows sayi
 <details><summary>Ganguli</summary>
 
 In this very tirtha, O auspicious, sinless, and highly blessed one, the seven Rishis had, on one occasion, left Arundhati, (the wife of one of them), when they went to Himavat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभागे! हिंदॆ ई शुभ श्रेष्ठ तीर्थदल्लिये सप्तर्षिगळु अरुंधतियन्नु बिट्टु हिमालयक्कॆ होगिद्दरल्लवे?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -769,6 +899,11 @@ In this very tirtha, O auspicious, sinless, and highly blessed one, the seven Ri
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महाभाग संशितव्रतरु जीवनवन्नु नडॆसलु फल-मूलगळन्नु ऒट्टुगूडिसि तरलु अल्लिगॆ होगिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -799,6 +934,11 @@ In this very tirtha, O auspicious, sinless, and highly blessed one, the seven Ri
 <details><summary>Ganguli</summary>
 
 Those highly blessed ones of very rigid vows, had gone there for gathering fruits and roots for their sustenance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु जीवनार्थवागि हिमवद्वनदल्लि वासिसुत्तिरुवाग हन्नॆरडु वर्षगळ अनावृष्टियु उंटायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -832,6 +972,11 @@ Those highly blessed ones of very rigid vows, had gone there for gathering fruit
 While they thus lived in a forest of Himavat for procuring their sustenance, a drought occurred extending for twelve years. Those ascetics, having made an asylum for themselves, continued to live there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तपस्विगळु अल्लि आश्रमवन्नु माडिकॊंडु वासिसुत्तिरलु इत्त कल्याणी अरुंधतियु नित्यवू तपोनिरतळादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते कृत्वा चाश्रमं तत्र न्यवसन्त तपस्विनः ॥ ३६ ॥  
@@ -863,6 +1008,11 @@ While they thus lived in a forest of Himavat for procuring their sustenance, a d
 Meanwhile Arundhati devoted herself to ascetic penances (at the spot where she had been left). Beholding Arundhati devoted to the austerest of vows, the boon-giving and three-eyed deity (Mahadeva) highly pleased, came there. The great Mahadeva, assuming the form of a Brahmana, came to her and said, 'I desire alms, O auspicious one!' The beautiful Arundhati said unto him, 'Our store of food hath been exhausted, O Brahmana!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तीव्र नियमस्थळागिद्द अरुंधतियन्नु नोडि त्रिनयन वरदनु सुप्रीतनागि अल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरुन्धतीं ततो दृष्ट्वा तीव्रं नियममास्थिताम् ॥ ३७ ॥  
@@ -888,6 +1038,11 @@ Meanwhile Arundhati devoted herself to ascetic penances (at the spot where she h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महायशस्वि देव महादेवनु ब्राह्मणन रूपधरिसि अवळ बळिबंदु “शुभे! भिक्षॆयन्नु बयसुत्तेनॆ!” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -920,6 +1075,11 @@ Meanwhile Arundhati devoted herself to ascetic penances (at the spot where she h
 Do thou eat jujubes!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ चारुदर्शनॆयु ब्राह्मणनिगॆ हेळिदळु: “विप्र! नानु कूडिट्टिद्द अक्कियॆल्लवू मुगिदुहोगिदॆ. इगो! ई बदरी हण्णुगळन्ने तिन्नु!” आग महादेवनु “सुव्रते! इवुगळन्नु बेयिसि कॊडु!” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्युवाच ततः सा तं ब्राह्मणं चारुदर्शना ॥ ३९ ॥  
@@ -950,6 +1110,11 @@ Do thou eat jujubes!'
 <details><summary>Ganguli</summary>
 
 Mahadeva replied, 'Cook these jujubes, O thou of excellent vows!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि ब्राह्मणनिगॆ प्रियवादुदन्नु माडलु बयसि आ यशस्विनियु अग्नियन्नु प्रज्वलिसि अदरल्लि बदरी हण्णुगळन्नु बेयिसतॊडगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -988,6 +1153,13 @@ Mahadeva replied, 'Cook these jujubes, O thou of excellent vows!'
 After these words, she began to cook those jujubes for doing what was agreeable to that Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवळु दिव्य मनोरम पुण्य कथॆगळन्नु केळुत्तिद्दळु. हागॆये आ हन्नॆरडु वर्षगळ घोर अनावृष्टियू कळॆदुहोयितु.
+
+ऊटमाडदे शुभ कथॆगळन्नु केळुत्ता हण्णुगळन्नु बेयिसुत्तिद्द अवळिगॆ आ सुदारण समयवु ऒंदे दिनदंतॆ कळॆदुहोयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिव्या मनोरमाः पुण्याः कथाः शुश्राव सा तदा।  
@@ -1015,6 +1187,13 @@ After these words, she began to cook those jujubes for doing what was agreeable 
 <details><summary>Ganguli</summary>
 
 Placing those jujubes on the fire, the celebrated Arundhati listened to diverse excellent and charming and sacred discourses (from the lips of Mahadeva). That twelve years' drought then passed away (as if it were a single day). Without food, and employed in cooking and listening to those auspicious discourses, that terrible period passed away, as if it were a single day to her. Then the seven Rishis, having procured fruits from the mountain, returned to that spot. The adorable Mahadeva, highly pleased with Arundhati, said unto her, 'Approach, as formerly, these Rishis, O righteous one! I have been gratified with thy penances and vows!' The adorable Hara then stood confessed in his own form. Gratified, he spoke unto them about the noble conduct of Arundhati (in these words) 'The ascetic merit, ye regenerate ones, that this lady hath earned, is, I think, much greater than what ye have earned on the breast of Himavat!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग पर्वतदिंद फलगळन्नु तॆगॆदुकॊंडु मुनिगळु हिंदिरुगलु प्रीतनाद भगवाननु अरुंधतिगॆ हेळिदनु:
+
+“धर्मज्ञे! हिंदिनंतॆये ई ऋषिगळन्नु सेरु. धर्मज्ञे! निन्न तपस्सु-नियमगळिंद प्रीतनागिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1047,6 +1226,11 @@ Placing those jujubes on the fire, the celebrated Arundhati listened to diverse 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग भगवान् हरनु तन्न स्वरूपवन्नु तोरिसि अवळ महा नडतॆय कुरितु ऋषिगळिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः संदर्शयामास स्वरूपं भगवान् हरः।  
@@ -1070,6 +1254,11 @@ Placing those jujubes on the fire, the celebrated Arundhati listened to diverse 
 <details><summary>Ganguli</summary>
 
 The penances practised by this lady have been exceedingly austere, for she passed twelve years in cooking, herself fasting all the while!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“विप्ररे! हिमवत्पर्वतदल्लि नीवु एनु तपस्सन्नु तपिसिदरो अदु इल्लि इवळु माडिद तपस्सिगॆ समनल्ल ऎंदु नन्न अभिप्राय.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1097,6 +1286,11 @@ The penances practised by this lady have been exceedingly austere, for she passe
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई तपस्विनियु अतिकष्टकर तपस्सन्नु तपिसिद्दाळॆ. आहारवन्नु सेविसिदे हण्णुगळन्नु बेयिसुत्ता हन्नॆरडु वर्षगळन्नु कळॆदळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1127,6 +1321,11 @@ The penances practised by this lady have been exceedingly austere, for she passe
 <details><summary>Ganguli</summary>
 
 The divine Mahadeva then, addressing Arundhati, said unto her, 'Solicit thou the boon, O auspicious dame, which is in thy heart!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग भगवाननु पुनः अरुंधतिगॆ हेळिदनु: “कल्याणी! निन्न हृदयदल्लि बयसिद वरवन्नु केळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1161,6 +1360,11 @@ The divine Mahadeva then, addressing Arundhati, said unto her, 'Solicit thou the
 Then that lady of large eyes that were of a reddish hue addressed that god in the midst of the seven Rishis, saying, 'If, O divine one thou art gratified with me, then let this spot be an excellent tirtha! Let it be known by the name of Vadarapachana and let it be the favourite resort of Siddhas and celestial Rishis. So also, O god of gods, let him who observes a fast here and resides for three nights after having cleansed himself, obtain the fruit of a twelve years' fast!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ विशालाक्षी अरुणनेत्रॆयु सप्तर्षिगळ मध्यॆ देवनिगॆ हेळिदळु: “भगवान्! नन्न मेलॆ प्रीतनागिरुवॆयादरॆ ई उत्तम तीर्थवु बदरपाचनवॆंब हॆसरिनिंद सिद्धदेवर्षिगळिगॆ प्रियवाद उत्तम तीर्थवागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साब्रवीत् पृथुताम्राक्षी देवं सप्तर्षिसंसदि।  
@@ -1187,6 +1391,11 @@ Then that lady of large eyes that were of a reddish hue addressed that god in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवदेवेश! हागॆये इल्लि शुचियागि उपवासमाडिकॊंडु मूरु रात्रि कळॆदवरिगॆ हन्नॆरडु वर्ष हागॆ माडिदुदर फलवु दॊरॆयलि!” “अदु हागॆये आगुत्तदॆ!” ऎंदु अवळिगॆ हेळि हरनु दिवक्कॆ तॆरळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1252,6 +1461,11 @@ Indeed the Rishis had been filled with wonder at the sight of the god and upon b
 Through the power of the high-souled god who had granted that boon to Arundhati and through the energy of thyself, O amiable one, I shall duly grant thee another boon now, that the person who will reside in this tirtha for only one night and bathe here with soul fixed (on meditation), will, after casting off his body obtain many regions of blessedness that are difficult of acquisition (by other means)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हसिवु-बायारिकॆगळिद्दरू अरुंधतियु बळलदे मुखकांतियन्नु कळॆदुकॊळ्ळदे इद्दुदन्नु नोडि ऋषिगळु विस्मितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषयो विस्मयं जग्मुस्तां दृष्ट्वा चाप्यरुन्धतीम् ॥ ५३ ॥  
@@ -1278,6 +1492,11 @@ Through the power of the high-souled god who had granted that boon to Arundhati 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाभागे! संशितव्रते! ननगागि नीनु हेगो हागॆ हिंदॆ विशुद्धात्मॆ अरुंधतियु सिद्धियन्नु पडॆदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1313,6 +1532,11 @@ Through the power of the high-souled god who had granted that boon to Arundhati 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भद्रे! ई व्रतदल्लि निन्नन्ने नीनु समर्पिसिरुवॆ! निन्न नियमगळिंद संतुष्टनाद नानु निनगॆ इंदु ई वरवन्नु नीडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा चेदं ददाम्यद्य नियमेन सुतोषितः।  
@@ -1333,6 +1557,13 @@ Through the power of the high-souled god who had granted that boon to Arundhati 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! महात्मनु अरुंधतिगॆ नीडिद वरक्किंतलू विशेष वरवन्नु केळु. निनगॆ कॊडुत्तेनॆ.
+
+कल्याणी! निन्न तेजस्सिगॆ मॆच्चिद नानु अदक्किंतलू हॆच्चिन वरवन्नु कॊडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1360,6 +1591,11 @@ Through the power of the high-souled god who had granted that boon to Arundhati 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यथाविधियागि समाहितनागि ऒंदु रात्रि ई तीर्थदल्लिद्दु स्नानमाडिदवनिगॆ देहत्यागद नंतर दुर्लभ लोकगळु दॊरॆयुत्तवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1394,6 +1630,11 @@ Having said these words unto the cleansed Sruvavati, the thousand-eyed Shakra of
 Janamejaya said, "Who was the mother of Sruvavati, and how was that fair damsel reared?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यॆ स्रुचावतिगॆ हीगॆ हेळि भगवान् देव प्रतापवान् सहस्राक्षनु पुनः त्रिदिवक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा भगवान् देवः सहस्राक्षः प्रतापवान् ॥ ५९ ॥  
@@ -1420,6 +1661,11 @@ Janamejaya said, "Who was the mother of Sruvavati, and how was that fair damsel 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! राजन्! वज्रधरनु हॊरटुहोगलु अल्लि दिव्यसुवासनॆयुळ्ळ दिव्य पुष्पगळ मळॆयु सुरियितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1450,6 +1696,13 @@ Janamejaya said, "Who was the mother of Sruvavati, and how was that fair damsel 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ऎल्लकडॆगळल्लि महास्वनद दुंधुभिगळु मॊळगिदवु. पुण्यसुवासनॆयुक्त गाळियू बीसितु.
+
+अच्युत! उग्र तपस्सिनिंद अवळु आ शुभदेहवन्नु त्यजिसि इंद्रन भार्यॆयागि अवनॊंदिगॆ रमिसिदळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1486,6 +1739,11 @@ Janamejaya said, "Who was the mother of Sruvavati, and how was that fair damsel 
 <details><summary>Ganguli</summary>
 
 I desire to hear this, O Brahmana, for the curiosity I feel is great."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “भगवन्! अवळ तायियु यारु? अवळु ऎल्लि बॆळॆदळु? ब्रह्मन्! इदर कुरितु ननगॆ अत्यंत कुतूहलवागिदॆ. इदर कुरितु केळबयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1525,6 +1783,11 @@ _जनमेजयने पूछा—_ भगवन्! शोभामय�
 Vaishampayana said, "The vital seed of the regenerate and high-souled Rishi Bharadwaja fell, upon beholding the large-eyed Apsara Ghritachi as the latter was passing at one time. That foremost of ascetics thereupon held it in his hand. It was then kept in a cup made of the leaves of a tree.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विशालाक्षी अप्सरॆ घृताचियु बरुत्तिरुवुदन्नु नोडिद महात्म विप्रर्षि भारद्वाजन वीर्य स्खलनवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरद्वाजस्य विप्रर्षेः स्कन्नं रेतो महात्मनः ॥ ६४ ॥  
@@ -1555,6 +1818,11 @@ _वैशम्पायनजीने कहा—_ राजन्! एक �
 <details><summary>Ganguli</summary>
 
 In that cup was born the girl Sruvavati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जपिगळल्लि श्रेष्ठनु आ रेतस्सन्नु तन्न करगळल्लि हिडिदनु. आदरॆ अदु ऎलॆय दॊन्नॆयल्लि बिद्दितु. अल्लिये आ शुभॆयु हुट्टिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1588,6 +1856,13 @@ In that cup was born the girl Sruvavati.
 <details><summary>Ganguli</summary>
 
 Having performed the usual post-genital rites, the great ascetic Bharadwaja, endued with wealth of penances, gave her a name. The name the righteous-souled Rishi gave her in the presence of the gods and Rishis was Sruvavati. Keeping the girl in his hermitage, Bharadwaja repaired to the forests of Himavat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपोधननु जातकर्मादि ऎल्ल कर्मगळन्नू अवळिगॆ माडिसिदनु. महामुनि भारद्वाजनु अवळिगॆ हॆसरन्नू इट्टनु.
+
+देवर्षगण संसदियल्लि आ धर्मात्मनु अवळिगॆ स्रुचावती ऎंब हॆसरन्निट्टु, अवळन्नु आ आश्रमदल्लिये इरिसि हिमवद्वनक्कॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1628,6 +1903,11 @@ Having performed the usual post-genital rites, the great ascetic Bharadwaja, end
 That foremost one among the Yadus, Baladeva of great dignity, having bathed in that tirtha and given away much wealth unto many foremost of Brahmanas, then proceeded, with soul well-fixed on meditation, to the tirtha of Sakta."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महानुभाव वृष्णिप्रवर बलरामनु अल्लिकूड स्नानमाडि महाद्विजरिगॆ संपत्तुगळन्नित्तु आत्मसमाहितनागि शक्रतीर्थक्कॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राप्युपस्पृश्य महानुभावो  
@@ -1639,6 +1919,11 @@ That foremost one among the Yadus, Baladeva of great dignity, having bathed in t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वृष्णिवंशावतंस महानुभाव बलरामजी उस तीर्थमें भी स्नान और श्रेष्ठ ब्राह्मणोंको धनका दान करके उस समय एकाग्रचित्त हो वहाँसे इन्द्र-तीर्थमें चले गये॥६८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां बदरपाचनतीर्थकथन ऎन्नुव नल्वत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

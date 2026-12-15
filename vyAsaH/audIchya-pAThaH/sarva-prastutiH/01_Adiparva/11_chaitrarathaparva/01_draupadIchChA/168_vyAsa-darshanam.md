@@ -18,6 +18,11 @@ title_full = "168 व्यासजीका पाण्डवोंको द
 
 व्यासजीका पाण्डवोंको द्रौपदीके पूर्वजन्मका वृत्तान्त सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+व्यासनु पांडवरिगॆ द्रौपदिय पूर्व जन्मद वृत्तांतवन्नु हेळुवुदु (1-13). अवळु पांडवर पत्नियागुत्ताळॆंदु हेळि हॊरटुहोदुदु (14-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "168 व्यासजीका पाण्डवोंको द
 "Vaisampayana continued, 'Then Kunti spoke unto Bhimasena and Arjuna and the twins regarding the journey to Panchala. They all said, 'So be it.' Then, O king, Kunti with her sons saluted the Brahmana (in whose house they had dwelt) and set out for the delightful town of the illustrious Drupada.'
 
 "Vaisampayana said, 'While the illustrious Pandavas were living disguised in the abode of the Brahmana, Vyasa, the son of Satyavati, once went to see them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महात्म पांडवरु अल्लि प्रच्छन्नरागि वासिसुत्तिद्दाग अवरन्नु नोडलु सत्यवतीसुत व्यासनु बंदिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +84,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु आगमिसुत्तिरुवुदन्नु नोडिद परंतपरु अवनन्नु भॆट्टियागलु मेलॆद्दु कैगळन्नु जोडिसि अभिवंदिसि अवन ऎदिरु निंतुकॊंडरु.
+
+पार्थरिंद पूजितनागि प्रसन्ननाद मुनियु अवरॆल्लरिगू सुखासीनरागलु अनुज्ञॆयन्नित्तु ई प्रीतिपूर्वक मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +127,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Those chastisers of foes, beholding him coming rose up and stepped onward to receive him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“परंतपरे! नीवु धर्म मत्तु शास्त्रगळ प्रकारवे नडॆदुकॊंडु बंदिद्दीरा? पूजार्ह विप्ररिगॆ बेकादष्टु गौरव नीडुत्तिद्दीरा?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +172,11 @@ Those chastisers of foes, beholding him coming rose up and stepped onward to rec
 Saluting him reverentially and worshipping him also the Pandavas stood in silence with joined hands. Thus worshipped by them the sage became gratified.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई धर्मार्थ मातुगळन्नाडिद भगवान् ऋषियु विचित्र कथॆगळन्नु हेळुत्ता पुनः ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ धर्मार्थवद् वाक्यमुक्त्वा स भगवानृषिः।  
@@ -180,6 +207,11 @@ Saluting him reverentially and worshipping him also the Pandavas stood in silenc
 <details><summary>Ganguli</summary>
 
 He asked them to be seated, and cheerfully addressing them said, 'Ye slayers of foes, are ye living in the path of virtue and according to the scriptures? Do ye worship the Brahmanas? Ye are not, I hope, backward in paying homage unto those that deserve your homage?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हिंदॆ ऒम्मॆ तपोवनदल्लि तॆळु सॊंटद, सुश्रोणि, सुंदर हुब्बिन, सर्वगुणान्वितॆ महात्म ऋषिय मगळोर्वळु वासिसुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +246,11 @@ _व्यासजीने कहा—_ पहलेकी बात है, 
 The illustrious Rishi, after this, spoke many words of virtuous import, and after discoursing upon many topics of great interest, he said, 'An illustrious Rishi, living in a certain hermitage, had a daughter of tender waist, fair lips, and fine eye-brows, and possessing every accomplishment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळु माडिद कर्मगळिंदागि अवळु दुर्भगळागिद्दळु. रूपवतियागिद्दरू आ सति कन्यॆयु पतियन्नु पडॆयलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मभिः स्वकृतैः सा तु दुर्भगा समपद्यत।  
@@ -239,6 +276,11 @@ The illustrious Rishi, after this, spoke many words of virtuous import, and afte
 <details><summary>Ganguli</summary>
 
 As a consequence of her own acts (in a past life) the fair maid became very unfortunate. Though chaste and beautiful, the damsel obtained not a husband. With a sorrowful heart she thereupon began to practise ascetic penances with the object of obtaining a husband.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असुखियाद अवळु पतियन्नु पडॆयलोसुग तपस्सन्नु प्रारंभिसिदळु. अवळु उग्र तपस्सिनिंद शंकरनन्नु तृप्तिपडिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +316,11 @@ As a consequence of her own acts (in a past life) the fair maid became very unfo
 She soon gratified by her severe asceticism the god Sankara (Mahadeva), who became propitious unto her and said unto that illustrious damsel, 'Ask thou the boon thou desirest! Blest be thou! I am Sankara prepared to give thee what thou wilt ask.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संतुष्ट भगवाननु आ तपस्विनिगॆ हेळिदनु: “भद्रे!  भामिनी! वरवन्नु नीडुत्तेनॆ. बेकाद वरवन्नु केळिको.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याः स भगवांस्तुष्टस्तामुवाच यशस्विनीम्।  
@@ -295,6 +342,11 @@ She soon gratified by her severe asceticism the god Sankara (Mahadeva), who beca
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवळु “सर्वगुणोपेत पतियन्नु बयसुत्तेनॆ!” ऎंब अत्महित मातुगळन्नु पुनः पुनः ईश्वरनल्लि हेळिकॊंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -321,6 +373,11 @@ She soon gratified by her severe asceticism the god Sankara (Mahadeva), who beca
 <details><summary>Ganguli</summary>
 
 Desirous of benefiting herself, the maid repeatedly said unto the supreme lord, 'O give me, a husband endued with every accomplishment.' Then Isana (Mahadeva), that foremost of all speakers, replied unto her, saying, 'O blessed one, thou shall have five husbands from among the Bharata princes.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मातुनाडुववरल्लि श्रेष्ठ ईशान शंकरनु “भद्रे! निनगॆ ऐवरु पतिगळागुत्तारॆ!” ऎंदु उत्तरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +428,11 @@ Desirous of benefiting herself, the maid repeatedly said unto the supreme lord, 
 Thus told, the maiden said unto the god who had given her that boon, 'O lord, I desire to have only one husband through thy grace.' The god then addressed her again and said these excellent words, 'Thou hast, O girl, said full five times, 'Give me (a) husband.' Thou shalt, therefore, in another life have five husbands!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ ऒब्बने पतियन्नु कॊडु!” ऎंदु पुनः केळिकॊंडाग देव शंकरनु ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुनरेवाब्रवीद् देव इदं वचनमुत्तमम्।  
@@ -398,6 +460,11 @@ Thus told, the maiden said unto the god who had given her that boon, 'O lord, I 
 Ye princes of Bharata's line, that damsel of celestial beauty hath been born in the line of Drupada.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“नीनु पुनः पुनः ऐदु बारि पतियन्नु कॊडु ऎंदु केळिकॊंडिद्दीयॆ. नीनु अन्य देहवन्नु हॊंदिदाग नीनु केळिकॊंडंतॆये आगुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देहमन्यं गतायास्ते यथोक्तं तद् भविष्यति।  
@@ -421,6 +488,13 @@ Ye princes of Bharata's line, that damsel of celestial beauty hath been born in 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदे कन्यॆयु द्रुपद कुलदल्लि देवरूपिणियागि हुट्टिद्दाळॆ. आ अनिंदितॆ पार्षति कृष्णॆयु निर्दिष्ठवागियु निम्म पत्नियागुत्ताळॆ.
+
+महाबलरे! आदुदरिंद पांचालनगरवन्नु प्रवेशिसि. अवळन्नु पडॆद भविष्यदल्लि नीवु सुखिगळागुत्तीरि ऎन्नुवुदरल्लि संशयविल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -457,6 +531,11 @@ The faultless Krishna of Prishata's line hath been appointed to be the wife of y
 "Vaisampayana continued, 'Having said so unto the Pandavas, the illustrious and blessed grandsire then bade them farewell. The great ascetic then left them and went to the place whence he had come.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव पितामह महाभाग प्रतिष्ठित महातपस्वियु हीगॆ हेळि कुंति मत्तु पार्थरिंद बीळ्कॊंडनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाभागः पाण्डवान् स पितामहः।  
@@ -466,6 +545,11 @@ The faultless Krishna of Prishata's line hath been appointed to be the wife of y
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महान् सौभाग्यशाली और महातपस्वी पितामह व्यासजी पाण्डवोंसे ऐसा कहकर उन सबसे और कुन्तीसे विदा ले वहाँसे चल दिये॥१६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि चैत्रपर्वदल्लि द्रौपदीजन्मांतरकथनदल्लि नूराऐवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

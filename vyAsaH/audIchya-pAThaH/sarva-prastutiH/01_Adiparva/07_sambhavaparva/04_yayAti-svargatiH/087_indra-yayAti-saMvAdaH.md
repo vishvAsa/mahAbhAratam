@@ -18,6 +18,11 @@ title_full = "087 इन्द्रके पूछनेपर ययाति
 
 इन्द्रके पूछनेपर ययातिका अपने पुत्र पूरुको दिये हुए उपदेशकी चर्चा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्वर्गदल्लि ययातिय वास (1-2). इंद्रन प्रश्नॆगॆ ययातियु पूरुविगॆ नीडिद उपदेशद मातुगळन्नु हेळिदुदु (3-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "087 इन्द्रके पूछनेपर ययाति
 (Sambhava Parva continued)
 
 "Vaisampayana said, 'While that king of kings dwelt in heaven--the home of the celestials, he was reverenced by the gods, the Sadhyas, the Maruts, and the Vasus.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “स्वर्गवन्नु सेरिद आ राजेंद्रनु साध्य, मरुत्तरु मत्तु वसुगळिंद हागू त्रिदशरिंद पूजितनागि देवसद्मनियल्लि वासिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Of sacred deeds, and mind under complete control, the monarch used to repair now and then from the abode of the celestials unto the region of Brahman. And it hath been heard by me that he dwelt for a long time in heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यकर्मगळिंद अधिकारवन्नु पडॆद आ पृथिवीपालनु देवलोकदिंद ब्रह्मलोकक्कू होगि अल्लि दीर्घकाल नॆलॆसिद्दनॆंदू केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवलोकं ब्रह्मलोकं संचरन् पुण्यकृद् वशी।  
@@ -97,6 +112,11 @@ Of sacred deeds, and mind under complete control, the monarch used to repair now
 'What didst thou say, O king, when thy son Puru took thy decrepitude on Earth and when thou gavest him thy kingdom?'
 
 "Yayati answered, 'I told him that the whole country between the rivers Ganga and Yamuna was his. That is, indeed, the central region of the Earth, while the out-lying regions are to be the dominions of thy brothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ आ नृपतिश्रेष्ठ ययातियु शक्रनल्लिगॆ होगि मातनाडुत्तिरलु शक्रनु पृथिवीपतिगॆ केळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +151,11 @@ Of sacred deeds, and mind under complete control, the monarch used to repair now
 I also told him that those without anger were ever superior to those under its sway, those disposed to forgive were ever superior to the unforgiving. Man is superior to the lower animals. Among men again the learned are superior to the un-learned. If wronged, thou shouldst not wrong in return.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “राजन्! निन्न रूप मत्तु मुप्पन्नु तॆगॆदुकॊंडु भूमियल्लि संचरिसुत्तिद्द पूरुविगॆ राज्यवन्नु कॊडुवाग नीनु एनु हेळिदॆ? सत्यवन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा स पूरुस्तव रूपेण राजन्  
@@ -161,6 +186,11 @@ _इन्द्रने पूछा—_ राजन्! जब पूरु 
 <details><summary>Ganguli</summary>
 
 One's wrath, if disregarded, burneth one's own self; but he that regardeth it not taketh away all the virtues of him that exhibiteh it. Never shouldst thou pain others by cruel speeches.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “गंगॆ मत्तु यमुनॆयर मध्यदल्लिरुव ऎल्लवू निन्न राज्य. ई भूमिय मध्यॆ नीनु राजनागिरु. निन्न अण्णंदिरु आचॆयिरुववुगळन्नु पालिसलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +266,11 @@ Never subdue thy foes by despicable means; and never utter such scorching and si
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधगॊळ्ळदवनु क्रोधिगळन्नु, हागॆये क्षमिसुववनु क्षमॆयिल्लदवनन्नु मीरिसुत्तानॆ. अमानुषरल्लि मनुष्यनु प्रधाननु. अविदुषरल्लि विद्वांसरु प्रधानरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अक्रोधनः क्रोधनेभ्यो विशिष्ट-  
@@ -267,6 +302,11 @@ Never subdue thy foes by despicable means; and never utter such scorching and si
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतररु दूरुवाग दूरबारदु. क्षमावंतन सिट्टे निंदिसुववनन्नु सुट्टुहाकुत्तदॆ मत्तु अवन सुकृतगळन्नु गळिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -305,6 +345,11 @@ Never subdue thy foes by despicable means; and never utter such scorching and si
 Prosperity and luck fly away at his very sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इतररन्नु अळिसबेड. क्रूरवागि मातनाडबेड. कडुबडवनिंद अवन कॊनॆयदन्नु कसिदुकॊळ्ळबेड. गायगॊळिसुवंथ मत्तु नरकवन्नु दॊरकिसुवंथ मातनाडिदरॆ इतररन्नु नोयिसुवंथ मातुगळन्नाडबेड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारुन्तुदः स्यान्न नृशंसवादी  
@@ -338,6 +383,11 @@ Prosperity and luck fly away at his very sight.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नोयिसुव, भिरुसाद, कटुमातुगळन्नु आडुव, मातिन मुळ्ळिनिंद इतररन्नु गायगॊळिसुववनु जनरल्लि अत्यंत अलक्ष्मीवंतनागिरुत्तानॆ. बायियल्लि पापद किडियन्नु इट्टुकॊंडिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -384,6 +434,11 @@ Prosperity and luck fly away at his very sight.
 Thou shouldst ever keep the virtuous before thee as thy models; thou shouldst ever with retrospective eye compare thy acts with those of the virtuous; thou shouldst ever disregard the hard words of the wicked. Thou shouldst ever make the conduct of the wise the model upon which thou art to act thyself. The man hurt by the arrows of cruel speech hurled from one's lips, weepeth day and night. Indeed, these strike at the core of the body. Therefore the wise never fling these arrows at others. There is nothing in the three worlds by which thou canst worship and adore the deities better than by kindness, friendship, charity and sweet speeches unto all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎदुरल्लि ऒळ्ळॆयुवरिंद पूजितनागिरु. हिंदिनिंद ऒळ्ळॆयवर रक्षणॆयिरलि. कॆट्टवर निंदनॆय मातुगळन्नु सदा सहिसिकॊंडिरु. आर्यनु सत्यवंतर नडतॆयन्ने तन्नदागिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्भिः पुरस्तादभिपूजितः स्यात्  
@@ -423,6 +478,11 @@ Thou shouldst ever keep the virtuous before thee as thy models; thou shouldst ev
 Therefore, shouldst thou always utter words that soothe, and not those that scorch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातुगळु बायियिंद बाणगळंतॆ हॊरबीळुत्तवॆ. तागिदवनिगॆ अवु हगलु रात्रि नोयिसुत्तवॆ. इतररिगॆ तागि नोयिसुवंथवुगळन्नु पंडितनु परर मेलॆ प्रयोगिसुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाक्सायका वदनान्निष्पतन्ति  
@@ -455,6 +515,11 @@ Therefore, shouldst thou always utter words that soothe, and not those that scor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संवनन, इरुव ऎल्लदरॊंदिगॆ मैत्रि मत्तु मधुर मातु इवुगळिगिंत हॆच्चिन यावुदू ई मूरु लोकगळल्लिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -491,6 +556,11 @@ Therefore, shouldst thou always utter words that soothe, and not those that scor
 And thou shouldst regard those that deserve, thy regards, and shouldst always give but never beg!"'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सदा सांत्वनद मातन्नाडबेकु. ऎंदू कटुवागि मातनाडबारदु. पूजिसलर्हरादवरन्नु पूजिसु. कॊडु. ऎंदू केळबेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् सान्त्वं सदा वाच्यं न वाच्यं परुषं क्वचित्।  
@@ -500,6 +570,11 @@ And thou shouldst regard those that deserve, thy regards, and shouldst always gi
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसलिये कभी कठोर वचन न बोले। सदा सान्त्वनापूर्ण मधुर वचन ही बोले। पूजनीय पुरुषोंका पूजन (आदर-सत्कार) करे। दूसरोंको दान दे और स्वयं कभी किसीसे कुछ न माँगे॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

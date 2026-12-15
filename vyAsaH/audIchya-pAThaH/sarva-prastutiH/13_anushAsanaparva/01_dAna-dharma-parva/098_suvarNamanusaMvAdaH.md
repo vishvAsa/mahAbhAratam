@@ -14,6 +14,11 @@ title_full = "098 तपस्वी सुवर्ण और मनुका �
 
 तपस्वी सुवर्ण और मनुका संवाद—पुष्प, धूप, दीप और उपहारके दानका माहात्म्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तपस्वी सुवर्ण मत्तु मनुविन संवाद: पुष्प, धूप, दीप मत्तु उपहारगळ दानद महिमॆ (1-65).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "098 तपस्वी सुवर्ण और मनुका �
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Of what kind is the gift of light, O chief of Bharata's race? How did this gift originate? What are the merits that attach to it? Do thou tell me all this.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतर्षभ! दीपदानवॆंब हॆसरिन दानवु यावुदु? अदु हेगॆ हुट्टिकॊंडितु मत्तु अदर फलगळेनु? इदर कुरितु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 "Bhishma said, 'In this connection, O Bharata, is recited the old narrative of the discourse between Manu, that lord of creatures, and Suvarna. There was in days of yore an ascetic, O Bharata, of the name of Suvarna. His complexion was like that of gold and hence he was called Suvarna (the gold-complexioned), Endued with a pure lineage, good behaviour, and excellent accomplishments, he had mastered all the Vedas. Indeed, by the accomplishments he possessed, he succeeded in surpassing many persons of high lineage. One day that learned Brahmana saw Manu, the lord of all creatures, and approached him. Meeting with each other, they made the usual enquiries of politeness. Both of them were firm in the observance of truth. They sat down on the delightful breast of Meru, gnat mountain of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद प्रजापति मनु मत्तु सुवर्णर संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -89,6 +104,11 @@ _भीष्मजीने कहा—_ भारत! इस विषयम�
 Seated there they began to converse with each other on diverse subjects connected with the high-souled deities and regenerate Rishis and Daityas of ancient times. Then Suvarna, addressing the Self-born Menu, said these words, 'It behoveth thee to answer one question of mine for the benefit of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुवर्ण ऎंब हॆसरिन तपस्वियोर्वनिद्दनु. अवन मैबण्णवु हेमवर्णद्दागित्तु. अदरिंदागि अवनु सुवर्णनॆंदे प्रथितनागिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपस्वी कश्चिदभवत् सुवर्णो नाम भारत।  
@@ -108,6 +128,11 @@ Seated there they began to converse with each other on diverse subjects connecte
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुल मत्तु शीलगळिंद कूडिद्द अवनु स्वाध्यायदल्लि परमरतनागिद्दनु. तन्नदे गुणगळिंद अवनु तन्न वंशदल्लि हुट्टिद्द अनेकरन्नु मीरिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -132,6 +157,11 @@ Seated there they began to converse with each other on diverse subjects connecte
 <details><summary>Ganguli</summary>
 
 O lord of all creatures, the deities are seen to be worshipped with presents of flowers and other good scents.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ आ विप्रनु तिरुगाडुत्तिद्द मनुवन्नु नोडिदनु. अन्योन्यर कुशल प्रश्नॆगळन्नु केळि इब्बरू ऒंदागि मुंदुवरॆदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +190,11 @@ O lord of all creatures, the deities are seen to be worshipped with presents of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सिद्धसंकल्पराद इब्बरू कांचन पर्वत मेरुविन रमणीय शिलॆय मेलॆ कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ सत्यसंकल्पौ मेरौ काञ्चनपर्वते।  
@@ -183,6 +218,11 @@ O lord of all creatures, the deities are seen to be worshipped with presents of 
 <details><summary>Ganguli</summary>
 
 What is this? How has this practice been originated?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरिब्बरू नाना विषयगळ कुरितु – ब्रह्मर्षिगळु, देव-दैत्यरु मत्तु महात्मर पुराणगळ कुरितु – मातनाडतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +250,13 @@ What is this? How has this practice been originated?
 <details><summary>Ganguli</summary>
 
 What also are the merits that attach to it? Do thou discourse to me on this topic.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुवर्णनु प्रभु स्वायंबुव मनुविगॆ ई मातन्नाडिदनु: “सर्वभूतगळ हितार्थवागि नन्न ई प्रश्नॆगॆ उत्तरिसबेकु.
+
+प्रजेश्वर! देवतॆगळिगॆ सुंदरवाद अनेक वस्तुगळन्नु नीडुत्तेवॆ. अदु हेगॆ हुट्टिकॊंडितु मत्तु अदर फलवादरू एनु? इदर कुरितु उपदेशिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +295,11 @@ What also are the merits that attach to it? Do thou discourse to me on this topi
 "Sukra said, 'Penance first sprang into life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुवु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद शुक्र मत्तु बलि इवर समागमदल्लि नडॆद संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -267,6 +319,11 @@ _मनुजीने कहा—_ मुने! इस विषयमें 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरुलोकगळन्नू आळुत्तिद्द विरोचनपुत्र बलिय समीप भृगुकुलोद्वह शुक्रनु आगमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +348,11 @@ _मनुजीने कहा—_ मुने! इस विषयमें 
 <details><summary>Ganguli</summary>
 
 Afterwards came Dharma (or compassion and other virtues). In the interval between started into life many creepers and herbs. Innumerable were the species of those. All of them have (the deity) Soma for their lord. Some of these creepers and herbs came to be regarded as Amrita and some came to be regarded as Poison. Others that were neither this nor that formed one class.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असुराधिपनु भार्गवनन्नु अर्घ्यादिगळिंद अर्चिसि आसनदल्लि कुळ्ळिरिसि नंतर विधिवत्तागि भूरिदक्षिणॆगळन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -319,6 +381,11 @@ Afterwards came Dharma (or compassion and other virtues). In the interval betwee
 That is Amrita which gives immediate gratification and joy to the mind. That is Poison which tortures the mind exceedingly by its odour. Know again that Amrita is highly auspicious and that Poison is highly inauspicious. All the (deciduous) herbs are Amrita. Poison is born of the energy of fire. Flowers gladden the mind and confer prosperity. Hence, men of righteous deeds bestowed the name Sumanas on them. That man who is in a state of purity offers flowers into the deities finds that the deities become gratified with him, and as the consequence of such gratification bestow prosperity upon him. O ruler of the Daityas, those deities unto whom worshippers offer flowers, O lord, uttering their names the while, become gratified with the offers in consequence of their devotion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवरिब्बरू नीनु केळिद सुमनोहर धूप-दीपगळ दानगळ फलद कुरितु मातनाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथेयमभवत् तत्र त्वया या परिकीर्तिता।  
@@ -345,6 +412,11 @@ That is Amrita which gives immediate gratification and joy to the mind. That is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग दैत्येंद्रनु कवींद्रनिगॆ ई उत्तम प्रश्नॆयन्नु केळिदनु: “ब्रह्मवित्तम! द्विजश्रेष्ठ! सुमनोहर धूप-दीपदानगळ फलवेनु? इदर कुरितु नीनु हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमनोधूपदीपानां किं फलं ब्रह्मवित्तम।  
@@ -369,6 +441,11 @@ _बलिने पूछा—_ ब्रह्मवेत्ताओंम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुक्रनु हेळिदनु: “मॊदलु तपस्सु हुट्टिकॊंडितु. अदर नंतर धर्मवु हुट्टिकॊंडितु. ई मध्यदल्लि बळ्ळिगळु मत्तु औषधगळु हुट्टिकॊंडवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -395,6 +472,11 @@ _शुक्राचार्यने कहा—_ राजन्! पह�
 The (deciduous) herbs are of diverse kinds and possess diverse kinds of energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सोमरसवन्नु हॊंदिद्द अनेक रीतिय सस्यगळु भूमियमेलॆ हुट्टिकॊंडवु. कॆलवु अमृतदंतिद्दवु. कॆलवु विषदंतिद्दवु. अन्य कॆलवु ऎरडरंतॆयू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोमस्यात्मा च बहुधा सम्भूतः पृथिवीतले।  
@@ -414,6 +496,11 @@ The (deciduous) herbs are of diverse kinds and possess diverse kinds of energy.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अमृतवु तक्षणवे मनस्सिगॆ प्रीति मत्तु पुष्टियन्नु कॊडुत्तदॆ. विषद गंधदिंद मनस्सु ऎल्ल रीतियल्लियू नरळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -438,6 +525,11 @@ The (deciduous) herbs are of diverse kinds and possess diverse kinds of energy.
 <details><summary>Ganguli</summary>
 
 They should be classed as fierce, mild, and powerful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमृतवु मंगलवॆंदू विषवु महा अमंगलवॆंदू तिळिदुको. ऎल्ल ओषधिगळू अमृतवु. विषदल्लिरुव तेजस्सु अग्नियिंद हुट्टिरुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -465,6 +557,11 @@ They should be classed as fierce, mild, and powerful.
 Listen to me as I tell thee which trees are useful for purposes of sacrifice and which are not so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सिगॆ आह्लादवन्नुंटुमाडुवुदॆल्लवू श्रेयस्करवादुदु. ई कारणदिंदले मनुष्यरु सुकृतकर्मगळन्नु माडिदवरन्नु सुमनसरु ऎंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनो ह्लादयते यस्माच्छ्रियं चापि दधाति च।  
@@ -484,6 +581,11 @@ Listen to me as I tell thee which trees are useful for purposes of sacrifice and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शुचि नररु देवतॆगळिगॆ सुमनस वस्तुगळन्नु नीडुत्तारॆ. देवतॆगळन्नु तृप्तिगॊळिसुववुगळन्नु सुमनसगळॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +607,11 @@ Listen to me as I tell thee which trees are useful for purposes of sacrifice and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! दैत्यप! मंगल उद्देशवन्निट्टुकॊंडु देवतॆगळिगॆ सुमनस वस्तुगळन्नु नीडुववन मेलॆ देवतॆगळु प्रीतरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यं यमुद्दिश्य दीयेरन् देवं सुमनसः प्रभो।  
@@ -524,6 +631,11 @@ Listen to me as I tell thee which trees are useful for purposes of sacrifice and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ओषधिगळल्लि अनेक वीर्यगळिवॆ मत्तु अवु अनेक रूपगळल्लिवॆ. अवुगळल्लि उग्र, सौम्य मत्तु तेजस्वी ऎंब बेरॆ बेरॆ प्रकारगळिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -548,6 +660,11 @@ Listen to me as I tell thee which trees are useful for purposes of sacrifice and
 <details><summary>Ganguli</summary>
 
 Hear also what garlands are acceptable to Asuras, and what are beneficial when offered to the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञगळल्लि उपयोगिसबहुदाद मत्तु उपयोगिसबारद वृक्षगळिवॆ. अवुगळ कुरितु नन्नन्नु केळु. असुररिगॆ मत्तु देवतॆगळिगॆ हितवागुव मालॆगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -575,6 +692,11 @@ Hear also what garlands are acceptable to Asuras, and what are beneficial when o
 I shall also set forth in their due order what garlands are agreeable to the Rakshasas, what to the Uragas, what to the Yakshas, what to human beings, and what to the Pitris, in proper order. Flowers are of diverse kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनुक्रमवागि राक्षसरिगॆ, सुररिगॆ, यक्षरिगॆ, पितृगळिगॆ मत्तु मनुष्यरिगॆ प्रियवाद मत्तु हितवादवुगळ कुरितु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रक्षसामुरगाणां च यक्षाणां च तथा प्रियाः।  
@@ -594,6 +716,25 @@ I shall also set forth in their due order what garlands are agreeable to the Rak
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवु[^bmr_13_101_101_1] वन्य[^bmr_13_101_101_2], ग्राम्य[^bmr_13_101_101_3], कृषिमाडबेकाद[^bmr_13_101_101_4], पर्वतगळल्लि बॆळॆयुव[^bmr_13_101_101_5], मुळ्ळिल्लद मत्तु मुळ्ळिरुव गंध-रूप-रसविरुववु[^bmr_13_101_101_6],[^bmr_13_101_101_7].
+
+[^bmr_13_101_101_1]: इल्लि विविध रीतिय पुष्पगळ वर्णनॆयिदॆ.
+
+[^bmr_13_101_101_2]: काडुहूवुगळु. इवु राक्षसरिगॆ प्रियवादवुगळु.
+
+[^bmr_13_101_101_3]: हळ्ळिगळल्लि तावागिये बॆळॆयुव हूवुगळु. इवु सुररिगॆ प्रियवादवुगळु.
+
+[^bmr_13_101_101_4]: कृषिमाडि बॆळॆसबेकाद हूवुगळु यक्षरिगॆ प्रियवादवुगळु.
+
+[^bmr_13_101_101_5]: पर्वतगळल्लि बॆळॆयुव हूवुगळु पितृगळिगॆ प्रियवादवुगळु.
+
+[^bmr_13_101_101_6]: ई हूवुगळु मनुष्यरिगॆ प्रियवादवुगळु.
+
+[^bmr_13_101_101_7]: ई श्लोकक्कॆ इन्नॊंदु अनुवादवू इदॆ: हूबिडुव अनेक वृक्षगळु ग्रामगळल्लिरुत्तवॆ मत्तु वनगळल्लि इरुत्तवॆ. अनेक वृक्षगळन्नु भूमियन्नु ऊळि नॆडुत्तारॆ. मत्तु अनेक अन्य वृक्षगळु पर्वतगळल्लि तावे हुट्टिकॊळ्ळुत्तवॆ. ई वृक्षगळल्लि कॆलवॊंदक्कॆ मुळ्ळुगळिरुत्तवॆ मत्तु इन्नु कॆलवॊंदक्कॆ मुळ्ळुगळिरुवुदिल्ल. इवॆल्लवुगळल्लि रूप, रस मत्तु गंधगळु इरुत्तवॆ. (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -620,6 +761,11 @@ I shall also set forth in their due order what garlands are agreeable to the Rak
 Some are wild, some are from trees that grew in the midst of human habitations; some belong to trees that never grow unless planted on well-tilled soil; some are from trees growing on mountains; some are from trees that are not prickly; and some from trees that are prickly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हूविन वासनॆयल्लि ऎरडु विधगळिवॆ: इष्टवादवु मत्तु अनिष्टवादवु. इष्टगंधविरुव हूवुगळन्नु देवतॆगळिगॆ अर्पिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विविधो हि स्मृतो गन्ध इष्टोऽनिष्टश्च पुष्पजः।  
@@ -644,6 +790,13 @@ Some are wild, some are from trees that grew in the midst of human habitations; 
 <details><summary>Ganguli</summary>
 
 Fragrance, beauty of form, and taste also may offer grounds of classification. The scent that flowers yield is of two kinds, agreeable and disagreeable. Those flowers that emit agreeable scent should be offered to the deities. The flowers of trees that are destitute of thorns are generally white in hue. Such flowers are always acceptable to the deities, O lord!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! देवतॆगळु सततवू मुळ्ळिरद मरगळल्लि आगुव बिळी बण्णद हूवुगळन्ने इष्टपडुत्तारॆ. [^bmr_13_101_101_8]
+
+[^bmr_13_101_101_8]: दक्षिणात्य पाठदल्लि इदर नंतर ई ऒंदु अधिक श्लोकार्धविदॆ: पद्मं च तुलसी जातिरपि सर्वेषु पूजिता।   अर्थात्: कमल, तुलसि मत्तु मल्लिगॆ – इवु ऎल्ल हूवुगळिगिंत अधिक प्रशस्तवागिवॆ. (गीता प्रॆस्)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -680,6 +833,11 @@ One possessed of wisdom should offer garlands of aquatic flowers, such as the lo
 Such flowers as are possessed of keen energy, as are painful to the touch, as grow on trees and plants having thorns, and as are either bloody-red or black, should be offered to (evil) spirits and unearthly beings. Such flowers as gladden the mind and heart, as are very agreeable when pressed, and as are of beautiful form, have been said, O lord, to be worthy of being offered to human beings. Such flowers as grow on cemeteries and crematoria, or in places dedicated to the deities, should not be brought and used for marriage and other rites having growth and prosperity for their object, or for acts of dalliance and pleasure in secrecy. Such flowers as are born on mountains and in vales, and as are agreeable in scent and aspect, should be offered unto the deities. Sprinkling them with sandal-paste, such agreeable flowers should be duly offered according to the ordinances of the scriptures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दानगळ कुरितु चॆन्नागि तिळिदिरुववनु नीरिनल्लि हुट्टुव कमल मुंताद हूगळ मालॆगळन्नु गंधर्वरिगॆ, नागगळिगॆ मत्तु यक्षरिगॆ अर्पिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जलजानि च माल्यानि पद्मादीनि च यानि वै।  
@@ -699,6 +857,13 @@ Such flowers as are possessed of keen energy, as are painful to the touch, as gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मुळ्ळिरुव मत्तु कहियागिरुव कॆंपु बण्णद हूवुगळन्नु शत्रुगळिगॆ अनिष्टवन्नुंटुमाडलु बळसबेकु ऎंदु अथर्व वेददल्लि हेळलागिदॆ[^bmr_13_101_101_9].
+
+[^bmr_13_101_101_9]: ई श्लोकद अनुवादवु बिबेक् डॆब्रोय् अवर आंग्लभाषॆय अनुवाददल्लि बंदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -720,6 +885,11 @@ Such flowers as are possessed of keen energy, as are painful to the touch, as gr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मुट्टलू कष्टवागुवष्टु अधिक मुळ्ळिरुव, बण्णवु हॆच्चागि कॆंपु अथवा कप्पागिरुव मत्तु कटुवाद वासनॆयिरुव हूवुगळन्नु तीक्ष्ण वीर्यविरुव हूवुगळन्नु भूत-प्रेतगळिगॆ अर्पिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तीक्ष्णवीर्यास्तु भूतानां दुरालम्भाः सकण्टकाः।  
@@ -739,6 +909,11 @@ Such flowers as are possessed of keen energy, as are painful to the touch, as gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! मनस्सु-हृदयगळिगॆ आनंदवन्नु नीडुव, तिक्किदरॆ सिहियागिरुव, सुंदरवाद पुष्पगळन्नु मनुष्यरिगॆ अर्पिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -760,6 +935,13 @@ Such flowers as are possessed of keen energy, as are painful to the touch, as gr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+श्मशान मत्तु देवालयगळल्लि[^bmr_13_101_101_10] बॆळॆद हूवुगळन्नु पुष्टियुक्त विवाह मत्तु एकांत विहारगळल्लि बळसबारदु.
+
+[^bmr_13_101_101_10]: जीर्ण-शीर्णवाद देवालयगळल्लि (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तु श्मशानसम्भूता देवतायतनोद्‌भवाः।  
@@ -779,6 +961,11 @@ Such flowers as are possessed of keen energy, as are painful to the touch, as gr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतगळ मेलॆ हुट्टिद सुंदर मत्तु सुगंधित पुष्पगळन्नु तॊळॆदु अथवा प्रोक्षणॆ माडि धर्मशास्त्रगळल्लि हेळिदंतॆ यथायोग्यवागि देवतॆगळिगॆ एरिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -803,6 +990,11 @@ Such flowers as are possessed of keen energy, as are painful to the touch, as gr
 <details><summary>Ganguli</summary>
 
 The deities become gratified with the scent of flowers; the Yakshas and Rakshasas with their sight, the Nagas with their touch; and human beings with all three, viz., scent, sight, and touch.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हूविन गंधदिंद, यक्ष-राक्षसरु अदन्नु नोडुवुदरिंद, नागगणगळु अदन्नु मुट्टुवुदर मूलक मत्तु मनुष्यरु ई मूरू (गंध, दर्शन मत्तु स्पर्श) विधगळल्लि संतुष्टरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -832,6 +1024,11 @@ Flowers, when offered to the deities gratify them immediately. They are capable 
 Disregarded and insulted, they cause those vilest of men to be ruined and consumed. I shall, after this, speak to thee of the merits that attach to the ordinances about the gift of incense. Know, O prince of Asuras, that incenses are of diverse kinds. Some of them are auspicious and some in-auspicious. Some incenses consist of exudations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्पगळिंद देवतॆगळु तत्क्षणवे प्रीतरागुत्तारॆ मत्तु मनुष्यर ऎल्ल संकल्पगळन्नू मत्तु बयसिद मनोरथगळन्नु पूरैसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सद्यः प्रीणाति देवान् वै ते प्रीता भावयन्त्युत।  
@@ -855,6 +1052,11 @@ Disregarded and insulted, they cause those vilest of men to be ruined and consum
 <details><summary>Ganguli</summary>
 
 Some are made of fragrant wood set on fire. And some are artificial, being made by the hand, of diverse articles mixed together. Their scent is of two kinds, viz., agreeable and disagreeable. Listen to me as I discourse on the subject in detail.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूजॆयिंद देवतॆगळु सततवू प्रीतरागुत्तारॆ मत्तु पूजिसिदवरन्नु गौरविसुत्तारॆ. तम्मन्नु अल्लगळॆदाग अवरु आ अधम मनुष्यरन्नु नाशगॊळिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -882,6 +1084,11 @@ Some are made of fragrant wood set on fire. And some are artificial, being made 
 All exudations except that of the Boswellia serrata are agreeable to the deities. It is, however, certain that the best of all exudations is that of the Balsamodendron Mukul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नु नानु धूपदानद विधि मत्तु फलवन्नु हेळुत्तेनॆ. धूपगळल्लि ऒळ्ळॆयदु मत्तु कॆट्टद्दु ऎंब विधगळिवॆ. नन्नन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत ऊर्ध्वं प्रवक्ष्यामि धूपदानविधेः फलम्।  
@@ -907,6 +1114,19 @@ All exudations except that of the Boswellia serrata are agreeable to the deities
 Of all Dhupas of the Sari class, the Aquilaria Agallocha is the best.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धूपगळल्लि मुख्यतः मूरु भेदगळिवॆ: निर्यास[^bmr_13_101_101_12], सरल[^bmr_13_101_101_13] मत्तु कृत्रिम[^bmr_13_101_101_14]. अवुगळ वासनॆगळल्लियू इष्टवादुदु मत्तु अनिष्टवादुदु ऎंब ऎरडु प्रभेदगळिवॆ. इदन्नु विस्तारवागि केळु. [^bmr_13_101_101_11]
+
+[^bmr_13_101_101_12]: मरदिंद सोरुव हालु हॆप्पुगट्टिदुदक्कॆ निर्यास ऎन्नुत्तारॆ. बिबेक् दॆब्रोय् इदन्नु extractions ऎंदु अनुवादिसिद्दारॆ.
+
+[^bmr_13_101_101_13]: मरद तुंडन्नु सुट्टाग बरुव सुगंधयुक्त धूपक्कॆ सारण अथवा सारि ऎन्नुत्तारॆ.
+
+[^bmr_13_101_101_14]: प्राकृतिकवागिल्लदे इरुव धूप; कृत्रिमवागि तयारिसिद धूप.
+
+[^bmr_13_101_101_11]: सारिणश्चैव (गीता प्रॆस्/भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्यासाः सारिणश्चैव कृत्रिमाश्चैव ते त्रयः।  
@@ -926,6 +1146,15 @@ Of all Dhupas of the Sari class, the Aquilaria Agallocha is the best.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सल्लकी[^bmr_13_101_101_15] यन्नु बिट्टु उळिद वृक्षगळ निर्यासगळु देवतॆगळिगॆ प्रियवागिरुत्तवॆ. ई ऎल्ल निर्यासगळल्लियू गुग्गुलु[^bmr_13_101_101_16] मरद निर्यासवु श्रेष्ठवादुदॆंदु निश्चितवागिदॆ.
+
+[^bmr_13_101_101_15]: आनेबेल मर (भारत दर्शन); Frankincense, Boswellia serrata (विवेक् दॆब्रोय्). https://en.wikipedia.org/wiki/Boswellia_serrata
+
+[^bmr_13_101_101_16]: हालुमड्डि गिड (भारत दर्शन); https://en.wikipedia.org/wiki/Commiphora_wightii
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -956,6 +1185,13 @@ Of all Dhupas of the Sari class, the Aquilaria Agallocha is the best.
 <details><summary>Ganguli</summary>
 
 It is very agreeable to the Yakshas, the Rakshasas, and Nagas. The exudation of the Boswellia serrata, and others of the same class, are much desired by the Daityas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सारिण धूपगळल्लि अगुरु[^bmr_13_101_101_17] श्रेष्ठवादुदु. इदु यक्ष-राक्षस-उरगगळिगॆ प्रियवादुदु. दैत्यरिगॆ सल्लकी मरद मत्तु अदे जातिय मरगळ धूपवु प्रियवागिरुत्तवॆ.
+
+[^bmr_13_101_101_17]: https://www.wisdomlib.org/definition/aguru .
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -989,6 +1225,15 @@ It is very agreeable to the Yakshas, the Rakshasas, and Nagas. The exudation of 
 Dhupas made of the exudation of the Shorea robusta and the Pinus deodara, mixed with various spirits of strong scent, are, O king, ordained for human beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्ज[^bmr_13_101_101_18]द रस मत्तु अंथहदे मरद रसगळन्नु हुळि कब्बिन रसदल्लि सेरिसि तयारिसिद धूपवन्नु मनुष्यरिगॆंदु हेळिद्दारॆ[^bmr_13_101_101_19].
+
+[^bmr_13_101_101_18]: शाल वृक्ष https://www.wisdomlib.org/definition/sarja
+
+[^bmr_13_101_101_19]: ई श्लोकक्कॆ ई ऒंदु अनुवादवू इदॆ: काकंबियिंदलू मत्तु आसवदिंदलू युक्तवाद राळवे मॊदलाद सुगंधचूर्णगळिंदलू, चंदनादि काष्ठगळ चूर्णगळिंदलू माडल्पट्ट धूपक्कॆ कृत्रिमवॆन्नुत्तारॆ. अंतह कृतकवाद धूपगळु (ऊदुबत्तिगळु) मनुष्यरिगॆ प्रियवागिरुत्तवॆ (भारत दर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ सर्जरसादीनां गंधैः पार्थिव दारवैः।  
@@ -1016,6 +1261,11 @@ Such Dhupas are said to immediately gratify the deities, the Danavas, and spirit
 All the merits that have been spoken of as attaching to the offer of flowers should be known equally to attach to the gift of such Dhupas as are productive of gratification. I shall now speak of the merits that attach to the gift of lights, and who may give them at what time and in what manner, and what should be the kind of lights that should be offered.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव-दानव-भूतगळु धूपगळिंद तक्षणवे तृप्तिहॊंदुत्तारॆंदु हेळुत्तारॆ. इवल्लदे अन्य धूपगळु मनुष्यर भोग-विलासगळ उपयोगक्कॆ बरुत्तवॆ ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवदानवभूतानां सद्यस्तुष्टिकरः स्मृतः ।  
@@ -1039,6 +1289,11 @@ All the merits that have been spoken of as attaching to the offer of flowers sho
 <details><summary>Ganguli</summary>
 
 Light is said to be energy and fame and has an upward motion. Hence the gift of light, which is energy, enhances the energy of men. There is a hell of the name of Andhatamas. The period also of the sun's southward course is regarded as dark. For escaping that hell and the darkness of this period, one should give lights during the period when the sun is in his northward course.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुष्पदानदिंद याव लाभगळागुत्तदॆयॆंदु हेळिद्दारो अवे धूप दानदिंदलू प्राप्तवागुत्तवॆ ऎंदु तिळियबेकु. धूपगळू देवतॆगळल्लि प्रसन्नतॆयन्नु हॆच्चिसुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1066,6 +1321,11 @@ Light is said to be energy and fame and has an upward motion. Hence the gift of 
 Such an act is applauded by the good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नानु दीपदानद अनुत्तम फलयोगद कुरितु मत्तु हेगॆ यारिगॆ  यावाग दीपदान माडबेकु ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीपदाने प्रवक्ष्यामि फलयोगमनुत्तमम् ।  
@@ -1089,6 +1349,11 @@ Such an act is applauded by the good.
 <details><summary>Ganguli</summary>
 
 Since, again, light has an upward course and is regarded as a remedy for darkness, therefore, one should be a giver of light. Even this is the conclusion of the scriptures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दीपद प्रकाशवु तेजस्सु मत्तु अदु ऊर्ध्वगवॆंदु वर्णिसिद्दारॆ. आदुदरिंद दीपदानदिंद मनुष्यर तेजस्सु वर्धिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1116,6 +1381,13 @@ Since, again, light has an upward course and is regarded as a remedy for darknes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दक्षिणायनवु अंधकारदिंद मिश्रितवागिदॆ. आदुदरिंद उत्तरायणदल्लि[^bmr_13_101_101_20] माडुव दीपदानवु प्रशस्तवादुदु.
+
+[^bmr_13_101_101_20]: दक्षिणायनदल्लि मृतरादवरन्नु उद्धरिसलु (बिबेक् दॆब्रोय्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्धन्तमस्तमिस्रं च दक्षिणायनमेव च।  
@@ -1139,6 +1411,11 @@ Since, again, light has an upward course and is regarded as a remedy for darknes
 <details><summary>Ganguli</summary>
 
 It is owing to the lights offered that the deities have become endued with beauty, energy, and resplendence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऊर्ध्वगतियल्लिरुवुदरिंद दीपवु अंधकारक्कॆ औषधियु. आदुदरिंद दीपदानमाडिदवनु ऊर्ध्वगतियल्लि होगुत्तानॆ ऎंब निश्चयविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1166,6 +1443,13 @@ It is owing to the lights offered that the deities have become endued with beaut
 By abstention from such an act, the Rakshasas have become, endued with the opposite attributes. Hence, one should always give lights.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बॆळकिनिंदले देवतॆगळु तेजस्सु, प्रभाव मत्तु प्रकाशगळन्नु पडॆदुकॊळ्ळुत्तारॆ. राक्षसरु इवुगळन्नु अंधकारदिंद पडॆदुकॊळ्ळुत्तारॆ. आदुदरिंद दीपदान माडबेकु[^bmr_13_101_101_21].
+
+[^bmr_13_101_101_21]: ई श्लोकक्कॆ इन्नॊंदु अर्थबरुव अनुवादवू इदॆ: देवतॆगळु तस्विगळागिरुवुदरिंद प्रभावंतरू प्रकाशकरू आगिरुत्तारॆ. राक्षसरु अंधकारप्रियरागिरुत्तारॆ. आदुदरिंद देवतॆगळन्नु प्रसन्नगॊळिसलु दीपदानवन्नु माडबेकु. (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवास्तेजस्विनो ह्यस्मात् प्रभावन्तः प्रकाशकाः।  
@@ -1185,6 +1469,13 @@ By abstention from such an act, the Rakshasas have become, endued with the oppos
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दीपदानदिंद मनुष्यन कण्णुगळ तेजस्सु वृद्धियागुत्तदॆ मत्तु अवनु प्रभायुक्तनागुत्तानॆ. दीपदानद नंतर आ दीपवन्नु आरिसबारदु, अथवा ऎत्ति बेरॆकडॆ इडबारदु अथवा नाशगॊळिसबारदु. [^bmr_13_101_101_22]
+
+[^bmr_13_101_101_22]: Such a donor should not be injured and the lamp must not be stolen or destroyed. (बिबेक् दॆब्रोय्)
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1217,6 +1508,11 @@ By abstention from such an act, the Rakshasas have become, endued with the oppos
 By giving lights a man becomes endued with keen vision and resplendence One that gives lights should not be an object of jealousy with others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीपवन्नु कद्दवनु अंधनागुत्तानॆ मत्तु मरणानंतर अंधकारमय नरकदल्लि बीळुत्तानॆ. दीपदानमाडिदवनु स्वर्गलोकदल्लि दीपमालॆयंतॆ विराजिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दीपहर्ता भवेदन्धस्तमोगतिरसुप्रभः ।  
@@ -1244,6 +1540,11 @@ Lights, again, should not be stolen, nor extinguished when given by others. One 
 Such a man has to grope through darkness (in the next world) and becomes destitute of resplendence. One that gives lights shines in beauty in the celestial regions like a row of lights. Among lights, the best are those in which ghee is burnt.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुप्पद दीपवु प्रथम दर्जॆय दीपवॆनिसिकॊंडिदॆ. औषधिगळ रस अर्थात् ऎळ्ळु-सासिवॆ मॊदलादवुगळ ऎण्णॆयिंद हॊत्तिसिद दीपवु ऎरडने दर्जॆयदु. पुष्टियन्नु इच्छिसुववनु कॊब्बु, मेद मत्तु ऎलुबुगळिंद तॆगॆद ऎण्णॆय दीपगळन्नु कॊडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हविषा प्रथमः कल्पो द्वितीयश्चौषधीरसैः।  
@@ -1268,6 +1569,13 @@ Such a man has to grope through darkness (in the next world) and becomes destitu
 <details><summary>Ganguli</summary>
 
 Next in order are those in which the juice of (the fruits yielded by) deciduous herbs is burnt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न उन्नतियन्नु इच्छिसुववनु नित्यवू गिरिप्रपातगळल्लि, निर्जन मार्गगळल्लि, देवालयगळल्लि मत्तु अड्डदारिगळल्लि दीपगळन्नु इडबेकु. [^bmr_13_101_101_23]
+
+[^bmr_13_101_101_23]: इदक्कॆ मॊदलु दक्षिणात्य पाठदल्लि ई ऒंदु अधिक श्लोकार्धविदॆ: गोब्राह्मणालये दुर्गे दीपो भूतिप्रदः शुचिः।   (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1302,6 +1610,11 @@ Next in order are those in which the juice of (the fruits yielded by) deciduous 
 One desirous of advancement and growth should never burn (for light) fat or marrow or the juice that flows from the bones of creatures. The man who desires his own advancement and prosperity should always give lights at descents from mountains, in roads through forests and inaccessible regions, under sacred trees standing in the midst of human habitations, and in crossings of streets. The man who gives lights always illumines his race, attains to purity of soul and effulgence of form. Verily, such a man, after death, attains to the companionship of the luminous bodies in the firmament.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीपदान माडिद नरनु सदा तन्न कुलवन्नु उद्धरिसुव विशुद्धात्मनागि प्रकाशत्ववन्नु पडॆदुकॊळ्ळुत्तानॆ. मरणानंतर अवनु नक्षत्र लोकवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुलोद्योतो विशुद्धात्मा प्रकाशत्वं च गच्छति।  
@@ -1327,6 +1640,11 @@ One desirous of advancement and growth should never burn (for light) fat or marr
 I shall now discourse to thee upon the merits, with the fruits they bring about, that attach to Vali offerings made to the deities, the Yakshas, the Uragas, human beings, spirits, and Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नानु देव-यक्ष-उरग-मनुष्यरु मत्तु राक्षस-भूतगळिगॆ बलिनीडुवुदर गुणगळन्नू कर्मफलगळन्नू हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलिकर्मसु वक्ष्यामि गुणान् कर्मफलोदयान्।  
@@ -1350,6 +1668,13 @@ I shall now discourse to thee upon the merits, with the fruits they bring about,
 <details><summary>Ganguli</summary>
 
 Those unscrupulous and wicked men that eat without first serving Brahmanas and deities and guests and children, should be known as Rakshasas. Hence, one should first offer the food one has got ready unto the deities after having worshipped them duly with restrained senses and concentrated attention.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु विप्ररु, देवतॆगळु, अतिथिगळु मत्तु बालकरिगिंतलू मॊदलु ऊटमाडुत्तारो अवरु वषट्कारगळिल्लद अमंगलकर राक्षसरॆंदे तिळि. [^bmr_13_101_101_24]
+
+[^bmr_13_101_101_24]: निर्विशंकानमंगलान् (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1383,6 +1708,11 @@ Those unscrupulous and wicked men that eat without first serving Brahmanas and d
 One should offer the Vali unto the deities, bending one head in reverence. The deities are always supported by food that householders offer. Verily, they bless such houses in which offerings are made to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद आलस्यरहितनागि मत्तु शुद्धचित्तनागि मॊदलु देवतॆगळन्नु प्रतिपूजिसि शिरसा नमस्करिसि अवरिगॆ बलियन्नु नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादग्रं प्रयच्छेत देवेभ्यः प्रतिपूजितम्।  
@@ -1408,6 +1738,11 @@ One should offer the Vali unto the deities, bending one head in reverence. The d
 <details><summary>Ganguli</summary>
 
 The Yakshas and Rakshasas and Pannagas, as also guests and all homeless persons, are supported by the food that are offered by persons leading the domestic mode of life, Indeed, the deities and the Pitris derive their sustenance from such offerings. Gratified with such offerings they gratify the offerer in return with longevity and fame and wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु बलियन्नु स्वीकरिसि नित्यवू गृहस्थनिगॆ आशीर्वदिसुत्तारॆ. देवतॆगळु, पितृगळु, यक्ष-राक्षस-पन्नगगळु मत्तु हॊरगिनिंद बंद अतिथिगळु गृहस्थनु नीडिद अन्नदिंदले जीवनवन्नु नडॆसुत्तारॆ मत्तु प्रसन्नरागि अवनिगॆ आयस्सु, यशस्सु मत्तु धनवन्नित्तु संतुष्टिगॊळिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1445,6 +1780,11 @@ The Yakshas and Rakshasas and Pannagas, as also guests and all homeless persons,
 Clean food, of agreeable scent and appearance, mixed with milk and curds, should, along with flowers, be offered to the deities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगॆ नीडुव बलियु हालु-मॊसरिनिंद माडिद्दागिरबेकु. परम पवित्रवू, सुगंधितवू, नोडलु सुंदरवू मत्तु हूगळिंद सुशोभितवू आगिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलयः सह पुष्पैस्तु देवानामुपहारयेत्।  
@@ -1468,6 +1808,11 @@ Clean food, of agreeable scent and appearance, mixed with milk and curds, should
 <details><summary>Ganguli</summary>
 
 The Valis that should be offered to Yakshas and Rakshasas should be rich with blood and meat, with wines and spirits accompanying, and adorned with coatings of fried paddy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यक्ष-राक्षसरिगॆ नीडुव बलियु रक्त-मांसगळिंद कूडिद्दु, सुरॆ मत्तु आसवगळन्नु सेरिसि, अरळिनिंद विभूषितवागिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1495,6 +1840,11 @@ The Valis that should be offered to Yakshas and Rakshasas should be rich with bl
 Valis mixed with lotuses and Utpalas are very agreeable to the Nagas. Sesame seeds, boiled in raw sugar, should be offered to the spirits and other unearthly Beings. He who never takes any food without first serving therefrom the Brahmanas and deities and guests, becomes entitled to first portions of food. Such a man becomes endued with strength and energy. Hence, one should never take any food without first offering a portion thereof to the deities after worshipping them with reverence. One's house always blazes forth with beauty in consequence of the household deities that live in it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नागगळिगॆ नित्यवू पद्मगळिंद मिश्रित बलियु प्रियवादुदु. भूतगळिगॆ ऎळ्ळु मत्तु बॆल्लदिंद मिश्रितवाद बलियन्नु नीडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नागानां दयिता नित्यं पद्मोत्पलविमिश्रिताः।  
@@ -1518,6 +1868,11 @@ Valis mixed with lotuses and Utpalas are very agreeable to the Nagas. Sesame see
 <details><summary>Ganguli</summary>
 
 Hence, he that desires his own advancement and prosperity should worship the household deities by offering them the first portion of every food.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊदलु देवतॆगळिगॆ कॊट्टु नंतर उण्णुववनु बल मत्तु वर्णसमन्वितनागुत्तानॆ. आदुदरिंद मॊदलु देवतॆगळन्नु पूजिसि अवरिगॆ बलियन्नु नीडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1546,6 +1901,11 @@ Hence, he that desires his own advancement and prosperity should worship the hou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गृहदेवतॆगळिंदले मनॆयु प्रकाशमानवागिरुत्तदॆ. अभिवृद्दियन्नु बयसुववनु मॊदलु अवरन्नु पूजिसि अग्रबलियन्नु अवरिगॆ नीडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्वलन्त्यहरहो वेश्म याश्चास्य गृहदेवताः।  
@@ -1573,6 +1933,11 @@ Hence, he that desires his own advancement and prosperity should worship the hou
 Even thus did the learned Kavi of Bhrigu's race discourse to Vali, the chief of the Asuras. That discourse was next recited by Manu unto the Rishi Suvarna, Suvarna, in his turn, recited it to Narada. The celestial Rishi Narada recited unto me the merits that attach to the several acts mentioned. Informed of those merits, do thou, O son, perform the several acts mentioned!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्रक! महाद्युते! हीगॆ भार्गव काव्यनु असुरेंद्र बलिगॆ हेळिदनु. मनुवु इदन्नु सुवर्णनिगॆ हेळिदनु. सुवर्णनु नारदनिगॆ हेळिदनु. नारदनादरो ई फलगळन्नु ननगॆ हेळिदनु. नीनू कूड हीगॆ विधिवत्तागि ऎल्लवन्नू आचरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येतदसुरेन्द्राय काव्यः प्रोवाच भार्गवः।  
@@ -1584,6 +1949,11 @@ Even thus did the learned Kavi of Bhrigu's race discourse to Vali, the chief of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _भीष्मजी कहते हैं—_ राजन्! इस प्रकार शुक्राचार्यने असुरराज बलिको यह प्रसंग सुनाया और मनुने तपस्वी सुवर्णको इसका उपदेश किया। तत्पश्चात् तपस्वी सुवर्णने नारदजीको और नारदजीने मुझे धूप, दीप आदिके दानके गुण बताये। महातेजस्वी पुत्र! तुम भी इस विधिको जानकर इसीके अनुसार सब काम करो॥६५-६६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि सुवर्णमनुसंवाद ऎन्नुव नूराऒंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

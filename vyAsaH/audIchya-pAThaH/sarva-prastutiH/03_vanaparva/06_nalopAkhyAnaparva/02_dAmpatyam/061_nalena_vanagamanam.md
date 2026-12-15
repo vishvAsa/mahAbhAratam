@@ -14,6 +14,11 @@ title_full = "061 नलका जूएमें हारकर दमयन�
 
 नलका जूएमें हारकर दमयन्तीके साथ वनको जाना और पक्षियोंद्वारा आपद्ग्रस्त नलके वस्त्रका अपहरण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ऎल्लवन्नू कळॆदुकॊंड नलनिगॆ दमयंतियन्नु पणवागिडु ऎंदु पुष्करनु हेळलु नलनु कोपदिंद आभरणगळन्नु तॆगॆदु बिसाडि, ऎल्लवन्नू त्यजिसि, पत्नियॊडनॆ राज्यद हॊरहॊरटिद्दुदु (1-7). मूरुदिनगळु हसिदिद्द नलनु पक्षिगळन्नु हिडियलु होगि तन्न वस्त्रगळन्नू कळॆदुकॊंडिदुदु (8-15). नल-दमयंतियर संवाद (16-34).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "061 नलका जूएमें हारकर दमयन�
 <details><summary>Ganguli</summary>
 
 "Vrihadaswa said, 'After Varshneya had gone away, Pushkara won from the righteous Nala that latter's kingdom and what else of wealth he had.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “वार्ष्णेयनु होद नंतर पुण्यश्लोकनु जूजाडुत्ता पुष्करनिंद राज्य मत्तु तन्नलिद्द ऎल्ल संपत्तन्नू कळॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 And unto Nala, O king, who had lost his kingdom, Pushkara laughingly said, 'Let the play go on. But what stake hast thou now?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज! राज्यवन्नु कळिदुकॊंड नलनिगॆ पुष्करनु नगुत्ता हेळिदनु: “द्यूतवु मुंदुवरियलि. ईग निन्नल्लि पणवागिडलु एनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हृतराज्यं नलं राजन् प्रहसन् पुष्करोऽब्रवीत्।  
@@ -101,6 +116,11 @@ And unto Nala, O king, who had lost his kingdom, Pushkara laughingly said, 'Let 
 Damayanti only remaineth; all else of thine hath been won by me. Well, if thou likest, that Damayanti be our stake now.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दमयंति मात्र निन्नल्लि उळिदिद्दाळॆ. बेरॆ ऎल्लवन्नु नानु गॆद्दिद्देनॆ. निनगॆ मनस्सिद्दरॆ दमयंतियन्नु पणवागिडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिष्टा ते दमयन्त्येका सर्वमन्यज्जितं मया।  
@@ -120,6 +140,11 @@ Damayanti only remaineth; all else of thine hath been won by me. Well, if thou l
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुष्करन ई मातुगळन्नु केळि पुण्यश्लोकन हृदयवु सिट्टिनिंद ईरिकॊंडितु मत्तु अवनेनू मातनाडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -148,6 +173,11 @@ Damayanti only remaineth; all else of thine hath been won by me. Well, if thou l
 Hearing these words of Pushkara the virtuous king felt as if his heart would burst in rage, but he spake not a word. And gazing at Pushkara in anguish, king Nala of great fame took all the ornaments off every part of his body. And attired in a single piece of cloth, his body uncovered, renouncing all his wealth, and enhancing the grief of friends, the king set out.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परम कोपदिंद नलनु पुष्करन कडॆ नोडि आ महायशनु तन्न देहद मेलिद्द ऎल्ल भूषणगळन्नु तॆगॆदु ऎसॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुष्करमालोक्य नलः परममन्युमान्।  
@@ -173,6 +203,11 @@ Hearing these words of Pushkara the virtuous king felt as if his heart would bur
 <details><summary>Ganguli</summary>
 
 And Damayanti, clad in one piece of cloth, followed him behind as he was leaving the city. And coming to the outskirts of the city, Nala stayed there for three nights with his wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर विपुल संपत्तन्नु त्यजिसि, एकवस्त्रदल्लि अतीव दुःखदिंद, सुहृदयर शोकवन्नु वृद्धिसुत्ता राजनु हॊर हॊरटनु. दमयंतियू तन्न उट्ट वस्त्रदल्लि अवनन्नु हिंबालिसिदळु. नैषधनु अवळॊडनॆ निषधद हॊरगॆ मूरु रात्रिगळन्नु कळॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -205,6 +240,11 @@ And Damayanti, clad in one piece of cloth, followed him behind as he was leaving
 But Pushkara, O king, proclaimed through the city that he that should show any attention to Nala, would be doomed to death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! पुष्करनु “यारादरू नलनन्नु सेरिदरॆ अवनु नन्निंद वधिसल्पडुत्तानॆ!” ऎंदु पुरदल्लॆल्ल घोषणॆ माडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुष्करस्तु महाराज घोषयामास वै पुरे।  
@@ -228,6 +268,11 @@ But Pushkara, O king, proclaimed through the city that he that should show any a
 <details><summary>Ganguli</summary>
 
 And on account of these words of Pushkara and knowing his malice towards Nala, the citizens, O Yudhishthira, no longer showed him hospitable regards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! पुष्करन ई वाक्यगळिंद मत्तु अवन विद्वेषणद कारण पुरजनरु अवनिगॆ सत्कारवन्नु माडलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -258,6 +303,11 @@ And on account of these words of Pushkara and knowing his malice towards Nala, t
 <details><summary>Ganguli</summary>
 
 And unregarded though deserving of hospitable regards, Nala passed three nights in the outskirts of the city, living on water alone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सत्कारार्हनागिद्दरू सत्कृतनागदे नगरद बळियल्लिये राजनु केवल जल सेवनॆ माडिकॊंडु मूरु रात्रिगळन्नु कळॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -321,6 +371,11 @@ And afflicted with hunger, the king went away in search of fruit and roots, Dama
 And in agony of famine, after many days, Nala saw some birds with plumage of golden hue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ दिनगळु हसिवॆयिंद पीडितनाद नलनु ऒम्मॆ हिरण्यसदृष रॆक्कॆगळन्नु हॊंदिद पक्षिगळन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षुधया पीड्यमानस्तु नलो बहुतिथेऽहनि।  
@@ -344,6 +399,11 @@ And in agony of famine, after many days, Nala saw some birds with plumage of gol
 <details><summary>Ganguli</summary>
 
 And thereupon the mighty lord of the Nishadhas thought within himself, 'These will be my banquet today and also my wealth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग बलि निषधाधिपतियु योचिसिदनु: “इवुगळु नन्न इंदिन भोजनवागुववु मत्तु इवु नन्न निधि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -371,6 +431,11 @@ And thereupon the mighty lord of the Nishadhas thought within himself, 'These wi
 And then he covered them with the cloth he had on--when bearing up that garment of his, the birds rose up to the sky.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर अवनु तन्न उट्ट बट्टॆयन्नु आ पक्षिगळ मेलॆ हाकिदनु. आदरॆ अवॆल्लवू आ बट्टॆयन्ने ऎत्तिकॊंडु आकाशक्कॆ हारिदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तान् परिधानेन वाससा स समावृणोत्।  
@@ -394,6 +459,11 @@ And then he covered them with the cloth he had on--when bearing up that garment 
 <details><summary>Ganguli</summary>
 
 And beholding Nala nude and melancholy, and standing with face turned towards the ground, those rangers of the sky addressed him, saying, 'O thou of small sense, we are even those dice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विवस्त्रनागि, दीननागि, अधोमुखनागि भौमिय पक्कदल्लि निंतिद्द नलनन्नु नोडि हारुत्तिरुव आ पक्षिगळु कूगि हेळिदवु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,6 +497,11 @@ And beholding Nala nude and melancholy, and standing with face turned towards th
 We had come hither wishing to take away thy cloth, for it pleased us not that thou shouldst depart even with thy cloth on.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“दुर्बुद्धिये! नावु दाळगळु. निन्न वस्त्रगळन्नु कसियलु बंदिद्देवॆ. याकॆंदरॆ नीनु वस्त्रगळन्नु धरिसि होगुत्तिरुवुदु नमगॆ ऒळ्ळॆयदॆनिसलिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयमक्षाः सुदुर्बुद्धे तव वासो जिहीर्षवः।  
@@ -454,6 +529,13 @@ We had come hither wishing to take away thy cloth, for it pleased us not that th
 <details><summary>Ganguli</summary>
 
 And finding himself deprived of his attire, and knowing also that the dice were departing (with it), the virtuous Nala, O king, thus spake unto Damayanti, 'O faultless one, they through whose anger I have been despoiled of my kingdom, they through whose influence distressed and afflicted with hunger, I am unable to procure sustenance, they for whom the Nishadhas offered me not any hospitality, they, O timid one, are carrying off my cloth, assuming the form of birds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+होगुत्तिरुव दाळगळन्नु मत्तु विवस्त्रनाद तन्नन्नु नोडिद राज पुण्यश्लोकनु दमयंतिगॆ हेळिदनु:
+
+“अनिंदिते! यार प्रकोपदिंद नावु ई ऐश्वर्य च्युति हॊंदिद्देवो, मत्तु ईग जीवनक्कॆ यावुदू उपायगळिल्लदे दुःख मत्तु हसिवॆगळिंद बळलुत्तिद्देवो, यार कारणदिंद निषध पुरजनरु ननगॆ सत्कारवन्नु माडलिल्लवो अवरे ईग पक्षिगळागि बंदु नन्न वस्त्रगळन्नु अपहरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -495,6 +577,11 @@ And finding himself deprived of his attire, and knowing also that the dice were 
 Fallen into this dire disaster, I am afflicted with grief and deprived of my senses, I am thy lord, do thou, therefore, listen to the words I speak for thy good.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महत्तर कष्टगळन्नु हॊंदि, दुःखितनाद नानु नन्न बुद्धियन्ने कळॆदुकॊळ्ळुत्तिद्देनॆ. नानु निन्न पति. निन्न हितक्कागिये हेळुव ई मातुगळन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैषम्यं परमं प्राप्तो दुःखितो गतचेतनः।  
@@ -518,6 +605,11 @@ Fallen into this dire disaster, I am afflicted with grief and deprived of my sen
 <details><summary>Ganguli</summary>
 
 These many roads lead to the southern country, passing by (the city of) Avanti and the Rikshavat mountains.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई दक्षिणाभिमुखवागि होगुव दारि अवंति मत्तु ऋक्षवत् पर्वतवन्नु दाटि होगुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +639,13 @@ These many roads lead to the southern country, passing by (the city of) Avanti a
 This is that mighty mountain called Vindhya;
 
 yon, the river Payasvini running sea-wards, and yonder are the asylums of the ascetics, furnished with various fruit and roots. This road leadeth to the country of the Vidarbhas--and that, to the country of the Kosalas. Beyond these roads to the south is the southern country.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि महाशैल विंध्यविदॆ, समुद्रक्कॆ सेरुत्तिरुव नदि पयोष्णी, मत्तु पुष्प-फलगळिंद कूडिद महा ऋषिगळ आश्रमगळिवॆ.
+
+ई दारियु विदर्भक्कॆ मत्तु इदु कोसलक्कॆ होगुत्तदॆ. मत्तु मुंदॆ दक्षिणदल्लि दक्षिणापथ देशविदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -601,6 +700,11 @@ Addressing Bhima's daughter, O Bharata, he distressed king Nala spake those word
 Thereupon afflicted with grief, in a voice choked with tears, Damayanti spake unto Naishadha these piteous words, 'O king, thinking of thy purpose, my heart trembleth, and all my limbs become faint.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग दमयंतियु कण्णीरिडुत्ता, दुःखदल्लि माते बारदे नैषधनिगॆ ई करुण वचनवन्नु हेळिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा बाष्पकलया वाचा दुःखेन कर्शिता।  
@@ -629,6 +733,13 @@ Thereupon afflicted with grief, in a voice choked with tears, Damayanti spake un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“पार्थिव! निन्न संकल्पवन्नु पुनः पुनः यॊचिसुत्ता नन्न हृदयवु बडियुत्तिदॆ मत्तु सर्वांगगळू दुर्बलवागुत्तिवॆ.
+
+राज्य-धनगळन्नु कळॆदुकॊंड, विवस्त्रनाद, हसिवॆ-बायारिकॆगळिंद बळलुत्तिरुव निन्नन्नु ई निर्जन वनदल्लि बिट्टु नानु हेगॆ होगलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्वेजते मे हृदयं सीदन्त्यङ्गानि सर्वशः।  
@@ -656,6 +767,11 @@ Thereupon afflicted with grief, in a voice choked with tears, Damayanti spake un
 How can I go, leaving thee in the lone woods despoiled of thy kingdom and deprived of thy wealth, thyself without a garment on, and worn with hunger and toil? When in the deep woods, fatigued and afflicted with hunger, thou thinkest of thy former bliss, I will, O great monarch, soothe thy weariness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्ल महाराज! ई घोर वनदल्लि निन्न ई बळलिकॆयन्नु, हसिवॆयन्नु नाशमाडुत्तेनॆ मत्तु चिंतॆ-दुगुडगळिंद निनगॆ सुखवन्नु तरलु प्रयतिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रान्तस्य ते क्षुधार्तस्य चिन्तयानस्य तत् सुखम्।  
@@ -675,6 +791,11 @@ How can I go, leaving thee in the lone woods despoiled of thy kingdom and depriv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व दुःखदल्लियू भार्यॆय समनाद औषधियिल्ल ऎंदु वैद्यर मत. ई सत्यवन्नु नानु निनगॆ हेळुत्तिद्देनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -706,6 +827,11 @@ How can I go, leaving thee in the lone woods despoiled of thy kingdom and depriv
 In every sorrow there is no physic equal unto the wife, say the physicians.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नलनु हेळिदनु: “सुमध्यमॆ दमयंति! नीनु हेळिदुदॆल्लवू सरिये. आर्तनिगॆ हॆंडतियंथ मित्र अथवा औषध इन्नॊंदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतद् यथाऽऽत्थ त्वं दमयन्ति सुमध्यमे।  
@@ -729,6 +855,11 @@ _नलने कहा—_ सुमध्यमा दमयन्ती! त�
 <details><summary>Ganguli</summary>
 
 It is the truth, O Nala, that I speak unto thee.' Hearing those words of his queen, Nala replied, 'O slender-waisted Damayanti, it is even as thou hast said. To a man in distress, there is no friend or medicine that is equal unto a wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीरु! निन्नन्नु त्यजिसुव इच्चॆ नन्नल्लिल्ल. सुम्मनॆ एकॆ शंकिसुवॆ. अनिंदिते! निन्नन्नु त्यजिसुव मॊदलु नन्नन्नु नाने त्यजिसिबिडुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -772,6 +903,11 @@ It is the truth, O Nala, that I speak unto thee.' Hearing those words of his que
 But I do not seek to renounce thee, wherefore, O timid one, dost thou dread this?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दमयंतियु हेळिदळु: “महाराज! नीनु नन्नन्नु बिडलु बयसदिद्दरॆ नीनु ननगॆ विदर्भद दारियन्नु एकॆ तोरिसिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि मां त्वं महाराज न विहातुमिहेच्छसि।  
@@ -791,6 +927,11 @@ _दमयन्तीने कहा—_ महाराज! यदि आप 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृपते! महापते! नानू कूड नीनु नन्नन्नु त्यजिसबारदॆंदे बयसुत्तेनॆ. कष्टदल्लि नॊंदवनागि नन्नन्नु त्यजिसबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -822,6 +963,11 @@ _दमयन्तीने कहा—_ महाराज! यदि आप 
 O faultless one, I can forsake myself but thee I cannot forsake.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरसत्तम! अमरप्रभ! दारिगळन्ने ननगॆ तोरिसुत्तिद्दीयॆ. इदरिंदले नन्न शोकवु हॆच्चागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पन्थानं हि ममाभीक्ष्णमाख्यासि च नरोत्तम।  
@@ -845,6 +991,11 @@ O faultless one, I can forsake myself but thee I cannot forsake.'
 <details><summary>Ganguli</summary>
 
 Damayanti then said, 'If thou dost not, O mighty king, intend to forsake me, why then dost thou point out to me the way to the country of the Vidarbhas? I know, O king, that thou wouldst not desert me. But, O lord of the earth, considering that thy mind is distracted, thou mayst desert me. O best of men, thou repeatedly pointest out to me the way and it is by this, O god-like one, that thou enhancest my grief. If it is thy intention that I should go to my relatives, then if it pleaseth thee, both of us will wend to the country of the Vidarbhas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नानु विदर्भक्कॆ होगबेकॆंदु निन्न अभिप्रायविद्दरॆ, निन्न अनुमतियिद्दरॆ, नाविब्बरू ऒट्टिगे होगोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -872,6 +1023,11 @@ Damayanti then said, 'If thou dost not, O mighty king, intend to forsake me, why
 O giver of honours, there the king of the Vidarbhas will receive thee with respect. And honoured by him, O king, thou shall live happily in our home.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मानद! राज! विदर्भराजनु निन्नन्नु पूजिसुत्तानॆ. अवनिंद सत्कृतनागि नावु नम्म गृहदल्लि सुखवागि इरोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदर्भराजस्तत्र त्वां पूजयिष्यति मानद।  
@@ -881,6 +1037,11 @@ O giver of honours, there the king of the Vidarbhas will receive thee with respe
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मानद! वहाँ विदर्भनरेश आपका पूरा आदर-सत्कार करेंगे। राजन्! उनसे पूजित होकर आप हमारे घरमें सुखपूर्वक निवास कीजियेगा॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि नलवनयात्र ऎन्नुव ऐवत्तॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

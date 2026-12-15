@@ -14,6 +14,11 @@ title_full = "063 दुर्योधनद्वारा अपने पक
 
 दुर्योधनद्वारा अपने पक्षकी प्रबलताका वर्णन करना और विदुरका दमकी महिमा बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“ऎल्लरू समजातीयरागिद्देवॆ. ऎल्लरू मनुष्य योनियल्लिये हुट्टिद्देवॆ. हीगिरुवाग पितामहनु पार्थरिगे विजयवॆंदु हेगॆ हेळुत्तानॆ?” ऎंदु दुर्योधननु प्रश्निसलु (1-5), विदुरनु दायादिगळु हॊडॆदाडबारदॆंदु हक्किहिडियुववन (6-19) मत्तु गिरियल्लॊम्मॆ कंडिदुदर उदाहरणॆयन्नित्तु (20-31) उपदेशिसिदुदु.
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "063 दुर्योधनद्वारा अपने पक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “मनुष्यर सदृशरागिरुव, जन्मदल्लि ऎल्लर समनागिरुव पांडवरु मात्र जयवन्नु पडॆयुत्तारॆ ऎंदु एकॆ नंबुत्तीयॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -84,6 +94,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 "Duryodhana said, 'The son of Pritha are all as other men, and are, in fact, of earthly birth as other men. Why then dost thou think that they are sure to win victory? Both ourselves and they are equal in energy, in prowess, in age, in intelligence, in knowledge of the scriptures, in weapons, in the art of war, in lightness of hand, and in skill. All of us are of the of same species, all being men by birth. How then, O grandsire, dost thou know that victory will be theirs?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू समजातीयरागिद्देवॆ. ऎल्लरू मनुष्य योनियल्लिये हुट्टिद्देवॆ. हीगिरुवाग पितामहनु पार्थरिगे विजयवॆंदु हेगॆ हेळुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रेण योधयुग्या च शीघ्रत्वे कौशले तथा।  
@@ -121,6 +136,11 @@ _दुर्योधन बोला—_ पितामह! मनुष्�
 I do not seek the accomplishment of my aims by relying upon thee, or Drona, or Kripa or Valhika, or upon the other kings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न पराक्रमवु निन्न, द्रोणन, कृप, बाह्लीक, मत्तु इतर नरेंद्रर पराक्रमवन्नु आधारिसिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामह विजानीषे पार्थेषु विजयं कथम्।  
@@ -153,6 +173,11 @@ I do not seek the accomplishment of my aims by relying upon thee, or Drona, or K
 Myself, and Karna, the son of Vikartana, and my brother Dussasana, will slay in battle the five sons of Pandu by sharpened arrows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु, वैकर्तन कर्ण, मत्तु नन्न तम्म दुःशासनरु समरदल्लि पंच पांडवरन्नु हरित बाणगळिंद संहरिसुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं वैकर्तनः कर्णो भ्राता दुःशासनश्च मे ॥ ५ ॥  
@@ -182,6 +207,11 @@ Myself, and Karna, the son of Vikartana, and my brother Dussasana, will slay in 
 <details><summary>Ganguli</summary>
 
 Then shall we, O king, gratify Brahmanas by performing great sacrifices of diverse kinds, with abundant Dakshinas, and by gifts of kine and horses and wealth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग महा यज्ञगळिंद, विविध भूरिदक्षिणॆगळिंद, गो-ऐश्वर्य धनगळिंद ब्राह्मणरन्नु संतुष्टगॊळिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

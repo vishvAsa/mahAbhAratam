@@ -22,6 +22,11 @@ title_full = "059 जूएके अनौचित्यके सम्बन
 
 जूएके अनौचित्यके सम्बन्धमें युधिष्ठिर और शकुनिका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिर-शकुनियर संवाद मत्तु द्यूतारंभ (1-21). मॊदलनॆय पणवन्नु शकुनियु दुर्योधननिगॆ गॆद्दुदुदु (22-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -119,6 +124,11 @@ Let, therefore, the dice be cast and the rules of play be fixed, O Yudhishthira.
 'Yudhishthira replied, 'Deceitful gambling is sinful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “राजन्! सभॆयल्लि जमखानवन्नु हासियागिदॆ मत्तु इल्लिरुववरु संतोषपडलु समयवन्नु तॆगॆदिट्टिद्दारॆ. युधिष्ठिर! नावु दाळगळन्नु उरुळिसुवाग पणद कुरितु परस्पररल्लि ऒप्पंदविरलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपस्तीर्णा सभा राजन् सर्वे त्वयि कृतक्षणाः।  
@@ -154,6 +164,11 @@ _शकुनि बोला—_ महाराज युधिष्ठिर
 There is no Kshatriya prowess in it. There is certainly no morality in it. Why, then, O king, dost thou praise gambling so? The wise applaud not the pride that gamesters feel in deceitful play.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! पणविट्टु जूजाडुवुदु मोस मत्तु पापद कॆलस. अदरल्लि क्षत्रिय पराक्रमवेनू इल्ल मत्तु शाश्वत नीतियू इल्ल. नीनु एकॆ द्यूतवन्नु प्रशंसिसुत्तिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृतिर्देवनं पापं न क्षात्रोऽत्र पराक्रमः।  
@@ -184,6 +199,11 @@ _युधिष्ठिरने कहा—_ राजन्! जूआ त�
 O Sakuni, vanquish us, not like a wretch, by deceitful means.'
 
 Sakuni said,--'That high-souled player who knoweth the secrets of winning and losing, who is skilled in baffling the deceitful arts of his confrere, who is united in all the diverse operations of which gambling consisteth, truly knoweth the play, and he suffereth all in course of it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनि! जूजाडुववन कपटवन्नु यारू प्रशंसिसुवुदिल्ल, गौरविसुवुदिल्ल. नम्मन्नु कपटमार्गदिंद क्रूरवागि सोलिसबेड.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -224,6 +244,11 @@ Sakuni said,--'That high-souled player who knoweth the secrets of winning and lo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “संख्यॆगळन्नु अनुसरिसुव, मोसवन्नु गुरुतिसुव, दाळगळन्नु उरुळिसुवुदरल्लि निरायासनाद, मत्तु द्यूतवन्नु तिळिद महामतियु द्यूतद ऎल्ल प्रक्रियॆगळन्नू सहिसबल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो वेत्ति संख्यां निकृतौ विधिज्ञ-  
@@ -256,6 +281,11 @@ _शकुनि बोला—_ जिस अंकपर पासा पड�
 <details><summary>Ganguli</summary>
 
 O son of Pritha, it is the staking at dice, which may be lost or won that may injure us. And it is for that reason that gambling is regarded as a fault. Let us, therefore, O king, begin the play. Fear not. Let the stakes be fixed. Delay not!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जूजिनल्लि इडुव पणवन्नु कळॆदुकॊळ्ळुवुदरिंद नमगॆ परम कष्टवॆनिसबहुदु. आदुदरिंद जूजाडुवुदु कॆट्टदॆंदु हेळुत्तारॆ. पार्थिव! जूजाडोण. अनुमानपडबेड. ईगले पणवन्नु इडु. तडमाडबेड.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +338,13 @@ O son of Pritha, it is the staking at dice, which may be lost or won that may in
 "Yudhishthira said,--'That best of Munis, Devala, the son of Asita, who always instructeth us about all those acts that may lead to heaven, hell, or the other regions, hath said, that it is sinful to play deceitfully with a gamester. To obtain victory in battle without cunning or stratagem is the best sport. Gambling, however, as a sport, is not so.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सदा लोकद्वारगळिगॆ संचरिसुव मुनिसत्तम असित देवलनु ई रीति हेळिद्दानॆ:
+
+“मायॆयिंद जूजाडुववरॊंदिगॆ पणविडुवुदु पाप. धर्मवन्नु पणविट्टु युद्धदल्लि जयगळिसुवुदु इदक्किंतलू उत्तमवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमाहायमसितो देवलो मुनिसत्तमः ।  
@@ -348,6 +385,11 @@ _युधिष्ठिरने कहा—_ मुनिश्रेष्�
 Those that are respectable never use the language of the Mlechchas, nor do they adopt deceitfulness in their behaviour. War carried on without crookedness and cunning, this is the act of men that are honest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+याव आर्यनू म्लेच्छभाषॆयल्लि मातनाडुवुदिल्ल मत्तु मायॆयिंद नडॆदुकॊळ्ळुवुदिल्ल. ओरॆ कोरॆगळिल्लद नेर युद्धवे सत्पुरुषन व्रत.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नार्या म्लेच्छन्ति भाषाभिर्मायया न चरन्त्युत।  
@@ -382,6 +424,11 @@ Those that are respectable never use the language of the Mlechchas, nor do they 
 <details><summary>Ganguli</summary>
 
 Do not, O Sakuni, playing desperately, win of us that wealth with which according to our abilities, we strive to learn how to benefit the Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नम्म शक्तिगनुगुणवागि अर्ह ब्राह्मणरन्नु पूजिसलु प्रयत्निसुत्तेवॆ. शकुनि! आ वित्तवन्नु मीरि पणविट्टु आडबेड. अदक्किंतलू हॆच्चिनदन्नु गॆल्लबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +467,11 @@ Do not, O Sakuni, playing desperately, win of us that wealth with which accordin
 Even enemies should not be vanquished by desperate stakes in deceitful play. I do not desire either happiness or wealth by means of cunning. The conduct of one that is a gamester, even if it be without deceitfulness, should not be applauded.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु मोसदिंद सुखवन्नागली धनवन्नागली बयसुवुदिल्ल. आदरॆ, मोसविल्लद जूजिगॆ मान्यतॆयिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकृत्या कामये नाहं सुखान्युत धनानि वा।  
@@ -453,6 +505,11 @@ Even enemies should not be vanquished by desperate stakes in deceitful play. I d
 <details><summary>Ganguli</summary>
 
 "Sakuni said,--'O Yudhishthira, it is from a desire of winning, which is not a very honest motive, that one high-born person approacheth another (in a contest of race superiority).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शकुनियु हेळिदनु: “युधिष्ठिर! श्रोत्रियन्नु अश्रोत्रियु केवल मोसदिंदले गॆल्लबहुदु. विद्वाननु अविदुषियन्नू कूड मोसदिंदले हिंदॆमाडुत्तानॆ. आदरॆ जनरु अदन्नु मोसवॆंदु करॆयुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -551,6 +608,11 @@ So also, O Yudhishthira, a person skilled at dice approacheth one that is not so
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्नल्लिगॆ बंदिद्दीयॆ. ऒम्मॆ नानु मोसगारनॆंदु निनगन्निसिदरॆ मत्तु इदरल्लि निनगॆ भयवॆनिसिदरॆ जूजिनिंद दूरविरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं त्वं मामिहाभ्येत्य निकृतिं यदि मन्यसे।  
@@ -584,6 +646,11 @@ So also, O Yudhishthira, a person skilled at dice approacheth one that is not so
 <details><summary>Ganguli</summary>
 
 This is my established vow. And, O king, Fate is all powerful. We all are under the control of Destiny.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ऎदुराळियु करॆदाग नानु हिंजरियुवुदिल्ल. इदु नानु नडॆसुत्तिरुव व्रत. राजन्! विधियु बलशालियु. नानु दैवद वशनागिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -623,6 +690,11 @@ _युधिष्ठिरने कहा—_ राजन्! मैं ब�
 With whom in this assembly am I to play? Who is there that can stake equally with me? Let the play begin.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई समागमदल्लि यारॊडनॆ नानु जूजाडबेकागुत्तदॆ? ऎदिरु पणवेनिदॆ? द्यूतवन्नु आरंभिसोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्मिन् समागमे केन देवनं मे भविष्यति।  
@@ -658,6 +730,11 @@ With whom in this assembly am I to play? Who is there that can stake equally wit
 "Duryodhana said,--'O monarch, I shall supply jewels and gems and every kind of wealth. And it is for me that this Sakuni, my uncle, will play.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “विशांपते! नानु रत्नगळन्नु धनवन्नु नीडुत्तेनॆ. नन्न परवागि नन्न मातुल शकुनियु दाळगळन्नॆसॆयुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं दातास्मि रत्नानां धनानां च विशाम्पते ॥ २० ॥  
@@ -686,6 +763,11 @@ _दुर्योधन बोला—_ महाराज! दाँवप�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said,--'Gambling for one's sake by the agency of another seemeth to me to be contrary to rule. Thou also, O learned one, will admit this. If, however, thou art still bent on it, let the play begin.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ऒब्बन परवागि इन्नॊब्बनु जूजाडुवुदु ननगॆ सरियॆनिसुवुदिल्ल. निनगॆ इदु तिळिदिदॆ. इदन्नु तिळिदुकॊंडु निनगिष्टविद्दंतॆ आटवु प्रारंभवागलि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>

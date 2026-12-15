@@ -14,6 +14,11 @@ title_full = "122 सत्संग एवं दौहित्रोंके
 
 सत्संग एवं दौहित्रोंके पुण्यदानसे ययातिका पुनः स्वर्गारोहण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ययातियु गुरुतिसल्पट्टकूडले विगतज्वरनागि तन्न मॊम्मक्कळ पुण्यदिंद स्वर्गवन्नु पुनः सेरिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -35,6 +40,13 @@ title_full = "122 सत्संग एवं दौहित्रोंके
 <details><summary>Ganguli</summary>
 
 "Narada said, 'As soon as that bull among men, king Yayati was recognised by those virtuous persons, he rose again to heaven, without having had to touch the surface of the earth. And he regained his celestial form and had all his anxieties entirely dispelled. And he rose again, decked with celestial garlands and robes, adorned with celestial ornaments, sprinkled with celestial scents, and furnished with heavenly attributes, and without having been compelled to touch the earth with his feet.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “नरपुंगव ययातियु आ दिव्यसंस्थानदल्लि गुरुतिसल्पट्ट कूडले अवनु विगतज्वरनादनु.
+
+दिव्यमालांबरधरनागि दिव्याभरणभूषितनागि दिव्यगंधगुणोपेतनागि अवन कालुगळु भूमियन्नु मुट्टलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +82,11 @@ _नारदजी कहते हैं—_ उन सत्पुरुष�
 Meanwhile, Vasumanas who was celebrated in the world for his liberality, first addressing the king, uttered these words in a loud voice, 'The merit that I have won on earth by my unblamable conduct towards men of all orders, I give unto thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मॊट्टमॊदलु लोकदल्लि दानपतियॆंदु ख्यातनाद वसुमननु उच्चवागि उच्चरिसि नृपनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो वसुमनाः पूर्वमुच्चैरुच्चारयन् वचः।  
@@ -89,6 +106,11 @@ Meanwhile, Vasumanas who was celebrated in the world for his liberality, first a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“सर्ववर्णदवरॊडनॆ अगर्हदिंद नडॆदुकॊंडिदुदरिंद ई लोकदल्लि एनन्नु संपादिसिद्देनो अदन्नु निनगॆ कॊट्टु संयोजिसुत्तिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -113,6 +135,11 @@ Meanwhile, Vasumanas who was celebrated in the world for his liberality, first a
 <details><summary>Ganguli</summary>
 
 Be it all thine, O king. The merit that one winneth by liberality and forgiveness, the merit that is mine in consequence of the sacrifices I have performed, let all that also be thine.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दानशीलनादुदरिंद मत्तु क्षमाशीलनादुदरिंद एनु फलगळन्नु पडॆदिद्देनो अवुगळन्नु निनगॆ कॊट्टु संयोजिसुतिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -147,6 +174,11 @@ Be it all thine, O king. The merit that one winneth by liberality and forgivenes
 After this, Pratardana, that bull among Kshatriyas, said, 'Ever devoted to virtue as also to war, the fame that hath here been mine as a Kshatriya, in consequence of the appellation of hero (by which I am known),--be that merit thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग क्षत्रिय पुंगव प्रतर्दननु हेळिदनु: “नित्यवू धर्मरतनागिरुवुदरिंद, नित्यवू युद्धपरायणनागिरुवुदरिंद ई लोकदल्लि क्षत्रधर्मदिंद पडॆद यशस्सु मत्तु वीरशब्धगळ फलवन्नु कॊट्टु निन्नन्नु संयोजिसुत्तिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रतर्दनोऽप्याह वाक्यं क्षत्रियपुङ्गवः।  
@@ -178,6 +210,15 @@ After this, Pratardana, that bull among Kshatriyas, said, 'Ever devoted to virtu
 <details><summary>Ganguli</summary>
 
 After this, Sivi, the intelligent son of Usinara, said these sweet words, 'Unto children and women in jest, danger, or calamity, in distress, or at dice, I have never spoken a falsehood. By that truth which I never sacrificed ascend thou to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धीमंत शिबि औशीनरनु मधुर स्वरदल्लि हेळिदनु: “ई हिंदॆ बालकरल्लियागली, नारियरल्लियागली, व्यवहारदल्लियागली, युद्धगळल्लियागली, उत्पातगळल्लियागली, तुर्तुपरिस्थितिगळल्लियागली सुळ्ळन्नु हेळदे इद्द नन्न आ सत्यदिंद नीनु आकाशवन्नेरु!
+
+राजन्! नानु प्राणवन्नु, राज्यवन्नु, कर्म-सुखगळन्नु त्यजिसियेनु. आदरॆ सत्यवन्नु  बिडलारॆ ऎन्नुव सत्यदिंद नीनु आकाशवन्नेरु.
+
+नानु सत्यदिंद धर्मनन्नु, सत्यदिंद पावकनन्नु, सत्यदिंद शक्रनन्नु प्रीतिसिद्दरॆ आ सत्यदिंद नीनु आकाशवन्नेरु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +257,11 @@ After this, Sivi, the intelligent son of Usinara, said these sweet words, 'Unto 
 I can, O king, give up all objects of desire and enjoyment, my kingdom, yea, life itself, but truth I cannot give up. By that truth, ascend thou to heaven; that truth for which Dharma, that truth for which agni, that truth for which he of a hundred sacrifices, have each been gratified with me, by that truth ascend thou to heaven.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राजर्षि, कौशिक, माधवीसुत, अनेक नूरारु यज्ञगळन्नु नडॆसिद्द धर्मविदु अष्टकनु ई मातन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टकस्त्वथ राजर्षिः कौशिको माधवीसुतः।  
@@ -241,6 +287,13 @@ I can, O king, give up all objects of desire and enjoyment, my kingdom, yea, lif
 <details><summary>Ganguli</summary>
 
 And lastly, the royal sage Ashtaka, the offspring of Kusika's son and Madhavi, addressing Nahusha's son Yayati who had performed many hundreds of sacrifices, said, 'I have, O lord, performed hundreds of Pundarika, Gosava and Vajapeya sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“प्रभो! नानु नूरारु पंडरीक, गोसव मत्तु वाजपेय यज्ञगळन्नु माडिद्देनॆ. अवुगळ फलवन्नु हॊंदु.
+
+क्रतुगळल्लि बळसदे इद्द रत्नगळागली, धनवागली, परिच्चदवागली नन्नल्लि इल्ल ऎन्नुव ई सत्यदिंद आकाशवन्नेरु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +323,11 @@ And lastly, the royal sage Ashtaka, the offspring of Kusika's son and Madhavi, a
 Take thou the merit of these. Wealth, gems, robes, I have spared nothing for the performance of sacrifices. By that truth ascend thou to heaven.' And that king thereupon leaving the earth, began to ascend towards heaven, higher and higher, as those daughter's sons of his, one after another, said those words unto him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ मगळ मक्कळु हीगॆ आ नराधिपनिगॆ मातनाडुत्तिद्दरो हागॆ राजनु वसुमतियन्नु बिट्टु दिवक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा यथा हि जल्पन्ति दौहित्रास्तं नराधिपम्।  
@@ -295,6 +353,11 @@ Take thou the merit of these. Wealth, gems, robes, I have spared nothing for the
 And it was thus that those kings by their good acts, speedily saved Yayati, who had been hurled from heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति स्वर्गदिंद भ्रष्टनाद ययातियन्नु आ ऎल्ल राजरु तम्म सुकृत तेजस्सुगळिंद उद्धरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सर्वे समस्तैस्ते राजानः सुकृतैस्तदा।  
@@ -315,6 +378,11 @@ And it was thus that those kings by their good acts, speedily saved Yayati, who 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाल्कु राजवंशगळल्लि हुट्टिद कुलवर्धन आ मगळ मक्कळु तम्मदे धर्मदिंद, यज्ञ दानगळन्नु माडिदुदर मूलक महाप्राज्ञ मातामहनन्नु दिवक्कॆ एरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +415,11 @@ And it was thus that those kings by their good acts, speedily saved Yayati, who 
 It was thus that those daughter's sons born in four royal lines, those multipliers of their races, by means of their virtues, sacrifices, and gifts, caused their wise maternal grandfather to ascend again to heaven. And those monarchs jointly said, 'Endued with the attributes of royalty and possessed of every virtue, we are, O king, thy daughter's sons! (By virtue of our good deeds) ascend thou to heaven.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजरु हेळिदरु: “राजन्! पार्थिव! राजधर्मगुणोपेतराद, सर्वधर्म गुणान्वितराद निन्न मगळ मक्कळाद नम्मिंद दिवववन्नेरु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजधर्मगुणोपेताः सर्वधर्मगुणान्विताः ।  
@@ -356,6 +429,11 @@ It was thus that those daughter's sons born in four royal lines, those multiplie
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वे राजा बोले—_ राजन्! पृथ्वीपते! हम राजधर्म तथा राजोचित गुणोंसे युक्त, सम्पूर्ण धर्मों तथा समस्त सद्‌गुणोंसे सम्पन्न आपके दौहित्र हैं। आप हमारे पुण्य लेकर स्वर्गलोकपर आरूढ़ होइये॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि गालवचरितॆयल्लि ययातिस्वर्गारोहणॆयल्लि नूराइप्पत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

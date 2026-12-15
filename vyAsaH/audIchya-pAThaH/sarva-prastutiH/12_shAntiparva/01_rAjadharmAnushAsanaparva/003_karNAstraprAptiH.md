@@ -14,6 +14,11 @@ title_full = "003 कर्णको ब्रह्मास्त्रकी 
 
 कर्णको ब्रह्मास्त्रकी प्राप्ति और परशुरामजीका शाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परशुरामनिंद ब्रह्मास्त्रवन्नु कलितुकॊंड कर्णनु गुरुविन प्रीतिपात्रनागिद्दुदु (1-4). परशुरामनु सौहार्दतॆयु बॆळॆदिद्द कर्णन तॊडॆय मेलॆ तन्न शिरवन्नित्तु विश्वासदिंद मलगिद्दाग क्रिमियॊंदु कर्णन तॊडॆयन्नु कॊरॆदु हरिद रक्तवु तागि परशुरामनु ऎच्चरगॊंडिदुदु (5-11). क्रिमिय रूपदल्लिद्द राक्षसनु शापविमोचननादुदु (12-24). कर्णनु ब्राह्मणनल्लवॆंदु तिळिदुकॊंड परशुरामनु कोपदिंद “निन्न वधॆय कालवल्लदाग मत्तु निन्न समानरॊडनॆ युद्धमाडुवाग मात्र ब्रह्मास्त्रवु निनगॆ हॊळॆयुत्तदॆ” ऎंब शापवन्नित्तिदुदु (25-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,13 @@ title_full = "003 कर्णको ब्रह्मास्त्रकी 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “कर्णन बाहुवीर्य, परिश्रम, जितेंद्रियतॆ मत्तु गुरुशुश्रूषॆगळिंद भृगुशार्दूलनु संतुष्टनादनु. [^bmr_12_003_3_1]
+
+[^bmr_12_003_3_1]: प्रणयेन (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +78,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 "Narada said, 'That tiger of Bhrigu's race (viz., Rama), was well-pleased with the might of Karna's arms, his affection (for him), his self-restraint, and the services he did unto his preceptor. Observant of ascetic penances, Rama cheerfully communicated, with due forms, unto his penance-observing disciple, everything about the Brahma weapon with the mantras for withdrawing it. Having acquired a knowledge of that weapon, Karna began to pass his days happily in Bhrigu's retreat, and endued with wonderful prowess, he devoted himself with great ardour to the science of weapons.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उत्तम तपोनिरतनागिद्द तपस्वि रामनु अव्यग्र कर्णनिगॆ विधिवत्तागि संपूर्ण ब्रह्मास्त्र प्रयोग-उपसंहारगळॊंदिगॆ ऎल्लवन्नू उपदेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मै स विधिवत् कृत्स्नं ब्रह्मास्त्रं सनिवर्तनम्।  
@@ -94,6 +111,11 @@ _नारदजी कहते हैं—_ राजन्! कर्णक�
 <details><summary>Ganguli</summary>
 
 One day Rama of great intelligence, while roving with Karna in the vicinity or his retreat, felt very weak in consequence of the fasts he had undergone.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मास्त्रवन्नु कलितुकॊंड अद्भुतविक्रमि कर्णनु भृगुविन आ आश्रमदल्लि संतोषदिंदले इद्दुकॊंडु धनुर्वेदवन्नु हस्तगतमाडिकॊळ्ळलु प्रयत्निसुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +150,11 @@ One day Rama of great intelligence, while roving with Karna in the vicinity or h
 From affection begotten by confidence, the tired son of Jamadagni placing his head on Karna's lap, slept soundly, White his preceptor was thus sleeping (with head) on his lap, a frightful worm, whose bite was very painful and which subsisted on phlegm and fat and flesh and blood, approached the presence of Karna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर ऒम्मॆ रामनु कर्णन सहित आश्रमद बळियल्लिये तिरुगाडुत्तिद्दनु. आ धीमंतनु उपवासदिंद कृशनागिद्दनु. अवन मनस्सू कूड बहळवागि आयासगॊंडित्तु. आग गुरु जामदग्नियु सौहार्दतॆयु बॆळॆदिद्द कर्णन तॊडॆय मेलॆ तन्न शिरवन्नित्तु विश्वासदिंद मलगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचिद् रामस्तु चरन्नाश्रममन्तिकात्।  
@@ -155,6 +182,11 @@ From affection begotten by confidence, the tired son of Jamadagni placing his he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि कफ, मेधस्सु, मांस-रक्तगळन्ने भुंजिसुव, दारुणवागि कच्चबल्ल, दारुण क्रिमियॊंदु कर्णन बळि बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कृमिः श्लेष्ममेदोमांसशोणितभोजनः ।  
@@ -178,6 +210,11 @@ From affection begotten by confidence, the tired son of Jamadagni placing his he
 <details><summary>Ganguli</summary>
 
 That blood-sucking worm, approaching Karna's thigh, began to pierce it. Through fear of (awaking) his preceptor, Karna became unable to either throw away or kill that worm.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रक्ताहारियाद आ क्रिमियु अवन तॊडॆय मेलॆ कुळितु तॊडॆयन्नु कॊरॆय तॊडगितु. गुरुविन भयदिंद अदन्नु ऎत्ति ऒगॆयलु अथवा कॊल्ललु अवनिगॆ साध्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +247,12 @@ That blood-sucking worm, approaching Karna's thigh, began to pierce it. Through 
 Though his limb was bored through by that worm, O Bharata, the son of Surya, lest his preceptor should awake, suffered it to do its pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आ क्रिमियु तन्नन्नु कॊरॆयुत्तिद्दरू गुरुविगॆ ऎच्चरवागबहुदॆंब शंकॆयिंद सूतजनु अदन्नु
+उपेक्षिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संदश्यमानस्तु तथा कृमिणा तेन भारत।  
@@ -229,6 +272,11 @@ Though his limb was bored through by that worm, O Bharata, the son of Surya, les
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वेदनॆयु सहिसलसाध्यवागिद्दरू कर्णनु धैर्यदिंद अदन्नु सहिसिकॊंडु, तन्न देहवन्नु कंपिसदे भार्गवनन्नु तॊडॆयमेलॆ मलगिसिकॊंडे इद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -255,6 +303,11 @@ Though his limb was bored through by that worm, O Bharata, the son of Surya, les
 Though the pain was intolerable, Karna bore it with heroic patience, and continued to hold Bhrigu's son on his lap, without quivering in the least and without manifesting any sign of pain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णन तॊडॆयिंद हरियुत्तिद्द रक्तवु भृगूद्वहनन्नु स्पर्षिसलु आ तेजस्वियु ऎच्चॆद्दु संतप्तनागि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदास्य रुधिरेणाङ्गं परिस्पृष्टं भृगूद्वहः।  
@@ -274,6 +327,11 @@ Though the pain was intolerable, Karna bore it with heroic patience, and continu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“अय्यो! रक्तस्पर्षदिंद नानु अशुचियागिबिट्टॆनु! नीनेनु माडिबिट्टॆ? भयवन्नु तॊरॆदु यथावत्तागि एनायितॆंदु नन्नॊडनॆ हेळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +364,11 @@ Though the pain was intolerable, Karna bore it with heroic patience, and continu
 When at last Karna's blood touched the body of Rama of great energy, the latter awoke and said these words in fear, 'Alas, I have been made impure! What is this that thou art doing, Tell me, casting off all fear, what is the truth of this matter!' Then Karna informed him of that worm's bite. Rama saw that worm which resembled a hog in shape. It had eight feet and very keen teeth, and it was covered with bristles that were all pointed like needles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनु अवनिगॆ क्रिमियु तन्न तॊडॆयन्नु कॊरॆदु तिन्नुत्तिद्दुदन्नु हेळिदनु. रामनू कूड हंदियंतिद्द आ क्रिमियन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य कर्णस्तदाऽऽचष्ट कृमिणा परिभक्षणम्।  
@@ -329,6 +392,11 @@ When at last Karna's blood touched the body of Rama of great energy, the latter 
 <details><summary>Ganguli</summary>
 
 Called by the name of Alarka, its limbs were then shrunk (with fear).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎंटु कालुगळिद्द, तीक्ष्ण हल्लुगळिद्द, सूजिगळंथ रोमगळिंद आवृतवागिद्द, अंगांगगळन्नु संकोचिसिकॊंडिद्द आ क्रिमियु अलर्क ऎंब नामदिंद तिळियल्पट्टित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -367,6 +435,11 @@ Called by the name of Alarka, its limbs were then shrunk (with fear).
 As soon as Rama cast his, eyes on it, the worm gave up its life-breath, melting in that blood which it had drawn. All this seemed wonderful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामन दृष्टिमात्रदिंदले कर्णन रक्तदिंद तोय्दुहोगिद्द आ क्रिमियु प्राणवन्नु तॊरॆयितु. अदॊंदु अद्भुतवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स दृष्टमात्रो रामेण कृमिः प्राणानवासृजत्।  
@@ -395,6 +468,11 @@ As soon as Rama cast his, eyes on it, the worm gave up its life-breath, melting 
 <details><summary>Ganguli</summary>
 
 Then in the welkin was seen a Rakshasa of terrible form, dark in hue, of a red neck, capable of assuming any form at wilt, and staying on the clouds,--his object fulfilled, the Rakshasa, with joined hands, addressed Rama, saying, 'O best of ascetics, thou hast rescued me from this hell!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अंतरिक्षदल्लि कराल रूपधरिसिद्द, कॆंपुकुत्तिगॆय, कप्पु देहद, मेघवाहन राक्षसनु काणिसिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +507,13 @@ Then in the welkin was seen a Rakshasa of terrible form, dark in hue, of a red n
 Blessed be thou, I adore thee, thou hast done me good!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्णमनस्कनाद अवनु रामनिगॆ कैमुगिदु हेळिदनु: “भृगुशार्दूल! निनगॆ मंगळवागलि! ऎल्लिंद बंदिद्दॆनो अल्लिगॆ हॊरटु होगुत्तेनॆ!
+
+मुनिसत्तम! ई नरकदिंद नीनु ननगॆ बिडुगडॆयन्नु नीडिरुवॆ! निनगॆ मंगळवागलि! नीनु ननगॆ प्रियवादुदन्ने माडि संतोषवन्नित्तिरुवॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स रामं प्राञ्जलिर्भूत्वा बभाषे पूर्णमानसः।  
@@ -456,6 +541,11 @@ Blessed be thou, I adore thee, thou hast done me good!'
 Possessed of great energy, the mighty-armed son of Jamadagni said unto him, 'Who art thou? And why also didst thou fall into hell? Tell me all about it.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहु जामदग्न्य प्रतापवाननु अवनिगॆ हेळिदनु: “नीनु यारु? याव कारणदिंद ई नरकदल्लि बिद्दिरुवॆ? अदन्नु हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच महाबाहुर्जामदग्न्यः प्रतापवान् ।  
@@ -479,6 +569,11 @@ Possessed of great energy, the mighty-armed son of Jamadagni said unto him, 'Who
 <details><summary>Ganguli</summary>
 
 He answered, 'Formerly I was a great Asura of the name of Dansa. In the Krita period, O sire, I was of the same age with Bhrigu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु हेळिदनु: “अय्या! नानु हिंदॆ सत्ययुगदल्लि गृत्स ऎंब हॆसरिन महासुरनागिद्दॆनु. वयस्सिनल्लि नानु भृगुविन समनागिद्दॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -517,6 +612,11 @@ He answered, 'Formerly I was a great Asura of the name of Dansa. In the Krita pe
 I ravished the dearly-loved spouse of that sage. Through his curse I felt down on the earth in the form of a worm. In anger thy ancestors said unto me, 'Subsisting on urine and phlegm, O wretch, thou shalt lead a life of hell.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुविन प्रिय भार्यॆयन्नु नानु बलात्कारदिंद अपहरिसिद्दॆनु. आ महर्षिय शापदिंद क्रिमियागि भूमिय मेलॆ बिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहं भृगोः सुदयितां भार्यामपहरं बलात्।  
@@ -542,6 +642,11 @@ I ravished the dearly-loved spouse of that sage. Through his curse I felt down o
 I then besought him, saying, 'When, O Brahmana, shall this curse end?' Bhrigu replied unto me, saying. 'This curse shall end through Rama of my race. It was for this that I had obtained such a course of life like one of uncleansed soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधितनाद निन्न मुत्तज्जनु ननगॆ “मूत्र-कफगळन्नु तिन्नुत्ता नीनु पाप नरकदल्लि बीळुवॆ!” ऎंदु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अब्रवीद्धि स मां क्रुद्धस्तव पूर्वपितामहः।  
@@ -561,6 +666,11 @@ I then besought him, saying, 'When, O Brahmana, shall this curse end?' Bhrigu re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! ई शापवु अंत्यवागुवंतॆ अनुग्रहिसु!” ऎंदु नानु केळिकॊळ्ळलु “भार्गव रामनिंद शापविमोचनॆयागुत्तदॆ” ऎंदु भृगुवु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +703,11 @@ I then besought him, saying, 'When, O Brahmana, shall this curse end?' Bhrigu re
 O righteous one, by thee, however, I have been rescued from that sinful life.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावरीतिय कुशलवन्नू काणदे नानु ई दुर्गतियन्नु अनुभविसिदॆनु. साधुवे! निन्न समागमदिंदागि नानु ई पापजन्मदिंद मुक्तनागिद्देनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽहमेनां गतिं प्राप्तो यथा न कुशलं तथा।  
@@ -623,6 +738,11 @@ O righteous one, by thee, however, I have been rescued from that sinful life.'
 Having said these words, the great Asura, bending his head unto Rama went away. Then Rama wrathfully addressed Karna, saying, 'O fool, no Brahmana could endure such agony.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि रामनिगॆ नमस्करिसि महासुरनु हॊरटुहोदनु. रामनादरो क्रोधदिंद कर्णनिगॆ हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा नमस्कृत्य ययौ रामं महासुरः।  
@@ -646,6 +766,11 @@ Having said these words, the great Asura, bending his head unto Rama went away. 
 <details><summary>Ganguli</summary>
 
 Thy patience is like that of a Kshatriya. Tell me the truth, without fear.' Thus asked, Karna, fearing to be cursed, and seeking to gratify him, said these words, 'O thou of Bhrigu's race, know me for a Suta, a race that has sprung from the intermixture of Brahmanas with Kshatriyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मूढ! इंथह अतिदुःखवन्नु ब्राह्मणनादवनु ऎंदिगू सहिसिकॊळ्ळलार! निन्न ई धैर्यवु क्षत्रियनद्दे! नीनागिये सत्यवन्नु हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -674,6 +799,13 @@ Thy patience is like that of a Kshatriya. Tell me the truth, without fear.' Thus
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शापक्कॆ हॆदरिद कर्णनु अवनन्नु प्रसन्नगॊळिसुत्ता हेळिदनु: “भार्गव! ब्राह्मण-क्षत्रियरिगॆ भिन्नराद सूतरल्लि हुट्टिदवनॆंदु तिळि.
+
+राधेय कर्णनॆंदु भुवियल्लि जनरु नन्नन्नु करॆयुत्तारॆ. ब्रह्मन्! भार्गव! अस्त्रलोभियाद नन्न मेलॆ कुरुणॆतोरिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -715,6 +847,11 @@ Thy patience is like that of a Kshatriya. Tell me the truth, without fear.' Thus
 People call me Karna the son of Radha. O thou of Bhrigu's race, be gratified with my poor self that has acted from the desire of obtaining weapons. There is no doubt in this that a reverend preceptor in the Vedas and other branches of knowledge is one's father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदविद्यॆगळन्नु नीडुव प्रभु गुरुवु तंदॆयंतॆ ऎंदु ननगॆ संदेहविरलिल्ल. आदुदरिंद नन्नदु भार्गव गोत्रवॆंदु हेळि निन्न बळि बंदॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता गुरुर्न संदेहो वेदविद्याप्रदः प्रभुः।  
@@ -745,6 +882,11 @@ People call me Karna the son of Radha. O thou of Bhrigu's race, be gratified wit
 It was for this that I introduced myself to thee as a person of thy own race.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नॆलद मेलॆ बिद्दु दीननागि कैमुगिदु नडुगुत्तिद्द अवनिगॆ रोषदिंद नगुत्तिरुवनो ऎन्नुवंतॆ आ भृगुश्रेष्ठनु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच भृगुश्रेष्ठः सरोषः प्रदहन्निव।  
@@ -769,6 +911,11 @@ It was for this that I introduced myself to thee as a person of thy own race.'
 <details><summary>Ganguli</summary>
 
 Unto the cheerless and trembling Karna, prostrated with joined hands upon earth, that foremost one of Bhrigu's race, smiling though filled with wrath, answered, 'Since thou hast, from avarice of weapons, behaved here with falsehood, therefore, O wretch, this Brahma weapon shalt not dwell in thy remembrance. Since thou art not a Brahmana, truly this Brahma weapon shall not, up to the time of thy death, dwell in thee when thou shalt be engaged with a warrior equal to thyself! Go hence, this is no place for a person of such false behaviour as thou!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मूढ! अस्त्रलोभदिंद नीनु नन्नॊडनॆ सुळ्ळागि नडॆदुकॊंडिदुदरिंद निन्न वधॆय कालवल्लदाग मत्तु निन्न समानरॊडनॆ युद्धमाडुवाग मात्र ब्रह्मास्त्रवु निनगॆ हॊळॆयुत्तदॆयॆंदु तिळिदुको! अब्राह्मनल्लि ब्रह्मास्त्रवु ऎंदू निल्लुवुदिल्लवॆन्नुवुदु सत्य!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -807,6 +954,11 @@ Unto the cheerless and trembling Karna, prostrated with joined hands upon earth,
 <details><summary>Ganguli</summary>
 
 On earth, no Kshatriya will be thy equal in battle.' Thus addressed by Rama, Karna came away, having duty taken his leave.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनृतवादिगॆ इल्लि याव स्थानवू इल्ल. कूडले इल्लिंद हॊरटु होगु! युद्धदल्लि निन्न समाननाद क्षत्रियनु भुवियल्लिये इरुवुदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -848,6 +1000,11 @@ On earth, no Kshatriya will be thy equal in battle.' Thus addressed by Rama, Kar
 Arriving then before Duryodhana, he informed him, saying, 'I have mastered all weapons!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रामनु हीगॆ हेळलु न्यायरीतियल्लि अवनिंद बीळ्कॊंडु दुर्योधनन बळिसारि “नानु अस्त्रविद्यापारंगतनागिद्देनॆ!” ऎंदु हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तः स रामेण न्यायेनोपजगाम ह।  
@@ -857,6 +1014,11 @@ Arriving then before Duryodhana, he informed him, saying, 'I have mastered all w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 परशुरामजीके ऐसा कहनेपर कर्ण उन्हें न्यायपूर्वक प्रणाम करके वहाँसे लौट आया और दुर्योधनके पास पहुँचकर बोला—‘मैंने सब अस्त्रोंका ज्ञान प्राप्त कर लिया’॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि कर्णास्त्रप्राप्ति ऎन्नुव मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

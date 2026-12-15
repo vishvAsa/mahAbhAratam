@@ -14,6 +14,11 @@ title_full = "006 युधिष्ठिरकी चिन्ता, कु�
 
 युधिष्ठिरकी चिन्ता, कुन्तीका उन्हें समझाना और स्त्रियोंको युधिष्ठिरका शाप
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिरनु स्त्रीयरिगॆ “रहस्यवन्नु हिडिदिट्टुकॊळ्ळलारिरि!” ऎंदु शपिसुवुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "006 युधिष्ठिरकी चिन्ता, कु�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having said these words, the celestial Rishi Narada became silent. The royal sage Yudhishthira, filled with grief, became plunged in meditation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि देवर्षि नारदनु सुम्मनादनु. राजर्षि युधिष्ठिरनादरो शोकसागरदल्लि मुळुगिहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Beholding that hero cheerless and unmanned by sorrow, sighing like a snake and shedding copious tears, Kunti, herself filled with grief and almost deprived of her senses by sorrow, addressed him in these sweet words of grave import and well-suited to the occasion, 'O mighty-armed Yudhishthira, it behoveth thee not to give way to sorrow thus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीनमनस्कनागि मुख कॆळगॆमाडिकॊंडु, आतुरनागि नागदंतॆ निट्टुसिरुबिडुत्ता कण्णीरन्नु सुरिसुत्तिद्द अवनिगॆ शोकदिंद सुडुत्तिद्द, दुःखदिंद चेतनवन्ने कळॆदुकॊंडिद्द कुंतियु मधुरभाषॆयल्लि कालक्कॆ तक्कंतह ई मातुगळन्नाडिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दीनमनसं वीरं शोकोपहतमातुरम्।  
@@ -95,6 +110,11 @@ Beholding that hero cheerless and unmanned by sorrow, sighing like a snake and s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“महाबाहो! युधिष्ठिर! नीनु ई रीति शोकिसबारदु! महाप्राज्ञ! शोकवन्नु तॊरॆ! नन्न ई मातन्नु केळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिर महाबाहो नैनं शोचितुमर्हसि।  
@@ -123,6 +143,11 @@ Beholding that hero cheerless and unmanned by sorrow, sighing like a snake and s
 <details><summary>Ganguli</summary>
 
 O thou of great wisdom, kill this grief of thine, and listen to what I say. I tried in past times to apprise Karna of his brothership with thee. The god Surya also, O foremost of all righteous persons, did the same. All that a well-wishing friend, from desire of good, should say unto one, was said unto Karna by that god in a dream and once more in my presence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मभृतरल्लि श्रेष्ठने! नीवु सहोदररॆंदु मॊदले अवनिगॆ तिळिसलु नानू मत्तु अवन तंदॆ देव भास्कररु प्रयत्निसिद्दॆवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +181,11 @@ O thou of great wisdom, kill this grief of thine, and listen to what I say. I tr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हितवन्नु बयसि सुहृदयरिगॆ एनन्नु हेळबेको अदन्ने दिवाकरनु स्वप्नदल्लि मत्तु नन्न समक्षमदल्लि कर्णनिगॆ हेळिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्वाच्यं हितकामेन सुहृदा हितमिच्छता।  
@@ -179,6 +209,11 @@ O thou of great wisdom, kill this grief of thine, and listen to what I say. I tr
 <details><summary>Ganguli</summary>
 
 Neither by affliction nor by reasons could Surya or myself succeed in pacifying him or inducing him to unite himself with thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननॊंदिगॆ अवनिगिद्द स्नेहद कारणदिंदागि भानुवागली नानागली कर्णनु निन्नॊडनॆ सेरुवंतॆ अथवा ऒंदागिरुवंतॆ माडलु शक्यरागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -211,6 +246,11 @@ Neither by affliction nor by reasons could Surya or myself succeed in pacifying 
 Succumbing to the influence of Time, he became resolved upon wreaking his enmity on thee. As he was bent upon doing injuries upon you all, I myself gave up the attempt.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कालवशदिंदागि अवनु निम्मॊडनॆ वैरवन्नु बॆळॆसुवुदरल्लिये निरतनागिद्दनु मत्तु निमगॆ विरुद्धवागिये नडॆदुकॊळ्ळुत्तिद्दनु. आदुदरिंद नानु अवनन्नु उपेक्षिसिदॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कालपरीतः स वैरस्योद्धरणे रतः।  
@@ -236,6 +276,11 @@ Succumbing to the influence of Time, he became resolved upon wreaking his enmity
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तायियु हीगॆ हेळलु कण्णिरुतुंबिद शोकव्याकुलचेतननागिद्द धर्मात्म धर्मराजनु “नीनु ई विषयवन्नु रहस्यवागिये इट्टिदुदरिंद नानु बहळ पीडितनागिद्देनॆ!” ऎंदु तायिगॆ हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +308,11 @@ Succumbing to the influence of Time, he became resolved upon wreaking his enmity
 Thus addressed by his mother, king Yudhishthira, with tearful eyes and heart agitated by grief, said these words, 'In consequence of thyself having concealed thy counsels, this great affliction has overtaken me!' Possessed of great energy, the righteous king, then, in sorrow, cursed all the women of the world, saying, 'Henceforth no woman shall succeed in keeping a secret.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अति दुःख समन्वितनाद आ महातेजस्वियु सर्वलोकगळल्लिन स्त्रीयरिगॆ “रहस्यवन्नु हिडिदिट्टुकॊळ्ळलारिरि!” ऎंदु शपिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शशाप च महातेजाः सर्वलोकेषु योषितः।  
@@ -282,6 +332,11 @@ Thus addressed by his mother, king Yudhishthira, with tearful eyes and heart agi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्न पुत्र-पौत्ररन्नू संबंधि-स्नेहितरन्नू नॆनपिसिकॊंडु राजनु उद्विग्न हृदयियागि अस्वस्थचेतननादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -313,6 +368,11 @@ Thus addressed by his mother, king Yudhishthira, with tearful eyes and heart agi
 The king, then, recollecting his sons and grandsons and kinsmen and friends, became filled with anxiety and grief. Afflicted with sorrow, the intelligent king, resembling a fire covered with smoke, became overwhelmed with despair."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग हॊगॆयिंद तुंबिद अग्नियंतॆ शोकपरीतात्मनाद आ धीमान् राजनु संतापपीडितनागि वैराग्यवन्नु ताळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शोकपरीतात्मा सधूम इव पावकः।  
@@ -322,6 +382,11 @@ The king, then, recollecting his sons and grandsons and kinsmen and friends, bec
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् शोकसे व्याकुलचित्त हुए बुद्धिमान् राजा युधिष्ठिर संतापसे पीड़ित हो धूमयुक्त अग्निके समान धीरे-धीरे जलने लगे तथा राज्य और जीवनसे विरक्त हो उठे॥१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि स्त्रीशापवॆन्नुव आरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

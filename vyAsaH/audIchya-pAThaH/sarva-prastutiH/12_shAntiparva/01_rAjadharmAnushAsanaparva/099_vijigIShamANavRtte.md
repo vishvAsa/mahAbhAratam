@@ -14,6 +14,11 @@ title_full = "099 शूरवीरोंको स्वर्ग और क�
 
 शूरवीरोंको स्वर्ग और कायरोंको नरककी प्राप्तिके विषयमें मिथिलेश्वर जनकका इतिहास
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शूररिगॆ स्वर्गवू हेडिगळिगॆ नरकवू दॊरॆयुवुदॆंदु जनकनु तन्न सेनॆगळिगॆ तोरिसिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "099 शूरवीरोंको स्वर्ग और क�
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'In this connection is cited the old story of the battle between Pratardana and the ruler of Mithila.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद प्रतर्दन मत्तु मिथिलेश्वरन नडुवॆ नडॆद युद्धवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ राजन्! इसी व
 The ruler of Mithila, viz., Janaka, after installation in the sacrifice of battle, gladdened all his troops (on the eve of fight). Listen to me, O as I recite the story.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! यज्ञोपवीती मिथिलराज जनकनु तन्न योधरन्नु हेगॆ हुरिदुंबिसिदनॆन्नुवुदन्नु हेळुत्तेनॆ केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यज्ञोपवीती संग्रामे जनको मैथिलो यथा।  
@@ -92,6 +107,11 @@ The ruler of Mithila, viz., Janaka, after installation in the sacrifice of battl
 <details><summary>Ganguli</summary>
 
 Janaka, the high souled king of Mithila, conversant with the truth of everything, showed both heaven and hell unto his own warriors. He addressed them, saying, 'Behold, these are the regions, endued with great splendour, for those that fight fearlessly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वतत्त्वगळन्नू तिळिदिद्द महात्मा मैथिल राजा जनकनु योधरिगॆ स्वर्ग-नरकगळॆरडन्नू तोरिसि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -124,6 +144,11 @@ Janaka, the high souled king of Mithila, conversant with the truth of everything
 Full of Gandharva girls, those regions are eternal and capable of granting every wish. There, on the other side, are the regions of hell, intended for those that fly away from battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“अदो अल्लि नोडिरि! निर्भयरागि युद्धमाडुव योधरिगॆ गंधर्व कन्यॆयरिंद तुंबिद सर्वकामगळन्नू पूरैसुव ई अक्षय लोकगळु दॊरॆयुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभीरूणामिमे लोका भास्वन्तो हन्त पश्यत।  
@@ -147,6 +172,11 @@ Full of Gandharva girls, those regions are eternal and capable of granting every
 <details><summary>Ganguli</summary>
 
 They would have to rot there for eternity in everlasting ingloriousness. Resolved upon casting away your very lives, do ye conquer your foes. Do not fall into inglorious hell. The laying down of life, (in battle) constitutes, in respect of heroes, their happy door of heaven.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पलायनमाडुववरिगॆ ई लोकदल्लि शाश्वतवाद अपकीर्तियल्लदे मरणानंतर ई नरकगळू लभ्यवागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +204,11 @@ They would have to rot there for eternity in everlasting ingloriousness. Resolve
 Thus addressed by their king, O subjugator of hostile towns, the warriors of Mithila, gladdening their rulers, vanquished their foes in battle. They that are of firm souls should take their stand in the van of battle. The car-warriors should be placed in the midst of elephants. Behind the car-warriors should stand the horsemen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆरडन्नू नोडिकॊंडु त्यागबुद्धियुळ्ळवरागि विजयवन्नु संपादिसिरि. अप्रतिष्ठवाद नरकद वशवर्तिगळागबेडिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् दृष्ट्वारीन् विजयत भूत्वा संत्यागबुद्धयः।  
@@ -195,6 +230,11 @@ Thus addressed by their king, O subjugator of hostile towns, the warriors of Mit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शूररिगॆ स्वर्गद उत्तम द्वारवु प्राप्तवागलु अवर त्यागवे मूलकारणवागिदॆ.” परपुरंजय! नृपतियु हीगॆ हेळलु अवन योधरु रणदल्लि विजयवन्नु साधिसि जनेश्वरनन्नु हर्षगॊळिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +261,11 @@ Thus addressed by their king, O subjugator of hostile towns, the warriors of Mit
 <details><summary>Ganguli</summary>
 
 Behind the last should be placed the foot-soldiers all accoutred in mail. That king who forms his array in this manner always succeeds in vanquishing his foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद रणमूर्धनियल्लि नित्यवू मनोनिग्रहवुळ्ळ व्यक्तिये निंतिरबेकु. गजारोहिगळ मध्यदल्लि रथसैन्यवन्नु स्थापिसबेकु. रथसैन्यद बळि कुदुरॆसवाररिरबेकु. कुदुरॆ सवारर मध्यॆ कवचधारी अस्त्र-शस्त्रधारी पदातिगळिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +298,11 @@ Behind the last should be placed the foot-soldiers all accoutred in mail. That k
 Therefore, O Yudhishthira, the array of battle should always be thus formed. Filled with rage, heroes desire to will blessedness in heaven by fighting fairly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! ई रीति व्यूहरचिसिद राजनु नित्यवू विजयियागुत्तानॆ. आदुदरिंद नित्यवू नीनू कूड हीगॆये व्यूहवन्नु रचिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एवं व्यूहते राजा स नित्यं जयति द्विषः।  
@@ -276,6 +326,13 @@ Therefore, O Yudhishthira, the array of battle should always be thus formed. Fil
 <details><summary>Ganguli</summary>
 
 Like Makaras agitating the ocean, they agitate the ranks of the foe. Assuring one another, they should gladden those (amongst them) that are cheerless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्व क्षत्रियरू उत्तम युद्धद मूलक पुण्यवन्नु पडॆदुकॊळ्ळलु बयसुत्तारॆ मत्तु मॊसळॆगळु सागरवन्नु हेगो हागॆ सेनॆगळन्नु क्षोभॆगॊळिसुत्तारॆ. [^bmr_12_100_100_1]
+
+[^bmr_12_100_100_1]: जंभं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +360,11 @@ Like Makaras agitating the ocean, they agitate the ranks of the foe. Assuring on
 The victor should protect the land newly conquered (from acts of aggression). He should not cause his troops to pursue too much the routed foe. The onset is irresistible of persons that rally after the rout and that, despairing of safety, assail their pursuers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सैनिकरु विषण्णरागिरुवाग परस्पररन्नु व्यवस्थितवागिरिसि हर्षवन्नुंटुमाडबेकु. गॆद्द भूमियन्नु रक्षिसबेकु. पलायनमाडुत्तिरुववरन्नु बहळ दूरद वरॆगॆ बॆन्नट्टि होगबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हर्षयेयुर्विषण्णांश्च व्यवस्थाप्य परस्परम् ।  
@@ -327,6 +389,11 @@ The victor should protect the land newly conquered (from acts of aggression). He
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! जीवितदल्लिये निराशराद अवरु अति वेगदल्लि हिंदिरुगिबिडबल्लरु. आदुदरिंद अवरन्नु अतियागि बॆन्नट्टिहोगबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -358,6 +425,11 @@ The victor should protect the land newly conquered (from acts of aggression). He
 For this reason, O king, thou shouldst not cause thy troops to pursue too much the routed roe. Warriors of courage do not wish to strike them that run away with speed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भयदिंद ओडिहोगुत्तिरुववर मेलॆ शूररु प्रहरिसलु इच्छिसुवुदिल्ल. आदुदरिंद पलायनमाडुववरन्नु अति दूरदवरॆगॆ अनुसरिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि प्रहर्तुमिच्छन्ति शूराः प्रद्रवतो भृशम्।  
@@ -377,6 +449,13 @@ For this reason, O king, thou shouldst not cause thy troops to pursue too much t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चरप्राणिगळिगॆ अचर हुल्लु मॊदलादवुगळु हेगॆ अन्नवो, कोरॆदाडॆगळिरुव प्राणिगळिगॆ कोरॆदाडॆगळिल्लदिरुव प्राणिगळु हेगॆ अन्नवो, कैगळिल्लदवक्कॆ कैगळिद्दवु हेगॆ अन्नवो हागॆ शूरनिगॆ हेडिगळे अन्नप्रायरु. [^bmr_12_100_100_2]
+
+[^bmr_12_100_100_2]: स्वर्गतिमिच्छंति (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -403,6 +482,13 @@ For this reason, O king, thou shouldst not cause thy troops to pursue too much t
 <details><summary>Ganguli</summary>
 
 That is another reason why the routed foe should not be pursued hotly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शूररु मत्तु हेडिगळ हॊट्टॆ, पृष्ठ, कैगळु मत्तु कालुगळु ऒंदे समनागिरुत्तवॆ. आदरॆ हेडिगळु शूररन्नु हिंबालिसुत्तारॆ. भयार्तरु पुनः पुनः कैमुगिदु नमस्करिसुत्ता शूररन्नु बेडिकॊळ्ळुत्तारॆ. [^bmr_12_100_100_3]
+
+[^bmr_12_100_100_3]: आपः पिपासतामन्नं (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +518,11 @@ That is another reason why the routed foe should not be pursued hotly.
 Things that are immobile are devoured by those that are mobile; creatures that are toothless are devoured by those that have teeth; water is drunk by the thirsty; cowards are devoured by heroes. Cowards sustain defeat though they have, like the victors, similar backs and stomachs and arms and legs. They that are afflicted with fear bend their heads and joining their hands stay before those that are possessed of courage. This world rests on the arms of heroes like a son on those of his sire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्ररु तंदॆयन्नु हेगो हागॆ ई लोकवु शूरर बाहुगळन्नु अवलंबिसिदॆ. आदुदरिंद सर्वावस्थॆगळल्लि शूरनन्नु सम्मानिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शूरबाहुषु लोकोऽयं लम्बते पुत्रवत् सदा।  
@@ -457,6 +548,11 @@ Things that are immobile are devoured by those that are mobile; creatures that a
 He, therefore, that is a hero deserves respect under every circumstance. There is nothing higher in the three worlds than heroism. The hero protects and cherishes all, and all things depend upon the hero.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शौर्यक्किंतलू श्रेष्ठवादुदु मूरु लोकगळल्लियू इल्ल. शूरनु सर्ववन्नु पालिसुत्तानॆ मत्तु ऎल्लवू शूरनल्लिये प्रतिष्ठितवागिवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि शौर्यात् परं किंचित् त्रिषु लोकेषु विद्यते।  
@@ -466,6 +562,11 @@ He, therefore, that is a hero deserves respect under every circumstance. There i
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तीनों लोकोंमें शूरवीरतासे बढ़कर दूसरी कोई वस्तु नहीं है। शूरवीर सबका पालन करता है और सारा जगत् उसीके आधारपर टिका हुआ है॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्म पर्वदल्लि विजिगीषमाणवृत्त ऎन्नुव नूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

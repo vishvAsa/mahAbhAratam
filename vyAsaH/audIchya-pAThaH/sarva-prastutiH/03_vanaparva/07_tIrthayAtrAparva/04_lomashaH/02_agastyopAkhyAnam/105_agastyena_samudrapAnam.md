@@ -14,6 +14,11 @@ title_full = "105 अगस्त्यजीके द्वारा समु
 
 अगस्त्यजीके द्वारा समुद्रपान और देवताओंका कालेय दैत्योंका वध करके ब्रह्माजीसे समुद्रको पुनः भरनेका उपाय पूछना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अगस्त्यनु कुडिदु समुद्रवन्नु बरिदु माडलु देवतॆगळु कालेयरन्नु संहरिसिद्दुदु (1-12). कुडिद नीरन्नु जीर्णिसिकॊंडागिरुवुदरिंद सागरवन्नु पुनः तुंबिसलु साध्यविल्लवॆंदु अगस्त्यनु हेळलु देवतॆगळु पुनः पितामहनल्लिगॆ होदुदु (13-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,13 @@ title_full = "105 अगस्त्यजीके द्वारा समु
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'That blessed saint, the son of Varuna, having reached the sea spake unto the assembled gods, and the saints gathered together, saying 'I surely am going to drink up the ocean--that abode of the god of waters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “भगवान् ऋषि वारुणियु समुद्रवन्नु सेरि अल्लि कूडिद्द देवतॆगळिगॆ मत्तु ऋषिगळिगॆ हेळिदनु:
+
+“ईग लोकहितक्कागि नानु ई वरुणालयवन्नु कुडियुत्तेनॆ. नीवु एनु माडबेकॆंदिरुविरो अदन्नु शीघ्रदल्लिये माडि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -63,6 +75,11 @@ _लोमशजी कहते हैं—_ राजन्! समुद्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई मातन्नु हेळि अच्युत मैत्रावरुणियु कृद्धनागि सर्व लोकवू नोडुत्तिद्दंतॆ समुद्रवन्नु संपूर्णवागि कुडिदु बरिदुमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावदुक्त्वा वचनं मैत्रावरुणिरच्युतः ।  
@@ -88,6 +105,11 @@ _लोमशजी कहते हैं—_ राजन्! समुद्�
 Be ye quickly ready with those preparations which it devolves upon you to make.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु समुद्रवन्नु कुडिदिद्दुदन्नु नोडि इंद्रनू सेरि देवतॆगळु परम विस्मितरादरु मत्तु अवनन्नु स्तुतिसि पूजिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पीयमानं समुद्रं तं दृष्ट्वा सेन्द्रास्तदामराः।  
@@ -107,6 +129,11 @@ Be ye quickly ready with those preparations which it devolves upon you to make.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“लोकभावन! नीने नम्म मत्तु लोकगळ त्रात, विधात. निन्न प्रसाददिंद अमररु मत्तु जगत्तु ई कष्टदिंद पारुगॊंडिवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +156,11 @@ Be ye quickly ready with those preparations which it devolves upon you to make.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्मनु महासागरवन्नु नीरिल्लदे माडिद नंतर देवतॆगळिंद पूजिसल्पडलु गंधर्वरु ऎल्लॆडॆयू नादवन्नु तुंबिसिदरु. अवन मेलॆ दिव्य पुष्पगळन्नु सुरिसलायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +185,11 @@ Be ye quickly ready with those preparations which it devolves upon you to make.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महासागरवु नीरिल्लदे बत्तिहोददन्नु कंडु सुररॆल्लरू परम हृष्टरादरु. दिव्य श्रेष्ठ आयुधगळन्नु हिडिदु संतोषदिंद आ दानवरन्नु संहरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +218,11 @@ Be ye quickly ready with those preparations which it devolves upon you to make.'
 <details><summary>Ganguli</summary>
 
 Having spoken these few words, the unswerving offspring of Mitra and Varuna, full of wrath, began to drink up the sea, while all the worlds stood observing (the deed).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म देवतॆगळिंद महावीर, महा वेगदल्लि होगबल्ल आ दानवरु निर्नामगॊंडरु. वेगशालि महात्म दिवौकसर वेगद धाळियन्नु अवरु सहिसलारदादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +258,11 @@ Having spoken these few words, the unswerving offspring of Mitra and Varuna, ful
 Then the gods, together with Indra, seeing how the sea was being drunk up, were struck with mighty amazement, and glorified him with laudatory words, saying, 'Thou art our protector, and the Providence itself for men,--and also the creator of the worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! भयंकर घर्जनॆयॊंदिगॆ नडॆद आ महा युद्धदल्लि ऒंदे क्षणदल्लि देवतॆगळु दानवरन्नु वधिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते वध्यमानास्त्रिदशैर्दानवा भीमनिःस्वनाः ।  
@@ -239,6 +286,11 @@ Then the gods, together with Indra, seeing how the sea was being drunk up, were 
 <details><summary>Ganguli</summary>
 
 By thy favour the universe with its gods may possibly be saved from havoc.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भावितात्मराद मुनिगळ तपस्सिनिंद मॊदले दग्धरागिद्द परम शक्तियन्नुपयोगिसि होराडिदरू देवतॆगळिंद नाशहॊंदिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +318,11 @@ By thy favour the universe with its gods may possibly be saved from havoc.'
 And the magnanimous one, glorified by the gods--while the musical instruments of celestial choristers were playing all round, and while celestial blossoms were showered upon him--rendered waterless the wide ocean. And seeing the wide ocean rendered devoid of water, the host of gods was exceedingly glad; and taking up choice weapons of celestial forge, fell to slaying the demons with courageous hearts,--And they, assailed by the magnanimous gods, of great strength, and swift of speed, and roaring loudly, were unable to withstand the onset of their fleet and valorous (foes)--those residents of the heavenly regions, O descendant of Bharata! And those demons, attacked by the gods, bellowing loudly, for a moment carried on terrible conflict. They had been in the first instance burnt by the force of penances performed by the saints, who had matured their selves; therefore, the demons, though they tried to the utmost, were at last slaughtered by the gods. And decked with brooches of gold, and bearing on their persons ear-rings and armlets, the demons, when slain, looked beautiful indeed, like palasa trees when full of blossoms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बंगारद कवचाभरणगळु, कुंडल मत्तु अंगगळन्नु धरिसिद्द अवरु वधिसल्पट्टु हूबिट्ट किंशुकगळंतॆ शोभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते हेमनिष्काभरणाः कुण्डलाङ्गदधारिणः ।  
@@ -285,6 +342,11 @@ And the magnanimous one, glorified by the gods--while the musical instruments of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजोत्तम! सायदे उळिद कॆलवु कालेयरु देवि वसुधॆयन्नु बगॆदु पातालतळवन्नु आश्रयिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -309,6 +371,11 @@ And the magnanimous one, glorified by the gods--while the musical instruments of
 <details><summary>Ganguli</summary>
 
 Then, O best of men! a few--the remnant of those that were killed of the Kalakeya race, having rent asunder the goddess Earth, took refuge at the bottom of the nether regions. And the gods, when they saw that the demons were slain, with diverse speeches, glorified the mighty saint, and spake the following words. 'O thou of mighty arms, by thy favour men have attained a mighty blessing, and the Kalakeyas, of ruthless strength have been killed by thy power, O creator of beings!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दानवरु हतरादुदन्नु नोडिद देवतॆगळु मुनिपुंगवनन्नु विविध वाक्यगळिंद प्रशंसिसि हेळिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -336,6 +403,11 @@ Then, O best of men! a few--the remnant of those that were killed of the Kalakey
 Fill the sea (now), O mighty-armed one; give up again the water drunk up by thee.' Thus addressed, the blessed and mighty saint replied, 'That water in sooth hath been digested by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाभाग! निन्न प्रसाददिंद लोकगळिगॆ महा सुखवु प्राप्तवायितु. मत्तु निन्न तेजस्सिनिंद ई क्रूरविक्रमि कालेयरु हतरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वत्प्रसादान्महाभाग लोकैः प्राप्तं महत् सुखम्।  
@@ -361,6 +433,11 @@ Fill the sea (now), O mighty-armed one; give up again the water drunk up by thee
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकभावन! महाबाहो! ईग ई समुद्रवन्नु तुंबिसु. नीनु कुडिद नीरन्नु पुनः इदरल्लि बिडु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -390,6 +467,13 @@ Fill the sea (now), O mighty-armed one; give up again the water drunk up by thee
 <details><summary>Ganguli</summary>
 
 Some other expedient, therefore, must be thought of by you, if ye desire to make endeavour to fill the ocean.' Hearing this speech of that saint of matured soul, the assembled gods were struck with both wonder and sadness, O great king! And thereupon, having bidden adieu to each other, and bowed to the mighty saint all the born beings went their way. And the gods with Vishnu, came to Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद भगवान् मुनिपुंगवनु उत्तरिसिदनु: “नानु कुडिद नीरन्नु ईगागले जीर्णिसिकॊंडिद्देनॆ. समुद्रवन्नु तुंबिसलु बेरॆ यावुदादरू उपायवन्नु योचिसबेकु. नीवे प्रयत्न माडबेकु.”
+
+भावितात्म महर्षिय ई मातुगळन्नु केळिद सुररु ऒट्टिगे विस्मितरू विषण्णरू आदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -427,6 +511,11 @@ Some other expedient, therefore, must be thought of by you, if ye desire to make
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! मुनिपुंगवनिगॆ नमस्करिसि, परस्पररन्नु बीळ्कॊंडु ऎल्लरू ऎल्लिंद बंदिद्दरो अल्लिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजाः सर्वा महाराज विप्रजग्मुर्यथागतम्।  
@@ -459,6 +548,11 @@ Some other expedient, therefore, must be thought of by you, if ye desire to make
 And having held consultation again, with the view of filling up the sea, they, with joined hands, spake about replenishing it."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्रवन्नु पुनः तुंबिसुवुदर कुरितु मत्तॆ मत्तॆ मंत्रालोचनॆ माडि देवतॆगळु विष्णुविनॊंदिगॆ पितामहनल्लिगॆ होदरु. अवरॆल्लरू कैजोडिसि सागरवन्नु तुंबिसुवुदर कुरितु हेळिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूरणार्थं समुद्रस्य मन्त्रयित्वा पुनः पुनः।  
@@ -469,6 +563,11 @@ And having held consultation again, with the view of filling up the sea, they, w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 समुद्रको भरनेके उद्देश्यसे बार-बार आपसमें सलाह करके श्रीविष्णुसहित सब देवता ब्रह्माजीके निकट जा हाथ जोड़कर यह पूछने लगे कि ‘समुद्रको पुनः भरनेके लिये क्या उपाय किया जाय’॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि अगस्त्योपाख्यानदल्लि नूरामूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

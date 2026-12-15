@@ -20,6 +20,11 @@ title_full = "064 दुर्योधनका विदुरको फटक
 
 दुर्योधनका विदुरको फटकारना और विदुरका उसे चेतावनी देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु विदुरनन्नु निंदिसि, बिट्टुहोगॆंदु हेळुवुदु (1-12). विदुरनु दुर्योधननिगॆ हितवचनवन्नाडिदुदु (13-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "064 दुर्योधनका विदुरको फटक
 <details><summary>Ganguli</summary>
 
 Duryodhana said,--'O Kshatta, thou art always boasting of the fame of our enemies, deprecating the sons of Dhritarashtra. We know, O Vidura, of whom thou art really fond.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननु हेळिदनु: “विदुर! नीनु यावागलू परर यशस्सन्नु श्लाघिसुत्तीयॆ मत्तु धार्तराष्ट्ररन्नु ऒळगिंदॊळगे हीयाळिसुत्तीयॆ. निनगॆ यारल्लि प्रीतियिदॆ ऎन्नुवुदन्नु तिळिदिद्देवॆ. बालकरॆंदु तिळिदु नम्मन्नु नीनु मन्निसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,6 +91,11 @@ _दुर्योधन बोला—_ विदुर! तुम सदा 
 <details><summary>Ganguli</summary>
 
 Thou always disregardest us as children, That man standeth confest, who wisheth for success unto those that are near to him and defeat unto those that are not his favourites. His praise and blame are applied accordingly. Thy tongue and mind betray thy heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन निंदनॆ प्रशंसॆयल्लिये ऒब्ब पुरुषन प्रीति यारल्लिदॆ ऎन्नुवुदन्नु चॆन्नागि तिळियबहुदु. निन्न नालगॆयु हृदय मत्तु मनस्सन्नु तॆरॆयुत्तदॆ. मनस्सिनल्लिरुव द्वंद्वगळन्नू अदु प्रकटिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -128,6 +143,11 @@ Thou always disregardest us as children, That man standeth confest, who wisheth 
 But the hostility thou showeth in speech is even greater than what is in thy heart. Thou hast been cherished by us like a serpent on our lap. Like a cat thou wishest evil unto him that cherisheth thee. The wise have said that there is no sin graver than that of injuring one's master.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अप्पिकॊंड हाविनंतॆ इद्दीयॆ. पोषकनन्ने काडिसुव बॆक्किनंतिद्दीयॆ. सहोदरनिगॆ केडन्नु बयसुवुदु पापवॆंदु हेळुत्तारॆ. क्षत्त! निनगॆ पापद भय स्वल्पवू इल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सङ्गे च व्याल इवाहितोऽसि  
@@ -160,6 +180,11 @@ But the hostility thou showeth in speech is even greater than what is in thy hea
 <details><summary>Ganguli</summary>
 
 How is it, O Kshatta, that thou dost not fear this sin?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळन्नु गॆद्दु महा फलवन्नु गळिसुत्तेवॆ. क्षत्त! नम्मॊडनॆ इष्टॊंदु निष्टूरवागि मातनाडबेड. नम्म द्वेषिगळॊंदिगॆ नीनु सेरिकॊंडु संतोषदिंदिरुवॆ मत्तु इन्नू कॆट्टद्दॆंदरॆ नम्मॊडनॆये द्वेषवन्नु साधिसुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +221,11 @@ How is it, O Kshatta, that thou dost not fear this sin?
 Having vanquished our enemies we have obtained great advantages. Use not harsh words in respect of us. Thou art always willing to make peace with the foes. And it is for this reason that thou hatest us always.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अक्षमवागि मातनाडिदवनु अमित्रनागुत्तानॆ मत्तु अमित्ररन्नु प्रशंसिसुवुदर मूलक तन्न गुट्टन्नु अडगिसिट्टुकॊळ्ळुत्तानॆ. नाचिकॆयिंदलादरू अवन बायियु एकॆ मुच्चुवुदिल्ल? नीनु एनन्नु बयसिद्दॆयो अदन्नु इंदु मातनाडुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमित्रतां याति नरोऽक्षमं ब्रुवन्  
@@ -224,6 +254,11 @@ Having vanquished our enemies we have obtained great advantages. Use not harsh w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नम्मन्नु अपमानिसबेड. निन्न मनस्सिनल्लेनिदॆ ऎन्नुवुदन्नु नावु तिळिदिद्देवॆ. विदुर! इदूवरॆगॆ गळिसिरुव गौरववन्नु उळिसिको. इन्नॊब्बर व्यवहारदल्लि हॆच्चु तलॆहाकबेड.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -260,6 +295,11 @@ Having vanquished our enemies we have obtained great advantages. Use not harsh w
 A man becometh a foe by speaking words that are unpardonable. Then again in praising the enemy, the secrets of one's own party should not be divulged.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विदुर! नाने माडुत्तिद्देनॆ ऎंदु नन्नन्नु दूरबेड. अंथह कठोर मातुगळिंद सदा नम्मन्नु हीयाळिसबेड. विदुर! नीनु एनन्नु योचिसुत्तिद्दीयॆ ऎंदु नानु ऎंदू निन्नन्नु केळलिल्ल. क्षत्त! निन्नन्नु बीळ्कॊडुत्तेनॆ. नम्म ताळ्मॆयु कडिमॆयागुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं कर्तेति विदुर मा च मंस्था  
@@ -294,6 +334,11 @@ A man becometh a foe by speaking words that are unpardonable. Then again in prai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुरुवु ऒब्बने. ऎरडनॆय गुरुवे इल्ल. आ गुरुवु गर्भदल्लि मलगिरुव पुरुषनिगॆ हेळिकॊडुत्तानॆ. अवन हेळिकॆयंतॆये, नीरु हेगॆ हरियुत्तदॆयो हागॆ, नानू कूड हरियुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -339,6 +384,11 @@ A man becometh a foe by speaking words that are unpardonable. Then again in prai
 (Thou however, transgressest this rule).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तलॆयिंद कल्लन्नु तुंडुमाडुववनागली, अथवा हाविगॆ तिन्निसुववनागली एनु माडबेकॆंदु अवन अनुशासनविरुत्तदॆयो अदरंतॆये माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भिनत्ति शिरसा शैलमहिं भोजयते च यः।  
@@ -370,6 +420,13 @@ A man becometh a foe by speaking words that are unpardonable. Then again in prai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यारु बलवंतवागि आज्ञॆयन्नु नीडुत्तानो अवनन्नु अमित्रनॆंदु तिळियुत्तारॆ. पंडितनु मित्रनंतॆ वर्तिसुववन सांगत्यवन्नु बयसुत्तानॆ.
+
+भारत! उरियुत्तिरुव बॆंकियन्नु हच्चिदवनु मॊदले ओडि होगदिद्दरॆ उळिदिरुव भस्मवू अवनिगॆ काणलिक्कॆ सिगुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +468,11 @@ Therefore, O thou parasite, why dost thou obstruct us so? Thou sayest whatever t
 "Vidura addressing Dhritarashtra, said, 'O monarch, tell us (impartially) like a witness what thou thinkest of the conduct of those who abandon their serving-men thus for giving instruction to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्त! द्वेषिसुव शत्रुविन वर्गदवनन्नु, अदरल्लू विशेषवागि कॆट्टद्दन्नु बयसुव मनुष्यनन्नु ऎंदू इट्टुकॊळ्ळबारदु. विदुर! निनगिष्टविद्द कडॆ होगु. याकॆंदरॆ कॆट्ट हॆंडतियु ऎष्टु ऒत्तायमाडिदरू बिट्टे होगुत्ताळॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न वासयेत् पारवर्ग्यं द्विषन्तं  
@@ -450,6 +512,11 @@ Therefore, O thou parasite, why dost thou obstruct us so? Thou sayest whatever t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु हेळिदनु: “इष्टु मात्रक्कॆ यारन्नु त्यजिसुत्तारो अवर सख्यवु अंत्यवायितॆंदु इवनिगॆ हेळु राजन्! राजर बुद्धियु तिरुगुत्तिरुत्तदॆ. संतविसुत्ता मुसलदिंद हॊडॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -497,6 +564,11 @@ _विदुरने कहा—_ राजन्! जो इस प्रक
 The hearts of kings are, indeed, very fickle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजपुत्र! नीनु इन्नू बालकनॆंदु तिळिदिद्दीयॆ. बालकनाद नीनु नानॊब्ब मंदबुद्धियॆंदु तिळिदिद्दीयॆ. मॊदलु ऒब्बनन्नु स्नेहितनन्नागि माडिकॊंडु नंतर अवनन्ने दूषिसुववनु बालकने सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अबालत्वं मन्यसे राजपुत्र  
@@ -531,6 +603,11 @@ The hearts of kings are, indeed, very fickle.
 Granting protection at first, they strike with clubs at last. O prince (Duryodhana), thou regardest thyself as mature in intellect, and, O thou of bad heart, thou regardest me as a child. But consider that he is a child who having first accepted one for a friend, subsequently findeth fault with him. An evil-hearted man can never be brought to the path of rectitude, like an unchaste wife in the house of a well-born person. Assuredly, instruction is not agreeable to this bull of the Bharata race like a husband of sixty years to a damsel that is young.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रोत्रिय मनॆयल्लि दुष्ट स्त्रीयिद्दरॆ हेगो हागॆ मंदबुद्धियु याव श्रेयस्सिनॆडॆयू कॊंडॊय्युवुदिल्ल. आदरॆ अरुवत्तु वर्षद पतियु कुमारियोर्वळिगॆ हेगो हागॆ इदु ई भरतर्षभनिगॆ इष्टवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न श्रेयसे नीयते मन्दबुद्धिः  
@@ -559,6 +636,11 @@ Granting protection at first, they strike with clubs at last. O prince (Duryodha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नीनु माडुव ऎल्ल कार्यगळ, अवु ऎष्टे हितवागिरलि अथवा अहितवागिरलि, प्रियवादुदन्नु मात्र केळलु बयसुत्तीयादरॆ स्त्रीयरल्लि, जडरल्लि, पंगुकरल्लि अथवा अवरंतॆ मूढरागिरुववरल्लि होगि केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -593,6 +675,11 @@ Granting protection at first, they strike with clubs at last. O prince (Duryodha
 After this, O king, if thou wishest to hear words that are agreeable to thee, in respect of all acts good or bad, ask thou women and idiots and cripples or persons of that description.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रातिपीय! निनगॆ इल्लि अनुप्रियवागि मातनाडुव जनरु खंडितवागियू दॊरॆयुत्तारॆ. आदरॆ अप्रियवागिद्दरू ऒळ्ळॆय सलहॆयन्नु नीडुववरु दुर्लभ ऎंदु तिळिदवरु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लभ्यते खलु पापीयान् नरो नु प्रियवागिह।  
@@ -623,6 +710,11 @@ After this, O king, if thou wishest to hear words that are agreeable to thee, in
 A sinful man speaking words that are agreeable may be had in this world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒडॆयनिगॆ यावुदु इष्ट यावुदु इष्टविल्ल ऎन्नुवुदन्नु मरॆतु तानु धर्मदल्लिद्दुकॊंडु अप्रियवादरू उत्तम सलहॆगळन्नु नीडुववनल्लिये राजनु सहायकनन्नु काणुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्तु धर्मपरश्च स्याद्धित्वा भर्तुः प्रियाप्रिये।  
@@ -648,6 +740,11 @@ A sinful man speaking words that are agreeable may be had in this world.
 <details><summary>Ganguli</summary>
 
 But a speaker of words that are disagreeable though sound as regimen, or a hearer of the same, is very rare. He indeed, is a king's true ally who disregarding what is agreeable or disagreeable to his master beareth himself virtuously and uttereth what may be disagreeable but necessary as regimen.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आरोग्यदिंदिरलु कटुकाद, तीक्ष्णवाद, सुडुत्तिरुव, कॆट्टवासनॆय द्रववन्नु सात्विकरु कुडियुत्तारॆ. आदरॆ कॆट्टवरु अदन्ने निराकरिसुत्तारॆ. महाराज! इदन्नु कुडिदु निन्न सिट्टन्नु शांतगॊळिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -690,6 +787,11 @@ But a speaker of words that are disagreeable though sound as regimen, or a heare
 O great king, drink thou that which the honest drink and the dishonest shun, even humility, which is like a medicine that is bitter, pungent, burning, unintoxicating, disagreeable, and revolting. And drinking it, O king, regain thou thy sobriety. I always wish Dhritarashtra and his sons affluence and fame. Happen what may unto thee, here I bow to thee (and take my leave). Let the Brahmanas wish me well.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैचित्रवीर्यनिगॆ मत्तु अवन मगनिगॆ शाश्वत यशस्सु मत्तु संपत्तन्नु बयसुत्तेनॆ. इदु हीगिरुवाग नानु निनगॆ नमस्करिसि बीळ्कॊळ्ळुत्तेनॆ. ननगू कूड विप्ररु अवर अशीर्वादगळन्नु नीडलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैचित्रवीर्यस्य यशो धनं च  
@@ -722,6 +824,11 @@ O great king, drink thou that which the honest drink and the dishonest shun, eve
 O son of Kuru, this is the lesson I carefully inculcate, that the wise should never enrage such as adders as have venom in their very glances!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णिनल्लि विषकारुव हावुगळन्नु सिट्टिगॆब्बिसबारदु ऎंदु पंडितरु हेळुत्तारॆ. कुरुनंदन! अदन्ने नानु निनगॆ हेळलु प्रयत्निसिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आशीविषान् नेत्रविषान् कोपयेन्न च पण्डितः।  
@@ -731,6 +838,11 @@ O son of Kuru, this is the lesson I carefully inculcate, that the wise should ne
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुनन्दन! मैं एकाग्र हृदयसे तुमसे यह बात बता रहा हूँ, ‘विद्वान् पुरुष उन सर्पोंको कुपित न करें, जो दाँतों और नेत्रोंसे भी विष उगलते रहते हैं (अर्थात् ये पाण्डव तुम्हारे लिये सर्पोंसे भी अधिक भयंकर हैं, इन्हें मत छेड़ो)’॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि द्यूतपर्वदल्लि विदुरहितवाक्य ऎन्नुव ऐवत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

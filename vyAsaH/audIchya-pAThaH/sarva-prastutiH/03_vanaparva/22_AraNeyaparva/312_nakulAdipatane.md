@@ -14,6 +14,11 @@ title_full = "312 पानी लानेके लिये गये हु�
 
 पानी लानेके लिये गये हुए नकुल आदि चार भाइयोंका सरोवरके तटपर अचेत होकर गिरना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बायारिकॆयिंद बळलि नीरन्नु तरलु नकुलनन्नु हत्तिरदल्लिद्द कॊळक्कॆ कळुहिसुवुदु (1-10). केळुव प्रश्नॆगळिगॆ उत्तरिसदे नीरन्नु कुडियबेडवॆंद अशरीरवाणियन्नु अनादरिसि नीरन्नु कडियलु होद नकुलनु बिद्दुदु (11-13). अवनंतॆ नीरुतरलु होद सहदेव, अर्जुन मत्तु भीमरु हिंदिरुगदे इद्दुदु (14-38). युधिष्ठिरने आ सरोवरद बळि बंदु नोडि विस्मितनादुदु (39-43).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "312 पानी लानेके लिये गये हु�
 <details><summary>Ganguli</summary>
 
 Yudhishthira said, "There is no limit to calamities. Nor is it possible to ascertain either their final or efficient cause. It is the Lord of justice alone who distributeth the fruits of both virtue and vice.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “आपत्तिगॆ गडियिल्ल, निमित्तवू इल्ल मत्तु कारणविल्ल. पुण्य मत्तु पाप इवॆरडर प्रकार धर्मवु अदन्नु पालुमाडि इल्लि नीडुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -81,6 +91,11 @@ _युधिष्ठिर बोले—_ भैया! आपत्ति�
 Thereupon Bhima said, 'Surely, this calamity hath befallen us, because I did not slay the Pratikamin on the very spot, when he dragged Krishna as a slave into the assembly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमनु हेळिदनु: “कृष्णॆयन्नु सेवकियंतॆ सभॆगॆ तंद आ प्रतिकामियन्नु नानु अल्लिये कॊल्ललिल्ल. आदुदरिंदले नावु ई समस्यॆयन्नु पडॆदिद्देवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातिकाम्यनयत् कृष्णां सभायां प्रेष्यवत् तदा।  
@@ -121,6 +136,11 @@ _भीमसेनने कहा—_ जब प्रातिकामीक
 And Arjuna said, 'Surely, this calamity hath befallen us because I resented not those biting words piercing the very bones, uttered by the Suta's son!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “ऎलुबुगळन्नु भेदिसुवंथह तीक्ष्ण मातुगळन्नाडिद सूतपुत्रनन्नु अतितीक्ष्णनाद नानु सहिसिकॊंडॆनु. आदुदरिंदले नावु ई समस्यॆयन्नु पडॆदिद्देवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाचस्तीक्ष्णास्थिभेदिन्यः सूतपुत्रेण भाषिताः ।  
@@ -149,6 +169,11 @@ _अर्जुन बोले—_ सूतपुत्र कर्णके
 <details><summary>Ganguli</summary>
 
 And Sahadeva said, 'Surely, O Bharata, this calamity hath befallen us because I did not slay Sakuni when he defeated thee at dice!'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सहदेवनु हेळिदनु: “भारत! निन्नन्नु अक्षद्यूतदल्लि सोलिसिदाग शकुनियन्नु नानु कॊल्लल्लिल्ल. आदुदरिंदले नावु ई समस्यॆयन्नु पडॆदिद्देवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -183,6 +208,13 @@ _सहदेवने कहा—_ भारत! जब शकुनिने 
 Vaisampayana continued, "Then king Yudhishthira addressed Nakula saying, 'Do thou, O son of Madri, climb this tree and look around the ten points of the horizon. Do thou see whether there is water near us or such trees as grow on watery grounds! O child, these thy brothers are all fatigued and thirsty.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग राज युधिष्ठिरनु नकुलनिगॆ हेळिदनु: “माद्रेय! मरवन्नु हत्ति हत्तु दिक्कुगळल्लियू नोडु.
+
+मगू! हत्तिरदल्लि नीरिदॆयो अथवा नीरिन बळि बॆळॆयुव मरगळिवॆयो नोडु. इल्लि निन्न सहोदररु बायारिकॆयिंद बळलिद्दारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरो राजा नकुलं वाक्यमब्रवीत्।  
@@ -210,6 +242,11 @@ _वैशम्पायनजी कहते हैं—_ तदनन्त
 Thereupon saying, 'So be it,' Nakula speedily climbed up a tree, and having looked around, said unto his eldest brother, 'O king, I see many a tree that groweth by the water-side, and I hear also the cries of cranes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळि नकुलनु शीघ्रवागि मरवन्नु हत्ति सुत्तलू नोडि हिरियण्णनिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलस्तु तथेत्युक्त्वा शीघ्रमारुह्य पादपम्।  
@@ -235,6 +272,11 @@ Thereupon saying, 'So be it,' Nakula speedily climbed up a tree, and having look
 Therefore, without doubt, water must be somewhere here.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजन्! नीरिन बळि बॆळॆयुव बहळ वृक्षगळन्नु नोडुत्तिद्देनॆ. सारसगळ कूगुगळन्नू केळुत्तिद्देनॆ. अल्लि नीरिदॆयॆन्नुवुदरल्लि संशयविल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पश्यामि बहुलान् राजन् वृक्षानुदकसंश्रयान्।  
@@ -258,6 +300,11 @@ Therefore, without doubt, water must be somewhere here.'
 <details><summary>Ganguli</summary>
 
 Hearing these words, Kunti's son Yudhishthira, firm in truth, said, 'O amiable one, go thou and fetch water in these quivers!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग सत्यधृति कुंतीपुत्र युधिष्ठिरनु अवनिगॆ हेळिदनु: “सौम्य! शीघ्रवागि अल्लिगॆ होगि कुडियलु नीरन्नु तॆगॆदुकॊंडु बा!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -291,6 +338,11 @@ Hearing these words, Kunti's son Yudhishthira, firm in truth, said, 'O amiable o
 Saying, 'So be it,' at the command of his eldest brother Nakula quickly proceeded towards the place where there was water and soon came upon it. And beholding a crystal lake inhabited by cranes he desired to drink of it, when he heard these words from the sky, 'O child, do not commit this rash act! This lake hath already been in my possession.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नकुलनु ऒप्पि हिरियण्णन शासनदंतॆ नीरिनॆडॆगॆ धाविसिदनु मत्तु अल्लि तलुपिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नकुलस्तु तथेत्युक्त्वा भ्रातुर्ज्येष्ठस्य शासनात्।  
@@ -316,6 +368,11 @@ Saying, 'So be it,' at the command of his eldest brother Nakula quickly proceede
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सारसगळिंद सुत्तुवरॆयल्पट्ट आ शुद्ध नीरन्नु नोडिदनु. आदरॆ अवनु कुडियलु तॊडगिदाग अंतरिक्षदिंद मातुगळु केळिबंदवु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +410,11 @@ Saying, 'So be it,' at the command of his eldest brother Nakula quickly proceede
 Do thou, O son of Madri, first answer my questions and then drink of this water and take away (as much as thou requirest).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मगू! साहसवन्नु माडबेड! इदु नन्न पूर्वपरिग्रह. माद्रेय! प्रश्नॆगळिगॆ उत्तरिसि नंतर नीरन्नु तॆगॆदु कुडि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा तात साहसं कार्षीर्मम पूर्वपरिग्रहः।  
@@ -388,6 +450,11 @@ _यक्ष बोला—_ तात! तुम इस सरोवरका
 Nakula, however, who was exceedingly thirsty, disregarding these words, drank of the cool water, and having drunk of it, dropped down dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा बायारिकॆगॊंडिद्द नकुलनु आ मातन्नु अनादरिसि तण्णीरन्नु कुडिदनु. कुडिदु बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादृत्य तु तद् वाक्यं नकुलः सुपिपासितः।  
@@ -411,6 +478,11 @@ Nakula, however, who was exceedingly thirsty, disregarding these words, drank of
 <details><summary>Ganguli</summary>
 
 And, O represser of foes, seeing Nakula's delay, Yudhishthira the son of Kunti said unto Sahadeva, the heroic brother of Nakula, 'O Sahadeva, it is long since our brother, he who was born immediately before thee, hath gone from hence! Do thou, therefore, go and bring back thy uterine brother, together with water.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नकुलनु तडवागलु कुंतीपुत्र युधिष्ठिरनु तम्म वीर अरिंदम सहदेवनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -438,6 +510,11 @@ And, O represser of foes, seeing Nakula's delay, Yudhishthira the son of Kunti s
 At this, Sahadeva, saying, 'So be it,' set out in that direction; and coming to the spot, beheld his brother lying dead on the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मगू! सहदेव! तम्म! निन्न अण्णनु तडवागिद्दानॆ. होगु. अवनन्नू नीरन्नु जॊतॆयल्लि ता.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्राता हि चिरयातो नः सहदेव तवाग्रजः।  
@@ -457,6 +534,11 @@ At this, Sahadeva, saying, 'So be it,' set out in that direction; and coming to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु हेळि सहदेवनु अवनु होद दिक्किनल्लिये होगि अल्लि नॆलदमेलॆ हतनागि बिद्दिद्द अण्ण नकुलनन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -489,6 +571,11 @@ At this, Sahadeva, saying, 'So be it,' set out in that direction; and coming to 
 And afflicted at the death of his brother, and suffering severely from thirst, he advanced towards the water, when these words were heard by him, 'O child, do not commit this rash act! This lake hath already been in my possession.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भ्रातृशोकदिंद संतप्तनागि, बायारिकॆयिंदलू पीडितनागि नीरिनॆडॆगॆ ओडिदनु. आग ध्वनियु हेळितु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातृशोकाभिसंतप्तस्तृषया च प्रपीडितः ।  
@@ -512,6 +599,11 @@ And afflicted at the death of his brother, and suffering severely from thirst, h
 <details><summary>Ganguli</summary>
 
 First answer my question, and then drink of the water and take away as much as thou mayst require.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मगू! साहसवन्नु माडबेड! इदु नन्न पूर्वपरिग्रह. माद्रेय! प्रश्नॆगळिगॆ उत्तरिसि नंतर नीरन्नु तॆगॆदु कुडि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -539,6 +631,11 @@ First answer my question, and then drink of the water and take away as much as t
 Sahadeva, however, who was extremely thirsty, disregarding these words, drank of the water, and having drunk of it, dropped down dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तुंबा बायारिकॆगॊंडिद्द सहदेवनु आ मातन्नु अनादरिसि तण्णीरन्नु कुडिदनु. कुडिदु बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादृत्य तु तद् वाक्यं सहदेवः पिपासितः।  
@@ -562,6 +659,11 @@ Sahadeva, however, who was extremely thirsty, disregarding these words, drank of
 <details><summary>Ganguli</summary>
 
 Then Yudhishthira, the son of Kunti, said unto Vijaya, 'It is long since, O Vibhatsu, that thy two brothers have gone, O represser of foes! Blessed be thou! Do thou bring them back, together with water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कुंतीपुत्र युधिष्ठिरनु विजयनिगॆ हेळिदनु: “शत्रुकर्शन! बीभत्सु! निन्न तम्मंदिरिब्बरू होगि बहळ समयवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -593,6 +695,11 @@ Then Yudhishthira, the son of Kunti, said unto Vijaya, 'It is long since, O Vibh
 <details><summary>Ganguli</summary>
 
 Thou art, O child, the refuge of us all when plunged in distress!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निनगॆ मंगळवागलि! अवरिब्बरन्नू करॆदुकॊंडु बा! नीरन्नू तॆगॆदुकॊंडु बा!” हीगॆ हेळलु आ मेधावी गुडाकेशनु धनुर्बाणगळन्नु हिडिदु खड्गवन्नु ऎळॆदु आ सरोवरद कडॆ अवसरदिंद होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +749,11 @@ And seeing them as if asleep, that lion among men, exceedingly aggrieved, raised
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नीरन्नु तरलु होगिद्द आ पुरुषशार्दूल तम्मंदिरिब्बरू अल्लि हतरागि बिद्दिरुवुदन्नु श्वेतवाहननु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुरुषशार्दूलौ पानीयहरणे गतौ।  
@@ -667,6 +779,11 @@ And seeing them as if asleep, that lion among men, exceedingly aggrieved, raised
 And, being fatigued, he who was capable of drawing the bow by his left hand as well, rushed in the direction of the water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मलगिद्दारो ऎंबंतिद्द अवरिब्बरन्नु कंडु नरसिंह कौंतेयनु सुदुःखितनागि धनुस्सन्नु मेलॆत्ति आ वनवन्नु अवलोकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसुप्ताविव तौ दृष्ट्‌वा नरसिंहः सुदुःखितः।  
@@ -686,6 +803,11 @@ And, being fatigued, he who was capable of drawing the bow by his left hand as w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि आ महावनदल्लि याव जीववन्नू काणदे सव्यसाचियु आयासगॊंडु नीरन्नु कुडियलु मुंदादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -712,6 +834,13 @@ And, being fatigued, he who was capable of drawing the bow by his left hand as w
 <details><summary>Ganguli</summary>
 
 And as he was rushing (towards the water), he heard these words from the sky, 'Why dost thou approach this water? Thou shalt not be able to drink of it by force. If thou, O Kaunteya, can answer the question I will put to thee, then only shalt thou drink of the water and take away as much as thou requirest, O Bharata!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु मुंदॆबरलु अंतरिक्षदल्लि मातु केळिबंदितु. “इल्लिगॆ एकॆ बंदॆ. बलवन्नुपयोगिसि नीरन्नु कुडियलु शक्यविल्ल.
+
+कौंतेय! भारत! नानु केळुव प्रश्नॆगळिगॆ उत्तरवन्नु कॊट्ट नंतरवे नीनु नीरन्नु तॆगॆदु कुडियबल्लॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -749,6 +878,11 @@ And as he was rushing (towards the water), he heard these words from the sky, 'W
 Thus forbidden, the son of Pritha said, 'Do thou forbid me by appearing before me! And when thou shalt be sorely pierced with my arrows, thou wilt not then again speak in this way!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तडॆयल्पट्ट पार्थनु हेळिदनु: “कण्णिगॆ काणिसिकॊंडु तडॆ! आग नन्न बाणगळिंद निर्भिन्ननागि पुनः ऎंदू मातनाडुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वारितस्त्वब्रवीत् पार्थो दृश्यमानो निवारय।  
@@ -779,6 +913,11 @@ Thus forbidden, the son of Pritha said, 'Do thou forbid me by appearing before m
 Having said this, Partha covered all sides with arrows inspired by mantras. And he also displayed his skill in shooting at an invisible mark by sound alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळि पार्थनु अस्त्रगळिंद अनुमंत्रिसिद बाणगळिंद ऎल्ल दिक्कुगळल्लियू बाणद मळॆगरॆदु तन्न शब्धवेदि विद्यॆयन्नु प्रदर्शिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा ततः पार्थः शरैरस्त्रानुमन्त्रितैः।  
@@ -803,6 +942,11 @@ Having said this, Partha covered all sides with arrows inspired by mantras. And 
 <details><summary>Ganguli</summary>
 
 And, O bull of the Bharata race, sorely afflicted with thirst, he discharged barbed darts and javelins and iron arrows, and showered on the sky innumerable shafts incapable of being baffled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! किविगळिद्द उक्किन बाणगळन्नु बिट्टु अवनु अनेक शरगुंपुगळिंद अंतरिक्षदल्लि मळॆगरॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -842,6 +986,11 @@ And, O bull of the Bharata race, sorely afflicted with thirst, he discharged bar
 Thereupon, the invisible Yaksha said, 'What need of all this trouble, O son of Pritha? Do thou drink only after answering my questions!
 
 If thou drink, however, without answering my questions, thou shalt die immediately after.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “ई विघातवेकॆ पार्थ? प्रश्नॆगळन्नु उत्तरिसि कुडि. उत्तरिसदे इद्दरॆ कुडिद तक्षणवे इल्लवागुत्तीयॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -886,6 +1035,11 @@ _यक्ष बोला—_ पार्थ! इस प्रकार प्
 Thus addressed, Pritha's son Dhananjaya capable of drawing the bow with his left hand as well, disregarding those words, drank of the water, and immediately after dropped down dead.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आ अमोघ बाणगळन्नु बिट्टु अवनु बायारिकॆयिंद पीडितनागि अवन प्रश्नॆगळिगॆ मनस्सन्नु कॊडदे कुडिदु बिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्ततः पार्थः सव्यसाची धनंजयः ॥ ३२ ॥  
@@ -924,6 +1078,11 @@ Thus addressed, Pritha's son Dhananjaya capable of drawing the bow with his left
 And (seeing Dhananjaya's delay) Kunti's son Yudhishthira addressed Bhimasena, saying, 'O represser of foes, it is a long while that Nakula and Sahadeva and Vibhatsu have gone to fetch water, and they have not come yet, O Bharata! Good betide thee! Do thou bring them back, together with water!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुंतीपुत्र युधिष्ठिरनु भीमसेननिगॆ हेळिदनु: “नकुल, सहदेव, मत्तु अपराजित बीभत्सुवू होगि बहळ समयवायितु मत्तु मरळि बंदिल्ल. भारत! निनगॆ मंगळवागलि! होगि अवरन्नु करॆदुकॊंडु बा मत्तु नीरन्नू तॆगॆदुकॊंडु बा.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथाब्रवीद् भीमसेनं कुन्तीपुत्रो युधिष्ठिरः ॥ ३३ ॥  
@@ -958,6 +1117,11 @@ And (seeing Dhananjaya's delay) Kunti's son Yudhishthira addressed Bhimasena, sa
 <details><summary>Ganguli</summary>
 
 Thereupon saying, 'So be it,' Bhimasena set out for that place where those tigers among men, his brothers, lay dead. And beholding them, Bhima afflicted though he was with thirst, was exceedingly distressed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु भीमसेननु अवरु होद कडॆयल्लिये, तन्न पुरुषव्याघ्र तम्मंदिरु बिद्दिद्दल्लिगॆ, अवसरमाडि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -998,6 +1162,13 @@ And that mighty armed hero thought all that to have been the act of some Yaksha 
 Vaisampayana continued, "Thus addressed by that Yaksha of immeasurable energy, Bhima, without answering his questions, drank of the water. And as soon as he drank, he fell down dead on the spot. Then thinking that his brothers had left him long since, Yudhishthira waited for some time. And the king said unto himself again and again, 'Why is it that the two sons of Madri are delaying? And why doth the wielder also of the Gandiva delay? And why doth Bhima too, endued with great strength, delay? I shall go to search for them!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु नोडि दुःखितनागि बायारिकॆयिंद पीडितनागि महाबाहु भीमनु “इदु यारो यक्ष अथवा राक्षसर कार्यवागिरबहुदु मत्तु अवरॊडनॆ युद्धमाडबेकागुवुदु ननगॆ तप्पिद्दल्ल” ऎंदु योचिसिदनु.
+
+आदरॆ “अदक्कॆ मॊदलु नीरन्नु कुडियुत्तेनॆ” ऎंदु आ पुरुषर्षभ पार्थ वृकोदरनु बायारिकॆयिंद नीरिन बळि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमन्यत महाबाहुः कर्म तद् यक्षरक्षसाम्।  
@@ -1025,6 +1196,11 @@ Vaisampayana continued, "Thus addressed by that Yaksha of immeasurable energy, B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यक्षनु हेळिदनु: “मगू! साहसवन्नु माडबेड! इदु नन्न पूर्वपरिग्रह. कौंतेय! प्रश्नॆगळिगॆ उत्तरिसि नंतर नीरन्नु तॆगॆदु कुडि.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा तात साहसं कार्षीर्मम पूर्वपरिग्रहः।  
@@ -1048,6 +1224,11 @@ _यक्ष बोला—_ तात! पानी पीनेका सा
 <details><summary>Ganguli</summary>
 
 And resolved to do this, the mighty-armed Yudhishthira then rose up, his heart burning in grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “यक्षनु हीगॆ हेळलु अमिततेजस्वि भीमनु आ प्रश्नॆगळन्नु कडॆगॆणिसि नीरन्नु कुडिदु नंतर बिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1083,6 +1264,11 @@ And resolved to do this, the mighty-armed Yudhishthira then rose up, his heart b
 And that bull among men, the royal son of Kunti thought within himself. 'Is this forest under some malign influence? Or, is it infested by some wicked beasts? Or, have they all fallen, in consequence of having disregarded some mighty being? Or, not finding water in the spot whither those heroes had first repaired, they have spent all this time in search through the forest? What is that reason for which those bulls among men do not come back?' And speaking in this strain, that foremost of monarchs, the illustrious Yudhishthira, entered into that mighty forest where no human sound was heard and which was inhabited by deer and bears and birds, and which was adorned with trees that were bright and green, and which echoed with the hum of the black-bee and the notes of winged warblers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कुंतीसुत राज पुरुषर्षभ महाबाहुवु चिंतिसि चेतसदिंद दहिसुत्ता मेलॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कुन्तीसुतो राजा प्रचिन्त्य पुरुषर्षभः।  
@@ -1104,6 +1290,11 @@ And that bull among men, the royal son of Kunti thought within himself. 'Is this
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनर सुळियू सद्दू हॊरटुहोगिद्द, रुरु, वराह मत्तु पक्षिगळु वासिसुत्तिद्द, कप्पागि हॊळॆयुत्तिद्द मरगळिंद उपशोभिसुत्तिद्द, भ्रमरगळ मत्तु महायश पक्षिगळ उपगीतॆगळिंद कूडिद्द आ महावनवन्नु प्रवेशिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1134,6 +1325,11 @@ And that bull among men, the royal son of Kunti thought within himself. 'Is this
 <details><summary>Ganguli</summary>
 
 As he was proceeding along, he beheld that beautiful lake which looked as if it had been made by the celestial artificer himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ काननदल्लि नडॆदु हेमजालगळिंद परिष्कृतवाद, श्रीमान् विश्वकर्मनु निर्मिसिदंतिरुव आ सरोवरवन्नु नोडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1168,6 +1364,11 @@ As he was proceeding along, he beheld that beautiful lake which looked as if it 
 And it was adorned with flowers of a golden hue and with lotuses and Sindhuvars. And it abounded with canes and Ketakas and Karaviras and Pippalas, and fatigued with toil, Yudhishthira saw that tank and was struck with wonder."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रमपट्टु हत्तिरबंदु आ नलिनी जालगळिंद, सिंधुवारगळिंद कूडिद्द, केतकि, करवीर, मत्तु पिप्पल वृक्षगळिंद सुत्तुवरॆयल्पट्ट आ सरोवरवन्नु नोडि विस्मितवादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपेतं नलिनीजालैः सिन्धुवारैः सवेतसैः।  
@@ -1179,6 +1380,11 @@ And it was adorned with flowers of a golden hue and with lotuses and Sindhuvars.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 उस सरोवरका जल कमलकी बेलोंसे आच्छादित हो रहा था और उसके चारों किनारोंपर सिंदुवार, बेंत, केवड़े, करवीर तथा पीपलके वृक्ष उसे घेरे हुए थे। उस समय भाइयोंसे मिलनेके लिये उत्सुक श्रीमान् धर्मनन्दन युधिष्ठिर थकावटसे पीड़ित हो उस सरोवरपर आये और वहाँकी अवस्था देखकर बड़े विस्मित हुए॥४५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि आरणेयपर्वदल्लि नकुलादिपतनदल्लि इन्नूरातॊंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

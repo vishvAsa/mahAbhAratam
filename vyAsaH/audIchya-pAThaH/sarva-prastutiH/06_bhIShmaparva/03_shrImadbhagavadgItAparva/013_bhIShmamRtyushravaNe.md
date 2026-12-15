@@ -15,6 +15,11 @@ title_full = "013 संजयका युद्धभूमिसे लौट
 
 संजयका युद्धभूमिसे लौटकर धृतराष्ट्रको भीष्मकी मृत्युका समाचार सुनाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनु हतनाद सुद्दियन्नु संजयनु धृतराष्ट्रनिगॆ हेळिदुदु (1-13)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -37,6 +42,15 @@ title_full = "013 संजयका युद्धभूमिसे लौट
 (Bhagavat-Gita Parva)
 
 Vaisampayana said,--"Possessing a knowledge of the past, the present and the future, and seeing all things as if present before his eyes, the learned son of Gavalgana, O Bharata, coming quickly from the field of battle, and rushing with grief (into the court) represented unto Dhritarashtra who was plunged in thought that Bhishma the grandsire of the Bharatas had been slain."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ईग धीमान गावल्गणी, भूत-भव्य-भविष्यगळॆल्लवन्नू तिळिदिद्द प्रत्यक्षदर्शी संजयनु समरदिंद बंदनु[^bmr_06_014_14_1].
+
+[^bmr_06_014_14_1]: युद्धदल्लि भागवहिसुत्तिद्द संजयनु युद्धद हत्तने दिनद सायंकाल हस्तिनापुरक्कॆ हिंदिरुगि धृतराष्ट्रनिगॆ भीष्मवधॆय कुरितु हेळुत्तानॆ.
+
+दुःखितनागि योचनॆयल्लि मुळुगिद्द धृतराष्ट्रनिगॆ तक्षणवे भारत पितामह भीष्मनु हतनादनॆंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +90,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 "Sanjaya said,--'I am Sanjaya, O great king. I bow to thee, O bull of Bharata's race. Bhishma, the son of Santanu and the grandsire of the Bharatas, hath been slain.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“महाराज! भरतर्षभ! निनगॆ नमस्कार. नानु संजय. भरतर पितामह शांतनव भीष्मनु हतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संजयोऽहं महाराज नमस्ते भरतर्षभ।  
@@ -99,6 +118,11 @@ _संजय बोले—_ महाराज! भरतश्रेष्�
 <details><summary>Ganguli</summary>
 
 That foremost of all warriors, that grandsire of the Bharatas, hath been slain. That foremost of all warriors, that embodied energy of all bowmen, that grandsire of the Kurus lieth to-day on a bed of arrows. That Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वयोधरल्लि श्रेष्ठनाद, सर्व धनुष्मतर धाम कुरुपितामहनु इंदु शरतल्पगतनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -131,6 +155,13 @@ That foremost of all warriors, that grandsire of the Bharatas, hath been slain. 
 O king, relying on whose energy thy son had been engaged in that match at dice, now lieth on the field of battle slain by Sikhandin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! यार वीर्यवन्नु आश्रयिसि निन्न पुत्ररु द्यूतवन्नाडिद्दरो आ भीष्मनु युद्धदल्लि शिखंडि[^bmr_06_014_14_2]यिंद हतनागि मलगिद्दानॆ.
+
+[^bmr_06_014_14_2]: शिखंडियु भीष्मनन्नु हॊडॆदुरुळिसिदनो अथवा अर्जुननो?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य वीर्यं समाश्रित्य द्यूतं पुत्रस्तवाकरोत्।  
@@ -156,6 +187,11 @@ O king, relying on whose energy thy son had been engaged in that match at dice, 
 <details><summary>Ganguli</summary>
 
 That mighty car-warrior who on a single car had vanquished in terrific combat at the city of Kasi all the kings of the Earth mustered together, he who had fearlessly fought in battle with Rama, the son of Jamadagni, he whom Jamadagni's son could not slay, oh, even hath he been to-day slain by Sikhandin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+काशिपुरियल्लि महामृधदल्लि सेरिद्द ऎल्ल पृथिवीपालरन्नू ऒब्बने रथदल्लिद्दु गॆद्द महारथि, जामदग्नि रामनिगू रणदल्लि अयोध्यनाद वसुसंभव, जामदग्नियिंद हतनागदे इद्द भीष्मनु इंदु शिखंडियिंद हतनागिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -196,6 +232,11 @@ That mighty car-warrior who on a single car had vanquished in terrific combat at
 <details><summary>Ganguli</summary>
 
 Resembling the great Indra himself in bravery, and Himavat in firmness, like unto the ocean itself in gravity, and the Earth herself in patience, that invincible warrior having arrows for his teeth, that bow for his mouth, and the sword for his tongue, that lion among men, hath to-day been slain by the prince of Panchala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शौर्यदल्लि महेंद्रसदृशनाद, स्थैर्यदल्लि हिमाचलदंतिरुव, गांभीर्यदल्लि समुद्रदंतिरुव, सहिष्णुतॆयल्लि धरॆय समनागिरुव, आ शरदंष्ट्र, धनुर्वक्त्र, खड्गजिह्व, दुरासद, नरसिंह निन्न पित भीष्मनु इंदु पांचाल्यनिंद हॊडॆदुरिळिसल्पट्टिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -257,6 +298,11 @@ Resembling the great Indra himself in bravery, and Himavat in firmness, like unt
 That slayer of heroes, beholding whom when addrest for battle the mighty army of the Pandavas, unmanned by fear, used to tremble like a herd of kine when beholding a lion, alas, having protected that army (of thine) for ten nights and having achieved feats exceedingly difficult of accomplishment, hath set like the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि मुन्नुग्गुत्तिरुव यारन्नु नोडि पांडवर महासेनॆयु सिंहवन्नु नोडिद गोवुगळ हिंडिनंतॆ भयोद्विग्नवागि नडुगुत्तित्तो आ भीष्मनु निन्न सेनॆगळन्नु हत्तु हगलु-रात्रि परिरक्षिसि, सुदुष्कर कृत्यगळन्नॆसगि अस्तनाद आदित्यनंतॆ हॊरटुहोदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवानां महासैन्यं यं दृष्ट्वोद्यतमाहवे।  
@@ -296,6 +342,11 @@ He who like Sakra himself, scattering arrows in thousands with the utmost compos
 [^g6_6_13_3_n1]: The last word in the first line of the 11th sloka, in the Bengal texts, is 'Pravriha.' In the Bombay edition it is 'Anikaha.' The difference in meaning is immaterial.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! राजन्! शक्रनंतॆ सहस्रारु बाणगळन्नु सुरिसि, युद्धद हत्तु दिनगळ प्रतिदिनवू हत्तु साविर योधरन्नु संहरिसि भीष्मनु अनर्हनागिद्दरू, निन्न दुर्मंत्रदिंद भिरुगाळिगॆ सिलुकिद मरदंतॆ कॆळगुरिळिसल्पट्टु भूमिय मेलॆ मलगिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः स शक्र इवाक्षोभ्यो वर्षन् बाणान् सहस्रशः।  
@@ -307,6 +358,11 @@ He who like Sakra himself, scattering arrows in thousands with the utmost compos
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जिन्होंने इन्द्रकी भाँति क्षोभरहित होकर हजारों बाणोंकी वर्षा करते हुए दस दिनोंमें शत्रुपक्षके दस करोड़ योद्धाओंका संहार कर डाला, वे ही आज आँधीके उखाड़े हुए वृक्षकी भाँति मारे जाकर युद्धभूमिमें सो रहे हैं। भरतवंशी नरेश! यह सब आपकी कुमन्त्रणाका फल है; नहीं तो भीष्मजी इस दुर्दशाके योग्य नहीं थे॥१२-१३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि भीष्म पर्वदल्लि भगवद्गीता पर्वदल्लि भीष्ममृत्युश्रवणवॆंब हदिनाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

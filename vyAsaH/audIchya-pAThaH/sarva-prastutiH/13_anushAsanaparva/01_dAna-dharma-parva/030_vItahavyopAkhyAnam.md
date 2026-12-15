@@ -14,6 +14,11 @@ title_full = "030 वीतहव्यके पुत्रोंसे का
 
 वीतहव्यके पुत्रोंसे काशी-नरेशोंका घोर युद्ध, प्रतर्दनद्वारा उनका वध और राजा वीतहव्यको भृगुके कथनसे ब्राह्मणत्व प्राप्त होनेकी कथा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+क्षत्रियनागिद्दरू ब्राह्मणनाद वीतहव्यन कथॆयन्नु हेळुवंतॆ युधिष्ठिरनु भीष्मनल्लि केळिदुदु (1-4).  भृगुमहर्षिय प्रसाददिंद ब्राह्मणनाद राजा वीतहव्यन कथॆ (5-54). वीतहव्यन मग गृत्समदन वंशावळि (55-64).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "030 वीतहव्यके पुत्रोंसे का
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'I have heard this great narrative, O perpetuator of Kuru's race. Thou, O foremost of eloquent men, hast said that the status of a Brahmana is exceedingly difficult of acquisition.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कुरुकुलोद्वह! मातनाडुववरल्लि श्रेष्ठ! ब्राह्मण्यत्ववन्नु पडॆयुवुदु बहळ कष्टवॆंदु नीनु ननगॆ हेळिद ई महदाख्यानवन्नु केळिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ कुरुकुलमे�
 It is heard, however, that in former times the status of a Brahmana had been acquired by Viswamitra. Thou, however, O best of men, tellest us that status is incapable of being acquired.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तम! आदरॆ हिंदॆ नीनु विश्वामित्रनु ब्राह्मण्यवन्नु पडॆदुकॊंडनु ऎंदु हेळिद्दॆ. ब्राह्मण्यवन्नु पडॆयलु साध्यविल्ल ऎंदु नीनु हेळिदुदन्नू केळिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वामित्रेण च पुरा ब्राह्मण्यं प्राप्तमित्युत।  
@@ -89,6 +104,11 @@ It is heard, however, that in former times the status of a Brahmana had been acq
 I have also heard that king Vitahavya in ancient times succeeded in obtaining the status of a Brahmana. I desire to hear, O puissant son of Ganga, the story of Vitahavya's promotion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! गांगेय! राजर्षि वीतहव्यनु विप्रत्ववन्नु पडॆदनु ऎंदु केळिद्देवॆ. अदर कुरितु केळबयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीतहव्यश्च नृपतिः श्रुतो मे विप्रतां गतः।  
@@ -108,6 +128,11 @@ I have also heard that king Vitahavya in ancient times succeeded in obtaining th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! अवनु वर अथवा तपस्सु अथवा याव कर्मदिंद ब्राह्मण्यत्ववन्नु पडॆदुकॊंडनु? अदन्नु ननगॆ हेळबेकु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -139,6 +164,11 @@ I have also heard that king Vitahavya in ancient times succeeded in obtaining th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राजन्! महायशस्वि राजा वीतहव्यनु क्षत्रियनागिद्दरू लोकसत्कृत ब्राह्मण्यवन्नु हेगॆ पडॆदनु ऎन्नुवुदन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +203,11 @@ By what acts did that best of kings succeed in acquiring the status of a Brahman
 "Bhishma said, 'Hear, O monarch, how the royal sage Vitahavya of great celebrity succeeded in ancient times in acquiring the status of a Brahmana that is so difficult to attain and that is held in such high reverence by all the world. While the high-souled Manu in days of yore was employed in righteously ruling his subjects, he obtained a son of righteous soul who became celebrated under the name of Saryati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! प्रजॆगळन्नु धर्मदिंद आळुत्तिद्द महात्म मनुविगॆ धर्मात्म शर्यातियॆंब पुत्रनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनोर्महात्मनस्तात प्रजा धर्मेण शासतः।  
@@ -196,6 +231,11 @@ By what acts did that best of kings succeed in acquiring the status of a Brahman
 <details><summary>Ganguli</summary>
 
 In Saryati's, race, O monarch, two kings took their birth, viz., Haihaya and Talajangha. Both of them were sons of Vatsa, O foremost of victorious kings. Haihaya, O monarch, had ten wives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विजयिगळल्लि श्रेष्ठ! राजन्! अवन कुलद वत्सरल्लि इब्बरु राजरु आदरु: हेहय मत्तु तालजंघ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +274,11 @@ In Saryati's, race, O monarch, two kings took their birth, viz., Haihaya and Tal
 Upon them he begot, O Bharata, a century of sons all of whom were highly inclined to fighting. All of them resembled one another in features and prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हेहयन हत्तु पत्नियरल्लि प्रतियॊब्बरिगू नूरु प्रख्यात, युद्धदिंद हिंदिरुगद शूर मक्कळादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हैहयस्य तु राजेन्द्र दशसु स्त्रीषु भारत।  
@@ -257,6 +302,11 @@ Upon them he begot, O Bharata, a century of sons all of whom were highly incline
 <details><summary>Ganguli</summary>
 
 All of them were endued with great strength and all of them were possessed of great skill in battle. They all studied the Vedas and the science of weapons thoroughly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रूप-प्रभावगळल्लि ऒंदे समनागिद्द अवरु विदुषरू, युद्धशालिगळू, धनुर्वेद, वेद मत्तु ऎल्लवुगळल्लि पारंगतरागिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +334,11 @@ All of them were endued with great strength and all of them were possessed of gr
 In Kasi also, O monarch, there was a king who was the grandfather of Divodasa. The foremost of victorious men, he was known by the name of Haryyaswa. The sons of king Haihaya, O chief of men (who was otherwise known by the name of Vitahavya), invaded the kingdom of Kasi and advancing to the country that lies between the rivers Ganga and Yamuna, fought a battle with king Haryyaswa and also slew him in it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! काशियल्लि कूड दिवोदासन पितामह हर्यश्वनॆंदु विख्यातनाद विजयिगळल्लि श्रेष्ठ नृपनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काशिष्वपि नृपो राजन् दिवोदासपितामहः।  
@@ -303,6 +358,11 @@ In Kasi also, O monarch, there was a king who was the grandfather of Divodasa. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! वीतहव्य (हेहय) न मक्कळु अवन मेलॆ युद्धमाडलु गंगा-यमुनॆयर मध्यदल्लि नडॆद आ संग्रामदल्लि हर्यश्वनु हतनादनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -328,6 +388,11 @@ In Kasi also, O monarch, there was a king who was the grandfather of Divodasa. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ नरवरनन्नु कॊंदु महारथ हेहयरु निर्भयरागि वत्सर रम्य पुरिगॆ हिंदिरुगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -359,6 +424,11 @@ In Kasi also, O monarch, there was a king who was the grandfather of Divodasa. T
 Having slain king Haryyaswa in this way, the sons of Haihaya, those great car-warriors, fearlessly went back to their own delightful city in the country of the Vatsas. Meanwhile Haryyaswa's son Sudeva, who looked like a deity in splendour and who was a second god of righteousness, was installed on the throne of Kasi as its ruler. The delighter of Kasi, that righteous-souled prince ruled his kingdom for sometime, when the hundred sons of Vitahavya once more invaded his dominions and defeated him in battle. Having vanquished king Sudeva thus, the victors returned to their own city.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हर्यश्वन मगनादरो काशिराजनागि अभिषिक्तनादनु. देवसंकाशनाद आ सुदेवनु साक्षात् इन्नॊब्ब धर्मनो ऎंबंतिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हर्यश्वस्य च दायादः काशिराजोऽभ्यषिच्यत।  
@@ -378,6 +448,11 @@ Having slain king Haryyaswa in this way, the sons of Haihaya, those great car-wa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ धर्मात्मा काशिनंदननु महियन्नु पालिसुत्तिरलु वीतहव्यन ऎल्ल मक्कळू युद्धदल्लि अवनन्नू सोलिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -402,6 +477,11 @@ Having slain king Haryyaswa in this way, the sons of Haihaya, those great car-wa
 <details><summary>Ganguli</summary>
 
 After that Divodasa, the son of Sudeva, became installed on the throne of Kasi as its ruler.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु गॆद्दु अवरु यथागतरागि हिंदिरुगिदरु. आग सुदेवन मग दिवोदासनु काशीशनागि अभिषिक्तनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -435,6 +515,11 @@ After that Divodasa, the son of Sudeva, became installed on the throne of Kasi a
 Realising the prowess of those high-souled princes, viz., the sons of Vitahavya, king Divodasa, endued with great energy, rebuilt and fortified the city of Baranasi at the command of Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातेजस्वी दिवोदासनादरो आ महात्म वीतहव्यन मक्कळ वीर्यद कुरितु तिळिदुकॊंडु शक्रन शासनदंतॆ वाराणसी पुरवन्नु निर्मिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवोदासस्तु विज्ञाय वीर्यं तेषां यतात्मनाम्।  
@@ -460,6 +545,11 @@ Realising the prowess of those high-souled princes, viz., the sons of Vitahavya,
 The territories of Divodasa were full of Brahmanas and Kshatriyas, and abounded with Vaisyas and Sudras. And they teemed with articles and provisions of every kind, and were adorned with shops and marts swelling with prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विप्र-क्षत्रियर मत्तु वैश्य-शूद्रर समाकुलवागिद्द आ पुरिय भंडारगळल्लि नानाविधद द्रव्यगळु तुंबिद्दवु. अंगडि-मुंगट्टुगळु समृद्धवागिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विप्रक्षत्रियसम्बाधां वैश्यशूद्रसमाकुलाम् ।  
@@ -483,6 +573,11 @@ The territories of Divodasa were full of Brahmanas and Kshatriyas, and abounded 
 <details><summary>Ganguli</summary>
 
 Those territories, O best of kings, stretched northwards from the banks of Ganga to the southern banks of Gomati, and resembled a second Amravati (the city of Indra).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! शक्रन अमरावतियंतॆये इद्द वारणासियु गंगॆय उत्तर तीरदिंद हिडिदु गोमतिय दक्षिण तीरद वरॆगू व्यापिसित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -515,6 +610,11 @@ Those territories, O best of kings, stretched northwards from the banks of Ganga
 The Haihayas once again, O Bharata, attacked that tiger among kings, as he ruled his kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लि वासिसुत्तिद्द महीपति राजशार्दूलनन्नु हेहयरु पुनः बंदु आक्रमणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र तं राजशार्दूलं निवसन्तं महीपतिम्।  
@@ -538,6 +638,11 @@ The Haihayas once again, O Bharata, attacked that tiger among kings, as he ruled
 <details><summary>Ganguli</summary>
 
 The mighty king Divodasa endued with great splendour, issuing out of his capital, gave them battle. The engagement between the two parties proved so fierce as to resemble the encounter in days of old between the deities and the Asuras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबल महाद्युति राजा दिवोदासनु हॊरबंदु अवरिगॆ देवासुरसम घोर युद्धवन्ने नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -565,6 +670,13 @@ The mighty king Divodasa endued with great splendour, issuing out of his capital
 <details><summary>Ganguli</summary>
 
 King Divodasa fought the enemy for a thousand days at the end of which, having lost a number of followers and animals, he became exceedingly distressed. King Divodasa, O monarch, having lost his army and seeing his treasury exhausted, left his capital and fled away.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! नूरु दिनगळु सततवागि नडॆद आ युद्धदल्लि दिवोदासनु वाहनगळन्नु कळॆदुकॊंडु दैन्यावस्थॆगॆ बंदनु.
+
+राजन्! योधरन्नु कळॆदुकॊंड मत्तु कोशवन्नू बरिदुमाडिकॊंड भूमिप दिवोदासनु वारणासी पुरियन्नु त्यजिसि पलायनपरनादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -605,6 +717,11 @@ King Divodasa fought the enemy for a thousand days at the end of which, having l
 <details><summary>Ganguli</summary>
 
 Repairing to the delightful retreat of Bhardwaja endued with great wisdom the king, O chastiser of foes joining his hands in reverence, sought the Rishi's protection.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! आ राजनु धीमत भरद्वाजन आश्रमक्कॆ बंदु कैमुगिदु शरणु हॊक्कनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -666,6 +783,13 @@ Beholding King Divodasa before him, the eldest son of Vrihaspati, viz., Bharadwa
 Tell me everything, O king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “भगवन्! वीतहव्यन मक्कळु युद्धदल्लि नन्न वंशवन्नु नाशमाडिदरु. नानॊब्बने उळिदुकॊंडु निम्म शरणु बंदिद्देनॆ. [^bmr_13_031_31_1]
+
+[^bmr_13_031_31_1]: इदक्कॆ मॊदलु ई अधिक श्लोकविदॆ: भारद्वाज उवाच।   किमागमनकृत्यं ते सर्वं प्रब्रूहि मे नृप।   यत्ते प्रियं तत्करिष्ये न मेऽत्रास्ति विचारणा।।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भगवन् वैतहव्यैर्मे युद्धे वंशः प्रणाशितः।  
@@ -690,6 +814,11 @@ _राजाने कहा—_ भगवन्! संग्राममे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! शिष्यस्नेहदिंद नन्नन्नु रक्षिसबेकु. आ पापकर्मिगळु नन्न वंशवन्ने निःशेषवन्नागि माडिबिट्टरु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -718,6 +847,11 @@ I shall do that which is agreeable to thee, without any scruple.' [^g13_13_30_2_
 [^g13_13_30_2_n1]: Dasatirdasa is ten times hundred or one thousand Dasati, like Saptati, Navati, etc., means ten times ten. Both the Vernacular translators have erred in rendering the word.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनिगॆ महाभाग प्रतापवान् भरद्वाजनु हेळिदनु: “सौदेव! हॆदरबेड! हॆदरबेड! निन्न भयवन्नु कळॆदुको!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाच महाभागो भरद्वाजः प्रतापवान्।  
@@ -743,6 +877,11 @@ I shall do that which is agreeable to thee, without any scruple.' [^g13_13_30_2_
 "The king said, 'O holy one, the sons of Vitahavya have slain all the children and men of my house. I only have escaped with life, totally discomfited by the foe. I seek thy protection. It behoveth thee, O holy one, to protect me with such affection as thou hast for a disciple.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! नानु निन्न पुत्रनिगागि इंदु इष्टियन्नु माडुत्तेनॆ. अवनिंद नीनु वीतहव्यन सहस्र पुत्ररन्नु संहरिसुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमिष्टिं करिष्यामि पुत्रार्थं ते विशाम्पते।  
@@ -762,6 +901,11 @@ I shall do that which is agreeable to thee, without any scruple.' [^g13_13_30_2_
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ ऋषियु अवनिगॆ पुत्रकामेष्टियन्नु माडिसिदनु. अदरिंद अवनिगॆ प्रतर्दन ऎंदु विख्यात मगनु जनिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -786,6 +930,11 @@ I shall do that which is agreeable to thee, without any scruple.' [^g13_13_30_2_
 <details><summary>Ganguli</summary>
 
 Those princes of sinful deeds have slaughtered my whole race, leaving myself only alive.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुट्टिद कूडले अवनु हदिमूरु वर्षदवनागि बॆळॆदनु. भारत! हुट्टुत्तले अवनिगॆ सर्व वेदगळू धनुर्वेदवू अधिगतवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -824,6 +973,11 @@ Those princes of sinful deeds have slaughtered my whole race, leaving myself onl
 "Bhishma continued, 'Unto him who pleaded so piteously, Bharadwaja of great energy said, Do not fear!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमत भरद्वाजनु अवनन्नु योगशक्तियिंदलू संपन्ननन्नागि माडिदनु. अवन शरीरदल्लि जगत्तिन तेजस्सुगळन्नू समावेशगॊळिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योगेन च समाविष्टो भरद्वाजेन धीमता।  
@@ -848,6 +1002,11 @@ Those princes of sinful deeds have slaughtered my whole race, leaving myself onl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर कवच-धनुस्सु-बाणगळन्नु धरिसि अग्नियंतॆ बॆळगुत्तिद्द अवनु मळॆसुरिसुव मोडदंतॆ धनुस्सन्नु टेंकरिसुत्ता हॊरटनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -905,6 +1064,11 @@ Do not fear!
 O son of Sudeva, let thy fears be dispelled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडि सुदेवतनयनु परम हर्षितनादनु. आ पार्थिवनु वीतहव्यन मक्कळु सुट्टुहोदरॆंदे मनस्सिनल्लि अंदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं दृष्ट्वा परमं हर्षं सुदेवतनयो ययौ।  
@@ -925,6 +1089,11 @@ O son of Sudeva, let thy fears be dispelled.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतर्दननन्नु युवराजनन्नागि स्थापिसि आ राजनु तन्नन्नु ताने कृतकृत्यनादॆनॆंदु अभिनंदिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽसौ यौवराज्ये च स्थापयित्वा प्रतर्दनम्।  
@@ -944,6 +1113,11 @@ O son of Sudeva, let thy fears be dispelled.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ महीपतियु वीतहव्यन मक्कळ वधॆगागि अरिंदम पुत्र प्रतर्दननन्नु हॊरडिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -976,6 +1150,11 @@ O son of Sudeva, let thy fears be dispelled.
 I shall perform a sacrifice, O monarch, in order that thou mayst have a son through whom thou shalt be able to smite thousands upon thousands of Vitahavya's party.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पराक्रमी परपुरंजय प्रतर्दननु रथारूडनागिये गंगॆयन्नु दाटि वीतहव्यर पुरिगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरथः स तु संतीर्य गङ्गामाशु पराक्रमी।  
@@ -998,6 +1177,13 @@ I shall perform a sacrifice, O monarch, in order that thou mayst have a son thro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मेलॆद्दु केळिबरुत्तिद्द आ रथघोषवन्नु केळि वीतहव्यन मक्कळु, शत्रुरथगळन्नु नाशपडिसुव नगराकारद रथगळल्लि कुळितु हॊरबंदरु.
+
+कवचधारिगळू चित्रयोधिगळू आगिद्द आ नरव्याघ्ररु नगरदिंद हॊरबंदु शरवर्शगळिंदलू इतर आयुधगळिंदलू आक्रमणिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैतहव्यास्तु संश्रुत्य रथघोषं समुद्धतम्।  
@@ -1019,6 +1205,11 @@ I shall perform a sacrifice, O monarch, in order that thou mayst have a son thro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! विविधाकारद अस्त्रगळिंद मत्तु रथौघगळिंद हिमवंतनन्नु मोडगळु हेगो हागॆ राजन मेलॆ सुरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1046,6 +1237,11 @@ I shall perform a sacrifice, O monarch, in order that thou mayst have a son thro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवर अस्त्रगळन्नु अस्त्रगळिंदले तडॆदु राजा प्रतर्दननु वज्रानलसम शरगळिंद आ महातेजस्विगळन्नु संहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अस्त्रैरस्त्राणि संवार्य तेषां राजा प्रतर्दनः।  
@@ -1065,6 +1261,11 @@ I shall perform a sacrifice, O monarch, in order that thou mayst have a son thro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भल्लॆगळिंद अवर शिरगळु नूरारु सहस्रारु चूरुगळागि रक्तसिक्तगॊंडु किंशुक पुष्पगळंतॆ उदुरिदवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1086,6 +1287,11 @@ I shall perform a sacrifice, O monarch, in order that thou mayst have a son thro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न मक्कळॆल्लरू हतरागलु वीतहव्यनु नगरवन्नु तॊरॆदु ओडिहोगि भृगुविन आश्रमवन्नु तलुपिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हतेषु तेषु सर्वेषु वीतहव्यः सुतेष्वथ।  
@@ -1105,6 +1311,11 @@ I shall perform a sacrifice, O monarch, in order that thou mayst have a son thro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नराधिप वीतहव्यनु भृगुविन शरणु हॊक्कनु. भृगुवु आग आ राजनिगॆ अभयवन्नित्तनु. भृगुवु अवनन्नु शिष्यनन्नागिसिकॊंडु अल्लिये आश्रयवन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1137,6 +1348,11 @@ I shall perform a sacrifice, O monarch, in order that thou mayst have a son thro
 After this, the Rishi performed a sacrifice with the object of bestowing a son on Divodasa. As the result thereof, unto Divodasa was born a son named Pratarddana. Immediately on his birth he grew up like a boy of full three and ten years and quickly mastered the entire Vedas and the whole of arms. Aided by his Yoga powers, Bharadwaja of great intelligence had entered into the prince. Indeed, collecting all the energy that occurs in the object of the universe, Bharadwaja put them together in the body of prince Pratarddana. Put on shining mail on his person and armed with the bow, Pratarddana, his praises sung by bards and the celestial Rishis, shone resplendent like the risen star of day. Mounted on his car and with the scimitar tied to his belt, he shone like a blazing fire. With scimitar and shield and whirling his shield as he went, he proceeded to the presence of his sire. Beholding the prince, the son of Sudeva, viz., king Divodasa, became filled with joy. Indeed, the old king thought the sons of his enemy Vitahavya as already slain. Divodasa then installed his son Pratarddana as Yuvaraja, and regarding himself crowned with success became exceedingly happy. After this, the old king commanded that chastiser of foes, viz., prince Pratarddana to march against the sons of Vitahavya and slay them in battle. Endued with great powers. Pratarddana, that subjugator of hostile cities speedily crossed Ganga on his car and proceeded against the city of the Vitahavyas. Hearing the clatter produced by the wheels of his car, the sons of Vitahavya, riding on their own cars that looked like fortified citadels and that were capable of destroying hostile vehicles, issued out of their city. Issuing out of their capital, those tigers among men, viz., the sons of Vitahavya, who were all skilful warriors cased in mail, rushed with uplifted weapons towards Pratarddana, covering him with showers of arrows. Encompassing him with innumerable cars, O Yudhisthira, the Vitahavyas poured upon Pratarddana showers of weapons of various kinds like clouds pouring torrents of rain on the breast of Himavat. Baffling their weapons with his own, prince Pratarddana endued with mighty energy slew them all with his shafts that resembled the lighting fire of Indra. Their heads struck off, O king, with hundreds and thousands of broad-headed arrows, the warriors of Vitahavya fell down with blood-dyed bodies like Kinsuka trees felled by woodmen with their axes on every side. After all his warriors and sons had fallen in battle, king Vitahavya fled away from his capital to the retreat of Bhrigu. Indeed, arrived there, the royal fugitive sought the protection of Bhrigu. The Rishi Bhrigu, O monarch, assured the defeated king of his protection. Pratarddana followed in the footsteps of Vitahavya. Arrived at the Rishi's retreat, the son of Divodasa said in a loud voice.--Ho, listen ye disciples of the high souled Bhrigu that may happen to be present, I wish to see the sage. Go and inform him of this. Recognising that it was Pratarddana who had come, the Rishi Bhrigu himself came out of his retreat and worshipped that best of kings according to due rites.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्ने हिंबालिसि बंद प्रतर्दननु अल्लिगॆ होदनु. आश्रमपदवन्नु तलुपि दिवोदासन मगनु कूगि केळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथानुपदमेवाशु तत्रागच्छत् प्रतर्दनः ।  
@@ -1156,6 +1372,11 @@ After this, the Rishi performed a sacrifice with the object of bestowing a son o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भो! भो! ई आश्रमदल्लि महात्म भृगुविन शिष्यरु यारिद्दीरि? नानु मुनियन्नु नोडलु इच्छिसुत्तेनॆ. नानॆंदु अवनिगॆ हेळिरि!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1193,6 +1414,11 @@ After this, the Rishi performed a sacrifice with the object of bestowing a son o
 Addressing him then, the Rishi said,--Tell me, O king, what is thy business.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु बंदिद्दानॆंदु तिळिद भृगुवु आश्रमदिंद हॊरबंदु अवनन्नु परम विधियिंद पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तं विदित्वा तु भृगुर्निश्चक्रामाश्रमात् तदा।  
@@ -1216,6 +1442,11 @@ Addressing him then, the Rishi said,--Tell me, O king, what is thy business.
 <details><summary>Ganguli</summary>
 
 The king, at this, informed the Rishi of the reason of his presence.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मत्तु “राजेंद्र! एनु कार्यविदॆ?” ऎंदु पार्थिवनन्नु केळिदनु. आग नृपनु अवनिगॆ बंदिरुव कारणवन्नु हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1246,6 +1477,11 @@ The king, at this, informed the Rishi of the reason of his presence.'
 <details><summary>Ganguli</summary>
 
 "The king said, 'King Vitahavya has come here, O Brahmana. Do thou give him up. His sons, O Brahmana, had destroyed my race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मन्! इल्लिगॆ आगमिसिरुव राजा वीतहव्यनन्नु हॊरहाकिरि. ब्रह्मन्! इवन पुत्ररे नन्न वंशवॆल्लवन्नू नाशपडिसिदरु. काशी राज्य मत्तु रत्नसंचयगळॆल्लवू इवरिंद ध्वंसवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1281,6 +1517,11 @@ _राजाने कहा—_ ब्रह्मन्! राजा वी�
 They had laid waste the territories and the wealth of the kingdom of Kasi. Hundred sons, however, of this king proud of his might, have all been slain by me. By slaying that king himself I shall today pay off the debt I owe to my father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मन्! इवन बलदर्पित नूरु मक्कळन्नु नानीगले संहरिसिद्देनॆ. इवनन्नू संहरिसिदरॆ नन्न तंदॆय ऋणदिंद मुक्तनागुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्सादितश्च विषयः काशीनां रत्नसंचयः।  
@@ -1311,6 +1552,11 @@ They had laid waste the territories and the wealth of the kingdom of Kasi. Hundr
 <details><summary>Ganguli</summary>
 
 Unto him that foremost of righteous men, viz., the Rishi Bhrigu, penetrated with compassion, replied by saying,--There is no Kshatriya in this retreat. They that are here are all Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कृपाविष्टनाद धर्मभृतरल्लि श्रेष्ठ भृगुवु अवनिगॆ हेळिदनु: “इल्लि क्षत्रियर्यारू इल्ल. इल्लिरुववरॆल्लरू ब्राह्मणरे आगिद्दारॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1345,6 +1591,13 @@ Unto him that foremost of righteous men, viz., the Rishi Bhrigu, penetrated with
 Hearing these words of Bhrigu that must accord he thought with truth, Pratarddana touched the Rishi's feet slowly and, filled with delight, said,--By this, O holy one, I am without doubt, crowned with success, since this king becomes abandoned by the very order of his birth in consequence of my prowess. Give me thy permission, O Brahmana, to leave thee, and let me solicit thee to pray for my welfare. This king, O founder of the race that goes by the name, has been compelled to leave of the very community of his birth, in consequence of my might. Dismissed by the Rishi Bhrigu, king Pratarddana then departed from that retreat, having even as a snake vomits forth its real poison and repaired to the place he had come from. Meanwhile, king Vitahavya attained to the status of a Brahmana sage by virtue of the words only of Bhrigu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुविन आ तथ्य वचनवन्नु केळि प्रतर्दननु मॆल्लने अवन पादगळन्नु मुट्टि नगुत्ता ई मातन्नाडिदनु:
+
+“भगवन्! इदु हागॆये आगिद्दरॆ नानु निस्संशयवागियू कृतकृत्यनागिद्देनॆ. नन्न वीर्यदिंद ई राजनु तन्न जातियन्ने त्यजिसुवंतॆ माडिदॆनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् तु वचनं श्रुत्वा भृगोस्तथ्यं प्रतर्दनः ॥ ५३ ॥  
@@ -1374,6 +1627,11 @@ Hearing these words of Bhrigu that must accord he thought with truth, Pratarddan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भृगूद्वह! ब्रह्मन्! ननगॆ अनुमतियन्नु नीडि मत्तु मंगळवागलॆंदु हरसि. नन्निंदागि ई राजनु तन्न जातियन्ने तॊरॆदंतायितु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 य एष राजा वीर्येण स्वजातिं त्याजितो मया।  
@@ -1398,6 +1656,11 @@ Hearing these words of Bhrigu that must accord he thought with truth, Pratarddan
 <details><summary>Ganguli</summary>
 
 And he acquired also a complete mastery over all the Vedas through the same cause.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अनंतर अवनिंद अनुमतियन्नु पडॆदु राजा प्रतर्दननु विषवन्नु कक्किद हाविनंतॆ क्रोधवन्नु त्यजिसि बंद दारियन्ने हिडिदु हॊरटुहोदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1430,6 +1693,11 @@ And he acquired also a complete mastery over all the Vedas through the same caus
 <details><summary>Ganguli</summary>
 
 Vitahavya had a son named Gritsamada who in beauty of person was a second Indra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! भृगुविन वचनमात्रदिंद वीतहव्यनु ब्रह्मर्षियादनु. ब्रह्मवादियू आदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1468,6 +1736,11 @@ Vitahavya had a son named Gritsamada who in beauty of person was a second Indra.
 Once on a time the Daityas afflicted him much, believing him to be none else than Indra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीतहव्यनिगॆ गृत्समदनॆंब पुत्रनादनु. अवनु इन्नॊब्ब इंद्रनंतॆये रूपवंतनागिद्दनु. अवनु इंद्रनॆंदे तिळिदु दैत्यरु अवनन्नु हिडिदिट्टिद्दरल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य गृत्समदः पुत्रो रूपेणेन्द्र इवापरः ॥ ५८ ॥  
@@ -1498,6 +1771,11 @@ Once on a time the Daityas afflicted him much, believing him to be none else tha
 <details><summary>Ganguli</summary>
 
 With regard to that high-souled Rishi, one foremost of Srutis in the Richs goes like this viz., He with whom Gritsamada stays, O Brahmana, is held in high respect by all Brahmanas. Endued with great intelligence, Gritsamada become a regenerate Rishi in the observance of Brahmacharyya. Gritsamada had a regenerate son of the name of Sutejas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ऋग्वेददल्लि इवन कुरितु ऒंदु श्रेष्ठ ऋक्के इदॆ. इदरंतॆ ब्रह्मन् गृत्समदनु ब्राह्मण्यदिंद मॆरॆयुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1539,6 +1817,13 @@ With regard to that high-souled Rishi, one foremost of Srutis in the Richs goes 
 Sutejas had a son of the name of Varchas, and the son of Varchas was known by the name of Vihavya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रीमान् गृत्समदनु ब्रह्मचारियू विप्रर्षियू आगिद्दनु. गृत्समदनिगॆ द्विज सुचेतनु पुत्रनादनु.
+
+सुचेतन मगनु महातेजस्वि वर्चसनु. वर्चसन मगनु विहव्यनु. विहव्यन पुत्रनु वितत्यनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रो गृत्समदस्यापि सुचेता अभवद् द्विजः।  
@@ -1570,6 +1855,11 @@ Sutejas had a son of the name of Varchas, and the son of Varchas was known by th
 Vihavya had a son of his loins who was named Vitatya and Vitatya had a son of name Satya. Satya had a son of name Santa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वितत्यन मगनु सत्यनु. संतनु सत्यन मगनु. श्रवासनु संतन मगनु. तमसनु आ ऋषिय मगनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विहव्यस्य तु पुत्रस्तु वितत्यस्तस्य चात्मजः।  
@@ -1594,6 +1884,11 @@ Vihavya had a son of his loins who was named Vitatya and Vitatya had a son of na
 <details><summary>Ganguli</summary>
 
 Santa had a son, viz., the Rishi Sravas. Sravas begot a son named Tama. Tama begot a son named Prakasa, who was a very superior Brahmana. Prakasa had a son named Vagindra who was the foremost of all silent reciters of sacred Mantras. Vagindra begot a son named Pramati who was a complete master of all the Vedas and their branches.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तमसन मगनु द्विजसत्तम प्रकाशनु. प्रकाशन मग वागींद्रनु जयशालिगळल्लि श्रेष्ठनागिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1629,6 +1924,11 @@ Santa had a son, viz., the Rishi Sravas. Sravas begot a son named Tama. Tama beg
 Pramati begot upon the Apsara Ghritachi a son who was named Ruru.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेदवेदांग पारंगत प्रमतियु अवन मगनु. घृताचियल्लि अवनिगॆ रुरु ऎंब हॆसरिन पुत्रनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यात्मजश्च प्रमितिर्वेदवेदाङ्गपारगः ।  
@@ -1652,6 +1952,11 @@ Pramati begot upon the Apsara Ghritachi a son who was named Ruru.
 <details><summary>Ganguli</summary>
 
 Ruru begot a son upon his spouse Pramadvara. That son was the regenerate Rishi Sunaka. Sunaka begot a son who is named Saunaka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रमद्वरॆयल्लि रुरुविगॆ शुनक ऎंब हॆसरिन पुत्रनादनु. आ विप्रर्षिय पुत्रने शौनकनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1679,6 +1984,11 @@ Ruru begot a son upon his spouse Pramadvara. That son was the regenerate Rishi S
 It was even thus, O foremost of monarchs, that king Vitahavya, though a Kshatriya by the order of his birth, obtained the status of a Brahmana, O chief of Kshatriyas, through the grace of Bhrigu. I have also told thee the genealogy of the race that sprung from Gritsamada. What else wouldst thou ask?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! क्षत्रियर्षभ! हीगॆ भृगुविन प्रसाददिंद नराधिप वीतहव्यनु विप्रत्ववन्नु पडॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विप्रत्वमगमद् वीतहव्यो नराधिपः।  
@@ -1699,6 +2009,11 @@ It was even thus, O foremost of monarchs, that king Vitahavya, though a Kshatriy
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये गार्त्समदन वंशवन्नू विस्तारवागि हेळिद्देनॆ. महाराज! बेरॆ एनन्नु केळबयसुत्तीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव कथितो वंशो मया गार्त्समदस्तव।  
@@ -1708,6 +2023,11 @@ It was even thus, O foremost of monarchs, that king Vitahavya, though a Kshatriy
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाराज! इसी तरह मैंने गृत्समदके वंशका भी विस्तारपूर्वक वर्णन किया है। अब और क्या पूछ रहे हो?॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि वीतहव्योपाख्यान ऎन्नुव मूवत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

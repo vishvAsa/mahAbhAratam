@@ -14,6 +14,11 @@ title_full = "014 राजा धृतराष्ट्रके द्वा
 
 राजा धृतराष्ट्रके द्वारा मृत व्यक्तियोंके लिये श्राद्ध एवं विशाल दान-यज्ञका अनुष्ठान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रन श्राद्धयज्ञ (1-17).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "014 राजा धृतराष्ट्रके द्वा
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said,--'Thus addressed by Vidura, king Dhritarashtra became highly pleased, O monarch, with the act of Yudhishthira and Jishnu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “विदुरनु हीगॆ हेळलु जनाधिप धृतराष्ट्रनु राज मत्तु जिष्णुविन कृत्यगळिंद अत्यंत प्रसन्ननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +71,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 <details><summary>Ganguli</summary>
 
 Inviting then, after proper examination, thousands of deserving Brahmanas and superior Rishis, for the sake of Bhishma, as also of his sons and friends, and causing a large quantity of food and drink to be prepared, and cars and other vehicles and clothes, and gold and jewels and gems, and slaves both male and female, and goats and sheep, and blankets and costly articles to be collected, and villages and fields, and other kines of wealth to be kept ready, as also elephants and steeds decked with ornaments, and many beautiful maidens who were the best of their sex, that foremost of kings gave them away for the advancement of the dead, naming each of them in due order as the gifts were made.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु भीष्मन मत्तु तन्न मक्कळु, सुहृदयर श्राद्धद सलुवागि सहस्रारु योग्य ब्राह्मणरन्नू ऋषिसत्तमरन्नू आमंत्रिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +109,11 @@ Inviting then, after proper examination, thousands of deserving Brahmanas and su
 Naming Drona, and Bhishma, and Somadatta, and Valhika, and king Duryodhana, and each one of his other sons, and all his well-wishers with Jayadratha numbering first, those gifts were made in due order.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अन्न-पानादिगळु, यानगळु, हॊदिकॆगळु, सुवर्ण-मणि-रत्नगळु, दास-दासियरु, कंबळि-जिनगळ हॊदिकॆगळु, रत्नगळु, ग्रामगळु, क्षेत्रगळु, आडु-कुरिगळु, अलंकरिसल्पट्ट आनॆ-कुदुरॆगळु, सुंदर राजकन्यॆयरु इवुगळॆल्लवन्नू नृपसत्तमनु द्रोण, भीष्म, सोमदत्त, बाह्लीक, दुर्योधन मत्तु अवन अनुजरु, जयद्रथने मॊदलाद सुहृदयरु इवरन्नु उद्देशिसि प्रत्येक प्रत्येकवागि ब्राह्मणरिगॆ दानमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्दिश्योद्दिश्य सर्वेभ्यो ददौ स नृपसत्तमः।  
@@ -119,6 +139,11 @@ Naming Drona, and Bhishma, and Somadatta, and Valhika, and king Duryodhana, and 
 <details><summary>Ganguli</summary>
 
 With the approval of Yudhishthira, that Sraddha-sacrifice became characterised by large gifts of wealth and profuse presents of jewels and gems and other kinds of treasure.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन अभिप्रायदंतॆ आ श्राद्धयज्ञवु अनेक गोधन दक्षिणॆगळिंद अनेक धनरत्नगळिंद सुशोभिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +173,13 @@ With the approval of Yudhishthira, that Sraddha-sacrifice became characterised b
 Tellers and scribes on that occasion, under the orders of Yudhishthira, ceaselessly asked the old king.--Do thou command, O monarch, what gifts should be made to these. All things are ready here.--As soon as the king spoke, they gave away what he directed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन शासनदंतॆ अनेक गणक-लेखक पुरुषरु निरंतरवागि नृपनन्नु ई रीति केळुत्तिद्दरु:
+
+“इवरिगॆ एनन्नु दानमाडबेकु ऎंदु आज्ञापिसु! ऎल्ल वस्तुगळू इल्लि सिद्धवागिवॆ. यावुदन्नु बेकादरू कॊडबहुदु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनिशं यत्र पुरुषा गणका लेखकास्तदा।  
@@ -175,6 +207,11 @@ Tellers and scribes on that occasion, under the orders of Yudhishthira, ceaseles
 Unto him that was to receive a hundred, a thousand was given, and unto him that was to receive a thousand was given ten thousand, at the command of the royal son of Kunti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत कुंतीपुत्रन वचनदंतॆ राजनु आग नूरु नाण्यगळन्नु कॊडलु हेळिदरॆ गणकरु साविर नाण्यगळन्नु कॊडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतदेये दशशतं सहस्रे चायुतं तथा।  
@@ -194,6 +231,11 @@ Unto him that was to receive a hundred, a thousand was given, and unto him that 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मोडवु मळॆसुरिसि भूमियन्नु तृप्तिगॊळिसुवंतॆ मोडद रूपदल्लिद्द धृतराष्ट्रनु भूमिय मेलॆ धनद मळॆयन्ने सुरिसि विप्ररन्नु तृप्तिगॊळिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -218,6 +260,11 @@ Unto him that was to receive a hundred, a thousand was given, and unto him that 
 <details><summary>Ganguli</summary>
 
 Like the, clouds vivifying the crops with their downpours, that royal cloud gratified the Brahmanas by downpours of wealth. After all those gifts had been distributed, the king, O thou of great intelligence, then deluged the assembled guests of all the four orders with repeated surges of food and drink of diverge tastes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर पार्थिव महीपतियु सर्व वर्णदवरन्नू अन्न-पान-रसगळ प्रवाहदल्लि तेलिसिबिट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +294,11 @@ Like the, clouds vivifying the crops with their downpours, that royal cloud grat
 Verily, the Dhritarashtra-ocean, swelling high, with jewels and gems for its waters, rich with the villages and fields and other foremost of gifts constituting its verdant islands, heaps of diverse kinds of precious articles for its rich caves, elephants and steeds for its alligators and whirlpools, the sound of Mridangas for its deep roars, and clothes and wealth and precious stories for its waves, deluged the Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वस्त्र-रत्नगळ राशिगळु अलॆगळंतॆयू, मृदंगद स्वरगळु भोर्गरॆयंतॆयू, गोवु-अश्वगळु मॊसळॆगळंतॆयू, नारियरु रत्नगळंतॆयू, ग्राम-अग्रहारगळु द्वीपगळंतॆयू, मणि-चिन्नगळु नीरिनंतॆयू तुंबिद्द आ धृतराष्ट्रन दयासागरदल्लि जगत्ते तेलुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वस्त्रधनरत्नौघो मृदङ्गनिनदो महान्।  
@@ -274,6 +326,11 @@ Verily, the Dhritarashtra-ocean, swelling high, with jewels and gems for its wat
 It was even in this way, O king, that that monarch made gifts for the advancement in the other world of his sons and grandsons and Pitris as also of himself and Gandhari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ महाराजनु तन्न पुत्र-पौत्ररिगू, पितृगळिगू हागॆये तनगू मत्तु गांधारिगू और्ध्वदेहिक कर्मगळन्नु नॆरवेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स पुत्रपौत्राणां पितॄणामात्मनस्तथा।  
@@ -293,6 +350,11 @@ It was even in this way, O king, that that monarch made gifts for the advancemen
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनेक दानगळन्नु कॊट्टु आयासगॊंड आ कुरूद्वहनु दानयज्ञवन्नु मुगिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -317,6 +379,11 @@ It was even in this way, O king, that that monarch made gifts for the advancemen
 <details><summary>Ganguli</summary>
 
 At last when he became tired with the task of making gifts in such profusion, that great Gift-sacrifice carne to an end. Even thus did that king of Kuru's race perform his Gift-sacrifice. Actors and mimes continually danced and sang on the occasion and contributed to the merriment of all the guests. Food and drink of diverse tastes were given away in large quantities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ आ राजा कौरव्यनु बहळ अन्न-रस-दक्षिणॆगळिंद कूडिद्द, नट-नर्तकर कलॆगळिंद कूडिद्द आ दानमहोत्सववन्नु नडॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -348,6 +415,11 @@ Making gifts in this way for ten days, the royal son of Amvika, O chief of Bhara
 [^g15_15_14_1_n2]: Each gift that was indicated by Dhritarashtra was multiplied ten times at the command of Yudhishthira.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजा अंबिकासुतनु ई रीति हत्तुदिनगळु दानगळन्नित्तु पुत्र-पौत्रर ऋणगळिंद मुक्तनादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशाहमेवं दानानि दत्त्वा राजाम्बिकासुतः।  
@@ -357,6 +429,11 @@ Making gifts in this way for ten days, the royal son of Amvika, O chief of Bhara
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ! इस प्रकार लगातार दस दिनोंतक दान देकर अम्बिकानन्दन राजा धृतराष्ट्र पुत्रों और पौत्रोंके ऋणसे मुक्त हो गये॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि आश्रमवासिकपर्वदल्लि आश्रमवासपर्वदल्लि दानयज्ञ ऎन्नुव इप्पत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

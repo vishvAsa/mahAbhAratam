@@ -14,6 +14,11 @@ title_full = "204 आत्मा एवं परमात्माके स�
 
 आत्मा एवं परमात्माके साक्षात्कारका उपाय तथा महत्त्व
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परमात्म साक्षात्कारद उपाय मत्तु महत्व (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "204 आत्मा एवं परमात्माके स�
 <details><summary>Ganguli</summary>
 
 "Manu said, 'As in a dream this manifest (body) lies (inactive) and the enlivening spirit in its subtile form, detaching itself from the former, walks forth after the same manner, in the state called deep slumber (or death), the subtile form with all the senses becomes inactive and the Understanding, detached from it remains awake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुवु हेळिदनु: “स्वप्नावस्थॆयल्लि शरीरवु मलगिद्दरू चेतनवु हेगॆ चलिसुत्तिरुवुदो हागॆ मरणानंतर ज्ञानस्वरूपी आत्मवु इंद्रियगळॊंदिगॆ पुनः इन्नॊंदु शरीरग्रहण माडुत्तानॆ अथवा मोक्षवॆंब सुषुप्तियन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -53,6 +63,11 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तिळियाद मत्तु निंत नीरिनल्लि तन्न कण्णुगळिंदले तन्न रूपवन्नु हेगॆ नोडिकॊळ्ळबहुदो हागॆ इंद्रियगळन्नु प्रसन्नगॊळिसिकॊंडवनु ज्ञानदिंदले ज्ञेयवन्नु कंडुकॊळ्ळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -77,6 +92,11 @@ _मनु कहते हैं—_ बृहस्पते! जैसे स
 <details><summary>Ganguli</summary>
 
 The same is the case with Existence and Non-Existence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॊळॆयाद मत्तु चंचलवाद नीरिनल्लि तन्न रूपवन्नु हेगॆ नोडलिक्कागुवुदिल्लवो हागॆ कलकल्पट्ट अस्थिर इंद्रियगळिंद कूडिद बुद्धियुळ्ळ मनुष्यनु ज्ञेयनन्नु ज्ञानदिंद नोडलारनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -104,6 +124,11 @@ The same is the case with Existence and Non-Existence.
 As when quantity of water is clear, images reflected in it can be seen by the eye, after the same manner, if the senses be unperturbed, the Soul is capable of being viewed by the understanding. If, however, the quantity of water gets stirred, the person standing by it can no longer see those images. Similarly, if the senses become perturbed, the Soul can no longer be seen by the understanding. Ignorance begets Delusion. Delusion affects the mind. When the mind becomes vitiated, the five senses which have the mind for their refuge become vitiated also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ञानदिंद तिळिगेडितनवुंटागुत्तदॆ. तिळिगेडितनदिंद मनस्सु राग-द्वेषगळिंद दूषितवागुत्तदॆ. दूषित मनस्सु तन्न अधीनदल्लिरुव पंचेंद्रियगळन्नू दूषितगॊळिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अबुद्धिरज्ञानकृता अबुद्ध्या कृष्यते मनः।  
@@ -123,6 +148,11 @@ As when quantity of water is clear, images reflected in it can be seen by the ey
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अज्ञानतृप्तनादवनु विषयगळल्लिये मुळुगिरुवुदु कंडुबरुत्तदॆ. अदृष्टदिंदले अवनु पूतात्मनागि विषयगळिंद हिंदॆसरियुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -151,6 +181,11 @@ Surcharged with Ignorance, and sunk in the mire of worldly objects, one cannot e
 In consequence of attachment to worldly objects, which has a tendency to perpetuate itself, one wishes for things other than those for which one should wish, and accordingly fails to attain to the Supreme. From the destruction of all sinful deeds, knowledge arises in men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पापकल्मषद कारणदिंद पुरुषनिगॆ तृष्णॆयु शमनवागुवुदिल्ल. यावाग पापवु नाशवागुत्तदॆयो आग अवन तृष्णॆयू निवृत्तिहॊंदुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तर्षच्छेदो न भवति पुरुषस्येह कल्मषात्।  
@@ -174,6 +209,11 @@ In consequence of attachment to worldly objects, which has a tendency to perpetu
 <details><summary>Ganguli</summary>
 
 Upon the appearance of Knowledge, one beholds one's Soul in one's understanding even as one sees one's own reflection in a polished mirror.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विषयगळ संसर्गदिंदागि, यावागलू विषगळन्ने आश्रयिसिरुवुदरिंदागि मत्तु मनस्सिनल्लि परमात्मनल्लद अन्य विषयवन्नु चिंतिसुवुदरिंदागि अवनु तन्न कल्मशत्ववन्नु कळॆदुकॊंडु तिळियागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +242,11 @@ Upon the appearance of Knowledge, one beholds one's Soul in one's understanding 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पापकर्मगळ नाशवादागले मनुष्यनिगॆ ज्ञानवुंटागुत्तदॆ. आग अवनु स्वच्छ कन्नडियल्लि हेगो हागॆ तन्नल्लिये तन्न आत्मवन्नु काणबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानमुत्पद्यते पुंसां क्षयात् पापस्य कर्मणः।  
@@ -227,6 +272,11 @@ Upon the appearance of Knowledge, one beholds one's Soul in one's understanding 
 One obtains misery in consequence of one's senses being unrestrained. One obtains happiness in consequence of one's senses being restrained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळन्नु विषयगळ कडॆ हरिय बिट्टरॆ दुःखियागुत्तानॆ. आ इंद्रियगळन्ने नियंत्रणदल्लिकॊंडरॆ सुखियागुत्तानॆ. आदुदरिंद इंद्रियरूपगळाद मनस्सु मत्तु बुद्धिगळन्नु नियंत्रिसिकॊंडवनु तन्नल्लिरुव आत्मनन्नु कंडुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसृतैरिन्द्रियैर्दुःखी तैरेव नियतैः सुखी।  
@@ -246,6 +296,11 @@ One obtains misery in consequence of one's senses being unrestrained. One obtain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळिगिंतलू मनस्सु श्रेष्ठवादुदु. मनस्सिगिंतलू बुद्धियु श्रेष्ठवादुदु. बुद्धिगिंतलू ज्ञानवु श्रेष्ठवादुदु. ज्ञानक्किंतलू ज्ञानगम्यनाद परात्पर परमात्मने श्रेष्ठनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -272,6 +327,11 @@ One obtains misery in consequence of one's senses being unrestrained. One obtain
 Therefore, one should restrain one's mind by self-effort from objects apprehended by the senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अव्यक्त परमात्मनिंदले अवनन्नु तिळियुव ज्ञानवु प्रकटवागुत्तदॆ. आ ज्ञानदिंद बुद्धियू मत्तु बुद्धियिंद मनस्सू प्रकटवागुववु. आ मनस्से श्रोत्रादि इंद्रिगळल्लि अभिव्यक्तगॊंडु शब्दादि विषयगळन्नु चॆन्नागि अनुभविसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तात् प्रसृतं ज्ञानं ततो बुद्धिस्ततो मनः।  
@@ -295,6 +355,11 @@ Therefore, one should restrain one's mind by self-effort from objects apprehende
 <details><summary>Ganguli</summary>
 
 Above the senses is the mind; above the mind is the understanding; above the understanding is the Soul; above the Soul is the Supreme or Great. From the Unmanifest hath sprung the Soul; from the Soul hath sprung the Understanding; from the Understanding hath sprung the Mind. When the Mind becomes associated with the senses, then it apprehends sound and the other objects of the senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शब्दादि विषयगळन्नू, अवुगळिगॆ आश्रयभूतवाद ऎल्ल प्राकृत गुणसमुदायगळाद व्यक्त तत्त्वगळन्नू परित्यजिसिदवनु अमृतपानमाडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,6 +397,11 @@ He who casts off those objects, as also all that are manifest, he who liberates 
 When, however, he turns back, he is said to set by withdrawing those rays unto himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनु उदयिसुत्तिद्दंतॆ तन्न रश्मिमंडलवन्नु सृष्टिसुत्तानॆ. मत्तु अस्तनागुत्तिद्दंतॆ अवनु तन्न रश्मिमंडलवन्नु हिंतॆगॆदुकॊळ्ळुत्तानॆ. अदे रीतियल्लि अंतरात्मनु इंद्रियगळॆंब रश्मिगळ समेतनागि देहवन्नु हॊक्कु आ देहद मूलकवागिये इंद्रियगळ गुणगळन्नु ग्रहणमाडुत्तिरुत्तानॆ. पुनः जीवनु आ शरीरवन्नु बिट्टुहोगुवाग पंचेंद्रियगळन्नु तन्नल्लिये उपसंहरिसिकॊंडु हॊरटुहोगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्यन् हि सविता यद्वत्सृजते रश्मिमण्डलम्।  
@@ -359,6 +429,11 @@ When, however, he turns back, he is said to set by withdrawing those rays unto h
 Repeatedly led along the path that is created by acts, he obtains the fruits of his acts in consequence of his having followed the practice of acts. Desire for the objects of the senses keeps away from a person who does not indulge in such desire. The very principle of desire, however, leaves him who has beheld his soul, which, of course, is entirely free from desire. When the Understanding, freed from attachment to the objects of the senses, becomes fixed in the mind, then does one succeed in attaining to Brahma, for it is there that the mind with the understanding withdrawn into it can possibly be extinguished. Brahma is not an object of touch, or of hearing, or of taste, or of sight, or of smell, or of any deductive inference from the Known. Only the Understanding (when withdrawn from everything else) can attain to it. All objects that the mind apprehends through 'the senses are capable of being withdrawn into the mind; the mind can be withdrawn into the understanding; the Understanding can be withdrawn into the Soul, and the Soul into the Supreme. The senses cannot contribute to the success of the mind. The mind cannot apprehend the Understanding. The Understanding cannot apprehend the manifested Soul.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पाप-पुण्यदायकवाद कर्मगळन्ने आश्रयिसिरुव प्रवृत्तिप्रधानवाद अथवा राजसिक गुणप्रधान जीवात्मवु कर्मगळ मूलक कर्ममार्गगळल्लिये पुनः पुनः सॆळॆयल्पडुत्ता सुख-दुःख रूप कर्मफलगळन्ने अनुभविसुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रणीतं कर्मणा मार्गं नीयमानः पुनः पुनः।  
@@ -378,6 +453,11 @@ Repeatedly led along the path that is created by acts, he obtains the fruits of 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निराहारी मनुष्यन विषयगळॆल्लवू हिंदिरुगि होगुत्तवॆ. शब्दादि विषय सुखगळु अवनन्नु बिट्टु होगुत्तवॆ. आदरॆ विषयासक्तियु बिट्टुहोगुवुदिल्ल. परात्परनाद परमात्मनन्नु नोडुवुदरिंद आ विषयासक्तियू हॊरटुहोगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -404,6 +484,11 @@ Repeatedly led along the path that is created by acts, he obtains the fruits of 
 The Soul, however, which is subtile, beholds those all.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धियु कर्मगुणरहितवागि हृदयदल्लि नॆलॆसिदाग ब्रह्मभाववुंटागुत्तदॆ. आ ब्रह्मभावदल्लि ऎल्लवू लीनवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिः कर्मगुणैर्हीना यदा मनसि वर्तते।  
@@ -423,6 +508,11 @@ The Soul, however, which is subtile, beholds those all.'"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्पर्श-श्रवण-रसन-दर्शन-घ्राण मत्तु संकल्प-विकल्पगळिल्लद बुद्धियन्नु परम सत्त्ववु प्रवेशिसुत्तदॆ, अर्थात् जीवात्मवु सत्त्वगुणप्रधानवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +534,11 @@ The Soul, however, which is subtile, beholds those all.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विषयरूपवाद शब्दादि सकल आकृतिगळू मनस्सिनल्लि लयवागुत्तवॆ. मनस्सु बुद्धियल्लियू बुद्धियु ज्ञानदल्लियू, ज्ञानवु परमात्मनल्लियू अनुक्रमवागि लयहॊंदुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनस्याकृतयो मग्ना मनस्त्वभिगतं मतिम्।  
@@ -464,6 +559,11 @@ The Soul, however, which is subtile, beholds those all.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळिंद मनस्सन्नु तिळिदुकॊळ्ळलिक्कागुवुदिल्ल. मनस्सु बुद्धियन्नु तिळिदिरुवुदिल्ल. बुद्धियु सूक्ष्मवाद आत्मवन्नु तिळिदिरुवुदिल्ल. आदरॆ अव्यक्तवाद आ आत्मवु  बुद्धि, मनस्सु, इंद्रियगळु मत्तु इंद्रियार्थगळु – इवॆल्लवुगळन्नू तिळिदिरुत्तदॆ. मत्तु साक्षियागि इवॆल्लवुगळ क्रियॆगळन्नू नोडुत्तिरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेन्द्रियैर्मनसः सिद्धिर्न बुद्धिं बुद्ध्यते मनः।  
@@ -473,6 +573,11 @@ The Soul, however, which is subtile, beholds those all.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियोंद्वारा मनकी सिद्धि नहीं होती अर्थात् इन्द्रियाँ मनको नहीं जानती हैं। मन बुद्धिको नहीं जानता और बुद्धि सूक्ष्म एवं अव्यक्त आत्माको नहीं जानती है; किंतु अव्यक्त आत्मा इन सबको देखता और जानता है॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि मनुबृहस्पतिसंवाद ऎन्नुव नूरातॊंभत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

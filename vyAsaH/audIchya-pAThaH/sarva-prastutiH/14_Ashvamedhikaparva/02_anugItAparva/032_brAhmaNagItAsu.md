@@ -14,6 +14,11 @@ title_full = "032 ब्राह्मण-रूपधारी धर्म �
 
 ब्राह्मणरूपधारी धर्म और जनकका ममत्वत्यागविषयक संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "032 ब्राह्मण-रूपधारी धर्म �
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'In this connection is cited the old narrative, O lady, of the discourse between a Brahmana and (king) Janaka. King Janaka (on a certain occasion), desirous of punishing him, said unto a Brahmana who had become guilty of some offence, 'Thou shalt not dwell within my dominions.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “भामिनी! इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद ई जनक मत्तु ब्राह्मणर संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _ब्राह्मणने कहा—_ भामिनि! इसी प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ राजा जनकनु यावुदो अपराधदल्लि सिक्किहाकिकॊंडिद्द ब्राह्मणनिगॆ “नन्न राज्यदल्लि इरबेड!” ऎंदु आज्ञॆमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणं जनको राजा सन्नं कस्मिंश्चिदागसि।  
@@ -84,6 +99,11 @@ _ब्राह्मणने कहा—_ भामिनि! इसी प�
 Thus addressed, the Brahmana replied unto that best of kings, saying, 'Tell me, O king, what the limits are of the territories subject to thee. I desire, O lord, to dwell within the dominions of another king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळिद ब्राह्मणनु आ राजसत्तमनिगॆ केळिदनु: “राजन्! ऎल्लियवरॆगॆ निन्न वशदल्लिरुव राज्यविदॆ ऎन्नुवुदन्नु हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रत्युवाचाथ ब्राह्मणो राजसत्तमम्।  
@@ -103,6 +123,11 @@ Thus addressed, the Brahmana replied unto that best of kings, saying, 'Tell me, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! अन्य राजन राज्यदल्लि वासिसलु बयसुत्तेनॆ. महीपते! नीनु हेळिदुदन्नु यथाशास्त्रवागि माडलु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +154,11 @@ Thus addressed, the Brahmana replied unto that best of kings, saying, 'Tell me, 
 Verily, I wish to obey thy behest, O lord of Earth, agreeably to the scriptures.--Thus addressed by that celebrated Brahmana, the king, hearing repeated and hot sighs, said not a word in reply. Like the planet Rahu overwhelming the Sun, a cloudedness of understanding suddenly overwhelmed that king of immeasurable energy as he sat plunged in thought.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यशस्वी ब्राह्मणनु हीगॆ हेळलु राजनु पुनः पुनः दीर्घ बिसि निट्टुसिरन्नु बिट्टनु. याव उत्तरवन्नू कॊडलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तस्तु तदा राजा ब्राह्मणेन यशस्विना।  
@@ -148,6 +178,11 @@ Verily, I wish to obey thy behest, O lord of Earth, agreeably to the scriptures.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+योचिसुत्ता कुळितिद्द आ अमित तेजस्वि राजनन्नु – सूर्यनन्नु राहुवु आवरिसुवंतॆ - ऒम्मिंदॊम्मॆले मोहवु आवरिसिकॊंडितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -172,6 +207,11 @@ Verily, I wish to obey thy behest, O lord of Earth, agreeably to the scriptures.
 <details><summary>Ganguli</summary>
 
 When that cloudedness of understanding passed away and the king became comforted, he spoke after a short while these words unto that Brahmana.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मोहदिंद नडुगुत्तिद्द राजनु स्वल्प हॊत्तु कळॆद नंतर समाधानतळॆदु ब्राह्मणनिगॆ इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +244,11 @@ When that cloudedness of understanding passed away and the king became comforted
 "Janaka said, 'Although a (large) inhabited tract is subject to me within this ancestral kingdom of mine, yet I fail to find my dominion, searching through the whole Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पितृ-पितामहर ई राज्य जनपदगळु नन्न वशदल्लिवॆ. आदरू इडी भूमियन्ने हुडुकिदरू नन्न राज्यवॆल्लियवरॆगिदॆ ऎन्नुवुदु तिळियुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृपैतामहे राज्ये वश्ये जनपदे सति।  
@@ -233,6 +278,11 @@ _जनकने कहा—_ ब्रह्मन्! यद्यपि ब�
 <details><summary>Ganguli</summary>
 
 When I failed to find it on the Earth, I then searched Mithila (for it). When I failed to find it in Mithila, I then searched for it among my own children. When I failed to find it even there, a cloudedness of understanding came over me. After that cloudedness of understanding passed away, intelligence came back to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लॆल्ला नन्न राज्यद गडियन्नु काणलारदे नानु मिथिला प्रांतदल्लिये नन्न राज्यवन्नु हुडुकतॊडगिदॆनु. अल्लियू कूड नन्न राज्यवॆष्टॆंदु तिळियदे नन्न प्रजॆगळु यारु ऎंदु हुडुकतॊडगिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -268,6 +318,11 @@ When I failed to find it on the Earth, I then searched Mithila (for it). When I 
 Then I thought that I have no dominion, or that everything is my dominion. Even this body is not mine, or the whole Earth is mine. At the same time, O best of regenerate persons, I think that that is as much mine as it is of others. Do thou, therefore, dwell (here) as long as thy choice leads thee, and do thou enjoy as long as thou pleasest.'
 
 "The Brahmana said, 'When there is a large inhabited tract in thy ancestral kingdom, tell me, depending upon what understanding, has the idea of meum been got rid of by thee. What also is that understanding depending upon which thou hast come to the conclusion that everything constitutes thy dominion?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरन्नू नानु गुरुतिसलु साध्यवागदिद्दाग नानु मोहपरवशनादॆनु. मोहवु कळॆद नंतर नन्न बुद्धियु पुनः स्तिमितक्कॆ बंदितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +364,11 @@ Then I thought that I have no dominion, or that everything is my dominion. Even 
 What, indeed, is the notion through which thou hast no dominion, or everything is thy dominion?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न राज्यवॆंबुदे इल्ल अथवा ऎल्लवू नन्न राज्यवे! ई नन्न आत्मवू नन्नदल्ल अथवा इडी भूमिये नन्नदु! आदुदरिंद नीनु निनगिष्टविद्दष्टु काल इल्लिये इद्दु सुखभोगगळन्नु अनुभविसु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा मम तथान्येषामिति मन्ये द्विजोत्तम।  
@@ -344,6 +404,11 @@ What, indeed, is the notion through which thou hast no dominion, or everything i
 "Janaka said, 'All conditions here, in all affairs, have been understood by me to be terminable.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “पितृ-पितामहर ई राज्य जनपदगळु निन्न वशदल्लिरुवाग याव बुद्धियिंद नीनु ममत्ववन्नु वर्जिसिदॆ ऎन्नुवुदन्नु हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितृपैतामहे राज्ये वश्ये जनपदे सति।  
@@ -370,6 +435,11 @@ _ब्राह्मणने कहा—_ राजन्! जब बाप-
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अथवा याव बुद्धियिंद नीनु इवॆल्लवू निन्नदे राज्यवॆंदु निश्चयिसिदॆ? अथवा निन्न आडळितदल्लिरुव ई राज्यवु निन्न राज्यवॆल्लवॆंदु हेगॆ निश्चयिसिदॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +471,11 @@ _ब्राह्मणने कहा—_ राजन्! जब बाप-
 Hence, I could not find that which should be called mine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनकनु हेळिदनु: “इल्लि आरंभगॊंड ऎल्ल कर्मगळू अंत्यगॊळ्ळुत्तवॆ ऎन्नुवुदु तिळिदिदॆ. आदुदरिंद नन्नदु ऎंब वस्तुवु यावुदु ऎन्नुवुदन्नु तिळियलु ननगॆ साध्यवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तवन्त इहावस्था विदिताः सर्वकर्मसु।  
@@ -425,6 +500,11 @@ _जनकने कहा—_ ब्रह्मन्! इस संसार�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इदु यार वस्तुवु?” मत्तु “इदु यार धनवु?” ऎंब वेदवचनविदॆ. ई कारणदिंद नन्न बुद्धिगॆ “इदु नन्नदु” ऎंदु हेळिकॊळ्ळुव याव विषयवू तिळियलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +544,11 @@ _जनकने कहा—_ ब्रह्मन्! इस संसार�
 (Considering) whose is this, I thought of the Vedic text about anybody's property, I could not, therefore, find, by my understanding, what should be (called) mine. Depending upon this notion, I got rid of idea of mineness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नन्न बुद्धियु निश्चयिसि ममत्ववन्नु वर्जिसितु. याव कारणदिंद नन्न बुद्धियु ऎल्लवू नन्न राज्यवॆंदु तिळिदुकॊंडितु ऎन्नुवुदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतां बुद्धिं समाश्रित्य ममत्वं वर्जितं मया।  
@@ -492,6 +577,11 @@ _जनकने कहा—_ ब्रह्मन्! इस संसार�
 <details><summary>Ganguli</summary>
 
 Hear now what that notion is depending upon which I came to the conclusion that I have dominion everywhere. I do not desire for my own self those smells that are even in my nose. Therefore, the earth, subjugated by me, is always subject to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वासनॆयन्नु मूसिदरू अदन्नु नानु ननगोस्करवागि मूसुवुदिल्ल. ई कारणदिंद नानु भूमियन्नु जयिसिद्देनॆ. अदु नित्यवू नन्न वशदल्लिये इदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,6 +615,11 @@ Hear now what that notion is depending upon which I came to the conclusion that 
 I do not desire for my own self those tastes that exist in contact with even my tongue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रसवन्नु स्वादिसिदरू अदन्नु नानु ननगोस्करवागि बयसुवुदिल्ल. ई कारणदिंद नानु अपवन्नु जयिसिद्देनॆ. अदु नित्यवू नन्न वशदल्लिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमात्मार्थमिच्छामि रसानास्येऽपि वर्ततः ।  
@@ -550,6 +645,11 @@ I do not desire for my own self those tastes that exist in contact with even my 
 Therefore, water, subjugated by me, is always subject to me. I do not desire for my own self the colour or light that appertains to my eye. Therefore, light subjugated by me, is always subject to me. I do not desire for my own self those sensations of touch which are in contact with even my skin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रूपवन्नु कण्णुगळिंद कंडरू अदन्नु नानु ननगोस्करवागि बयसुवुदिल्ल. ई कारणदिंद नानु ज्योतियन्नु जयिसिद्देनॆ. अदु नित्यवू नन्न वशदल्लिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमात्मार्थमिच्छामि रूपं ज्योतिश्च चक्षुषः।  
@@ -569,6 +669,11 @@ Therefore, water, subjugated by me, is always subject to me. I do not desire for
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+चर्मद मूलक स्पर्शवन्नु अनुभविसिदरू अदन्नु नानु ननगोस्करवागि बयसुवुदिल्ल. ई कारणदिंद नानु वायुवन्नु जयिसिद्देनॆ. अदु नित्यवू नन्न वशदल्लिये इदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +706,11 @@ Therefore, water, subjugated by me, is always subject to me. I do not desire for
 Therefore, the wind, subjugated by me, is always subject to me. I do not desire for my own self those sounds which are in contact with even my ear. Therefore sounds, subjugated by me, are always subject to me. I do not desire for my own self the mind that is always in my mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+किविगळिगॆ शब्धवु केळिसिदरू अदन्नु नानु ननगोस्करवागि बयसुवुदिल्ल. ई कारणदिंद नानु शब्धवन्नु जयिसिद्देनॆ. अदु नित्यवू नन्न वशदल्लिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाहमात्मार्थमिच्छामि शब्दान् श्रोत्रगतानपि ।  
@@ -626,6 +736,11 @@ Therefore, the wind, subjugated by me, is always subject to me. I do not desire 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु मनस्सिनल्लि हुट्टुव विचारगळन्नु ननगोस्करवागि बयसुवुदिल्ल. ई कारणदिंद नानु मनस्सन्नु जयिसिद्देनॆ. अदु नित्यवू नन्न वशदल्लिये इदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -656,6 +771,11 @@ Therefore, the wind, subjugated by me, is always subject to me. I do not desire 
 <details><summary>Ganguli</summary>
 
 Therefore the mind, subjugated by me, is subject to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न सर्व कर्मगळू देवतॆ, पितृ, भूतगळु मत्तु अतिथिगळ सलुवागिये माडल्पडुत्तवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -693,6 +813,11 @@ All these acts of mine are for the sake of the deities, the Pitris, the Bhutas, 
 [^g14_14_32_4_n5]: Nilakantha's reading is erroneous, Brahma-labhasya should be Brahmana-bhasya. So also durvarasya is incorrect. Nemi may also mean the line or track that is made by a wheel as it moves. If taken in this sense, it would mean 'that is confined to, or that cannot deviate from the track constituted by goodness'. The nave, Brahman, is, of course, the Vedas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर ब्राह्मणनु नक्कु जनकनिगॆ पुनः हेळिदनु: “निन्न जिज्ञासॆयन्नु तिळिदुकॊळ्ळलु बंदिरुव धर्मने नानॆंदु तिळि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रहस्य जनकं ब्राह्मणः पुनरब्रवीत्।  
@@ -713,6 +838,11 @@ All these acts of mine are for the sake of the deities, the Pitris, the Bhutas, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्ववॆंब पट्टियन्नु हॊंदिरुव ब्रह्मनाभियुळ्ळ हिंदॆ चलिसद मत्तु तडॆयलागद ई चक्रवन्नु तिरुगिसुत्तिरुववनु नीनॊब्बने सरि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्वमस्य ब्रह्मलाभस्य दुर्वारस्यानिवर्तिनः ।  
@@ -722,6 +852,11 @@ All these acts of mine are for the sake of the deities, the Pitris, the Bhutas, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘अब मुझे निश्चय हो गया कि संसारमें सत्त्वगुणरूप नेमिसे घिरे हुए और कभी पीछेकी ओर न लौटनेवाले इस ब्रह्मप्राप्तिरूप दुर्निवार चक्रका संचालन करनेवाले एकमात्र आप ही हैं’॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव मूवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

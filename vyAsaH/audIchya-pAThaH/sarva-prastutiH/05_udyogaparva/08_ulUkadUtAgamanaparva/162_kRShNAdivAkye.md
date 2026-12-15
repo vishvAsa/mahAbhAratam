@@ -14,6 +14,11 @@ title_full = "162 पाण्डवपक्षकी ओरसे दुर्
 
 पाण्डवपक्षकी ओरसे दुर्योधनको उसके संदेशका उत्तर
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु उलूकनिगॆ “युधिष्ठिरनागली, पार्थनागली, भीमसेननागली, यमळरागली निन्न प्रतिकूलद मातुगळिगॆ गमन कॊडुवुदिल्ल” ऎंदु हेळिदुदु (1-13).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "162 पाण्डवपक्षकी ओरसे दुर्
 <details><summary>Ganguli</summary>
 
 "Sanjaya said, 'O monarch, provoking Arjuna still further who was like a snake of virulent poison, by means of those wordy strokes of his Uluka once more repeated the words he had once spoken.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “तन्न वाक्य शलाकॆयिंद विषसर्पदंतिद्द अर्जुननन्नु पुनः पुनः तिवियुत्ता उलूकनु हेळिदुदन्ने इन्नॊम्मॆ हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु मॊदलु हेळिदुदन्नु केळिये पांडवरु तुंबा रोषितरागिद्दरु. पुनः अदन्ने हेळिद कैतव्यन मेलॆ इन्नू तुंबा कुपितरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य तद् वचनं श्रुत्वा रुषिताः पाण्डवा भृशम्।  
@@ -82,6 +97,11 @@ _संजय कहते हैं—_ राजन्! उलूकने व
 <details><summary>Ganguli</summary>
 
 The Pandavas had before such repetition, been sufficiently provoked, but hearing these words (a second time) and receiving those censures through the gambler's son, they were provoked beyond endurance. They all stood up, and began to stretch their arms. And looking like enraged snakes of virulent poison, they began to cast their eyes on one another.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लरू ऎद्दु निंतु तम्म तोळुगळन्नु बीसिदरु. विषपूरित सर्पगळंतॆ कृद्धरागि परस्पररन्नु वीक्षिसतॊडगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,6 +135,11 @@ The Pandavas had before such repetition, been sufficiently provoked, but hearing
 And Bhimasena, with face downwards, and breathing heavily like a snake, began to glance obliquely at Kesava, directing the blood-red corners of his eyes towards him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु तलॆयन्नु कॆळगॆ माडिकॊंडु कॆंपागिद्द कडॆगण्णिन ओरॆनोटदिंद केशवन्नु नोडि विषकारुव सर्पदंतॆ निट्टुसिरु बिट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवाक्‌शिरा भीमसेनः समुदैक्षत केशवम्।  
@@ -140,6 +165,11 @@ And Bhimasena, with face downwards, and breathing heavily like a snake, began to
 And beholding the Wind-god's son to be greatly afflicted and extremely provoked with rage, he of Dasarha's race smilingly addressed the gambler's son and said, 'Depart hence without a moment's delay.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोधदिंद अति हॊडॆतक्कॆ सिक्कि आर्तनाद वातात्मजनन्नु नोडि कैतव्यन उत्साहवन्नु हॆच्चिसलो ऎन्नुवंतॆ दाशार्हनु अवनिगॆ तिरुगि मातनाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आर्तं वातात्मजं दृष्ट्‌वा क्रोधेनाभिहतं भृशम्।  
@@ -163,6 +193,11 @@ And beholding the Wind-god's son to be greatly afflicted and extremely provoked 
 <details><summary>Ganguli</summary>
 
 O gambler's son, and say unto Suyodhana these words, viz.,--Thy words have been heard and sense understood. Let that take place which thou desirest.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कैतव्य! शीघ्रवे इल्लिंद हॊरटु सुयोधननिगॆ इदॆल्लवन्नू हेळु! निन्न मातन्नु केळिद्दारॆ मत्तु स्वीकरिसिद्दारॆ. निन्न मतवेनिदॆयो हागॆये आगलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1372,6 +1407,11 @@ Thou, however, thinkest highly of thyself, relying on the might of others! Being
 "Krishna said, 'My words also, O gambler's son, should be communicated unto Suyodhana. Let that morrow come to thee on which the battle is to take place. O thou of wicked soul, be a man!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न ई मातुगळन्नु कूड पुनः पुनः सुयोधननिगॆ हेळु. “दुर्मते! पुरुषनागु! इवॆल्लवू नाळॆ निनगॆ काणिसिकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मद्वचश्चापि भूयस्ते वक्तव्यः स सुयोधनः।  
@@ -1404,6 +1444,11 @@ _तत्पश्चात् भगवान् श्रीकृष्ण�
 O fool, thou thinkest Janardana will not fight, since he hath been chosen by the Pandavas to act only as a charioteer, so thou art not alarmed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मूढ! ई जनार्दननु युद्धमाडुवुदिल्लवॆंदु नीनु योचिसुत्तिरुवॆ. पार्थरिगॆ केवल सारथि ऎंदु निनगॆ भयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्यसे यच्च मूढ त्वं न योत्स्यति जनार्दनः।  
@@ -1427,6 +1472,11 @@ O fool, thou thinkest Janardana will not fight, since he hath been chosen by the
 <details><summary>Ganguli</summary>
 
 That, however, will not be, even for a moment. If my wrath is excited, I may then consume all the kings (assembled by thee) like a fire consuming a heap of straw.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ अदु ऒंदु क्षणवू हागिरुवुदिल्ल. क्रोधदिंद अग्नियु हुल्लिन राशियन्नु सुडुव हागॆ नानु ई ऎल्ल पार्थिवरन्नू सुट्टु हाकबल्लॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1457,6 +1507,11 @@ That, however, will not be, even for a moment. If my wrath is excited, I may the
 <details><summary>Ganguli</summary>
 
 At Yudhishthira's command, however, I shall only discharge the functions of charioteer to the high-souled Falguni, of senses under complete control and who alone, (amongst us two) will fight!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरन नियोगदंतॆ नानु युद्धमाडुवाग तन्नन्नु चॆन्नागि तिळिदुकॊंडिरुव महात्म फल्गुनन सारथ्यवन्नु माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1490,6 +1545,11 @@ At Yudhishthira's command, however, I shall only discharge the functions of char
 If thou fliest beyond the limits of the three worlds, if thou sinkest into the depths of the earth, thou shalt, even at these places, behold Arjuna's car tomorrow morning. Thou thinkest that Bhima's words have been spoken in vain!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नाळॆ नीनु मूरु लोकगळिगॆ हारि होदरू भूतलवन्नु हॊक्करू अल्लि ऎदुरिगॆ अर्जुनन रथवु कंडुबरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्युत्पतसि लोकांस्त्रीन् यद्याविशसि भूतलम्।  
@@ -1513,6 +1573,11 @@ If thou fliest beyond the limits of the three worlds, if thou sinkest into the d
 <details><summary>Ganguli</summary>
 
 But know that Dussasana's blood hath already been quaffed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेनन गर्जनॆयु व्यर्थवॆंदु निनगन्निसिदरॆ दुःशासनन रक्तवन्नु कुडिदायितॆंदु तिळिदुको!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1540,6 +1605,11 @@ But know that Dussasana's blood hath already been quaffed.
 Know this also that although thou hast uttered such cross and perverse words, yet neither Partha, nor king Yudhishthira, nor Bhimasena, nor any of the twins, regardeth thee as straw!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजा युधिष्ठिरनागली, पार्थनागली, भीमसेननागली, यमळरागली निन्न प्रतिकूलद मातुगळिगॆ गमन कॊडुवुदिल्ल.”””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न त्वां समीक्षते पार्थो नापि राजा युधिष्ठिरः।  
@@ -1549,6 +1619,11 @@ Know this also that although thou hast uttered such cross and perverse words, ye
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘तू पाण्डवोंके विपरीत कटुभाषण करता जा रहा है, परंतु अर्जुन, राजा युधिष्ठिर, भीमसेन तथा नकुल-सहदेव तुझे कुछ भी नहीं समझते हैं’॥६३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उलूकदूतागमन पर्वदल्लि कृष्णादिवाक्यदल्लि नूराऐवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

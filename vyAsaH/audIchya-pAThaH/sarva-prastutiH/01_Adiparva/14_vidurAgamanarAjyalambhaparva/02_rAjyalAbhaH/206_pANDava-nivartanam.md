@@ -36,6 +36,11 @@ title_full = "206 पाण्डवोंका हस्तिनापुर�
 
 पाण्डवोंका हस्तिनापुरमें आना और आधा राज्य पाकर इन्द्रप्रस्थ नगरका निर्माण करना एवं भगवान् श्रीकृष्ण और बलरामजीका द्वारकाके लिये प्रस्थान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+द्रुपद-वासुदेवर सलहॆय मेरॆगॆ पांडवरु द्रौपदियॊंदिगॆ हस्तिनापुरक्कॆ मरळिदुदु (1-11). पांडवर स्वागत (12-23). “पुनः मनस्तापवागदिरलॆंदु अर्धराज्यवन्नु पडॆदु खांडवप्रस्थक्कॆ होगु” ऎंदु धृतराष्ट्रनु हेळलु पांडवरु अल्लि इंद्रप्रस्थ नगरियन्नु निर्मिसि वासिसिदुदु (24-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -56,6 +61,11 @@ title_full = "206 पाण्डवोंका हस्तिनापुर�
 (Viduragamana Parva continued)
 
 "Vaisampayana said, 'Hearing these words of Vidura, Drupada said, 'It is even so as thou, O Vidura of great wisdom, hast said. Venerable one, I too have been exceedingly happy in consequence of this alliance. It is highly proper that these illustrious princes should return to their ancestral kingdom. But it is not proper for me to say this myself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “महाप्रज्ञ विदुर! विभो! नीनु ननगॆ हेळिद हागॆये ननगू कूड ई संबंधवादुदरिंद परम हर्षवागुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -92,6 +102,13 @@ _द्रुपद बोले—_ महाप्राज्ञ विदु
 If the brave son of Kunti viz., Yudhishthira, if Bhima and Arjuna, if these bulls among men, viz., the twins, themselves desire to go and if Rama (Valadeva) and Krishna, both acquainted with every rule of morality, be of the same mind, then let the Pandavas go thither. For these tigers among men (Rama and Krishna) are ever engaged in doing what is agreeable and beneficial to the sons of Pandu.'
 
 "Hearing this, Yudhishthira said, 'We are now, O monarch, with all our younger brothers, dependent on thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई महात्मरु तम्म मनॆगॆ तॆरळुवुदु युक्तवागिदॆ. आदरॆ इदन्नु नाने नन्न मातुगळल्लि हेळुवुदु सरियॆनिसुत्तिरलिल्ल.
+
+वीर कुंतीपुत्र युधिष्ठिर, भीमसेन, अर्जुन, मत्तु पुरुषर्षभ यमळरु ऒप्पिदरॆ मत्तु धर्मज्ञ बलराम- कृष्णरु ऒप्पिकॊंडरॆ पांडवरु होगबहुदु. ई ईर्वरु पुरुषव्याघ्ररू अवर प्रियरू हितैषिगळू हौदु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -133,6 +150,11 @@ If the brave son of Kunti viz., Yudhishthira, if Bhima and Arjuna, if these bull
 We shall cheerfully do what thou art pleased to command.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “राजन्! नावॆल्लरू निन्न सहानुगरु मत्तु अवलंबिसिरुवॆवु. नम्म ऒळ्ळॆयदक्कागि नीनु एनन्नु हेळुत्तीयो हागॆये माडुत्तेवॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परवन्तो वयं राजंस्त्वयि सर्वे सहानुगाः।  
@@ -170,6 +192,11 @@ _युधिष्ठिरने कहा—_ राजन्! हम सब 
 "Drupada then spoke, 'I certainly agree with what this foremost of men, thinketh, having regard to the circumstances.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: ““सर्वधर्मवन्नू तिळिद राज द्रुपदनु ऒप्पिकॊंडरॆ अवरु होगबेकु ऎन्नुवुदु नन्न अभिप्राय!” ऎंदु वासुदेवनु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीद् वासुदेवो गमनं रोचते मम।  
@@ -202,6 +229,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 For the illustrious sons of Pandu now are to me as they are, without doubt, to Vasudeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “वीर दाशार्ह महाबाहु! बुद्धिनिश्चित पुरुषोत्तमन समयक्कॆ सरियाद अभिप्रायवेनिदॆयो अदे नन्न अभिप्राय.
+
+याकॆंदरॆ महाभाग कौंतेयरु ननगॆष्टु हत्तिरदवरो हागॆये पांडुपुत्ररु वासुदेवन हत्तिरदवरु ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव मन्यते वीरो दाशार्हः पुरुषोत्तमः।  
@@ -227,6 +261,11 @@ _द्रुपद बोले—_ दशार्हकुलके रत्
 <details><summary>Ganguli</summary>
 
 Kunti's son Yudhishthira himself doth not seek the welfare of the Pandavas so earnestly as, Kesava, that tiger among men.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र केशवनु इवर श्रेयस्सिन कुरितु चिंतिसुवष्टु कौंतेय धर्मपुत्र युधिष्ठिरनू चिंतिसुवुदिल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +432,11 @@ _विदुर बोले—_ यदुकुलनन्दिनी! त�
 "Vaisampayana continued, 'Commanded by the illustrious Drupada, the Pandavas, then, O king, and Krishna and Vidura, taking with them Krishna, the daughter of Drupada, and the renowned Kunti, journeyed towards the city called after the elephant, stopping at various places along the way for purposes of pleasure and enjoyment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर महात्म द्रुपदनु अवरिगॆ अनुज्ञॆयन्नित्तनु. पांडवरु, कृष्ण, महामति विदुर, मत्तु यशस्विनि कुंतियु द्रौपदि कृष्णॆयन्नु करॆदुकॊंडु सुखवागि अल्लल्लि तंगुत्ता नागसाह्वय नगरक्कॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते समनुज्ञाता द्रुपदेन महात्मना।  
@@ -492,6 +536,11 @@ King Dhritarashtra, hearing that those heroes had neared the capital sent out th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीररु बरुत्तिद्दारॆ ऎंदु केळिद कौरव धृतराष्ट्रनु पांडवरन्नु स्वागतिसलु कौरवरन्नु कळुहिसिदनु: विकर्ण, महेष्वास चित्रसेन, परमेष्वास द्रोण मत्तु गौतम कृप.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वा चाप्यागतान् वीरान् धृतराष्ट्रो जनेश्वरः।  
@@ -557,6 +606,15 @@ They who were thus sent out were, O Bharata, Vikarna of the great bow, and Chitr
 Surrounded by these, those mighty heroes, their splendour enhanced by that throng slowly entered the city of Hastinapura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरिंद सुत्तुवरॆयल्पट्टु शोभायमानराद आ वीर महारथिगळु निधानवागि हस्तिनपुर नगरवन्नु प्रवेशिसिदरु.
+
+शोकदुःखविनाशक पुरुषव्याघ्ररु प्रवेशिसिद आ नगरवु कुतूहलदिंद बिरिदु ऒडॆयुवंतॆ तोरुत्तित्तु.
+
+अवर प्रियरु प्रीतियुक्त मातुगळन्नु चीरि हेळुत्तिद्दरु. अवन्नु केळिद पांडवर हृदयगळु तुंबिबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैस्ते परिवृता वीराः शोभमाना महाबलाः।  
@@ -607,6 +665,11 @@ Surrounded by these, those mighty heroes, their splendour enhanced by that thron
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“धर्मविद पुरुषव्याघ्रनु पुनः बंदिद्दानॆ! तन्न दायादिगळो ऎन्नुवंतॆ इन्नु नम्मन्नु धर्मदिंद परिरक्षिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं स पुरुषव्याघ्रः पुनरायाति धर्मवित्।  
@@ -627,6 +690,11 @@ Surrounded by these, those mighty heroes, their splendour enhanced by that thron
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु वनप्रिय महाराज पांडुवु वनदिंद नमगॆल्ल ऒळ्ळॆयदन्नु माडलिक्कागि बंदंतॆ तोरुत्तिदॆ ऎन्नुवुदरल्लि संशयविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य पाण्डुर्महाराजो वनादिव जनप्रियः।  
@@ -646,6 +714,11 @@ Surrounded by these, those mighty heroes, their splendour enhanced by that thron
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वीर भर्तार कुंतीसुतरु पुनः बंदिद्दारॆ ऎन्नुवुदन्नु बिट्टु इन्नू अतियाद संतोषवु इंदु नमगॆ ऎल्लरिगू बेरॆ यावुदिदॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -672,6 +745,11 @@ Surrounded by these, those mighty heroes, their splendour enhanced by that thron
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नावु ऎंदादरू दान माडिद्दरॆ, यज्ञगळन्नु माडिद्दरॆ अथवा तपस्सन्नु माडिद्दरॆ अदर कारणदिंदलादरू पांडवरु ई नगरदल्लि नूरु शरदगळ काल निल्ललि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि दत्तं यदि हुतं विद्यते यदि नस्तपः।  
@@ -691,6 +769,11 @@ Surrounded by these, those mighty heroes, their splendour enhanced by that thron
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर अवरु धृतराष्ट्र, महात्म भीष्म मत्तु इतर अर्हर पादगळन्नु हिडिदु अभिनंदिसिदरु, मत्तु नगरदल्लि सर्वर कुशलप्रश्नॆगळन्नु केळिकॊळ्ळुत्ता धृतराष्ट्रन हेळिकॆयंतॆ अवन अरमनॆयन्नु प्रवेशिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -840,6 +923,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ माहात्म महाबलिगळु विश्रांति हॊंदिद स्वल्प समयदल्लि राज धृतराष्ट्र मत्तु शांतनवरु अवरन्नु करॆसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्तास्ते महात्मानः कंचित् कालं महाबलाः।  
@@ -871,6 +959,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “कौंतेय! भ्रातृगळ सहित नन्न ई मातुगळन्नु गमनविट्टु केळु. पुनः मनस्तापवागदिरलॆंदु नीनु खांडवप्रस्थक्कॆ होगु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -906,6 +999,11 @@ _धृतराष्ट्र बोले—_ कुन्तीनन्द�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+त्रिदश वज्रियंतिरुव पार्थनिंद रक्षिसल्पट्टु अल्लि वासिसिदरॆ निन्नन्नु यारू कूड बाधिसलु शक्यविल्ल. अर्ध राज्यवन्नु पडॆदु खांडवप्रस्थक्कॆ होगु.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1199,6 +1297,11 @@ _धृतराष्ट्र बोले—_ कुरुनन्दन! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नृपन आ मातुगळन्नु स्वीकरिसिद अवरॆल्लरू अवनिगॆ नमस्करिसिदरु. नंतर आ मनुजर्षभरु अर्ध राज्यवन्नु पडॆदु घोर वनवागिद्द खांडवप्रस्थवन्नु प्रवेशिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य तु तद् वाक्यं नृपं सर्वे प्रणम्य च॥२६॥  
@@ -1233,6 +1336,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णन मुंदाळुत्वदल्लि पांडवरु अल्लिगॆ होगि स्वर्गदष्टे सुंदर पुरवॊंदन्नु निर्मिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1367,6 +1475,11 @@ _श्रीकृष्ण बोले—_ विश्वकर्मन्!
 And those mighty car-warriors, selecting with Dwaipayana's assistance a sacred and auspicious region, performed certain propitiatory ceremonies and measured out a piece of land for their city.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वैपायनन नायकत्वदल्लि ऒंदु पुण्य कालदल्लि शुभ प्रदेशवन्नु शांतिगॊळिसि महारथिगळु नगरद मापन माडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुण्ये शिवे देशो शान्तिं कृत्वा महारथाः।  
@@ -1410,6 +1523,11 @@ And those mighty car-warriors, selecting with Dwaipayana's assistance a sacred a
 Then surrounded by a trench wide as the sea and by walls reaching high up to the heavens and white as the fleecy clouds or the rays of the moon, that foremost of cities looked resplendent like Bhogavati (the capital of the nether kingdom) decked with the Nagas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु सागरदंतिद्द परिखगळिंद अलंकृतवागित्तु. आकाशवन्नु व्यापिसिद सुंदर, अभ्रप्रकाशदिंद बिळियाद, अथवा हिमराशियंतिरुव प्राकारगळिंद सुत्तुवरॆयल्पट्टित्तु. नागगळिंद बोगवतियु हेगॆ शोभिसुत्तदॆयो हागॆ आ श्रेष्ठ पुरवू शोभिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सागरप्रतिरूपाभिः परिखाभिरलंकृतम् ।  
@@ -1450,6 +1568,11 @@ Then surrounded by a trench wide as the sea and by walls reaching high up to the
 And it stood adorned with palatial mansions and numerous gates, each furnished with a couple of panels resembling the out-stretched wings of Garuda. And it was protected with gateways looking like the clouds and high as the Mandara mountains. And well-furnished with numerous weapons of attack the missiles of the foes could not make slightest impression on them. And they were almost covered with darts and other missiles like double-tongued snakes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु घोरवागि काणुत्तिद्द गरुडन ऎरडु रॆक्कॆगळंतिरुव द्वारगळिंद रक्षितवागित्तु. द्वारद गोपुरगळु मंदरवन्नु मुच्चिरुव मोडगळंतॆ तोरुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विपक्षगरुडप्रख्यैर्द्वारैः सौधैश्च शोभितम् ।  
@@ -1478,6 +1601,11 @@ And it stood adorned with palatial mansions and numerous gates, each furnished w
 <details><summary>Ganguli</summary>
 
 The turrets along the walls were filled with armed men in course of training; and the walls were lined with numerous warriors along their whole length.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्वारगळल्लि तुंबा हरित विविध शस्त्रगळन्निट्टिद्दरु. ऎरडु नालिगॆगळ पन्नगगळंतिरुव शक्तिगळिंद सुत्तुवरॆयल्पट्टित्तु. खड्ग डमरुगळन्नु हिडिद शुभ योधरिंद रक्षिसल्पट्टित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1510,6 +1638,11 @@ The turrets along the walls were filled with armed men in course of training; an
 And there were thousands of sharp hooks and Sataghnis (machines slaying a century of warriors) and numerous other machines on the battlements.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नूरारु तीक्ष्ण अंकुश मत्तु यंत्रजालगळिंद शोभितवागित्तु. आ उत्तम पुरवु आयस महाचक्रगळिंद शोभितवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तल्पैश्चाभ्यासिकैर्युक्तं शुशुभे योधरक्षितम् ।  
@@ -1540,6 +1673,11 @@ And there were thousands of sharp hooks and Sataghnis (machines slaying a centur
 There were also large iron wheels planted on them. And with all these was that foremost of cities adorned.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि महारथगळु होगलु बेरॆ बेरॆ हॊंड अपघातगळु आगदंतिद्द, ऎरडू कडॆ उत्तम श्वेतवर्ण भवनगळिंद कूडिद्द विशाल रस्तॆगळिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आयसैश्च महाचक्रैः शुशुभे तत् पुरोत्तमम्।  
@@ -1565,6 +1703,11 @@ There were also large iron wheels planted on them. And with all these was that f
 The streets were all wide and laid out excellently; and there was no fear in them of accident. And decked with innumerable mansions, the city became like unto Amaravati and came to be called Indraprastha (like unto Indra's city). In a delightful and auspicious part of the city rose the palace of the Pandavas filled with every kind of wealth and like unto the mansion of the celestial treasurer (Kuvera) himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वर्गदंतॆ हॊळॆयुत्तिद्द इंद्रप्रस्थवु आकाशदल्लि मिंचिनिंद समावृत मोडगळ राशियंतॆ काणुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विरोचमानं विविधैः पाण्डुरैर्भवनोत्तमैः ।  
@@ -1588,6 +1731,11 @@ The streets were all wide and laid out excellently; and there was no fear in the
 <details><summary>Ganguli</summary>
 
 And it looked like a mass of clouds charged with lightning.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रम्य शुभ प्रदेशदल्लि शुभ संपत्तु अक्षयवागिदॆयो ऎन्नुवंतॆ धनसंपूर्णवाद कौरवन निवेशनवित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1633,6 +1781,11 @@ And it looked like a mass of clouds charged with lightning.
 "When the city was built, there came, O king, numerous Brahmanas well-acquainted with all the Vedas and conversant with every language, wishing to dwell there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! सर्ववेदविदरल्लि श्रेष्ठ द्विजरु अल्लिगॆ बंदरु. सर्व भाषॆय जनरू अल्लि वासिसलु बयसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुशुभे धनसम्पूर्णं धनाध्यक्षक्षयोपमम् ।  
@@ -1665,6 +1818,11 @@ And it looked like a mass of clouds charged with lightning.
 And there came also unto that town numerous merchants from every direction, in the hope of earning wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ देशक्कॆ ऎल्ल कडॆगळिंदलू धनार्थिगळाद व्यापारिगळु, वर्तकरु बंदरु मत्तु सर्व शिल्प विद्वांसरू अल्लि वासिसलु बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वशिल्पविदस्तत्र वासायाभ्यागमंस्तदा ।  
@@ -1690,6 +1848,11 @@ And there came also unto that town numerous merchants from every direction, in t
 <details><summary>Ganguli</summary>
 
 There also came numerous persons well-skilled in all the arts, wishing to take up their abode there. And around the city were laid out many delightful gardens adorned with numerous trees bearing both fruits and flowers. There were Amras (mango trees) and Amaratakas, and Kadamvas and Asokas, and Champakas; and Punnagas and Nagas and Lakuchas and Panasas; and Salas and Talas (palm trees) and Tamalas and Vakulas, and Ketakas with their fragrant loads; beautiful and blossoming and grand Amalakas with branches bent down with the weight of fruits and Lodhras and blossoming Ankolas; and Jamvus (blackberry trees) and Patalas and Kunjakas and Atimuktas; and Karaviras and Parijatas and numerous other kinds of trees always adorned with flowers and fruits and alive with feathery creatures of various species.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नगरवु मावु, अम्रातक, निप, अशोक, चंपक, पुन्नाग, नागपुष्प, लकुच, पनस, शालताल, कदंब, बकुल, सकेत, मॊदलाद मनोहर पुष्पित, फलगळ भारदिंद बागिद्द, मरगळिंद कूडिद सुंदर उद्यानवनगळिंद आवृतवागित्तु. आ वनगळु गळित अमलक, लोद्र, हूबिट्ट अंकोलगळु, जंबू, पाटल, कुब्जक, अतिमुक्तक, करवीर, पारिजात, मत्तु अन्य विविध मरगळिंद, नित्यवू पुष्प-फलगळिंद तुंबिरुव नानापक्षिगळ संकुलगळिंद कूडिद, मत्तिनल्लिद्द नविलुगळ मत्तु सदा मददल्लिद्द कोकिलगळ ध्वनिगळिंद कूडिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1757,6 +1920,11 @@ There also came numerous persons well-skilled in all the arts, wishing to take u
 <details><summary>Ganguli</summary>
 
 And those verdant groves always resounded with the notes of maddened peacocks and Kokilas (blackbirds).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदु कन्नडिगळंतॆ शुभ्र मनॆगळिंद, विविध लतागृहगळिंद, बण्णबण्णद मनोहर मनॆगळिंद, सुखमय पर्वतगळिंद, शुद्ध नीरु तुंबिद कॊळगळिंद, पद्म कुसुमगळ सुगंधदिंद तुंबिद, हंस बातुकोळिगळ कलरवदिंद, चक्रवाक पक्षिगळिंद शोभित अतिरम्य सुंदर सरोवरगळिंद, रम्य वनगळिंद आवृत विविध पुष्करिणिगळिंद, मत्तु अगल मत्तु दॊड्ड रम्य कॆरॆगळिंद कूडित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1928,6 +2096,11 @@ And, O king, the joy of the Pandavas increased from day to day, in consequence o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ पुण्यजनोपेत महा राष्ट्रदल्लि वासिसुत्तिद्द पांडवर संतोषवु निरंतरवू हॆच्चागुत्तित्तु. ई रीति भीष्म मत्तु राजन धर्म प्रणयदिंद पांडवरु खांडवप्रस्थदल्लि वासिसलु प्रारंभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां पुण्यजनोपेतं राष्ट्रमाविशतां महत्।  
@@ -1991,6 +2164,11 @@ And, O king, the joy of the Pandavas increased from day to day, in consequence o
 <details><summary>Ganguli</summary>
 
 Adorned with those five mighty warriors, each equal unto Indra himself, that foremost of cities looked like Bhogavati (the capital of the nether kingdom) adorned with the Nagas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ ऐदु इंद्रकल्प महेष्वासरिद कूडिद आ श्रेष्ठ पुरवु नागगळिंद भोगवतियु हेगो हागॆ शोभिसुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2221,6 +2399,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And, O monarch, having settled the Pandavas there, the heroic Krishna, obtaining their leave, came back with Rama to Dwaravati.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि अवर तळवन्नूरिसि केशवनु वीर रामन सहित पांडवर अनुमतियन्नु पडॆदु द्वारवतिगॆ हिंदिरुगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां निवेश्य ततो वीरो रामेण सह केशवः।  
@@ -2230,6 +2413,13 @@ And, O monarch, having settled the Pandavas there, the heroic Krishna, obtaining
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! इस प्रकार उस पुरीको बसाकर बलरामजीके साथ वीरवर श्रीकृष्ण पाण्डवोंकी अनुमति ले उस समय द्वारकापुरीको चले गये॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि राज्यलंभपर्वदल्लि नूरातॊंभत्तॊंभत्तनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि राज्यलंभपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-15/100, अध्यायगळु-199/1995, श्लोकगळु-6418/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

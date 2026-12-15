@@ -14,6 +14,11 @@ title_full = "091 उतथ्यके उपदेशमें धर्मा
 
 उतथ्यके उपदेशमें धर्माचरणका महत्त्व और राजाके धर्मका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+राजन कर्त्यव्यगळ कुरितु उतथ्यनु मांधातनिगॆ उपदेशिसिदुदु (1-56).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "091 उतथ्यके उपदेशमें धर्मा
 <details><summary>Ganguli</summary>
 
 "Utathya said, 'If the deity of the clouds pours rain seasonably and the king acts virtuously, the prosperity that ensues maintain the subjects in felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उतथ्यनु हेळिदनु: “पर्जन्यनु कालक्कॆ तक्कंतॆ मळॆगरॆयबेकु. पार्थिवनु धर्मचारियागिरबेकु. धर्म संपत्तु हीगिरुवाग प्रजॆगळु सुखदिंद परिपालितरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _उतथ्य कहते हैं—_ राजन्! राजा धर
 That washerman who does not know how to wash away the filth of cloth without taking away its dye, is very unskilful in his profession.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बट्टॆय कॊळॆयन्नु तॆगॆदुहाकुवुदन्नु तिळियदिरुव मत्तु कॆंपु बण्णद बट्टॆयन्नु हॊळॆयुवंतॆ माडलु अरियदिरुव अगसनु इद्दरू ऒंदे इल्लदिद्दरू ऒंदे.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो न जानाति हर्तुं वा वस्त्राणां रजको मलम्।  
@@ -94,6 +109,11 @@ That washerman who does not know how to wash away the filth of cloth without tak
 That person among Brahmanas or Kshatriyas or Vaisyas who, having fallen away from the proper duties of his order, has become a Sudra, is truly to be compared to such a washerman. Menial service attaches to the Sudra; agriculture to the Vaisya; the science of chastisement to the Kshatriya, and Brahmacharya, penances, mantras, and truth, attach, to the Brahmana. That Kshatriya who knows how to correct the faults of behaviour of the other orders and to wash them clean like a washerman is really their father and deserve to be their king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये ब्राह्मणरागली, क्षत्रियरागली, वैश्यरागली मत्तु शूद्ररागली अवरवर वर्णद कर्मगळन्नु तिळिदवरागिरबेकु. इल्लदिद्दरॆ इवरॆल्लरू निष्प्रयोजकरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतद् द्विजेन्द्राणां क्षत्रियाणां विशां तथा।  
@@ -119,6 +139,11 @@ That person among Brahmanas or Kshatriyas or Vaisyas who, having fallen away fro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शूद्रनल्लि सेवॆ, वैश्यनल्लि कृषि, राजनल्लि दंडनीति, ब्राह्मणनल्लि ब्रह्मचर्य, तपस्सु, सत्यनिष्ठॆ मत्तु वेदाध्ययनगळु प्रधान कर्तव्यगळागिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्म शूद्रे कृषिर्वैश्ये दण्डनीतिश्च राजनि।  
@@ -138,6 +163,11 @@ That person among Brahmanas or Kshatriyas or Vaisyas who, having fallen away fro
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव क्षत्रियनु – अगसनु वस्त्रगळ कॊळॆयन्नु तॆगॆदु शुद्धगॊळिसुवंतॆ – इतरर शीलदल्लिरुव दोषगळन्नु होगलाडिसि शुद्धचारित्र्यवन्नु मैगूडिसिकॊळ्ळुवंतॆ माडलु समर्थनागुत्तानो अवने प्रजॆगळिगॆ पितृसमाननागुत्तानॆ. अधिपतियू अवने आगुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +192,11 @@ That person among Brahmanas or Kshatriyas or Vaisyas who, having fallen away fro
 <details><summary>Ganguli</summary>
 
 The respective ages called Krita, Treta, Dwapara and Kali, O bull of Bharata's race, are all dependent on the conduct of the king. It is the king who constitutes the age.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! कृत, त्रेत, द्वापर मत्तु कलि युगगळु ऎल्लवू राजन आचरणॆयन्ने अनुसरिसि परिवर्तनॆ हॊंदुत्तवॆ. राजने युगस्वरूपनॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +224,11 @@ The respective ages called Krita, Treta, Dwapara and Kali, O bull of Bharata's r
 The four orders, the Vedas and the duties in respect of the four modes of life, all become confused and weakened when the king becomes heedless. The three kinds of Fire, the three Vedas, and sacrifices with Dakshina, all become lost when the king becomes heedless. The king is the creator of all creatures, and the king is their destroyer. That king who is of righteous soul is regarded as the creator, while he that is sinful is regarded as the destroyer.
 
 The king's wives, sons, kinsmen, and friends, all become unhappy and grieve when the king becomes heedless. Elephants and steeds and kine and camels and mules and asses and other animals all lose their vigour when the king becomes unrighteous. It is said, O Mandhatri, that the Creator created Power (represented by the king) for the object of protecting Weakness. Weakness is, indeed, a great being, for everything depends upon it. All creatures worship the king. All creatures are the children of the king. If, therefore, O monarch, the king becomes unrighteous, all creatures come to grief.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु प्रमत्तनादरॆ चातुर्वर्णगळू, वेदगळू, नाल्कु आश्रमगळु ऎल्लवू प्रमोहक्कॊळगागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -236,6 +276,11 @@ The king's wives, sons, kinsmen, and friends, all become unhappy and grieve when
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजने भूतगळ कर्तृ. राजने भूतगळ विनाशक. अवनु धर्मात्मनागिद्दरॆ कर्तृवागुत्तानॆ. अधर्मात्मनागिद्दरॆ विनाशकनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजैव कर्ता भूतानां राजैव च विनाशकः।  
@@ -255,6 +300,11 @@ The king's wives, sons, kinsmen, and friends, all become unhappy and grieve when
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु प्रमत्तनादरॆ राजन भार्यॆयरू, पुत्ररू, बांधवरू, सुहृदयरू ऎल्लरू ऒट्टिगे शोकक्कॊळगागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -281,6 +331,11 @@ The king's wives, sons, kinsmen, and friends, all become unhappy and grieve when
 The eyes of the weak, of the Muni, and of the snake of virulent poison, should be regarded as unbearable. Do not, therefore, come into (hostile) contact with the weak. Thou shouldst regard the weak as always subject to humiliation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! नृपतियु अधर्मदल्लि नडॆदुकॊंडरॆ आनॆगळु, कुदुरॆगळु, गोवुगळु, ऒंटॆगळु, हेसरगत्तॆगळु ऎल्लवू नाशहॊंदुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हस्तिनोऽश्वाश्च गावश्चाप्युष्ट्राश्वतरगर्दभाः ।  
@@ -300,6 +355,11 @@ The eyes of the weak, of the Muni, and of the snake of virulent poison, should b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मांधाता! दुर्बलरिगागिये धात्रुवु बलवन्नु सृष्टिसिदनॆंदु हेळुत्तारॆ. यावुदर मेलॆ ऎल्लवू प्रतिष्ठितवागिवॆयो आ महाभूतगणगळु अबलवादवुगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -331,6 +391,11 @@ The eyes of the weak, of the Muni, and of the snake of virulent poison, should b
 Take care that the eyes of the weak do not burn thee with thy kinsmen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! नृपतियु अधर्मियादरॆ अवनन्नु सेविसुव मत्तु अवनन्ने आश्रयिसिरुव भूतगळॆल्लवू दुःखपडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च भूतं सम्भजते ये च भूतास्तदन्वयाः।  
@@ -355,6 +420,11 @@ Take care that the eyes of the weak do not burn thee with thy kinsmen.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्बलन, मुनिय मत्तु सर्पद दृष्टिगळन्नु तडॆदुकॊळ्ळुवुदु असाध्यवॆंदु नानु भाविसुत्तेनॆ. आदुदरिंद दुर्बलरन्नु ऎंदू पीडिसबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -386,6 +456,11 @@ Take care that the eyes of the weak do not burn thee with thy kinsmen.
 In a race scorched by the eyes of the weak, no children take birth. Such eyes burn the race to its very roots. Do not, therefore, come into (hostile) contact with the weak.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! दुर्बलरु अपमानितरागदंतॆ सर्वदा नोडिकॊंडिरबेकु. अपमानित दुर्बलर क्रूर दृष्टिगळु बंधुगळ समेत निन्नन्नु सुट्टुहाकदिरलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्बलांस्तात बृध्येथा नित्यमेवाविमानितान् ।  
@@ -415,6 +490,11 @@ In a race scorched by the eyes of the weak, no children take birth. Such eyes bu
 <details><summary>Ganguli</summary>
 
 Weakness is more powerful than even the greatest Power, for that Power which is scorched by Weakness becomes totally exterminated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्बलर क्रूरदृष्टियिंद सुट्टुहोदवन कुलदल्लि अंकुरवे इल्लवागुत्तदॆ. अदु आमूलवागि कुलवन्नु सुट्टुबिडुत्तदॆ. आदुदरिंद दुर्बलनन्नॆंदिगू संकटपडिसबेड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +530,11 @@ If a person, who has been humiliated or struck, fails, while shrieking for assis
 Take care that that the eyes of the Weak do not burn thee like a blazing fire. The tears shed by weeping men afflicted with falsehood slay the children and animals of those that have uttered those falsehoods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलिष्ठनिगिंतलू अबलने श्रेष्ठनु. अबलन बलवु बलिष्ठन बलक्किंतलू अतियादुदु. अबलनु बलशालिय कुलवन्ने निःशेषवागि सुट्टुहाकिबिडबल्लनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अबलं वै बलाच्छ्रेयो यच्चातिबलवद्बलम्।  
@@ -475,6 +560,11 @@ Take care that that the eyes of the Weak do not burn thee like a blazing fire. T
 Like a cow a sinful act perpetrated does not produce immediate fruits. If the fruit is not seen in the perpetrator himself, it is seen in his son or in his son's son, or daughter's son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अपमानित, हिंसित मत्तु रक्षणॆगागि कूगिकॊळ्ळुव दुर्बलनु राजनन्नु रक्षकनन्नागि पडॆयदे इद्दरॆ अमानुष दंडवे नराधिपनन्नु संहरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमानितो हतः क्रुष्टस्त्रातारं चेन्न विन्दति।  
@@ -494,6 +584,13 @@ Like a cow a sinful act perpetrated does not produce immediate fruits. If the fr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! बलशालियॆंदु दुर्बलनन्नु बाधिसबेड. अग्नियु आश्रयभूतवाद मरवन्ने सुट्टुभस्ममाडुवंतॆ दुर्बलर क्रूरदृष्टिगळु निन्नन्नु सुट्टु भस्ममाडदिरलि. [^bmr_12_092_92_1]
+
+[^bmr_12_092_92_1]: मा स्मतात रणे स्थित्वा भुंजीथा दुर्बलं जनम्। (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -531,6 +628,11 @@ Like a cow a sinful act perpetrated does not produce immediate fruits. If the fr
 When a weak person fails to find a rescuer, the great rod of divine chastisement falls (upon the king).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मिथ्यापवादवन्नु अनुभविसुववर रोदनदिंद बीळुव कण्णीरु मिथ्यापवादवन्नु हॊरिसिदवर मक्कळन्नू पुत्ररन्नू नाशमाडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यानि मिथ्याभिशस्तानां पतन्त्यश्रूणि रोदताम्।  
@@ -554,6 +656,11 @@ When a weak person fails to find a rescuer, the great rod of divine chastisement
 <details><summary>Ganguli</summary>
 
 When all subjects of a king (are obliged by distress to) live like Brahmanas, by mendicancy, such mendicancy brings destruction upon the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियल्लि बित्तिद बीजवु हेगो हागॆ माडिद पापकर्मवु कूडले फलकॊडदिरबहुदु. पापमाडिदवनिगल्लदिद्दरॆ अवन पुत्र अथवा पौत्ररिगॆ फलवन्नु नीडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -586,6 +693,11 @@ When all subjects of a king (are obliged by distress to) live like Brahmanas, by
 When all the officers of the king posted in the provinces unite together and act with injustice, the king is then said to bring about a state of unmixed evil upon his kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अबलनु वधिसल्पडुत्तिरुवाग त्रातारनन्नु हॊंददे इद्दरॆ दैवकृत महा दारुण दंडवु रक्षणॆयन्नु कॊडबेकागिद्दवन मेलॆये बीळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्राबलो वध्यमानस्त्रातारं नाधिगच्छति ।  
@@ -605,6 +717,11 @@ When all the officers of the king posted in the provinces unite together and act
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनपदद ऎल्लरू ब्राह्मणरंतॆ भिक्षुरूपदिंद भिक्षॆबीडलु तॊडगिदरॆ अंथह स्थितिगॆ कारणनाद राजनु विनाशहॊंदुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -631,6 +748,11 @@ When all the officers of the king posted in the provinces unite together and act
 When the officers of the king extort wealth, by unjust means or acting from lust or avarice, from persons piteously soliciting mercy, a great destruction then is sure to overtake the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन अनेक अधिकारिगळे जनपददल्लि अन्यायवागि नडॆदुकॊंडरॆ आग महाराजकिल्बिषवु परिणमिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञो यदा जनपदे बहवो राजपूरुषाः।  
@@ -650,6 +772,11 @@ When the officers of the king extort wealth, by unjust means or acting from lust
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृपणरागि याचिसुत्तिद्दवर धनवन्नु युक्तियिंदलो स्वेच्छॆयिंदलो अथवा लोभदिंदलो कसिदुकॊंडिद्दे आदरॆ अदु राजन महाविनाशवन्नु सूचिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -683,6 +810,11 @@ When the officers of the king extort wealth, by unjust means or acting from lust
 A mighty tree, first starting into life, grows into large proportions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुट्टि बॆळॆद महावृक्षवॊंदु अनेक भूतगळिगॆ आश्रयवन्नु नीडुत्तिरुत्तदॆ. यावाग आ वृक्षवु कडियल्पडुत्तदॆयो अथवा सुट्टुहोगुत्तदॆयो आग अदर आश्रयदल्लिद्द ऎल्लवू आश्रयरहितवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महान् वृक्षो जायते वर्धते च  
@@ -712,6 +844,11 @@ A mighty tree, first starting into life, grows into large proportions.
 Numerous creatures then come and seek its shelter. When, however, it is cut down or consumed in a conflagration, those that, had recourse to it for shelter all become homeless. When the residents of a kingdom perform acts of righteousness and all religious rites, and applaud the good qualities of the king, the latter reaps an accession of affluence.
 
 When, on the other hand, the residents, moved by ignorance, abandon righteousness and act unrighteously, the king becomes overtaken by misery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राष्ट्रदल्लि धर्मवे प्रधानवागि नडॆयुत्तिरुवाग संस्कारवंतरु राजन गुणगान माडुत्तारॆ. अदे राष्ट्रदल्लि धर्मद गॊंदलदिंद अधर्मवु नडॆयुत्तिद्दाग आ दुष्कृतवु बेगने राजन सुकृतवन्नू नाशपडिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -748,6 +885,11 @@ When, on the other hand, the residents, moved by ignorance, abandon righteousnes
 When sinful men whose acts are known are allowed to move among the righteous (without being punished for their misdeeds), Kali then overtakes the rulers of those realms. When the king causes chastisement to overtake all wicked people, his kingdom thrives in prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमिपाल! ऎल्लि पापिगळु बहिरंगवागि ओडाडुत्ता सत्पुरुषरन्नु पीडिसुत्तारो अल्लिय राजनु कलि ऎंदु तिळियुत्तारॆ. यावाग राजनु पापिष्टरन्नु शिक्षिसुवुदिल्लवो आग राज्यवु अभिवृद्धियन्नु हॊंदुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र पापा ज्ञायमानाश्चरन्ति  
@@ -776,6 +918,11 @@ When sinful men whose acts are known are allowed to move among the righteous (wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव नृपनु अमात्यरन्नु गौरविसि यथार्हवागि अवरन्नु मंत्रालोचनॆ मत्तु युद्धगळल्लि नियोजिसिकॊळ्ळुत्तानो अंथह नृपन राष्ट्रवु वृद्धियागुत्तदॆ. मत्तु अवनु अखिल महियन्नू बहुकाल भोगिसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -810,6 +957,11 @@ When sinful men whose acts are known are allowed to move among the righteous (wi
 The kingdom of that king certainly thrives who pays proper honours to his ministers and employs them in measures of policy and in battles. Such a ruler enjoys the wide earth for ever. That king who duly honours all good acts and good speeches succeeds in earning great merit. The enjoyment of good things after sharing them with others, paying proper honours to the ministers, and subjugation or persons intoxicated with strength, are said to constitute the great duty of a king. Protecting all men by words, body, and deeds, and never forgiving his son himself (if he has offended), constitute the great duty of the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर सुकृत कर्म मत्तु सुभाषित मातुगळन्नु समीक्षिसि पूजिसुव राजनु अनुत्तम धर्मवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्चापि सुकृतं कर्म वाचं चैव सुभाषिताम्।  
@@ -833,6 +985,11 @@ The kingdom of that king certainly thrives who pays proper honours to his minist
 <details><summary>Ganguli</summary>
 
 The maintenance of those that are weak by sharing with them the things he has, and thereby increasing their strength constitute the duty of the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संपत्तन्नु सरियागि विभजिसि उपभोगिसुवुदु, अन्यरन्नु अपमानिसदिरुवुदु, मदांध बलिष्ठरन्नु संहरिसुवुदु – इदु राजधर्मवॆंदॆनिसिकॊळ्ळुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -860,6 +1017,11 @@ The maintenance of those that are weak by sharing with them the things he has, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मातु, शरीर मत्तु कार्यगळिंद ऎल्लवन्नू रक्षिसुवुदु मत्तु मगन अपराधवन्नू क्षमिसदिरुवुदु – इदु राजधर्मवॆंदॆनिसिकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -953,6 +1115,13 @@ Aggrandising friends, weakening foes, and honouring the good, constitute the dut
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शरणुबंदवरन्नु राजनु पुत्ररंतॆ परिरक्षिसुत्तानॆ. मत्तु अवनु मर्यादॆगळन्नु मीरि नडॆदुकॊळ्ळुवुदिल्ल. इदु राजधर्मवॆनिसिकॊळ्ळुत्तदॆ. [^bmr_12_092_92_2]
+
+[^bmr_12_092_92_2]: इदक्कॆ मॊदलु ई मूरु श्लोकगळिवॆ: संविभज्य यदा भुंक्ते नृपतिर्दुर्बलान्नरान्। तदा भवंति बलिनः स राज्ञो धर्म उच्यते।।   यदा रक्षति राष्ट्राणि यदा दस्यूनपोहति। यदा जयति संग्रामे स राज्ञो धर्म उच्यते।। पापमाचरतो यत्र कर्मणा व्याहृतेन वा।   प्रियस्यापि न मृष्येत स राज्ञो धर्म उच्यते।। (भारतदर्शन/गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा शारणिकान् राजा पुत्रवत् परिरक्षति।  
@@ -989,6 +1158,11 @@ Aggrandising friends, weakening foes, and honouring the good, constitute the dut
 Cheerfully observing the obligations of truth, always making gifts of land, entertaining guests, and supporting dependents, constitute the duty of the king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कामद्वेषगळन्नु अनादरिसि शद्धान्वितनागि आप्तदक्षिणॆगळिंद यज्ञगळन्नु यजिसुवुदु राजधर्मवॆनिसिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदाऽऽप्तदक्षिणैर्यज्ञैर्यजते श्रद्धयान्वितः ।  
@@ -1008,6 +1182,11 @@ Cheerfully observing the obligations of truth, always making gifts of land, ente
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दीनरु, अनाथरु मत्तु वृद्धर कण्णीरन्नु ऒरॆसि अवरिगॆ हर्षवन्नुंटुमाडुवुदु राजधर्मवॆनिसिकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1034,6 +1213,11 @@ Cheerfully observing the obligations of truth, always making gifts of land, ente
 That king who favours those that deserve favours and chastises those that deserve chastisement earns great merit both here and hereafter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्ररन्नु हॆच्चिसिकॊळ्ळुवुदु, शत्रुगळन्नु कडिमॆमाडिकॊळ्ळुवुदु मत्तु साधुगळन्नु पूजिसुवुदु -इवु राजधर्मवॆंदॆनिसिकॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवर्धयति मित्राणि तथारींश्चापि कर्षति।  
@@ -1053,6 +1237,11 @@ That king who favours those that deserve favours and chastises those that deserv
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवन्नु पालिसुवुदु, नित्यवू भूदानमाडुवुदु, अतिथिगळन्नु मत्तु भरण-पोषणॆ माडबेकादवरन्नु गौरविसुवुदु इवु राजधर्मगळॆंदॆनिसिकॊळ्ळुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1077,6 +1266,11 @@ That king who favours those that deserve favours and chastises those that deserv
 <details><summary>Ganguli</summary>
 
 The king is Yama himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निग्रह मत्तु अनुग्रह इवॆरडू यारल्लि प्रतिष्ठितवागिवॆयो आ राजनु इह-परगळॆरडरल्लू उत्तम फलवन्नु पडॆदुकॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1108,6 +1302,11 @@ The king is Yama himself.
 He is, O Mandhatri, the god (incarnate) unto all that are righteous. By subduing his senses he succeeds in acquiring great affluence. By not subduing them he incurs sin. Paying proper honours unto Ritwijas and priests and preceptors, and doing good offices unto them constitute the duty of the king. Yama governs all creatures without observing distinctions. The king should imitate him in his behaviour by restraining all his subjects duly. The king is said to resemble the Thousand-eyed (Indra) in every respect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मांधाता! राजनु दुष्टरिगॆ यमनंतिरुत्तानॆ मत्तु धार्मिकरिगॆ परमेश्वरनंतिरुत्तानॆ. इंद्रियगळन्नु निग्रहिसिकॊंडिरुववरॆगॆ अवनु शासनमाडलु समर्थनागिरुत्तानॆ. इंद्रियगळिगॆ दासनादाग पतितनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यमो राजा धार्मिकाणां मान्धातः परमेश्वरः।  
@@ -1133,6 +1332,11 @@ He is, O Mandhatri, the god (incarnate) unto all that are righteous. By subduing
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋत्विजरन्नू पुरोहितरन्नू आचार्यरन्नू सत्करिसि अपमानिसदे बरमाडिकॊळ्ळुवुदु राजधर्मवॆंदॆनिसिकॊळ्ळुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विक्पुरोहिताचार्यान् सत्कृत्यानवमन्य च ।  
@@ -1156,6 +1360,11 @@ He is, O Mandhatri, the god (incarnate) unto all that are righteous. By subduing
 <details><summary>Ganguli</summary>
 
 That, O bull among men, should be regarded as righteousness which is regarded as such by him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यमनु हेगॆ सर्व भूतगळल्लियू व्यत्यासमाडदे नियंत्रिसुत्तानो हागॆ विधिवत्तागि प्रजॆगळन्नु नियंत्रिसुवुदु राजन कर्तव्यवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1183,6 +1392,11 @@ That, O bull among men, should be regarded as righteousness which is regarded as
 Thou shouldst, without being heedless, cultivate forgiveness, intelligence, patience, and the, love of all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! आदुदरिंदले राजनन्नु सहस्राक्ष इंद्रनिगॆ होलिसुत्तारॆ. अवनु यावुदन्नु धर्मवॆंदु तिळियुत्तानो अदे धर्मवॆनिसिकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्राक्षेण राजा हि सर्वथैवोपमीयते।  
@@ -1202,6 +1416,11 @@ Thou shouldst, without being heedless, cultivate forgiveness, intelligence, pati
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु अप्रमत्तनागिद्दुकॊंडु क्षमॆ, बुद्धि, धृति मत्तु मतियन्नु यावाग हेगॆ उपयोगिसबेकॆन्नुवुदन्नु कलियबेकु. भूतगळिगॆ यावुदु ऒळ्ळॆयदु मत्तु ऒळ्ळॆयल्ल ऎन्नुवुदन्नु सर्वदा तिळिदुकॊळ्ळुत्तिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1228,6 +1447,11 @@ Thou shouldst, without being heedless, cultivate forgiveness, intelligence, pati
 Thou shouldst also ascertain the strength and weakness of all men and learn to distinguish between right and wrong. Thou shouldst conduct thyself with propriety towards all creatures, make gifts, and utter agreeable and sweet words. Thou shouldst maintain the residents of thy city and the provinces in happiness. A king who is not clever, never succeeds in protecting his subjects. Sovereignty, O sire, is a very happy burthen to bear. Only that king who is possessed of wisdom and courage, and who is conversant with the science of chastisement, can protect a kingdom. He, on the other hand, who is without energy and intelligence, and who is not versed in the great science, is incompetent to bear the burthen of sovereignty. Aided by ministers of handsome features and good birth, clever in business, devoted to their master, and possessed of great learning, thou shouldst examine the hearts and acts of all men including the very ascetics in the forests.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळिंद विश्वास संपादनॆ, दान मत्तु मधुरवाद मातु हागु पौरजानपदरन्नु तन्न मक्कळंतॆये रक्षिसुवुदु इवुगळन्नु माडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संग्रहः सर्वभूतानां दानं च मधुरं वचः।  
@@ -1247,6 +1471,11 @@ Thou shouldst also ascertain the strength and weakness of all men and learn to d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! अदक्षनाद नृपतियु प्रजॆगळन्नु रक्षिसलु शक्यनागुवुदिल्ल. आदुदरिंद राज्यद इन्नॊंदु हॆसरु महत्तर जवाब्दारि मत्तु निर्वहिसलु कष्टकरवादुदु ऎंदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1271,6 +1500,11 @@ Thou shouldst also ascertain the strength and weakness of all men and learn to d
 <details><summary>Ganguli</summary>
 
 Conducting thyself thus, thou wilt be able to learn the duties of all orders of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दंडनीतियन्नु तिळिदिरुव प्राज्ञ शूरने प्रजॆगळन्नु रक्षिसलु शक्यनागिरुत्तानॆ. दंडनॆ नीडद अबुद्धि हेडिगॆ प्रजॆगळन्नु रक्षिसलु शक्यवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1298,6 +1532,11 @@ Conducting thyself thus, thou wilt be able to learn the duties of all orders of 
 That will aid thee in observing thy own duties, whether when thou art in thy country or when thou repairest to other realms.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रूपवंतरु, सत्कुलप्रसूतरु, दक्षरु, भक्तरु मत्तु बहुश्रुतरिंद आश्रमवासिगळन्नू सेरि ऎल्लर बुद्धिगळन्नु परीक्षिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिरूपैः कुले जातैर्दक्षैर्भक्तैर्बहुश्रुतैः ।  
@@ -1322,6 +1561,11 @@ That will aid thee in observing thy own duties, whether when thou art in thy cou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆ माडुवुदरिंद नीनु सर्वभूतगळ परम धर्मवन्नु तिळिदुकॊळ्ळुत्तीयॆ. स्वदेशवागली परदेशवागली निन्न धर्मवु नाशवागुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1354,6 +1598,11 @@ That will aid thee in observing thy own duties, whether when thou art in thy cou
 Amongst these three objects, viz., Virtue, Profit, and Pleasure, Virtue is the foremost. He that is of virtuous soul obtains great happiness both here and hereafter.
 
 If men be treated with honour, they can abandon (for the sake of the honour thou mayst give them) their very wives and sons. By attaching good men to himself (by doing good offices unto them), by gifts, sweet words, heedfulness and purity of behaviour, a king may win great prosperity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म-अर्थ-कामगळल्लि धर्मवे उत्तमवादुदु. ई लोकदल्लि मत्तु परलोकदल्लि कूड धर्मवे सुखवन्नु नीडुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1394,6 +1643,11 @@ If men be treated with honour, they can abandon (for the sake of the honour thou
 Do not, therefore, O Mandhatri, be heedless to these qualities and acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! मांधाता! नीनु सम्मानिसिद मनुष्यरु निनगागि पत्नियरु मत्तु प्राणगळन्नू तॊरॆयुत्तारॆ. प्रजासंग्रह, दान, मधुर मातु, अप्रमत्ततॆ मत्तु शौच इवु महत्तर ऐश्वर्यवन्नुंटुमाडुत्तवॆ. इवुगळिंद नीनु ऎंदू च्युतनागबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्यजन्ति दारान् पुत्रांश्च मनुष्याः परिपूजिताः।  
@@ -1426,6 +1680,11 @@ Do not, therefore, O Mandhatri, be heedless to these qualities and acts.
 The king should never be heedless in looking after his own laches, as also after those of his foes. He should act in such a way that his foes may not be able to detect his laches, and he should himself assail them when theirs are visible.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु अप्रमत्तनागिरबेकु. तन्नल्लि मत्तु इतररल्लिरुव दुर्बलतॆगळन्नु कंडुकॊंडिरबेकु. आदरॆ तन्नल्लिरुव दौर्बल्यवु पररिगॆ काणदंतिरबेकु. शत्रुगळ दौर्बल्यद मेलॆ गमवविट्टिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रमत्तो भवेद् राजा छिद्रदर्शी परात्मनोः।  
@@ -1451,6 +1710,11 @@ The king should never be heedless in looking after his own laches, as also after
 This is the way in which Vasava, and Yama, and Varuna, and all the great royal sages have acted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंतर वर्तनॆयु वासव, यम, वरुण मत्तु राजर्षिगळल्लिवॆ. ऎल्लरू परिपालिसुत्तिद्द ई राजधर्मवन्नु नीनू परिपालिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् वृत्तं वासवस्य यमस्य वरुणस्य च।  
@@ -1474,6 +1738,11 @@ This is the way in which Vasava, and Yama, and Varuna, and all the great royal s
 <details><summary>Ganguli</summary>
 
 Do thou observe the same conduct. Do thou, O great king, adopt this behaviour which was followed by those royal sages.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराजा! भरतर्षभ! राजर्षिसेवितवाद ई वर्तनॆयंतॆये नडॆदुको. दिव्य मार्गवन्नु आश्रयिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1505,6 +1774,11 @@ Do thou observe the same conduct. Do thou, O great king, adopt this behaviour wh
 <details><summary>Ganguli</summary>
 
 Do thou soon, O bull of Bharata's race, adept this heavenly road. The gods, the Rishis, the Pitris, and the Gandharvas, possessed of great energy, sing the praises, both here and hereafter, of that king whose conduct is righteous.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! धर्मव्रत राजन कीर्तियन्नु अवन मरणानंतर देवर्षि-पितृ-गंधर्वरु गानमाडुत्तिरुत्तारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1540,6 +1814,11 @@ Do thou soon, O bull of Bharata's race, adept this heavenly road. The gods, the 
 "Bhishma continued, 'Thus addressed by Utathya, O Bharata, Mandhatri, unhesitatingly did as he was directed, and became the sole lord of the wide earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भारत! उतथ्यनु हीगॆ हेळलु मांधातनु संदेहरहितनागि अवनु हेळिदंतॆये माडि ई भूमंडलक्कॆ एकचक्राधिपतियादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तो मान्धाता तेनोतथ्येन भारत।  
@@ -1565,6 +1844,11 @@ _भीष्मजी कहते हैं—_ भरतनन्दन! उ�
 Do thou also, O king, act righteously like Mandhatri. Thou wilt then, after ruling the earth, obtain an abode in heaven.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनू कूड महीपति मांधातनंतॆ उत्तमनागि धर्मवन्नाचरिसि महियन्नु रक्षिसि स्वर्गदल्लि स्थानवन्नु पडॆदुकॊळ्ळुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भवानपि तथा सम्यङ्‌मान्धातेव महीपते।  
@@ -1574,6 +1858,11 @@ Do thou also, O king, act righteously like Mandhatri. Thou wilt then, after ruli
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पृथ्वीनाथ! मान्धाताकी ही भाँति तुम भी अच्छी तरह धर्मका पालन करते हुए इस पृथ्वीकी रक्षा करो; फिर तुम भी स्वर्गलोकमें स्थान प्राप्त कर लोगे॥६०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांति पर्वद राजधर्म पर्वदल्लि उतथ्यगीत ऎन्नुव तॊंभत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

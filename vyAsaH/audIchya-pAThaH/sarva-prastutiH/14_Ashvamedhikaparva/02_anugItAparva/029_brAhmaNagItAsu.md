@@ -14,6 +14,11 @@ title_full = "029 परशुरामजीके द्वारा क्ष
 
 परशुरामजीके द्वारा क्षत्रिय-कुलका संहार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "029 परशुरामजीके द्वारा क्ष
 <details><summary>Ganguli</summary>
 
 "The Brahmana said, 'In this connection is cited the ancient story, O lady, of the discourse between Karttaviryya and the Ocean.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवागिरुव कार्तवीर्य मत्तु समुद्रगळ नडुविन ई संवादवन्नु उदाहरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _ब्राह्मणने कहा—_ भामिनि! इस वि�
 There was a king of the name of Karttaviryya-Arjuna who was endued with a thousand arms. He conquered, with his bow, the Earth, extending to the shores of the ocean. It has been heard by us that, once on a time, as he was walking on the shores of the sea, proud of his might, he showered hundreds of shafts on that vast receptacle of waters.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रबाहुगळुळ्ळ कार्तवीर्यार्जुन ऎंब हॆसरिन राजनिद्दनु. अवनु तन्न धनुस्सिन बलदिंद सागरपर्यंत महियन्नु गॆद्दिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कार्तवीर्यार्जुनो नाम राजा बाहुसहस्रवान्।  
@@ -90,6 +105,11 @@ There was a king of the name of Karttaviryya-Arjuna who was endued with a thousa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बलदर्पितनागिद्द अवनु ऒम्मॆ समुद्रतीरदल्लि संचरिसुत्तिद्दाग नूरारु बाणगळिंद समुद्रवन्नु मुच्चिबिट्टनॆंदु नावु केळिद्देवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,13 @@ There was a king of the name of Karttaviryya-Arjuna who was endued with a thousa
 <details><summary>Ganguli</summary>
 
 The Ocean, bowing down unto him, said, with joined hands,--Do not, O hero, shoot thy shafts (at me)! Say, what shall I do to thee. With these mighty arrows shot by thee, those creatures which have taken shelter in me are being killed, O tiger among kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+समुद्रनु कैमुगिदु अवनिगॆ नमस्करिसि हेळिदनु: “वीर! नन्न मेलॆ नाराचगळन्नु प्रयोगिसबेड! हेळु. नन्निंद निनगेनागबेकु?
+
+निन्न बाणगळिंद नन्नन्ने आश्रयिसिरुव भूतगळु वधिसल्पडुत्तिवॆ. विभो! राजशार्दूल! अवुगळिगॆ अभयवन्नु नीडु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -152,6 +179,11 @@ Do thou, O lord, grant them security.'
 "Arjuna said, 'If any wielder of the bow exists that is equal to me in battle, and that would stand against me in the field, do thou name him to me!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “संग्रामदल्लि नन्न समनागिरुव धनुर्धारियु यारादरू इरुवने? युद्धदल्लि नन्न ऎदुरागबल्लवनु यारादरू निनगॆ तिळिदिद्दरॆ अदन्नु ननगॆ हेळु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्समो यदि संग्रामे शरासनधरः क्वचित्।  
@@ -182,6 +214,11 @@ _कार्तवीर्य अर्जुन बोला—_ समुद
 "The Ocean said, If thou hast heard, O king, of the great Rishi Jamadagni, his son is competent to duly receive thee as a guest.--Then that king proceeded, filled with great wrath.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समुद्रनु हेळिदनु: “राजन्! महर्षि जमदग्निय कुरितु नीनु केळिद्दिद्दरॆ अवन पुत्रनु निनगॆ यथावत्तागि आतिथ्यवन्नु नीडलु योग्यनागिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महर्षिर्जमदग्निस्ते यदि राजन् परिश्रुतः।  
@@ -207,6 +244,17 @@ _समुद्रने कहा—_ राजन्! यदि तुमन�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ राजनु महा क्रोधवशनागि अवन आश्रमक्कॆ होगि अल्लि रामनन्ने संधिसिदनु.
+
+बंधुगळॊडनिद्द अवनु रामनिगॆ प्रतिकूलवागिये नडॆदुकॊंडनु. महात्म रामनिगॆ आयासवुंटागुवंतॆ माडिदनु.
+
+आग अमिततेजस्वि रामन तेजस्सु प्रज्वलिसितु. कमललोचने! आग अवनु रिपुसैन्यगळन्नु सुट्टुहाकिदनु.
+
+अनंतर रामनु परशुवन्नु तॆगॆदुकॊंडु ऒम्मॆले अवन सहस्र बाहुगळन्नु अनेक रॆंबॆगळिरुव वृक्षदंतॆ तुंडरिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -234,6 +282,11 @@ _(ब्राह्मणने कहा—)_  कमलके समान �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हतनागि बिद्दुदन्नु नोडि अवन सर्वबांधवरू ऒट्टागि खड्ग-शक्तिगळन्नु हिडिदु भार्गवनन्नु सुत्तुवरॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं हतं पतितं दृष्ट्वा समेताः सर्वबान्धवाः।  
@@ -257,6 +310,11 @@ _(ब्राह्मणने कहा—)_  कमलके समान �
 <details><summary>Ganguli</summary>
 
 Arrived at that retreat, he found Rama himself. With his kinsmen he began to do many acts that were hostile to Rama, and caused much trouble to that high-souled hero. Then the energy, which was immeasurable of Rama blazed forth, burning the troops of the foe, O lotus-eyed one. Taking up his battle-axe, Rama suddenly put forth his power, and hacked that thousand-armed hero, like a tree of many branches. Beholding him slain and prostrated on the earth, all his kinsmen, uniting together, and taking up their darts, rushed at Rama, who was then seated, from all sides. Rama also, taking up his bow and quickly ascending on his car, shot showers of arrows and chastised the army of the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेगशाली रामनू कूड धनुस्सन्नॆत्तिकॊंडु रथवन्नेरि शरवर्षगळन्नु सुरिसि पार्थिव सेनॆयन्नु वधिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +342,11 @@ Arrived at that retreat, he found Rama himself. With his kinsmen he began to do 
 Then, some of the Kshatriyas, afflicted with the terror of Jamadagni's son, entered mountain-fastnesses, like deer afflicted by the lion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कॆलवु क्षत्रियरु जमदग्नियन्नु संहरिसि सिंहक्कॆ भयपट्ट जिंकॆगळंतॆ गिरि-दुर्गगळल्लि अडगिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु क्षत्रियाः केचिज्जामदग्न्यभयार्दिताः ।  
@@ -307,6 +370,11 @@ Then, some of the Kshatriyas, afflicted with the terror of Jamadagni's son, ente
 <details><summary>Ganguli</summary>
 
 Of them that were unable, through fear of Rama, to discharge the duties ordained for their order, the progeny became Vrishalas owing to their inability to find Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रामन भयदिंदागि अवरु क्षत्रियरिगॆ विहिसिद्द कर्मगळ अनुष्ठान माडलिल्ल. ब्राह्मणर दर्शनवन्ने माडदिद्द अवरु शूद्रत्ववन्ने हॊंदिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -340,6 +408,11 @@ Of them that were unable, through fear of Rama, to discharge the duties ordained
 In this way Dravidas and Abhiras and Pundras, together with the Savaras, became Vrishalas through those men who had Kshatriya duties assigned to them (in consequence of their birth), falling away (from those duties).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति द्रमिड, काश, पुंड्र मत्तु शबररॊंदिगॆ सहवासमाडि क्षत्रधर्मदिंद भ्रष्टरागि शूद्रत्ववन्नु पडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं ते द्रविडाऽऽभीराः पुण्ड्राश्च शबरैः सह।  
@@ -371,6 +444,11 @@ In this way Dravidas and Abhiras and Pundras, together with the Savaras, became 
 Then the Kshatriyas that were begotten by the Brahmanas upon Kshatriya women that had lost their heroic children, were repeatedly destroyed by Jamadagni's son. The slaughter proceeded one and twenty times. At its conclusion a bodiless voice, sweet and proceeding from heaven, and which was heard by all people, spoke to Rama, 'O Rama, O Rama, desist! What met it dost thou see, O son, in thus destroying repeatedly these inferior Kshatriyas?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जामदग्नि रामनिंद हीगॆ क्षत्रिय वीररु पुनः पुनः हतरागलु द्विजरु क्षत्रिय स्त्रीयरल्लि पुत्ररन्नु पडॆदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्च हतवीरासु क्षत्रियासु पुनः पुनः।  
@@ -390,6 +468,11 @@ Then the Kshatriyas that were begotten by the Brahmanas upon Kshatriya women tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इप्पत्तॊंदु बारि रामनु क्षत्रियरन्नु संहरिसलु अंत्यदल्लि सर्वलोकगळू केळुवंतॆ दिव्य मधुर अशरीरवाणियु नुडियितु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -415,6 +498,11 @@ Then the Kshatriyas that were begotten by the Brahmanas upon Kshatriya women tha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राम! राम! इदन्नु निल्लिसु! मगू! पुनः पुनः ई क्षत्रबंधुगळ प्राणगळन्नु तॆगॆदुकॊळ्ळुवुदरल्लि नीनु याव प्रयोजनवन्नु काणुत्तिद्दीयॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -447,6 +535,11 @@ Then the Kshatriyas that were begotten by the Brahmanas upon Kshatriya women tha
 In this way, O blessed dame, his grandsires, headed by Richika, addressed that high-souled one, saying.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये महात्म ऋचीकने मॊदलाद अवन पितामहरु “महाभाग! इदरिंद विमुखनागु!” ऎंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तं महात्मानमृचीकप्रमुखास्तदा ।  
@@ -470,6 +563,11 @@ In this way, O blessed dame, his grandsires, headed by Richika, addressed that h
 <details><summary>Ganguli</summary>
 
 'Do thou desist.' Rama, however, unable to forgive the slaughter of his sire, replied unto those Rishis saying, 'It behoves you not to forbid me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆय वधॆयिंद अत्यंत कुपितनागिद्द रामनु आ ऋषिगळिगॆ “नीवु नन्नन्नु तडॆयुवुदु सरियल्ल!” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -504,6 +602,11 @@ The Pitris then said, 'O foremost of all victorious men, it behoves thee not to 
 [^g14_14_29_3_n1]: Kshatriyas always require Brahmanas for assisting them in their acts. These particular Kshatriyas, through fear of Rama, fled to the forests and mountains. They could not, accordingly, find Brahmanas for assisting them. Their children, therefore, fell away from the status of Kshatriyas and became Vrishalas or Sudras.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितृगळु हेळिदरु: “विजयिगळल्लि श्रेष्ठने! क्षत्रबंधुगळन्नु संहरिसुत्तले इरुवुदु निनगॆ योग्यवल्ल. उत्तम ब्राह्मणनागिद्दुकॊंडु नीनु नृपरन्नु संहरिसुवुदु युक्तवल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नार्हसे क्षत्रबन्धूंस्त्वं निहन्तुं जयतां वर।  
@@ -513,6 +616,11 @@ The Pitris then said, 'O foremost of all victorious men, it behoves thee not to 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _पितर बोले—_ विजय पानेवालोंमें श्रेष्ठ परशुराम! बेचारे क्षत्रियोंको मारना तुम्हारे योग्य नहीं है; क्योंकि तुम ब्राह्मण हो, अतः तुम्हारे हाथसे राजाओंका वध होना उचित नहीं है॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव इप्पत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

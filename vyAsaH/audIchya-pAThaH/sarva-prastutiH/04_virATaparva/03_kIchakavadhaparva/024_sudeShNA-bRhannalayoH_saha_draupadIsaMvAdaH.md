@@ -14,6 +14,11 @@ title_full = "024 द्रौपदीका राजमहलमें लौ
 
 द्रौपदीका राजमहलमें लौटकर आना और बृहन्नला एवं सुदेष्णासे उसकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कीचक-उपकीचकर देहसंस्कारक्कॆ अप्पणॆयन्नित्तु विराटनु सुदेष्णॆगॆ सैरंध्रियन्नु कळुहिसबेकॆंदु हेळुवुदु (1-10). भीम मत्तु अर्जुनरॊंदिगॆ द्रौपदिय संवाद (11-23). बिट्टुहोगॆंदु सुदेष्णॆयु हेळलु द्रौपदियु हदिमूरुदिनगळ अवकाशवन्नु केळिकॊळ्ळुवुदु (24-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "024 द्रौपदीका राजमहलमें लौ
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'And beholding the Sutas slain, the citizens went to the king, and represented unto him what had happened, saying, 'O king, those mighty sons of the Sutas have all been slain by the Gandharvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हतरागिद्द सूतरन्नु नोडिद अवरु राजनल्लिगॆ होगि निवेदिसिदरु: “राज! नूरारु मंदि सूतपुत्ररु गंधर्वरिंद हतरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Indeed, they lie scattered on the earth like huge peaks of mountains riven by thunder.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वज्रायुधदिंद सीळिहोद पर्वतद महाशिखरदंतॆ सूतरु नॆलद मेलॆ चॆल्लापिल्लियागि बिद्दिरुवुदु काणुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा वज्रेण वै दीर्णं पर्वतस्य महच्छिरः।  
@@ -89,6 +104,11 @@ Indeed, they lie scattered on the earth like huge peaks of mountains riven by th
 <details><summary>Ganguli</summary>
 
 Sairindhri also, having been set free, returneth to thy palace in the city.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सैरंध्रियु बिडुगडॆहॊंदि मत्तॆ निन्न मनॆगॆ इदो बरुत्तिद्दाळॆ. राजन्! निन्न नगरवॆल्लवू अपायक्कीडागुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +136,11 @@ Sairindhri also, having been set free, returneth to thy palace in the city.
 Alas, O king, if Sairindhri cometh, thy entire kingdom will be endangered. Sairindhri is endued with great beauty; the Gandharvas also here exceedingly powerful. Men again, without doubt, are naturally sexual.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सैरंध्रियु अतीव रूपवति. गंधर्वरो महाबलरु. पुरुषरिगॆ संभोगवु इष्टवादुदु. इदरल्लि संदेहविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथारूपा च सैरन्ध्री गन्धर्वाश्च महाबलाः।  
@@ -139,6 +164,11 @@ Alas, O king, if Sairindhri cometh, thy entire kingdom will be endangered. Sairi
 <details><summary>Ganguli</summary>
 
 Devise, therefore, O king, without delay, such means that in consequence of wrongs done to Sairindhri, thy kingdom may not meet with destruction.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! सैरंध्रिय कारणदिंद निन्न ई पुरवु विनाशवागदंतॆ बेगने तक्क नीतियन्नु योजिसु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -166,6 +196,11 @@ Devise, therefore, O king, without delay, such means that in consequence of wron
 Hearing those words of theirs, Virata, that lord of hosts, said unto them, 'Do ye perform the last rites of the Sutas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर आ मातन्नु केळिद वाहिनीपति विराटनु हेळिदनु: “ई सूतर अंत्यक्रियॆगळन्नु नॆरवेरिसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां तद् वचनं श्रुत्वा विराटो वाहिनीपतिः।  
@@ -189,6 +224,11 @@ Hearing those words of theirs, Virata, that lord of hosts, said unto them, 'Do y
 <details><summary>Ganguli</summary>
 
 Let all the Kichakas be burnt, in one blazing pyre with gems and fragrant unguents in profusion.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कीचकरन्नॆल्ला चॆन्नागि प्रज्वलितवागिरुव ऒंदे चिताग्नियल्लि रत्न-गंध सहितवागि बेगनॆ दहन माडतक्कद्दु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +256,11 @@ Let all the Kichakas be burnt, in one blazing pyre with gems and fragrant unguen
 And filled with fear, the king then addressed his queen Sudeshna, saying, 'When Sairindhri comes back, do thou tell her these words from me, 'Blessed be thou, O fair-faced Sairindhri.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीतिगॊंड राजनु राणि सुदेष्णॆगॆ हेळिदनु: “सैरंध्रियु बंदाग नाने हेळिदॆनॆंदु ई मातन्नु हेळिबिडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुदेष्णामब्रवीद् राजा महिषीं जातसाध्वसः।  
@@ -241,6 +286,11 @@ And filled with fear, the king then addressed his queen Sudeshna, saying, 'When 
 Go thou whithersoever thou likest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+‘होगु सैरंध्रि! निनगॆ मंगळवागलि! अबले! मनबंदल्लि होगु. सुश्रोणि! गंधर्वरिंदाद पराभवदिंद राजनु हॆदरिद्दानॆ.’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छ सैरन्ध्रि भद्रं ते यथाकामं वरानने।  
@@ -264,6 +314,11 @@ Go thou whithersoever thou likest.
 <details><summary>Ganguli</summary>
 
 The king hath been alarmed, O thou of graceful hips, at the defeat already experienced at the hands of the Gandharvas. Protected as thou art by the Gandharvas, I dare not personally say all this to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरिंद रक्षितराद अवळिगॆ स्वतः नाने हेळलु ननगॆ धैर्यविल्ल. स्त्रीयरु निर्दोषिगळु. आद्दरिंद अवळिगॆ हेळबेकॆंदु निनगॆ तिळिसुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -305,6 +360,13 @@ A woman, however, cannot offend, and it is for this that I tell thee all this th
 "Vaisampayana continued, 'Thus delivered by Bhimasena after the slaughter of the Sutas, the intelligent and youthful Krishna relieved from all her fears, washed her limbs and clothes in water, and proceeded towards the city, like a doe frightened by a tiger.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इत्त सूतपुत्रनन्नु कॊंद भीमसेननिंद बिडिसल्पट्ट कृष्णॆयु भयमुक्तळागि नगरद कडॆ नडॆदळु.
+
+मनस्विनी आ बालॆयु शरीरवन्नू वस्त्रगळन्नू नीरिनिंद शुचिमाडिकॊंडु हुलिगॆ हॆदरिद हरिणियंतॆ बरुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मुक्ता भयात्‌ कृष्णा सूतपुत्रान् निरस्य च।  
@@ -332,6 +394,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 And beholding her, the citizens, O king, afflicted with the fear of the Gandharvas fled in all directions. And some of them went so far as to shut their eyes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवळन्नु नोडिद जनरु गंधर्वर भयपीडितरागि हत्तु दिक्किगू ओडिहोदरु. कॆलवरु कण्णु मुच्चिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दृष्ट्‌वा पुरुषा राजन् प्राद्रवन्त दिशो दश।  
@@ -357,6 +424,11 @@ And beholding her, the citizens, O king, afflicted with the fear of the Gandharv
 And then, O king at the gate of the kitchen, the princess of Panchala saw Bhimasena staying, like an infuriate elephant of gigantic proportions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर द्रौपदियु अडुगॆमनॆय बागिलल्लि मदिसिद महागजनंतॆ निंतिद्द भीमसेननन्नु नोडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो महानसद्वारि भीमसेनमवस्थितम् ।  
@@ -380,6 +452,11 @@ And then, O king at the gate of the kitchen, the princess of Panchala saw Bhimas
 <details><summary>Ganguli</summary>
 
 And looking upon him with wonder-expanded eyes, Draupadi, by means of words intelligible to them alone, said, 'I bow unto that prince of the Gandharvas, who hath rescued me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु कुरितु अच्चरिपडुत्ता मॆल्लनॆ सन्नॆगळिंद हीगॆ नुडिदळु: “नन्नन्नु बिडिसिद गंधर्वराजनिगॆ नमस्कार!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +489,11 @@ And looking upon him with wonder-expanded eyes, Draupadi, by means of words inte
 At these words of her, Bhima said, 'Hearing these words of hers in obedience to whom those persons were hitherto living in the city, they will henceforth range here, regarding themselves as freed from the debt.' [^g4_4_24_2_n1]
 
 [^g4_4_24_2_n1]: What Bhima says is this.--Then Gandharvas, your husbands, are always obedient to thee! If they have been able to do thee a service, they have only repaid a debt.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीमसेननु हेळिदनु: “यार वशवर्तिगळागि इल्लि पुरुषरु चरिसुत्तिद्दारो अवरु ई निन्न मातन्नु केळि ऋणमुक्तरागिरुत्तारॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -447,6 +529,11 @@ _भीमसेन बोले—_ देवि! जो पुरुष तु
 <details><summary>Ganguli</summary>
 
 "Vaisampayana continued, 'Then she beheld the mighty-armed Dhananjaya, in the dancing-hall instructing king Virata's daughters in dancing.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “बळिक अवळु नर्तनशालॆयल्लि विराटराजन कन्यॆयरिगॆ नृत्यवन्नु कलिसुत्तिद्द महाभुज धनंजयनन्नु कंडळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -509,6 +596,11 @@ And issuing with Arjuna from the dancing-hall, all those damsels came to Krishna
 And they said, 'By good luck also it is, O Sairindhri, that thou hast been delivered from thy dangers. By good luck it is that thou hast returned safe. And by good luck also it is that those Sutas have been slain that had wronged thee, innocent though thou art.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कन्यॆयरु हेळिदरु: “सैरंध्रि! अदृष्टवशात् नीनु बिडुगडॆ हॊंदिदॆ. अदृष्टवशात् मरळि बंदॆ. निरपराधियाद निनगॆ क्लेशवन्नुंटुमाडिद सूतरु अदृष्टवशात् हतरादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिष्ट्या सैरन्ध्रि मुक्तासि दिष्ट्यासि पुनरागता।  
@@ -537,6 +629,11 @@ _उसे देखकर कन्याओंने कहा—_ सैर�
 <details><summary>Ganguli</summary>
 
 Hearing this, Virhannala said, 'How hast thou, O Sairindhri, been delivered? And how have those sinful wretches been slain? I wish to learn all this from thee exactly as it occurred.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहन्नडॆयु हेळिदळु: “सैरंध्रि! नीनु बिडुगडॆगॊंडुदु हेगॆ? आ पापिगळु हतरादुदु हेगॆ? ऎल्लवन्नू यथावत्तागि निन्निंदले केळ बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -569,6 +666,11 @@ _बृहन्नलाने पूछा—_ सैरन्ध्री! �
 Sairindhri replied, 'O blessed Vrihannala, always passing thy days happily in the apartments of the girls, what concern hast thou with Sairindhri's fate to say?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सैरंध्रियु हेळिदळु: “कल्याणि! बृहन्नडे! यावागलू ई कन्यॆयर अंतःपुरदल्लि सुखवागि वासिसुव निनगॆ ई सैरंध्रियिंद एनागबेकागिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहन्नले किं नु तव सैरन्ध्र्या कार्यमद्य वै।  
@@ -592,6 +694,11 @@ _सैरन्ध्री बोली—_ बृहन्नले! अब �
 <details><summary>Ganguli</summary>
 
 Thou hast no grief to bear that Sairindhri hath to bear! It is for this, that thou askest me thus, distressed as I am in ridicule.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सैरंध्रियु अनुभविसुत्तिरुव दुःखवु निनगॆ प्राप्तियागिल्ल. आदुदरिंदले दुःखितॆयद नन्नन्नु हास्यमाडलु हीगॆ केळुत्तिरुवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -627,6 +734,11 @@ Thou hast no grief to bear that Sairindhri hath to bear! It is for this, that th
 <details><summary>Ganguli</summary>
 
 Thereat Vrihannala said, 'O blessed one, Vrihannala also hath unparalleled sorrows of her own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बृहन्नडॆयु हेळिदळु: “कल्याणी! बृहन्नडॆयू असदृशवाद दुःखवन्नु अनुभविसुत्तिद्दाळॆ. बालॆ! इवळु प्राणिजन्मदल्लिद्दाळॆ ऎन्नुवुदु निनगॆ तिळियदु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -727,6 +839,11 @@ She hath become as low as a brute. Thou dost not, O girl, understand this. I hav
 "Vaisampayana continued, 'Then Draupadi, accompanied by those girls entered the royal abode, desirous of appearing before Sudeshna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनंतर द्रौपदियु आ कन्यॆयरॊडनॆ निधानवागि अरमनॆयन्नु हॊक्कु सुदेष्णॆय बळि होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सहैव कन्याभिर्द्रौपदी राजवेश्म तत्।  
@@ -750,6 +867,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And when she came before the queen, Virata's wife addressed her at the command of the king, saying, 'Do thou, O Sairindhri, speedily go whithersoever thou likest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवळिगॆ आ राजपुत्रियु विराटन मातिनंतॆ हीगॆंदळु: “सैरंध्रि! निनगॆ इष्टबंदल्लिगॆ बेग हॊरटुहोगु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -784,6 +906,11 @@ And when she came before the queen, Virata's wife addressed her at the command o
 The king, good betide thee, hath been filled with fear at this discomfiture at the hands of the Gandharvas. Thou art, O thou of graceful eye-brows, young and unparalleled on earth in beauty. Thou art, besides, an object of desire with men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वरिंदाद पराभवदिंद राजनु हॆदरिद्दानॆ. निनगॆ मंगळवागलि. सुंदरवाद हुब्बुळ्ळुवळे! नीनादरो तरुणि. लोकदल्लि अप्रतिम रूपवुळ्ळवळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा बिभेति ते भद्रे गन्धर्वेभ्यः पराभवात्।  
@@ -815,6 +942,11 @@ The king, good betide thee, hath been filled with fear at this discomfiture at t
 The Gandharvas again, are exceedingly wrathful.' Thereat Sairindhri said, 'O beauteous lady, let the king suffer me to live here for only thirteen days more. Without doubt, the Gandharvas also will be highly obliged at this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सैरंध्रियु हेळिदळु: “भामिनी! इन्नु हदिमूरु दिनगळवरॆगॆ मात्र राजनु नन्नन्नु सैरिसिकॊळ्ळलि. अष्टरल्लि गंधर्वरु निस्संदेहवागि कृतकृत्यरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रयोदशाहमात्रं मे राजा क्षाम्यतु भामिनि।  
@@ -841,6 +973,11 @@ _सैरन्ध्रीने कहा—_ भामिनि! मेर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवरु नन्नन्नु करॆदॊय्युत्तारॆ मत्तु निनगॆ प्रियवन्नुंटुमाडुत्तारॆ. राजनू कूड बांधवरॊडनॆ श्रेयस्सन्नु गळिसुत्तानॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -909,6 +1046,13 @@ They will then convey me hence and do what would be agreeable to Virata. Without
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ राजन्! सैरन्ध्रीकी यह बात सुनकर केकयराजकुमारी सुदेष्णा भाईके शोकसे पीड़ित और दुःखसे मोहित हो आर्त होकर द्रौपदीसे बोली—‘भद्रे! तुम्हारी जबतक इच्छा हो, यहाँ रहो; परंतु मेरे पति और पुत्रोंकी विशेषरूपसे रक्षा करो। इसके लिये मैं तुम्हारी शरणमें आयी हूँ’।
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराटपर्वदल्लि कीचकवधपर्वदल्लि कीचकदाहदल्लि इप्पत्मूरनॆय अध्यायवु.  
+इदु श्री महाभारतदल्लि विराटपर्वदल्लि कीचकवधपर्ववु  
+इदूवरॆगिन ऒट्टु महापर्वगळु-3/18, उपपर्वगळु-46/100, अध्यायगळु-619/1995, श्लोकगळु-20529/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "188 चारों युगोंकी वर्ष-संख�
 
 चारों युगोंकी वर्ष-संख्या एवं कलियुगके प्रभावका वर्णन, प्रलयकालका दृश्य और मार्कण्डेयजीको बालमुकुन्दजीके दर्शन, मार्कण्डेयजीका भगवान्‌के उदरमें प्रवेश कर ब्रह्माण्डदर्शन करना और फिर बाहर निकलकर उनसे वार्तालाप करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युगक्षयद कुरितु युधिष्ठिरनु मार्कंडेयनन्नु प्रश्निसुवुदु (1-12). जनार्दनने ऎल्लवक्कू कारण (13-17). युगगळ प्रमाण (18-21). युगांतद वर्णनॆ (22-55). प्रलय (56-76). मार्कंडेयनिगॆ बाल मुकुंदन दर्शन (77-87). मुकुंदन देहवन्नु प्रवेशिसि मार्कंडेयनु सर्वस्ववन्नू नोडिदुदु (88-115). मुकुंदनन्नु स्तुतिसिदुदु (116-129).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "188 चारों युगोंकी वर्ष-संख�
 <details><summary>Ganguli</summary>
 
 "Then the virtuous king Yudhishthira in all humility again enquired of the illustrious Markandeya, saying, 'O great Muni, thou hast seen many thousands of ages pass away. In this world there is none so longlived as thou!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग यशस्विनि मार्कंडेयनन्नु धर्मराज युधिष्ठिरनु विनयोपेतनागि पुनः हीगॆंदु प्रश्निसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महामुने! नीनु सहस्रारु युगगळ अंत्यवन्नु नोडिद्दीयॆ. ब्राह्मण महात्म परमेष्ठियन्नु बिट्टु बेरॆ यारू निन्नष्टु वयस्सिनवनु इल्लवॆंदु तिळिदिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -114,6 +129,11 @@ O best of those that have attained the knowledge of Supreme Spirit, there is non
 Thou, O Brahmana, worshippest Brahma at the time of the great dissolution of the universe, when this world is without sky and without the gods and Danavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशवे इल्लदिरुवाग, ई लोकवु देवदानवरिंद वर्जितवादाग प्रलयदल्लि नीने ब्रह्मन बळियल्लिरुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तरिक्षे लोकेऽस्मिन् देवदानववर्जिते ।  
@@ -144,6 +164,11 @@ Thou, O Brahmana, worshippest Brahma at the time of the great dissolution of the
 <details><summary>Ganguli</summary>
 
 And when that cataclysm ceaseth and the Grandsire awaketh, thou alone, O regenerate Rishi, beholdest Brahma duly re-create the four orders of beings after having filled the cardinal points with air and consigned the waters to their proper place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रर्षे! प्रलयवु संपूर्णवादाग, पितामहनु प्रवृद्धनादाग, नीरन्नु अल्लल्लि सरिसि आकाशदल्लि वायुवन्नु तुंबिसि परमेष्ठियु नडॆसुव ई चतुर्विध भूतगळ सृष्ठिगळन्नु यथावत्तागि नीने नोडुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -180,6 +205,11 @@ And when that cataclysm ceaseth and the Grandsire awaketh, thou alone, O regener
 <details><summary>Ganguli</summary>
 
 Thou, O great Brahmana, hast worshipped in his presence the great Lord and Grandsire of all creatures with soul rapt in meditation and entirely swallowed up in Him!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजश्रेष्ठ! नीनु लोकगुरु, साक्षात् सर्वलोकपितामहनन्नु तत्परनागि समाधियल्लिद्दु आराधिसुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -256,6 +286,11 @@ Thou, O great Brahmana, hast worshipped in his presence the great Lord and Grand
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद विप्रर्षे! परमेष्ठिय प्रसाददिंद सर्वर अंतक मृत्युवागली देहनाशिनी वृद्धाप्यवागली निन्न बळि बरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् तवान्तको मृत्युर्जरा वा देहनाशिनी।  
@@ -288,6 +323,11 @@ Thou, O great Brahmana, hast worshipped in his presence the great Lord and Grand
 <details><summary>Ganguli</summary>
 
 And, O Brahmana, thou hast many a time witnessed with thy eyes, the primeval acts of creation, and, plunged in severe ascetic austerities, thou hast also surpassed the Prajapatis themselves! Thou art esteemed as one who is nearest to Narayana, in the next world. Many a time in days of yore hast thou beheld the Supreme Creator of the universe with eyes of spiritual abstraction and renunciation, having first opened thy pure and lotus-like heart--the only place where the multiform Vishnu of universal knowledge may be seen! It is for this, O learned Rishi, by the grace of God neither all-destroying Death, nor dotage that causeth the decay of the body, hath any power over thee! When neither the sun, nor the moon, nor fire, nor earth, nor air, nor sky remains, when all the world being destroyed looketh like one vast ocean, when the Gods and Asuras and the great Uragas are annihilated, and when the great-minded Brahma, the Lord of all creatures, taking his seat on a lotus flower, sleepeth there, then thou alone remainest to worship him!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रवियिल्लदिरुवाग, अग्नियिल्लदिरुवाग, वायु-चंद्रमरिल्लदिरुवाग, अंतरिक्षविल्लदिरुवाग, भूमियू इल्लदिरुवाग, एनू उळिदिरदे इद्दाग, आ ऒंदे नीरिनल्लि लोकगळल्लिन स्थावरजंगमगळु नष्टवादाग, देवासुरगणगळु महा उरगगळु नष्टवादाग, पद्मदल्लि मलगिरुव अमितात्म, पद्मनिकेतन, सर्वभूतेश, ब्रह्मनन्नु नीनॊब्बने नोडुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -333,6 +373,11 @@ And, O Brahmana, thou hast many a time witnessed with thy eyes, the primeval act
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! हिंदॆ नडॆदुदॆल्लवू निन्न प्रत्यक्षतॆयल्लिये नडॆदिवॆ. आदुदरिंद सर्वक्कॆ कारणीभूतवाद कथॆयन्नु केळलु बयसुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् प्रत्यक्षतः सर्वं पूर्वं वृत्तं द्विजोत्तम।  
@@ -363,6 +408,11 @@ And, O Brahmana, thou hast many a time witnessed with thy eyes, the primeval act
 And, O best of Brahman as thou hast seen all this that occurred before, with thy own eyes. And thou alone hast witnessed many things by the senses, and never in all the worlds hath there been any thing unknown to thee! Therefore do I long to hear any discourse explaining the causes of things!"
 
 "Markandeya replied, 'Indeed, I shall explain all, after having bowed down to that Self-existent, Primordial Being, who is eternal and undeteriorating and inconceivable, and who is at once vested with and divested of attributes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजोत्तम! नीनॊब्बने अदन्नु बहळ बारि अनुभविसिद्दीयॆ. ऎल्ल लोकगळल्लियू नित्यवू नडॆयुव यावुदू निनगॆ तिळियदे इरुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +452,13 @@ And, O best of Brahman as thou hast seen all this that occurred before, with thy
 <details><summary>Ganguli</summary>
 
 O tiger among men, this Janardana attired in yellow robes is the grand Mover and Creator of all, the Soul and Framer of all things, and the lord of all!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आगलि! आ स्वयंभु, पुरुष, पुराण, शाश्वत मत्तु अव्ययनिगॆ नमस्करिसि हेळुत्तेनॆ.
+
+ई पृथुदीर्घाक्ष, पीतवास जनार्दनने सर्वभूतगळ भावनॆगळन्नु माडुववनु. कर्ता मत्तु विकर्तनू कूड.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -453,6 +510,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवने अचिंत्य, महदाश्चर्य, पवित्र, उत्तम, अनाधिनिधन, अक्षय, अव्यय मत्तु विश्व.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादिनिधनं भूतं विश्वमव्ययमक्षयम् ।  
@@ -487,6 +549,11 @@ _मार्कण्डेयजी बोले—_ राजन्! मै�
 <details><summary>Ganguli</summary>
 
 He is also called the Great, the Incomprehensible, the Wonderful and the Immaculate. He is without beginning and without end, pervades all the world, is Unchangeable and Undeteriorating. He is the Creator of all, but is himself uncreate and is the Cause of all power. His knowledge is greater than that of all the gods together. O best of kings and pre-eminent of men, after the dissolution of the universe, all this wonderful creation again comes into life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई माडुववनु माडल्पट्टवनल्ल. आदरॆ ऎल्लवक्कू कारण. ई पुरुषनन्नु यारु अरितिद्दारॆ ऎन्नुवुदु देवतॆगळिगू गॊत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -526,6 +593,11 @@ He is also called the Great, the Incomprehensible, the Wonderful and the Immacul
 Four thousand years have been said to constitute the Krita Yuga. Its dawn also, as well as its eve, hath been said to comprise four hundred years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजसत्तम! ई ऎल्ल आश्चर्यगळू अवनिंदले नडॆयुववु. मनुजव्याघ्र! आदियल्लि, ई संपूर्ण जगत्तु नाशवागलु, नाल्कुसाविर वर्षगळ कृतयुगवु बरुत्तदॆयॆंदू, अदर मॊदलु मत्तु नंतर नाल्कुनूरु वर्षगळ संध्यॆ इदॆयॆंदू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चत्वार्याहुः सहस्राणि वर्षाणां तत् कृतं युगम् ॥ २२ ॥  
@@ -560,6 +632,11 @@ Four thousand years have been said to constitute the Krita Yuga. Its dawn also, 
 <details><summary>Ganguli</summary>
 
 The Treta-Yuga is said to comprise three thousand years, and its dawn, as well as its eve, is said to comprise three hundred years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+त्रेतायुगवु मूरुसाविर वर्षगळद्दॆंदु हेळुत्तारॆ. अदर मॊदलु मत्तु नंतर मूरुनूरिन संध्यॆगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -604,6 +681,11 @@ The Treta-Yuga is said to comprise three thousand years, and its dawn, as well a
 The Yuga that comes next is called Dwapara, and it hath been computed to consist of two thousand years. Its dawn, as well as its eve, is said to comprise two hundred years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये द्वापरद परिमाणवु ऎरडु साविरवर्षगळु. अदक्कॆ कूड प्रति इन्नूरु वर्षगळ मॊदलिन संध्यॆ मत्तु नंतरद संध्यॆगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा वर्षसहस्रे द्वे द्वापरं परिमाणतः ॥ २४ ॥  
@@ -643,6 +725,11 @@ The next Yuga, called Kali, is said to comprise one thousand years and its dawn,
 Know, O king, that the duration of the dawn is the same as that of the eve of a Yuga. And after the Kali Yuga is over, the Krita Yuga comes again. A cycle of the Yugas thus comprised a period of twelve thousand years. A full thousand of such cycles would constitute a day of Brahma. O tiger among men, when all this universe is withdrawn and ensconced within its home--the Creator himself--that disappearance of all things is called by the learned to be Universal Destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कलियुगवु ऒंदु साविर वर्षगळद्दॆंदु हेळुत्तारॆ. अदर प्रति नूरु वर्षगळ मॊदलिन संध्यॆ मत्तु नंतरद संध्यॆगळिवॆ. संध्यॆ असंध्यॆगळ प्रमाणवु समनागिरुवुदन्नु गमनिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रमेकं वर्षाणां ततः कलियुगं स्मृतम् ॥ २५ ॥  
@@ -679,6 +766,11 @@ Know, O king, that the duration of the dawn is the same as that of the eve of a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कलियुगवु मुगिदाग कृतयुगवु पुनः बरुत्तदॆ. ई हन्नॆरडु साविर वर्षगळन्नु युगवॆंदु करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीणे कलियुगे चैव प्रवर्तेत कृतं युगम्।  
@@ -713,6 +805,11 @@ Know, O king, that the duration of the dawn is the same as that of the eve of a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंथह ऒंदु साविर युगगळन्नु ब्रह्मन ऒंदु दिनवॆंदु हेळुत्तारॆ. मनुजव्याघ्र! लोकगळु प्रलयवादाग विश्ववॆल्लवू ब्रह्मभवनदल्लि सेरुत्तवॆ ऎंदु तिळिदवरिगॆ तिळिदिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतत् सहस्रपर्यन्तमहो ब्राह्ममुदाहृतम् ।  
@@ -745,6 +842,13 @@ Know, O king, that the duration of the dawn is the same as that of the eve of a 
 <details><summary>Ganguli</summary>
 
 O bull of the Bharata race, towards the end of the last mentioned period of one thousand years, i.e., when the period wanted to complete a cycle is short, men generally become addicted to falsehood in speech. O son of Pritha, then sacrifices and gifts and vows, instead of being performed by principals are suffered to be performed by representatives!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! युगांतदल्लि स्वल्पवे समयविरुवाग, कॊनॆय साविर वर्षगळल्लि ऎल्ल मनुष्यरू प्रायशः सुळ्ळन्ने हेळुत्तारॆ.
+
+पार्थ! आ कालवु बंदाग प्रतिनिधिगळु यज्ञमाडुत्तारॆ, प्रतिनिधिगळु दानकॊडुत्तारॆ, प्रतिनिधिगळु व्रतगळन्नाचरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -792,6 +896,11 @@ O bull of the Bharata race, towards the end of the last mentioned period of one 
 Brahmanas then perform acts that are reserved for the Sudras, and the Sudras betake themselves to the acquisition of wealth. Then Kshatriyas also betake themselves to the practice of religious acts. In the Kali age, the Brahmanas also abstain from sacrifices and the study of the Vedas, are divested of their staff and deer-skin, and in respect of food become omnivorous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरु शूद्रर कॆलसवन्नु माडुत्तारॆ. शूद्ररु धनार्जनॆ माडुत्तारॆ अथवा क्षत्रधर्मदंतॆ नडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणाः शूद्रकर्माणस्तथा शूद्रा धनार्जकाः ॥ ३१ ॥  
@@ -831,6 +940,11 @@ Brahmanas then perform acts that are reserved for the Sudras, and the Sudras bet
 And, O son, the Brahmanas in that age also abstain from prayers and meditation while the Sudras betake themselves to these! The course of the world looketh contrary, and indeed, these are the signs that foreshadow the Universal Destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कलियुगदल्लि ब्राह्मणरु यज्ञ-स्वाध्यायगळन्नु बिट्टु, पिंडोदकगळन्नु तॊरॆदु, ऎल्लवन्नू तिन्नुववरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्तयज्ञस्वाध्याया दण्डाजिनविवर्जिताः ॥ ३२ ॥  
@@ -865,6 +979,13 @@ And, O son, the Brahmanas in that age also abstain from prayers and meditation w
 And, O lord of men, numerous Mleccha kings then rule over the earth! And those sinful monarchs, addicted to false speech, govern their subjects on principles that are false.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! ब्राह्मणरु जपगळन्नु माडुवुदिल्ल. शूद्ररु जपपरायणरागुत्तारॆ. ई रीति विपरीतवादाग अदु लोक क्षयवन्नु मुन्सूचिसुत्तदॆ.
+
+मनुजाधिप! पाप मत्तु सुळ्ळुवादगळल्लि निरतराद बहुमंदि म्लेच्छराजरु भूमियन्नु सुळ्ळिन आधारद मेलॆ आळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विपरीते तदा लोके पूर्वरूपं क्षयस्य तत्।  
@@ -890,6 +1011,11 @@ And, O lord of men, numerous Mleccha kings then rule over the earth! And those s
 <details><summary>Ganguli</summary>
 
 The Andhhas, the Sakas, the Pulindas, the Yavanas, the Kamvojas, the Valhikas and the Abhiras, then become, O best of men, possessed of bravery and the sovereignty of the earth. This, O tiger among men, becometh the state of the world during the eve, O Bharata, of the Kali age! Not a single Brahmana then adhereth to the duties of his order.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! आग अंध्ररु, शकरु, पुलिंदरु, यवनरु, कांबोजरु, और्णिकरु मत्तु शूद्ररु आळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -932,6 +1058,13 @@ The Andhhas, the Sakas, the Pulindas, the Yavanas, the Kamvojas, the Valhikas an
 And the Kshatriyas and the Vaisyas also, O monarch, follow practices contrary to those that are proper for their own orders.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! आग याव ब्राह्मणनू स्वधर्मदिंद उपजीविसुवुदिल्ल. क्षत्रियरू वैश्यरू कूड तप्पु कॆलसगळन्नु माडुत्तिरुत्तारॆ.
+
+जनरु अल्पायुषिगळागिरुत्तारॆ. स्वल्प बलवुळ्ळवरागिरुत्तारॆ. अल्पतेजस्विगळू, पराक्रमिगळू आगिरुत्तारॆ. अल्प देहिगळू, अल्पसाररू, हागॆये अल्प सत्यभाषिगळू आगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षत्रियाश्चापि वैश्याश्च विकर्मस्था नराधिप।  
@@ -957,6 +1090,11 @@ And the Kshatriyas and the Vaisyas also, O monarch, follow practices contrary to
 <details><summary>Ganguli</summary>
 
 And men become short-lived, weak in strength, energy, and prowess; and endued with small might and diminutive bodies, they become scarcely truthful in speech. And the human population dwindles away over large tracts of country, and the regions of the earth, North and South, and East and West, become crowded with animals and beasts of prey. And during this period, they also that utter Brahma, do so in vain. The Sudras address Brahmanas, saying, Bho, while the Brahmanas address Sudras, saying Respected Sir.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युगांतवु हत्तिरबंदंतॆ जनपदगळु बहळष्टागि शून्यवागुत्तवॆ. प्रदेशवु मृगव्यालगळिंद आवृतवागुत्तदॆ, मत्तु ब्रह्मचारिगळु सुळ्ळागुत्तारॆ. शूद्ररु भो! ऎंदु करॆयुत्तारॆ मत्तु ब्राह्मणरु आर्य! ऎंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -998,6 +1136,11 @@ And men become short-lived, weak in strength, energy, and prowess; and endued wi
 And, O tiger among men, at the end of the Yuga, animals increase enormously.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! मनुष्यव्याघ्र! युगांतदल्लि जनसंख्यॆयु हॆच्चागुत्तदॆ, ऎल्ल सुगंधगळू दुर्गंधगळॆंतॆनिसिकॊळ्ळुत्तवॆ. मत्तु मनुजव्याघ्र! रसगळु स्वादिसलु बेडवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युगान्ते मनुजव्याघ्र भवन्ति बहुजन्तवः।  
@@ -1035,6 +1178,13 @@ And, O tiger among men, at the end of the Yuga, animals increase enormously.
 <details><summary>Ganguli</summary>
 
 And, O king, odours and perfumes do not then become so agreeable to our sense of scent, and, O tiger among men, the very tastes of things do not then so well accord with our organs of taste as at other periods!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! युगक्षयदल्लि स्त्रीयरु हॆच्चु मक्कळन्नु हडॆयुववरागुत्तारॆ. सण्णदेहदवरु, शीलाचार वर्जितरू, बायिसंभोग माडुववरू आगुत्तारॆ.
+
+राजन्! युगक्षयदल्लि जनपदगळल्लि बहुमहडिगळ कट्टडगळागुत्तवॆ, चौरायगळल्लि तोळगळु बरुत्तिरुत्तवॆ मत्तु स्त्रीयरु कूदलुगळुळ्ळवरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1082,6 +1232,13 @@ And, O king, odours and perfumes do not then become so agreeable to our sense of
 And, O king, women then become mothers of numerous progeny, endued with low statures, and destitute of good behaviour and good manners.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! गोवुगळु स्वल्पवे हालु कॊडुवंथवुगळागुत्तवॆ. मरगळु कागॆगळिंद तुंबिकॊंडिद्दु स्वल्पवे पुष्प-फलगळन्नु नीडुवंथवुगळागुत्तवॆ.
+
+पृथिवीपाल! ब्रह्मवधॆयन्नु अंटिसिकॊंडिरुव, सुळ्ळु हॊगळिकॆय नृपरिंद द्विजरु स्वीकरिसुवरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पक्षीरास्तथा गावो भविष्यन्ति जनाधिप।  
@@ -1107,6 +1264,11 @@ And, O king, women then become mothers of numerous progeny, endued with low stat
 <details><summary>Ganguli</summary>
 
 And they also make their very mouths serve the purposes of the organ of procreation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपाल! लोभमोहगळन्नु हॊदॆदुकॊंडु, मिथ्य धर्मद ध्वजवन्नु हिडिदु, भिक्षार्थवागि द्विजरु दिक्कु दिक्कुगळल्लियू सुत्ताडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1147,6 +1309,11 @@ And famine ravages the habitations of men, and the highways are infested by wome
 And, O monarch, men at such periods behave contrary to the modes of life to which they betake themselves, and addicted to intoxicating drinks and capable of violating the beds of their preceptors, their desires are all of this world, pursuing matters ministering to the flesh and the blood.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तॆरिगॆय भारद भयदिंद गृहस्थ पुरुषरु कळ्ळरागुत्तारॆ मत्तु मुनिगळ वेषधरिसि वाणिज्यदिंद उपजीवन माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करभारभयाद् भीता गृहस्थाः परिमोषकाः।  
@@ -1179,6 +1346,13 @@ And, O monarch, men at such periods behave contrary to the modes of life to whic
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! जनरु सुळ्ळिन कूदलु मत्तु उगुरुगळन्नु धरिसुत्तारॆ. ब्रह्मचारिगळु हणद आसॆयिंद सुळ्ळागिरुवरु.
+
+आश्रमगळल्लि कॆट्टदागि नडॆदुकॊळ्ळुत्तारॆ. मद्यवन्नु कुडियुत्तारॆ. गुरुपत्नियरन्नु हंचिकॊळ्ळुत्तारॆ. ई लोकद मांस रक्तवन्नु वृद्धिसुव सुखवन्नु गुरियागिट्टुकॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1224,6 +1398,11 @@ And, O monarch, men at such periods behave contrary to the modes of life to whic
 And O tiger among men, at such period the asylums of ascetics become full of sinful and audacious wretches ever applauding lives of dependence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजव्याघ्र! युगक्षयदल्लि बहळमंदि मोसगाररिरुवल्लि उत्तम ऊटगळ कुरितु चर्चिसुत्तारॆ. आश्रमगळे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बहुपाषण्डसंकीर्णाः परान्नगुणवादिनः ।  
@@ -1247,6 +1426,11 @@ And O tiger among men, at such period the asylums of ascetics become full of sin
 <details><summary>Ganguli</summary>
 
 And the illustrious chastiser of Paka never showers rain according to the seasons and the seeds also that are scattered on earth, do not, O Bharata, all sprout forth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! भगवान् पाकशासननु कालक्कॆ तक्कंतॆ मळॆयन्नु सुरिसुवुदिल्ल. आग बित्तिद ऎल्ल बीजगळु सरियागि बॆळॆयुवुदिल्ल. अनघ! मत्तु अधर्मद फलवु अधिकवागिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1294,6 +1478,11 @@ And the illustrious chastiser of Paka never showers rain according to the season
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपाल! धर्मसम्मतरु अल्पायुगळागुत्तारॆ. याकॆंदरॆ यावुदे रीतिय धर्मवॆन्नुवुदे इरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदा च पृथिवीपाल यो भवेद् धर्मसंयुतः।  
@@ -1323,6 +1512,11 @@ And the illustrious chastiser of Paka never showers rain according to the season
 <details><summary>Ganguli</summary>
 
 And men, unholy in deed and thought, take pleasure in envy and malice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनरु तम्म वस्तुगळन्नु हॆच्चागि सुळ्ळु अळतॆगळ मूलक मारुत्तारॆ. नरव्याघ्र! वर्तकरु बहळष्टु मोसवुळ्ळवरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1361,6 +1555,11 @@ And men, unholy in deed and thought, take pleasure in envy and malice.
 And, O sinless one, the earth then becometh full of sin and immorality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मिष्ठरु नष्ट हॊंदुत्तारॆ. पापि जनरु अभिवृद्धि हॊंदुत्तारॆ. धर्मद बलवु कुंदुत्तदॆ मत्तु अधर्मवु बलशालियागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मिष्ठाः परिहीयन्ते पापीयान् वर्धते जनः।  
@@ -1380,6 +1579,11 @@ And, O sinless one, the earth then becometh full of sin and immorality.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युगक्षयदल्लि धर्मिष्ठ मानवरु अल्पायुषरू दरिद्ररू आगिरुत्तारॆ. अधर्मिगळु दीर्घायुषिगळू श्रीमंतरू आगिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1409,6 +1613,11 @@ And, O sinless one, the earth then becometh full of sin and immorality.
 <details><summary>Ganguli</summary>
 
 And, O lord of the earth, he that becometh virtuous at such periods doth not live long. Indeed, the earth becometh reft of virtue in every shape.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजॆगळु अधर्म उपायगळिंद व्यवहरिसुत्तारॆ. अल्प संग्रहगळिद्दरू मदान्वितरागि धनवंतरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1445,6 +1654,11 @@ And, O tiger among men, the merchants and traders then full of guile, sell large
 And having earned fortunes that are really small they become intoxicated with the pride of wealth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! तम्मल्लि विश्वासदिंद इट्टिरुव धनवन्नु नररु मोसदिंद अपहरिसलु तॊडगिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संचयेन तथाल्पेन भवन्त्याढ्यमदान्विताः ।  
@@ -1471,6 +1685,11 @@ And having earned fortunes that are really small they become intoxicated with th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरन्नु तिन्नुव पक्षिगळु मत्तु मृगगळु नगरगळ उद्यानगळल्लि मत्तु चैत्यगळल्लि संचरिसुत्तिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1502,6 +1721,11 @@ And having earned fortunes that are really small they become intoxicated with th
 And O monarch, many men at such periods strive to rob the wealth that hath from trust been deposited with them in secrecy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! स्त्रीयरु एळॆंटु वर्षगळल्लिये गर्भधरिसबल्लवरागुत्तारॆ मत्तु हत्तु-हन्नॆरडु वर्षगळल्लिये गंडसरु पुत्ररन्नु हुट्टिसुववरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सप्तवर्षाष्टवर्षाश्च स्त्रियो गर्भधरा नृप।  
@@ -1526,6 +1750,11 @@ And O monarch, many men at such periods strive to rob the wealth that hath from 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवर हदिनारनॆय वर्षदल्लिये नररु हण्णागुत्तारॆ मत्तु बेगने आ मनुष्यर आयस्सु मुगिदुहोगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1552,6 +1781,11 @@ And O monarch, many men at such periods strive to rob the wealth that hath from 
 And wedded to sinful practices, they shamelessly declare--there is nothing in deposit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! युगवु क्षीणवागुवाग तरुणरु वृद्धरंतॆ नडॆदुकॊळ्ळुत्तारॆ मत्तु वृद्धरु तरुणर नडतॆयन्नु तम्मदागिसिकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षीणायुषो महाराज तरुणा वृद्धशीलिनः।  
@@ -1571,6 +1805,11 @@ And wedded to sinful practices, they shamelessly declare--there is nothing in de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नारियरु विपरीतरागि, तम्म गंडंदिरन्नु वंचिसि सेवकरॊंदिगॆ मत्तु पशुगळॊंदिगू संभोगमाडुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1629,6 +1868,11 @@ An in their sixteenth year, men are overtaken with decrepitude and decay and the
 "O king, towards the end of those thousands of years constituting the four Yugas and when the lives of men become so short, a drought occurs extending for many years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ सहस्रयुगगळ कॊनॆयल्लि, आयस्सिन क्षयवु बंदॊदगिदाग बहळ वर्षद अनावृष्ठियु उंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मिन् युगसहस्रान्ते सम्प्राप्ते चायुषः क्षये।  
@@ -1655,6 +1899,11 @@ An in their sixteenth year, men are overtaken with decrepitude and decay and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! आग सत्वगळु कळॆदु अल्पसारविरुव भूमिय मेलिरुववुगळन्नु प्रलयवु तॆगॆदुकॊंडु होगुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तान्यल्पसाराणि सत्त्वानि क्षुधितानि वै।  
@@ -1678,6 +1927,11 @@ An in their sixteenth year, men are overtaken with decrepitude and decay and the
 <details><summary>Ganguli</summary>
 
 And then, O lord of the earth, men and creatures endued with small strength and vitality, becoming hungry die by thousands. And then, O lord of men, seven blazing Suns, appearing in the firmament, drink up all the waters of the Earth that are in rivers or seas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! आग उरियुत्तिरुव एळु दिनकररु समुद्र-नदिगळल्लिरुव ऎल्ल नीरन्नू कुडियुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1710,6 +1964,11 @@ And then, O lord of the earth, men and creatures endued with small strength and 
 And, O bull of the Bharata race, then also everything of the nature of wood and grass that is wet to dry, is consumed and reduced to ashes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! भरतर्षभ! कट्टिगॆयागिरलि हुल्लागिरलि, ऒणगिरलि अथवा ऒद्दॆयागिरलि, ऎल्लवू भस्मवागुवुदु कंडुबरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यच्च काष्ठं तृणं चापि शुष्कं चार्द्रं च भारत।  
@@ -1733,6 +1992,11 @@ And, O bull of the Bharata race, then also everything of the nature of wood and 
 <details><summary>Ganguli</summary>
 
 And then, O Bharata, the fire called Samvartaka impelled by the winds appeareth on the earth that hath already been dried to cinders by the seven Suns.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आग मॊदले आदित्यरिंद ऒणगि होगिद्द लोकवन्नु संवर्तक वह्नियु वायुविनॊंदिगॆ व्यापिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1763,6 +2027,11 @@ And then, O Bharata, the fire called Samvartaka impelled by the winds appeareth 
 <details><summary>Ganguli</summary>
 
 And then that fire, penetrating through the Earth and making its appearance, in the nether regions also, begetteth great terror in the hearts of the gods, the Danavas and the Yakshas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग अग्नियु भूमियन्नु ऒडॆदु रसातलवन्नु हॊक्कु देव, दानव, यक्षरल्लि महा भयवन्नु हुट्टिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1800,6 +2069,11 @@ And then that fire, penetrating through the Earth and making its appearance, in 
 And, O lord of the earth, consuming the nether regions as also everything upon this Earth that fire destroyeth all things in a moment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपाल! अदु नागलोकवन्नू मत्तु भूमिय मेलिरुव ऎल्लवन्नू सुट्टु, क्षणदल्लि अदर कॆळगिरुव ऎल्लवन्नू नाशपडिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्दहन् नागलोकं च यच्च किञ्चित् क्षिताविह।  
@@ -1823,6 +2097,11 @@ And, O lord of the earth, consuming the nether regions as also everything upon t
 <details><summary>Ganguli</summary>
 
 And that fire called Samvartaka aided by that inauspicious wind, consumeth this world extending for hundreds and thousands of yojanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग संवर्तक अनलनु अमंगळ वायुविनॊंदिगॆ इप्पत्तु सहस्र नूरु योजनॆगळन्नु सुट्टुहाकुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1855,6 +2134,11 @@ And that fire called Samvartaka aided by that inauspicious wind, consumeth this 
 And that lord of all things, that fire, blazing forth in effulgence consumeth this universe with gods and Asuras and Gandharvas and Yakshas and Snakes and Rakshasas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ जगद्विभुवु उरिदु देवासुरगंधर्वरन्नु यक्ष, उरग राक्षसरॊंदिगॆ ऎल्लवन्नू सुडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सदेवासुरगन्धर्वं सयक्षोरगराक्षसम् ।  
@@ -1878,6 +2162,11 @@ And that lord of all things, that fire, blazing forth in effulgence consumeth th
 <details><summary>Ganguli</summary>
 
 And there rise in the sky deep masses of clouds, looking like herds of elephants and decked with wreaths of lightning that are wonderful to behold. And some of those clouds are of the hue of the blue lotus; and some are of the hue of the water-lily; and some resemble in tint the filaments of the lotus and some are purple and some are yellow as turmeric and some of the hue of the crows' egg. And some are bright as the petals of the lotus and some red as vermillion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आनॆगळ हिंडुगळंतिरुव मिंचिन मालॆगळिंद अलंकृतवाद अध्भुतवागि काणुव महामेघगळु मेलेरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1910,6 +2199,11 @@ And there rise in the sky deep masses of clouds, looking like herds of elephants
 <details><summary>Ganguli</summary>
 
 And some resemble palatial cities in shape and some herds of elephants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवु नीलि कमलगळंतॆ कप्पागिद्दरॆ कॆलवु कुमुदगळंतॆ बिळियागिरुत्तवॆ. कॆलवु किंजल्कगळंतिद्दरॆ कॆलवु अरिशिण बण्णद मोडगळु. कॆलवु आरिद्रदंतॆ कॆंपागिद्दरॆ कॆलवु जेनुहुळुगळिद्दंतॆ. कॆलवु कमलद ऎसळुगळंतिद्दरॆ कॆलवु कुंकुमद बण्णदवुगळु. कॆलवु दॊड्ड पट्टणगळ आकारदल्लिद्दरॆ कॆलवु आनॆगळ हिंडिनंतॆ. कॆलवु काडिगॆयष्टु कप्पागिद्दरॆ कॆलवु मॊसळॆय आकारदल्लि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1963,6 +2257,11 @@ And some resemble palatial cities in shape and some herds of elephants.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! विद्युत्तिन मालॆयन्नु धरिसि आ घन घोररूपी मोडगळु, घोरवागि गुडुगन्नु मॊळगुत्ता मेलेरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्युन्मालापिनद्धाङ्गाः समुत्तिष्ठन्ति वै घनाः।  
@@ -1989,6 +2288,11 @@ And some resemble palatial cities in shape and some herds of elephants.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! मोडगळु नभस्थलवॆल्लवन्नू व्यापिसुत्तवॆ. पर्वत-वन-गणिगळॊंदिगॆ पृथ्वियॆल्लवन्नू तुंबि नीरिन प्रवाहवन्नु हरिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैरियं पृथिवी सर्वा सपर्वतवनाकरा।  
@@ -2012,6 +2316,11 @@ And some resemble palatial cities in shape and some herds of elephants.
 <details><summary>Ganguli</summary>
 
 And some are of the form of lizards and some of crocodiles and sharks. And, O king, the clouds that gather in the sky on the occasion are terrible to behold and wreathed with lightnings, roar frightfully. And those vapoury masses, charged with rain, soon cover the entire welkin. And, O king, those masses of vapour then flood with water the whole earth with her mountains and forests and mines. And, O bull among men, urged by the Supreme Lord those clouds roaring frightfully, soon flood over the entire surface of the earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परमेष्ठिय आज्ञॆयंतॆ आ घोरवागि गुडुगुव मोडगळु ऎल्लॆडॆयू मळॆयन्नु सुरिसि प्रवाहवन्नुंटुमाडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2044,6 +2353,11 @@ And some are of the form of lizards and some of crocodiles and sharks. And, O ki
 And pouring in a great quantity of water and filling the whole earth, they quench that terrible inauspicious fire (of which I have already spoken to thee).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्मल्लिय महानीरन्नु सुरिसि वसुंधरॆयन्नु तुंबि, अतिघोरवाद अमंगळ रौद्र पावकनन्नु नाशपडिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्षमाणा महत् तोयं पूरयन्तो वसुंधराम्।  
@@ -2069,6 +2383,11 @@ And pouring in a great quantity of water and filling the whole earth, they quenc
 And urged by the illustrious Lord those clouds filling the earth with their downpour shower incessantly for twelve years.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग हन्नॆरडु वर्षगळ काल मोडगळु मेलॆद्दु आ महात्मन प्रचोदनॆगॊळल्पट्टु मळॆसुरिसि प्रवाहगळन्नुंटुमाडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वादशवर्षाणि पयोदास्त उपप्लवे।  
@@ -2092,6 +2411,11 @@ And urged by the illustrious Lord those clouds filling the earth with their down
 <details><summary>Ganguli</summary>
 
 And then, O Bharata, the Ocean oversteps his continents, the mountains sunder in fragments, and the Earth sinks under the increasing flood.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग भारत! समुद्रवु उब्बरद गतियन्नु अतिक्रमिसुत्तदॆ. पर्वतगळु मुरिदु बीळुत्तवॆ मत्तु भूमि कूड कुसियुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2124,6 +2448,11 @@ And then, O Bharata, the Ocean oversteps his continents, the mountains sunder in
 And then moved on a sudden by the impetus of the wind, those clouds wander along the entire expanse of the firmament and disappear from the view.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऎल्ल कडॆयिंद भिरुगाळियु बीसुत्तदॆ मत्तु वायुवेगक्कॆ सिलुकिद मोडगळु चदुरि नाशवागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतः सहसा भ्रान्तास्ते पयोदा नभस्तलम्।  
@@ -2147,6 +2476,11 @@ And then moved on a sudden by the impetus of the wind, those clouds wander along
 <details><summary>Ganguli</summary>
 
 And then, O ruler of men, the Self-create Lord--the first Cause of everything--having his abode in the lotus, drinketh those terrible winds and goeth to sleep, O Bharata!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! भारत! आग आ घोर वायुवन्नु स्वयंभु देवनु कुडिदु आदिपद्मालयदल्लि निल्लुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2174,6 +2508,11 @@ And then, O ruler of men, the Self-create Lord--the first Cause of everything--h
 <details><summary>Ganguli</summary>
 
 "And then when the universe become one dead expanse of water, when all mobile and immobile creatures have been destroyed, when the gods and the Asuras cease to be, when the Yakshas and the Rakshasas are no more, when man is not, when trees and beasts of prey have disappeared, when the firmament itself has ceased to exist, I alone, O lord of the earth, wander in affliction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महीपाल! यारू इल्लद, स्थावर जंगमगळु नष्टवागि होगिरुव, देवासुर गणगळु नष्टवागि होगिद्द, यक्षराक्षसरिंद वर्जितवागिद्द, मनुष्यरिल्लद, प्राणि-वृक्षगळिल्लद, अंतरिक्षवे इल्लद ई लोकदल्लि नानु एकांगियागि चिंतिसुत्ता तिरुगाडुत्तिद्दॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2205,6 +2544,11 @@ And then, O ruler of men, the Self-create Lord--the first Cause of everything--h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवोत्तम! ई निर्जनवाद घोर जलराशियमेलॆ संचरिसुत्तिरुवाग, इद्दिद्द एनन्नू काणदे अतीव भयवु नन्नन्नु आवरिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकार्णवे जले घोरे विचरन् पार्थिवोत्तम।  
@@ -2235,6 +2579,11 @@ And then, O ruler of men, the Self-create Lord--the first Cause of everything--h
 And, O best of kings, wandering over that dreadful expanse of water, my heart becometh afflicted in consequence of my not beholding any creature! And, O king, wandering without cessation, through that flood, I become fatigued, but I obtain no resting place!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! ईसुत्त बहुदूर होदरू ऎल्लियू विश्रांति पडॆयुव आश्रयवु दॊरॆयदे मुंदुवरॆयुत्तिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सुदीर्घं गत्वाहं प्लवमानो नराधिप।  
@@ -2258,6 +2607,13 @@ And, O best of kings, wandering over that dreadful expanse of water, my heart be
 <details><summary>Ganguli</summary>
 
 And some time after I behold in that expanse of accumulated waters a vast and wide-extending banian tree, O lord of earth!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! आग ऒम्मॆ आ नीरिन राशियल्लि ऒंदु विशालवाद अति दॊड्ड न्यग्रोध वृक्षवन्नु काणुत्तेनॆ[^bmr_03_186_186_1].
+
+[^bmr_03_186_186_1]: ई श्लोकद नंतर हलवारु कडॆगळल्लि “पश्यामि” मॊदलाद भविष्यकालद क्रियाशब्धगळ बळकॆयिरुवुदन्नु गमनिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2285,6 +2641,11 @@ And some time after I behold in that expanse of accumulated waters a vast and wi
 <details><summary>Ganguli</summary>
 
 And I then behold, O Bharata, seated on a conch, O king, overlaid with a celestial bed and attached to a far-extended bough of that banian, a boy, O great king, of face fair as the lotus or the moon, and of eyes, O ruler of men, large as petals of a full blown lotus! And at this sight, O lord of earth, wonder filled my heart. And I asked myself, 'How doth this boy alone sit here when the world itself hath been destroyed?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! पृथिवीपाल! आ वृक्षद विशाल रॆंबॆय मेलॆ दिव्य वस्तुगळिंद अलंकृतवाद पर्यंकदल्लि मलगिद्द पूर्णचंद्रनतॆ मुखवुळ्ळ, अरळिद कमलदंतॆ विशाल कण्णुगळिरुव बालकनन्नु नोडुत्तेनॆ भारत!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2322,6 +2683,11 @@ And I then behold, O Bharata, seated on a conch, O king, overlaid with a celesti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपाल! आग नानु लोकगळॆल्लवू नाशहॊंदिरुवाग ई शिशुवु इल्लि हेगॆ मलगिदॆ? ऎंदु महा विस्मयगॊंडॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मे पृथिवीपाल विस्मयः सुमहानभूत्।  
@@ -2345,6 +2711,11 @@ And I then behold, O Bharata, seated on a conch, O king, overlaid with a celesti
 <details><summary>Ganguli</summary>
 
 And, O king, although I have full knowledge of the Past, the Present, and the Future, still I failed to learn anything of this by means of even ascetic meditation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! तपस्सिन मूलक चिंतिसिदरॆ भूत. वर्तमान भविष्यगळु तिळिदुबंदरू ई शिशुवन्नु अरियदे होदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2378,6 +2749,11 @@ And, O king, although I have full knowledge of the Past, the Present, and the Fu
 Endued with the lustre of the Atasi flower, and decked with the mark of Sreevatsa, he seemed to me to be like the abode of Lakshmi, herself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन वर्णवु जोळद हूगळिंतिद्दवु; अवन ऎदॆय मेलॆ श्रीवत्सद गुरुतित्तु; मत्तु साक्षात् लक्ष्मिये अवनल्लि वासिसिद्दाळॆयो ऎंबंतॆ ननगॆ तोरितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतसीपुष्पवर्णाभः श्रीवत्सकृतभूषणः ।  
@@ -2403,6 +2779,13 @@ Endued with the lustre of the Atasi flower, and decked with the mark of Sreevats
 <details><summary>Ganguli</summary>
 
 And that boy, of eyes like the petals of the lotus, having the mark of Sreevatsa, and possessed of blazing effulgence, then addressed me in words highly pleasant to the ear, saying, 'O sire, I know thee to be fatigued and desirous of rest. O Markandeya of Bhrigu's race, rest thou here as long as thou wishest. O best of Munis, entering within my body, rest thou there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ पद्मनिभलोचन, श्रीवत्सधारी, द्युतिमान् बालकनु ननगॆ केळिदरॆ सुखवन्नुंटुमाडुव ई मातुगळन्नाडिदनु.
+
+“मार्कंडेय! मगू! भार्गव! नीनु बळलिद्दीयॆ मत्तु विश्रांतियन्नु बयसुत्तीयॆ ऎंदु नानु तिळिदिद्देनॆ. निनगिष्टवादष्टु समय इल्लि कुळितुको!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2440,6 +2823,11 @@ And that boy, of eyes like the petals of the lotus, having the mark of Sreevatsa
 That hath been the abode assigned to thee by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिसत्तम! नन्न शरीरवन्नु प्रवेशिसि अदरॊळगॆ विश्रांतिपडॆ. भो! निनगॆ प्रसादवागि नानु निन्न वासक्कॆ जाग माडिकॊडुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्यन्तरं शरीरे मे प्रविश्य मुनिसत्तम।  
@@ -2470,6 +2858,11 @@ That hath been the abode assigned to thee by me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! आ बालकनु हीगॆ हेळलु नानु नन्न दीर्घकाल जीविसिद मनुष्यत्वदिंद तुंबा बळलिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2507,6 +2900,11 @@ That hath been the abode assigned to thee by me.
 I have been pleased with thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऒम्मिंदॊम्मॆले बालकन बायियु अगलवागि तॆरॆयितु मत्तु नानु दैवयोगदंतॆ, निर्वशनागि आ बायियन्नु प्रवेशिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो बालेन तेनास्यं सहसा विवृतं कृतम्।  
@@ -2530,6 +2928,11 @@ I have been pleased with thee.'
 <details><summary>Ganguli</summary>
 
 Thus addressed by that boy, a sense of total disregard possessed me in respect both of my long life and state of manhood. Then that boy suddenly opened his mouth, and as fate would have it, I entered his mouth deprived of the power of motion. But O king, having suddenly entered into the stomach of that boy, I behold there the whole earth teeming with cities and kingdoms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! आग वेगवागि अवन ऒडलन्नु प्रवेशिसलु अल्लि राष्ट्र-नगर-नदिगळिंद कूडिद संपूर्ण मेदिनियन्नु नोडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2571,6 +2974,11 @@ Thus addressed by that boy, a sense of total disregard possessed me in respect b
 And, O best of men, while wandering through the stomach of that illustrious one, I behold the Ganga, the Satudru, the Sita, the Yamuna, and the Kausiki; the Charmanwati, the Vetravati; the Chandrabhaga, the Saraswati, the Sindhu, the Vipasa, and the Godavari; the Vaswokasara, the Nalini and the Narmada; the Tamra, and the Venna also of delightful current and sacred waters; the Suvenna, the Krishna-venna, the Irama, and the Mahanadi; the Vitasti, O great king, and that large river, the Cavery; the one also, O tiger among men, the Visalya, and the Kimpuna also. I beheld all these and many other rivers that are on the earth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पुरुषव्याघ्र! नरोत्तम! गंगा, शतद्रु, सीता, यमुना, कौशिकी, चर्मण्वती, वेत्रवति, चंद्रभाग, सरस्वती, सिंधु, विपाश मुत्तु नदी गोदावरी, वस्वोकसार, नलिनी, नर्मदा, नदी ताम्र, पुण्यनीरिन शुभवन्नु तरुव वेण्णा, सुवेण, कृष्णवेणा, इरामा, महानदी, शोण, विशल्या, कंपुन मॊदलाद नदिगळु मत्तु पृथ्वियल्लि हरियुव अन्य नदिगळन्नू आ महात्मन ऒडलल्लि नोडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गङ्गां शतद्रुं सीतां च यमुनामथ कौशिकीम्।  
@@ -2604,6 +3012,11 @@ And, O best of men, while wandering through the stomach of that illustrious one,
 And, O slayer of foes, I also beheld there the ocean inhabited by alligators and sharks, that mine of gems, that excellent abode of waters. And I beheld there the firmament also, decked with the Sun and the Moon, blazing with effulgence, and possessed of lustre of fire of the Sun.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमित्रघ्न! आग मीनुगळ गणगळु वासिसुत्तिरुव रत्नाकर, नीरिन निधान समुद्रवन्नु नोडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समुद्रं पश्यामि यादोगणनिषेवितम्।  
@@ -2623,6 +3036,11 @@ And, O slayer of foes, I also beheld there the ocean inhabited by alligators and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग चंद्रसूर्यरिंद विराजित, अग्निसूर्यर प्रभॆयंतॆ तेजस्सिनिंद बॆळगुत्तिरुव गगनवन्नु नोडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -2648,6 +3066,11 @@ And, O slayer of foes, I also beheld there the ocean inhabited by alligators and
 <details><summary>Ganguli</summary>
 
 And I beheld there, O king, the earth also, graced with woods and forests.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! काननगळिंद शोभिसुव भूमियन्नू, बहुमंदि ब्राह्मणरु सोमदिंद याजिसुवुदन्नु, क्षत्रियरु सर्व वर्णदवरन्नु रंजिसुवुदरल्लि तॊडगिरुवुदन्नु नोडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2680,6 +3103,11 @@ And I beheld there, O king, the earth also, graced with woods and forests.
 <details><summary>Ganguli</summary>
 
 And, O monarch, I beheld there many Brahmanas also, engaged in various sacrifices; and the Kshatriyas engaged in doing good to all the orders; and the Vaisyas employed in pursuits in agriculture; and the Sudras devoted to the service of the regenerate classes. And, O king, while wandering through the stomach of that high-souled one, I also beheld the Himavat and the mountains of Hemakuta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! वैश्यरु यथान्यायवागि कृषि माडुत्तिरुत्तारॆ मत्तु शूद्ररु द्विजर शुश्रूषॆयल्लि निरतरागिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2715,6 +3143,19 @@ And, O monarch, I beheld there many Brahmanas also, engaged in various sacrifice
 <details><summary>Ganguli</summary>
 
 And I also saw Nishada, and the mountains of Sweta abounding in silver. And, O king, I saw there the mountain Gandhamadana, and, O tiger among men, also Mandara and the huge mountains of Nila. And, O great king, I saw there the golden mountains of Meru and also Mahendra and those excellent mountains called the Vindhyas. And I beheld there the mountains of Malaya and of Paripatra also.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग आ महात्मन कुक्षियल्लि संचरिसुत्ता हिमालय मत्तु हेमकूट पर्वतगळन्नु नोडुत्तेनॆ.
+
+निषधवन्नू रजताचित श्वेतवन्नू नानु नोडुत्तेनॆ. महीपाल! गंधमादन पर्वतवन्नू नोडुत्तेनॆ.
+
+मनुजव्याघ्र! महाराज! मंदरवन्नू महागिरि नीलवन्नू मेरु कनकपर्वतवन्नू नोडुत्तेनॆ.
+
+महेंद्रवन्नू, उत्तम गिरि विंध्यवन्नू नोडुत्तेनॆ. संचरिसुत्ता नानु मलय पर्वतवन्नू नोडुत्तेनॆ.
+
+इवुगळन्नु मत्तु पृथ्वियल्लिरुव इन्नू इतर बहळष्ठु रत्नगळिंद अलंकृतगॊंड पर्वतगळन्नु ऎल्लवन्नू अवन कुक्षियल्लि नोडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2768,6 +3209,11 @@ And I also saw Nishada, and the mountains of Sweta abounding in silver. And, O k
 These and many other mountains that are on earth were all seen by me in his stomach. And all these were decked with jewels and gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुजाधिप! जगतीपते! सिंहगळु, हुलिगळु, वराहगळु, नागगळु मत्तु पृथ्वियल्लिरुव इतर ऎल्ल सत्वगळन्नू नानु अल्लि संचरिसुत्तिरुवाग नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथिव्यां यानि चान्यानि सत्त्वानि जगतीपते।  
@@ -2791,6 +3237,11 @@ These and many other mountains that are on earth were all seen by me in his stom
 <details><summary>Ganguli</summary>
 
 And, O monarch, while wandering through his stomach, I also beheld lions and tigers and boars and, indeed, all other animals that are on earth, O great king!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! महीपते! अवन कुक्षियन्नु प्रवेशिसि ऎल्ल दिक्कुगळल्लियू संचरिसुत्ता शक्रादि सर्व देवगणगळन्नू, गंधर्व, अप्सर, यक्ष, ऋषि, सिंहिकातनयरन्नू मत्तु इतर सुरर शत्रुगळन्नू नोडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2828,6 +3279,11 @@ And, O monarch, while wandering through his stomach, I also beheld lions and tig
 <details><summary>Ganguli</summary>
 
 O tiger among men, having entered his stomach, as I wandered around, I also beheld the whole tribe of the gods with their chief Sakra, the Sadhyas, the Rudras, the Adityas, the Guhyakas, the Pitris, the Snakes and the Nagas, the feathery tribes, the Vasus, the Aswins, the Gandharvas, the Apsaras, the Yakshas, the Rishis, the hordes of the Daityas and the Danavas, and the Nagas also. O king, and the sons of Singhika and all the other enemies of the gods; indeed what else of mobile and immobile creatures may be seen on earth, were all seen by me, O monarch, within the stomach of that high-souled one.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु मॊदलु लोकदल्लि एनॆल्ल स्थावरजंगमगळन्नु नोडिद्दॆनो अवॆल्लवन्नू आ महात्मन कुक्षदल्लि नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2873,6 +3329,11 @@ O tiger among men, having entered his stomach, as I wandered around, I also behe
 And, O lord, living upon fruits I dwelt within his body for many centuries wandering over the entire universe that is there. Never did I yet, O king, behold the limits of his body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! फलाहारियागि ई ऎल्ल जगत्तन्नू अवन शरीरद ऒळगॆ नूरक्कू हॆच्चु वर्षगळ पर्यंत संचरिसि शोधिसिदरू सततवागि ओडि योचिसुत्तिद्दरू अवन देहद कॊनॆयन्नु ऎल्लियू नोडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तःशरीरे तस्याहं वर्षाणामधिकं शतम्।  
@@ -2899,6 +3360,11 @@ And, O lord, living upon fruits I dwelt within his body for many centuries wande
 <details><summary>Ganguli</summary>
 
 And when, O lord of earth, I failed to measure the limits of that high-souled one's body, even though I wandered within him continuously in great anxiety of mind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ महात्मन अंत्यवन्नु तलुपलिक्कागदे आ वरेण्य, वरद देवनन्ने विधिवत्तागि मनस्सु कर्मगळिंद शरणु होगुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2935,6 +3401,11 @@ And when, O lord of earth, I failed to measure the limits of that high-souled on
 <details><summary>Ganguli</summary>
 
 I then, in thought and deed sought the protection of that boon-giving and pre-eminent Deity, duly acknowledging his superiority. And when I had done this, O king, I was suddenly projected (from within his body) through that high-souled one's open mouth by means, O chief of men, of a gust of wind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! पुरुषोत्तम! विशांपते! मनुजशार्दूल! नरव्याघ्र! आग ऒम्मिंदॊम्मॆले वायुवेगदल्लि तॆरॆदिद्द आ महात्मन बायिय मूलक हॊरबिद्दु अल्लिये न्यग्रोधद रॆंबॆय मेलॆ संपर्ण जगत्तन्ने हिडिदु अदे श्रीवत्सदिंद माडल्पट्ट गुरुतुळ्ळ बालवेषदल्लि कुळितिरुव अमिततेजस्वियन्नु नोडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2999,6 +3470,11 @@ And, O king, I then beheld seated on the branch of that very banian that same Be
 And that boy of blazing effulgence and bearing the mark of Sreevatsa and attired in yellow robes, gratified with me, smilingly addressed me, saying, 'O Markandeya, O best of Munis, having dwelt for some time within my body, thou hast been fatigued!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! आग आ श्रीवत्सधारी द्युतिमान् पीतवासा महाद्युति बालकनु मुगुळ्नगुत्ता ननगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मामब्रवीद् बालः स प्रीतः प्रहसन्निव।  
@@ -3018,6 +3494,11 @@ And that boy of blazing effulgence and bearing the mark of Sreevatsa and attired
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मुनिसत्तम! मार्कंडेय! ई नन्न शरीरदल्लि वासिसि विश्रांतियन्नु पडॆदॆये? ननगॆ हेळु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3050,6 +3531,11 @@ And that boy of blazing effulgence and bearing the mark of Sreevatsa and attired
 I shall however speak unto thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुहूर्तदल्लिये ननगॊंदु दिव्यदृष्ठियु गोचरवागि निर्मुक्तनाद चेतनवन्नु पडॆदिरुव आत्मवन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मुहूर्तादथ मे दृष्टिः प्रादुर्भूता पुनर्नवा।  
@@ -3070,6 +3556,11 @@ I shall however speak unto thee.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अपरिमित प्रभाववुळ्ळ आ अमितौजसनन्नु नोडि अवन सुप्रतिष्टवागिद्द कॆंपु हिम्मडिगळ, मृदु कॆंपु बॆरळुगळ आ कोमल चरणगरॆडन्नू हिडिदु तलॆबागि नमस्करिसिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3104,6 +3595,11 @@ I shall however speak unto thee.'
 And as he said this to me, at that very moment I acquired a new sight, so to speak, in consequence of which I beheld myself to be possessed of true knowledge and emancipated from the illusions of the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विनयदिंद अंजलीबद्धनागि, प्रयत्नदिंद अवन बळि होगि आ भूतात्म, देव कमललोचननन्नु नोडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्वा परिमितं तस्य प्रभावममितौजसः ॥ १३३ ॥  
@@ -3133,6 +3629,11 @@ And as he said this to me, at that very moment I acquired a new sight, so to spe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंजलीबद्धनागि अवनन्नु नमस्करिसि हेळिदॆनु: “देव! निन्नन्नु मत्तु निन्न ई उत्तम मायॆयन्नु तिळिय बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमहं प्राञ्जलिर्भूत्वा नमस्कृत्येदमब्रुवम् ।  
@@ -3156,6 +3657,11 @@ And as he said this to me, at that very moment I acquired a new sight, so to spe
 <details><summary>Ganguli</summary>
 
 And, O child, having witnessed the inexhaustible power of that Being of immeasurable energy, I then worshipped his revered and well-shaped feet with soles bright as burnished copper and well-decked with toes of mild red hue, having placed them carefully on my head and joining my palms in humility and approaching him with reverence. I beheld that Divine Being who is the soul of all things and whose eyes are like the petals of the lotus. And having bowed unto him with joined hands I addressed him saying, 'I wish to know thee, O Divine Being, as also this high and wonderful illusion of thine! O illustrious one, having entered into thy body through thy mouth, I have beheld the entire universe in thy stomach!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! निन्न ई शरीरवन्नु प्रवेशिसि निन्न जठरदल्लि समस्त अखिल लोकगळन्नू नोडिदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -3183,6 +3689,11 @@ And, O child, having witnessed the inexhaustible power of that Being of immeasur
 O Divine Being, the gods, the Danavas and the Rakshasas, the Yakshas, the Gandharvas, and the Nagas, indeed, the whole universe mobile and immobile, are all within thy body!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव! निन्न शरीरदल्लि देवदानव राक्षसरू यक्षगंधर्व नागरू जगत्तिन स्थावर जंगमगळू इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तव देव शरीरस्था देवदानवराक्षसाः।  
@@ -3202,6 +3713,11 @@ O Divine Being, the gods, the Danavas and the Rakshasas, the Yakshas, the Gandha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देव! निन्न प्रसाददिंद नन्न नॆनपन्नु नानु कळॆदुकॊळ्ळलिल्ल. बेगने ओडुत्ता निन्न शरीरदल्लि सततवागि तिरुगाडिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3228,6 +3744,11 @@ O Divine Being, the gods, the Danavas and the Rakshasas, the Yakshas, the Gandha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुंडरीकाक्ष! अनिंदित! नीनु इल्लि एकॆ साक्षात् शिशुवागि निंतिरुवॆ ऎंदु तिळिय बयसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3275,6 +3796,11 @@ O Divine Being, the gods, the Danavas and the Rakshasas, the Yakshas, the Gandha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! ई विश्व जगत्तन्नु कुडिदु एकॆ जगत्तॆल्लवू निन्न शरीरदल्लिदॆ ऎन्नुवुदन्नु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमर्थं च जगत् सर्वं शरीरस्थं तवानघ।  
@@ -3294,6 +3820,11 @@ O Divine Being, the gods, the Danavas and the Rakshasas, the Yakshas, the Gandha
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! ऎष्टु कालदवरॆगॆ नीनु इल्लिरुवॆ? देवेश! कमलपत्राक्ष! निन्निंद विस्तारवागि हेगिदॆयो हागॆ ब्रह्मवन्नु केळलु बयसुत्तेनॆ. प्रभो! नानु एनन्नु कंडॆनो अदु नन्न अरिविगॆ सिलुकदंथहुदु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -3321,6 +3852,11 @@ O Divine Being, the gods, the Danavas and the Rakshasas, the Yakshas, the Gandha
 And though I have ceaselessly wandered through thy body at a quick pace, through thy grace, O God, my memory faileth me not. And, O great lord, I have come out of thy body at thy desire but not of mine! O thou of eyes like lotus leaves, I desire to know thee who art free from all faults! Why dost thou stay here in the form of a boy having swallowed up the entire universe? It behoveth thee to explain all this to me. Why, O sinless one, is the entire universe within thy body? How long also, O chastiser of foes, wilt thou stay here? Urged by a curiosity that is not improper for Brahmanas, I desire, O Lord of all the gods, to hear all this from thee, O thou of eyes like lotus leaves, with every detail and exactly as it all happens, for all I have seen, O Lord, is wonderful and inconceivable!' And thus addressed by me, that deity of deities, of blazing effulgence and great beauty, that foremost of all speakers consoling me properly, spoke unto me these words."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हीगॆ हेळलु श्रीमान्, देवदेव, महाद्युति वरदरल्लि वरदनु नन्नन्नु संतविसुत्ता ई मातुगळन्नाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महद्ध्येतदचिन्त्यं च यदहं दृष्टवान् प्रभो।  
@@ -3331,6 +3867,11 @@ And though I have ceaselessly wandered through thy body at a quick pace, through
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘प्रभो! मैंने जो कुछ देखा है, यह अगाध और अचिन्त्य है।’ मेरे इस प्रकार पूछनेपर वे वक्ताओंमें श्रेष्ठ महातेजस्वी देवाधिदेव श्रीभगवान् मुझे सान्त्वना देते हुए इस प्रकार बोले॥१४३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि मार्कंडेयसमस्यापर्वदल्लि नूराऎंभत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

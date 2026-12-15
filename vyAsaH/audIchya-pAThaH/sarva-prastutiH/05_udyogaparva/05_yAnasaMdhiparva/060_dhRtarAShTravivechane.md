@@ -14,6 +14,11 @@ title_full = "060 धृतराष्ट्रके द्वारा कौ
 
 धृतराष्ट्रके द्वारा कौरव-पाण्डवोंकी शक्तिका तुलनात्मक वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धृतराष्ट्रनु परस्परर शक्तियन्नु विश्लेषिसि देव-मनुष्यर सहायशक्ति मत्तु तेजस्सिनल्लि पांडवरिगिंत कुरुगळ शक्तियु कडिमॆयादुदु ऎंदु योचिसि दुर्योधननिगॆ कुरुगळिगिंत “पांडवरे हॆच्चु शक्तिवंतरॆंदु सदा अभिप्रायपडुत्तेनॆ” मत्तु अदक्कागि अवरॊंदिगॆ संधियन्नु माडिकॊळ्ळबेकु ऎन्नुवुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "060 धृतराष्ट्रके द्वारा कौ
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having heard these words of Sanjaya, the monarch endued with the eye of wisdom, took that speech into his consideration as regards its merits and demerits.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “संजयन मातन्नु केळि प्रज्ञाचक्षु नरेश्वरनु अवन मातुगळ गुणदोषगळन्नु विमर्षिसलु प्रारंभिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And having counted in detail the merits and demerits as far as he could, and having exactly ascertained the strength and weakness of both parties, the learned and intelligent king, ever desirous of victory to his sons, then began to compare the powers of both sides.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूक्ष्मवागि विश्लेषणॆयन्नु माडि, गुणदोषगळन्नु परीक्षिसि, तन्न मक्कळ जयवन्नु बयसि अदरंतॆ अभिप्रायपट्टनु.
+
+ऎरडू पक्षगळ बलाबलगळन्नु यथातथ्यवागि निश्चयिसि आ बुद्धिमान् मनुजाधिपनु परस्परर शक्तियन्नु विश्लेषिस तॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -105,6 +122,11 @@ And having counted in detail the merits and demerits as far as he could, and hav
 And having at last ascertained that the Pandavas were endued with strength and energy both human and divine, and that the Kurus were much weaker Dhritarashtra said unto Duryodhana, 'This anxiety, O Duryodhana, always filleth me. Indeed, it doth not leave me. Truly, it seemeth that I behold it with my eye.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव-मनुष्यर सहायशक्ति मत्तु तेजस्सिनल्लि पांडवरिगिंत कुरुगळ शक्तियु कडिमॆयादुदु ऎंदु योचिसि दुर्योधननिगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवमानुषयोः शक्त्या तेजसा चैव पाण्डवान्।  
@@ -133,6 +155,11 @@ And having at last ascertained that the Pandavas were endued with strength and e
 <details><summary>Ganguli</summary>
 
 This conviction is not a matter of inference. All created beings show great affection for their offsprings, and do, to the best of their power, what is agreeable and beneficial to them. This is generally to be seen also in the case of benefactors.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“दुर्योधन! नन्न ई चिंतॆयु शाश्वतवागि इल्लवागुत्तिल्ल. इदु सत्यवादुदु ऎंदु तिळियुत्तेनॆ. इदु प्रत्यक्षवादुदु. अनुमानितवादुदल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +209,11 @@ This conviction is not a matter of inference. All created beings show great affe
 They that are good always desire to return the good done to them and to do what is highly agreeable to their benefactors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इरुव ऎल्लवू तम्मल्लि हुट्टिदवुगळल्लि परम स्नेहवन्नु माडिकॊळ्ळुत्तवॆ. अवुगळिगॆ प्रियवादुदन्नु, यथाशक्ति हितवादुवन्नु माडुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मजेषु परं स्नेहं सर्वभूतानि कुर्वते।  
@@ -201,6 +233,11 @@ They that are good always desire to return the good done to them and to do what 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदन्नू कूड साधारणवागि नावु काणुत्तेवॆ - यारिंद उपकृत्यरागिद्देवो अवरिगॆ महा प्रियवादुदन्नु माडि प्रतीकार माडबेकॆंदु संतरु बयसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +262,11 @@ They that are good always desire to return the good done to them and to do what 
 <details><summary>Ganguli</summary>
 
 Remembering what was done to him to Khandava, Agni will, no doubt, reader aid to Arjuna in this terrible encounter between the Kurus and the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+खांडवदल्लि अर्जुननु माडिद कॆलसगळन्नु नॆनपिनल्लिट्टुकॊंडु कुरुपांडवर ई युद्धदल्लि अग्नियु अवनिगॆ सहाय माडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -252,6 +294,11 @@ Remembering what was done to him to Khandava, Agni will, no doubt, reader aid to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मक्कळ मेलिन प्रीतियिंद कूड धर्मादि अनेक दिवौकसरु पांडवर पक्षवन्नु सेरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातिगृद्ध्याभिपन्नाश्च पाण्डवानामनेकशः ।  
@@ -276,6 +323,11 @@ Remembering what was done to him to Khandava, Agni will, no doubt, reader aid to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म-द्रोण-कृपादिगळ भयदिंद अवरन्नु रक्षिसलु मिंचिनंतॆ बरुत्तारॆंदु ननगन्निसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +359,11 @@ Remembering what was done to him to Khandava, Agni will, no doubt, reader aid to
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवसहितराद आ वीर्यवंत अस्त्रपारग नरव्याघ्र पार्थरन्नु मनुष्यरु ऎदुरिसलु शक्यविरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +404,11 @@ Remembering what was done to him to Khandava, Agni will, no doubt, reader aid to
 <details><summary>Ganguli</summary>
 
 And from parental affection, Dharma. and other celestials duly invoked, will come together to the aid of the Pandavas. I think that to save them from Bhishma and Drona and Kripa, the celestials will be filled with wrath, resembling the thunderbolt in its effects. Endued with energy and well-versed in the use of weapons, those tigers among men, the sons of Pritha, when united with the celestials, will be incapable of being even gazed upon by human warriors, He who hath the irresistible, excellent and celestial Gandiva for his bow, he who hath a couple of celestial quivers obtained from Varuna,--large, full of shafts, and inexhaustible, he on whose banner, that is unobstructed like smoke in its action, is stationed the monkey-image of celestial origin, whose car is unequalled on the earth girt by the four seas, and the rattle of which as heard by men is like the roar of the clouds, and which like the rolling of the thunder frightens the foe; he whom the whole world regards as superhuman in energy; he whom all the kings of the earth know to be the vanquisher of the very gods in battle; he that taketh up five hundred arrows at a time and in the twinkling of the eye, shooteth them, unseen by other, to a great distance; that son of Pritha and tiger among car-warriors and chastiser of foes, whom Bhishma and Drona and Kripa and Drona's son and Salya, the king of the Madras, and in fact, all impartial persons, regard as incapable of being vanquished by even earthly kings of superhuman prowess, when ready for fight who shooteth at one stretch full five hundred arrows, and who is equal unto Kartavirya in strength of arms; that great bowman, Arjuna, equal unto Indra or Upendra in prowess,--I behold that great warrior committing a great havoc in this terrible battle. O Bharata, reflecting day and night on this, I am unhappy and sleepless, through anxiety for the welfare of the Kurus. A terrible destruction is about to overtake the Kurus, if there is nothing but Peace for ending this quarrel. I am for peace with the Parthas and not for war.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यार धनुस्सु दिव्य उत्तम दुरासद गांडीववो, यारु वरुणनु कॊट्ट ऎरडु अक्षय, दिव्य, शरपूर्ण भत्तळिकॆगळन्नु हॊंदिरुवनो. यारल्लि निःसंगवागि हॊगॆयंतॆ हारडुव दिव्य वानरध्वजविदॆयो, यार रथवु चतुरायांतदल्लि अंथह कांतियन्नु हॊंदिल्लवो मत्तु मळॆगाळद मोडगळंतॆ गुडुगि शत्रुगळल्लि भयवन्नुंटुमाडुत्तदॆयो, यार वीर्यवन्नु इडी लोकवे अमानुषवादुदॆंदु तिळिदिदॆयो, यारन्नु पार्थिवरु देवतॆगळिगू अजेयनॆंदु तिळिदुकॊंडिद्दारो, कण्णुमुच्चि तॆरॆयुवुदरॊळगॆ यारु ऐदुनूरु बाणगळन्नु बिडुवुदन्नु, दूरदल्लि होगि बीळुवुदन्नु ऎल्लरू नोडिद्दारो, याव पार्थनन्नु भीष्म, द्रोण, कृप, द्रौणि, मद्रराज शल्य मत्तु मध्यस्थरागिरुव मानवरु युद्धदल्लि अतिमानुषनॆंदू, पराजयगॊळिसलु अशक्यनाद रथशार्दूलनॆंदू अरिंदमनॆंदू हेळुत्तारो, ऒंदे ऎसॆतदल्लि ऒंदे वेगद ऐनूरु बाणगळन्नु बिडुव, बाहुवीर्यदल्लि कार्तवीर्यनंतिरुव पांडव, आ अर्जुन, महेष्वास, महेंद्र-उपेंद्ररिंद रक्षितनादवनु महायुद्धदल्लि नम्मन्नु संहरिसुत्तिरुवुदन्नु, सदॆबडियुत्तिरुवुदन्नु काणुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -412,6 +474,11 @@ And from parental affection, Dharma. and other celestials duly invoked, will com
 O child, I always deem the Pandavas mightier than the Kurus.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगॆ इडी हगलु रात्रिगळल्लि चिंतिसुत्तेनॆ. कुरुगळ शांतिय कुरितु चिंतिसुत्त निद्रॆयिल्लदवनागिद्देनॆ. निःसुखियागिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येवं चिन्तयत् कृत्स्नमहोरात्राणि भारत।  
@@ -440,6 +507,13 @@ O child, I always deem the Pandavas mightier than the Kurus.'"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुगळ महा नाशवु प्रारंभवादंतिदॆ. संधियल्लदे ई कलहक्कॆ बेरॆ याव अंत्यवन्नू तिळियलिक्कागुत्तिल्ल.
+
+मगू! पार्थरॊंदिगॆ संधियु ननगॆ यावागलू इष्टवागुत्तदॆ. जगळवल्ल. कुरुगळिगिंत पांडवरे हॆच्चु शक्तिवंतरॆंदु सदा अभिप्रायपडुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षयोदयोऽयं सुमहान् कुरूणां प्रत्युपस्थितः।  
@@ -451,6 +525,11 @@ O child, I always deem the Pandavas mightier than the Kurus.'"
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘कौरवोंके लिये यह महान् विनाशका अवसर उपस्थित हुआ है। तात! यदि इस कलहका अन्त करनेके लिये संधिके सिवा और कोई उपाय नहीं है तो मुझे सदा संधिकी ही बात अच्छी लगती है; कुन्तीपुत्रोंके साथ युद्ध छेड़ना ठीक नहीं है। मैं सदा पाण्डवोंको कौरवोंसे अधिक शक्तिशाली मानता हूँ’॥२२-२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि यानसंधि पर्वदल्लि धृतराष्ट्रविवेचनॆयल्लि ऐवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

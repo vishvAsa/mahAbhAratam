@@ -14,6 +14,11 @@ title_full = "230 कृत्तिकाओंको नक्षत्रम�
 
 कृत्तिकाओंको नक्षत्रमण्डलमें स्थानकी प्राप्ति तथा मनुष्योंको कष्ट देनेवाले विविध ग्रहोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सप्तमातृकॆयरन्नु तन्न तायंदिरागि स्कंदनु स्वीकरिसुवुदु (1-15). मनुष्यरन्नु बाधिसुव ग्रहगळ वर्णनॆ (16-58).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "230 कृत्तिकाओंको नक्षत्रम�
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'Those six ladies, the wives of the seven Rishis when they learned that good fortune had smiled on Mahasena and that he had been made leader of the celestial forces, repaired to his camp.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “महासेननन्नु श्रीयु आरिसिद मत्तु अवनु देवसेनापतियाद नंतर सप्तर्षिगळ आरु देवि पत्नियरु अवन बळि आगमिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ धर्मयुक्त महाव्रतरु ऋषिगळिंद परित्यक्तरागिद्दरु. अवरु बेगने प्रभु देवसेनापतिय बळिबंदु अवनिगॆ हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋषिभिः सम्परित्यक्ता धर्मयुक्ता महाव्रताः।  
@@ -84,6 +99,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 Those virtuous ladies of high religious merit had been disowned by the Rishis. They lost no time in visiting that leader of the celestial forces and then addressed him thus, 'We, O son, have been cast out by our god-like husbands, without any cause.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“पुत्र! अकारणवागि नावु देवसम्मतराद नम्म पतिगळिंद परित्यक्तरागिद्देवॆ. मगू! रोषगॊंडु नम्मन्नु पुण्यस्थानदिंद तळ्ळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं पुत्र परित्यक्ता भर्तृभिर्देवसम्मितैः।  
@@ -103,6 +123,11 @@ Those virtuous ladies of high religious merit had been disowned by the Rishis. T
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु नावे निन्नन्नु हुट्टिसिदॆवु ऎंदु अपवादवन्नु हब्बिसिदरु. अवरु आ असत्यवन्नु केळि नडॆदुकॊंडरु. आदुदरिंद नीनु नम्मन्नु पारुमाडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -127,6 +152,11 @@ Those virtuous ladies of high religious merit had been disowned by the Rishis. T
 <details><summary>Ganguli</summary>
 
 Some people spread the rumour that we gave birth to thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! नावु निन्नन्नु पुत्रनन्नागि माडिकॊळ्ळलु बयसुत्तेवॆ. निन्न ई प्रसाददिंद नमगॆ अक्षय स्वर्गस्त्ववु दॊरॆयुत्तदॆ. इदन्नु माडि नीनु अनृणनागु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -165,6 +195,11 @@ Some people spread the rumour that we gave birth to thee.
 Believing in the truth of this story, they became greatly indignant, and banished us from our sacred places. It behooves thee now to save us from this infamy. We desire to adopt thee as our son, so that, O mighty being, eternal bliss may be secured to us by that favour. Do thou thus repay the obligation thou owest to us.' [^g3_3_229_1_n1]
 
 [^g3_3_229_1_n1]: Devasenapati is the original. It may mean either the pati (leader) of the sena (forces) of devas or the pati (husband) of Devasena.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेळिदनु: “अनिंदितरे! तायंदिरे! नानु निम्म मगनागुत्तेनॆ. नीवु बयसिदुदॆल्लवू हागॆये आगुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -206,6 +241,11 @@ _स्कन्द बोले—_ वन्दनीय सतियो! आ�
 Markandeya continued, 'Then Sakra having expressed a wish to say something to Skanda, the latter enquired, 'What is it?' Being told by Skanda to speak it out, Vasava said, The lady Abhijit, the younger sister of Rohini, being jealous of her seniority, has repaired to the woods to perform austerities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “हीगॆ हेळिद नंतर अवनु शक्रनिगॆ ईग एनु माडोणवॆंदु केळिदनु. स्कंदन मातिगॆ अवनु विश्वासदिंद हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवक्षन्तं ततः शक्रं किं कार्यमिति सोऽब्रवीत्।  
@@ -230,6 +270,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“देवि कन्यॆ अभिजितळु अक्क रोहिणियॊडनॆ स्पर्धिसुत्ता हिरियतनवन्नु बयसि तपस्सन्नु माडलु वनक्कॆ तॆरळिद्दाळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -270,6 +315,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>Ganguli</summary>
 
 And I am at a loss to find out a substitute for the fallen star. May good luck attend on thee, do thou consult with Brahma (for the purpose of filling up the room) of this great asterism.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गगनदिंद कॆळगुरुळिद ई नक्षत्रद कुरितागि ननगेनू तोचदागिदॆ. निनगॆ मंगळवागलि. स्कंद! ब्रह्मनॊंदिगॆ समालोचिसलु इदु उत्तम कालवागिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +363,13 @@ And I am at a loss to find out a substitute for the fallen star. May good luck a
 Dhanishtha and other asterisms were created by Brahma, and Rohini used to serve the purpose of one such; and consequently their number was full.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धनिष्ठादि नक्षत्रगळन्नु कालांतरदल्लि ब्रह्मनु निर्मिसिद्दनु[^bmr_03_219_219_1]. हिंदॆये रोहिणियु ई गुंपिनल्लि सेरिकॊंडिद्दळु.”
+
+[^bmr_03_219_219_1]: ई प्रकरणवन्नु नोडिदरॆ ईगिरुवंतॆ इतर युगगळल्लियू नक्षत्रगळल्लि अश्विनिये मॊदल नक्षत्रवागित्तॆंदु हेळलिक्कागुवुदिल्ल (भारत दर्शन प्रकाशन, संपुट 7, पुट 3551].
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनिष्ठादिस्तदा कालो ब्रह्मणा परिकल्पितः।  
@@ -341,6 +398,11 @@ Dhanishtha and other asterisms were created by Brahma, and Rohini used to serve 
 <details><summary>Ganguli</summary>
 
 And in accordance with Sakra's advice, Krittika was assigned a place in the heavens, and that star presided over by Agni shines as if with seven heads.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हीगॆ हेळलु कृत्तिकॆयरु त्रिदिवक्कॆ होगि शकटाकारद नक्षत्रवागि मिंचिदरु. अग्नियु अवर देवतॆयादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -381,6 +443,11 @@ Vinata also said to Skanda, 'Thou art as a son to me, and entitled to offer me t
 "Skanda replied, 'Be it so, all honour to thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विनतॆयू कूड स्कंदनिगॆ हेळिदळु: “नीनु ननगॆ पिंडवन्नु नीडुव मगनागु. पुत्र! नानु सदा निन्न जॊतॆ वासिसलु बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विनता चाब्रवीत् स्कन्दं मम त्वं पिण्डदः सुतः।  
@@ -414,6 +481,11 @@ Vinata also said to Skanda, 'Thou art as a son to me, and entitled to offer me t
 <details><summary>Ganguli</summary>
 
 Do thou guide me with a mother's affection, and honoured by thy daughter-in-law, thou shalt always live with me.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेळिदनु: “निनगॆ नमस्कार! हागॆये आगलि! पुत्रस्नेहदिंद ननगॆ मार्गदर्शन नीडु. देवी! सॊसॆयिंद पूजिसिकॊंडु सदा नीनु नन्नॊंदिगॆ वासिसुत्तीयॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -461,6 +533,11 @@ _स्कन्दने कहा—_ एवमस्तु (ऐसा ही 
 "Skanda replied, 'Ye are all as mothers to me, and I am your son.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग मातृगणगळॆल्लवू स्कंदनिगॆ हेळिदरु: “नावु सर्वलोकगळ मातररॆंदु कविगळु स्तुतिसुत्तारॆ. नावु निन्न मातररॆंदू पूजिसिकॊळ्ळलु बयसुत्तेवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ मातृगणः सर्वः स्कन्दं वचनमब्रवीत्।  
@@ -497,6 +574,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेळिदनु: “नीवु नन्न मातररागुविरि. नानु निम्म मगनागुत्तेनॆ. निमगिष्टवाद एनन्नु नानु माडलि हेळि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातरो हि भवत्यो मे भवतीनामहं सुतः।  
@@ -527,6 +609,11 @@ _स्कन्दने कहा—_ आप मेरी माताएँ �
 Tell me what I can do to please you."'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातररु हेळिदरु: “हिंदॆ यारन्नु ई लोकगळ मातररॆंदु परिकल्पिसलागित्तो अवर आ स्थानवु नमगॆ दॊरकुवंतागलि. अवरिगॆ अदु इल्लदंतागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यास्तु ता मातरः पूर्वं लोकस्यास्य प्रकल्पिताः।  
@@ -551,6 +638,11 @@ _माताओंने कहा—_ (ब्राह्मी, माहे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुरर्षभ! अवरिंद नावु लोकगळल्लि पूजितरागलि. निन्निंदागि तीरिकॊंड नम्म मक्कळन्नु हिंदिरुगिसु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -581,6 +673,11 @@ _माताओंने कहा—_ (ब्राह्मी, माहे�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेळिदनु: “नीवु हिंदॆ कळॆदुकॊंड मक्कळन्नु हिंदॆ पडॆयलु शक्यविल्ल. नीवु बयसुव अन्यमक्कळन्नु नीडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -622,6 +719,11 @@ _स्कन्द बोले—_ माताओ! जिन प्रजा�
 "The mothers replied, 'The ladies (Brahmi, Maheswari, &c.) were appointed as mothers of the world in bygone ages. We desire, O great god, that they be dispossessed of that dignity, and ourselves installed in their place, and that we, instead of them, be worshipped by the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातररु हेळिदरु: “निन्न जॊतॆयिद्दु बेकाद रूपगळन्नु तळॆदु आ मातरर मक्कळन्नु तिन्नलु बयसुत्तेवॆ. अदन्नु नीडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छाम तासां मातॄणां प्रजा भोक्तुं प्रयच्छ नः।  
@@ -655,6 +757,11 @@ _माताओंने कहा—_ यदि ऐसी बात है, �
 <details><summary>Ganguli</summary>
 
 Do thou now restore to us those of our progeny, of whom we have been deprived, by them on thy account.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेळिदनु: “मक्कळन्नु कॊडुत्तेनॆ. आदरॆ नीवु हेळिदुदन्नु कॊडुवुदु कष्ट. निमगॆ मंगळवागलि. मक्कळिगॆ नीवु नमस्कृतरागि चॆन्नागि परिरक्षसि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -696,6 +803,11 @@ _स्कन्द बोले—_ देवियो! आपलोगों�
 "The mothers replied, 'We shall protect them, O Skanda, as thou desirest. Mayst thou be prosperous!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मातररु हेळिदरु: “स्कंद! निनगॆ मंगळवागलि! नीनु बयसिदंतॆ मक्कळन्नु रक्षिसुत्तेवॆ. स्कंद! प्रभो! नावु सदा निन्नॊडनॆ वासिसलु बयसुत्तेवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिरक्षाम भद्रं ते प्रजाः स्कन्द यथेच्छसि।  
@@ -728,6 +840,11 @@ _माताओंने कहा—_ स्कन्द! जैसी तु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेळिदनु: “मक्कळु हदिनारु वर्षद तरुणरागुववरॆगॆ विविध रूपगळिंद नीवु मनुष्यरन्नु प्रबाधिसि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् षोडश वर्षाणि भवन्ति तरुणाः प्रजाः।  
@@ -751,6 +868,11 @@ _स्कन्द बोले—_ संसारके मनुष्य �
 <details><summary>Ganguli</summary>
 
 But, O mighty being, we desire to live with thee always.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु कूड निमगॆ अव्ययवाद रौद्र आत्मवन्नु दयपालिसुत्तेनॆ. मक्कळ सहित पूजितरागि परम सुखवन्नु पडॆयुत्तीरि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -789,6 +911,11 @@ But, O mighty being, we desire to live with thee always.'"
 "Skanda replied, 'So long as children of the human kind do not attain the youthful state in the sixteenth year of their age, ye shall afflict them with your various forms, and I too shall confer on you a fierce inexhaustible spirit. And with that ye shall live happily, worshipped by all.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग स्कंदन शरीरदिंद मनुष्यर मक्कळन्नु तिन्नुव कांचनप्रभॆय महाबलशालि पुरुषनु हॊरबिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः शरीरात् स्कन्दस्य पुरुषः पावकप्रभः।  
@@ -814,6 +941,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 "Markandeya continued, 'And then a fiery powerful being came out of the body of Skanda for the purpose of devouring the progeny of mortal beings. He fell down upon the ground, senseless and hungry.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हसिवॆयिंद मूर्छितनागि नॆलदमेलॆ बिद्दनु. स्कंदन आज्ञॆयंतॆ अवनु रौद्ररूपद ग्रहवादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपतत् सहसा भूमौ विसंज्ञोऽथ क्षुधार्दितः।  
@@ -837,6 +969,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 <details><summary>Ganguli</summary>
 
 And bidden by Skanda, that genius of evil assumed a terrific form. Skandapasmara is the name by which it is known among good Brahmanas. Vinata is called the terrific Sakuni graha (spirit of evil).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तमरु ई ग्रहवन्नु स्कंदापस्मारवॆंदु करॆयुत्तारॆ. विनतॆयन्नु महारौद्र शकुनिग्रहवॆंदु हेळुत्तारॆ. तिळिदवरु पूतनि राक्षसियन्नु पूतनाग्रहवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -889,6 +1026,11 @@ She who is known as Putana Rakshasi by the learned is the graha called Putana; t
 That fierce-looking spirit is the cause of abortion in women.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारुणरूपी, घोररूपी, निशाचरी, पिशाची, दारणाकारिणी शीतपूतना घोरदर्शनळु मनुष्यर गर्भगळन्नु अपहरिसुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिशाची दारुणाकारा कथ्यते शीतपूतना।  
@@ -914,6 +1056,11 @@ That fierce-looking spirit is the cause of abortion in women.
 Aditi is also known by the name of Revati; her evil spirit is called Raivata, and that terrible graha also afflicts children. Diti, the mother of the Daityas (Asuras), is also called Muhkamandika, and that terrible creature is very fond of the flesh of little children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रेवतियॆंदू करॆयल्पडुव अदितिय ग्रहवन्नु रैवतवॆंदु करॆयुत्तारॆ. ई घोर महाग्रहवू कूड बाल शिशुगळन्नु बाधिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अदितिं रेवतीं प्राहुर्ग्रहस्तस्यास्तु रैवतः।  
@@ -933,6 +1080,11 @@ Aditi is also known by the name of Revati; her evil spirit is called Raivata, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दैत्यर मातॆ दितियन्नु मुखमंडिका ऎंदु करॆयुत्तारॆ. ई दुरासदळु शिशुमांसदिंद संतुष्टळागुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -964,6 +1116,11 @@ Aditi is also known by the name of Revati; her evil spirit is called Raivata, an
 Those male and female children, O Kaurava, who are said to have been begotten by Skanda, are spirit of evil and they destroy the foetus in the womb.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! स्कंदनिंद हुट्टिद कुमार कुमारियरु ऎल्लरू महाग्रहगळागि गर्भवन्नु तिन्नुववु ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुमाराश्च कुमार्यश्च ये प्रोक्ताः स्कन्दसम्भवाः।  
@@ -989,6 +1146,11 @@ Those male and female children, O Kaurava, who are said to have been begotten by
 They (the Kumaras) are known as the husbands of those very ladies, and children are seized unawares by these cruel spirits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरे आ कुमारियर पतिगळॆंदु हेळुत्तारॆ. आ रौद्रकर्मिगळु तिळियदंतॆ बालकरन्नु हिडियुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तासामेव तु पत्नीनां पतयस्ते प्रकीर्तिताः।  
@@ -1012,6 +1174,11 @@ They (the Kumaras) are known as the husbands of those very ladies, and children 
 <details><summary>Ganguli</summary>
 
 And, O king, Surabhi who is called the mother of bovine kind by the wise is best ridden by the evil spirit Sakuni, who in company with her, devours children on this earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! गोवुगळ मातॆयॆंदु प्राज्ञरिंद करॆयल्पडुव सुरभियु शकुनियन्नेरि अवळॊडनॆ भूमियल्लि शिशुगळन्नु भक्षिसुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1050,6 +1217,11 @@ And, O king, Surabhi who is called the mother of bovine kind by the wise is best
 And Sarama, the mother of dogs, also habitually kills human beings while still in the womb. She who is the mother of all trees has her abode in a karanja tree. She grants boons and has a placid countenance and is always favourably disposed towards all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! नायिगळ मातॆ सरमा ऎंब हॆसरिन देवियू कूड सदा मनुष्यर गर्भगळन्नु कॊल्लुत्ताळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरमा नाम या माता शुनां देवी जनाधिप।  
@@ -1073,6 +1245,11 @@ And Sarama, the mother of dogs, also habitually kills human beings while still i
 <details><summary>Ganguli</summary>
 
 Those persons who desire to have children, bow down to her, who is seated in a karanja tree. These eighteen evil spirits fond of meat and wine, and others of the same kind, invariably take up their abode in the lying-in-room for ten days.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृक्षगळ माता करंजनिलया. आ करंजॆगॆ पुत्रार्थिगळाद नररु नमस्करिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1106,6 +1283,13 @@ Those persons who desire to have children, bow down to her, who is seated in a k
 <details><summary>Ganguli</summary>
 
 Kadru introduces herself in a subtle form into the body of a pregnant woman and there she causes the destruction of the foetus, and the mother is made to give birth to a Naga (serpent).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मांस मत्तु मदिरगळ प्रियराद ई हदिनॆंटु ग्रहगळु मत्तु इतररु सूतिकागृहदल्लि सततवागि हत्तु रात्रिगळु निंतिरुत्तारॆ.
+
+कद्रुवु सूक्षरूपवन्नु तळॆदु गर्भिणियन्नु प्रवेशिसि अल्लि अवळु गर्भवन्नु नाशपडिसि नागवन्नु हुट्टिसुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1149,6 +1333,11 @@ Kadru introduces herself in a subtle form into the body of a pregnant woman and 
 And that mother of the Gandharvas takes away the foetus, and for this reason, conception in woman turns out to be abortive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंधर्वर मातॆयु गर्भवन्नु अपहरिसिकॊंडु होगुत्ताळॆ. आग अदु भूमियल्लि मनुष्यर गर्भपातवागि काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गन्धर्वाणां तु या माता सा गर्भं गृह्य गच्छति॥३८॥  
@@ -1178,6 +1367,11 @@ And that mother of the Gandharvas takes away the foetus, and for this reason, co
 <details><summary>Ganguli</summary>
 
 The mother of the Apsaras removes the foetus from the womb, and for this reason such conceptions are said to be stationary by the learned.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अप्सरर तायियु गर्भवन्नु तॆगॆयुत्ताळॆ. तिळिदवरु अदन्नु कुळित गर्भवॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1211,6 +1405,11 @@ The mother of the Apsaras removes the foetus from the womb, and for this reason 
 The daughter of the Divinity of the Red Sea is said to have nursed Skanda,--she is worshipped under the name of Lohitayani on Kadamva trees.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆंपुसमुद्रन मगळु स्कंदन धात्रियॆंदु हेळुत्तारॆ. अवळन्नु लोहितायनियॆंदु कदंबदल्लि पूजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोहितस्योदधेः कन्या धात्री स्कन्दस्य सा स्मृता ॥ ४० ॥  
@@ -1242,6 +1441,13 @@ The daughter of the Divinity of the Red Sea is said to have nursed Skanda,--she 
 <details><summary>Ganguli</summary>
 
 Arya acts the same part among female beings, as Rudra does among male ones. She is the mother of all children and is distinctly worshipped for their welfare. These that I have described are the evil spirits presiding over the destinies of young children, and until children attain their sixteenth year, these spirits exercise their influence for evil, and after that, for good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषरल्लि रुद्रनु हेगो हागॆ आर्यॆयु स्त्रीयरल्लि कार्यनडॆसुत्ताळॆ. आर्यळु ऎल्ला कुमारर मातॆ मत्तु अवर रक्षणॆगागि पूजितळागिद्दाळॆ.
+
+नानु हेळिद ई महाग्रहगळु कुमाररन्नु हदिनारु वर्षगळवरॆगॆ काडुत्तवॆ मत्तु अदर नंतर अवर मंगळक्कागि कॆलसमाडुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1279,6 +1485,11 @@ Arya acts the same part among female beings, as Rudra does among male ones. She 
 The whole body of male and female spirits that I have now described are always denominated by men as the spirits of Skanda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु हेळिद मातृगणगळल्लि पुरुषरू सेरिद्दारॆ. ई ऎल्ल ग्रहगळू स्कंदग्रहगळॆंदु करॆयल्पट्टु नित्यवू शरीरगळल्लिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये च मातृगणाः प्रोक्ताः पुरुषाश्चैव ये ग्रहाः ॥ ४३ ॥  
@@ -1310,6 +1521,11 @@ The whole body of male and female spirits that I have now described are always d
 <details><summary>Ganguli</summary>
 
 They are propitiated with burnt offerings, ablutions, unguents, sacrifices and other offerings, and particularly by the worship of Skanda.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवर प्रशमनकार्यवन्नु स्नान, धूप, दीप, बलिकर्मोपहारगळिंद मत्तु विशेषवागि स्कंदन पूजॆयिंद माडबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1344,6 +1560,11 @@ They are propitiated with burnt offerings, ablutions, unguents, sacrifices and o
 And, O king, when they are honoured and worshipped with due reverence, they bestow on men whatever is good for them, as also valour and long life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई रीति अवरन्नु पूजिसुवुदरिंद ऎल्लरू नररिगॆ शुभ, आयस्सु, वीर्य, उत्तम गौरव पदविगळन्नु नीडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमभ्यर्चिताः सर्वे प्रयच्छन्ति शुभं नृणाम्।  
@@ -1371,6 +1592,11 @@ And now having bowed down to Maheswara, I shall describe the nature of those spi
 "The man who beholds gods while sleeping, or in a wakeful state soon turns mad, and the spirit under whose influence these hallucinations take place is called the celestial spirit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ईग नानु महेश्वरनिगॆ नमस्करिसि नररु हदिनारु वर्षगळन्नु कळॆदनंतर याव ग्रहगळु कॆलसमाडुत्तवॆ ऎन्नुवुदन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऊर्ध्वं तु षोडशाद् वर्षाद्‌ ये भवन्ति ग्रहा नृणाम्।  
@@ -1390,6 +1616,11 @@ And now having bowed down to Maheswara, I shall describe the nature of those spi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याव नरनु जाग्रतनागिरुवाग मत्तु मलगिरुवाग कूड देवनन्नु काणुत्तानो अवनु उन्माददल्लिरुत्तानॆ. आग अदु देवग्रहवॆंदु तिळियबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1422,6 +1653,11 @@ And now having bowed down to Maheswara, I shall describe the nature of those spi
 When a person beholds his dead ancestors while he is seated at ease, or lying in his bed, he soon loses his reason, and the spirit which causes this illusion of sensible perception, is called the ancestral spirit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुळितिरुवाग मत्तु मलगिरुवाग याव नरनु पितृगळन्नु काणुत्तानो अवन पितृग्रहद उन्माददल्लिद्दानॆ ऎंदु बेगनॆ तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीनश्च शयानश्च यः पश्यति नरः पितॄन्।  
@@ -1445,6 +1681,11 @@ When a person beholds his dead ancestors while he is seated at ease, or lying in
 <details><summary>Ganguli</summary>
 
 The man who shows disrespect to the Siddhas and who is cursed by them in return, soon runs mad and the evil influence by which this is brought about, is called the Siddha spirit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु सिद्धरन्नु अवमानिसि अवर सिट्टिनिंद शापवन्नु पडॆदु उन्मादहॊंदुत्तारो अवरन्नु सिद्धग्रहवु पीडिसुत्तिद्दॆ ऎंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1472,6 +1713,11 @@ The man who shows disrespect to the Siddhas and who is cursed by them in return,
 And the spirit by whose influence a man smells sweet odour, and becomes cognisant of various tastes (when there are no odoriferous or tasteful substances about him) and soon becomes tormented, is called the Rakshasa spirit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु विविधरीतिय वासनॆगळन्नु मत्तु रुचिगळन्नु पदे पदे अनुभविसि उन्माददल्लित्तारो अदु राक्षसग्रहवॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपाघ्राति च यो गन्धान् रसांश्चापि पृथग्विधान्।  
@@ -1495,6 +1741,11 @@ And the spirit by whose influence a man smells sweet odour, and becomes cognisan
 <details><summary>Ganguli</summary>
 
 And the spirit by whose action celestial musicians (Gandharvas) blend their existence into the constitution of a human being, and make him run mad in no time, is called the Gandharva spirit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दिव्य गंधर्वरू कूड भूमियल्लिरुव नररन्नु मुट्टि उन्मादगॊळिसिदरॆ अदु गांधर्वग्रहवे सरि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1547,6 +1798,13 @@ And that evil spirit by whose influence men are always tormented by Pisachas, is
 When the spirit of Yakshas enters into the system of a human being by some accident, he loses his reason immediately, and such a spirit is called the Yaksha spirit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालपर्ययदल्लि यक्षरु याव पुरुषरन्नु आवेशगॊंडु उन्मादिसुत्तारो अदन्नु यक्षग्रहवॆंदु तिळिदुकॊळ्ळबेकु.
+
+पिशाचिगळु नित्यवू यारादरू पुरुषरन्नु एरि उन्मादगॊळिसुत्तारॆ. आग अदन्नु पैशाच ग्रहवॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आविशन्ति च यं यक्षाः पुरुषं कालपर्यये।  
@@ -1572,6 +1830,11 @@ When the spirit of Yakshas enters into the system of a human being by some accid
 The man who loses his reason on account of his mind being demoralised with vices, runs mad in no time, and his illness must be remedied according to methods prescribed in the Sastras. Men also run mad from perplexity, from fear, as also on beholding hideous sights. The remedy lies in quieting their minds. There are three classes of spirits, some are frolicsome, some are gluttonous, and some sensual. Until men attain the age of three score and ten, these evil influences continue to torment them, and then fever becomes the only evil spirit that afflicts sentient beings. These evil spirits always avoid those who have subdued their senses, who are self-restrained, of cleanly habits, god-fearing and free from laziness and contamination.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दोषगळ प्रकोपदिंद चित्तवन्नु कळॆदुकॊंडु उन्माददल्लिरुववनिगॆ क्षिप्रवागि शास्त्रगळल्लिरुवंतॆ साधनगळन्नु माडबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्य दोषैः प्रकुपितं चित्तं मुह्यति देहिनः।  
@@ -1591,6 +1854,11 @@ The man who loses his reason on account of his mind being demoralised with vices
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+घोररूपिगळन्नु नोडि भयदिंद हुच्चागि ओडिकॊंडु उन्माददल्लिरुववरन्नु बेगने सत्ववन्नु नीडुव साधनवन्नु माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1617,6 +1885,11 @@ The man who loses his reason on account of his mind being demoralised with vices
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु आटवाडुव आसॆयन्निट्टुकॊंडिरुत्तवॆ, इन्नु कॆलवु भोगिसलु बयसुत्तवॆ मत्तु अन्यरु अभिकामिसुत्तवॆ. ई रीति मूरु विधद ग्रहगळिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कश्चित् क्रीडितुकामो वै भोक्तुकामस्तथापरः।  
@@ -1636,6 +1909,11 @@ The man who loses his reason on account of his mind being demoralised with vices
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनिगॆ ऎप्पत्तुवर्षगळागुववरॆगॆ ई ग्रहगळु इरुत्तवॆ. अदर नंतर देहिगळिगॆ ज्वरवे ग्रहगळ समानवागिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1660,6 +1938,11 @@ The man who loses his reason on account of his mind being demoralised with vices
 <details><summary>Ganguli</summary>
 
 I have thus described to thee, O king, the evil spirits that mould the destinies of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळन्नु हरडदे इट्टुकॊळ्ळुवुदरिंद, ताळ्मॆयिंदिरुवुदरिंद, शुचियागिरुवुदरिंद, नित्यवू आस्तिकरन्नु, शद्धॆ, दानगळन्नु माडुववरन्नु सदा ग्रहगळु तॊरॆयुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1692,6 +1975,11 @@ I have thus described to thee, O king, the evil spirits that mould the destinies
 Thou who art devoted to Maheswara art never troubled by them."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यर बळिबरुव ई ग्रहगळ कुरितु नानु हेळिद्देनॆ. देव महेश्वरन भक्त नररन्नु ग्रहगळु मुट्टुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्येष ते ग्रहोद्देशो मानुषाणां प्रकीर्तितः।  
@@ -1701,6 +1989,11 @@ Thou who art devoted to Maheswara art never troubled by them."
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! इस प्रकार मैंने मनुष्योंको जो ग्रहोंकी बाधा प्राप्त होती है, उसका संक्षेपसे वर्णन किया है। जो भगवान् महेश्वरके भक्त हैं, उन मनुष्योंको भी ये ग्रह नहीं छूते हैं॥५९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगीरसोपाख्यानदल्लि मनुष्यग्रहकथनदल्लि इन्नूराहत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

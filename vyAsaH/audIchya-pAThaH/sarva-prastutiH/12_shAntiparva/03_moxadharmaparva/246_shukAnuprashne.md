@@ -14,6 +14,11 @@ title_full = "246 परमात्माकी श्रेष्ठता, �
 
 परमात्माकी श्रेष्ठता, उसके दर्शनका उपाय तथा इस ज्ञानमय उपदेशके पात्रका निर्णय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परमात्मन श्रेष्ठतॆ; दर्शनोपाय; ज्ञानोपदेशक्कॆ पात्रनादवन निर्णय (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "246 परमात्माकी श्रेष्ठता, �
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'The Jiva-soul is endued with all those entities that are modifications of Prakriti. These do not know the Soul but the Soul knows them all. Like a good driver proceeding with the aid of strong, well-broken, and high-mettled steeds along the paths he selects, the Soul acts with the aid of these, called the senses, having the mind for their sixth. The objects of the senses are superior to the senses themselves. The mind is superior to those objects. The understanding is superior to the mind. The Soul, also called Mahat, is superior to the understanding. Superior to Mahat is the Unmanifest (or Prakriti).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “प्रकृतिय विकारगळिंद क्षेत्रज्ञनु परिश्रितनागिद्दानॆ. अवुगळु अवनन्नु तिळियलारवु. आदरॆ अवनु अवुगळन्नु तिळिदिरुत्तानॆ. [^bmr_12_238_238_1]
+
+[^bmr_12_238_238_1]: सेनजित् मत्तु ब्राह्मणर संवादवु ई मॊदलु इदे शांतिपर्वद अध्याय 24रल्लि व्यासनु युधिष्ठिरनिगॆ उपदेशरूपदल्लि हेळिद्दिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -61,6 +73,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+चतुर सारथियु चॆन्नागि पळगिरुव कुदुरॆगळिंद रथवन्नु निर्वहिसुवंतॆ क्षेत्रज्ञनु मनस्सु मत्तु ऐदु इंद्रियगळ मूलक तन्न कार्यवन्नु निर्वहिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैश्चैवं कुरुते कार्यं मनःषष्ठैरिहेन्द्रियैः।  
@@ -84,6 +101,11 @@ _व्यासजी कहते हैं—_ बेटा! देह, इ�
 <details><summary>Ganguli</summary>
 
 Superior to the Unmanifest is Brahma. There is nothing Superior to Brahma. That is the highest limit of excellence and the highest goal. The Supreme Soul is concealed in every creature. It is not displayed for ordinary men to behold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंद्रियगळिगिंतलू इंद्रियार्थगळु श्रेष्ठवादवुगळु. इंद्रियार्थगळिगिंतलू मनस्सु श्रेष्ठवादुदु. मनस्सिगिंतलू बुद्धियु श्रेष्ठवादुदु. बुद्धिगिंतलू आत्म मत्तु आत्मक्किंतलू महत्तत्त्ववु श्रेष्ठवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -112,6 +134,11 @@ Superior to the Unmanifest is Brahma. There is nothing Superior to Brahma. That 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महत्तत्त्वक्किंतलू अव्यक्त मूलप्रकृतियु श्रेष्ठवादुदु. अव्यक्तक्किंतलू अमृतस्वरूपी परमात्मनु श्रेष्ठनु. आ अमृतरूपिगिंतलू श्रेष्ठवादुदु बेरॆ यावुदू इल्ल. अदे श्रेष्ठतॆय पाराकाष्ठॆ मत्तु परम गतियु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महतः परमव्यक्तमव्यक्तात् परतोऽमृतम् ।  
@@ -135,6 +162,11 @@ Superior to the Unmanifest is Brahma. There is nothing Superior to Brahma. That 
 <details><summary>Ganguli</summary>
 
 Only Yogins with subtile vision behold the Supreme Soul with the aid of their keen and subtile understanding.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सर्वभूतगळल्लियू गूढनागिरुव परमात्मनु इंद्रियगळिगॆ काणिसुवुदिल्ल. तत्त्वदर्शिगळु तम्म सूक्ष्म मत्तु श्रेष्ठ बुद्धियिंद अवनन्नु काणुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -164,6 +196,11 @@ Only Yogins with subtile vision behold the Supreme Soul with the aid of their ke
 Merging the senses having the mind for their sixth and all the objects of the senses into the inner Soul by the aid of the Understanding, and reflecting upon the three states of consciousness, viz., the object thought, the act of thinking, and the thinker, and abstaining by contemplation from every kind of enjoyment, equipping his mind with the knowledge that he is Brahma's self, laying aside at the same time all consciousness of puissance, and thereby making his soul perfectly tranquil, the Yogin obtains that to which immortality inheres.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बुद्धिय मूलक मनस्सु, इंद्रियगळु मत्तु इंद्रियार्थगळन्नु अंतरात्मनल्लि लीनगॊळिसि, अनेकविधद योचनॆगळन्नु योचिसदे, विद्यासंपादित मनस्सन्नु ध्यानासक्तगॊळिसि नानु ऎंब भावनॆयन्नु तॊरॆदु प्रशांतात्मनागि योगियु अमृत पदवन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरात्मनि संलीय मनःषष्ठानि मेधया।  
@@ -191,6 +228,11 @@ Merging the senses having the mind for their sixth and all the objects of the se
 That person, however, who happens to be the slave of all his senses and whose ideas of right and wrong have been confounded, already liable as he is to death, actually meets with death by such surrender of self to (the passions). Destroying all desires, one should merge the gross Understanding into one's subtile Understanding.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व इंद्रियगळिगू वशनागिरुव, चंचल स्मरणॆयुळ्ळ मत्तु कामक्रोधादिगळिगॆ तन्नन्नु अर्पिसिकॊंडिरुव मनुष्यनु मृत्युवन्ने उपभोगिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां तु सर्वेषां वश्यात्मा चलितस्मृतिः।  
@@ -214,6 +256,11 @@ That person, however, who happens to be the slave of all his senses and whose id
 <details><summary>Ganguli</summary>
 
 Having thus merged the gross into the subtile Understanding, one is sure to become a second Kalanjara mountain. By purifying his heart, the Yogin transcends both righteousness and its reverse.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वसंकल्पगळन्नू परित्यजिसि चित्तवन्नु सूक्ष्मबुद्धियल्लि लीनगॊळिसबेकु. हीगॆ बुद्धियल्लि चित्तवन्नु लयगॊळिसिदवनु कालवन्ने विनाशगॊळिसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -241,6 +288,11 @@ Having thus merged the gross into the subtile Understanding, one is sure to beco
 By purifying his heart and by living in his own true nature, he attains to the highest happiness. The indication of that purity of heart (of which I speak) is that one who has attained to experiences that state of unconsciousness (with respect of all one's surroundings) which one experiences in dreamless slumber.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चित्तद प्रसन्नतॆयिंद यतियु शुभाशुभगळन्नु त्यजिसुत्तानॆ. आ प्रसन्नात्मनु आत्मनल्लिये बुद्धियन्निरिसि अनंत सुखवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चित्तप्रसादेन यतिर्जहातीह शुभाशुभम् ।  
@@ -260,6 +312,13 @@ By purifying his heart and by living in his own true nature, he attains to the h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तृप्तनागि सुखवागि निद्रिसुवुदे प्रशांत चित्तद लक्षणवु. गाळियिल्लदिरुव स्थळदल्लि उरियुत्तिरुव दीपवु हेगॆ कंपिसुवुदिल्लवो हागॆ चंचलिसदे मनस्सु आत्मनल्लि लीनवागिरुवुदु चित्तस्वास्थ्यद लक्षणवु. [^bmr_12_238_238_2]
+
+[^bmr_12_238_238_2]: विषये ऎंब पाठांतरविदॆ (गीता प्रॆस्). ई अनुवाददल्लि विषये ऎन्नुवुदन्ने सरियॆंदु परिगणिसिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -284,6 +343,13 @@ By purifying his heart and by living in his own true nature, he attains to the h
 <details><summary>Ganguli</summary>
 
 The Yogin who has attained to that state lives like the steady flame of a lamp that burns in a place where the atmosphere is perfectly still. Becoming abstemious in diet, and having cleansed his heart, that Yogin who applies his Soul to the Soul succeeds in beholding the Soul in the Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सत्त्वाहारियागि विशुद्ध मनस्सुळ्ळवनागि रात्रिय मॊदल मत्तु कडॆय यामगळल्लि बुद्धियन्नु आत्मनल्लि एकाग्रगॊळिसुत्तिद्दरॆ योगियु तन्नल्लिये परमात्मनन्नु काणुत्तानॆ. [^bmr_12_238_238_3]
+
+[^bmr_12_238_238_3]: किं नु मुह्यसि मूढस्त्वं ऎंब पाठांतरविदॆ (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -311,6 +377,11 @@ The Yogin who has attained to that state lives like the steady flame of a lamp t
 This discourse, O son, intended for thy instruction, is the essence of all the Vedas. The truths herein disclosed are incapable of being understood by the aid of inference alone or by that of mere study of the scriptures. One must understand it oneself by the aid of faith.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! नानु उपदेशिसुत्तिरुव इदु परमात्मन ज्ञानवन्नुंटुमाडुव सर्ववेदगळ रहस्यवागिदॆ. आदरॆ इदन्नु केवल अनुमानदिंदागली आगमगळिंदागली तिळियलागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रहस्यं सर्ववेदानामनैतिह्यमनागमम् ।  
@@ -336,6 +407,11 @@ This discourse, O son, intended for thy instruction, is the essence of all the V
 By churning the wealth that is contained in all religious works and in all discourses based on truth, as also the ten thousand Richs, this nectar hath been raised.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु सर्व धर्माख्यानगळु मत्तु सत्याख्यानगळल्लिरुव संपत्तागिदॆ. हत्तुसाविर ऋक्कुगळन्नु मथिसि ई अमृतवन्नु तॆगॆयलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्माख्यानेषु सर्वेषु सत्याख्याने च यद् वसु।  
@@ -359,6 +435,11 @@ By churning the wealth that is contained in all religious works and in all disco
 <details><summary>Ganguli</summary>
 
 As butter from curds and fire from wood, even hath this been raised for the sake of my son,--this that constituteth the knowledge of all truly wise men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊसरन्नु कडॆदु बॆण्णॆयन्नु तॆगॆयुवंतॆ मत्तु कट्टिगॆयिंद अग्नियन्नु हॊरडिसुवंतॆ मगनिगागि नानु विद्वांसर ई ज्ञानवन्नु संग्रहिसिद्देनॆ. पुत्र! ई शास्त्रवन्नु स्नातकरिगॆ हेळि उपदेशिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -414,6 +495,11 @@ It should not be communicated to one that is not conversant with the Vedas, or o
 It should never be communicated to one whose intellect hath been consumed by the science of disputation, or one that is vile or low. Unto that person, however, who is possessed of fame, or who deserveth applause (for his virtues), or who is of tranquil soul, or possessed of ascetic merit, unto a Brahmana who is such, unto one's son or dutiful disciple, this discourse containing the very essence of duties should be communicated, but on no account should it be communicated to others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रशांतनागिरदवनिगॆ, दांतनागिल्लदवनिगॆ, तपस्वियागिल्लदवनिगॆ, वेदविदुषनागिरदवनिगॆ, विधेयनागिल्लदिरुववनिगॆ, असूयॆयिरुववनिगॆ, सरळतॆयिल्लदिरुववनिगॆ, हेळिदुदन्नु माडदिरुववनिगॆ, तर्कशास्त्रदल्लिये मुळुगिदवनिगॆ मत्तु चाडिकोरनिगॆ इदन्नु उपदेशिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावेदविदुषे वाच्यं तथा नानुगताय च।  
@@ -447,6 +533,11 @@ It should never be communicated to one whose intellect hath been consumed by the
 If any person makes a gift of the whole earth with all her treasures, unto one conversant with truth, the latter would still regard the gift of this knowledge to be very much superior to that gift.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानवन्नु श्लाघिसुव, श्लाघनीयनाद, प्रशांतात्मनाद तपस्वी प्रिय पुत्रनिगागली विधेय शिष्यनागली ई रहस्य धर्मवन्नु हेळबेकु. अन्यरिगॆ ऎंदू इदन्नु हेळिकॊडबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्लाघिने श्लाघनीयाय प्रशान्ताय तपस्विने ॥ १८ ॥  
@@ -476,6 +567,11 @@ If any person makes a gift of the whole earth with all her treasures, unto one c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ रत्नपूर्ण ई महियन्ने कॊट्टुबिडुव नरनिगू इदे श्रेयस्करवॆंदु तत्त्वविदुवु तिळिदुकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्यप्यस्य महीं दद्याद् रत्नपूर्णामिमां नरः।  
@@ -500,6 +596,11 @@ If any person makes a gift of the whole earth with all her treasures, unto one c
 <details><summary>Ganguli</summary>
 
 I shall now discourse to thee on a subject that is a greater mystery than this, a subject that is connected with the Soul, that transcends the ordinary understandings of human beings, that has been beheld by the foremost of Rishis, that has been treated in the Upanishads, and that forms the topic of thy inquiry.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु नन्नन्नु केळिरुव, इदक्किंतलू गुह्यतरवाद, महर्षिगळु कंडुकॊंडिरुव, वेदांतगळल्लि हाडिरुव आ अतिमानुष अध्यात्मवन्नु निनगॆ हेळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -548,6 +649,11 @@ Tell me what, after this is in thy mind? Tell me in what thou has still any doub
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पुत्र! तुम्हारे मनमें जो वस्तु सर्वश्रेष्ठ जान पड़ती हो तथा जिसके विषयमें तुम्हें कहीं संशय हो रहा हो, उसे पूछो और उसके उत्तरमें मैं जो कुछ तुम्हारे सामने कहूँ, उसे सुनो! बोलो, मैं फिर तुम्हें किस विषयका उपदेश करूँ॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरामूवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

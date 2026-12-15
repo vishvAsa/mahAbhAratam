@@ -14,6 +14,11 @@ title_full = "017 अगस्त्यजीका इन्द्रसे न
 
 अगस्त्यजीका इन्द्रसे नहुषके पतनका वृत्तान्त बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+आग अल्लिगॆ आगमिसिद अगस्त्यनु इंद्रादि देवतॆगळिगॆ नहुषनु देवराज्यदिंद भ्रष्टनादुदन्नु तिळिसुवुदु (1-6). हेगॆंदु केळलु, अगस्त्यनु नहुषनु तन्नन्नु ऒदॆदुदन्नू, तानु अवनिगॆ भूमियल्लि हावागि हत्तु साविर वर्षगळु संचरिसुत्तीयॆ ऎंदु शापवित्तुदन्नू हेळिदुदु (7-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -43,6 +48,15 @@ title_full = "017 अगस्त्यजीका इन्द्रसे न
 "Salya continued, 'Indra, well-pleased, began to question that best of saints and greatest of Brahmanas when he was seated on a seat after receiving due honours, thus, O revered saint, O best of Brahmanas, I wish to have it recited by thee how Nahusha of vicious soul was hurled from heaven.'
 
 "Agastya said, 'Listen, O Indra, to the pleasant narrative how the wicked and vicious Nahusha, intoxicated with pride of strength, had been hurled from heaven. The pure-spirited Brahmanas and celestial saints, while carrying him, weary with toil, questioned that vicious one, O best of victors, saying, 'O Indra, there are certain hymns in the Vedas, directed to be recited while sprinkling the cows. Are they authentic or not? Nahusha, who had lost his senses by the operation of the Tamas, told them that they were not authentic.' The saints then said, 'Thou art tending towards unrighteousness; thou takest not to the righteous path. The greatest saints have formerly said they are authentic, O Indra.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “धीमत देवराजनु नहुषन वधॆय उपायवन्नु लोकपालकरॊडनॆ समालोचिसुत्तिरलु अल्लि तपस्वी भगवान् अगस्त्यनु काणिसिकॊंडनु.
+
+अवनु इंद्रनन्नु अर्चिसि हेळिदनु: “ऒळ्ळॆयदायितु! नीनु विश्वरूपन विनाश मत्तु वृत्रासुरन वधॆय नंतर वृद्धिसिद्दीयॆ.
+
+पुरंदर! ऒळ्ळॆयदायितु! देवराज्यदिंद नहुषनु भ्रष्टनागिद्दानॆ. बलसूदन! ऒळ्ळॆयदायितु! निन्न शत्रुगळु नाशवागि निन्नन्नु नानु नोडुत्तिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -93,6 +107,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! जिस 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इंद्रनु हेळिदनु: “महर्षे! निनगॆ स्वागत. निन्न दर्शनदिंद नानु प्रीतनागिद्देनॆ. नन्निंद ई पाद्य, आचमनीय मत्तु अर्घ्यवन्नु स्वीकरिसु!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वागतं ते महर्षेऽस्तु प्रीतोऽहं दर्शनात् तव।  
@@ -130,6 +149,11 @@ _इन्द्र बोले—_ महर्षे! आपका स्व�
 <details><summary>Ganguli</summary>
 
 And incited by Untruth, he touched me on my head with his foot.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “आ मुनिसत्तमनन्नु पूजिसि आसनदल्लि कुळ्ळिरिसि संतोषगॊंड देवेशनु ब्राह्मणर्षभनन्नु केळिदनु: “भगवन्! द्विजोत्तम! पापनिश्चय नहुषनु स्वर्गदिंद हेगॆ परिभ्रष्टनाद ऎंदु केळलु बयसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -173,6 +197,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! मुन�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “शक्र! दुरात्म, राजा, दुराचारि, बलदर्पित नहुषनु स्वर्गदिंद हेगॆ भ्रष्टनाद ऎन्नुव प्रिय वार्तॆयन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु शक्र प्रियं वाक्यं यथा राजा दुरात्मवान्।  
@@ -203,6 +232,11 @@ _अगस्त्यजीने कहा—_ इन्द्र! बलक�
 <details><summary>Ganguli</summary>
 
 At this, O lord of Sachi, he became divested of power and of good looks.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देव! विजयिगळल्लि श्रेष्ठ! पापकारिणि नहुषनन्नु हॊत्तु आयासगॊंड महाभाग, अमल ब्रह्मर्षि देवर्षिगळु नहुषनन्नु केळिदरु: “हसुगळिगॆ प्रोक्षणॆ माडुवाग हेळुव मंत्रगळु वेदगळल्लि इवॆयष्टे! अवुगळिगॆ प्रमाणगळिवॆये हेळु!” वासव! तमस्सिनिंद मूढचेतननागिद्द नहुषनु इल्लवॆंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -274,6 +308,11 @@ Then, as he was agitated and overpowered with fear, I spoke to him, 'Since thou 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “नीनु अधर्मदल्लि नडॆदुकॊळ्ळुत्तिद्दीयॆ. धर्मदल्लि नडॆयुत्तिल्ल. हिंदॆ महर्षिगळु इवक्कॆ प्रमाणगळिवॆयॆंदु हेळिद्दारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मे सम्प्रवृत्तस्त्वं धर्मं न प्रतिपद्यसे।  
@@ -299,6 +338,11 @@ _ऋषिगण बोले—_ तुम अधर्ममें प्र�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “वासव! हीगॆ मुनिगळॊंदिगॆ वादिसुत्तिरलु अधर्मपीडितनाद अवनु पाददिंद नन्न नॆत्तियन्नु मुट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विवदमानः स मुनिभिः सह वासव।  
@@ -318,6 +362,11 @@ _अगस्त्यजी कहते हैं—_ इन्द्र! त�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शचीपते! आग अवनु तेजस्सन्नु कळॆदुकॊंडु भयभीतनादनु. आ भयपीडित अविग्ननिगॆ नानु हेळिदॆनु: “पूर्वदल्लि ब्रह्मनिंद सृष्टिसल्पट्ट ब्रह्मर्षिगळु अनुष्ठान माडुत्तिरुवुदन्नु अदुष्टवॆंदु दूषिसुत्तिद्दीयॆ मत्तु पाददिंद नन्नन्नु स्पर्षिसिद्दीयॆ. मूढ! ब्रह्मन समानराद दुरासदराद ई ऋषिगळन्नु वाहनगळन्नागिसि प्रयाणिसुत्तिद्दीयल्ल! नीनु स्वर्गदिंद प्रभॆयन्नु कळॆदुकॊंडु बीळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +428,11 @@ When that period is full, thou mayst come back to heaven.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुण्यवन्नु कळॆदुकॊंडु महीतलदल्लि परिभ्रष्टनागि हत्तु साविर वर्षगळु महा सर्पद रूपवन्नु धरिसि संचरिसुत्तीयॆ. पापवु संपूर्णवागि ध्वंसवाद नंतर पुनः स्वर्गवन्नु पडॆयुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दशवर्षसहस्राणि सर्परूपधरो महान् ।  
@@ -402,6 +456,11 @@ When that period is full, thou mayst come back to heaven.
 <details><summary>Ganguli</summary>
 
 Thus hath that wretch been hurled from the throne of heaven, O repressor of foes.' How fortunate, O Indra, that we are flourishing now. That thorn of the Brahmanas hath been killed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! ई रीति आ दुरात्मनु देवराज्यदिंद भ्रष्टनादनु. शक्र! आ ब्राह्मणकंटकनु हतनादुदु मत्तु नीनु वृद्धिहॊंदिदुदु ऒळ्ळॆयदे आयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -435,6 +494,11 @@ Thus hath that wretch been hurled from the throne of heaven, O repressor of foes
 O lord of Sachi, repair thou to heaven, protect the worlds, subdue thy senses, subdue thy foes, and be glorified by the great saints.'
 
 "Salya continued, 'Then, O ruler of men, the gods, and the bands of great saints were exceedingly pleased.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शचीपते! त्रिविष्टपवन्नु सेरि लोकगळन्नु पालिसु. जितेंद्रियरू शत्रुगळन्नु गॆद्दवरू आद महर्षिगळिंद स्तुतिसिकॊळ्ळु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -475,6 +539,13 @@ O lord of Sachi, repair thou to heaven, protect the worlds, subdue thy senses, s
 And so also were the Pitris, the Yakshas, the Snakes, the Rakshasas, the Gandharvas, and all the bands of celestial nymphs. And the tanks, the rivers, the mountains, and the seas also were highly pleased. And all came up and said, 'How fortunate, O slayer of foes, that thou art flourishing!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शल्यनु हेळिदनु: “आग देवतॆगळु तुंबा संतोषगॊंडु महर्षिगणगळिंद, पितृगळु, यक्षरु, भुजगरु, राक्षसरु, गंधर्वरु, देवकन्यॆयरु मत्तु अप्सर गणगळिंद सुत्तुवरॆयल्पट्टरु.
+
+विशांपते! सरोवरगळु, नदिगळु, पर्वतगळु, सागरगळु ऎल्लरू हत्तिरबंदु हेळिदरु: “शत्रुहन्! नीनु वर्धिसुत्तिरुवुदु ऒळ्ळॆयदायितु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो देवा भृशं तुष्टा महर्षिगणसंवृताः।  
@@ -503,6 +574,11 @@ _शल्य कहते हैं—_ युधिष्ठिर! तदन�
 How fortunate, that the intelligent Agastya hath killed the vicious Nahusha! How fortunate that the vile individual hath been turned into a snake to roam over the earth!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत अगस्त्यनिंद आ पापि नहुषनु हतनादुदू ऒळ्ळॆयदे आयितु. ऒळ्ळॆयदायितु आ पापियन्नु महीतलदल्लि सर्पवागि संचरिसुवंतॆ माडलायितु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपागम्याब्रुवन् सर्वे दिष्ट्या वर्धसि शत्रुहन्।  
@@ -513,6 +589,11 @@ How fortunate, that the intelligent Agastya hath killed the vicious Nahusha! How
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे सब लोग इन्द्रके पास आकर बोले—‘शत्रुहन्! आपका अभ्युदय हो रहा है, यह सौभाग्यकी बात है। बुद्धिमान् अगस्त्यजीने पापी नहुषको मार डाला और उस पापाचारीको पृथ्वीपर सर्प बना दिया, यह भी हमारे लिये बड़े हर्ष तथा सौभाग्यकी बात है’॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि इंद्रागस्त्यसंवाददल्लि हदिनेळनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

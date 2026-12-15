@@ -93,6 +93,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And liberated (from slavery), he went to king Virata, and having saluted the monarch, took his departure. And the Pandavas also replying on the might of their own arms, and endued with modesty and observant of vows, having slain their enemies and liberated Susarman, passed that night happily on the field of battle. And Virata gratified those mighty warriors, the sons of Kunti, possessed of super-human prowess with wealth and honour. And Virata said, "All these gems of mine are now as much mine as yours.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक, विराटनु अतिमानुष पराक्रमि महारथ कौंतेयरन्नु धन-सन्मानगळिंद गौरविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो विराटः कौन्तेयानतिमानुषविक्रमान् ।  
@@ -119,6 +124,13 @@ And liberated (from slavery), he went to king Virata, and having saluted the mon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विराटनु हेळिदनु: “रत्नगळु हेगॆ नन्नवो हागॆ निम्मवू कूड. अवुगळिंद निम्म निम्म बयकॆगॆ सुखक्कॆ तक्कंतॆ ऎल्लरू कार्यमाडिकॊळ्ळि.
+
+शत्रुनाशकरे! अलंकृत कन्यॆयरन्नू, विविध संपत्तुगळन्नू, निम्म मनस्सु बयसिदुदन्नू कॊडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +162,11 @@ _विराटने कहा—_ युद्धमें शत्रुओ
 <details><summary>Ganguli</summary>
 
 Do ye according to your pleasure live here happily. And ye smiter of foes in battle, I will bestow on you damsels decked with ornaments, wealth in plenty, and other things that ye may like. Delivered from perils today by your prowess, I am now crowned with victory.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निम्म पराक्रमदिंद नानिंदु बिडुगडॆगॊंडु इल्लि कुशलदिंदिद्देनॆ. आद्दरिंद नीवॆल्लरू मत्स्यरिगॆ ऒडॆयरु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +201,11 @@ Do ye all become the lords of the Matsyas.'
 "Vaisampayana continued, 'And when the king of the Matsyas had addressed them thus, those descendants of the Kurus with Yudhishthira at their head, joining their hands, severally replied unto him saying, 'We are well-pleased with all that thou sayest, O monarch.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हागॆ हेळिद मत्स्यराजनिगॆ आ पांडवरॆल्लरू युधिष्ठिरनन्नु मुंदुमाडिकॊंडु ऒब्बॊब्बरू कैमुगिदु हेळिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेतिवादिनं मत्स्यं कौरवेयाः पृथक् पृथक्।  
@@ -216,6 +238,11 @@ _वैशम्पायनजी कहते हैं—_ इस प्र�
 We, however, have been much gratified that thou hast today been freed from thy foes.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राज! निन्नॆल्ल मातिनिंद नावु आनंदितरागिद्देवॆ. नीनिंदु हगॆगळिंद मुक्तनादॆ. अदरिंदले नावु संतुष्टरागिद्देवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिनन्दाम ते वाक्यं सर्वं चैव विशाम्पते।  
@@ -245,6 +272,11 @@ We, however, have been much gratified that thou hast today been freed from thy f
 <details><summary>Ganguli</summary>
 
 Thus answered, that foremost of kings, Virata the lord of the Matsyas, again addressed Yudhishthira, saying, 'Come, we will install thee in sovereignty of the Matsyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाबाहु, राजश्रेष्ठ मत्स्यराज विराटनु मत्तॆ युधिष्ठिरनिगॆ संतुष्टनागि हेळिदनु: “बा! निनगॆ अभिषेक माडुत्तेनॆ, नीनु नम्म मत्स्यक्कॆ राजनागु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -279,6 +311,11 @@ Thus answered, that foremost of kings, Virata the lord of the Matsyas, again add
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुनाशकने! नीनु मनस्सिनल्लि इष्टपट्टुदन्नु कॊडुत्तेनॆ. नम्मदॆल्लक्कू नीनु अर्हनागिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसश्चाप्यभिप्रेतं यथेष्टं भुवि दुर्लभम्।  
@@ -311,6 +348,11 @@ Thus answered, that foremost of kings, Virata the lord of the Matsyas, again add
 And we will also bestow on thee things that are rare on earth and are objects of desire, for thou deservest everything at our hands. O foremost of Brahmanas of the Vaiyaghra order I will bestow on thee gems and kine and gold and rubies and pearls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैयाघ्रपद गोत्रद ब्राह्मणश्रेष्ठने! रत्नगळु, गोवुगळु, चिन्न, मणि, मुत्तु मुंतादुदॆल्लवन्नू निनगॆ कॊडुत्तेनॆ. निनगॆ ऎल्ल रीतियल्लू नमस्कार!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नानि गाः सुवर्णं च मणिमुक्तमथापि च।  
@@ -335,6 +377,11 @@ And we will also bestow on thee things that are rare on earth and are objects of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्निंदागिये नानिंदु मत्तॆ नन्न राज्यवन्नु काणुत्तिद्देनॆ. ननगॆ कळवळवन्नुंटुमाडिद आ शत्रुवु ईग नन्न वशनागिद्दानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -365,6 +412,11 @@ And we will also bestow on thee things that are rare on earth and are objects of
 <details><summary>Ganguli</summary>
 
 I bow unto thee. It is owing to thee that I once more behold today my sons and kingdom. Afflicted and threatened as I had been with disaster and danger, it is through thy prowess that I have not succumbed to the foe.' Then Yudhishthira again addressed the Matsyas, saying, 'Well-pleased are we with the delightful words that thou hast spoken. Mayst thou be ever happy, always practising humanity towards all creatures.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग युधिष्ठिरनु मत्स्यनिगॆ मत्तॆ हेळिदनु: “मत्स्य! निन्न मातिनिंद ननगॆ संतोषवागुत्तिदॆ. नीनु मनोज्ञवागि मातनाडुत्तिरुवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -487,6 +539,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Hearing these words of him, king Matsya ordered the messengers, saying,' 'Do ye repair to the city and proclaim my victory in battle. And let damsels and courtesons, decked in ornaments, come out of the city with every kind of musical instruments.' Hearing this command uttered by the king of the Matsyas, the men, laying the mandate on their head, all departed with cheerful hearts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावागलू दयापरनागिद्दुकॊंडु नित्य सुखियागिरु. राज! मित्ररिगॆ प्रियवन्नु तिळिसुवुदक्कागि दूतरु बेग निन्न नगरक्कॆ होगलि. निन्न जयवन्नु सारलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छन्तु दूतास्त्वरितं नगरं तव पार्थिव ॥ १५ ॥  
@@ -514,6 +571,11 @@ Hearing these words of him, king Matsya ordered the messengers, saying,' 'Do ye 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक, आ मातिनंतॆ मत्स्यराजनु दूतरिगॆ अप्पणॆमाडिदनु: “पुरक्कॆ होगि युद्धदल्लि नम्म गॆलुवन्नु सारिरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आचक्षध्वं पुरं गत्वा संग्रामविजयं मम।  
@@ -540,6 +602,11 @@ Hearing these words of him, king Matsya ordered the messengers, saying,' 'Do ye 
 And having repaired to the city that very night, they proclaimed at the hour of sunrise the victory of the king about the city-gates.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुमाररु चॆन्नागि अलंकरिसिकॊंडु नन्न पुरदिंद हॊरबरलि. ऎल्ल वाद्यगळू, चॆन्नागि सिंगरिसिकॊंड वेश्यॆयरू बरलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वादित्राणि च सर्वाणि गणिकाश्च स्वलंकृताः।  
@@ -561,6 +628,11 @@ And having repaired to the city that very night, they proclaimed at the hour of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ दूतरु ऒंदे रात्रियल्लि अल्लिगॆ होगि सूर्योदयदल्लि विराट नगरद समीपदल्लि जयवन्नु घोषिसिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते गत्वा तत्र तां रात्रिमथ सूर्योदयं प्रति।  
@@ -570,6 +642,11 @@ And having repaired to the city that very night, they proclaimed at the hour of 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 रातमें ही वहाँसे प्रस्थान करके सूर्योदय होते-होते दूत विराटकी राजधानीमें जा पहुँचे और वहाँ उन्होंने सब ओर मत्स्यराजकी विजय घोषित कर दी॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि विराट पर्वदल्लि गोहरण पर्वदल्लि दक्षिणगोग्रहदल्लि विराटजयघोषदल्लि मूवत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

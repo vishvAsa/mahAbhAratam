@@ -22,6 +22,11 @@ title_full = "008 यमराजकी सभाका वर्णन"
 
 यमराजकी सभाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यमसभॆय वर्णनॆ (1-38).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "008 यमराजकी सभाका वर्णन"
 <details><summary>Ganguli</summary>
 
 "Narada said,--'O Yudhisthira, I shall now describe the assembly house of Yama, the son of Vivaswat, which, O son of Pritha, was built by Viswakarma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “युधिष्ठिर! विश्वकर्मनु वैवस्वत यमनिगोस्कर निर्मिसिद दिव्य सभॆय कुरितु हेळुत्तेनॆ केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _नारदजी कहते हैं—_ कुन्तीनन्दन
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ तेजस्वी, सूर्यन प्रकाशदंतॆ बॆळगुत्तिरुव सभॆयु नूरु योजन विस्तारवागिद्दु ऎल्लॆल्लि होगलू साद्यवागिरुवंथदागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -95,6 +110,11 @@ _नारदजी कहते हैं—_ कुन्तीनन्दन
 <details><summary>Ganguli</summary>
 
 Listen now to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळगॆ अति उष्णवू इल्ल अति शीतवू इल्ल. मनस्सन्नु संतोषगॊळिसुत्तदॆ. शोकविल्ल. वृद्धाप्यविल्ल. हसिवु बायारिकॆगळिल्ल. अप्रियवादुदेनू इल्ल. दीनतॆयिल्ल. शोकविल्ल मत्तु अनानुकूलवादद्दु एनू इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -141,6 +161,11 @@ Listen now to me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि मनुष्यर मत्तु देवतॆगळ सर्व कामगळू तृप्तिगॊळ्ळुत्तवॆ. अरिंदम! अल्लि भक्ष्य भोज्यगळ मत्तु अवुगळ रुचियल्लि कॊरतॆयिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -192,6 +217,11 @@ Listen now to me.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि पुण्यसुगंधित मालॆगळिवॆ, मत्तु वृक्षगळु सदा हू हण्णुगळिंद तुंबिरुत्तवॆ. अल्लि रुचिकर तण्णीरु मत्तु बिसि नीरु ऎरडू दॊरॆयुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -268,6 +298,11 @@ Arishtanemi, Siddha, Kritavega, Kriti, Nimi, Pratarddana, Sivi, Matsya, Prithula
 a hundred monarchs called Brahmadatta, and a hundred kings of the name of Iri; more than two hundred Bhishmas, and also a hundred Bhimas; a hundred Prativindhyas, a hundred Nagas, and a hundred Palasas, and a hundred called Kasa and Kusa; that king of kings Santanu, and thy father Pandu, Usangava, Sata-ratha, Devaraja, Jayadratha; the intelligent royal sage Vrishadarva with his ministers; and a thousand other kings known by the name of Sasa-vindu, and who have died, having performed many grand horse-sacrifices with large presents to the Brahmanas--these holy royal sages of grand achievements and great knowledge of the Sastras, wait upon, O King, and worship the son of Vivaswat in that assembly house. And Agastya and Matanga, and Kala, and Mrityu (Death), performers of sacrifices, the Siddhas, and many Yogins; the Prtris (belonging to the classes--called Agniswattas, Fenapa, Ushampa, Swadhavat, and Verhishada), as also those others that have forms; the wheel of time, and the illustrious conveyer himself of the sacrificial butter; all sinners among human beings, as also those that have died during the winter solstice; these officers of Yama who have been appointed to count the allotted days of everybody and everything; the Singsapa, Palasa, Kasa, and Kusa trees and plants, in their embodied forms, these all, O king, wait upon and worship the god of justice in that assembly house of his. These and many others are present at the Sabha of the king of the Pitris (manes).
 
 So numerous are they that I am incapable of describing them either by mentioning their names or deeds. O son of Pritha, the delightful assembly house, moving everywhere at the will of its owner, is of wide extent. It was built by Viswakarma after a long course of ascetic penances. And, O Bharata, resplendent with his own effulgence, it stands glorified in all its beauty. Sannyasis of severe ascetic penance, of excellent vows, and of truthful speech, peaceful and pure and sanctified by holy deeds, of shining bodies and attired in spotless robes, decked with bracelets and floral garlands, with ear-rings of burnished gold, and adorned with their own holy acts as with the marks of their order (painted over their bodies), constantly visit that Sabha (Assembly). Many illustrious Gandharvas, and many Apsaras fill every part of that mansion with music; both instrumental and vocal and with sounds of laughter and dance. And, O son of Pritha, excellent perfumes, and sweet sounds and garlands of celestial flowers always contribute towards making that mansion supremely blest. And hundreds of thousands of virtuous persons, of celestial beauty and great wisdom, always wait upon and worship the illustrious Yama, the lord of created beings in that assembly house. Such, O monarch, is the Sabha, of the illustrious king of the Pitris!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! अल्लि पुण्य राजर्षिगळू, अमल देवर्षिगळू संतोषदिंद वैवस्वत यमनन्नु उपासिसुत्तारॆ - ययाति, नहुष, पुरु, मांधात, सोमक, नृग, त्रदस्यु, तुरय, कृतवीर्य, शृतश्रव, अरिप्रणुत्, सुसिंह, कृतवेग, कृति, निमि, प्रतर्दन, शिबि, मत्स्य, पृथ्वक्ष, बृहद्रथ, ऐड, मरुत, कुशिक, सांकस्य, संकृति, भाव, चतुरश्व, सदश्वोर्मि. पार्थिव कार्तिवीर्य, भरत, सुरथ, सुनीथ, नैषध नल, दिवोदास, सुमन, अंबरीष, भगीरथ, व्यश्व, स्वदश्व, वध्रश्व, पंचहस्त, पृथुश्रव, ऋषद्गु, वृषसेन, क्षुप, सुमहाबल, ऋषदश्व, वसुमन, ध्वजी रथी पुरुकुत्स, अरिष्ठिशेण, दिलीप, महात्म उशीनर, औशीनर, पुंडरीक, शर्याति, शरभ, शुचि, अंग, अरिष्ट, वेन, दुःषंत, संजय, जय, भामस्वरि, सुनीथ, निषध, त्विशीरथ, करंधम, बाह्लीक, सुद्युम्न, बलवान् मधु, कपोतरोम, तृणक, सहदेव, अर्जुन, राम दाशरथि, लक्ष्मण, प्रतर्दन, अलर्क, कक्षसेन, गय, गौर, जामदग्नि राम, नाभाग, सगर, भूरिद्युम्न, महाश्व, पृथ्वश्व, जनक, वैन्य, राज वारिषेण, पुरुज, जनमेजय, ब्रह्मदत्त, त्रिगर्त, राज उपरिचर, इंद्रद्युम्न, भीमज, गय, पृष्ठ, अनघ नय, पद्म, मुचुकुंद, भूरिद्युम्न, प्रसेनजित्, अरिष्टनेमि, प्रद्युम्न, पृथगाश्व, अजक, नूरु मत्स्य नृपतियरु, नूरु नीपरु, नूरु हयरु, नूरु धृतराष्ट्ररु, ऎंभत्तु जनमेजयरु, नूरु ब्रह्मदत्तरु, नूरु वैरि ईरिगळु, राजर्षि शंतनु, निन्न तंदॆ पांडु, उशद्गव, शतरथ, देवराज, जयद्रथ, राजर्षि वृषादर्भि, मंत्रिगळ सहित धाम्ना, बहळष्टु भूरि दक्षिणॆगळन्नित्तु अश्वमेधेष्ठिगळन्नु नडॆसिद सहस्रारु शतबिंदुगळु. ई ऎल्ल कीर्तिमंत, बहुश्रुत, पुण्य राजर्षिगळु आ सभॆयल्लि वैवस्वतनन्नु आराधिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -391,6 +426,11 @@ So numerous are they that I am incapable of describing them either by mentioning
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्य, मतंग, काल, मृत्यु, यज्वान, सिद्धरु, योगशरीरिगळु, अग्निष्वात्तरु, पितररु, फेनपरु, चोश्मपरु, स्वधावंतरु, बर्हिषदरु, मूर्तिमंतरु, कालचक्र, साक्षात् भगवान् हव्यवाहन, दुष्कृतकर्मि नररु, दक्षिणायनदल्लि मृतहॊंदिदवरु, कालवन्नु नडॆसुव यमनन्नु अरित मनुष्यरु, शिंशप मत्तु पालाश वृक्षगळु, कश मत्तु कुशगळु, धर्मराज मूर्तिमंत निरामयनन्नु उपासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अगस्त्योऽथ मतङ्गश्च कालो मृत्युस्तथैव च।  
@@ -434,6 +474,11 @@ So numerous are they that I am incapable of describing them either by mentioning
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! इवरु मत्तु इन्नू बहळष्टु इतर पितृराजन सभासदरागिद्दारॆ मत्तु इवरॆन्नॆल्लरन्नू नाम कर्मगळिंद ऎणिसुवुदु अशक्य. आदरू पार्थ! बेकॆंदल्लिगॆ होगबल्ल ई रम्य सभॆयल्लि ऎंदू इक्कट्टु ऎन्निसुवुदिल्ल. दीर्घकालदवरॆगॆ तपस्सन्नु तपिसि विश्वकर्मनु इदन्नु निर्मिसिदनु मत्तु तन्नदे तेजस्सिनिंद अदु उरियुत्तिदॆयो ऎन्नुवंतॆ बॆळगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +533,11 @@ So numerous are they that I am incapable of describing them either by mentioning
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ उग्रतपस्विगळु, सुव्रतरु, सत्यवादिगळु, शांतरु, सन्यासिगळु, सिद्धरु, पुण्यकर्मगळिंद पूतरादवरु ऎल्लरू हॊळॆयुत्तिरुव देहगळन्नु धरिसि, शुभ्रवस्त्रगळन्नु धरिसि, बण्णबण्णद अंगद मत्तु मालॆगळन्नु धरिसि, ज्वलिसुत्तिरुव कुंडलगळन्नु धरिसि होगुत्तारॆ. इंथह पुण्यकर्म सुकृतरु अनुसरिसुत्तिरलु भूषित महात्म गंधर्वरु मत्तु नूरारु अप्सरगणगळु वाद्य, नृत्य, गीत, हास्य, लास्य मत्तु ऎल्लवुगळिंद पुण्य गंध, शब्धगळिंद दिव्य मालॆगळिंद ऎल्लरू अवनन्नु सुत्तुवरॆदिरुत्तारॆ पार्थ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -584,6 +634,11 @@ So numerous are they that I am incapable of describing them either by mentioning
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नूरु नूरु साविरदष्टु धर्मिगळु महात्म रूपयुक्त मनस्विनि प्रजेश्वरनन्नु उपासनॆ माडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतं शतसहस्राणि धर्मिणां तं प्रजेश्वरम्।  
@@ -609,6 +664,11 @@ So numerous are they that I am incapable of describing them either by mentioning
 I shall now describe unto the assembly house of Varuna also called Pushkaramalini!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महात्म पितृराजन सभॆयु ई रीति इदॆ. ईग पुष्करमालिनी ऎंब वरुणन सभॆय कुरितु हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईदृशी सा सभा राजन् पितृराज्ञो महात्मनः।  
@@ -618,6 +678,11 @@ I shall now describe unto the assembly house of Varuna also called Pushkaramalin
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! पितृराज महात्मा यमकी सभा ऐसी ही है। अब मैं वरुणकी मूर्तिमान् पुष्कर आदि तीर्थमालाओंसे सुशोभित सभाका भी वर्णन करूँगा॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि सभा पर्वदल्लि यमसभावर्णनॆ ऎन्नुव ऎंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

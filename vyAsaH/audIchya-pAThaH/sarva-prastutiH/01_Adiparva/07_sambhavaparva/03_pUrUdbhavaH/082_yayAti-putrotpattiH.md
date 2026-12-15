@@ -44,6 +44,13 @@ title_full = "082 ययातिसे देवयानीको पुत्
 "Vaisampayana said, 'Yayati then, on returning to his capital which was like unto the city of Indra, entered his inner apartments and established there his bride Devayani. And the monarch, directed by Devayani, established Vrishaparvan's daughter Sarmishtha in a mansion especially erected near the artificial woods of Asokas in his gardens.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवयानिय हेळिकॆयंतॆ वृषपर्वन मगळन्नु अशोकवनद बळि ऒंदु मनॆयन्नु निर्मिसि अल्लि इरिसिदनु.
+
+सहस्र दासियरिंद आवृतळाद असुरायिणी शर्मिष्ठॆगॆ सुसज्जित अन्न, पानीय मत्तु वस्त्रगळ व्यवस्थॆयन्नु माडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययातिः स्वपुरं प्राप्य महेन्द्रपुरसंनिभम्।  
@@ -97,6 +104,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ नृप नहुषात्मजनु देवयानिय सहित देवतॆयंतॆ बहळ वर्षगळ काल विहरिसुत्ता अत्यंत संतोषवन्नु हॊंदिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवयान्या तु सहितः स नृपो नहुषात्मजः।  
@@ -120,6 +132,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And the king surrounded Vrishaparvan's daughter Sarmishtha with a thousand maids and honoured her by making every arrangement for her food and garments. But it was with Devayani that the royal son of Nahusha sported like a celestial for many years in joy and bliss. And when her season came, the fair Devayani conceived. And she brought forth as her first child a fine boy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऋतुकाल संप्राप्तवादाग वरांगनॆ देवयानियु गर्भवन्नु धरिसि मॊदलनॆय कुमारनिगॆ जन्मवित्तळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -155,6 +172,11 @@ And the king surrounded Vrishaparvan's daughter Sarmishtha with a thousand maids
 <details><summary>Ganguli</summary>
 
 And when a thousand years had passed away, Vrishaparvan's daughter Sarmishtha having attained to puberty saw that her season had come. She became anxious and said to herself, 'My season hath arrived.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति ऒंदु साविर वर्षगळु कळॆयुत्तिद्दंतॆ वार्षपर्वणी शर्मिष्ठॆयु यौवनवन्नु हॊंदि तन्न ऋतुवु प्रयोजनक्कॆ बारदॆ इरुवुदन्नु कंडु योचिसतॊडगिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -217,6 +239,11 @@ And when a thousand years had passed away, Vrishaparvan's daughter Sarmishtha ha
 But I have not yet chosen a husband. O, what hath happened, what should I do? How am I to obtain the fruition of my wishes?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ऋतुकालवन्नु पडॆदिद्देनॆ. आदरॆ इदूवरॆगू नानु यारन्नू पतियन्नागि वरिसिल्ल. इदेनायितु? एनु माडलि? आगबेकादुदन्नु हेगॆ माडलि?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋतुकालश्च सम्प्राप्तो न च मेऽस्ति पतिर्वृतः।  
@@ -246,6 +273,11 @@ But I have not yet chosen a husband. O, what hath happened, what should I do? Ho
 <details><summary>Ganguli</summary>
 
 Devayani hath become mother. My youth is doomed to pass away in vain. Shall I choose him also for my husband whom Devayani hath chosen?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवयानियु मक्कळिगॆ जन्मवित्तिद्दाळॆ. नन्न यौवनवु व्यर्थवागुत्तिदॆ. अवळु यारन्नु तन्न पतियन्नागि वरिसिद्दाळॆयो अवनन्ने नन्न पतियन्नागि वरिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -280,6 +312,11 @@ Devayani hath become mother. My youth is doomed to pass away in vain. Shall I ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु ननगॆ पुत्रफल नीडबेकॆंदु नन्न बुद्धि निश्चयिसिदॆ. आदरॆ आ धर्मात्मनु इल्लि ननगॆ एकांतदल्लि काणलु दॊरकुत्तानॆये?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राज्ञा पुत्रफलं देयमिति मे निश्चिता मतिः।  
@@ -299,6 +336,11 @@ Devayani hath become mother. My youth is doomed to pass away in vain. Shall I ch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदे वेळॆयल्लि राजनु हागॆये हॊरबंदु अशोकवनद बळि शर्मिष्ठॆयन्नु कंडु अवळ ऎदुरे निंतनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -325,6 +367,11 @@ Devayani hath become mother. My youth is doomed to pass away in vain. Shall I ch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनॊब्बने इरुवुदन्नु नोडिद चारुहासिनि शर्मिष्ठॆयु कैजोडिसि वंदिसि राजनल्लि केळिकॊंडळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -363,6 +410,13 @@ Devayani hath become mother. My youth is doomed to pass away in vain. Shall I ch
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नाहुष! सोम, इंद्र, विष्णु, यम, वरुण मत्तु निन्न मनॆयल्लिरुव स्त्रीयरन्नु यारुतानॆ मुट्टलु प्रयत्निसुत्तारॆ?
+
+राजन्! नीनु नन्न रूप, जन्म मत्तु नडतॆय कुरितु सदा तिळिदिद्दीयॆ. आदुदरिंद नराधिप! नन्न ई ऋतुवु निष्फलवागदंतॆ अनुग्रहिसु ऎंदु निन्नल्लि केळिकॊळ्ळुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -416,6 +470,11 @@ This is, indeed, my resolve: that monarch should give me a son. Will not the vir
 "Yayati answered, 'Well do I know that honour of birth is thine, born as thou art in the proud race of the Danavas. Thou art also gifted with beauty. I do not, indeed, see even the speck of a fault in thy feature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “नीनु शीलसंपन्नळू, अनिंदितॆयू आद दैत्यकन्यॆयॆंदु ननगॆ तिळिदिदॆ. निन्न रूपदल्लि ऒंदु सूजिय मॊनॆयष्टु दोषवन्नू नानु काणुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेद्मि त्वां शीलसम्पन्नां दैत्यकन्यामनिन्दिताम्।  
@@ -439,6 +498,11 @@ _ययातिने कहा—_ शर्मिष्ठे! तुम द�
 <details><summary>Ganguli</summary>
 
 But Usanas commanded me, while I was united with Devayani, that never should Vrishaparvan's daughter he summoned to my bed.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ देवयानियन्नु विवाहवाद समयदल्लि उशन काव्यनु वार्षपर्वणियन्नु निन्न हासिगॆय मेलॆ करॆदुकॊळ्ळबेड ऎंब नियमवन्नु हाकिद्दनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -473,6 +537,11 @@ But Usanas commanded me, while I was united with Devayani, that never should Vri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयु हेळिदळु: “राजन्! ऐदु परिस्थितिगळल्लि - हास्य, स्त्री, विवाहकाल, प्राणापत्तु मत्तु सर्व धनवन्नू कळॆदुकॊंड समय - हेळिद सुळ्ळु पापवल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न नर्मयुक्तं वचनं हिनस्ति  
@@ -501,6 +570,11 @@ _शर्मिष्ठाने कहा—_ राजन्! परिह�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरेंद्र! साक्षियन्नु केळिदाग सुळ्ळुहेळुववनन्नु निजवाद सुळ्ळुगारनॆंदु हेळुत्तारॆ. ऒंदे उद्देशवन्नु नॆरवेरिसलोसुग हेळुव सुळ्ळु निजवाद सुळ्ळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -544,6 +618,11 @@ _शर्मिष्ठाने कहा—_ राजन्! परिह�
 "Sarmishtha then said, 'It hath been said, O king, that it is not sinful to lie on the occasion of a joke, in respect of women sought to be enjoyed, on occasions of marriage, in peril of immediate death and of the loss of one's whole fortune. Lying is excusable on these five occasions.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “राजनु प्रजॆगळिगॆ प्रमाणविद्दंतॆ. अवने सुळ्ळु हेळिदरॆ ऎल्लवन्नू कळॆदुकॊंडहागॆ. बहळष्टु अनिष्टवागुत्तदॆ ऎंदु नानु सुळ्ळन्नु हेळ बयसुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजा प्रमाणं भूतानां स नश्येत मृषा वदन्।  
@@ -572,6 +651,11 @@ _ययाति बोले—_ देवि! सब प्राणियो�
 <details><summary>Ganguli</summary>
 
 O king, it is not true that he is fallen who speaks not the truth when asked.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयु हेळिदळु: “सखिय पति मत्तु तन्न पति इवरीर्वरिगू गाढ संबंधविदॆ ऎंदु हेळुत्तारॆ. सखिय विवाहवू तन्न विवाहविद्दंतॆ ऎंदू हेळुत्तारॆ. नन्न सखिय पति निन्नन्नु नन्न पतियन्नागि वरिसिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -659,6 +743,11 @@ Both Devayani and myself have been called hither as companions to serve the same
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “याचिसिद्दुदन्नु कॊट्टुबिडबेकु ऎन्नुवुदु नानु पालिसिकॊंडु बंद व्रत. नन्न प्रीतियन्नु नीनु याचिसुत्तिद्दीयॆ. नानेनु माडलि हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दातव्यं याचमानेभ्य इति मे व्रतमाहितम्।  
@@ -694,6 +783,11 @@ _ययाति बोले—_ याचकोंको उनकी अभ�
 I solicit thee!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयु हेळिदळु: “राजन्! अधर्मदिंद नन्नन्नु उद्धरिसु मत्तु धर्मदल्लि नडॆयुवहागॆ माडु. निन्निंद ऒंदु मगुविन तायियादरॆ नानु ई लोकदल्लि उत्तम धर्मवन्नु परिपालिसिदंतागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधर्मात् पाहि मां राजन् धर्मं च प्रतिपादय।  
@@ -718,6 +812,11 @@ _शर्मिष्ठाने कहा—_ राजन्! मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भार्यॆ, दासि मत्तु सुत ई मूवरू अधनरॆंदु हेळबहुदु. अवरु गळिसिद संपत्तॆल्लवू अवर ऒडॆयनिगे सेरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -752,6 +851,11 @@ _शर्मिष्ठाने कहा—_ राजन्! मुझे �
 <details><summary>Ganguli</summary>
 
 O, fulfil my wishes!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु देवयानिय दासियादरॆ भार्गवियु निन्न वशदल्लिद्दाळॆ. अवळु मत्तु नानु इब्बरू निन्नन्ने अवलंबिसिद्देवॆ. राजन्! नन्नन्नु तृप्तिगॊळिसु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -789,6 +893,11 @@ O, fulfil my wishes!'
 "Vaisampayana continued, 'Thus addressed by Sarmishtha, the monarch was persuaded into the truth of all she spoke.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अवळु हीगॆ हेळिदाग राजनु अवळल्लिरुव सत्यवन्नु तिळिदनु. शर्मिष्ठॆयन्नु गौरवदिंद स्वीकरिसि, अवळिगॆ धर्म मार्गवन्नु तोरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु राजा स तथ्यमित्यभिजज्ञिवान्।  
@@ -824,6 +933,11 @@ _वैशम्पायनजी कहते हैं—_ शर्मिष
 He therefore, honoured Sarmishtha by protecting her virtue. And they passed some time together. And taking affectionate farewell of each other, they then parted, each returning to whence he or she had come.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शर्मिष्ठॆयन्नु ऒंदुगूडि सुखवन्नु पडॆदनु. नंतर परस्पररन्नु बीळ्कॊंडु तम्म तम्म दारियन्नु कूडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स समागम्य शर्मिष्ठां यथाकाममवाप्य च।  
@@ -843,6 +957,11 @@ He therefore, honoured Sarmishtha by protecting her virtue. And they passed some
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ समागमदिंद सुभ्रु, चारुहासिनि शर्मिष्ठॆयु नृपति सत्तमनिंद प्रथम गर्भवन्नु धरिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -869,6 +988,11 @@ He therefore, honoured Sarmishtha by protecting her virtue. And they passed some
 "And it came to pass that Sarmishtha of sweet smiles and fair eyebrows conceived in consequence of that connection of hers with that best of monarchs. And, O king, that lotus-eyed lady then in due course of time brought forth a son of the splendour of a celestial child and of eyes like-lotus-petals.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कालप्राप्तवादाग आ राजीवलोचनॆयु देवगर्भ कांतियन्नु हॊंदिद राजीवलोचन कुमारनिगॆ जन्मवित्तळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजज्ञे च ततः काले राजन् राजीवलोचना।  
@@ -878,6 +1002,11 @@ He therefore, honoured Sarmishtha by protecting her virtue. And they passed some
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जनमेजय! तदनन्तर समय आनेपर कमलके समान नेत्रोंवाली शर्मिष्ठाने देवबालक-जैसे सुन्दर एक कमलनयन कुमारको उत्पन्न किया॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "159 अज्ञान और लोभको एक दूसर�
 
 अज्ञान और लोभको एक दूसरेका कारण बताकर दोनोंकी एकता करना और दोनोंको ही समस्त दोषोंका कारण सिद्ध करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अज्ञान मत्तु मोहगळ परस्पर कारण संबंधद वर्णनॆ (1-14).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "159 अज्ञान और लोभको एक दूसर�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! अनर्थगळ मूलवु लोभवॆंदु नीनु हेळिदॆ. अज्जा! अज्ञानद कुरितू तत्त्वतः केळ बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -64,6 +74,13 @@ _युधिष्ठिरने पूछा—_ पितामह! आप�
 "Yudhishthira said, 'Thou hast said, O grandsire, that the foundation of all evils is covetousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अज्ञानदिंद यारु पापवन्नॆसगुत्तारो अवरु तम्मन्नु तावु मत्तु तम्म क्षम्यतॆयन्नु तिळिदुकॊंडिरुवुदिल्ल. अवरु साधुजनर वर्तनॆगळन्नु अर्थमाडिकॊंडिरुवुदिल्ल मत्तु लोकदल्लि जनरु अवर कुरितु निंदनीय मातुगळन्नाडुत्तारॆ. [^bmr_12_153_153_1]
+
+[^bmr_12_153_153_1]: क्षयम् ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करोति पापं योऽज्ञानान्नात्मनो वेत्ति च क्षयम्।  
@@ -96,6 +113,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अज्ञानदिंद जीववु नरकक्कॆ होगुत्तदॆ. अज्ञानदिंद दुर्गतियन्नु हॊंदुत्तारॆ. अज्ञानदिंद क्लेशगळिगॊळगागुत्तारॆ. आपत्तुगळल्लि मुळुगिबिडुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अज्ञानान्निरयं याति तथाज्ञानेन दुर्गतिम्।  
@@ -120,6 +142,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पार्थिव! अज्ञानद उत्पत्ति, स्थिति, वृद्धि, क्षय, उदय, मूल, योग, गति, काल, कारण मत्तु हेतुगळन्नु तत्त्ववत्तागि केळबयसुत्तेनॆ. उपलब्धवागुव दुःखगळु अज्ञानदिंदले हुट्टुत्तवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -186,6 +213,11 @@ I wish, O sire, to hear of ignorance in detail.'
 "Bhishma said, 'Attachment, hate, loss of judgment, joy, sorrow, vanity, lust, anger, pride, procrastination, idleness, desire, aversion, jealousy, and all other sinful acts are all known by the common name of ignorance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “राग, द्वेष, मोह, हर्ष, शोक, अभिमान, काम, क्रोध, दर्प, आयास, आलस्य, इच्छॆ, वैर, ताप, इन्नॊब्बर उन्नतियन्नु नोडि उरियुवुदु मत्तु पापाचारगळन्नॆसगुवुदु – इवॆल्लवुगळन्नू अज्ञानवॆंदे हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रागो द्वेषस्तथा मोहो हर्षः शोकोऽभिमानिता।  
@@ -220,6 +252,11 @@ _भीष्मजीने कहा—राजन्।_  राग, द्�
 Hear now, O king, in detail, about its tendency, growth and other features after which thou enquirest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! ई अज्ञानद उत्पत्ति मत्तु वृद्धि मॊदलादवुगळ कुरितु केळिद्दीयॆ. महाबाहो! इवुगळन्नु विस्तारवागि केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्य वा प्रवृत्तेश्च वृद्ध्यादीन्यांश्च पृच्छसि।  
@@ -250,6 +287,11 @@ Hear now, O king, in detail, about its tendency, growth and other features after
 These two viz., ignorance and covetousness, know, O king, are the same (in substance). Both are productive of the same fruits and same faults, O Bharata! Ignorance has its origin in covetousness. As covetousness grows, ignorance also grows. Ignorance exists there where covetousness exists. As covetousness decreases, ignorance also decreases. It rises with the rise of covetousness. Manifold again is the course that it takes. The root of covetousness is loss of judgment. Loss of judgment, again, is its inseparable attribute. Eternity is ignorance's course. The time when ignorance appears is when objects of covetousness are not won. From one's ignorance proceeds covetousness, and from the latter proceeds ignorance. (Covetousness, therefore, is both the cause and consequence of ignorance). Covetousness is productive of all. For these reasons, every one should avoid covetousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! पार्थिव! अज्ञान मत्तु अतिलोभ – इवॆरडू ऒंदे ऎंदु तिळि. एकॆंदरॆ अवुगळ परिणाम मत्तु दोषगळु ऒंदे आगिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उभावेतौ समफलौ समदोषौ च भारत।  
@@ -274,6 +316,11 @@ These two viz., ignorance and covetousness, know, O king, are the same (in subst
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोभदिंदले अज्ञानवु प्रकटवागुत्तदॆ. लोभवु हॆच्चागुवुदरिंद अज्ञानवू हॆच्चागुत्तदॆ. ऎल्लियवरॆगॆ लोभविरुवुदो अल्लियवरिगॆ अज्ञानवू इरुत्तदॆ मत्तु यावाग लोभवु क्षयवागुवुदो आग अज्ञानवू क्षीणवागुत्तदॆ. अज्ञान मत्तु लोभगळ कारणदिंदले जीवियु नाना प्रकारद योनिगळल्लि जन्मताळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -306,6 +353,13 @@ These two viz., ignorance and covetousness, know, O king, are the same (in subst
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कालस्वरूप अज्ञानवे लोभद महा मूल. लोभवन्नु तुंडु-तुंडुमाडुव कारणवू कालवे. [^bmr_12_153_153_2]
+
+[^bmr_12_153_153_2]: मूलं लोभस्य मोहो वै ऎंब पाठांतरविदॆ (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मूलं लोभस्य मोहो वै कालात्मगतिरेव च।  
@@ -336,6 +390,11 @@ These two viz., ignorance and covetousness, know, O king, are the same (in subst
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अज्ञानदिंद लोभवुंटागुत्तदॆ मत्तु लोभदिंद अज्ञानवुंटागुत्तदॆ. लोभदिंदले सर्व दोषगळू हुट्टिकॊळ्ळत्तवॆ. आदुदरिंद लोभवन्नु वर्जिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -373,6 +432,11 @@ These two viz., ignorance and covetousness, know, O king, are the same (in subst
 Janaka, and Yuvanaswa, and Vrishadarbhi, and Prasenajit, and other kings acquired heaven in consequence of their having repressed covetousness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनक, युवनाश्व, वृषादर्भि, प्रसेनजित् मत्तु अन्य जनाधिपरु लोभवन्नु कळॆदुकॊंडे दिव्यलोकगळन्नु पडॆदुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जनको युवनाश्वश्च वृषादर्भिः प्रसेनजित्।  
@@ -400,6 +464,11 @@ Do thou also in the sight of all persons, avoid covetousness by a strong resolut
 [^g12_12_159_4_n1]: This is an answer to the first question viz., the general aspect of ignorance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! नीनु ईगले प्रत्यक्षवागि काणुव ई लोभवन्नु तॊरॆ. लोभवन्नु त्यजिसि ई लोकदल्लि सुखवन्नू मत्तु परलोकदल्लि आनंदवन्नू पडॆदुकॊळ्ळुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रत्यक्षं तु कुरुश्रेष्ठ त्यज लोभमिहात्मना।  
@@ -409,6 +478,11 @@ Do thou also in the sight of all persons, avoid covetousness by a strong resolut
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुश्रेष्ठ! तुम स्वयं प्रयत्न करके इस प्रत्यक्ष दीखने वाले लोभका परित्याग करो। लोभका त्याग कर इस लोकमें सुख तथा मृत्युके पश्चात् परलोकमें भी आनन्द प्राप्त करके सुखपूर्वक विचरोगे॥१४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि आपद्धर्म पर्वदल्लि अज्ञानमहात्म्यॆ ऎन्नुव नूराऐवत्मूरने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

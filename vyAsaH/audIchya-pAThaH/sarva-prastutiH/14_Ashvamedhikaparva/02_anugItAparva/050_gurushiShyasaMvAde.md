@@ -14,6 +14,11 @@ title_full = "050 सत्त्व और पुरुषकी भिन्�
 
 सत्त्व और पुरुषकी भिन्नता, बुद्धिमान्‌की प्रशंसा, पञ्चभूतोंके गुणोंका विस्तार और परमात्माकी श्रेष्ठताका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-55).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "050 सत्त्व और पुरुषकी भिन्�
 <details><summary>Ganguli</summary>
 
 "Brahmana said, 'Well then, I shall declare to you what you ask.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मनु हेळिदनु: “सत्तमरे! ईग नीवु केळिदुदन्नु संपूर्णवागि हेळुत्तेनॆ. ई समस्तवन्नू केळि अदन्नु चॆन्नागि धारणॆमाडिकॊळ्ळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _ब्रह्माजी बोले—_ श्रेष्ठ महर्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लि अहिंसॆयु सर्वोत्तम कर्त्यव्यवॆंदु अभिप्राय. अहिंसॆयु उद्वेगरहितवु. इदु धर्मद अति हिरिय लक्षणवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -92,6 +107,11 @@ _ब्रह्माजी बोले—_ श्रेष्ठ महर्
 Learn what was told by a preceptor to a disciple that came unto him. Hearing it all, do you settle properly (what it should be). Abstention from harming any creature is regarded as the foremost of all duties. That is the highest seat, free from anxiety and constituting an indication of holiness. The ancients who were beholders of the certain truth, have said that knowledge is the highest happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निश्चयदर्शि वृद्धरु ज्ञानवे श्रेयस्करवादुदु ऎंदु हेळुत्तारॆ. आदुदरिंद शुद्ध ज्ञानदिंद सर्वपातकगळिंदलू मुक्तरागुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानं निःश्रेय इत्याहुर्वृद्धा निश्चितदर्शिनः ॥ ३ ॥  
@@ -123,6 +143,11 @@ Learn what was told by a preceptor to a disciple that came unto him. Hearing it 
 Hence, one becomes released of all sins by pure knowledge. They that are engaged in destruction and harm, they that are infidels in conduct, have to go to Hell in consequence of their being endued with cupidity and delusion. Those who, without procrastination, perform acts, impelled thereto by expectation become repeatedly born in this world and sport in joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लिरुव हिंसापररू, नास्तिकरंतॆ नडॆदुकॊळ्ळुववरू, लोभ-मोह समायुक्तरू नरकक्कॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हिंसापराश्च ये केचिद् ये च नास्तिकवृत्तयः।  
@@ -149,6 +174,11 @@ Hence, one becomes released of all sins by pure knowledge. They that are engaged
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आलस्यविल्लदे श्रद्धॆयिंद काम्य कर्मगळन्नु माडुववरु ई लोकदल्लिये पुनः पुनः हुट्टुत्ता आनंददिंदिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -181,6 +211,11 @@ Hence, one becomes released of all sins by pure knowledge. They that are engaged
 Those men who, endued with learning and wisdom, perform acts with faith, free from expectations, and possessed of concentration of mind, are said to perceive clearly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रद्धॆयिंद निष्कामकर्मगळन्नु माडुत्ता योगदल्लि निरतरागिरुववरु धीररु. साधुदर्शिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुर्वते ये तु कर्माणि श्रद्दधाना विपश्चितः।  
@@ -204,6 +239,11 @@ Those men who, endued with learning and wisdom, perform acts with faith, free fr
 <details><summary>Ganguli</summary>
 
 I shall, after this, declare how the association and the dissociation takes place of Kshetrajna and Nature. Ye best of men, listen. The relation here is said to be that between the object and the subject.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्तमरे! इन्नु मुंदॆ नानु सत्त्वक्कू (बुद्धिगू) क्षेत्रज्ञनिगू इरुव संयोग-वियोगगळ कुरितु हेळुत्तेनॆ. केळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -233,6 +273,11 @@ Purusha is always the subject; and Nature has been said to be the object. It has
 An object of enjoyment as it is, Nature is unintelligent and knows nothing.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्त्व-क्षेत्रज्ञर नडुवॆ विषय मत्तु विषयीभावद संबंधविदॆयॆंदु हेळुत्तारॆ. क्षेत्रज्ञ अथवा पुरुषने विषयी. सत्त्ववे (बुद्धिये) विषयवॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषयो विषयित्वं च सम्बन्धोऽयमिहोच्यते।  
@@ -257,6 +302,11 @@ An object of enjoyment as it is, Nature is unintelligent and knows nothing.
 <details><summary>Ganguli</summary>
 
 He, however, who enjoys it, is said to know it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदिन अध्यायदल्लि उदाहरिसिरुव हुळु मत्तु अत्तिहण्णिनंतॆ भोगिसल्पडुव अचेतन सत्त्ववु नित्यनाद क्षेत्रज्ञनन्नु तिळिदिल्ल. आदरॆ भोगिसुववनु आत्मनॆंदू भोगिसल्पडुववनु सत्त्ववॆंदू क्षेत्रज्ञनु तिळिदिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -290,6 +340,11 @@ He, however, who enjoys it, is said to know it.
 Kshetrajna being enjoyer, Nature is enjoyed. The wise have said that Nature is always made up of pairs of opposites (and consists of qualities). Kshetrajna is, on the other hand, destitute of pairs of opposites, devoid of parts, eternal, and free, as regards its essence, from qualities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गुणात्मकवाद सत्त्ववु अनित्य मत्तु द्वंद्वसंयुक्त ऎंदु हेळुत्तारॆ. निर्गुणात्मकनाद क्षेत्रज्ञनु नित्य, निष्कल मत्तु निर्द्वंद्व.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं द्वन्द्वसमायुक्तं सत्त्वमाहुर्मनीषिणः ।  
@@ -318,6 +373,11 @@ Kshetrajna being enjoyer, Nature is enjoyed. The wise have said that Nature is a
 <details><summary>Ganguli</summary>
 
 He resides in everything alike, and walks, with knowledge. He always enjoys Nature, as a lotus leaf (enjoys) water. Possessed of knowledge, he is never tainted even if brought into contact with all the qualities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वत्र व्यापिसिरुव, तनगॆ समनॆंदे तोरुव, सत्त्ववन्नु क्षेत्रज्ञनु कमलद ऎलॆयु निर्लिप्तवागि तन्न मेलिरुव जलबिंदुगळन्नु धरिसिरुवंतॆ सदा उपभोगिसुत्तिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -355,6 +415,11 @@ He resides in everything alike, and walks, with knowledge. He always enjoys Natu
 <details><summary>Ganguli</summary>
 
 Without doubt, Purusha is unattached like the unsteady drop of water on the lotus-leaf. This is the certain conclusion (of the scriptures) that Nature is the property of Purusha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल गुणगळिंद कूडिद्दरू तिळिदवनु कमलद ऎलॆयु तन्न मेलिरुव जलबिंदुविनिंद हेगॆ लिप्तवागिरुवुदिल्लवो हागॆ गुणगळिगॆ अंटिकॊंडिरुवुदिल्ल. इदेरीति क्षेत्रज्ञ अथवा पुरुषनु असंगनु. सत्त्वदिंद आवृतनागिद्दरू अदरिंद लिप्तनागिरुवुदिल्ल. इदरल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +461,11 @@ The relation between these two (viz., Purusha and Nature) is like that existing 
 One, however, that is endued with intelligence succeeds in attaining happiness, through only a fourth share (of explanations).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषनिगॆ सत्त्ववु केवल द्रव्यरूपवागिरुवुदु ऎंदु निश्चयवु. कर्तनिगॆ मत्तु द्रव्यक्कॆ याव संबंधविदॆयो अदे संबंधवु सत्त्व मत्तु क्षेत्रज्ञनिगॆ इरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रव्यमात्रभूत् सत्त्वं पुरुषस्येति निश्चयः ॥ १३ ॥  
@@ -426,6 +496,11 @@ One, however, that is endued with intelligence succeeds in attaining happiness, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कत्तलॆयल्लि होगुवाग दीपवन्नु हिडिदुकॊंडु होगुवंतॆ परमपदवन्नु पडॆयलिच्छिसुववरु सत्त्ववॆंब दीपवन्नु हिडिदुकॊंडु होगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -464,6 +539,11 @@ One, however, that is endued with intelligence succeeds in attaining happiness, 
 Thus should the accomplishment of duty be understood as dependent on means.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लियवरॆगॆ दीपदल्लि द्रव्य (ऎण्णॆ) मत्तु गुण (बत्ति) गळिरुत्तवॆयो अल्लियवरॆगॆ अदु बॆळकन्नु कॊडुत्तदॆ. द्रव्य-गुणगळु क्षीणवाद कूडलॆ ज्योतियु अंतर्धानवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावद् द्रव्यं गुणस्तावत् प्रदीपः सम्प्रकाशते।  
@@ -492,6 +572,11 @@ Thus should the accomplishment of duty be understood as dependent on means.
 <details><summary>Ganguli</summary>
 
 For the man of intelligence, having knowledge of means, succeeds in attaining to supreme felicity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्त्वगुणवु व्यक्त मत्तु पुरुषनु अव्यक्त ऎंदु हेळुत्तारॆ. विप्ररे! इदन्नु नीवु तिळिदुकॊंडिरि. इदर कुरितु इन्नू हेळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +609,11 @@ For the man of intelligence, having knowledge of means, succeeds in attaining to
 As some man travelling along a road without provisions for his journey, proceeds with great discomfort and may even meet with destruction before he reaches the end of his journey, even so should it be known that ill acts there may not be fruits. The examination of what is agreeable and what is disagreeable in one's own self is productive of benefit. The progress in life of a man that is devoid of the perception of truth is like that of a man who rashly journeys on a long road unseen before. The progress, however, of those that are endued with intelligence is like that of men who journey along the same road, riding on a car unto which are yoked (fleet) steeds and which moves with swiftness. Having ascended to the top of a mountain, one should not cast one's eyes on the surface of the earth. Seeing a man, even though travelling on a car, afflicted and rendered insensible by pain, the man of intelligence journeys on a car as long as there is a car path. The man of learning, when he sees the car path end, abandons his car for going on. Even thus proceeds the man of intelligence who is conversant with the ordinances respecting truth and Yoga (or Knowledge and Devotion).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मंदबुद्धियुळ्ळवनिगॆ साविर विषयगळन्नु हेळिदरू अवन ज्ञानवु वृद्धियागुवुदिल्ल. आदरॆ बुद्धिवंतनिगॆ नाल्कनॆय ऒंदु भाग हेळिदरू अदरिंद सुखवन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहस्रेणापि दुर्मेधा न बुद्धिमधिगच्छति।  
@@ -544,6 +634,11 @@ As some man travelling along a road without provisions for his journey, proceeds
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ धर्म संसाधनॆय उपायवन्नु तिळिदुकॊळ्ळबेकु. उपायगळन्नु तिळिद मेधावियु अत्यंत सुखवन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं धर्मस्य विज्ञेयं संसाधनमुपायतः।  
@@ -563,6 +658,11 @@ As some man travelling along a road without provisions for his journey, proceeds
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यात्रिकनोर्वनु आहारद बुत्तियन्नु कट्टिकॊळ्ळदे हॊरटरॆ महाक्लेशक्कॆ गुरियागुत्तानॆ अथवा मार्गदल्लिये विनाशनागलू बहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -587,6 +687,11 @@ As some man travelling along a road without provisions for his journey, proceeds
 <details><summary>Ganguli</summary>
 
 Conversant with the qualities, such a man proceeds, comprehending what is next and next.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये कर्मफलवन्नु तिळिदुकॊळ्ळबेकु. अदु पुरुषन आत्मक्कॆ श्रेयस्सादुदे, शुभवादुदे अथवा अशुभवादुदे ऎन्नुवुदन्नु तिळिदुकॊंडिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -619,6 +724,11 @@ Conversant with the qualities, such a man proceeds, comprehending what is next a
 As one that plunges, without a boat, into the terrible ocean, with only one's two arms, through delusion, undoubtedly wishes for destruction; while the man of wisdom, conversant with distinctions, goes into the water, with a boat equipt with oars, and soon crosses the lake without fatigue, and having crossed it attains to the other shore and casts off the boat, freed from the thought of meum. This has been already explained by the illustration of the car and the pedestrian. One who has been overwhelmed by delusion in consequence of attachment, adheres to it like a fisherman to his boat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆंदू नोडिरद दारियल्लि दीर्घ प्रयाणमाडुत्तिरुववनु गुरियन्नु हेगॆ तलुपुवुदिल्लवो हागॆ तत्त्वदर्शनवागिरदवनू कूड परम पदवन्नु तलुपुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा च दीर्घमध्वानं पद्भ्यामेव प्रपद्यते।  
@@ -644,6 +754,11 @@ As one that plunges, without a boat, into the terrible ocean, with only one's tw
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ बुद्धिवंतर प्रयाणवु अदे गॊत्तिरद मार्गदल्लि वेगयुक्त कुदुरॆगळन्नु हूडिरुव रथदल्लि कुळितु होगुव प्रयाणदंतिरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -676,6 +791,13 @@ As one that plunges, without a boat, into the terrible ocean, with only one's tw
 <details><summary>Ganguli</summary>
 
 Overcome by the idea of meum, one wanders within its narrow range.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उच्च पर्वतवन्नु एरिदवरु कॆळगिनदन्नु हेगॆ नोडुवुदिल्लवो हागॆ परम गतियन्नु हॊंदिदवरु कॆळगिरुव प्रपंचद कडॆ नोडुवुदिल्ल. आदरॆ रथविद्दरू मूढनाद रथिकनु सेरबेकाद स्थानवन्नु सेरुत्तानॆ ऎंब भरवसॆयिल्ल.
+
+आदुदरिंद तिळिदवनु रथवु ऎल्लियवरॆगॆ होगुत्तदॆयो अल्लियवरॆगॆ रथदल्लि कुळितु होगुत्तानॆ. रथद दारियु मुगिदाग रथवन्नु अल्लिये बिट्टु काल्नडुगॆयल्लिये मुंदॆ सागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,6 +836,11 @@ Overcome by the idea of meum, one wanders within its narrow range.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तत्त्वयोगविधानवन्नु तिळिद महाबुद्धियु मुंदागुवुदन्नु तिळिदुकॊळ्ळुत्ता होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं गच्छति मेधावी तत्त्वयोगविधानवित्।  
@@ -737,6 +864,11 @@ Overcome by the idea of meum, one wanders within its narrow range.
 <details><summary>Ganguli</summary>
 
 After embarking on a boat it is not possible in moving about on land. Similarly, it is not possible in moving about on water after one has mounted on a car.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+घोर महासागरवन्नु बाहुगळन्नु बळसि ईजिकॊंडे दाटलु इच्छिसि समुद्रदल्लि बीळुववनु संमोहदिंद तन्न वधॆयन्ने माडिकॊळ्ळुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -771,6 +903,11 @@ After embarking on a boat it is not possible in moving about on land. Similarly,
 There are thus various actions with regard to various objects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यावरीतियल्लि समुद्रमार्गद विभागगळन्नु तिळिदिरुव बुद्धिवंत नाविकनु सुंदर जल्लॆयिरुव नावॆय मूलक अनायासवागि समुद्रवन्नु क्षिप्रवागि दाटि, आचॆय दडवन्नु सेरिद नंतर नावॆय मेलिन ममतॆयन्नु तॊरॆयुत्तानो हागॆ संसारसागरवन्नु दाटिद नंतर अदक्कॆ साधनगळाद कर्मगळ मेलिन व्यामोहवन्नु ज्ञानियु त्यजिसुत्तानॆ. ई विषयवन्ने रथिकन मत्तु काल्नडिगॆयल्लि होगुववन उदाहरणॆगळन्नित्तु ई हिंदॆ हेळलागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नावा चापि यथा प्राज्ञो विभागज्ञः स्वरित्रया।  
@@ -799,6 +936,11 @@ There are thus various actions with regard to various objects.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नावॆयल्लिये आसक्तियन्निट्टुकॊंडु अदरल्लिये व्यामोहवुळ्ळवनागि अदु तन्नदॆंब अभिमानवन्नु हॊंदिरुव नाविकनु यावागलू समुद्रदल्लिये सुत्तुत्तिरुवंतॆ देहदल्लिये आसक्तियन्निट्टुकॊंडु देहवु तन्नदॆंब ममकारविरुववनु संसारचक्रदल्लि अनवरतवागि सुत्तुत्तले इरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -830,6 +972,13 @@ There are thus various actions with regard to various objects.
 <details><summary>Ganguli</summary>
 
 And as action is performed in this world, so does it result to those that perform them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावॆयन्नेरि भूमिय मेलॆ संचरिसलु साध्यवागुवुदिल्ल. हागॆये रथवन्नेरि नीरिन मेलॆ संचरिसलु साध्यविल्ल.
+
+हीगॆ माडुव प्रतियॊंदु कर्मवू बेरॆ बेरॆ स्थानगळिगॆ कॊंडॊय्युत्तवॆ. ई लोकदल्लि यावरीतिय कर्मवन्नु माडुत्तानो अदक्कॆ तक्कुदाद लोकवन्ने पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -874,6 +1023,11 @@ And as action is performed in this world, so does it result to those that perfor
 That which is void of smell, void of taste, and void of touch and sound, that which is meditated upon by the sages with the aid of their understanding, is said to be Pradhana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गंध-रस-रूप-स्पर्श-शब्धगळिल्लद यावुदन्नु मुनिगळु बुद्धिय मूलक तिळिदुकॊळ्ळुत्तारो अदन्ने प्रधान ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्नैव गन्धिनो रस्यं न रूपस्पर्शशब्दवत्।  
@@ -910,6 +1064,11 @@ That which is void of smell, void of taste, and void of touch and sound, that wh
 Now, Pradhana is unmanifest. A development of the unmanifest is Mahat. A development of Pradhana when it has become Mahat is Egoism.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रधानवु अव्यक्त. अव्यक्तद गुणवु महत्तत्त्व. प्रधानदिंद हुट्टिद महत्तत्त्वद गुणवु अहंकार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र प्रधानमव्यक्तमव्यक्तस्य गुणो महान्।  
@@ -934,6 +1093,11 @@ Now, Pradhana is unmanifest. A development of the unmanifest is Mahat. A develop
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अहंकारद प्रधान गुणवु महाभूतगळन्नुंटुमाडुवुदु. ई महाभूतगळु प्रत्येक-प्रत्येकवागि शब्ध-स्पर्शादि गुणगळिंद तिळियल्पट्टिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -963,6 +1127,11 @@ Now, Pradhana is unmanifest. A development of the unmanifest is Mahat. A develop
 <details><summary>Ganguli</summary>
 
 From egoism is produced the development called the great elements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अव्यक्त प्रधानवु बीजधर्मदंतॆ महत्तत्त्ववन्नु हुट्टिसुत्तदॆ. महत्तत्त्ववू बीजधर्मवन्ननुसरिसि अहंकारवन्नु हुट्टिसुत्तदॆ ऎंदु केळिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -996,6 +1165,11 @@ From egoism is produced the development called the great elements.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः अहंकारवू बीजधर्मद प्रकार महाभूतगळन्नु हुट्टिसुत्तदॆ. पंच महाभूतगळू कूड बीज-प्रसव धर्मगळन्नु हॊंदिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीजधर्मस्त्वहंकारः प्रसवश्च पुनः पुनः।  
@@ -1026,6 +1200,11 @@ From egoism is produced the development called the great elements.
 And of the great elements respectively, the objects of sense are said to be the developments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचभूतगळ विशेषगळू बीजधर्म मत्तु प्रसवधर्मगळन्नु हॊंदिवॆयॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बीजधर्मिण इत्याहुः प्रसवं च प्रकुर्वते।  
@@ -1054,6 +1233,11 @@ And of the great elements respectively, the objects of sense are said to be the 
 <details><summary>Ganguli</summary>
 
 The unmanifest is of the nature of seed. It is productive in its essence. It has been heard by us that the great soul has the virtues of a seed, and that is a product. Egoism is of the nature of seed and is a product again and again. And the five great elements are of the nature of seed and products. The objects of the five great elements are endued with the nature of seed, and yield products. These have Chitta for their property. Among them, space has one quality; wind is said to have two. Light, it is said, is endued with three qualities; and water as possessed of four qualities. Earth, teeming with mobiles and immobiles, should be known as possessed of five qualities. She is a goddess that is the source of all entities and abounds with examples of the agreeable and the disagreeable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पंचमहाभूतगळल्लि आकाशवु ऒंदे गुणवन्नु हॊंदिदॆ. वायुविगॆ ऎरडु गुणगळिवॆ. ज्योतिगॆ मूरु गुणगळिवॆ मत्तु आपक्कॆ नाल्कु गुणगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1092,6 +1276,11 @@ The unmanifest is of the nature of seed. It is productive in its essence. It has
 Sound, likewise touch, colour, taste, and smell numbering the fifth,--these are the five qualities of earth, ye foremost of regenerate persons. Smell always belongs to earth, and smell is said to be of various kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्थावर-जंगम संकुलगळिरुव सर्वभूतकरी शुभाशुभनिदर्शनॆ देवी पृथ्विगॆ ऐदु गुणगळिवॆयॆंदु तिळियबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पृथ्वी पञ्चगुणा ज्ञेया चरस्थावरसंकुला।  
@@ -1115,6 +1304,11 @@ Sound, likewise touch, colour, taste, and smell numbering the fifth,--these are 
 <details><summary>Ganguli</summary>
 
 I shall state at length the numerous qualities of smell. Smell is agreeable or disagreeable, sweet, sour, pungent, diffusive and compact, oily and dry, and clear. Thus smell, which belongs to the earth, should be known as of ten kinds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तमरे! शब्ध, स्पर्श, रूप, रस, मत्तु ऐदनॆयदागि गंध इवे भूमिय ऐदु गुणगळॆंदु तिळियबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1144,6 +1338,11 @@ Sound, touch, likewise colour, and taste have been said to be the qualities of w
 Taste has been said to be of various kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भूमियु सदा गंधयुक्तवागिदॆयॆंदु हेळुत्तारॆ. गंधदल्लियू अनेक प्रकारगळन्नु हेळिद्दारॆ. आ गंधद अनेक गुणगळन्नु विस्तारवागि हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्थिवश्च सदा गन्धो गन्धश्च बहुधा स्मृतः।  
@@ -1164,6 +1363,11 @@ Taste has been said to be of various kinds.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इष्टगंध (सुगंध), अनिष्ट गंध (दुर्गंध), मधुर, हुळि, कटु (कार), निर्हारी (बहळ दूरदवरॆगू व्यापिसुवुदु), मिश्रित, स्निग्ध, रूक्ष (कठिन), विशद (निर्मल) हीगॆ भूमिय गंधवु हत्तु विधगळु ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1197,6 +1401,11 @@ Taste has been said to be of various kinds.
 Sweet, sour, pungent, bitter, astringent, and saline likewise.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीरिन गुणगळु शब्ध, स्पर्श, रूप, मत्तु रस ऎंदु हेळिद्दारॆ. रसगळल्लि अनेक. रसज्ञानवन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दः स्पर्शस्तथा रूपं द्रवश्चाणां गुणाः स्मृताः ॥ ४३ ॥  
@@ -1228,6 +1437,11 @@ Sweet, sour, pungent, bitter, astringent, and saline likewise.
 Taste, which has been said to appertain to water, is thus of six varieties. Sound, touch, and likewise colour,--these are the three qualities which light is said to be possessed of. Colour is the quality of light, and colour is said to be of various kinds. White, dark, likewise red, blue, yellow, and grey also, and short, long, minute, gross, square and circular, of these twelve varieties in colour which belongs to light. These should be understood by Brahmanas venerable for years, conversant with duties, and truthful in speech. Sound and touch should be known as the two qualities of wind. Touch has been said to be of various kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुर (सिहि), आम्ल (हुळि), कटु (कार), तिक्त (कहि), कषाय (ऒगरु), लवण (उप्पु) हीगॆ जलमय रसवु आरु विधगळु ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मधुरोऽम्लः कटुस्तिक्तः कषायो लवणस्तथा ॥ ४४ ॥  
@@ -1253,6 +1467,11 @@ Taste, which has been said to appertain to water, is thus of six varieties. Soun
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्योतिय गुणगळु मूरु – शब्ध, स्पर्श मत्तु रूप – ऎंदु हेळुत्तारॆ. ज्योतिय गुणवु रूप. रूपदल्लि अनेक विधगळिगॆ ऎन्नुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1287,6 +1506,11 @@ Taste, which has been said to appertain to water, is thus of six varieties. Soun
 Rough, cold and like wise hot, tender and clear, hard, oily, smooth, slippery, painful and soft, of twelve kinds is touch, which is the quality of wind, as said by Brahmanas crowned with success, conversant with duties, and possessed of a sight of truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बिळि, कप्पु, कॆंपु, नीलि, हळदि, अरुण, ह्रस्व, दीर्घ, कृश, स्थूल, चच्चौक मत्तु दुंडु – ई हन्नॆरडू तेजस्सिन रूपगळॆंदु हेळुत्तारॆ. इदु धर्मज्ञरू सत्यवादिगळू आद ब्राह्मणरिगॆ सदा तिळिदिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुक्लं कृष्णं तथा रक्तं नीलं पीतारुणं तथा ॥ ४६ ॥  
@@ -1316,6 +1540,11 @@ Rough, cold and like wise hot, tender and clear, hard, oily, smooth, slippery, p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शब्ध मत्तु स्पर्श – ई ऎरडु वायुविन गुणगळॆंदु तिळिदिवॆ. वायुविन गुणवु स्पर्श, स्पर्शवु अनेकविधगळु ऎंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1348,6 +1577,11 @@ Rough, cold and like wise hot, tender and clear, hard, oily, smooth, slippery, p
 <details><summary>Ganguli</summary>
 
 Now space has only one quality, and that is said to be sound.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उष्ण, शीत, सुख, दुःख, स्निग्ध, विशद, कठिन, नुणुपु, श्लक्ष्ण, जिड्डु, दारुण मत्तु मृदु – ई हन्नॆरडू वायुविन गुणगळॆंदु हेळुत्तारॆ. इदु सिद्दरू धर्मज्ञरू, तत्त्वदर्शिगळू आद ब्राह्मणरिगॆ तिळिदिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1385,6 +1619,11 @@ Now space has only one quality, and that is said to be sound.
 I shall speak at length of the numerous qualities of sound.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशक्कॆ शब्धवु ऒंदे गुण ऎंदु हेळुत्तारॆ. आकाशद गुणवाद शब्धद बहुविधगळन्नु विस्तारवागि हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रैकगुणमाकाशं शब्द इत्येव च स्मृतः।
@@ -1412,6 +1651,11 @@ I shall speak at length of the numerous qualities of sound.
 Shadaja, Rishabha, together with Gandhara, Madhyama, and likewise Panchama; after this should be known Nishada, and then Dhaivata. Besides these, there are agreeable sounds and disagreeable sounds, compact, and of many ingredients. Sound which is born of space should thus be known to be of ten kinds. Space is the highest of the (five) elements. Egoism is above it.
 
 Above egoism is understanding. Above understanding is the soul. Above the soul is the Unmanifest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+षड्ज, ऋषभ, गांधार, मध्यम, पंचम, निषाद, धैवत, इष्ट, अनिष्ट, संहत (श्लिष्ट) – हीगॆ आकाशसंभव शब्धवु बहुविधवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1452,6 +1696,11 @@ Above egoism is understanding. Above understanding is the soul. Above the soul i
 Above the Unmanifest is Purusha. One who knows which is superior and inferior among existent creatures, who is conversant with the ordinances in respect of all acts, and who constitutes himself the soul of all creatures, attains to the Unfading Soul.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आकाशवे ऎल्ल भूतगळल्लियू उत्तमवादुदु. अहंकारवु अदक्किंतलू श्रेष्ठवादुदु. अहंकारक्किंतलू बुद्धियु श्रेष्ठवादुदु. बुद्धिगिंतलू आत्मवु श्रेष्ठवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आकाशमुत्तमं भूतमहंकारस्ततः परः ॥ ५४ ॥  
@@ -1481,6 +1730,11 @@ Above the Unmanifest is Purusha. One who knows which is superior and inferior am
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आत्मक्किंतलू अव्यक्तवु श्रेष्ठवादुदु. अव्यक्तक्किंतलू श्रेष्ठवादुदु पुरुष. भूतगळल्लिरुव ई श्रेष्ठतॆगळन्नु तिळिदुकॊंडिरुववनु अनंतनन्नु सेरुत्तानॆ ऎंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परापरज्ञो भूतानां विधिज्ञः सर्वकर्मणाम्।  
@@ -1490,6 +1744,11 @@ Above the Unmanifest is Purusha. One who knows which is superior and inferior am
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो मनुष्य सम्पूर्ण भूतोंकी श्रेष्ठता और न्यूनताका ज्ञाता, समस्त कर्मोंकी विधिका जानकार और सब प्राणियोंको आत्मभावसे देखनेवाला है, वह अविनाशी परमात्माको प्राप्त होता है॥५६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव नल्वत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "074 बाहुक-केशिनी-संवाद"
 
 बाहुक-केशिनी-संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दूति केशिनियु बाहुकनल्लिगॆ होगि विचारिसिद्दुदु (1-22). दुःखितनाद बाहुकनु दमयंतिगॆ संदेशवन्नु कळुहिसुवुदु (23-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "074 बाहुक-केशिनी-संवाद"
 <details><summary>Ganguli</summary>
 
 "Damayanti said, 'O Kesini, go thou and learn who that charioteer is that sitteth by the car, unsightly and possessed of short arms.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दमयंतियु हेळिदळु: “केशिनि! होगि रथदल्लि कुळितिद्द विकृत, हृस्वबाहिक आ रथवाहकनु यारॆंदु तिळिदुको.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _दमयन्ती बोली—_ केशिनी! जाओ और प
 O blessed one, O faultless one, approaching him, cautiously and with suit words, make thou the usual inquiries of courtesy and learn all particulars truly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भद्रे! अनिंदिते! अवनल्लिगॆ होगि मृदुवागि अवनु कुशलदिंद्दानॆये केळु. ई पुरुषनु यारॆंदु यथावत्तागि केळि तिळिदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभ्येत्य कुशलं भद्रे मृदुपूर्वं समाहिता।  
@@ -89,6 +104,11 @@ O blessed one, O faultless one, approaching him, cautiously and with suit words,
 Having regard to the feeling of satisfaction my mind experienceth, and the delight my heart feeleth, I am greatly afraid this one is king Nala himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवने नृप नलनिरबहुदॆंदु महत्तर शंकॆ नन्नल्लिदॆ. याकॆंदरॆ नन्न मनस्सु संतृप्तियिंदिदॆ मत्तु हृदयवु शांतवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र मे महती शङ्का भवेदेष नलो नृपः।  
@@ -112,6 +132,11 @@ Having regard to the feeling of satisfaction my mind experienceth, and the delig
 <details><summary>Ganguli</summary>
 
 And, O faultless one, having inquired after his welfare, thou shalt speak unto him the words of Parnada. And, O beauteous one, understand the reply he may make thereto.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनिंदिते! नीनु मातनाडुवाग पर्णदन वचनगळन्नू सेरिसिको मत्तु अवनाडिद प्रतियॊंदु वाक्यवन्नू सरियागि केळि तिळिदुको.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -150,6 +175,11 @@ And, O faultless one, having inquired after his welfare, thou shalt speak unto h
 Thus instructed, that female messenger, going cautiously, while the blessed Damayanti watched from the terrace, addressed Vahuka in these words, 'O foremost of men, thou art welcome. I wish thee happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “ई रीति दूतियु बाहुकनन्नु समीपिसि अवनल्लि मातनाडिदळु. कल्याणि दमयंतियु गच्चिनमेलॆ निंतु नोडुत्तिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः समाहिता गत्वा दूती बाहुकमब्रवीत्।  
@@ -178,6 +208,11 @@ Thus instructed, that female messenger, going cautiously, while the blessed Dama
 <details><summary>Ganguli</summary>
 
 O bull among men, hear now the words of Damayanti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशिनियु हेळिदळु: “मनुष्येंद्र! पुरुषर्षभ! निनगॆ स्वागत. निन्न कुशलवन्नु केळुत्तिद्देनॆ. दमयंतियु ऒंदु मातन्नु हेळि कळुहिसिद्दाळॆ. गमनविट्टु केळु. नीवॆल्लरू ऎंदु हॊरटिद्दिरि मत्तु इल्लिगॆ एकॆ आगमिसिद्दीरि? न्यायवॆनिसिदरॆ सत्यवन्नु हेळु. वैदर्भियु केळलु इच्चिसुत्ताळॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +270,11 @@ When did ye all set out, and with what object have ye come hither. Tell us truly
 Thus addressed, Vahuka answered, the illustrious king of Kosala had heard from a Brahmana that a second Swayamvara of Damayanti would take place.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाहुकनु हेळिदनु: “भामिनी! कौसलद यशस्वि राजनु दमयंतिय ऎरडनॆय स्वयंवरवु नडॆयुत्तिदॆ ऎंदु केळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतः स्वयंवसे राज्ञा कोसलेन महात्मना।  
@@ -267,6 +307,11 @@ _बाहुक बोला—_ महात्मा कोसलराजन
 And hearing it, he hath come here, by the help of excellent steeds fleet as the wind and capable of going a hundred yojanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदन्नु केळिद राजनु शतयोजनदूरवन्नु दाटुव वायुवेगगळन्नुळ्ळ हयगळॊंदिगॆ हॊरटनु. नानु अवन सारथि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुत्वैतत् प्रस्थितो राजा शतयोजनयायिभिः।  
@@ -295,6 +340,11 @@ And hearing it, he hath come here, by the help of excellent steeds fleet as the 
 <details><summary>Ganguli</summary>
 
 I am his charioteer. Kesini then asked, 'Whence doth the third among you come, and whose (son) is he? And whose son art thou, and how hast thou come to do this work?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशिनियु हेळिदनु: “निम्मल्लिरुव ई मूरनॆयवनु ऎल्लियवनु मत्तु यारवनु? मत्तु नीनु यारु मत्तु निनगॆ ई कॆलसवु हेगॆ प्राप्तवायितु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +377,11 @@ _केशिनीने पूछा—_ आपलोगोंमेंसे 
 Thus questioned, Vahuka replied, 'He (of whom thou inquirest) was the charioteer of the virtuous Nala, and known to all by the name of Varshneya. After Nala had, O beauteous one, left his kingdom, he came to the son of Bhangasura. I am skilled in horse-lore, and have, therefore, been appointed as charioteer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाहुकनु हेळिदनु: “भद्रे! अवनु पुण्यश्लोकन सूत; वार्ष्णेयनॆंदु हॆसरु. नलनु हॊरटु होद नंतर अवनु भांगस्वरियल्लि वासिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुण्यश्लोकस्य वै सूतो वार्ष्णेय इति विश्रुतः।  
@@ -350,6 +405,11 @@ _बाहुक बोला—_ भद्रे! उस तीसरे व्
 <details><summary>Ganguli</summary>
 
 Indeed, king Rituparna hath himself chosen me as his charioteer and cook.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानादरू ओर्व अश्वकुशल मत्तु उत्तम अडुगॆगळन्नु माडबल्लव. स्वयं ऋतुपर्णने नन्नन्नु अवन सारथि मत्तु अडुगॆ भटनन्नागि इरिसिकॊंडिद्दानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -382,6 +442,11 @@ Indeed, king Rituparna hath himself chosen me as his charioteer and cook.'
 At this Kesini rejoined, 'Perhaps Varshneya knoweth where king Nala hath gone, and O Vahuka, he may also have spoken to thee (about his master).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशिनियु हेळिदळु: “बाहुक! राज नलनु ऎल्लिगॆ होदनॆंदु वार्ष्णेयनिगॆ तिळिदिदॆये? निन्न सम्मुखदल्लि अवनु ऎंदादरू अवन कुरितु हेळिद्दुंटे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ जानाति वार्ष्णेयः क्व नु राजा नलो गतः।  
@@ -412,6 +477,11 @@ _केशिनीने पूछा—_ बाहुक! क्या वा�
 Vahuka then said, 'Having brought hither the children of Nala of excellent deeds, Varshneya went away whither he listed: He doth not know where Naishadha is. Nor, O illustrious one, doth anybody else know of Nala's whereabouts; for the king (in calamity) wandereth over the world in disguise and despoiled of (his native) beauty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बाहुकनु हेळिदनु: “आ अशुभकर्मि नलन पुत्ररन्नु इल्लिये इरिसि अवनु हॊरटुहोद. नैषधनु ऎल्लिद्दानॆंदु अवनिगू गॊत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इहैव पुत्रौ निक्षिप्य नलस्य शुभकर्मणः।  
@@ -437,6 +507,11 @@ _बाहुक बोला—_ भद्रे! पुण्यकर्म�
 Nala's self only knoweth Nala.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यशस्विनि! नलनु ऎल्लिद्दानॆ ऎंदु बेरॆ यारिगू गॊत्तिल्ल. अवनु ऎल्लियो गूढवागि वासिसुत्तिरबहुदु. आ महीपतियु अदृश्यनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चान्यः पुरुषः कश्चिन्नलं वेत्ति यशस्विनि।  
@@ -460,6 +535,11 @@ Nala's self only knoweth Nala.
 <details><summary>Ganguli</summary>
 
 Nala never discovereth his marks of identity anywhere.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तदनंतरदल्लि इवने नलनॆंदु हेळुव यावरीतिय लक्षणगळू उळियलिल्ल. अवनिगॆ मत्तु अवनवळिगॆ मात्र अवन लक्षणगळु गॊत्तु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +572,11 @@ Nala never discovereth his marks of identity anywhere.'
 Thus addressed, Kesini returned, 'The Brahmana that had before this gone to Ayodhya, had repeatedly said these words suitable to female lips, 'O beloved gambler, where hast thou gone cutting off half my piece of cloth, and deserting me, his dear and devoted wife asleep in the woods?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशिनियु हेळिदळु: “मॊदलु अयोध्यॆगॆ बंदिद्द ब्राह्मणनॊब्बनु ओर्व नारिय ई मातुगळन्नु पुनः पुनः हेळुत्तिद्दनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽसावयोध्यां प्रथमं गतोऽसौ ब्राह्मणस्तदा।  
@@ -511,6 +596,11 @@ _केशिनीने कहा—_ पहली बार अयोध्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“जूजुगार! नन्न वस्त्रवन्नु कत्तरिसि हॊरटुहोद नीनु ऎल्लिद्दीयॆ? प्रिय! मलगि निद्रिसुत्तिद्द प्रियॆयन्नु विपिनदल्लिये बिट्टु होदॆयल्ल?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -543,6 +633,11 @@ _केशिनीने कहा—_ पहली बार अयोध्�
 And she herself, as commanded by him, waiteth expecting him clad in half a garment and burning day and night in grief. O king, O hero, do thou relent towards her that weepeth ceaselessly for that calamity and do thou give her an answer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नीनु तोरिसिदल्लिये अवळु हगलु रात्रियू दहिसुत्ता अर्धवस्त्रवन्ने धरिसि निन्नन्नु प्रतीक्षिसुत्ता इद्दाळॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा वै यथा समादिष्टा तथाऽऽस्ते त्वत्प्रतीक्षिणी।  
@@ -568,6 +663,11 @@ And she herself, as commanded by him, waiteth expecting him clad in half a garme
 O illustrious one, do thou speak the words agreeable to her for the blameless one panteth to hear them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! निन्न दुःखदिंदले अवळु सततवागि रोदिसुत्तिद्दाळॆ. वीर! अवळल्लि दयॆतोरिसि प्रतिवाक्यवन्नु नीडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्या रुदन्त्याः सततं तेन दुःखेन पार्थिव।  
@@ -587,6 +687,11 @@ O illustrious one, do thou speak the words agreeable to her for the blameless on
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामते! अवळिगॆ प्रियवाद कथॆयन्नु पुनः हेळु. अदे मातुगळन्नु अनिंदितॆ वैदर्भियु केळलिच्छिसुत्ताळॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -611,6 +716,11 @@ O illustrious one, do thou speak the words agreeable to her for the blameless on
 <details><summary>Ganguli</summary>
 
 Hearing these words of the Brahmana thou didst formerly give a reply! The princess of Vidarbha again wisheth to hear the words thou didst then say.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु कॊट्ट प्रतिवाक्यवन्नु केळिदागिनिंद अदे हिंदिन मातुगळन्नु पुनः केळलु वैदर्भियु इच्चिसुत्ताळॆ.’’”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -643,6 +753,11 @@ Hearing these words of the Brahmana thou didst formerly give a reply! The prince
 "Vrihadaswa continued, 'O son of the Kuru race, hearing these words of Kesini, Nala's heart was pained, and his eyes filled with tears.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बृहदश्वनु हेळिदनु: “कुरुनंदन! ई रीति केशिनियु हेळिदाग नलन हृदयवु व्यथितगॊंदु कण्णुगळल्लि कण्णीरु तुंबिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्य केशिन्या नलस्य कुरुनन्दन।  
@@ -662,6 +777,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दहिसुत्तिरुव दुःखवन्नु अदुमिट्टु महीपतियु कण्णीरिनिंद कट्टिद कंठदल्लि आ मातुगळन्नु पुनः हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -694,6 +814,11 @@ _बृहदश्व मुनि कहते हैं—_ युधिष�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“कुलस्त्रीयरु कष्टगळु बंदरू तम्मन्नु तावे रक्षिसिकॊळ्ळुत्तारॆ. निजवागियू अवरु जितस्वर्गिगळु ऎन्नुवुदरल्लि संशयवे इल्ल. पतियु इल्लदिद्दरू इवरु ऎंदू कृद्धरागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैषम्यमपि सम्प्राप्ता गोपायन्ति कुलस्त्रियः।  
@@ -713,6 +838,11 @@ _बाहुक बोला—_ उत्तम कुलकी स्त्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विषम स्थितियल्लिद्द, सुखदिंद परिभ्रष्टनाद मूढनॊब्बनु अवळन्नु परित्यजिसिरबहुदु. आदरॆ अल्लि क्रोधिसुवुदु सरियल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -759,6 +889,11 @@ And repressing his sorrow, the king who was burning in grief, said again these w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पक्षिगळिंद वस्त्रगळन्नु अपहरिसल्पट्टवनागि, सुडुत्तिरुव मनस्सुळ्ळवनागिद्द अवनु बिट्टु होगिद्दुदक्कॆ सुंदरियु क्रोधिसुवुदु सरियल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणयात्रां परिप्रेप्सोः शकुनैर्हृतवाससः ।  
@@ -778,6 +913,11 @@ And repressing his sorrow, the king who was burning in grief, said again these w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्कृतनागिरलि अथवा असत्कृतनागिरलि, तन्न पतियु राज्यभ्रष्टनागि, संपत्तन्नु कळॆदुकॊंडिद्दुदक्कॆ सुंदरियु कोपिसुवुदु सरियल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -802,6 +942,11 @@ And repressing his sorrow, the king who was burning in grief, said again these w
 <details><summary>Ganguli</summary>
 
 And, O Bharata, while speaking thus, Nala oppressed with grief, could not restrain his tears, but began to weep.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! ई रीति नलनु ई वाक्यगळन्नु हेळुत्तिद्दंतॆये परम दुःखितनागि, कण्णीरन्नु तडॆहिडियलु अशक्तनागि जोरागि अळ तॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -835,6 +980,11 @@ And, O Bharata, while speaking thus, Nala oppressed with grief, could not restra
 And thereupon Kesini went back to Damayanti, and acquainted her with everything about that conversation as well as that outburst of grief."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशिनियु दमयंतिय बळि होगि नडॆदिद्दॆल्लवन्नू मत्तु अवन विकार रूपवन्नू वरदिमाडिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः सा केशिनी गत्वा दमयन्त्यै न्यवेदयत्।  
@@ -844,6 +994,11 @@ And thereupon Kesini went back to Damayanti, and acquainted her with everything 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तदनन्तर केशिनीने भीतर जाकर दमयन्तीसे यह सब निवेदन किया। उसने बाहुककी कही हुई सारी बातों और उसके मनोविकारोंको भी यथावत् कह सुनाया॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि इंद्रलोकाभिगमनपर्वदल्लि नलोपाख्यानदल्लि नलकेशिनीसंवाद ऎन्नुव ऎप्पत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

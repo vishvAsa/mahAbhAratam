@@ -14,6 +14,11 @@ title_full = "086 धृतराष्ट्रका भगवान् श्
 
 धृतराष्ट्रका भगवान् श्रीकृष्णकी अगवानी करके उन्हें भेंट देने एवं दुःशासनके महलमें ठहरानेका विचार प्रकट करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनिगॆ एनॆल्ल उडुगॊरॆगळन्नित्तु सत्करिसुत्तेनॆंदु धृतराष्ट्रनु विदुरनिगॆ हेळिकॊळ्ळुवुदु (1-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "086 धृतराष्ट्रका भगवान् श्
 <details><summary>Ganguli</summary>
 
 "Dhritarashtra said, 'O Vidura, Janardana hath set out from Upaplavya. He is now staying at Vrikasthala and will come here tomorrow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “क्षत्त! उपप्लवदिंद इल्लिगॆ जनार्दननु बरुत्तिद्दानॆ. वृकस्थलदल्लि रात्रियन्नु कळॆयुत्तिद्दानॆ मत्तु अवनु नाळॆ बॆळिग्गॆ इल्लिगॆ बरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _धृतराष्ट्र बोले—_ विदुर! मुझे �
 <details><summary>Ganguli</summary>
 
 Janardana is the leader of the Ahukas, the foremost person amongst all the members of the Sattwata race, is high-souled, and endued with great energy and great might.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आहुकर अधिपति, सर्वसात्वतर नायक, महामनस्वि, महावीर, महामात्र जनार्दन माधवनु वृष्णी वंशद ऒडॆय मत्तु रक्षक. अवनु मूरू लोकगळ भगवान् पितामह.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -125,6 +140,11 @@ Indeed, Madhava is the guardian and protector of the Prosperous kingdom of Vrish
 The Vrishnis adore the wisdom of the intelligent Krishna, even as the Adityas, the Vasus, and the Rudras adore the wisdom of Vrihaspati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हेगॆ आदित्यरु, वसुगळु मत्तु रुद्ररु बृहस्पतिय बुद्धियन्नु हेगो हागॆ वृष्णि अंधकरु ई सुमनसन बुद्धियन्नु गौरविसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृष्ण्यन्धकाः सुमनसो यस्य प्रज्ञामुपासते।  
@@ -148,6 +168,11 @@ The Vrishnis adore the wisdom of the intelligent Krishna, even as the Adityas, t
 <details><summary>Ganguli</summary>
 
 O virtuous one, I will in thy presence, offer worship unto that illustrious scion of Dasarha's race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ महात्म दाशार्हनिगॆ पूजॆयन्नु सल्लिसुत्तेनॆ. हेगॆ ऎंदु नानु हेळुत्तेनॆ. धर्मज्ञनाद नीनु प्रत्यक्षवागि केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -175,6 +200,11 @@ O virtuous one, I will in thy presence, offer worship unto that illustrious scio
 Listen to me about that worship. I will give him sixteen cars made of gold, each drawn by four excellent and well-adorned steeds of uniform colour and of the Vahlika breed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नानु अवनिगॆ प्रतियॊंदू नाल्कु बाह्लियल्लि हुट्टिद, कप्पुबण्णद ऒंदे तरहद उत्तम कुदुरॆगळन्नु कट्टल्पट्ट हदिनारु रथगळन्नु कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकवर्णैः सुक्लृप्ताङ्गैर्बाह्लिजातैर्हयोत्तमैः ।  
@@ -198,6 +228,11 @@ Listen to me about that worship. I will give him sixteen cars made of gold, each
 <details><summary>Ganguli</summary>
 
 O Kaurava, I will give him eight elephants with temporal juice always trickling down and tusks as large as poles of ploughs, capable of smiting hostile ranks, and each having eight human attendants.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईटियंथ कोरॆदाडॆगळुळ्ळ, नित्यवू मददिंद प्रहारमाडुव, ऒंदॊंदक्कू ऎंटु अनुचररिरुव ऎंटु आनॆगळन्नु नानु केशवनिगॆ कॊडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -225,6 +260,11 @@ O Kaurava, I will give him eight elephants with temporal juice always trickling 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नानु अवनिगॆ इन्नू मक्कळन्नु हडॆयदे इद्द, बंगारद बण्णद नूरु सुंदर दासियरन्नू अष्टे संख्यॆय दासरन्नू कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दासीनामप्रजातानां शुभानां रुक्मवर्चसाम् ।  
@@ -248,6 +288,11 @@ O Kaurava, I will give him eight elephants with temporal juice always trickling 
 <details><summary>Ganguli</summary>
 
 I will give him a century of handsome maid-servants of the complexion of gold, all virgins, and man-servants I will give him as, many. I will give him eighteen thousand woolen blankets soft to the touch, all presented to us by the hill-men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशवनिगॆ अर्हवाद, पर्वतद जनरु ननगॆ तंदु कॊट्टिरुव हदिनॆंटु साविर मृदु कंबळिगळन्नु मत्तु चीनदेशदिंद बंद सहस्रारु जिन चर्मगळन्नु सल्लिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -300,6 +345,11 @@ I will also give him a thousand deer-skins brought from China and other things o
 I will also give him this serene gem of the purest rays that shines day and night, for Kesava alone deserves it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई विमल मणियु हगलु मत्तु रात्रि तेजस्सिनिंद हॊळॆयुत्तदॆ. इदू कूड केशवनिगॆ अर्हवादुदु. अवनिगॆ इदन्नू समर्पिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिवा रात्रौ च भात्येष सुतेजा विमलो मणिः।  
@@ -325,6 +375,11 @@ I will also give him this serene gem of the purest rays that shines day and nigh
 This car of mine drawn by mules that makes a round of full fourteen Yojanas a day, I will also give him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदे दिनदल्लि हदिनाल्कु योजन दूर होगबल्ल अश्वतरियिंदॊडगूडिद वाहनवन्नु कूड अवनिगॆ कॊडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एकेनाभिपतत्यह्ना योजनानि चतुर्दश ।  
@@ -344,6 +399,11 @@ This car of mine drawn by mules that makes a round of full fourteen Yojanas a da
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रतिदिनवू अवनॊंदिगॆ बंदिरुव वाहन पुरुषरिगॆ बेकादुदक्किंत ऎंटु पट्टु हॆच्चिन भोजनवन्नु अवनिगॆ नीडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -368,6 +428,11 @@ This car of mine drawn by mules that makes a round of full fourteen Yojanas a da
 <details><summary>Ganguli</summary>
 
 I will place before him every-day-provisions eight times greater than what is necessary for the animals and attendants that form his train. Mounted on their cars, having their person well-adorned, all my sons and grandsons, save Duryodhana, will go out to receive him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननन्नु बिट्टु नन्न ऎल्ल मक्कळू मॊम्मक्कळू चॆन्नागि अलंकृतगॊंड रथगळल्लि दाशार्हनन्नु बरमाडिकॊळ्ळलु होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -395,6 +460,11 @@ I will place before him every-day-provisions eight times greater than what is ne
 And thousands of graceful and well-decked dancing girls will go out on foot to receive the illustrious Kesava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अलंकृतराद सुंदर पदातिगळू आस्थानिकरू सहस्रारु संख्यॆगळल्लि आ महाभाग केशवनन्नु स्वागतिसलु होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वलंकृताश्च कल्याण्यः पादैरेव सहस्रशः।  
@@ -418,6 +488,11 @@ And thousands of graceful and well-decked dancing girls will go out on foot to r
 <details><summary>Ganguli</summary>
 
 And the beautiful girls that will go out of the town for receiving Janardana will go out unveiled.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दननन्नु नोडलु नगरदिंद यारॆल्ल कल्याण कन्यॆयरु होगुत्तारो अवरु अनावृतरागि होगुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -445,6 +520,11 @@ And the beautiful girls that will go out of the town for receiving Janardana wil
 Let all the citizens with their wives and children behold the illustrious slayer of Madhu wit h as much respect and devotion as they show when casting their eyes on the morning sun. Let the canopy all round, at my command, be crowded with pendants and banners, and let the road, by which Kesava will come, be well-watered and its dusts removed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्री पुरुष बालकरॊंदिगॆ इडी नगरद प्रजॆगळु महात्म मधुसूदननन्नु सूर्यनन्नु हेगो हागॆ नोडलिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सस्त्रीपुरुषबालं च नगरं मधुसूदनम्।  
@@ -464,6 +544,11 @@ Let all the citizens with their wives and children behold the illustrious slayer
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु बरुव दारियल्लि ऎल्ल कडॆगळल्लि महाध्वज पताकॆगळन्नु एरिसलि. नीरन्नु सिंपडिसि धूळागदंतॆ माडलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -488,6 +573,11 @@ Let all the citizens with their wives and children behold the illustrious slayer
 <details><summary>Ganguli</summary>
 
 Let Dussasana's abode, which is better than Duryodhana's, be cleansed and well-adorned without delay.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनिगागि दुर्योधनन मनॆगिंथ चॆन्नागिरुव दुःशासनन मनॆयन्नु बेगनॆ चॆन्नागि अलंकरिसि सिद्धगॊळिसल्पडलि. अदु सुंदर प्राकारगळिंद कूडिदॆ, रमणीयवागिदॆ, मंगळकरवागिदॆ, ऎल्ल ऋतुगळल्लियू महाधनदिंद कूडिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -545,6 +635,11 @@ That mansion consisting of many beautiful buildings, is pleasant and delightful,
 It is in that abode that all my wealth, as also Duryodhana's, are deposited. Let all that scion of the Vrishni race deserves be given unto him.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ मनॆयल्लि वार्ष्णेयनिगॆ तक्कुदाद नन्न मत्तु दुर्योधनन रत्नगळिवॆ. अदरल्लि संशयवे इल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वमस्मिन् गृहे रत्नं मम दुर्योधनस्य च।  
@@ -554,6 +649,11 @@ It is in that abode that all my wealth, as also Duryodhana's, are deposited. Let
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मेरे और दुर्योधनके पास जो भी रत्न हैं, वे सब इसी घरमें रखे हैं। भगवान् श्रीकृष्ण उनमेंसे जो-जो रत्न लेना चाहें, वे सब उन्हें निःसंदेह दे दिये जायँ॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि धृतराष्ट्रवाक्य ऎन्नुव ऎंभत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

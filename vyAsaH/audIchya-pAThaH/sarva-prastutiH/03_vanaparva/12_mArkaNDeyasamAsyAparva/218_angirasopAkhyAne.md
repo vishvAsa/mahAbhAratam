@@ -14,6 +14,11 @@ title_full = "218 अंगिराकी संततिका वर्णन
 
 अंगिराकी संततिका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मार्कंडेयनु युधिष्ठिरनिगॆ नाना विधद अग्निगळन्नु वर्णिसुवुदु (1-8).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "218 अंगिराकी संततिका वर्णन
 <details><summary>Ganguli</summary>
 
 Markandeya continued, 'O ornament of Kuru's race, he (Angiras) who was the third son of Brahma had a wife of the name of Subha. Do thou hear of the children he had by her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “कुरुकुलोद्वह! ब्रह्मन ई मूरनॆय मगनु आपवन मगळन्नु मदुवॆयादनु. अवन मक्कळ कुरितु केळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _मार्कण्डेयजी कहते हैं—_ कुरुक
 <details><summary>Ganguli</summary>
 
 His son Vrihaspati, O king, was very famous, large-hearted and of great bodily vigour. His genius and learning were profound, and he had a great reputation as a counsellor.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! बृहज्योति, बृहत्कीर्ति, बृहद्ब्रह्म, बृहन्मन, बृहन्मंत्र, बृहद्भास मत्तु बृहस्पति.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +115,11 @@ His son Vrihaspati, O king, was very famous, large-hearted and of great bodily v
 Bhanumati was his first-born daughter. She was the most beautiful of all his children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवी भानुमति ऎंब हॆसरिन अंगिरसन मॊदलनॆय मगळु अवन मक्कळॆल्लरल्लि अप्रतिम रूपवतियागिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजासु तासु सर्वासु रूपेणाप्रतिमाभवत्।  
@@ -130,6 +150,13 @@ Bhanumati was his first-born daughter. She was the most beautiful of all his chi
 Angiras's second daughter was called Raga. She was so named because she was the object of all creature's love.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुट्टिदाग इरुव ऎल्लवुगळल्लियू अवळ मेलॆ अनुरागवुंटागिदुदरिंद, अंगिरसन ऎरडनॆय मगळिगॆ रागदिंद रागवॆन्नुवुदे हॆसरायितु[^bmr_03_208_208_1].
+
+[^bmr_03_208_208_1]: अर्थात् प्रेमदेवतॆयिवळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूतानामेव सर्वेषां यस्यां रागस्तदाभवत्।  
@@ -158,6 +185,13 @@ Angiras's second daughter was called Raga. She was so named because she was the 
 <details><summary>Ganguli</summary>
 
 Siniwali was the third daughter of Angiras. Her body was of such slender make that she was visible at one time and invisible at another; and for this reason she was likened to Rudra's daughter.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अंगिरसन मूरनॆय मगळु सिनीवालिय देहवु ऎष्टॊंदु सण्णदागित्तंदरॆ अवळु काणिसिकॊळ्ळुत्तिरलिल्ल. आदुदरिंद अवळन्नु कपर्दिय मगळॆंदु हेळुत्तारॆ[^bmr_03_208_208_2].
+
+[^bmr_03_208_208_2]: चतुर्दशीसहितवाद अमवास्यॆगॆ सिनीवाली ऎंदु हॆसरु. या पूर्वामावास्या सा सिनीवाली| (श्रुति) सा दृष्टेंदुः सिनीवाली - आ दिवस चंद्रन कलॆयु कंडू काणदंतिरुत्तदॆ(अमरकोश). चतुर्दशीयुक्तवाद अमवास्यॆय दिन चंद्रकलॆयंतॆ सिनीवालियु कंडू काणदंतॆ बहळ कृशळागिद्दळु. इवळन्ने रुद्रनु तन्न जडॆयल्लि धरिसिरुवनादुदरिंद इवळन्नु ‘कपर्दिसुता’ ऎंदू करॆयुत्तारॆ (भारत दर्शन प्रकाशन, संपुट 7, पुट 3417).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -193,6 +227,15 @@ Siniwali was the third daughter of Angiras. Her body was of such slender make th
 <details><summary>Ganguli</summary>
 
 Archismati was his fourth daughter, she was so named from her great refulgence. And his fifth daughter was called Havishmati, so named from her accepting havis or oblations.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्चिष्मतियु कांतियॊंदिगॆ कंडुबंदळु[^bmr_03_208_208_3], हविष्मतियु हविस्सिनॊंदिगॆ[^bmr_03_208_208_4], मत्तु अंगिरसन आरनॆय मगळु पुण्यॆयन्नु महिष्मती ऎंदु करॆदरु.
+
+[^bmr_03_208_208_3]: प्रकाशमान प्रभॆयिंद कूडिदवळागिद्दुदरिंद अवळिगॆ अर्चिष्मती ऎंब हॆसरु.
+
+[^bmr_03_208_208_4]: सर्वकालदल्लियू यज्ञेश्वरनल्लि अर्पिसिद हविस्सन्नु स्वीकरिसुत्तिरुवुदरिंद अवळ हॆसरु हविष्मती.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -231,6 +274,11 @@ Archismati was his fourth daughter, she was so named from her great refulgence. 
 The sixth daughter of Angiras was called Mahismati the pious.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंगिरसन एळनॆयवळु महामखगळल्लि सत्कृतळागुववळु महामतियॆंदु विख्यातळादवळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महामखेष्वाङ्गिरसी दीप्तिमत्सु महामते ।  
@@ -263,6 +311,13 @@ O keen-witted being, the seventh daughter of Angiras is known by the name of Mah
 [^g3_3_217_1_n1]: Raga means love.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारन्नु नोडि जनरु आश्चर्यचतरागुवरो अवळु भगवति, अंगिरसन ऎंटनॆय मगळु. कुहू[^bmr_03_208_208_5] ऎन्नुववळु.”
+
+[^bmr_03_208_208_5]: चंद्रनु काणदिरुव अमवास्यॆगॆ कुहू ऎंदु हॆसरु. सा नष्टेंदुकला कुहूः (अमरकोश).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां तु दृष्ट्वा भगवतीं जनः कुहुकुहायते।  
@@ -272,6 +327,11 @@ O keen-witted being, the seventh daughter of Angiras is known by the name of Mah
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जिस भगवती अमाको देखकर लोग ‘कुहु-कुहु’ ध्वनि कर उठते (चकित हो जाते) हैं, अंगिरा मुनिकी वह आठवीं पुत्री ‘कुहू’ नामसे विख्यात है। उसमें चन्द्रमाकी एकमात्र कला अत्यन्त सूक्ष्म अंशसे शेष रहती है। (यही शुद्ध अमावस्या है)॥८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगिरसोपाख्यानदल्लि इन्नूराऎंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

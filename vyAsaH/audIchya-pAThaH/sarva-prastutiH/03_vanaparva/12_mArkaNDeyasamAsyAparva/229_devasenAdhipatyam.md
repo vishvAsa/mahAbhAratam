@@ -14,6 +14,11 @@ title_full = "229 स्कन्दका इन्द्रके साथ �
 
 स्कन्दका इन्द्रके साथ वार्तालाप, देवसेनापतिके पदपर अभिषेक तथा देवसेनाके साथ उनका विवाह
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नीने इंद्रनागॆंदु शक्रनु स्कंदनिगॆ हेळलु अदक्कॆ ऒप्पिकॊळ्ळदे तानु किंकरनॆंदु स्कंदनु एनु माडबेकॆंदु केळिदुदु (1-19). इंद्रनु स्कंदनन्नु देवसेनॆय अधिपतियन्नागि अभिषेकिसिद्दुदु (20-49).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "229 स्कन्दका इन्द्रके साथ �
 <details><summary>Ganguli</summary>
 
 "Markandeya continued, 'Skanda was adorned with a golden amulet and wreath, and wore a crest and a crown of gold; his eyes were golden-coloured, and he had a set of sharp teeth; he was dressed in a red garment and looked very handsome; he had a comely appearance, and was endowed with all good characteristics and was the favourite of the three worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “आग हिरण्याक्ष, महाप्रभ, कॆंपुवस्त्रवन्नुट्टिद्द, तीक्ष्णदंष्ट्र, मनोरम, सर्वलक्षणसंपन्न, त्रैलोक्यगळिगू प्रियनाद स्कंदनु बंगारद कवचवन्नु धरिसि, बंगारद मुकुटवन्नु धरिसि कुळितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -84,6 +94,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 He granted boons (to people who sought them) and was brave, youthful, and adorned with bright ear-rings. Whilst he was reposing himself, the goddess of fortune, looking like a lotus and assuming a personal embodiment, rendered her allegiance to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ वरद, शूर, युवक, मृष्टकुंडलनन्नु पद्मरूपि श्रीयु स्वयं शरीरवन्नु तळॆदु प्रीतिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तं वरदं शूरं युवानं मृष्टकुण्डलम्।  
@@ -107,6 +122,11 @@ He granted boons (to people who sought them) and was brave, youthful, and adorne
 <details><summary>Ganguli</summary>
 
 When he became thus possessed of good fortune, that famous and delicate-looking creature appeared to all like the moon at its full.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीयिंद आरिसल्पट्ट आ यशस्वि कोमल कुमारवरनु पूर्णिमॆय शशियंतॆ भूतगळिगॆ काणिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -134,6 +154,11 @@ When he became thus possessed of good fortune, that famous and delicate-looking 
 And high-minded Brahmanas worshipped that mighty being, and the Maharshis (great rishis) then said as follows to Skanda, 'O thou born of the golden egg, mayst thou be prosperous and mayst thou become an instrument of good to the universe!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म ब्राह्मणरु आ महाबलनन्नु पूजिसिदरु. अल्लिद्द महर्षिगळू कूड स्कंदनन्नु ई रीतियल्लि करॆदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपूजयन् महात्मानो ब्राह्मणास्तं महाबलम्।  
@@ -158,6 +183,11 @@ And high-minded Brahmanas worshipped that mighty being, and the Maharshis (great
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“हिरण्यवर्ण! निनगॆ मंगळवागलि! लोकगळ शंकरनागु. आरे रात्रिगळ हिंदॆ हुट्टिद्दरू सर्व लोकगळू निन्न वशवागिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -196,6 +226,11 @@ _ऋषि बोले—_ हिरण्यगर्भ! तुम्हा�
 O best of the gods, although thou wast born only six nights (days) ago, the whole world has owned allegiance to thee (within this short time), and thou hast also allayed their fears.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नीनु इंद्रनागि मूरुलोकगळिगू अभयवन्नु नीडु. सुरोत्तम! पुनः अभयवन्नित्तु नम्मन्नु उळिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभयं च पुनर्दत्तं त्वयैवैषां सुरोत्तम।  
@@ -226,6 +261,11 @@ O best of the gods, although thou wast born only six nights (days) ago, the whol
 Therefore do thou become the Indra (lord) of the three worlds and remove their cause of apprehension.' Skanda replied, 'You gentlemen of great ascetic wealth (tell me) what Indra does with all three worlds and how that sovereign of the celestials protects the hosts of gods unremittingly.' The Rishis replied, 'Indra is the giver of strength, power, children and happiness to all creatures and when propitiated, that Lord of the celestials bestows on all the objects of their desire. He destroys the wicked and fulfils the desires of the righteous; and that Destroyer of Vala assigns to all creatures their various duties. He officiates for the sun and the moon in places where there is no sun or moon; he even when occasion requires it, acts for (serves the purposes of) fire, air, earth, and water. These are the duties of Indra; his capacities are immense. Thou too art mighty; therefore great hero, do thou become our Indra.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेळिदनु: “तपोधनरे! इंद्रनु सर्वलोकगळिंद एनु माडुत्तानॆ? सुरेश्वरनु देवगणगळन्नु हेगॆ नित्यवू पालिसुत्तानॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किमिन्द्रः सर्वलोकानां करोतीह तपोधनाः।  
@@ -250,6 +290,11 @@ _स्कन्द बोले—_ तपोधनो! इन्द्र इ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऋषिगळु हेळिदरु: “इंद्रनु भूतगळिगॆ बल, तेजस्सु, मक्कळु मत्तु सुखवन्नु नीडुत्तानॆ. तृप्तिपडिसिदरॆ सुरेश्वरनु ऎल्ल वरगळन्नू नीडुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -278,6 +323,11 @@ _ऋषि बोले—_ देवराज इन्द्र संतु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆट्टागि नडॆदुकॊळ्ळुववरन्नु संहरिसुत्तानॆ; उत्तम नडतॆयुळ्ळवरन्नु पालिसुत्तानॆ. बलसूदननु इरुववुगळिगॆ कार्यवेनॆंदु अनुशासन माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्वृत्तानां संहरति व्रतस्थानां प्रयच्छति।  
@@ -298,6 +348,11 @@ _ऋषि बोले—_ देवराज इन्द्र संतु�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूर्यनिल्लदिरुवाग सूर्यनागुत्तानॆ; हागॆये चंद्रनिल्लदिरुवाग चंद्रनागुत्तानॆ. अवनु अग्नि, वायु, पृथ्वि मत्तु नीरिन कारण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असूर्ये च भवेत् सूर्यस्तथाचन्द्रे च चन्द्रमाः।  
@@ -317,6 +372,11 @@ _ऋषि बोले—_ देवराज इन्द्र संतु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इवु इंद्रन कर्तव्यगळु. इंद्रनु विपुल बलशालि. नीनू कूड वीर, बलश्रेष्ठनागिद्दीयॆ. आदुदरिंद नीने इंद्रनागु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -342,6 +402,11 @@ _ऋषि बोले—_ देवराज इन्द्र संतु�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “महाबाहो! इंद्रनागि ऎल्लरिगू सुखवन्नु नीडु. सत्तम! प्राप्तरूपनागिद्दीयॆ! इंदे निन्नन्नु अभिषेकिसुत्तेवॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +444,11 @@ Sakra replied, 'Thy prowess is unrivalled, O hero, do thou therefore vanquish th
 Skanda replied, 'Thou, O Sakra, art my sovereign, as also of the three worlds; mayst thou be prosperous! Tell me if I can obey any commands of thine.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेळिदनु: “अव्यग्रनागि विजयरतनागि नीने त्रैलोक्यवन्नु शासनमाडु. शक्र! नानु निन्न किंकर. निन्न इंद्रत्ववन्नु नानु बयसुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शाधि त्वमेव त्रैलोक्यमव्यग्रो विजये रतः।  
@@ -411,6 +481,13 @@ _स्कन्द बोले—_ इन्द्रदेव! आप ही 
 Indra replied, 'At thy bidding, O powerful being, I shall continue to act as Indra. And if thou hast said this deliberately and in earnest, then hear me how thou canst gratify thy desire of serving me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “वीर! निन्न बलवु अद्भुतवादुदु. नीनु देवतॆगळ शत्रुगळन्नु गॆल्लु. निन्न वीर्यदिंद विस्मितरागि लोकगळु तिळियदंतागिवॆ.
+
+नानु इंद्रत्ववन्नु उळिसिकॊंडिद्दरू वीर! बलहीननागि सोतिद्देनॆ. नन्नन्नु कीळागि काणुत्तारॆ मत्तु नम्मीर्वरल्लि भेदगळन्नु तरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलं तवाद्भुतं वीर त्वं देवानामरीन् जहि।  
@@ -435,6 +512,13 @@ _इन्द्रने कहा—_ वीर! तुम्हारा ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! नम्मन्नु बेर्पडिसि लोकवु ऎरडु पंगडगळागुत्तवॆ. महाबल! लोकगळु ऎरडादाग स्वाभाविकवागिये अवुगळ मध्यॆ मॊदलिनंतॆ युद्धवु निश्चयवागियू नडॆयुत्तदॆ.
+
+मगू! आग अल्लि रणदल्लि नीनु नन्नन्नु यथाश्रद्धॆयिंद गॆल्लुत्तीयॆ मत्तु नीने इंद्रनागुत्तीये. आदुदरिंद विचारमाडदे इंदे नीनु इंद्रनागु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -471,6 +555,11 @@ _इन्द्रने कहा—_ वीर! तुम्हारा ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेळिदनु: “नीने राज – नन्न मत्तु त्रैलोक्यद! निनगॆ मंगळवागलि! शक्र! निन्न शासनदंतॆ नानेनु माडबेकॆंदु ननगॆ हेळु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -509,6 +598,13 @@ _स्कन्द बोले—_ देवेन्द्र! आप ही 
 <details><summary>Ganguli</summary>
 
 Do thou, O mighty being, take the leadership of the celestial forces accordingly.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शक्रनु हेळिदनु: “ऒंदुवेळॆ नीनु निश्चयदिंद हेळिद ई मातुगळु सत्यवादुदे आदरॆ मत्तु स्कंद! नन्न आज्ञॆयंतॆ माडबयसिदरॆ नन्नन्नु केळु.
+
+महाबल! देवतॆगळ सेनापतियागि अभिषिक्तनागु! महाबल! निन्न मातिनंतॆ नाने इंद्रनागिरुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +648,11 @@ _इन्द्रने कहा—_ महाबलवान् स्कन
 Skanda replied, 'Do thou anoint me as leader, for the destruction of the Danavas, for the good of the celestials, and for the well-being of cows and Brahmanas.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्कंदनु हेळिदनु: “दानवर विनाशक्कागि, देवतॆगळ कार्यसिद्धिगागि, मत्तु गो-ब्राह्मणर रक्षणॆगागि नन्नन्नु सेनापतियागि अभिषेकिसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानवानां विनाशाय देवानामर्थसिद्धये ॥ २२ ॥  
@@ -591,6 +692,13 @@ _स्कन्द बोले—_ देवराज! दानवोंक�
 Markandeya continued, "Thus anointed by Indra and all other gods, and honoured by the Maharshis, he looked grand at the moment. The golden umbrella held (over his head) looked like a halo of blazing fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “अवनु सर्वदेवगणगळॊंदिगॆ मघवत मत्तु महर्षिगळिंद पूजितनागि अभिषिक्तनागि शोभिसिदनु.
+
+अवनिगॆ हिडिदिद्द कांचन छत्रवु चॆन्नागि उरियुत्तिरुव अग्निय आत्म मंडलदंतॆ प्रज्वलिसुत्तित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽभिषिक्तो मघवता सर्वैर्देवगणैः सह ॥ २३ ॥  
@@ -628,6 +736,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 That famous god, the Conqueror of Tripura, himself fastened the celestial wreath of gold, of Viswakarma's manufacture, round his neck.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं यशस्वी त्रिपुरघ्ननु विश्वकर्मनु रचिसिद्द हिरण्मय दिव्य मालॆयन्नु अवनिगॆ कट्टिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्वकर्मकृता चास्य दिव्या माला हिरण्मयी ॥ २५ ॥  
@@ -656,6 +769,11 @@ That famous god, the Conqueror of Tripura, himself fastened the celestial wreath
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजव्याघ्र! देवियॊंदिगॆ आ परंतप भगवान् गोवृषध्वजनु अल्लिगॆ बंदु अवनन्नु संतोषदिंद पूजिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -693,6 +811,11 @@ That famous god, the Conqueror of Tripura, himself fastened the celestial wreath
 And, O great man and conqueror of thine enemies, that worshipful god with the emblem of the bull, had gone there previously with Parvati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्नियन्नु रुद्रनॆंदु मत्तु अदरंतॆ स्कंदनन्नु रुद्रसूनुवॆंदु द्विजरु करॆयुत्तारॆ. रुद्रन शुक्रवु बिद्दु आ श्वेतपर्वतवायितु. अदे श्वेतपर्वतदल्लि पावकन इंद्रियवु कृत्तिकॆयरॊंदिगॆ सेरितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रेण शुक्रमुत्सृष्टं तच्छ्‌वेतः पर्वतोऽभवत्।  
@@ -712,6 +835,11 @@ And, O great man and conqueror of thine enemies, that worshipful god with the em
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रुद्रनिंद पूजिसल्पट्टिद्दुदन्नु नोडि ऎल्ल दिवौकसरू आ गुणवंतरल्लि श्रेष्ठ गुहनन्नु रुद्रसूनुवॆंदु करॆदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -742,6 +870,11 @@ And, O great man and conqueror of thine enemies, that worshipful god with the em
 <details><summary>Ganguli</summary>
 
 He honoured him with a joyous heart.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुद्रनु वह्नियन्नु अनुप्रवेशिसि ई शिशुवु हुट्टिद्दुदरिंद अल्लि हुट्टिद स्कंदनु रुद्रसूनुवादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -776,6 +909,11 @@ The Fire-god is called Rudra by Brahmanas, and from this fact Skanda is called t
 [^g3_3_228_8_n1]: One of the ensigns of royalty in Hindustan.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रुद्रन वह्नियल्लि स्वाहाळिंद आरु स्त्रीयर तेजस्सिनिंद हुट्टिद स्कंद सुरश्रेष्ठनु रुद्रसूनुवादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रस्य वह्नेः स्वाहायाः षण्णां स्त्रीणां च भारत।  
@@ -796,6 +934,11 @@ The Fire-god is called Rudra by Brahmanas, and from this fact Skanda is called t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कॆंपुबण्णद शुभ्रवस्त्रगळल्लिद्द पावकात्मजनु कॆंपु मोडगळ मध्यदिंद इणुकुत्तिरुव श्रीमान् सूर्यनु बॆळगुत्तिरुवंतॆ कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरजे वाससी रक्ते वसानः पावकात्मजः।  
@@ -815,6 +958,11 @@ The Fire-god is called Rudra by Brahmanas, and from this fact Skanda is called t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अग्नियु कॊट्टिद्द कुक्कुटवु ध्वजवन्नु अलंकरिसि रथद मेलॆ हारि कुळितुकॊंडु कालाग्नियंतॆ कॆंपागि हॊळॆयुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -856,6 +1004,11 @@ The Fire-god is called Rudra by Brahmanas, and from this fact Skanda is called t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन शरीरदॊंदिगे हुट्टिद्द कवचवन्नु देवनिगॆ युद्धदल्लि सदा जयवन्नु तरुव शक्तियु प्रवेशिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विवेश कवचं चास्य शरीरे सहजं तथा।  
@@ -881,6 +1034,11 @@ The Fire-god is called Rudra by Brahmanas, and from this fact Skanda is called t
 <details><summary>Ganguli</summary>
 
 "That son of Fire-god was clad in a pair of clean red cloths, and thus he looked grand and resplendent like the Sun peeping forth from behind a mass of red clouds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! शक्ति, वर्म, बल, तेजस्सु, कांतत्व, सत्य, अक्षति, ब्रह्मण्यत्य, असम्मोह, भक्तर परिरक्षणॆ, शत्रुगळ नाश मत्तु लोकगळ रक्षणॆ इवु ऎल्लवू स्कंदन जॊतॆगे हुट्टिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -910,6 +1068,11 @@ The Fire-god is called Rudra by Brahmanas, and from this fact Skanda is called t
 And the red cock given to him by the Fire-god, formed his ensign; and when perched on the top of his chariot, it looked like the image of the all-destroying fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ ऎल्ल देवगणगळिंद अवनु अभिषिक्तनागि, स्वलंकृतनागि, सुमनस्कनू प्रतीतनू आगि परिपूर्ण चंद्रनंतॆ तोरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं देवगणैः सर्वैः सोऽभिषिक्तः स्वलंकृतः।  
@@ -935,6 +1098,13 @@ And the red cock given to him by the Fire-god, formed his ensign; and when perch
 <details><summary>Ganguli</summary>
 
 And the presiding deity of the power which conduces to the victory of the god, and which is the director of the exertions of all creatures, and constitutes their glory, prop and refuge, advanced before him. And a mysterious charm entered into his constitution the charm which manifests its powers on the battlefield. Beauty, strength, piety, power, might, truthfulness, rectitude, devotion to Brahmanas, freedom from illusion or perplexity, protection of followers, destruction of foes, and care of all creatures,--these, O lord of men, are the inborn virtues of Skanda. Thus anointed by all the gods, he looked pleased and complacent; and dressed in his best style, he looked beautiful like the moon at its full. The much-esteemed incantation of Vedic hymns, the music of the celestial band, and the songs of gods and Gandharvas then rang on all sides. And surrounded by all the well-dressed Apsaras, and many other gay and happy-looking Pisachas and hosts of gods, that anointed (by gods) son of Pavaka disported himself in all his grandeur.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इष्टिगळिंद, स्वाध्यायघोषगळिंद, देवतूर्यरवगळिंद, देवगंधर्वगीतगळिंद, ऎल्ल अप्सर गणगळिंद, इवरु मत्तु इन्नू इतर विविध हृष्ट-तुष्टराद, अलंकृतराद, आडुत्तिद्दारो ऎंदु तोरुत्तिद्द देवतॆगळिंद पावकियु अभिषिक्तनादनु[^bmr_03_218_218_1].
+
+[^bmr_03_218_218_1]: स्कंदन देवसेनापत्याभिषेकद वर्णनॆयु मुंदॆ शल्य पर्वद अध्याय 44रल्लियू बरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -965,6 +1135,11 @@ And the presiding deity of the power which conduces to the victory of the god, a
 To the dwellers of heaven, the anointed Mahasena, appeared like the Sun rising after extinction of darkness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अभिषिक्तनाद महासेननु दिवौकसरिगॆ कत्तलॆयन्नु कॊंदु उदयिसुव सूर्यनंतॆ तोरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रीडन् भाति तदा देवैरभिषिक्तश्च पावकिः।  
@@ -991,6 +1166,11 @@ To the dwellers of heaven, the anointed Mahasena, appeared like the Sun rising a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग सर्व देवसेनॆयू नीनु नम्म ऒडॆयनॆंदु हेळुत्ता सहस्रारु संख्यॆगळल्लि अवनन्नु सुत्तुवरॆदु निंतरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1021,6 +1201,11 @@ To the dwellers of heaven, the anointed Mahasena, appeared like the Sun rising a
 <details><summary>Ganguli</summary>
 
 And then the celestial forces looking upon him as their leader, surrounded him on all sides in thousands.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवाननु सुत्तुवरॆदु अर्चिसुत्तिद्द, स्तुतिसुत्तिद्द सर्वभूतगणगळ बळिसारि अवरन्नु संतविसतॊडगिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1054,6 +1239,11 @@ And then the celestial forces looking upon him as their leader, surrounded him o
 That adorable being followed by all creatures then assumed their commands, and praised and honoured by them, he encouraged them in return.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्कंदनन्नु सेनापतियन्नागि अभिषेकिसिद शतक्रतुवु तन्निंद बिडुगडॆगॊळिसल्पट्टिद्द  देवसेनॆयन्नु नॆनपिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शतक्रतुश्चाभिषिच्य स्कन्दं सेनापतिं तदा ॥ ४४ ॥  
@@ -1083,6 +1273,11 @@ That adorable being followed by all creatures then assumed their commands, and p
 <details><summary>Ganguli</summary>
 
 "The Performer of a thousand sacrifices then thought of Devasena, whom he has rescued before.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवने स्वयं ब्रह्मनु अवळिगॆ विहिसिद पतियॆंदु आलोचिसि स्वलंकृतळाद देवसेनॆयन्नु करॆयिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1117,6 +1312,13 @@ That adorable being followed by all creatures then assumed their commands, and p
 <details><summary>Ganguli</summary>
 
 And considering that this being (Skanda) was undoubtedly destined to be the husband of this lady by Brahma himself, he had her brought there, dressed her with the best apparel. And the vanquisher of Vala then said to Skanda, 'O foremost of gods, this lady was, even before thy birth, destined to be thy bride by that Self-existent Being. Therefore do thou duly accept her lotus-like beautiful right hand with invocation of the (marital) hymns.' Thus told, he duly married her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग बलभिदियु स्कंदनिगॆ हेळिदनु: “सुरोत्तम! ई कन्यॆयन्नु नीनु हुट्टुव मॊदले निन्न पत्नियॆंदु स्वयंभुवु निर्धिष्टगॊळिसिद्दनु.
+
+आदुदरिंद पद्मवर्चसळाद ई देविय कैयन्नु मंत्रपुरस्कृतवागि विधिवत्तागि निन्न बलकैयिंद हिडि.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1157,6 +1359,11 @@ And considering that this being (Skanda) was undoubtedly destined to be the husb
 And Vrihaspati learned in hymns performed the necessary prayers and oblations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु अवनु यथाविधियागि अवळ पाणिग्रहणमाडिकॊंडनु. मंत्रगळन्नु तिळिदिद्द बृहस्पतियु मंत्रगळन्नु उच्चरिसि याजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिर्मन्त्रविद्धि जजाप च जुहाव च।  
@@ -1182,6 +1389,11 @@ And Vrihaspati learned in hymns performed the necessary prayers and oblations.
 She who is called Shashthi, Lakshmi, Asa, Sukhaprada, Sinivali, Kuhu, Saivritti, and Aparajita, is known among men as Devasena, the wife of Skanda.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ देवसेनॆयॆंदु बुधरिगॆ तिळिदवळु, षष्ठियॆंदु ब्राह्मणरु करॆयुव, लक्ष्मी, आशा, सुखप्रदा, सिनीवाली, कुहू, सद्वत्ति, अपराजितळु स्कंदन राणियादळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ठीं यां ब्राह्मणाः प्राहुर्लक्ष्मीमाशां सुखप्रदाम्।  
@@ -1205,6 +1417,11 @@ She who is called Shashthi, Lakshmi, Asa, Sukhaprada, Sinivali, Kuhu, Saivritti,
 <details><summary>Ganguli</summary>
 
 When Skanda became united to Devasena in indissoluble bonds of matrimony, then the gods of prosperity in her own personal embodiment began to serve him with diligence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्कंदनन्नु शाश्वत पतियन्नागि पडॆद देवसेनॆ, देवी लक्ष्मियु स्वयं शरीरिणियागि अवनन्नु आश्रयिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1234,6 +1451,11 @@ As Skanda attained celebrity on the fifth lunar day, that day is called Sripanch
 [^g3_3_228_10_n1]: Brahma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पंचमियंदु स्कंदनु श्रीमंतनादुदरिंद अदु श्रीपंचमियॆंदु नॆनपिनल्लिदॆ. मत्तु षष्ठियंदु अवनु कृतार्थनादुदरिंद षष्ठियन्नु महातिथियॆंदु परिगणिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रीजुष्टः पञ्चमीं स्कन्दस्तस्माच्छ्रीपञ्चमी स्मृता।  
@@ -1243,6 +1465,11 @@ As Skanda attained celebrity on the fifth lunar day, that day is called Sripanch
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पंचमी तिथिको स्कन्ददेव श्री अर्थात् शोभासे सेवित हुए, इसलिये उस तिथिको श्रीपञ्चमी कहते हैं और षष्ठीको कृतार्थ हुए थे, इसलिये षष्ठी महातिथि मानी गयी॥५२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि मार्कंडेयसमस्या पर्वदल्लि अंगीरसोपाख्यानदल्लि स्कंदोत्पत्तियल्लि इन्नूराहदिनॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

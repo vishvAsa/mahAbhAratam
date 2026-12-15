@@ -34,6 +34,11 @@ title_full = "081 अर्जुनको स्वप्नमें ही �
 "Sanjaya said, 'Then Partha, with a cheerful soul and joined hands and eyes expanded (in wonder), gazed at the god having the bull for his mark and who was the receptacle of every energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुननु हर्षोत्फुल्लनयननागि समस्त तेजस्सुगळ निधियागिरुव वृषभध्वजनन्नु प्रीतियिंद वंदिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्थः प्रसन्नात्मा प्राञ्जलिर्वृषभध्वजम्।  
@@ -62,6 +67,11 @@ _संजय कहते हैं—_ राजन्! तदनन्तर 
 <details><summary>Ganguli</summary>
 
 And he beheld the offerings he made every night to Vasudeva lying by the side of the Three-eyed deity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रात्रि उपाहारार्थवागि ताने याव उपहारवन्नु वासुदेवनिगॆ नैवेद्य माडिद्दनो अदे उपहारवु त्र्यंबकन बळि इरुवुदन्नु नोडिदनु2.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -94,6 +104,11 @@ And he beheld the offerings he made every night to Vasudeva lying by the side of
 The son of Pandu then, mentally worshipping both Krishna and Sarva, said unto the latter, 'I desire (to obtain) the celestial weapon.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पांडवनु शर्वनन्नू कृष्णनन्नू मनसा नमस्करिसि “दिव्यास्त्रवन्नु इच्छिसुत्तेनॆ!” ऎंदु शंकरनिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽभिपूज्य मनसा कृष्णं शर्वं च पाण्डवः।  
@@ -117,6 +132,11 @@ The son of Pandu then, mentally worshipping both Krishna and Sarva, said unto th
 <details><summary>Ganguli</summary>
 
 Hearing these words of Partha desiring the boon he sought, god Siva smilingly said unto Vasudeva and Arjuna, 'Welcome to you, ye foremost of men! I know the wish cherished by you, and the business for which you have come here. I will give you what you wish. There is a celestial lake full of Amrita, not far from this place, ye slayers of foes! There were kept some time back, that celestial bow and arrow of mine. With them I slew in battle all the enemies of the gods. Bring hither, ye Krishna, that excellent bow with arrow fixed on it.' Hearing these words of Siva, Vasudava with Arjuna answered, 'So be it.' And then accompanied by all the attendants of Siva, those two heroes set out for that celestial lake which possessed hundreds of heavenly wonders, that sacred lake, capable of granting every object, which the god, having the bull for his mark, had indicated to them, And unto that lake, the Rishis Nara and Narayana (viz., Arjuna and Vasudeva) went fearlessly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वरवागि पार्थनु केळिदुदन्नु अरित प्रभु देवनु नसुनगुत्ता वासुदेव-अर्जुनरिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +181,13 @@ Hearing these words of Partha desiring the boon he sought, god Siva smilingly sa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“शत्रुसूदनरे! हत्तिरदल्लिये अमृतमयवाद दिव्य सरोवरविदॆ. अल्लि नानु हिंदॆ आ दिव्य धनुस्सन्नू शरवन्नू इरिसिद्दॆ.
+
+अदरिंद नानु देवशत्रुगळॆल्लरन्नू युद्धदल्लि बीळिसिद्दॆ. कृष्णरे! आ उत्तम धनुस्सु-शरगळन्नु तॆगॆदुकॊंडु बन्नि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरोऽमृतमयं दिव्यमभ्याशे शत्रुसूदनौ ।  
@@ -193,6 +220,13 @@ Hearing these words of Partha desiring the boon he sought, god Siva smilingly sa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये आगलॆंदु शर्वनिगॆ हेळि आ वीररिब्बरू शिवन पार्षदरॊंदिगॆ नूरारु आश्चर्यगळिंद आवृतवाद आ दिव्य सरोवरक्कॆ तॆरळिदरु.
+
+ऋषिगळागिद्दाग सर्वार्थसाधक निर्दिष्ट पुण्यगळन्नु गळिसिद्द आ नर-नारायण ऋषिगळु संभ्रांतरागि अल्लि तलुपिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथेत्युक्त्वा तु तौ वीरौ सर्वपारिषदैः सह।  
@@ -220,6 +254,11 @@ Hearing these words of Partha desiring the boon he sought, god Siva smilingly sa
 And having reached that lake, bright as the disc of the sun, Arjuna and Achyuta beheld within its waters a terrible snake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सरोवरक्कॆ होगि अर्जुन-अच्युतरु अंतर्जलदल्लि सूर्यमंडलोपादियल्लिरुव घोर नागनन्नु कंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तौ तत् सरो गत्वा सूर्यमण्डलसंनिभम्।  
@@ -243,6 +282,11 @@ And having reached that lake, bright as the disc of the sun, Arjuna and Achyuta 
 <details><summary>Ganguli</summary>
 
 And they beheld there another foremost of snakes, that had a thousand heads. And possessed of the effulgence of fire, that snake was vomiting fierce flames.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निय वर्चस्सन्नु पडॆदिद्द, विपुल ज्वालॆगळन्नु उगुळुत्तिद्द साविर हॆडॆगळ इन्नॊंदु ऎरडनॆय श्रेष्ठ नागनन्नू नोडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -270,6 +314,11 @@ And they beheld there another foremost of snakes, that had a thousand heads. And
 Then Krishna and Partha having touched water, joined their hands, and approached those snakes, having bowed unto the god having the bull for his mark.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग कृष्ण-पार्थरु आचमन माडि कैमुगिदु वृषध्वजनिगॆ नमस्करिसि आ नागगळॆरडन्नू पूजिसतॊडगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कृष्णश्च पार्थश्च संस्पृश्याम्भः कृताञ्जली।  
@@ -295,6 +344,11 @@ Then Krishna and Partha having touched water, joined their hands, and approached
 And as they approached the snakes, conversant as they were with the Vedas, they uttered the hundred stanzas of the Veda, to the praise of Rudra, bowing the while with their sincere souls unto Bhava of immeasurable power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वेद विद्वांसरागिद्द अवरिब्बरू शतरुद्रीय3 मंत्रगळन्नु पठिसुत्ता ब्रह्मरूप अप्रमेय भवनन्नु सर्वात्मगळिंदलू मॊरॆहॊक्कु प्रणमिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृणन्तौ वेदविद्वांसौ तद् ब्रह्म शतरुद्रियम्।  
@@ -318,6 +372,11 @@ And as they approached the snakes, conversant as they were with the Vedas, they 
 <details><summary>Ganguli</summary>
 
 Then those two terrible snakes, in consequence of the power of those adorations to Rudra, abandoned their snake-forms and assumed the forms of a foe-killing bow and arrow. Gratified (with what they saw), Krishna and Arjuna then seized that bow and arrow of great effulgence.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग रुद्रद महात्मॆयिंद आ ऎरडू महा सर्पगळु तम्म रूपवन्नु तॊरॆदु शत्रुसंहारक धनुर्बाणगळॆरडागि परिणमिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -350,6 +409,11 @@ Then those two terrible snakes, in consequence of the power of those adorations 
 And those high-souled heroes then brought them away and gave them unto the illustrious Mahadeva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ महात्मरु प्रीतरागि अत्यंत प्रभॆयुळ्ळ आ धनुर्बाणगळन्नु तॆगॆदुकॊंडु बंदु महात्मनिगॆ ऒप्पिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ तज्जगृहतुः प्रीतौ धनुर्बाणं च सुप्रभम्।  
@@ -377,6 +441,11 @@ Then from one of the sides of Siva's body there came out a Brahmacharin of tawny
 Beholding the manner of his seizing the handle of the bow and drawing the string and placing of his feet, and hearing also the Mantras uttered by Bhava, the son of Pandu, of inconceivable prowess, learnt everything duly. The mighty and puissant Brahmacharin then sped that arrow to that same lake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वृषांकन पक्कदिंद हळदी बण्णद कण्णुळ्ळ, तपस्सिगॆ क्षेत्रप्रायनागियू, बलशालियू आगिद्द नीलि मत्तु कॆंपु बण्णद ब्रह्मचारियॊब्बनु हॊरबंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पार्श्वाद् वृषाङ्कस्य ब्रह्मचारी न्यवर्तत।  
@@ -402,6 +471,11 @@ Beholding the manner of his seizing the handle of the bow and drawing the string
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु आ श्रेष्ठ धनुस्सन्नु हिडिदु स्थानदल्लि कुळितुकॊंडु विधिवत्तागि शरवन्नु हूडि आ उत्तम धनुस्सनु ऎळॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तद् गृह्य धनुःश्रेष्ठं तस्थौ स्थानं समाहितः।  
@@ -426,6 +500,11 @@ Beholding the manner of his seizing the handle of the bow and drawing the string
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु शिंजिनियन्नु हिडियुव मुष्टियन्नू स्थानवन्नू पांडवनु वीक्षिसि तिळिदुकॊंडनु. आ अचिंत्य विक्रमियु भवनु हेळिद मंत्रवन्नू केळि ग्रहिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -455,6 +534,11 @@ Beholding the manner of his seizing the handle of the bow and drawing the string
 <details><summary>Ganguli</summary>
 
 And he once more threw that bow also in that self-same lake.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ अतिबल प्रभु वीररु पुनः आ बाण-धनुस्सुगळन्नु अदे सरोवरदल्लि विसर्जिसि बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -489,6 +573,11 @@ And he once more threw that bow also in that self-same lake.
 Then Arjuna of good memory knowing that Bhava was gratified with him, and remembering also the boon the latter had given him in the forest, and the sight also he gave him of his person, mentally entertained the desire, 'Let all this become productive of fruit!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग भवनु प्रीतनादनॆंदु तिळिदु अर्जुननु अरण्यकदल्लि शंकरनु नीडिद्द श्रेष्ठ दर्शनवन्नु नॆनपिसिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रीतं भवं ज्ञात्वा स्मृतिमानर्जुनस्तदा।  
@@ -519,6 +608,11 @@ Then Arjuna of good memory knowing that Bhava was gratified with him, and rememb
 <details><summary>Ganguli</summary>
 
 Understanding this to be his wish, Bhava, gratified with him, gave him the boon. And the god also granted him the terrible Pasupata weapon and the accomplishment of his vow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु ननगॆ बरलि ऎंदु अवनु मनस्सिनल्लिये चिंतिसिदनु. अवन आ बयकॆयन्नु तिळिद भवनु प्रीतियिंद अवनिगॆ आ प्रतिज्ञॆयन्नु पारुमाडुव मत्तु आ घोर पाशुपतद वरवन्नित्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -552,6 +646,11 @@ Understanding this to be his wish, Bhava, gratified with him, gave him the boon.
 Then having thus once more obtained the Pasupata weapon from the supreme god, the invincible Arjuna, with hair standing on end, regarded his business to be already achieved.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संहृष्टनागि रोमांचनगॊंड आ दुर्धर्षनु कार्यवु यशस्वियायितु ऎंदु अंदुकॊंडनु. अवरिब्बरू संहृष्टरागि महेश्वरन्नु तलॆबागि नमस्करिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पाशुपतं दिव्यमवाप्य पुनरीश्वरात् ॥ २२ ॥  
@@ -582,6 +681,11 @@ Then having thus once more obtained the Pasupata weapon from the supreme god, th
 <details><summary>Ganguli</summary>
 
 Then Arjuna and Krishna filled with joy, paid their adorations unto the great god by bowing their heads. And permitted by Bhava both Arjuna and Kesava, those two heroes, almost immediately came back to their own camp, filled with transports of delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्षणदल्लिये भवनिंद अप्पणॆ पडॆदु वीर अर्जुन-केशवरु जंभन वधॆयन्नु बयसि संतोषदिंद इंद्र-विष्णुगळु हेगो हागॆ परमसंतोषगॊंडवरागि तम्म शिबिरक्कॆ मरळिदरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -627,6 +731,11 @@ Indeed, their joy was as great as that of Indra and Vishnu when those two gods, 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे पूर्वकालमें जम्भासुरके वधकी इच्छा रखनेवाले इन्द्र और विष्णु महासुरविनाशक भगवान् शंकरकी अनुमति पाकर प्रसन्नतापूर्वक लौटे थे, उसी प्रकार श्रीकृष्ण और अर्जुन भी आनन्दित होकर अपने शिविरमें आये॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि प्रतिज्ञा पर्वदल्लि अर्जुनस्य पुनः पाशुपतास्त्रप्राप्ति ऎन्नुव ऐवत्तेळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

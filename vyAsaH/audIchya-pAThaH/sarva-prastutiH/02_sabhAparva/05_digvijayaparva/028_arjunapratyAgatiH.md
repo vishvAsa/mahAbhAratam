@@ -30,6 +30,11 @@ title_full = "028 किम्पुरुष, हाटक तथा उत्�
 
 किम्पुरुष, हाटक तथा उत्तरकुरुपर विजय प्राप्त करके अर्जुनका इन्द्रप्रस्थ लौटना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+उत्तर दिक्कन्नु गॆद्दु अर्जुननु मरळिदुदु (1-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -50,6 +55,13 @@ title_full = "028 किम्पुरुष, हाटक तथा उत्�
 <details><summary>Ganguli (vv. 1–3)</summary>
 
 Vaisampayana said,--"that heroic and foremost of the Pandavas endued with great energy, crossing the White mountains, subjugated the country of the Limpurushas ruled by Durmaputra, after a collision involving a great slaughter of Kshatriyas, and brought the region under his complete sway. Having reduced that country, the son of Indra (Arjuna) with a collected mind marched at the head of his troops to the country called Harataka, ruled by the Guhakas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! श्वेतपर्वतवन्नु दाटि आ वीरनु द्रुमपुत्रनिंद रक्षित किंपुरुषरु वासिसुत्तिद्द देशक्कॆ बंदनु.
+
+हलवारु क्षत्रियरु तम्म अंत्यवन्नु कंड आ महा युद्धदल्लि पांडवश्रेष्ठनु अदन्नु गॆद्दु करवन्नु पडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+गुह्यकरिंद रक्षित हाटक ऎंब हॆसरिन देशवन्नु गॆद्दु निरव्यग्र पाकशासनियु सैन्यदॊंदिगॆ अल्लि नॆलसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं जित्वा हाटकं नाम देशं गुह्यकरक्षितम्।  
@@ -104,6 +121,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Subjugating them by a policy of conciliation, the Kuru prince beheld (in that region) that excellent of lakes called Manasa and various other lakes and tanks sacred to the Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सांत्वनदिंद अवरन्नु गॆद्दु कुरुनंदननु ऋषिकुंजरगळिंद कूडिद्द उत्तम मानस सरोवरवन्नु कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तु सान्त्वेन निर्जित्य मानसं सर उत्तमम्।  
@@ -123,6 +145,11 @@ Subjugating them by a policy of conciliation, the Kuru prince beheld (in that re
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मानस सरोवरवन्नु तलुपि प्रभु पांडवनु हाटकद बळियिरुव गंधर्वरिंद रक्षित देशवन्नु गॆद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -147,6 +174,11 @@ Subjugating them by a policy of conciliation, the Kuru prince beheld (in that re
 <details><summary>Ganguli</summary>
 
 And the exalted prince having arrived at the lake Manasa conquered the regions ruled by the Gandharvas that lay around the Harataka territories. Here the conqueror took, as tribute from the country, numerous excellent horses called Tittiri, Kalmasha, Manduka.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि गंधर्व नगरदल्लि अवनु तित्तिरि बण्णद कप्पॆयंतॆ कण्णुगळन्नु हॊंदिद्द उत्तम कुदुरॆगळन्नु इन्नू इतर काणिकॆगळन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -920,6 +952,11 @@ Nor is anything to be seen here, O Arjuna, that may be conquered by thee.
 The Northern Kurus live here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर पाकशासन नंदन पांडवनु उत्तर हरिवर्षवन्नु तलुपि आ देशवन्नु गॆल्ललु बयसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ जित्वा समस्तांस्तान् करे च विनिवेश्य च॥  
@@ -955,6 +992,11 @@ The Northern Kurus live here.
 There cannot be war here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि महाकाय, महावीर, महाबल द्वारपालकरु अवन हत्तिर बंदु संतोषदिंद ई मातुगळन्नाडिदरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत एनं महावीर्यं महाकाया महाबलाः।  
@@ -976,6 +1018,13 @@ There cannot be war here.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“पार्थ! याव रीतियिंदलू ई पुरवन्नु जयिसलु नीनु शक्यनिल्ल. अच्युत! कल्याण! हिंदिरुगु! इदे निनगॆ ऒळ्ळॆयदागुत्तदॆ!
+
+ई पुरवन्नु प्रवेशिसुव याव नरनू सायले बेकु. वीर! नावु निन्न मेलॆ प्रीतियन्नु तोरिसुत्तिद्देवॆ. निन्न विजयवन्नु इन्नु साकुमाडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1019,6 +1068,13 @@ There cannot be war here.
 Even if thou enterest it, thou will not be able to behold anything, for with human eyes nothing can be seen here.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुन! नीनु जयिसबेकाद्दुदु इन्नु यावुदू उळिदिल्ल. इदु उत्तर कुरुगळ राष्र मत्तु इल्लि युद्ध यावुदू नडॆयुवुदिल्ल.
+
+कौंतेय! ऒंदु वेळॆ नीनु इदन्नु प्रवेशिसिदरू निनगॆ एनू काणुवुदिल्ल. याकॆंदरॆ इल्लिरुव एनन्नु नोडलु मनुष्यनिगॆ शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चात्र किंचिज्जेतव्यमर्जुनात्र प्रदृश्यते।  
@@ -1054,6 +1110,11 @@ Even if thou enterest it, thou will not be able to behold anything, for with hum
 If, however thou seekest anything else, O Bharata tell us, O tiger among men, so that we may do thy bidding.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ भारत! पुरुषव्याघ्र! इल्लि इन्नेनन्नादरन्नू माडलु बयसुवॆयादरॆ हेळु. निन्न मातन्नु नडॆसिकॊडुत्तेवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथेह पुरुषव्याघ्र किंचिदन्यच्चिकीर्षसि ।  
@@ -1077,6 +1138,11 @@ If, however thou seekest anything else, O Bharata tell us, O tiger among men, so
 <details><summary>Ganguli</summary>
 
 Thus addressed by them, Arjuna smilingly addressing them, said,--'I desire the acquisition of the imperial dignity by Yudhishthira the just, of great intelligence. If your land is shut against human beings, I shall not enter it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! ई मातुगळिगॆ पाकशासनि अर्जुननु हेळिदनु: “धीमंत धर्मराजनु पार्थिवत्ववन्नु बयसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1110,6 +1176,11 @@ Thus addressed by them, Arjuna smilingly addressing them, said,--'I desire the a
 Let something be paid unto Yudhishthira by ye as tribute. Hearing these words of Arjuna, they gave him as tribute many cloths and ornaments of celestial make, silks of celestial texture and skins of celestial origin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यरिगॆ बाध्यत निम्म देशवन्नु नानु प्रवेशिसुवुदिल्ल. आदरॆ युधिष्ठिरनिगॆ करद रूपदल्लि एनन्नादरू कॊडबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न प्रवेक्ष्यामि वो देशं विरुद्धं यदि मानुषैः।  
@@ -1129,6 +1200,11 @@ Let something be paid unto Yudhishthira by ye as tribute. Hearing these words of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अवरु दिव्य वस्त्रगळन्नु, दिव्य आभरणगळन्नू, दिव्य चर्मगळन्नू करवागि अवनिगॆ नीडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1164,6 +1240,13 @@ Let something be paid unto Yudhishthira by ye as tribute. Hearing these words of
 <details><summary>Ganguli</summary>
 
 "It was thus that tiger among men subjugated the countries that lay to the North, having fought numberless battles with both Kshatriya and robber tribes. And having vanquished the chiefs and brought them under his sway he exacted from them much wealth, various gems and jewels, the horses of the species called Tittiri and Kalmasha, as also those of the colour of the parrot's wings and those that were like the peacocks in hue and all endued with the speed of the wind. And surrounded, O king, by a large army consisting of the four kinds of forces, the hero came back to the excellent city of Sakraprastha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति पुरुषव्याघ्रनु उत्तर दिशवन्नु गॆद्दु, क्षत्रियरु मत्तु दस्युगळॊंदिगॆ बहळष्टु संग्रामगळन्नु नडॆसि आ राजरन्नु गॆद्दु अवरु करवन्नु कॊडुवंतॆ माडि, अवरॆल्लरिंद विविध धन, रत्नगळु, चिट्टॆगळ बण्णगळ नविलु मत्तु गिळिगळ रॆक्कॆगळ बण्णगळ, ऎल्लवू वायुवेगद कुदुरॆगळन्नु पडॆदनु.
+
+राजन्! महत्तर चतुरंग बलदिंदॊडगूडि आ वीरनु उत्तम शक्रप्रस्थ पुरवन्नु पुनः प्रवेशिसिदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1220,6 +1303,11 @@ And Partha offered the whole of that wealth, together with the animals he had br
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पार्थने घोड़ोंसहित वह सारा धन धर्मराजको सौंप दिया और उनकी आज्ञा लेकर वे महलमें चले गये॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि दिग्विजयपर्वदल्लि अर्जुनोत्तरदिग्विजय ऎन्नुव इप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

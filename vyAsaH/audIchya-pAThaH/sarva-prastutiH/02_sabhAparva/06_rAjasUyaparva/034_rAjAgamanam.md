@@ -20,6 +20,11 @@ title_full = "034 युधिष्ठिरके यज्ञमें सब
 
 युधिष्ठिरके यज्ञमें सब देशके राजाओं, कौरवों तथा यादवोंका आगमन और उन सबके भोजन-विश्राम आदिकी सुव्यवस्था
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+यागक्कॆ राजर आगमन, स्वागत (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "034 युधिष्ठिरके यज्ञमें सब
 <details><summary>Ganguli</summary>
 
 Vaisampayana said,--"the ever-victorious Nakula, the son of Pandu, having reached Hastinapura, formally invited Bhishma and Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “समितिंजय पांडव नकुलनु हस्तिनापुरक्कॆ होगि भीष्म मत्तु धृतराष्ट्ररन्नु आमंत्रिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मराजन यज्ञद कुरितु केळि आ यज्ञविदरु ब्राह्मणरन्नु मुंदिरिसिकॊंडु प्रीतिमनस्करागि यज्ञक्कॆंदु हॊरटरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -96,6 +111,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The elder of the Kuru race with the preceptor at their head, invited with due ceremonies, came with joyous hearts to that sacrifice, with Brahmanas walking before them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नू इतर नूरारु संतुष्ट मनस्क राजरु धर्मराजन सभॆयन्नु मत्तु आ पांडवनन्नु नोडुव आसॆयिंद बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संश्रुत्य धर्मराजस्य यज्ञं यज्ञविदस्तदा।  
@@ -120,6 +140,11 @@ The elder of the Kuru race with the preceptor at their head, invited with due ce
 <details><summary>Ganguli</summary>
 
 And, O hull of the Bharata race, having heard of king Yudhishthira's sacrifice, hundreds of other Kshatriyas acquainted with the nature of the sacrifice, with joyous hearts came there from various countries, desiring to behold king Yudhishthira the son of Pandu and his sacrificial mansion, and brought with them many costly jewels of various kinds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! हॆच्चिन मत्तु विविध रत्नगळन्नु तॆगॆदुकॊंडु ऎल्ल दिक्कुगळिंदलू पार्थिवरु अल्लि सेरिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -168,6 +193,13 @@ And, O hull of the Bharata race, having heard of king Yudhishthira's sacrifice, 
 <details><summary>Ganguli</summary>
 
 And Dhritarashtra and Bhishma and Vidura of high intelligence; and all Kaurava brothers with Duryyodhana at their head; and Suvala the king of Gandhara and Sakuni endued with great strength; and Achala, and Vrishaka, and Karna that foremost of all charioteers; and Salya endued with great might and the strong Valhika; and Somadatta, and Bhuri of the Kuru race, and Bhurisravas and Sala; and Aswatthama, Kripa, Drona, and Jayadratha, the ruler of Sindhu; and Yajnasena with his sons, and Salya that lord of earth and that great car warrior king Bhagadatta of Pragjyotisha accompanied by all Mlechcha tribes inhabiting the marshy regions on the sea-shore; and many mountain kings, and king Vrihadvala; and Vasudeva the king of the Paundrayas, and the kings of Vanga and Kalinga; and Akastha and Kuntala and the kings of the Malavas and the Andhrakas; and the Dravidas and the Singhalas and the king of Kashmira, and king Kuntibhoja of great energy and king Gauravahana, and all the other heroic kings of Valhika; and Virata with his two sons, and Mavella endued with great might; and various kings and princes ruling in various countries; and, O Bharata king Sisupala endued with great energy and invincible in battle accompanied by his son--all of them came to the sacrifice of the son of Pandu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्र, भीष्म, महामति विदुर, दुर्यॊधनन नायकत्वदल्लि ऎल्ल सहोदररु, आचार्यने मॊदलाद नृपरु - गांधारराज सुबल, महाबलि शकुनि, अचल वृषक, रथिगळल्लि श्रेष्ठ कर्ण, ऋत, मद्रराज शल्य, महारथि बाह्लीक, कौरव्य सोमदत्त, भूरि भूरिश्रव, शल, अश्वत्थाम, कृप, द्रोण, सैंधव जयद्रथ - ऎल्लरन्नू सत्करिसि बरमाडिकॊळ्ळलायितु.
+
+भारत! पुत्रनॊंदिगॆ यज्ञसेन, वसुधाधिप शाल्व, प्राग्ज्योतिषद नृपति महायश भगदत्त, इवरॆल्लर जॊतॆ सागरदाचॆ वासिसुत्तिद्द म्लेच्छरु, पर्वत देशगळ राजरु, राज बृहद्बल, वासुदेव पौंड्रक, वंग, कलिंग, आकर्ष, कुंतल, वानवास्यरु, आंध्रकरु, द्रविडरु, सिंहलरु, काश्मीर राज, महातेज कुंतिभोज, सुमहाबल सुह्म, इतर ऎल्ल शूर बाह्लीक राजरु, पुत्ररॊंदिगॆ विराट, महारथि माचेल्ल, पुत्रनॊंदिगॆ महावीर्य संग्रामदुर्मद शिशुपाल हीगॆ राजरु, राजपुत्ररु मत्तु नाना जनपदेश्वररु पांडवन यज्ञक्कॆ बंदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -242,6 +274,13 @@ And Dhritarashtra and Bhishma and Vidura of high intelligence; and all Kaurava b
 And Rama and Aniruddha and Kanaka and Sarana; and Gada, Pradyumna, Shamva, and Charudeshna of great energy; and Ulmuka and Nishatha and the brave Angavaha; and innumerable other Vrishnis--all mighty car-warriors--came there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राम, अनिरुद्ध, बभ्रु, सारण, गद, प्रद्युम्न, सांब, वीर्यवान् चारुदेष्ण, उल्मुक, निषठ, वीर प्राद्युम्न[^bmr_02_031_31_1], मत्तु इतर सर्व महारथि वृष्णिगळु बंदु सेरिदरु.
+
+[^bmr_02_031_31_1]: प्रद्युम्नन मग अनिरुद्ध?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिशुपालो महावीर्यः सह पुत्रेण भारत ॥ १४ ॥  
@@ -281,6 +320,11 @@ And Rama and Aniruddha and Kanaka and Sarana; and Gada, Pradyumna, Shamva, and C
 "These and many other kings from the middle country came, O monarch, to that great Rajasuya sacrifice of the son of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरु मत्तु इन्नू इतर बहळष्टु मध्यदेशद राजरु पांडुपुत्रन राजसूय महाक्रतुविगॆ बंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एते चान्ये च बहवो राजानो मध्यदेशजाः ॥ १७ ॥  
@@ -307,6 +351,11 @@ And Rama and Aniruddha and Kanaka and Sarana; and Gada, Pradyumna, Shamva, and C
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धर्मराजन शासनदंतॆ अवरिगॆ बहळ कोणॆगळिरुव, कॊळ मत्तु वृक्षगळिंदॊडगूडिद सुंदर वसतिगृहगळन्नु नीडलायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -347,6 +396,11 @@ And Rama and Aniruddha and Kanaka and Sarana; and Gada, Pradyumna, Shamva, and C
 And, O king, at the command of king Yudhishthira the just, mansions were assigned to all those monarchs, that were full of various kinds of edibles and adorned with tanks and tall trees. And the son of Dharma worshipped all those illustrious monarchs as they deserved. Worshipped by the king they retired to mansions that were assigned to them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मराजनु अवरिगॆ अनुत्तम पूजॆयन्नित्तु सत्करिसिद नंतर आ नृपरु कैलासशिखरदष्टु ऎत्तरवाद, मनोज्ञ, द्रव्यभूषित, ऎल्लकडॆयिंदलू ऎत्तर प्राकारगळिंद सुत्तुवरॆयल्पट्ट बलिष्ट मत्तु सुंदर आवासगळिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्कृताश्च यथोद्दिष्टाञ्जग्मुरावसथान् नृपाः ।  
@@ -370,6 +424,11 @@ And, O king, at the command of king Yudhishthira the just, mansions were assigne
 <details><summary>Ganguli</summary>
 
 Those mansions were (white and high) like the cliffs of Kailasa, and delightful to behold, and furnished with every kind of furniture.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जालिगळन्नु चिन्नदल्लि माडलागित्तु, नॆलवन्नु मणिगळिंद सिंगरिसलागित्तु, मॆट्टिलुगळु सुखकरवागिद्दवु मत्तु आसनगळु ऎत्तरदल्लिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -402,6 +461,11 @@ Those mansions were (white and high) like the cliffs of Kailasa, and delightful 
 They were enclosed on all sides with well-built and high white-washed walls; their windows were covered with net-works of gold and their interiors were furnished with rows of pearls, their flights of stairs were easy of ascent and the floors were all laid over with costly carpets. They were all hung over with garlands of flowers and perfumed with excellent aloes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निवासगळन्नु हूगुच्छ मत्तु मालॆगळिंद सुहासित गंधगळिंद सिंगरिसलागित्तु, हंसद गरिगळिंद माडिद मॆत्तनॆय हासिगॆगळिंद कूडिद्दवु, मत्तु नोडलु विशालवागियू सुंदरवागियू इद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखारोहणसोपानान् महासनपरिच्छदान् ।  
@@ -431,6 +495,11 @@ They were enclosed on all sides with well-built and high white-washed walls; the
 <details><summary>Ganguli</summary>
 
 White as snow or the moon, they looked extremely handsome even from the distance of a yojana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवुगळु इक्कट्टागिरलिल्ल मत्तु द्वारगळु साकष्टु विशालवागिद्दु सिंगरिसल्पट्टिद्दवु. अवुगळ कोळुगळन्नु बहुधातुगळिंद माडिद्दरु मत्तु हिमालयद शिखरगळंतॆ तोरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +554,13 @@ Adorned with various costly articles and built with various metals, they looked 
 Thus ends the thirty-fourth section in the Rajasuyika Parva of the Sabha Parva.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विश्रांतियन्नु पडॆद भूमिपरु भूरिदक्षिणॆगळन्नु पडॆद सदस्यरिंद आवृत धर्मराज युधिष्ठिरनन्नु नोडिदरु.
+
+राजन्! पार्थिवरु मत्तु महात्म ब्राह्मणरिंद कूडिद्द आ सभॆयु अमररिंद कूडिद देवसभॆयंतॆ हॊळॆयुत्तित्तु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विश्रान्तास्ते ततोऽपश्यन् भूमिपा भूरिदक्षिणम् ॥ २४ ॥  
@@ -496,6 +572,11 @@ Thus ends the thirty-fourth section in the Rajasuyika Parva of the Sabha Parva.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वहाँ विश्राम करनेके अनन्तर वे भूमिमपाल बहुत दक्षिणा देनेवाले एवं बहुतेरे सदस्योंसे घिरे हुए धर्मराज युधिष्ठिरसे मिले। जनमेजय! उस समय राजाओं, ब्राह्मणों तथा महर्षियोंसे भरा हुआ वह यज्ञमण्डप देवताओंसे भरे-पूरे स्वर्गलोकके समान शोभा पा रहा था॥२४-२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि राजसूयिकपर्वदल्लि निमंत्रितराजागमन ऎन्नुव मूवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

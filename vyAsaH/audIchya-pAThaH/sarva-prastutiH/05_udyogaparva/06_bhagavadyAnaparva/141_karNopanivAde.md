@@ -14,6 +14,11 @@ title_full = "141 कर्णका दुर्योधनके पक्ष
 
 कर्णका दुर्योधनके पक्षमें रहनेके निश्चित विचारका प्रतिपादन करते हुए समरयज्ञके रूपकका वर्णन करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तंदॆ अधिरथन मेलॆ, तन्न सूत बांधवर मेलॆ मत्तु मित्र दुर्योधनन मेलॆ तनगिरुव निष्ठॆयु बदलागुवुदिल्लवॆंदू ऒंदुवेळॆ ननगॆ ई संपद्भरित महाराज्यवन्नु ऒप्पिसिदरॆ अदन्नु नानु दुर्योधननिगे कॊट्टुबिडुत्तेनॆ ऎंदू हेळि (1-28) कर्णनु नडॆयलिरुव युद्धवन्नु दुर्योधननु नडॆसुव महायज्ञक्कॆ होलिसि नुडियुवुदु (29-57).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "141 कर्णका दुर्योधनके पक्ष
 <details><summary>Ganguli</summary>
 
 "Karna said, 'Without doubt, O Kesava, thou hast said these words from thy love, affection, and friendship for me, as also in consequence of thy desire of doing me good, O thou of Vrishni's race.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णनु हेळिदनु: “केशव! वार्ष्णेय! नन्न मेलिन स्नेहदिंद, प्रीतियिंद, सख्यदिंद मत्तु ननगॆ श्रेयस्सागबेकॆंदु इदन्नु हेळुत्तिद्दीयॆ ऎन्नुवुदरल्लि संशयविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -62,6 +72,11 @@ _कर्णने कहा—_ केशव! आपने सौहार्�
 <details><summary>Ganguli</summary>
 
 I know all that thou hast said unto me. Morally, I am the son of Pandu, as also in consequence of the injunctions of the scriptures, as thou, O Krishna, thinkest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! नीनु अभिप्रायपडुवंतॆ धर्मशास्त्रगळ कट्टुपाडुगळंतॆ धर्मतः नानु पांडुविन मगनॆंदु ऎल्लवन्नू तिळिदिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -95,6 +110,11 @@ I know all that thou hast said unto me. Morally, I am the son of Pandu, as also 
 My mother, while a maiden, bore me in her womb, O Janardana, through her connection with Surya. And at the command of Surya himself, she abandoned me as soon as I was born. Even thus, O Krishna, I came into the world. Morally, therefore, I am the son of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! आदित्यनु हेळिद्दंतॆ कन्यॆयागिद्दागले भास्करनिंद गर्भवन्नु पडॆदु हुट्टिदागले अवळु नन्नन्नु विसर्जिसिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कन्या गर्भं समाधत्त भास्करान्मां जनार्दन।  
@@ -118,6 +138,11 @@ My mother, while a maiden, bore me in her womb, O Janardana, through her connect
 <details><summary>Ganguli</summary>
 
 Kunti, however, abandoned me without thinking of my welfare.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हौदु कृष्ण! धर्मतः नानु पांडुविन पुत्रनागि हुट्टिदॆनु. आदरॆ कुंतियु सत्तु हुट्टिदवनंतॆ नन्नन्नु बिसाडिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ Kunti, however, abandoned me without thinking of my welfare.
 The Suta, Adhiratha, as soon as he beheld me, took me to his home, and from her affection for me, Radha's breasts were filled with milk that very day, and she, O Madhava, cleansed my urine and evacuations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! सूत अधिरथनु नन्नन्नु कंडकूडले मनॆगॆ करॆतंदु प्रीतियिंद राधॆगॆ कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतो हि मामधिरथो दृष्ट्वैवाभ्यानयद् गृहान्।  
@@ -164,6 +194,11 @@ The Suta, Adhiratha, as soon as he beheld me, took me to his home, and from her 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! नन्न मेलिन प्रीतियिंद कूडले अवळ ऎदॆय हालु सुरियितु. अवळू कूड नन्न मल मूत्रगळन्नु सहिसिकॊंडळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -188,6 +223,11 @@ The Suta, Adhiratha, as soon as he beheld me, took me to his home, and from her 
 <details><summary>Ganguli</summary>
 
 How can one like us, conversant with duties and ever engaged in listening to scriptures deprive her of her Pinda?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नन्नंथवनु - धर्मवन्नु तिळिदवनु मत्तु सततवू धर्मशास्त्रगळन्नु केळुवुदरल्लि निरतनादवनु - हेगॆ ताने अवळिगॆ पिंडवन्नु निराकरिसबल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -215,6 +255,11 @@ How can one like us, conversant with duties and ever engaged in listening to scr
 So also Adhiratha of the Suta class regardeth me as a son, and I too, from affection, always regard him as (my) father.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूत अधिरथनु नन्नन्नु मगनॆंदु तिळिदुकॊंडिद्दानॆ. नानू कूड प्रीतियिंद अवनन्नु तंदॆयॆंदे तिळिदुकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा मामभिजानाति सूतश्चाधिरथः सुतम्।  
@@ -239,6 +284,11 @@ So also Adhiratha of the Suta class regardeth me as a son, and I too, from affec
 <details><summary>Ganguli</summary>
 
 O Madhava, that Adhiratha, O Janardana, from paternal affection caused all the rites of infancy to be performed on my person, according to the rules prescribed in the scriptures. It is that Adhiratha, again, who caused the name Vasusena to be bestowed upon me by the Brahmanas. When also I attained to youth, I married wives according to his selections.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! जनार्दन! अवने ननगॆ पुत्रप्रीतियिंद शास्त्रदृष्ट विधिगळिंद जातकर्मादिगळन्नु माडिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -272,6 +322,13 @@ O Madhava, that Adhiratha, O Janardana, from paternal affection caused all the r
 <details><summary>Ganguli</summary>
 
 Through them have been born my sons and grandsons, O Janardana. My heart also, O Krishna, and all the bonds of affection and love, are fixed on them. From joy or fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजरिंद ननगॆ वसुषेणनॆंब हॆसरन्नित्तनु. केशव! ननगॆ यौवन प्राप्तियादाग अवने ननगॆ भार्यॆयरन्नु तंदु मदुवॆमाडिसिदनु.
+
+जनार्दन! अवरल्लि ननगॆ मक्कळु मॊम्मक्कळु हुट्टिद्दारॆ. अवर मेलॆ नन्न हृदयदल्लि कामबंधनवु बॆळॆदुकॊंडिदॆ कृष्ण!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -308,6 +365,11 @@ Through them have been born my sons and grandsons, O Janardana. My heart also, O
 O Govinda. I cannot venture to destroy those bonds even for the sake of the whole earth or heaps of gold.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंद! सकल भूमियागली, सुवर्णद राशिगळागली, हर्षगळागली, भयगळागली नन्नन्नु मातिगॆ सुळ्ळागि नडॆदुकॊळ्ळुवंतॆ माडलारवु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पृथिव्या सकलया न सुवर्णस्य राशिभिः।  
@@ -333,6 +395,11 @@ O Govinda. I cannot venture to destroy those bonds even for the sake of the whol
 In consequence also of my connection with Duryodhana of Dhritarashtra's race, I have, O Krishna, enjoyed sovereignty for thirteen years, without a thorn on my side. I have performed many sacrifices, always however in connection with persons of the Suta tribe. All my family rites and marriage rites have been performed with the Sutas. Obtaining me, O Krishna, Duryodhana hath, O thou of Vrishni's race, made this preparations for an armed encounter and provoked hostilities with the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! धृतराष्ट्र कुलदल्लि, दुर्योधनन आश्रयदल्लि, हदिमूरु वर्षगळु ई राज्यवन्नु अडॆतडॆयिल्लदे भोगिसिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धृतराष्ट्रकुले कृष्ण दुर्योधनसमाश्रयात् ।  
@@ -352,6 +419,11 @@ In consequence also of my connection with Duryodhana of Dhritarashtra's race, I 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूतरॊंदिगॆ बहळष्टु इष्टि-यज्ञगळन्नु नानु माडिद्देनॆ. कुटुंबद आवाह-विवाहगळन्नू कूड नानु सूतरॊंदिगे माडिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -377,6 +449,11 @@ In consequence also of my connection with Duryodhana of Dhritarashtra's race, I 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! वार्ष्णेय! नन्नन्ने अवलंबिसि शस्त्रगळन्नु मेलॆत्ति दुर्योधननु पांडवरॊंदिगॆ होराट माडुत्तिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +485,11 @@ In consequence also of my connection with Duryodhana of Dhritarashtra's race, I 
 And it is for this, O Achyuta, that in the battle (that will ensue), I, O Krishna, have been chosen as the great antagonist of Arjuna to advance against him in a single combat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अच्युत! आदुदरिंदले रणदल्लि रथगळ द्वंद्वयुद्ददल्लि सव्यसाचिय विरुद्धवागि नन्नन्नु विश्वासदिंद आरिसिकॊंडु, परम हर्षितनागिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् रणे द्वैरथे मां प्रत्युद्यातारमच्युत।  
@@ -431,6 +513,11 @@ And it is for this, O Achyuta, that in the battle (that will ensue), I, O Krishn
 <details><summary>Ganguli</summary>
 
 For the sake of death, or the ties of blood, or fear, or temptation, I cannot venture, O Janardana, to behave falsely towards the intelligent son of Dhritarashtra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! सावागली, सॆरॆयागली, भयवागली, लोभवागली धीमत धार्तराष्ट्रनिगॆ नानु कॊट्ट मातन्नु मुरियुवंतॆ माडलारवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -463,6 +550,11 @@ For the sake of death, or the ties of blood, or fear, or temptation, I cannot ve
 If I do not now engage in a single combat with Arjuna, this will, O Hrishikesa, be inglorious for both myself and Partha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! इंदु नावु रथगळ द्वंद्वयुद्धवन्नु माडदे इद्दरॆ ननगॆ मत्तु पार्थ इब्बरिगू अकीर्तियु लभिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि ह्यद्य न गच्छेयं द्वैरथं सव्यसाचिना।  
@@ -491,6 +583,11 @@ If I do not now engage in a single combat with Arjuna, this will, O Hrishikesa, 
 <details><summary>Ganguli</summary>
 
 Without doubt, O slayer of Madhu, thou hast told me all this for doing me good.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! नीनु ऒळ्ळॆयदक्कागिये हेळुत्तिद्दीयॆ मत्तु निन्न मार्गदर्शनदिंद पांडवरु ऎल्लवन्नू साधिसुवरु ऎन्नुवुदरल्लि संशयवे इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -525,6 +622,11 @@ The Pandavas also, obedient as they are to thee, will, without doubt, do all tha
 Therein lies our benefit, I think, O delighter of all the Yadavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषोत्तम! सर्वयादवनंदन! नावु इल्लि मातनाडिदुदन्नु इल्लिये इरिसबेकु. अदरल्लिये हितविदॆ ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मन्त्रस्य नियमं कुर्यास्त्वमत्र मधुसूदन।  
@@ -553,6 +655,11 @@ Therein lies our benefit, I think, O delighter of all the Yadavas.
 <details><summary>Ganguli</summary>
 
 If king Yudhishthira, of virtuous soul and well-controlled senses, cometh to know me as the firstborn son of Kunti, he will never accept the kingdom. If, again, O slayer of Madhu, this mighty and swelling empire becometh mine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु कुंतिय मॊदलु हुट्टिद मगनॆंदु आ राजा धर्मात्म संशितव्रतनिगॆ गॊत्तादरॆ अवनु राज्यवन्नु स्वीकरिसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -585,6 +692,11 @@ If king Yudhishthira, of virtuous soul and well-controlled senses, cometh to kno
 I shall, O repressor of foes, certainly make it over to Duryodhana only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! अरिंदम! ऒंदुवेळॆ ननगॆ ई संपद्भरित महाराज्यवन्नु ऒप्पिसिदरॆ अदन्नु नानु दुर्योधननिगे कॊट्टुबिडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्य चापि महद् राज्यं तदहं मधुसूदन।  
@@ -613,6 +725,11 @@ I shall, O repressor of foes, certainly make it over to Duryodhana only.
 <details><summary>Ganguli</summary>
 
 Let Yudhishthira of virtuous soul become king for ever.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हृषीकेशनन्नु मार्गदर्शकनन्नागि मत्तु धनंजयनन्नु सेनापतियागि पडॆदिरुव धर्मात्म युधिष्ठिरने शाश्वतवागि राजनागलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -645,6 +762,11 @@ Let Yudhishthira of virtuous soul become king for ever.
 <details><summary>Ganguli</summary>
 
 He that hath Hrishikesa for his guide, and Dhananjaya and that mighty car-warrior Bhima for his combatants, as also Nakula and Sahadeva, and the sons of Draupadi, is fit, O Madhava, to rule over the whole earth. Dhrishtadyumna, the prince of the Panchalas, that mighty car-warrior Satyaki, Uttamaujas, Yudhamanyu, the prince of Somakas who is devoted to truth, the ruler of the Chedis, Chekitana, the invincible Sikhandin, the Kekaya brothers, all of the hue of Indragopaka insects, Bhimasena's uncle Kuntibhoja of high soul and possessed of steeds endued with the colours of the rainbow, the mighty car-warrior Syenajit, Sanka the son of Virata, and thyself, O Janardana, like an ocean,--great is this assemblage, O Krishna, of Kshatriyas (that hath been made by Yudhishthira). This blazing kingdom, celebrated among all the kings of the earth, is already won (by Yudhishthira).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+माधव! यारॊडनॆ महारथि भीम, नकुल-सहदेवरु, द्रौपदेयरु, उत्तमौज, युधामन्यु, सत्यधर्म सोमकि, चैद्य, चेकितान, अपराजित शिखंडी, इंद्रगोपक, वर्ण, केकय सहोदररु, इंद्रायुध, सवर्ण, महारथि कुंतिभोज, भीमसेनन माव महारथि सेनजित्, विराटन पुत्र शंख मत्तु निधिगागि जनार्दन नीनिरुवॆयो अवनद्दे राष्ट्रवु ई भूमियागुवुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -681,6 +803,11 @@ He that hath Hrishikesa for his guide, and Dhananjaya and that mighty car-warrio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! इल्लि सेरिरुव महासंख्यॆय क्षत्रियरु ऒंदु साधनॆये! ऎल्ल राजरल्लिये प्रथितवागिरुव बॆळगुत्तिरुव ई राज्यवु दॊरकिदंतॆये!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महानयं कृष्ण कृतः क्षत्रस्य समुदानयः।  
@@ -713,6 +840,11 @@ O thou of Vrishni's race, a great sacrifice of arms is about to be celebrated by
 The office of Adhyaryu also, O Krishna, in that sacrifice, will be thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेय! धार्तराष्ट्रनु नडॆसुव ऒंदु शस्त्रयज्ञवु नडॆयलिक्किदॆ. जनार्दन! ई यज्ञद वेत्तनु नीनागुवॆ. कृष्ण! ई क्रतुविन अध्वर्यनू नीनागुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धार्तराष्ट्रस्य वार्ष्णेय शस्त्रयज्ञो भविष्यति।  
@@ -741,6 +873,11 @@ The office of Adhyaryu also, O Krishna, in that sacrifice, will be thine.
 <details><summary>Ganguli</summary>
 
 The ape-bannered Vibhatsu accoutred in mail will be the Hotri (his bow), Gandiva will be the sacrificial ladle, and the prowess of the warriors will be the clarified butter (that is to be consumed).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदर होतनु सन्नद्धनागिरुव कपिध्वज बीभत्सुवु. गांडीववु स्रुक् मत्तु पुरुषर वीर्यवु आज्यवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -774,6 +911,11 @@ The ape-bannered Vibhatsu accoutred in mail will be the Hotri (his bow), Gandiva
 The weapons called Aindra, Pasupata, Brahma, and Sthunakarna, applied by Arjuna, will, O Madhava, be the mantras (of that sacrifice).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! सव्यसाचियु प्रयोगिसुव ऐंद्र, पाशुपत, ब्रह्म, मत्तु स्थूणाकर्ण अस्त्रगळु अदरल्लि मंत्रगळागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवं स्रुक् तथा चाज्यं वीर्यं पुंसां भविष्यति।  
@@ -798,6 +940,11 @@ The weapons called Aindra, Pasupata, Brahma, and Sthunakarna, applied by Arjuna,
 <details><summary>Ganguli</summary>
 
 Resembling his father, or perhaps, excelling him in prowess, Subhadra's son (Abhimanyu) will be the chief Vedic hymn to be chanted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पराक्रमदल्लि तंदॆयन्नु होलुव अथवा अवनिगिंतलू अधिकनागिरुव सौभद्रनु अदरल्लि ग्रावस्तोत्रिय कॆलसवन्नु माडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -830,6 +977,11 @@ Resembling his father, or perhaps, excelling him in prowess, Subhadra's son (Abh
 That destroyer of elephant ranks that utterer of fierce roars in battle, that tiger among men, the exceedingly mighty Bhima, will be Udgatri and Prastotri in this sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रणदल्लि गर्जिसि आनॆगळ सेनॆयन्नु कॊनॆगॊळिसुव नरव्याघ्र सुमहाबल भीमनु अदरल्लि उद्गातनू प्रस्तोतनू आगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्‌गातात्र पुनर्भीमः प्रस्तोता सुमहाबलः।  
@@ -853,6 +1005,11 @@ That destroyer of elephant ranks that utterer of fierce roars in battle, that ti
 <details><summary>Ganguli</summary>
 
 King Yudhishthira of virtuous Soul, ever engaged in Yapa and Homa, will himself be the Brahma of that sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ शाश्वत राज, धर्मात्मा, जप-होमगळल्लि पळगिरुव युधिष्ठिरनु अदरल्लि ब्रह्मत्ववन्नु कैगॊळ्ळुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -879,6 +1036,11 @@ King Yudhishthira of virtuous Soul, ever engaged in Yapa and Homa, will himself 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन! शंखगळ शब्ध, नगारि भेरिगळ शब्धगळु, मत्तु किवि किवुडु माडुव सिंहनादगळु सुब्रह्मण्यवागुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -908,6 +1070,11 @@ King Yudhishthira of virtuous Soul, ever engaged in Yapa and Homa, will himself 
 <details><summary>Ganguli</summary>
 
 The sounds of conchs, tabors, and drums, and the leonine roaring rising high in the welkin, will be the calls upon the invited to eat.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महावीरराद यशस्विगळाद माद्रीपुत्र नकुल-सहदेवरिब्बरू अदरल्लि शामित्रर कॆलसवन्नु माडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -940,6 +1107,11 @@ The sounds of conchs, tabors, and drums, and the leonine roaring rising high in 
 The two sons of Madri, Nakula and Sahadeva, of great fame and prowess, will be the slayers of the sacrificial animals; rows of bright cars furnished with standards of variegated hue, will, O Govinda, be stakes (for tying the animals), O Janardana, in this sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंद! जनार्दन! ई यज्ञदल्लि रथगळिगॆ कट्टिद शुभ्र पताकॆगळ दंडगळु यूपगळंतॆ इरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कल्माषदण्डा गोविन्द विमला रथपङ्क्तयः।  
@@ -968,6 +1140,11 @@ The two sons of Madri, Nakula and Sahadeva, of great fame and prowess, will be t
 <details><summary>Ganguli</summary>
 
 Barbed arrows and Nalikas, and long shafts, and arrows with heads like calf's tooth, will play the part of spoons (wherewith to distribute the Soma juice) while Tomaras will be the vessels of Soma, and bows will be pavitras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्णि, नालीक, नाराच, वत्सदंत मत्तु तोमर बाणगळु सोमकलशगळागुत्तवॆ हागू धनुस्सुगळु पवित्रगळागुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1000,6 +1177,11 @@ Barbed arrows and Nalikas, and long shafts, and arrows with heads like calf's to
 The swords will be Kapalas, the heads (of slain warriors) the Purodasas and the blood of warriors the clarified butter. O Krishna, in this sacrifice. The lances and bright maces (of the warriors) will be pokers (for stirring the sacrificial fire) and the corner stakes (for keeping the fire-wood from falling down).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! ई यज्ञदल्लि कपाल-शिरगळु पुरोडाषगळू, रक्तवु हविस्सागियू आगुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असयोऽत्र कपालानि पुरोडाशाः शिरांसि च।  
@@ -1028,6 +1210,11 @@ The swords will be Kapalas, the heads (of slain warriors) the Purodasas and the 
 <details><summary>Ganguli</summary>
 
 The disciples of Drona and Kripa, the son of Saradwat, will be the Sadasyas (assisting priests).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभ्रवाद शक्त्यायुध मत्तु गदॆगळु अग्नियन्नु हॊत्तिसुव मत्तु उरिसुव कट्टिगॆगळादरॆ द्रोण मत्तु शरद्वत कृपन शिष्यरु सदस्यरागुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1060,6 +1247,11 @@ The disciples of Drona and Kripa, the son of Saradwat, will be the Sadasyas (ass
 The arrows shot by the wielder of Gandiva and by (other) mighty car-warriors, and by Drona and Drona's son, will play the part of ladles for distributing the Soma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि गांडीवधन्वियु सुत्तुवरॆदु बिडुव मत्तु द्रोण-द्रौणियरु प्रयोगिसुव बाणगळु तलॆदिंबुगळागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इषवोऽत्र परिस्तोमा मुक्ता गाण्डीवधन्वना।  
@@ -1088,6 +1280,11 @@ The arrows shot by the wielder of Gandiva and by (other) mighty car-warriors, an
 <details><summary>Ganguli</summary>
 
 Satyaki will discharge the duties of the chief assistant of the Adhyaryu. Of this sacrifice, Dhritarashtra's son will be installed as the performer, while this vast army will be his wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सात्यकियु प्रातिप्रस्थानिकन कॆलसवन्नु माडुत्तानॆ. धार्तराष्ट्रनु अदरल्लि दीक्षितनागुत्तानॆ मत्तु महासेनॆयु अवन पत्नि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1120,6 +1317,11 @@ Satyaki will discharge the duties of the chief assistant of the Adhyaryu. Of thi
 O thou of mighty arms, when the nocturnal rites of sacrifice will begin, the mighty Ghatotkacha will play the part of the slayer of (devoted) victims.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यज्ञकर्मगळु रात्रियू मुंदुवरिदरॆ आग अदरल्लि महाबल महाबाहु घटोत्कचनु शामित्रन कॆलसवन्नु माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घटोत्कचोऽत्र शामित्रं करिष्यति महाबलः।  
@@ -1148,6 +1350,11 @@ O thou of mighty arms, when the nocturnal rites of sacrifice will begin, the mig
 <details><summary>Ganguli</summary>
 
 The mighty Dhrishtadyumna, who sprang into life from the sacrificial fire, having for its mouth the rites celebrated with mantras, will, O Krishna, be the Dakshina of that sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! अग्नियिंद हुट्टिद प्रतापवान् धृष्टद्युम्ननु ई यज्ञद वैतान कर्मगळल्लि दक्षिणॆयागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1184,6 +1391,11 @@ The mighty Dhrishtadyumna, who sprang into life from the sacrificial fire, havin
 <details><summary>Ganguli</summary>
 
 For those harsh words, O Krishna, that I said before unto the sons of Pandu for the gratification of Dhritarashtra's son,--for that wicked conduct of mine,--I am consumed with repentance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्ण! अंदु धार्तराष्ट्रनन्नु संतोषपडिसलु, इंदु आ कॆलसक्कॆ नानु पश्चात्ताप पडुत्तिरुव, पांडवरिगाडिद कटुकाद मातुगळिगॆ सव्यसाचियु नन्नन्नु तुंडरिसुवुदन्नु नीनु नोडिदाग अदु ई यज्ञद पुनश्चितियागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1252,6 +1464,11 @@ When O Krishna, thou wilt behold me slain by Arjuna, then will the Punachiti of 
 When the (second) son of Pandu will drink the blood of the loudly roaring Dussasana, then will the Soma-drinking of this sacrifice have taken place!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनु जोरागि घर्जिसि दुःशासनन रुधिरवन्नु कुडियुवाग अदु इदर सुत्यवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशासनस्य रुधिरं यदा पास्यति पाण्डवः।  
@@ -1288,6 +1505,11 @@ When the (second) son of Pandu will drink the blood of the loudly roaring Dussas
 When the two princes of Panchala (Dhrishtadyumna and Sikhandin) will overthrow Drona and Bhishma, then, O Janardana, will this sacrifice be suspended for an interval.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! पांचालरिब्बरू द्रोण-भीष्मरन्नु कॆळगुरुळिसिदाग अदु यज्ञद अवसानवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा द्रोणं च भीष्मं च पाञ्चाल्यौ पातयिष्यतः।  
@@ -1318,6 +1540,11 @@ When the two princes of Panchala (Dhrishtadyumna and Sikhandin) will overthrow D
 When mighty Bhimasena will slay Duryodhana, then, O Madhava, will this sacrifice of Dhritarashtra's son be concluded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+माधव! महाबल भीमसेननु दुर्योधननन्नु कॊंदाग धार्तराष्ट्रन ई यज्ञवु समाप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनं यदा हन्ता भीमसेनो महाबलः।  
@@ -1343,6 +1570,11 @@ When mighty Bhimasena will slay Duryodhana, then, O Madhava, will this sacrifice
 <details><summary>Ganguli</summary>
 
 When the wives of Dhritarashtra's sons and grandsons assembled together, deprived, O Kesava, of their husbands and sons and without protectors, will indulge in lamentations with Gandhari in their midst, on the field of battle haunted by dogs and vultures and other carnivorous birds, then, O Janardana, will the final bath of this sacrifice take place.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशव! जनार्दन! सॊसॆयंदिरु मत्तु मक्कळ सॊसॆयंदिरु धृतराष्ट्रनन्नु सेरि हतेश्वररागि, हतसुतरागि, हतनाथरागि, गांधारियॊंदिगॆ रोदिसुत्ता नायि-हद्दु-नरिगळिंद कूडिद यज्ञस्थळदल्लि सेरिदाग अदु अवभृतवागुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1387,6 +1619,11 @@ When the wives of Dhritarashtra's sons and grandsons assembled together, deprive
 'I pray to thee, O bull of the Kshatriya race, let not the Kshatriyas, old in learning and old in years, perish miserably, O Janardana, for thy sake.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रियर्षभ! मधुसूदन! विद्यावृद्धराद, वयोवृद्धराद ई क्षत्रियरु निन्निंदागि कुर्वीररागि वृथा मृत्युवन्नु हॊंददंतागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विद्यावृद्धा वयोवृद्धाः क्षत्रियाः क्षत्रियर्षभ।  
@@ -1417,6 +1654,11 @@ When the wives of Dhritarashtra's sons and grandsons assembled together, deprive
 Oh, let this swelling host of Kshatriyas perish by means of weapons on that most sacred of all spots in the three worlds, viz. Kurukshetra, O Kesava.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! मूरुलोकगळल्लियू पुण्यतमवागिरुव कुरुक्षेत्रदल्लि समृद्ध क्षत्रमंडलवु शस्त्रगळ मूलक निधन हॊंदलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शस्त्रेण निधनं गच्छेत् समृद्धं क्षत्रमण्डलम्।  
@@ -1440,6 +1682,11 @@ Oh, let this swelling host of Kshatriyas perish by means of weapons on that most
 <details><summary>Ganguli</summary>
 
 O thou of eyes like lotus-leaves, accomplish on this spot what thou hast in thy mind, so that, O thou of Vrishni's race, the whole Kshatriya order may attain to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुंडरीकाक्ष! वार्ष्णेय! संपूर्णवागि क्षत्रियरु स्वर्गवन्नु पडॆयुवंतॆ बयसि अदरंतॆ माडु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1473,6 +1720,11 @@ O thou of eyes like lotus-leaves, accomplish on this spot what thou hast in thy 
 As long, O Janardana, as the hills and the rivers will last, so long will the fame of these achievements last.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनार्दन! ऎल्लियवरॆगॆ गिरिगळु निंतिरुत्तवॆयो, नदिगळु हरियुत्तिरुत्तवॆयो अल्लियवरॆगॆ ई युद्धद शब्धद कीर्तियु केळिबरुत्तदॆ. शाश्वतवागिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत् स्थास्यन्ति गिरयः सरितश्च जनार्दन।  
@@ -1496,6 +1748,11 @@ As long, O Janardana, as the hills and the rivers will last, so long will the fa
 <details><summary>Ganguli</summary>
 
 The Brahmanas will recite this great war of the Bharatas. The fame, O thou of Vrishni's race, that they achieve in battles is the wealth that Kshatriyas own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वार्ष्णेय! क्षत्रियर यशस्सन्नु हॆच्चिसुव ई महाभारत युद्धवन्नु ब्राह्मणरु समागमगळल्लि हेळुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1528,6 +1785,11 @@ The Brahmanas will recite this great war of the Bharatas. The fame, O thou of Vr
 O Kesava, bring Kunti's son (Arjuna) before me for battle, keeping for ever this our discourse a secret, O chastiser of foes.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+केशव! परंतप! कौंतेयनन्नु युद्धक्कॆ करॆदुकॊंडु बा. ई मातुकतॆयन्नु गोपनीयवागिरिसु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुपानय कौन्तेयं युद्धाय मम केशव।  
@@ -1537,6 +1799,11 @@ O Kesava, bring Kunti's son (Arjuna) before me for battle, keeping for ever this
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 शत्रुओंको संताप देनेवाले केशव! आप इस मन्त्रणाको सदा गुप्त रखते हुए ही कुन्तीकुमार अर्जुनको मेरे साथ युद्ध करनेके लिये ले आवें॥५७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि कर्णविवाद पर्वदल्लि कर्णवाक्य ऎन्नुव नूरामूवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

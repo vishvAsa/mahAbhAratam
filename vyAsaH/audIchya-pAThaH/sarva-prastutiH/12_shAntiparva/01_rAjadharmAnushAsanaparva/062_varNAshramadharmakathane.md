@@ -14,6 +14,11 @@ title_full = "062 ब्राह्मणधर्म और कर्तव्
 
 ब्राह्मणधर्म और कर्तव्यपालनका महत्त्व
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+वर्णाश्रमधर्मकथन (1-11).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "062 ब्राह्मणधर्म और कर्तव्
 "Yudhishthira said, 'Tell his those duties in respect of persons like ourselves which are auspicious, productive of happiness in the future, benevolent, approved by all, pleasant, and agreeable.'
 
 "Bhishma said, 'The four modes of life, O puissant one, have been laid down for the Brahmana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “कल्याणकरवाद, सुखमयवाद, अभ्युदयवन्नुंटुमाडुव, अहिंसात्मकवाद, लोकसम्मतवाद, नम्मंथवरिगॆ सुखावहवाद धर्मगळ कुरितु हेळु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +88,11 @@ _युधिष्ठिर बोले—_ पितामह! अब आप 
 The other three orders do not adopt them, O best of the Bharatas! Many acts, O king, leading to heaven and especially fit for the kingly order, have already been declared.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “प्रभो! भरतसत्तम! ब्राह्मणनिगॆ नाल्कू आश्रमगळू विहितवागिवॆ. उळिद मूरु वर्णदवरु मूरु आश्रमगळन्नु अनुसरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणस्य तु चत्वारस्त्वाश्रमा विहिताः प्रभो।  
@@ -117,6 +132,11 @@ _भीष्मजीने कहा—_ प्रभो! भरतवंश�
 Those, however, cannot be referred to in reply to thy present query, for all of them have been duly laid down for such Kshatriyas as are not disinclined to pitilessness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! स्वर्गदायकवाद अनेक कर्मगळु हेळल्पट्टिवॆ. युद्धवे मॊदलाद हिंसाकर्मगळु क्षत्रियरिगॆ मात्र विहितगॊंडिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उक्तानि कर्माणि बहूनि राजन्  
@@ -151,6 +171,11 @@ Those, however, cannot be referred to in reply to thy present query, for all of 
 The Brahmana who is addicted to the practices of Kshatriyas and Vaisyas and Sudras, incurs censure in this world as a person of wicked soul and goes to hell in the next world. Those names which are applied among men to slaves and dogs and wolves and (other) beasts, are applied, O son of Pandu, to the Brahmana who is engaged in pursuits that are improper for him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनागिद्दरू क्षत्रियर, वैश्यर मत्तु शूद्रर सेवाकर्मगळन्नु माडुव मंदचेतसनु ई लोकदल्लि निंदिसल्पडुवुदल्लदे परलोकदल्लियू नरकक्कॆ होगुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षात्राणि वैश्यानि च सेवमानः  
@@ -179,6 +204,11 @@ The Brahmana who is addicted to the practices of Kshatriyas and Vaisyas and Sudr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पांडव! लोकदल्लि दास, नायि, तोळ मत्तु पशुगळिगॆ याव निंदासूचक संज्ञॆगळिवॆयो अवुगळु कर्मभ्रष्टनाद ब्राह्मणनिगू अन्वयिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या संज्ञा विहिता लोके दासे शुनि वृके पशौ।  
@@ -204,6 +234,11 @@ The Brahmana who is addicted to the practices of Kshatriyas and Vaisyas and Sudr
 <details><summary>Ganguli</summary>
 
 That Brahmana who, in all the four modes of life. is duly engaged in the six-fold acts (of regulating the breath, contemplation, etc.), who performs all his duties, who is not restless, who has his passions under control, whose heart is pure and who is ever engaged in penances, who has no desire of bettering his prospects, and who is charitable, has inexhaustible regions of bliss in the other world. Everyone derives his own nature from the nature of his acts, in respect of their circumstances, place, and means and motives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+षट्कर्मगळल्लि तॊडगिकॊंडु, नाल्कू आश्रमगळन्नू नडॆसिकॊंडु सर्वधर्मोपपन्ननागिरुव, कृतात्मनू जितचित्तनू, विशुद्धनू, तपोनिरतनू, आशारहितनू, उदारनू आगिरुव ब्राह्मणनिगॆ अक्षर लोकगळॆंदु हेळल्पट्टिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -240,6 +275,11 @@ That Brahmana who, in all the four modes of life. is duly engaged in the six-fol
 Thou shouldst, therefore, O king, regard the study of the Vedas, which is fraught with such high merit, to be equal with the exertion of kingly power, or the pursuits of agriculture, trade, and hunting. The world is set agoing by Time. Its operations are settled by the course of Time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु याव आश्रमदल्लि याव कर्मवन्नु याव कारणदिंद ऎल्लि माडुत्तारो अवरु आ कर्मक्कॆ तक्कुदाद फलवन्नु अदे विधानदल्लिये पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो यस्मिन् कुरुते कर्म यादृशं येन यत्र च।  
@@ -264,6 +304,11 @@ Thou shouldst, therefore, O king, regard the study of the Vedas, which is fraugh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैश्यरिगॆ हेगॆ कृषि, वाणिज्यगळु मत्तु क्षत्रियरिगॆ प्रजापरिपालनॆयु मुख्य कर्मगळो हागॆ ब्राह्मणनिगॆ स्वाध्यायवु महत्तर कर्मवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -293,6 +338,11 @@ Thou shouldst, therefore, O king, regard the study of the Vedas, which is fraugh
 <details><summary>Ganguli</summary>
 
 Man does all his acts, good, bad, and indifferent, entirely influenced by Time. Those amongst the good acts of a man's past life that exert the greatest influence on the next, are liable to be exhausted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालनिंद प्रेरितरागि मत्तु हिंदिन कर्मफलगळ वासनॆयिंद प्रभावितरागि मनुष्यरु अवशरागि उत्तम-अधम-मध्यम कर्मगळन्नु माडुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -329,6 +379,11 @@ Men, however, are always engaged in those acts to which their propensities lead.
 [^g12_12_62_2_n2]: Men, therefore, have not always balances of good acts to their credit. These are, however, free agents; the new acts they do determine the character of their next lives.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देहप्राप्तियॆंब श्रेयस्सिगॆ हिंदिन कारणगळु देहदॊडनॆये अंत्यवागुववु. आदुदरिंद स्वकर्मनिरतनादवनु सर्वतोमुखनागि अक्षर लोकगळन्नु सेरुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तवन्ति प्रधानानि पुरा श्रेयस्कराणि च।  
@@ -338,6 +393,11 @@ Men, however, are always engaged in those acts to which their propensities lead.
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पहलेके जो कल्याणकारी और अमङ्गलकारी शुभाशुभ कर्म हैं, वे ही प्रधान होकर इस शरीरका निर्माण करते हैं। इस शरीरके साथ ही उनका भी अन्त हो जाता है; परंतु जगत्‌में अपने वर्णाश्रमोचित कर्मके पालनमें तत्पर रहनेवाला पुरुष तो हर अवस्थामें सर्वव्यापी और अविनाशी ही है॥११॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि वर्णाश्रमधर्मकथन ऎन्नुव अरवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

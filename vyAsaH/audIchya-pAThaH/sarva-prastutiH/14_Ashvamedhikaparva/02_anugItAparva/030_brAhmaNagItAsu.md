@@ -14,6 +14,11 @@ title_full = "030 अलर्कके ध्यान-योगका उद�
 
 अलर्कके ध्यानयोगका उदाहरण देकर पितामहोंका परशुरामजीको समझाना और परशुरामजीका तपस्याके द्वारा सिद्धि प्राप्त करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ ब्राह्मण दंपतिगळ संवादवन्नु मुंदुवरॆसि हेळिदुदु (1-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "030 अलर्कके ध्यान-योगका उद�
 <details><summary>Ganguli</summary>
 
 "The Pitris said, 'In this connection is cited this old history. Having heard it, thou shouldst act according to it, O foremost of all regenerate persons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृगळु हेळिदरु: “द्विजसत्तम! इदक्कॆ संबंधिसिदंतॆ ई पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ. इदन्नु केळि अदरंतॆये नीनु आचरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _पितरोंने कहा—_ ब्राह्मणश्रेष�
 There was a royal sage of the name Alarka endued with the austerest of penances. He was conversant with all duties, truthful in speech, of high soul, and exceedingly firm in his vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महातपस्वियाद अलर्क ऎंब हॆसरिन राजर्षियिद्दनु. अवनु धर्मज्ञनू, सत्यसंधनू, महात्मनू, महाव्रतनू आगिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलर्को नाम राजर्षिरभवत् सुमहातपाः।  
@@ -83,6 +98,11 @@ There was a royal sage of the name Alarka endued with the austerest of penances.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु तन्न धनुस्सिन बलदिंद सागरांतवाद ई महियन्नु गॆद्दु, आ दुष्कर कर्मवन्नॆसगि, मनस्सन्नु सूक्ष्मतत्त्वदल्लि इरिसिकॊंडनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -112,6 +132,11 @@ There was a royal sage of the name Alarka endued with the austerest of penances.
 <details><summary>Ganguli</summary>
 
 Having, with his bow, conquered the whole Earth extending to the seas, and thereby achieved an exceedingly difficult feat, he set his mind on that which is subtle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज्यवन्नु तॊरॆदु वृक्षद अडियल्लि कुळितिद्द आ महामतियल्लि सूक्ष्मतत्त्वद कुरितु ऒंदु योचनॆयु हुट्टितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -144,6 +169,11 @@ Having, with his bow, conquered the whole Earth extending to the seas, and there
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अलर्कनु हेळिदनु: “नन्न मनस्सिगॆ अत्यंत बलवु बंदुबिट्टिदॆ. मनस्सन्नु गॆद्दरॆ जयवु निश्चितवादद्दु. शत्रुगळिंद सुत्तुवरॆयल्पट्टिरुव नानु बेरॆ कडॆ बाणगळ प्रयोगवन्नु माडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसो मे बलं जातं मनो जित्वा ध्रुवो जयः।  
@@ -172,6 +202,11 @@ _अलर्क कहने लगे—_ मुझे मनसे ही ब
 <details><summary>Ganguli</summary>
 
 While sitting at the root of a tree, his thoughts, O thou of great intelligence, abandoning all those great feats, turned towards that which is subtle.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई मनस्सिन चापल्यवे मनुष्यरिंद ऎल्लवन्नू माडिसुत्तदॆ. आदुदरिंद मनस्सन्ने गुरियिट्टु सुतीक्ष्ण सायकगळन्नु प्रयोगिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +249,11 @@ While sitting at the root of a tree, his thoughts, O thou of great intelligence,
 "Alarka said, 'Smelling very many perfumes, the nose hankers after them only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्सु हेळितु: “अलर्क! ई बाणगळु ऎंदू नन्नन्नु तलुपुवुदिल्ल. निन्नदे मर्मस्थानवन्नु भेदिसुत्तवॆ. मर्मस्थानगळु भेदिसल्पडलु नीने मृत्युहॊंदुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेमे बाणास्तरिष्यन्ति मामलर्क कथंचन।  
@@ -245,6 +285,11 @@ _मन बोला—_ अलर्क! तुम्हारे ये बा
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नन्नन्नु संहरिसबल्ल बेरॆ यावुदादरू बाणगळु निन्नल्लिद्दरॆ नोडु!” अदन्नु केळि अलर्कनु योचिसि ई मातन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -279,6 +324,11 @@ _मन बोला—_ अलर्क! तुम्हारे ये बा
 <details><summary>Ganguli</summary>
 
 Hence I shall shoot whetted arrows at the nose.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अलर्कनु हेळिदनु: “अनेक गंधगळन्नु आघ्राणिसिदरू घ्राणवु मत्तॆ मत्तॆ अवुगळन्ने बयसुत्तदॆ. आदुदरिंद घ्राणक्कॆ गुरियन्निट्टु नानु निशित शरगळन्नु प्रयोगिसुत्तेनॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -316,6 +366,11 @@ Hearing these words and reflecting upon them, he said as follows.
 "Alarka said, This one (viz., the tongue), enjoying savoury tastes, hankers after them only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+घ्राणवु हेळितु: “अलर्क! ई बाणगळु ऎंदू नन्नन्नु तलुपुवुदिल्ल. निन्नदे मर्मस्थानवन्नु भेदिसुत्तवॆ. मर्मस्थानगळु भेदिसल्पडलु नीने मृत्युहॊंदुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेमे बाणास्तरिष्यन्ति मामलर्क कथंचन।  
@@ -342,6 +397,11 @@ _नासिका बोली—_ अलर्क! ये बाण मेर
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नन्नन्नु संहरिसबल्ल बेरॆ यावुदादरू बाणगळु निन्नल्लिद्दरॆ नोडु!” अदन्नु केळि अलर्कनु योचिसि ई मातन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -378,6 +438,11 @@ _नासिका बोली—_ अलर्क! ये बाण मेर
 Hence I shall shoot whetted shafts at the tongue.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अलर्कनु हेळिदनु: “अनेक स्वादु रसगळन्नु भुंजिसिदरू इदु मत्तॆ मत्तॆ अवुगळन्ने बयसुत्तदॆ. आदुदरिंद नालिगॆगॆ गुरियन्निट्टु नानु निशित शरगळन्नु प्रयोगिसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं स्वादून् रसान् भुक्त्वा तानेव प्रतिगृध्यति।  
@@ -411,6 +476,11 @@ _अलर्कने कहा—_ यह रसना स्वादिष�
 "Alarka said, 'The skin, touching diverse objects of touch, hankers after them only.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नालिगॆयु हेळितु: “अलर्क! ई बाणगळु ऎंदू नन्नन्नु तलुपुवुदिल्ल. निन्नदे मर्मस्थानवन्नु भेदिसुत्तवॆ. मर्मस्थानगळु भेदिसल्पडलु नीने मृत्युहॊंदुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेमे बाणास्तरिष्यन्ति मामलर्क कथंचन।  
@@ -437,6 +507,11 @@ _जिह्वा बोली—_ अलर्क! ये बाण मुझ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नन्नन्नु संहरिसबल्ल बेरॆ यावुदादरू बाणगळु निन्नल्लिद्दरॆ नोडु!” अदन्नु केळि अलर्कनु योचिसि ई मातन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -473,6 +548,11 @@ _जिह्वा बोली—_ अलर्क! ये बाण मुझ
 Hence, I shall tear off the skin with diverse arrows equipt with the feathers of the Kanka.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अलर्कनु हेळिदनु: “विविध स्पर्शगळन्नु अनुभविसियू ई चर्मवु मत्तॆ मत्तॆ अवुगळन्ने बयसुत्तदॆ. आदुदरिंद चर्मक्कॆ गुरियन्निट्टु नानु निशित शरगळन्नु प्रयोगिसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्पृष्ट्‌वा त्वग्विविधान् स्पर्शांस्तानेव प्रतिगृध्यति।  
@@ -504,6 +584,11 @@ _अलर्कने कहा—_ यह त्वचा नाना प्�
 "The skin said, 'These arrows will not, O Alarka, cross through me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चर्मवु हेळितु: “अलर्क! ई बाणगळु ऎंदू नन्नन्नु तलुपुवुदिल्ल. निन्नदे मर्मस्थानवन्नु भेदिसुत्तवॆ. मर्मस्थानगळु भेदिसल्पडलु नीने मृत्युहॊंदुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेमे बाणास्तरिष्यन्ति मामलर्क कथंचन।  
@@ -530,6 +615,11 @@ _त्वचा बोली—_ अलर्क! ये बाण किसी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नन्नन्नु संहरिसबल्ल बेरॆ यावुदादरू बाणगळु निन्नल्लिद्दरॆ नोडु!” अदन्नु केळि अलर्कनु योचिसि ई मातन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -560,6 +650,11 @@ _त्वचा बोली—_ अलर्क! ये बाण किसी
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अलर्कनु हेळिदनु: “विविध शब्धगळन्नु केळियू ई किविगळु मत्तॆ मत्तॆ अवुगळन्ने बयसुत्तवॆ. आदुदरिंद श्रोत्रक्कॆ गुरियन्निट्टु नानु निशित शरगळन्नु प्रयोगिसुत्तेनॆ!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -604,6 +699,11 @@ They will pierce thy own vital parts only, and thy vital parts being pierced, th
 "The understanding said, 'These arrows will not, O Alarka, cross through me at all. They will pierce thy vital parts only, and thy vital parts being pierced, thou shalt die.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्रोत्रवु हेळितु: “अलर्क! ई बाणगळु ऎंदू नन्नन्नु तलुपुवुदिल्ल. निन्नदे मर्मस्थानवन्नु भेदिसुत्तवॆ. मर्मस्थानगळु भेदिसल्पडलु नीने मृत्युहॊंदुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेमे बाणास्तरिष्यन्ति मामलर्क कथंचन।  
@@ -630,6 +730,11 @@ _श्रोत्रने कहा—_ अलर्क! ये बाण म
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नन्नन्नु संहरिसबल्ल बेरॆ यावुदादरू बाणगळु निन्नल्लिद्दरॆ नोडु!” अदन्नु केळि अलर्कनु योचिसि ई मातन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -664,6 +769,11 @@ _श्रोत्रने कहा—_ अलर्क! ये बाण म
 <details><summary>Ganguli</summary>
 
 Do thou then look for other arrows with which to destroy me!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अलर्कनु हेळिदनु: “विविध भावगळन्नु नोडियू ई कण्णुगळु मत्तॆ मत्तॆ अवुगळन्ने बयसुत्तवॆ. आदुदरिंद कण्णुगळिगॆ गुरियन्निट्टु नानु निशित शरगळन्नु प्रयोगिसुत्तेनॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -704,6 +814,11 @@ _अलर्क बोले—_ यह आँख भी अनेकों ब
 "The Brahmana continued, 'Then Alarka, employing himself, even there, on penances difficult to perform and exceedingly austere, failed to obtain, by the high power (of his penances) arrows for casting at these seven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्णुगळु हेळिदवु: “अलर्क! ई बाणगळु ऎंदू नम्मन्नु तलुपुवुदिल्ल. निन्नदे मर्मस्थानवन्नु भेदिसुत्तवॆ. मर्मस्थानगळु भेदिसल्पडलु नीने मृत्युहॊंदुत्तीयॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नेमे बाणास्तरिष्यन्ति मामलर्क कथंचन।  
@@ -730,6 +845,11 @@ _आँखने कहा—_ अलर्क! ये बाण मुझे �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नन्नन्नु संहरिसबल्ल बेरॆ यावुदादरू बाणगळु निन्नल्लिद्दरॆ नोडु!” अदन्नु केळि अलर्कनु योचिसि ई मातन्नाडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -766,6 +886,11 @@ _आँखने कहा—_ अलर्क! ये बाण मुझे �
 Endued with puissance, he then, with mind well concentrated, began to reflect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अलर्कनु हेळिदनु: “ई बुद्धियु प्रज्ञापूर्वकवागि बहुविधद निश्चयगळन्नु माडुत्तले इरुत्तदॆ. आदुदरिंद बुद्धिगे गुरियन्निट्टु नानु निशित शरगळन्नु प्रयोगिसुत्तेनॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं निष्ठा बहुविधा प्रज्ञया त्वध्यवस्यति।  
@@ -795,6 +920,11 @@ _अलर्कने कहा—_ यह बुद्धि अपनी ज�
 <details><summary>Ganguli</summary>
 
 Then O best of regenerate ones, Alarka, that foremost of intelligent men, having reflected for a long time, failed to obtain anything better than Yoga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बुद्धियु हेळितु: “अलर्क! ई बाणगळु ऎंदू नन्नन्नु तलुपुवुदिल्ल. निन्नदे मर्मस्थानवन्नु भेदिसुत्तवॆ. मर्मस्थानगळु भेदिसल्पडलु नीने मृत्युहॊंदुत्तीयॆ!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -828,6 +958,11 @@ _बुद्धि बोली—_ अलर्क! ये बाण मेर
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पितृगळु हेळिदरु: “अनंतर अलर्कनु दुष्करवाद घोर तपस्सन्नु आचरिसिदनु. आदरू ई एळरन्नु विनाशगॊळिसुव परम शक्तियन्नु पडॆयले इल्ल. आग आ प्रभुवु सुसमाहितनागि चिंतिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽलर्कस्तपो घोरं तत्रैवास्थाय दुष्करम्।  
@@ -857,6 +992,11 @@ _ब्राह्मणने कहा—_ देवि! तदनन्त�
 <details><summary>Ganguli</summary>
 
 Setting his mind on one object, he remained perfectly still, engaged in Yoga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजसत्तम! मतिवंतरल्लि श्रेष्ठनाद अलर्कनु बहळकाल योचिसियू आ परम श्रेयस्करवाद योगवन्नु पडॆयलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -890,6 +1030,11 @@ Setting his mind on one object, he remained perfectly still, engaged in Yoga.
 <details><summary>Ganguli</summary>
 
 Endued with energy, he quickly slew all the senses with one arrow, having entered by Yoga into his soul and thereby attained to the highest success. Filled with wonder, that royal sage then sang this verse: Alas, it is a pity that we should have accomplished all acts that are external! Alas, that we should have, endued with the thirst for enjoyment, courted (the pleasures of) sovereignty before now! I have learnt this afterwards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ वीर्यवाननु मनस्सन्नु एकाग्रगॊळिसि निश्चलनागि योगवन्नु आश्रयिसि, अदॊंदे बाणदिंद इंद्रियगळन्नु विनाशगॊळिसिदनु. आत्मनन्नु योगदल्लि लीनगॊळिसि परम संसिद्धियन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -935,6 +1080,11 @@ Endued with energy, he quickly slew all the senses with one arrow, having entere
 There is no happiness that is higher than Yoga.--Do thou know this, O Rama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदरिंद विस्मितनाद राजर्षियु ई श्लोकवन्नु हेळिदनु: “अय्यो कष्टवे! इदूवरॆगॆ नावु राज्यवन्नु नडॆसिकॊंडु बंदॆवु. योगक्किंत परम सुखवु इल्लवॆंदु बहळ कालद नंतर ननगॆ अरिवायितु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्मितश्चापि राजर्षिरिमां गाथां जगाद ह।  
@@ -960,6 +1110,11 @@ There is no happiness that is higher than Yoga.--Do thou know this, O Rama.
 <details><summary>Ganguli</summary>
 
 Cease to slay the Kshatriyas. Do thou practise the austerest of penances.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राम! इदन्नु नीनू कूड अरितुको! क्षत्रियरन्नु कॊल्लबेड! घोर तपस्सन्नु कैगॊळ्ळु. इदरिंद निनगॆ श्रेयस्सुंटागुत्तदॆ!””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -994,6 +1149,11 @@ Thou wilt then attain to what is good.--Thus addressed by his grandsires, Jamada
 [^g14_14_30_17_n1]: The vocative, 'O foremost of regenerate ones' applies to Jamadagni's son. The narration is that of the Pitris. All the copies, however, represent this as the Brahmana's speech to his wife. Indeed, the Brahmana is only reciting to his wife the speech of the Pitris to Rama. The Yoga here spoken of is, as Nilakantha explains the Raja-Yoga. Previously, Alarka had been bent upon Hatha-Yoga which frequently ends in the destruction of the person practising it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “पितामहरु हीगॆ हेळलु महाभाग जामदग्नि रामनु घोरतपस्सिनल्लि निरतनागि दुर्गम सिद्धियन्नु पडॆदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तपो घोरं जामदग्न्यः पितामहैः।  
@@ -1003,6 +1163,11 @@ Thou wilt then attain to what is good.--Thus addressed by his grandsires, Jamada
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 अपने पितामहोंके इस प्रकार कहनेपर महान् सौभाग्यशाली जमदग्निनन्दन परशुरामजीने कठोर तपस्या की और इससे उन्हें परम दुर्लभ सिद्धि प्राप्त हुई॥३३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां ब्राह्मणगीता ऎन्नुव मूवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

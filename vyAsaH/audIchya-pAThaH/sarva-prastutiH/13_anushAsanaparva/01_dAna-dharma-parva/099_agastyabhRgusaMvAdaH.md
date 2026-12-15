@@ -14,6 +14,11 @@ title_full = "099 नहुषका ऋषियोंपर अत्याच
 
 नहुषका ऋषियोंपर अत्याचार तथा उसके प्रतीकारके लिये महर्षि भृगु और अगस्त्यकी बातचीत
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नहुषनिंद ऋषिगळ मेलॆ अत्याचार; अदर प्रतीकारद कुरितु अगस्त्य मत्तु भृगुमहर्षिगळ संवाद (1-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "099 नहुषका ऋषियोंपर अत्याच
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'I have, O chief of the Bharatas, heard what the merits are that are won by presenters of flowers and incense and lights. I have heard thee speak also of the merits that attach to a due observance of the ordinances in respect of the presentation of the Vali. It behoveth thee, O grandsire, to discourse unto me once more on this subject. Indeed, tell me, O sire, once more of the merits of presenting incense and lights. Why are Valis offered on the ground by persons leading the domestic mode of life?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भरतश्रेष्ठ! पुष्प-धूपदानगळ फल मत्तु बलिविधानगळ कुरितु नानु केळिदॆ. धूप मत्तु दीपदानगळ फलगळ कुरितु इन्नू हेळबेकु. मत्तु गृहस्थरु बलिगळन्नु नॆलद मेलॆ एकॆ इडुत्तारॆ[^bmr_13_102_102_1]?”
+
+[^bmr_13_102_102_1]: अथवा ऎसॆयुत्तारॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -84,6 +96,11 @@ _युधिष्ठिरने पूछा—_ भरतश्रेष्�
 "Bhishma said, 'In this connection is recited the old narrative of the discourse between Nahusha and Agastya and Bhrigu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “ई विषयदल्लि पुरातन इतिहासवाद नहुषनॊडनॆ अगस्त्य मत्तु भृगुगळ संवादवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम्।  
@@ -103,6 +120,13 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! राजर्षि महातपस्वी नहुषनु सुकृतकर्मगळिंद देवराज्यवन्नु पडॆदुकॊंडनु[^bmr_13_102_102_2].
+
+[^bmr_13_102_102_2]: नहुषनु देवराज्यवन्नु पडॆदुकॊंड कथॆयु उद्योगपर्वद अध्याय 9रिंद 17रल्लि बरुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +153,11 @@ _भीष्मजीने कहा—_ राजन्! इस विषय�
 The royal sage Nahusha, O monarch, possessed of wealth of penances, acquired the sovereignty of Heaven by his own good deeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! स्वर्गदल्लि वासिसुत्तिद्दरू नहुषनु विविध मानुष मत्तु दिव्य कर्मगळन्नु माडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि प्रयतो राजन् नहुषस्त्रिदिवे वसन्।  
@@ -152,6 +181,11 @@ The royal sage Nahusha, O monarch, possessed of wealth of penances, acquired the
 <details><summary>Ganguli</summary>
 
 With restrained senses, O king, he dwelt in Heaven, engaged in doing diverse acts of both human and celestial nature. From that high-souled monarch flowed diverse kinds of human acts and diverse kinds of celestial acts also, O chief of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! स्वर्गदल्लि आ महात्मन सनातन मानुष क्रियॆगळॆल्लवू मत्तु देवक्रियॆगळॆल्लवू नडॆयुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -181,6 +215,11 @@ With restrained senses, O king, he dwelt in Heaven, engaged in doing diverse act
 The diverse rites with respect to the sacrificial fire, the collection of sacred fuel and of Kusa grass, as also of flowers, and the presentation of Vali consisting of food adorned with fried paddy (reduced to powder), and the offer of incense and of light,--all these, O monarch, occurred daily in the abode of that high-souled king while he dwelt in heaven. Indeed, though dwelling in heaven, he performed the sacrifice of Japa (or silent recitation) and the sacrifice of meditation.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अग्निकार्य, समित्तु, दर्भॆ, पुष्पगळु, बलि, अन्न, अरळु, धूप, मत्तु दीप – ऎल्ल कर्मगळू आ महात्म राजन मनॆयल्लि नडॆयुत्तिद्दवु. जपयज्ञ मत्तु मनोयज्ञगळन्नू कूड अवनु स्वर्गदल्लियू नडॆसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्निकार्याणि समिधः कुशाः सुमनसस्तथा।  
@@ -202,6 +241,11 @@ The diverse rites with respect to the sacrificial fire, the collection of sacred
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अरिंदम! आ सुरेश्वरनु देवतॆगळ अर्चनॆगळॆल्लवन्नू विधिवत्तागि यथान्यायवागि मॊदलिनंतॆये माडुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -226,6 +270,11 @@ The diverse rites with respect to the sacrificial fire, the collection of sacred
 <details><summary>Ganguli</summary>
 
 And, O chastiser of foes, Nahusha, although he had become the chief of the deities, yet worshipped all the deities, as he used to do in days of yore, with due rites and ceremonies. Some time after, Nahusha realised his position as the chief of all the deities. This filled him with pride. From that time all his acts (of the kind spoken of) were suspended.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग “नानु इंद्र” ऎन्नुव अहंकारवु अवनन्नु आवेशिसितु. भूपते! इदरिंदागि अवन सर्व क्रियॆगळू नष्टवागतॊडगिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +308,11 @@ And, O chastiser of foes, Nahusha, although he had become the chief of the deiti
 Filled with arrogance in consequence of the boon he had received from all the deities, Nahusha caused the very Rishis to bear him on their shoulders. In consequence, however, of his abstention from all religious acts, his energy began to sustain a diminution. The time was very long for which Nahusha filled with pride, continued to employ the foremost of Rishis, possessed of wealth of penances, as the bearers of his vehicles. He caused the Rishis to discharge by turns his humiliating work.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वरमदान्वितनाद अवनु ऋषिगळिंदले तन्न पल्लक्कियन्नु हॊरिसिदनु. हीन कृत्यगळिंद अवनु दुर्बलनागतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स ऋषीन् वाहयामास वरदानमदान्वितः।  
@@ -278,6 +332,11 @@ Filled with arrogance in consequence of the boon he had received from all the de
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्रमेण अवनु तपोधन मुनिमुख्यरु तन्नन्नु हॊरुवंतॆ माडिदनु. अहंकारदिंद तुंबिद्द अवन ई कृत्यगळु दीर्घकालद वरॆगॆ नडॆयितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -302,6 +361,11 @@ Filled with arrogance in consequence of the boon he had received from all the de
 <details><summary>Ganguli</summary>
 
 The day came when it was Agastya's turn to bear the vehicles, O Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒब्बराद नंतर इन्नॊब्बरंतॆ ऋषिगळन्नु वाहनवन्नागि बळसतॊडगिदनु. भारत! ऒम्मॆ अगस्त्यन बारियु बंदॊदगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +395,11 @@ At that time, Bhrigu, that foremost of all persons conversant with Brahma, repai
 "Agastya said, 'How can I succeed in cursing Nahusha, O great Rishi?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदे समयदल्लि महातेजस्वी ब्रह्मविदरल्लि श्रेष्ठ भृगुवु आश्रमदल्लिद्द आगस्त्यन बळिबंदु हीगॆ हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथागत्य महातेजा भृगुर्ब्रह्मविदां वरः।  
@@ -350,6 +419,11 @@ At that time, Bhrigu, that foremost of all persons conversant with Brahma, repai
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“महामुने! देवेंद्रनागिरुव ई दुर्मति नहुषन अत्याचारवन्नु नावु एकॆ सहिसिकॊळ्ळुत्तिद्देवॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -381,6 +455,11 @@ At that time, Bhrigu, that foremost of all persons conversant with Brahma, repai
 It is known to thee how the boon-giving (Brahman) himself has given Nahusha the best of boons! Coming to heaven, the boon that Nahusha solicited was that whoever would come within the range of his vision would, deprived of all energy, come within his sway. The self-born Brahman granted him even this boon, and it is for that reason that neither thyself nor I have been able to consume him. Without doubt, is for this reason that none else amongst the foremost of Rishis has been able to consume or hurl him down from his high position, Formerly, O Lord, nectar was given by Brahman to Nahusha for quaffing. For that reason also we have become powerless against him. The supreme deity, it seems, gave that boon to Nahusha for plunging all creatures into grief. That wretch among men behaves most unrighteously towards the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अगस्त्यनु हेळिदनु: “महामुने! वरद ब्रह्मनु इवनिगॆ वरवन्नु नीडिरुवाग नानु इवनन्नु हेगॆ शपिसबल्लॆनु? इदु निनगॆ तिळिदिद्दे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथमेष मया शक्यः शप्तुं यस्य महामुने।  
@@ -400,6 +479,11 @@ _अगस्त्यजीने कहा—_ महामुने! मै�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वर्गलोकक्कॆ बरुव समयदल्लि इवनु “नन्न दृष्टिपथदल्लि यारु बरुत्तारो अवरु नन्न वशवागलि” ऎंदु ब्रह्मदेवनिंद वरवन्नु केळिकॊंडिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +508,11 @@ _अगस्त्यजीने कहा—_ महामुने! मै�
 <details><summary>Ganguli</summary>
 
 O foremost of all speakers, do thou tell us what should be done in view of the situation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई कारणदिंदले नानागली मत्तु नीनागली इवनन्नु सुट्टु भस्ममाडलिल्ल ऎन्नुवुदरल्लि संशयवे इल्ल. ई कारणदिंदागिये अन्य ऋषिमुख्यरू इवनन्नु शपिसलिल्ल अथवा स्वर्गदिंद कॆळगुरिळिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -451,6 +540,11 @@ O foremost of all speakers, do thou tell us what should be done in view of the s
 Without doubt, I shall do what thou wilt advise.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विभो! हिंदॆ महात्मा ब्रह्मनु इवनिगॆ कुडियलु अमृतवन्नु नीडिद्दनु. इदरिंदले नावु इवनन्नु कॆळगॆ उरुळिसुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अमृतं चैव पानाय दत्तमस्मै पुरा विभो।  
@@ -476,6 +570,11 @@ Without doubt, I shall do what thou wilt advise.'
 "Bhrigu said, 'It is at the command of the Grandsire that I have come to thee with the view of counteracting the puissance of Nahusha who is possessed of great energy but who has been stupefied by fate.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मदेवनु इवनिगित्त वरवु प्रजॆगळिगॆ दुःखकारकवागिहोगिदॆ. ई नराधमनु ब्राह्मणरॊंदिगॆ अधर्मयुक्तनागि व्यवहरिसुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायच्छत वरं देवः प्रजानां दुःखकारणम्।  
@@ -495,6 +594,11 @@ Without doubt, I shall do what thou wilt advise.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मातनाडुववरल्लि श्रेष्ठ! ईग नावेनु माडबेकु ऎन्नुवुदन्नु हेळु. नीनु एनु हेळुत्तीयो हागॆये नानु माडुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -526,6 +630,13 @@ Without doubt, I shall do what thou wilt advise.'
 That exceedingly wicked-souled wight who has become the chief of the deities will today yoke thee to his car.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हेळिदनु: “पितामहन नियोगदिंदले नानु निन्न बळि बंदिद्देनॆ. दर्पितनागिरुव बलवान् नहुषनिगॆ प्रतीकारवन्नु माडबेकु. [^bmr_13_102_102_3]
+
+[^bmr_13_102_102_3]: दैवमोहिते (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहनियोगेन भवन्तं सोऽहमागतः ।  
@@ -549,6 +660,11 @@ _भृगु बोले—_ मुने! ब्रह्माजीकी �
 <details><summary>Ganguli</summary>
 
 With the aid of my energy I shall today hurl him down from his position as Indra in consequence of his having transcended all restraints! I shall today, in thy very sight, re-establish the true Indra in his position--him, viz., who has performed a hundred horse-sacrifices,--having hurled the wicked-souled and sinful Nahusha from that seat!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इंदु दुर्बुद्धि देवराजनु निन्नन्नु रथक्कॆ कट्टुत्तानॆ. आदुदरिंद इंदे नानु नन्न ओजस्सिनिंद अवनन्नु इंद्रपदवियिंद भ्रष्टनागुवंतॆ माडुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -576,6 +692,11 @@ With the aid of my energy I shall today hurl him down from his position as Indra
 That unrighteous chief of the deities will today insult thee by a kick, in consequence of his understanding being afflicted by fate and for bringing about his own downfall.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इंदु नीनु नोडुत्तिद्दंतॆये नानु ई दुर्मति पापकर्मियन्नु इंद्रस्थानदिंद उरुळिसि शतक्रतुवन्नु इंद्रनन्नागि स्थापिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्येन्द्रं स्थापयिष्यामि पश्यतस्ते शतक्रतुम्।  
@@ -601,6 +722,11 @@ That unrighteous chief of the deities will today insult thee by a kick, in conse
 Incensed at such an insult I shall today curse that sinful wretch, that enemy of the Brahmanas, that has transcended all restraints, saying, 'Be thou transformed into a snake!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दैववु इवन बुद्धियन्नु नाशगॊळिसिदॆ. आदुदरिंद देवराजनागिरुव ई मंदबुद्धि नीच नहुषनु निन्नन्नु कालिनिंद ऒदॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अद्य चासौ कुदेवेन्द्रस्त्वां पदा धर्षयिष्यति।  
@@ -620,6 +746,11 @@ Incensed at such an insult I shall today curse that sinful wretch, that enemy of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मेलॆ माडिद ई अत्याचारदिंद अत्यंत क्रोधितनागि नानु धर्मवन्नु उल्लंघिसिद आ द्विजद्रोही पापिगॆ रोषपूर्वकवागि “नीनु सर्पवागु” ऎंदु शपिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -646,6 +777,11 @@ Incensed at such an insult I shall today curse that sinful wretch, that enemy of
 <details><summary>Ganguli</summary>
 
 In the very sight, O great ascetic, I shall today hurl down on the earth the wicked-souled Nahusha who shall be deprived of all energy in consequence of the cries of 'Fie' that will be uttered from all sides. Verily, I shall hurl down Nahusha today, that wight of unrighteous deeds, who has, besides, been stupefied by lordship and power. I shall do this, if it be acceptable to thee, O ascetic!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामुने! आग आ दुर्बुद्धियु नाल्कू दिक्कुगळिंद धिक्कारद शब्दगळन्नु केळि श्रीहीननागुत्तानॆ मत्तु नीनु नोडुत्तिरुवंतॆये पापकर्मि ऐश्वर्यबलमोहित नहुषनन्नु भूमिय मेलॆ बीळिसुत्तेनॆ. मुने! नीनु एनन्नु बयसुत्तीयो अदन्ने नानु माडुत्तेनॆ”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -677,6 +813,11 @@ Thus addressed by Bhrigu, Mitravaruna's son Agastya of unfading puissance and gl
 [^g13_13_99_4_n1]: It will be remembered that the only chastisement that was in vogue in the Krita age was the crying of 'Fie' on an offender.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भृगुवु हीगॆ हेळलु मैत्रावरुणि अव्यय अगस्त्यनु परमप्रीतनू वितगज्वरनू आदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु भृगुणा मैत्रावरुणिरव्ययः ।  
@@ -686,6 +827,11 @@ Thus addressed by Bhrigu, Mitravaruna's son Agastya of unfading puissance and gl
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भृगुके ऐसा कहनेपर अविनाशी मित्रावरुणकुमार अगस्त्यजी अत्यंत प्रसन्न और निश्चिन्त हो गये॥२९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि अगस्त्यभृगुसंवाद ऎन्नुव नूराऎरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

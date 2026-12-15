@@ -14,6 +14,11 @@ title_full = "250 परमात्माकी प्राप्तिका 
 
 परमात्माकी प्राप्तिका साधन, संसार-नदीका वर्णन और ज्ञानसे ब्रह्मकी प्राप्ति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परमात्मप्राप्तिगॆ साधनॆगळु, संसारनदिय वर्णनॆ मत्तु ज्ञानदिंद ब्रह्मप्राप्ति (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "250 परमात्माकी प्राप्तिका 
 "Suka said, 'Let thy reverence tell me of that which is the foremost of all duties, indeed, of that duty above which no higher one exists in this world.'
 
 "Vyasa said, 'I shall now tell thee of duties having a very ancient origin and laid down by the Rishis, duties that are distinguished above all others. Listen to me with undivided attention.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुकनु हेळिदनु: “ई जगत्तिनल्लि यावुदक्किंत हिरियदाद बेरॆ याव धर्मवू इल्लवो मत्तु यावुदु ऎल्ल धर्मगळिगिंतलू श्रेष्ठवागिरुवुदो आ धर्मद कुरितु ननगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _शुकदेवजीने पूछा—_ पिताजी! इस ज�
 The senses that are maddening should carefully be restrained by the understanding like a sire restraining his own inexperienced children liable to fall into diverse evil habits.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “पुराण ऋषिसंस्तुतवाद धर्मवन्नु निनगॆ हेळुत्तेनॆ. इदु सर्वधर्मगळिगिंतलू विशिष्टवागिदॆ. एकमनस्कनागि इदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धर्मं ते सम्प्रवक्ष्यामि पुराणमृषिभिः कृतम्।  
@@ -105,6 +120,11 @@ _व्यासजीने कहा—_ बेटा! मैं ऋषिय�
 The withdrawal of the mind and the senses from all unworthy objects and their due concentration (upon worthy objects) is the highest penance. That is the foremost of all duties. Indeed, that is said to be the highest duty. Directing, by the aid of the understanding, the senses having the mind for their sixth, and without, indeed, thinking of worldly objects which have the virtue of inspiring innumerable kinds of thought, one should live contented with one's own self.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆयु तन्न चिक्क मक्कळन्नु संयमदल्लिरिसिकॊळ्ळुवंतॆ ऎल्लकडॆगळल्लियू हरियुव स्वभाववुळ्ळ मत्तु मनस्सन्नु कदडुव इंद्रियगळन्नु प्रयत्मपूर्वकवागि बुद्धिय मूलक नियंत्रिसिकॊळ्ळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणि प्रमाथीनि बुद्ध्या संयम्य यत्नतः।  
@@ -128,6 +148,11 @@ The withdrawal of the mind and the senses from all unworthy objects and their du
 <details><summary>Ganguli</summary>
 
 When the senses and the mind, withdrawn from the pastures among which they usually run loose, come back for residing in their proper abode, it is then that thou wilt behold in thy own self the Eternal and Supreme Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनस्सु-इंद्रियगळन्नु एकाग्रगॊळिसुवुदे परम तपस्सु. ई चित्तैकाग्रतॆयु ऎल्ल धर्मगळिगिंतलू श्रेष्ठ धर्मवॆंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -157,6 +182,11 @@ Those high-souled Brahmanas that are possessed of wisdom succeed in beholding th
 As a large tree endued with numerous branches and possessed of many flowers and fruits does not know in which part it has flowers and in which it has fruits, after the same manner the Soul as modified by birth and other attributes, does not know whence it has come and whither it is to go.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनस्से आरनॆयदागिरुव आ ऐदु इंद्रियगळन्नू बुद्धिय मूलक स्थिरगॊळिसि, अनेक चिंतनॆगळन्नु चिंतिसदे, आत्मचिंतनॆयल्लिये तृप्तनागिरुवंतॆ इरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानि सर्वाणि संधाय मनःषष्ठानि मेधया।  
@@ -176,6 +206,11 @@ As a large tree endued with numerous branches and possessed of many flowers and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विषयगळिंद निवृत्तवाद इंद्रियगळु शरीरवॆंब मनॆयल्लि स्थिरवागिद्दाग नीनु शाश्वतनू श्रेष्ठनू आद परमात्मनन्नु काणुत्तीयॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -200,6 +235,11 @@ As a large tree endued with numerous branches and possessed of many flowers and 
 <details><summary>Ganguli</summary>
 
 There is, however, an inner Soul, which beholds (knows) everything. One sees the Soul oneself with the aid of the lighted lamp of knowledge. Beholding, therefore, thyself with thy own self, cease to regard thy body as thyself and attain thou to omniscience.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॊगॆयिल्लद बॆंकियंतॆ बॆळगुत्तिरुव, सर्वात्मनाद मत्तु महात्मनाद परमात्मनन्नु विद्वांसरू महात्मरू आद ब्राह्मणरु काणुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +269,11 @@ There is, however, an inner Soul, which beholds (knows) everything. One sees the
 Cleansed of all sins, like unto a snake that has cast off its slough, one attains to high intelligence here and becomes free from every anxiety and the obligation of acquiring a new body (in a subsequent birth). Its current spreading in diverse directions, frightful is this river of life bearing the world onward in its course. The five senses are its crocodiles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुष्प-फलभरित बहुशाखॆगळुळ्ळ महा वृक्षवु तन्न फल-पुष्पगळु ऎल्लिवॆ ऎंदु हेगॆ तिळिदिरुवुदिल्लवो हागॆ जीवात्मनु तानु ऎल्लिगॆ होगुत्तिद्देनॆ मत्तु ऎल्लिंद बंदिद्देनॆ ऎन्नुवुदन्नु तिळिदिरुवुदिल्ल. शरीरदल्लि जीवात्मनल्लदे बेरॊब्ब अंतरात्मनू इद्दनॆ. अवनु ऎल्लवन्नू नोडुत्तिरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा पुष्पफलोपेतो बहुशाखो महाद्रुमः।  
@@ -250,6 +295,11 @@ Cleansed of all sins, like unto a snake that has cast off its slough, one attain
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ज्ञानदीपद बॆळकिनिंद ज्ञानियु तन्नल्लिये इरुव परमात्मनन्नु काणुत्तानॆ. नीनू कूड जीवात्मन मूलक परमात्मनन्नु साक्षात्करिसिकॊंडु सर्वज्ञनू निरभिमानियू आगु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -274,6 +324,11 @@ Cleansed of all sins, like unto a snake that has cast off its slough, one attain
 <details><summary>Ganguli</summary>
 
 The mind and its purposes are the shores.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पॊरॆयन्नु कळचिकॊंड हाविनंतॆ सकल पापगळिंदलू विमुक्तनागि उत्तमोत्तम बुद्धियन्नाश्रयिसि पापरहितनू चिंतारहितनू आगु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -309,6 +364,15 @@ Cupidity and stupefaction of judgment are the grass and straw that float on it, 
 Genus and species constitute its unfathomable depth that none can understand. One's birth, O child, is the source from which that stream takes its rise. Speech constitutes its eddies.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्लकडॆगळल्लि हरियुव लोकप्रवाहनी ई घोर संसारनदियल्लि पंचज्ञानेंद्रियगळु मॊसळॆगळु. मनःसंकल्पगळे इदर तीरगळु. लोभ-मोहगळु नदियल्लिरुव हुल्लुगळु. काम-क्रोधगळु अदरल्लिरुव सर्पगळु. सत्यवे इदर पुण्यतीर्थवु. अनृतवु कुलुकाटवु. क्रोधवु कॆसरु.
+
+अव्यक्तप्रकृतियॆंब पर्वतदिंद हुट्टिद, अत्यंत वेगयुक्तवाद ई नदियन्नु जितेंद्रियरल्लदवरिगॆ दाटलु साध्यवादुदल्ल. कामगळॆंब मॊसळॆगळिंद इदु तुंबिकॊंडिदॆ.
+
+संसारवॆंब महासागरवन्ने सेरुव, वासनॆयॆंब आळवन्नु हॊंदिरुव इदन्नु दाटुवुदु दुष्करवु. इदु अवरवर कर्मगळिंदले हुट्टिकॊळ्ळुत्तदॆ. नालिगॆये अदर सुळियागिद्दु दाटलु दुष्करवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वतःस्रोतसं घोरां नदीं लोकप्रवाहिनीम्।  
@@ -342,6 +406,11 @@ Genus and species constitute its unfathomable depth that none can understand. On
 Difficult to cross, only men of learning and wisdom and understanding succeed in crossing it. Crossing it, thou wilt succeed in freeing thyself from every attachment, acquiring a tranquil heart, knowing the Soul, and becoming pure in every respect. Relying them on a purged and elevated understanding, thou wilt succeed in becoming Brahma's self.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतिमंत कृतप्रज्ञ मनीषिणरु दाटबल्ल आ नदियन्नु नीनू कूड श्रेष्ठ बुद्धियन्नाश्रयिसि दाटु. अदरिंद नीनु सर्वप्रकारगळल्लि मुक्तनागुत्तीयॆ. आत्मविदुवागुत्तीयॆ. शुचियागुत्तीयॆ. ब्रह्ममयनागुत्तीयॆ. सकलविधद संसारबंधनगळिंद विमुक्तनागि पापरहितनागि प्रसन्नात्मनागुत्तीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां तरन्ति कृतप्रज्ञा धृतिमन्तो मनीषिणः।  
@@ -367,6 +436,11 @@ Difficult to cross, only men of learning and wisdom and understanding succeed in
 <details><summary>Ganguli</summary>
 
 Having dissociated thyself from every worldly attachment, having acquired a purified Soul and transcending every kind of sin, look thou upon the world like a person looking from the mountain top upon creatures creeping below on the earth's surface. Without giving way to wrath or joy, and without forming any cruel wish, thou wilt succeed in beholding the origin and the destruction of all created objects.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पर्वतशिखरद मेलॆ निंतिरुववनु भूमिय मेलिरुव समस्तप्राणिगळन्नू नोडुवंतॆ ज्ञानरूपद शिखरद मेलॆ निंतु समस्तप्राणिगळू संसारदल्लि सिलुकि पडुत्तिरुव अवस्थॆयन्नु गमनिसु. क्रोध-हर्षगळन्नु मत्तु क्रूरबुद्धियन्नु तॊरॆ. आग नीनु सर्वभूतगळ उत्पत्ति-लयगळ रहस्यवन्नु तिळियुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +470,11 @@ Having dissociated thyself from every worldly attachment, having acquired a puri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+तत्त्वदर्शिगळाद श्रेष्ठ मुनि-विद्वांसरु इदन्ने सर्वधर्मगळल्लि विशिष्टवॆंदू, धर्मभृतर धर्मवॆंदू तिळिदिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रक्ष्यसि सर्वेषां भूतानां प्रभवाप्ययौ।  
@@ -424,6 +503,11 @@ They that are endued with wisdom regard such an act to be the foremost of all th
 This knowledge of the Soul, of which I have just now spoken to thee, O child, and the evidence of whose truth is furnished by the Soul itself, is a mystery,--indeed, the greatest of all mysteries, and the very highest knowledge that one can attain. Brahma hath no sex,--male, female, or neuter. It is neither sorrow nor happiness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र! ई उपदेशवु अव्ययनाद आत्मन ज्ञानवु. इदन्नु हितैषियाद, विधेयनाद मत्तु जितेंद्रियनिगॆ मात्र उपदेशिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनो व्यापिनो ज्ञानमिदं पुत्रानुशासनम्।  
@@ -443,6 +527,11 @@ This knowledge of the Soul, of which I have just now spoken to thee, O child, an
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई आत्मज्ञानवु गुह्यवागिदॆ. अत्यंत गहनवागियू महत्तागियू इदॆ. मगू! निनगॆ हेळिरुव ई आत्मज्ञानवु निजवागियू नन्न प्रत्यक्षानुभवदिंद पडॆद ज्ञानवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -467,6 +556,11 @@ This knowledge of the Soul, of which I have just now spoken to thee, O child, an
 <details><summary>Ganguli</summary>
 
 It hath for its essence the past, the future, and the present. Whatever one's sex, male or female, the person that attains to the knowledge of Brahma hath never to undergo rebirth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदुःखवू, असुखवू, भूत-भविष्य-वर्तमान स्वरूपवू आद ई ब्रह्मवु गंडसू अल्ल, हॆंगसू अल्ल मत्तु नपुंसकनू अल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -494,6 +588,11 @@ It hath for its essence the past, the future, and the present. Whatever one's se
 This duty (of Yoga) hath been inculcated for attaining to exemption from rebirth. These words that I have used for answering thy question lead to Emancipation in the same way as the diverse other opinions advanced by diverse other sages that have treated of this subject. I have expounded the topic to thee after the manner in which it should be expounded. Those opinions sometimes become productive of fruit and sometimes not. (The words, however, that I have used are of a different kind, for these are sure to lead to success). For this reason, O good child, a preceptor, when asked by a contented, meritorious, and self-restrained son or disciple, should, with a delighted heart, inculcate, according to their true import, these instructions that I have inculcated for the benefit of thee, my son!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषनागली स्त्रीयागली ई ब्रह्मज्ञानवन्नु पडॆदुकॊंडरॆ पुनर्जन्मवन्नु हॊंदुवुदिल्ल. पुनर्जन्मवन्नु पडॆयदिरुव सलुवागिये ई धर्मवन्नु हेळिद्दारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैतज्ज्ञात्वा पुमान् स्त्री वा पुनर्भवमवाप्नुते।  
@@ -513,6 +612,11 @@ This duty (of Yoga) hath been inculcated for attaining to exemption from rebirth
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्र! इरुव ऎल्ल मतगळन्नू यथावत्तागि हेळिद्देनॆ. ई मतगळ अरिवु मत्तु अनुष्ठानगळु इरुवुदू उंटु मत्तु इल्लदिरुवुदू उंटु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -536,6 +640,11 @@ This duty (of Yoga) hath been inculcated for attaining to exemption from rebirth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्पुत्र! प्रीतियुक्तनाद, गुणवंतनाद मत्तु जितेंद्रियनाद मगनु तंदॆयल्लि ई प्रश्नॆगळन्नु केळिदरॆ तंदॆयु संतुष्टचित्तदिंद आ जिज्ञासु मगनिगॆ नानु हेळिदंतॆ यथार्थवाद ई ब्रह्मज्ञानवन्नु उपदेशिसबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् प्रीतियुक्तेन गुणान्वितेन  
@@ -547,6 +656,11 @@ This duty (of Yoga) hath been inculcated for attaining to exemption from rebirth
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 सत्पुत्र शुकदेव! प्रीतियुक्त, गुणवान् तथा इन्द्रियसंयमी पुत्र यदि प्रश्न करे तो पिता संतुष्टचित्त होकर उस जिज्ञासु पुत्रके समीप यथार्थरूपसे इस ज्ञानका उपदेश करे, जो कुछ मैंने तुम्हारे निकट कहा है॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि शुकानुप्रश्न ऎन्नुव इन्नूरानल्वत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "180 युधिष्ठिरका भीमसेनके प
 
 युधिष्ठिरका भीमसेनके पास पहुँचना और सर्परूपधारी नहुषके प्रश्नोंका उत्तर देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विषयवन्नु तिळिदुकॊंड युधिष्ठिरनु तानु प्रश्नॆगळिगॆ उत्तरिसुवुदागि अजगरनिगॆ हेळुवुदु (1-14). अजगरन प्रश्नॆगळिगॆ युधिष्ठिरनु समंजसवाद उत्तरगळन्नु कॊट्टिदुदु (15-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "180 युधिष्ठिरका भीमसेनके प
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “सर्पद सुरुळियिंद सुत्तुवरॆयल्पट्टिद्द तन्न प्रीतिय तम्म वीरन समीप सारि युधिष्ठिरनु ई मातुगळन्नाडिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 Vaisampayana continued, "Yudhishthira, finding his beloved brother coiled by the body of the serpent, said these words: 'O son of Kunti, how hast thou come by this misfortune!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कुंतिय मगने! ई आपत्तिनल्लि हेगॆ सिक्किकॊंडॆ? मत्तु पर्वतोपादियल्लि काणुत्तिरुव ई पन्नगोत्तमनु यारु?”
+
+हिरिय अण्ण धर्मराजनन्नु कंडु तम्मनु हॆब्बावु हिडिदिदुरिंद नडॆदुदॆल्लवन्नू हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -233,6 +250,11 @@ _सर्प बोला—_ राजन्! यह राजकुमार 
 Bhimasena said, 'O worshipful one, this mighty being hath caught me for food. He is the royal sage Nahusha living in the form of a serpent.' Yudhishthira said, 'O longlived one, do thou free my brother of immeasurable prowess; we will give thee some other food which will appease thy hunger.' The serpent said, 'I have got for diet even this son of a king, come to my mouth of himself. Do thou go away. Thou shouldst not stay here. (If thou remainest here) thou too shall be my fare to-morrow. O mighty-armed one, this is ordained in respect of me, that he that cometh unto my place, becometh my food and thou too art in my quarter. After a long time have I got thy younger brother as my food; I will not let him off; neither do I like to have any other food.' Thereat Yudhishthira said, 'O serpent, whether thou art a god, or a demon, or an Uraga, do thou tell me truly, it is Yudhishthira that asketh thee, wherefore, O snake, hast thou taken Bhimasena? By obtaining which, or by knowing what wilt thou receive satisfaction, O snake, and what food shall I give thee? And how mayst thou free him.' The serpent said, 'O sinless one, I was thy ancestor, the son of Ayu and fifth in descent from the Moon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सर्पवे! नीनु देवनो, दैत्यनो अथवा उरगनो सत्यवन्नु हेळु. युधिष्ठिरनु निन्नन्नु केळुत्तिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवो वा यदि वा दैत्य उरगो वा भवान् यदि।  
@@ -253,6 +275,11 @@ _युधिष्ठिरने कहा—_ सर्प! तुम को�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भुजंगम! एनन्नु तरुवुदरिंद अथवा तिळिसुवुदरिंद नीनु संतोष हॊंदुत्तीयॆ? निनगॆ याव आहारवन्नु तंदु कॊट्टरॆ इवनन्नु बिडुगडॆमाडुत्तीयॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +322,11 @@ _युधिष्ठिरने कहा—_ सर्प! तुम को�
 And I was a king celebrated under the name of Nahusha.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “अनघ! नराधिप! नानु हिंदॆ निन्न पूर्वज नहुष ऎंब हॆसरिन राजनागिद्दॆ. चंद्रनिंद ऐदनॆयवनाद आयुविन मग.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नहुषो नाम राजाहमासं पूर्वस्तवानघ।  
@@ -318,6 +350,11 @@ _सर्प बोला—_ निष्पाप नरेश! मैं प
 <details><summary>Ganguli</summary>
 
 And by sacrifices and asceticism and study of the Vedas and self-restraint and prowess I had acquired a permanent dominion over the three worlds. And when I had obtained such dominion, haughtiness possessed me. And thousands of Brahmanas were engaged in carrying my chair. And intoxicated by supremacy, I insulted those Brahmanas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+क्रतु, तपस्सु, स्वाध्याय, दम मत्तु विक्रमगळिंद अव्यग्र त्रैलोक्यद अधिपत्यवन्नु पडॆदॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -349,6 +386,13 @@ And by sacrifices and asceticism and study of the Vedas and self-restraint and p
 And, O lord of the earth, by Agastya have I been reduced to this pass! Yet, O Pandava, to this day the memory (of my former birth) hath not forsaken me! And, O king, even by the favour of that high-souled Agastya, during the sixth division of the day have I got for meal thy younger brother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ ऐश्वर्यवन्नु पडॆदु ननगॆ दर्पवुंटायितु. सहस्रारु द्विजरिगॆ नन्न शिबिकॆयन्नु हॊरलु हेळिदॆनु.
+
+पृथिवीपते! ऐश्वर्यमदमत्तनाद नानु द्विजरन्नु ई रीति अपमानिसलु अगस्त्यनु ननगॆ ई दशॆयन्नित्तनु. पांडव! राजन्! आदरू अदे महात्म अगस्त्यन अनुग्रहदिंद नन्न प्रज्ञॆयु मॊदलिन हागॆये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदैश्वर्यं समासाद्य दर्पो मामगमत् तदा।  
@@ -378,6 +422,11 @@ And, O lord of the earth, by Agastya have I been reduced to this pass! Yet, O Pa
 Neither will I set him free, nor do I wish for any other food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिनद आरनॆय गळिगॆयल्लि निन्न अनुजनु नन्न आहारवागि दॊरकिदनु. नानु इवनन्नु बिडुवुदिल्ल मत्तु ननगॆ बेरॆ यावुदे आहारद बयकॆयू इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्ठे काले मयाऽऽहारः प्राप्तोऽयमनुजस्तव।  
@@ -401,6 +450,11 @@ Neither will I set him free, nor do I wish for any other food.
 <details><summary>Ganguli</summary>
 
 But if to-day thou answerest the questions put by me, then, I shall deliver Vrikodara!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ नानु केळुव प्रश्नॆगळिगॆ नीनु उत्तरिसुवॆयादरॆ अदर नंतर नीनु निन्न तम्म वृकोदरनन्नु बिडुगडॆमाडिसबल्लॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -439,6 +493,11 @@ But if to-day thou answerest the questions put by me, then, I shall deliver Vrik
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सर्पवे! नीनु इष्टपट्ट प्रश्नॆगळन्नु केळु. ननगॆ साध्यवादरॆ उत्तरिसुत्तेनॆ. भुजंगम! हीगॆ निन्न प्रीतिय पात्रनागबल्लॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रूहि सर्प यथाकामं प्रतिवक्ष्यामि ते वचः।  
@@ -465,6 +524,11 @@ _युधिष्ठिरने कहा—_ सर्प! तुम इच�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनिगॆ एनु तिळिदिदॆ ऎन्नुवुदु निनगू तिळिदिदॆ. सर्पराज! निन्नन्नु केळिद नंतर उत्तरिसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -505,6 +569,11 @@ The serpent said, 'O Yudhishthira, say--Who is a Brahmana and what should be kno
 "Yudhishthira said, 'O foremost of serpents, he, it is asserted by the wise, in whom are seen truth, charity, forgiveness, good conduct, benevolence, observance of the rites of his order and mercy is a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “राजन्! ब्राह्मणनु यारु? युधिष्ठिर! अवनिगॆ एनु तिळिदिरबहुदु? हेळु. निन्न मातुगळिंद नीनु बुद्धिवंतनॆंदु ननगन्निसुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणः को भवेद् राजन् वेद्यं किं च युधिष्ठिर।  
@@ -542,6 +611,11 @@ _सर्प बोला—_ राजा युधिष्ठिर! यह 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “नागेंद्र! सत्य, दान, क्षमॆ, शील, अनृश, दम, मत्तु घृणगळु यारल्लि कंडुबरुत्तवॆयो अवनन्ने ब्राह्मणनॆंदु स्मृतिगळु हेळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं दानं क्षमा शीलमानृशंस्यं तपो घृणा।  
@@ -577,6 +651,11 @@ _युधिष्ठिरने कहा—_ नागराज! जिस�
 <details><summary>Ganguli</summary>
 
 And, O serpent, that which should be known is even the supreme Brahma, in which is neither happiness nor misery--and attaining which beings are not affected with misery; what is thy opinion?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्पवे! अवनु सुख मत्तु दुःखगळिगू अतीतवाद, यारन्नु सेरिदरॆ शोकविल्लवो आ ब्रह्मनन्नु तिळिदिरबहुदु. इन्नु एनन्नु केळबयसुत्तीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -619,6 +698,11 @@ And, O serpent, that which should be known is even the supreme Brahma, in which 
 "Yudhishthira said, Those characteristics that are present in a Sudra, do not exist in a Brahmana; nor do those that are in a Brahmana exist in a Sudra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “सत्य मत्तु ब्रह्मवु नाल्कू वर्णदवरिगॆ प्रमाण. शूद्ररू कूड सत्यवंतरागि, दानवंतरागि, अक्रोधरागि, हतोटियल्लिट्टुकॊळ्ळदे, सहनाशीलरागि, मृदुवागि, मत्तु अनुकंपितरागि इरबहुदु युधिष्ठिर!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चातुर्वर्ण्यं प्रमाणं च सत्यं च ब्रह्म चैव हि।  
@@ -652,6 +736,11 @@ _सर्प बोला—_ युधिष्ठिर! सत्य एव�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! तिळिदुकॊळ्ळुवंतहद्दु सुख दुःखगळिगॆ अतीतवादुदु ऎंदु नीनु हेळिदॆयल्ल. आदरॆ यावुदू अवॆरडन्नु बिट्टिल्ल. अंथहुदु इदॆ ऎंदु ननगॆ अन्निसुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -688,6 +777,13 @@ _सर्प बोला—_ युधिष्ठिर! सत्य एव�
 <details><summary>Ganguli</summary>
 
 And a Sudra is not a Sudra by birth alone--nor a Brahmana is Brahmana by birth alone. He, it is said by the wise, in whom are seen those virtues is a Brahmana. And people term him a Sudra in whom those qualities do not exist, even though he be a Brahmana by birth. And again, as for thy assertion that the object to be known (as asserted by me) doth not exist, because nothing exists that is devoid of both (happiness and misery), such indeed is the opinion, O serpent, that nothing exists that is without (them) both. But as in cold, heat doth not exist, nor in heat, cold, so there cannot exist an object in which both (happiness and misery) cannot exist?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “शूद्रन लक्षणगळु ब्राह्मणनल्लि काणुवुदिल्ल. आदरॆ शूद्रनु शूद्रनागिये इरुत्तानॆंदिल्ल मत्तु ब्राह्मणनु ब्राह्मणनागिये इरुत्तानॆंदिल्ल.
+
+सर्पवे! यारल्लि ब्राह्मणन लक्षणगळु काणिसुत्तवॆयो अवने ब्राह्मण ऎंदु स्मृतिगळु हेळुत्तवॆ. यारल्लि अवुगळु कंडुबरुवुदिल्लवो अवरन्नु शूद्ररॆंदु करॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -729,6 +825,11 @@ _युधिष्ठिरने कहा—_ यदि शूद्रमे
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई तिळियुव वस्तुवु इल्लवे इल्ल. याकॆंदरॆ सुख दुःखगळिंद मुक्तवाद यावुदू इल्लवॆंदु नीनु हेळिदॆयल्ल सर्प! इदु निन्न अभिप्राय. आदरॆ शीत मत्तु उष्णद मद्यॆ तण्णगागिरद मत्तु बिसियू आगिरद वस्तुगळु इरुवंतॆ सुख दुःखगळ नडुवॆयू एनो इदॆ. इदु नन्न अभिप्राय सर्पवे! अथवा नीनु एनु अभिप्रायपडुत्तीयॆ?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -783,6 +884,11 @@ _युधिष्ठिरने कहा—_ यदि शूद्रमे
 "The serpent said, 'O king, if thou recognise him as a Brahmana by characteristics, then, O long-lived one, the distinction of caste becometh futile as long as conduct doth not come into play.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “राजन्! नीनु वर्तनॆयिंद ब्राह्मणन्यारॆंदु गुरुतिसुवॆयादरॆ जातियु व्यर्थ. केवल वर्तनॆये साक्षि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि ते वृत्ततो राजन् ब्राह्मणः प्रसमीक्षितः।  
@@ -818,6 +924,11 @@ _सर्प बोला—_ आयुष्मन् नरेश! यदि 
 "Yudhishthira said, 'In human society, O mighty and highly intelligent serpent, it is difficult to ascertain one's caste, because of promiscuous intercourse among the four orders. This is my opinion. Men belonging to all orders (promiscuously) beget offspring upon women of all the orders. And of men, speech, sexual intercourse, birth and death are common.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महासर्पवे! महामते! मनुष्यरल्लि जातियन्नु निर्धरिसुवुदु बहु कष्ट. याकॆंदरॆ संकरदिंद मनुष्यनु ऎल्ल वर्णदवरल्लियू मक्कळन्नु पडॆयुत्तानॆ ऎंदु नन्न अनिसिकॆ. नररल्लि ऎल्लरू ऎल्लरिंदलू मक्कळन्नु पडॆयुत्तारादुदरिंद मातु, मैथुन, जन्म मत्तु मरणगळु ऎल्लरिगू समान.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातिरत्र महासर्प मनुष्यत्वे महामते।  
@@ -848,6 +959,11 @@ _युधिष्ठिरने कहा—_ महासर्प! मह�
 <details><summary>Ganguli</summary>
 
 And to this the Rishis have borne testimony by using as the beginning of a sacrifice such expressions as--of what caste so ever we may be, we celebrate the sacrifice. Therefore, those that are wise have asserted that character is the chief essential requisite.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदु “ये यजामहे” ऎंब ऋषिगळ प्रमाणदल्लियू इदॆ. आदुदरिंद शीलवे प्रधानवॆंदु तत्वदर्शिगळु तिळिदिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -884,6 +1000,11 @@ And to this the Rishis have borne testimony by using as the beginning of a sacri
 The natal ceremony of a person is performed before division of the umbilical cord. His mother then acts as its Savitri and his father officiates as priest.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊक्कळुबळ्ळि कत्तरिसुव मॊदले जातकर्मवन्नु नडॆसुत्तारॆ. अल्लि तायिये सावित्रि मत्तु तंदॆये आचार्यनॆंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राङ्‌नाभिवर्धनात् पुंसो जातकर्म विधीयते।  
@@ -914,6 +1035,13 @@ The natal ceremony of a person is performed before division of the umbilical cor
 <details><summary>Ganguli</summary>
 
 He is considered as a Sudra as long as he is not initiated in the Vedas. Doubts having arisen on this point, O prince; of serpents, Swayambhuba Manu has declared, that the mixed castes are to be regarded as better than the (other) classes, if having gone through the ceremonies of purification, the latter do not conform to the rules of good conduct, O excellent snake!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु वेदगळिंद जनिसुवुदिल्लवो अवनु नडतॆयल्लि शूद्रन सम. इदरल्लि द्वंद्ववाद अभिप्रायविद्दरॆ इदन्नु स्वयंभु मनुवे हेळिद्दानॆ.
+
+नागेंद्र! माडुव कार्यगळ आधारद मेलॆ वर्णगळागिवॆ. वर्तनॆये इल्लदिद्दरॆ अतिदॊड्ड संकरवागुत्तदॆ ऎंदु कंडिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -948,6 +1076,11 @@ He is considered as a Sudra as long as he is not initiated in the Vedas. Doubts 
 <details><summary>Ganguli</summary>
 
 Whosoever now conforms to the rules of pure and virtuous conduct, him have I, ere now, designated as a Brahmana.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भुजगोत्तम! महासर्प! संस्कृत नडतॆयुळ्ळवनन्नु, नानु मॊदले हेळिद हागॆ, ब्राह्मणनॆन्नुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -985,6 +1118,11 @@ Whosoever now conforms to the rules of pure and virtuous conduct, him have I, er
 The serpent replied, 'O Yudhishthira, thou art acquainted with all that is fit to be known and having listened to thy words, how can I (now) eat up thy brother Vrikodara!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “युधिष्ठिर! तिळियबेकाद्दन्नु तिळिदिरुव निन्न मातुगळन्नु केळिद नंतरवू नानु हेगॆ तानॆ निन्न तम्म वृकोदरनन्नु भक्षिसलि?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं विदितवेद्यस्य तव वाक्यं युधिष्ठिर।  
@@ -994,6 +1132,11 @@ The serpent replied, 'O Yudhishthira, thou art acquainted with all that is fit t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _सर्प बोला—_ युधिष्ठिर! तुम जाननेयोग्य सभी बातें जानते हो। मैंने तुम्हारी बात अच्छी तरह सुन ली। अब मैं तुम्हारे भाई भीमसेनको कैसे खा सकता हूँ?॥३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि अजगरपर्वदल्लि युधिष्ठिरसर्पसंवादल्लि नूराऎप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

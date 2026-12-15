@@ -20,6 +20,11 @@ title_full = "007 इन्द्रसभाका वर्णन"
 
 इन्द्रसभाका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+इंद्रसभॆय वर्णनॆ (1-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -38,6 +43,11 @@ title_full = "007 इन्द्रसभाका वर्णन"
 <details><summary>Ganguli</summary>
 
 "Narada said,--the celestial assembly room of Sakra is full of lustre. He hath obtained it as the fruit of his own acts. Possessed of the splendour of the sun, it was built, O scion of the Kuru race, by Sakra himself.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “कौरव्य! तन्न कर्मगळिंद पडॆद शक्रन दिव्य सभॆयु सूर्यप्रभॆय सरिसम कांतियुक्तवागिद्दु स्वयं शक्रनिंद निर्मितगॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -70,6 +80,11 @@ _नारदजी कहते हैं—_ कुरुनन्दन! इ�
 Capable of going everywhere at will, this celestial assembly house is full one hundred and fifty yojanas in length, and hundred yojanas in breadth, and five yojanas in height. Dispelling weakness of age, grief, fatigue, and fear, auspicious and bestowing good fortune, furnished with rooms and seats and adorned with celestial trees, it is delightful in the extreme. There sitteth in that assembly room, O son of Pritha, on an excellent seat, the Lord of celestials, with his wife Sachi endowed with beauty and affluence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इष्टविद्दल्लिगॆ होगबहुदाद आ सभॆयु ऒंदु नूरु योजनॆ अगलवागियू, नूरा ऐवत्तु योजनॆ उद्दवागियू, ऐदु योजनॆ ऎत्तरवागियू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विस्तीर्णा योजनशतं शतमध्यर्धमायता ।  
@@ -98,6 +113,11 @@ Capable of going everywhere at will, this celestial assembly house is full one h
 <details><summary>Ganguli</summary>
 
 Assuming a form incapable of description for its vagueness, with a crown on his head and bright bracelets on the upper arms, attired in robes of pure white and decked with floral wreaths of many hues, there he sitteth with beauty, fame, and glory by his side.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! वृद्धाप्य, शोक मत्तु रोगरहित, निरातंक, मंगळकर, शुभ, कॊठडि मत्तु आसनगळिंद तुंबिद, रम्य, दिव्य वृक्षगळिंद शोभित, सबॆय परमासनदल्लि किरीटि लोहितांग देवेश्वरनु महेंद्राणि शचि मत्तु श्री लक्ष्मियरॊडनॆ मत्तु ह्री, कीर्ति मत्तु द्युतिगळ सहित हॊळॆयुव आकारवन्नु पडॆदु, शुद्ध वस्त्र, बण्णद मालॆगळन्नु धरिसि कुळितिरलु राजन्! मरुतरु, गृहमेधि देवतॆगळु, सिद्धरु, देवर्षिगळु, साध्यरु मत्तु देवगणगळु आ महात्म शतक्रतुवन्नु नित्यवू उपासिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -212,6 +232,11 @@ O monarch, in that assembly by the Marutas in a body, each leading the life of a
 And the Siddhyas, celestial Rishis, the Sadhyas in all, the gods, and Marutas of brilliant complexion and adorned with golden garlands,--all of them in celestial form and decked in ornaments, always wait upon and worship the illustrious chief of the immortals, that mighty represser of all foes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवर दिव्यरूप स्वलंकृत अनुचररु ऎल्लरू महात्म अरिंदम देवराजनन्नु उपासिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सिद्धा देवर्षयश्चैव साध्या देवगणास्तथा।  
@@ -241,6 +266,11 @@ And the Siddhyas, celestial Rishis, the Sadhyas in all, the gods, and Marutas of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थ! हागॆये अमलरू, निष्पापरू, अग्नियंतॆ बॆळगुववरू, तेजस्विगळु, सोमयाजिगळू, विपापिगळू, विगतक्लमरू आद सर्व देवर्षिगळू शक्रन उपासनॆ माडुत्तारॆ: पराशर, पर्वत, सावर्णि, गालव, शंख, लिखित, मुनि गौरशिर, दुर्वास, दीर्घतपस्, याज्ञवल्क्य, भालुकि, उद्दालक, श्वेतकेतु, प्रभु शात्यायन, हविष्मत्, गविष्ठ, पार्थिव हरिश्चंद्र, हृद्य, उदरशांडिल्य, पारशर्य, मत्तु कृषीवल, वातस्कंध, विशाख, विधात, काल, अनंतदंत, त्वष्ट, विश्वकर्म, तुंबुरु, मॊदलाद योनिजरू, अयोनिजरू, वायुभक्षरू, हुताशिनरु ऎल्लरू सर्वलोकगळ ऒडॆय वज्रियन्नु उपासिसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -374,6 +404,13 @@ And Sahadeva, and Sunitha, and Valmiki of great ascetic merit; and Samika of tru
 and Kanwa, and Katyayana, O king, and Gargya, and Kaushika;--all are present there along with the celestial waters and plants; and faith, and intelligence, and the goddess of learning, and wealth, religion, and pleasure; and lightning. O son of Pandu; and the rain-charged clouds, and the winds, and all the loud-sounding forces of heaven; the eastern point, the twenty seven fires conveying the sacrificial butter, Agni and Soma, and the fire of Indra, and Mitra, and Savitri, and Aryaman; Bhaga, Viswa the Sadhyas, the preceptor (Vrihaspati), and also Sukra; and Vishwavasu and Chitrasena, and Sumanas, and also Taruna; the Sacrifices, the gifts to Brahmanas, the planets, and the stars, O Bharata, and the mantras that are uttered in sacrifices--all these are present there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये महातपस्विगळाद सहदेव, सुनीथ, वाल्मीकि, सत्यवंत समीक, सत्यसंगर प्रचेत, मेधातिथि, वामदेव, पुसस्त्य, पुलह, क्रतु, मरुत्त, मरीचि, स्थाणु, महातपस्विगळाद अत्रि, कक्षिवान्, गौतम, आर्क्ष्य, मुनि वैश्वानर, मुनि कालकवृक्षीय, आश्रव्य, हिरण्यद, संवर्त, देवहव्य, मत्तु वीर्यवान् विष्वक्सेन.
+
+पांडव! भारत! दिव्य नदिगळु, औषधगळु, श्रद्धा, मेधा, सरस्वती, धर्म, अर्थ, काम, मिंचु, मळॆय मोडगळु, वायु, गुडुगु, पूर्व दिक्कु, इप्पत्तेळु यज्ञवाहक अग्निगळु - अग्निशोम, इंद्राग्नी, मित्र, सवित्रु, यम, भग, विश्व, साध्य, शुक्र, मंथी, यज्ञ, दक्षिण, ग्रहगळु, सर्व स्तोभगळु, मत्तु यज्ञवन्नु कॊंडॊय्युव ऎल्ल मंत्रगळु अल्लि सेरिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवः सुनीथश्च वाल्मीकिश्च महातपाः।  
@@ -445,6 +482,11 @@ and Kanwa, and Katyayana, O king, and Gargya, and Kaushika;--all are present the
 <details><summary>Ganguli</summary>
 
 And, O King, many Apsaras and Gandharvas, by various kinds of dances and music both instrumental and vocal, and by the practice of auspicious rites, and by the exhibition of many feats of skill, gratify the lord of the celestials--Satakratu--the illustrious slayer of Vala and Vritra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! नृपते! हागॆये अप्सरॆयरु, मनोरम गंधर्वरु विविध नृत्य, वाद्य, गीत, हास्यगळिंद, स्तुति, मंगल स्तुतिगळिंद कर्मगळिंद महात्म विक्रम नृपति देवराज शतक्रतु बलवृत्रनिषूदननन्नु रमिसुत्तिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -544,6 +586,11 @@ And Vrihaspati and Sukra are present there on all occasions.
 These and many other illustrious ascetics of rigid wows, and Bhrigu and the seven Rishis who are equal, O king, unto Brahma himself, come to and leave that assembly house, riding on cars beautiful as the car of Soma, and themselves looking as bright therein as Soma himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व ब्रह्म राजर्षिगळु, सर्व देवर्षिगळु भूषितरागि अग्नियंतॆ बॆळगुत्तिरुव विविध दिव्य विमानगळल्लि ऒळगॆ मत्तु हॊरगॆ होगुत्तिरुत्तारॆ. बृहस्पति शुक्ररु ऒट्टिगे अवनल्लिगॆ होगुत्तिरुत्तारॆ. इवरु मत्तु इन्नू इतर बहळष्टु यतात्म यतव्रतरु चंद्रसंकाशरु सोमनंतॆ प्रियदर्शनरु ब्रह्मन वचनदंतॆ बरुव भृगु मुंताद सपर्षिगळु बंदु होगुत्तिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बृहस्पतिश्च शुक्रश्च नित्यमास्तां हि तत्र वै।  
@@ -571,6 +618,11 @@ These and many other illustrious ascetics of rigid wows, and Bhrigu and the seve
 This, O mighty armed monarch, is the assembly house, called Pushkaramalini, of Indra of a hundred sacrifices that I have seen. Listen now to the account of Yama's assembly house."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! महाराज! अनघ! शतक्रतुविन ई पुष्करमालिनी सभॆयन्नु नानु नोडिदहागॆ हेळिद्देनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एषा सभा मया राजन् दृष्टा पुष्करमालिनी।  
@@ -580,6 +632,11 @@ This, O mighty armed monarch, is the assembly house, called Pushkaramalini, of I
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महाबाहु नरेश! शतक्रतु इन्द्रकी यह कमल-मालाओंसे सुशोभित सभा मैंने अपनी आँखों देखी है। अब यमराजकी सभाका वर्णन सुनो॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि सभापर्वदल्लि सभा पर्वदल्लि इंद्रसभावर्णनॆ ऎन्नुव एळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

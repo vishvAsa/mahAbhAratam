@@ -15,6 +15,11 @@ title_full = "293 राजा अश्वपतिको देवी सा�
 
 राजा अश्वपतिको देवी सावित्रीके वरदानसे सावित्री नामक कन्याकी प्राप्ति तथा सावित्रीका पतिवरणके लिये विभिन्न देशोंमें भ्रमण
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+“महाभागॆ पतिव्रतॆ द्रौपदिय हागिरुव, इदक्कू मॊदलु नीनु नोडिद अथवा केळिद, सीमंतिनि यारादरू इद्दारॆये?” ऎंदु युधिष्ठिरनु केळलु मार्कंडेयनु कुलस्त्रीयर महाभाग्यवॆल्लवन्नू हॊंदिद्द राजकन्यॆ सावित्रिय उपाख्यानवन्नु प्रारंभिसिद्दुदु (1-4). मद्रदेशद राज अश्वपतियु संतानक्कॆ सावित्रियन्नु आराधिसि पुत्रियन्नु पडॆदुदु; सावित्रियॆंदु करॆदुदु (5-24). तेजस्सिनिंद प्रज्वलिसुत्तिद्द सावित्रिगॆ हिंजरिद यारू अवळन्नु वरिसदे इरलु अश्वपतियु मगळिगॆ ताने पतियन्नु हुडुकिकॊंडु बरलु कळुहिसुवुदु (25-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -29,6 +34,11 @@ title_full = "293 राजा अश्वपतिको देवी सा�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “महामुने! नानु द्रुपदात्मजॆय कुरितु ऎष्टु शोकिसुत्तिद्देनो अष्टु नन्न कुरितागली अथवा नन्न ई भ्रातृगळ कुरितागली अथवा कळॆदु होद राज्यद कुरितागली शोकिसुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -55,6 +65,11 @@ _युधिष्ठिर बोले—_ महामुने! इस द�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्यूतदल्लि दुरात्मरिंद कष्टक्कॊळगाद नम्मन्नु पारुमाडिद कृष्णॆयन्नु पुनः जयद्रथनु बलात्कारवागि अपहरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यूते दुरात्मभिः क्लिष्टाः कृष्णया तारिता वयम्।  
@@ -80,6 +95,11 @@ _युधिष्ठिर बोले—_ महामुने! इस द�
 (Pativrata-mahatmya Parva)
 
 "Yudhishthira said, 'O mighty sage, I do not so much grieve for myself or these my brothers or the loss of my kingdom as I do for this daughter of Drupada. When we were afflicted at the game of the dice by those wicked-souled ones, it was Krishna that delivered us. And she was forcibly carried off from the forest by Jayadratha. Hast thou even seen or heard of any chaste and exalted lady that resembleth this daughter of Drupada?'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाभागॆ पतिव्रतॆ द्रुपदात्मजॆय हागिरुव, इदक्कू मॊदलु नीनु नोडिद अथवा केळिद, सीमंतिनि यारादरू इद्दारॆये?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -112,6 +132,11 @@ _युधिष्ठिर बोले—_ महामुने! इस द�
 "Markandeya said, 'Listen, O king, how the exalted merit of chaste ladies, O Yudhishthira, was completely obtained by a princess named Savitri. There was a king among the Madras, who was virtuous and highly pious. And he always ministered unto the Brahmanas, and was high-souled and firm in promise. And he was of subdued senses and given to sacrifices. And he was the foremost of givers, and was able, and beloved by both the citizens and the rural population.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “राजन्! युधिष्ठिर! कुलस्त्रीयर महाभाग्यवॆल्लवन्नू हॊंदिद्द राजकन्यॆ सावित्रिय कुरितु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् कुलस्त्रीणां महाभाग्यं युधिष्ठिर।  
@@ -131,6 +156,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मद्रदल्लि ब्राह्मणर मत्तु शरणर सान्निध्यदल्लिद्द, धर्मात्म, परमधार्मिक, सत्यसंध, जितेंद्रिय राजनिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -155,6 +185,11 @@ _मार्कण्डेयजी बोले—_ राजा युधि
 <details><summary>Ganguli</summary>
 
 And the name of that lord of Earth was Aswapati.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञगळन्नु माडुत्तिद्द, मुंदॆनिंतु दानगळन्नु नीडुत्तिद्द, पौरर मत्तु जानपदर प्रियनागिद्द, सर्वभूतगळ हितदल्लि निरतनागिद्द आ राजन हॆसरु अश्वपति.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -182,6 +217,11 @@ And the name of that lord of Earth was Aswapati.
 And he was intent on the welfare of all beings. And that forgiving (monarch) of truthful speech and subdued senses was without issue. And when he got old, he was stricken with grief at this.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्षमावंतनू, सत्यवन्ने मातनाडुववनू, इंद्रियगळन्नु गॆद्दवनू आद अवनिगॆ मक्कळिरलिल्ल. वयस्सन्नु दाटिद्द अवनिगॆ इदु संतापवन्नु तंदॊदगिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्षमावाननपत्यश्च सत्यवाग् विजितेन्द्रियः ।  
@@ -207,6 +247,11 @@ And he was intent on the welfare of all beings. And that forgiving (monarch) of 
 And with the object of raising offspring, he observed rigid vows and began to live upon frugal fare, having recourse to the Brahmacharya mode of life, and restraining his senses.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मक्कळन्नु हुट्टिसुव सलुवागि अवनु निर्धिष्ठ वेळॆगळल्लि अल्पवे आहारवन्नु सेविसुत्ता, ब्रह्मचारि मत्तु जितेंद्रियनागिद्दु तीव्र नियमगळल्लि तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपत्योत्पादनार्थं च तीव्रं नियममास्थितः।  
@@ -226,6 +271,11 @@ And with the object of raising offspring, he observed rigid vows and began to li
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ राजसत्तमनु प्रतिदिनवू सावित्रिगॆ नूरुसाविर आहुतिगळन्नु नीडुत्तिद्दनु मत्तु दिनद आरनॆ ऒंदु भागदल्लि मात्र अल्प आहारवन्नु तॆगॆदुकॊळ्ळुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -263,6 +313,11 @@ And with the object of raising offspring, he observed rigid vows and began to li
 And that best of kings, (daily) offering ten thousand oblations to the fire, recited Mantras in honour of Savitri and ate temperately at the sixth hour. And he passed eighteen years, practising such vows.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति नियमदल्लिद्दुकॊंडु हदिनॆंटु वर्षगळु कळॆदवु. हदिनॆंटनॆय वर्षवु संपूर्णवागलु सावित्रियु अवन मेलॆ संतुष्टळागिदळु. राजन्! आग स्वरूपिणियु आ नृपनिगॆ काणिसिकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतेन नियमेनासीद् वर्षाण्यष्टादशैव तु।  
@@ -288,6 +343,11 @@ And that best of kings, (daily) offering ten thousand oblations to the fire, rec
 <details><summary>Ganguli</summary>
 
 Then when the eighteen years were full, Savitri was pleased (with him). And O king, issuing with great delight, in embodied form, from the Agnihotra fire, the goddess showed herself to that king. And intent on conferring boons, she spoke these words unto the monarch, 'I have been gratified, O king, with thy Brahmacharya practices, thy purity and self-restraint and observance of vows, and all thy endeavours and veneration! Do thou, O mighty king. O Aswapati, ask for the boon that thou desirest! Thou ought, however, by no means show any disregard for virtue.' Thereat Aswapati said, 'It is with the desire of attaining virtue that I have been engaged in this task.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अग्निहोत्रदिंद ऎद्दुबंदु आ महतान्वितॆ वरदॆयु हर्षदिंद राजनिगॆ हीगॆ हेळिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -323,6 +383,11 @@ Then when the eighteen years were full, Savitri was pleased (with him). And O ki
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“राजन्! निन्न ब्रह्मचर्य, परिशुद्धतॆ, दम, नियम मत्तु सर्वात्मदिंद नन्न मेलिरिसुव भक्तियिंद नानु संतुष्टळागिद्देनॆ. मद्रराज अश्वपते! वरवन्नु केळु. धर्म कर्तव्यगळल्लि ऎंदू प्रमादक्कॊळगागबेड.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -379,6 +444,11 @@ O goddess, may many sons be born unto me worthy of my race!
 If thou art pleased with me, O goddess, I ask for this boon.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अश्वपतियु हेळिदनु: “देवि! मक्कळु बेकॆंब आसॆयिंद नानु ई धर्म समारंभदल्लि तॊडगिद्देनॆ. नन्न कुलवन्नु वृद्धिसुव हलवु पुत्ररन्नु ननगॆ नीडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपत्यार्थः समारम्भः कृतो धर्मेप्सया मया।  
@@ -411,6 +481,11 @@ _अश्वपतिने कहा—_ देवि! मैंने धर�
 The twice-born ones have assured me that great merit lieth in having offspring!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवि! नन्निंद संतृप्तळागिद्दरॆ नानु बयसिद ई वरवन्नु नीडु. द्विजरिगॆ संतानवे परम धर्मवॆंदु हेळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तुष्टासि यदि मे देवि वरमेतं वृणोम्यहम्।  
@@ -436,6 +511,11 @@ The twice-born ones have assured me that great merit lieth in having offspring!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सावित्रियु हेळिदळु: “राजन्! निन्न ई अभिप्रायवन्नु तिळिदु हिंदॆये निनगॆ पुत्ररन्नु नीडुवुदर कुरितु पितामहनल्लि केळिकॊंडिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूर्वमेव मया राजन्नभिप्रायमिमं तव।  
@@ -456,6 +536,11 @@ _सावित्री बोली—_ राजन्! मैंने प�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयंभुवु विहिसिदंतॆ अवन प्रसाददिंद निनगॆ शीघ्रदल्लिये सौम्य तेजस्विनि कन्यॆयु जनिसुवळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रसादाच्चैव तस्मात् ते स्वयम्भुविहिताद् भुवि।  
@@ -475,6 +560,11 @@ _सावित्री बोली—_ राजन्! मैंने प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितु मरुप्रश्नॆयन्नु केळबेड अथवा वादिस बेड. निन्न मेलॆ संतुष्टळागि, पितामहनु विधिसिद्दुदन्नु, निनगॆ हेळुत्तिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -515,6 +605,11 @@ Savitri replied, 'O king, having already learnt this thy intention, I had spoken
 "Markandeya said, 'Having accepted Savitri's words and saying, 'So be it!' the king again gratified her and said, 'May this happen soon!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “सावित्रिय वचनक्कॆ हागॆये आगलॆंदु ऒप्पिकॊंडाग, इदु शीघ्रदल्लिये आगुत्तदॆयॆंदु अवळु अनुग्रहिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेति प्रतिज्ञाय सावित्र्या वचनं नृपः।  
@@ -545,6 +640,11 @@ _मार्कण्डेयजी कहते हैं—_ राजन्
 On Savitri vanishing away, the monarch entered his own city. And that hero began to live in his kingdom, ruling his subjects righteously.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सावित्रियु अंतर्धानगॊळ्ळलु राजनु तन्न अरमनॆगॆ हिंदिरुगिदनु. स्वराज्यदल्लि वासिसि प्रजॆगळन्नु प्रीति-धर्मगळिंद पालिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तर्हितायां सावित्र्यां जगाम स्वपुरं नृपः।  
@@ -570,6 +670,11 @@ On Savitri vanishing away, the monarch entered his own city. And that hero began
 And when some time had elapsed, that king, observant of vows, begat offspring on his eldest queen engaged in the practice of virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवु समयवु कळॆयलु नियतव्रत राजनु धर्मचारिणि हिरिय राणिगॆ गर्भवन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कस्मिंश्चित् तु गते काले स राजा नियतव्रतः।  
@@ -593,6 +698,11 @@ And when some time had elapsed, that king, observant of vows, begat offspring on
 <details><summary>Ganguli</summary>
 
 And then, O bull of the Bharata race, the embryo in the womb of the princess of Malava increased like the lord of stars in the heavens during the lighted fortnight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! राजपुत्रि आ मालवियल्लि गर्भवु अंबरदल्लि शुक्लपक्षदल्लि तारापति चंद्रनंतॆ वर्धिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -631,6 +741,11 @@ And then, O bull of the Bharata race, the embryo in the womb of the princess of 
 And when the time came, she brought forth a daughter furnished with lotus-like eyes. And that best of monarchs, joyfully performed the usual ceremonies on her behalf.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+काल प्राप्तवागलु अवळु राजीवलोचनॆ कन्यॆगॆ जन्मवित्तळु. आग आ नृपतियु संतोषदिंद अवळ ऎल्ल क्रियॆगळन्नू नॆरवेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राप्ते काले तु सुषुवे कन्यां राजीवलोचनाम्।  
@@ -654,6 +769,11 @@ And when the time came, she brought forth a daughter furnished with lotus-like e
 <details><summary>Ganguli</summary>
 
 And as she had been bestowed with delight by the goddess Savitri by virtue of the oblations offered in honour of that goddess, both her father, and the Brahmanas named her Savitri.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सावित्रिय आहुतिगळिंद तृप्तळागि सावित्रियिंद पडॆद अवळिगॆ तंदॆ मत्तु विप्ररु सावित्रि ऎंदे नामकरण माडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -682,6 +802,11 @@ And as she had been bestowed with delight by the goddess Savitri by virtue of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ नृपात्मजॆयु साक्षात् श्रीये अवतरिसिरुवळो ऎन्नुवंतॆ अतीव सुंदरियागि बॆळॆदळु. समयवु कळॆदंतॆ आ कन्यॆयु यौवनावस्थॆगॆ बंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा विग्रहवतीव श्रीर्व्यवर्धत नृपात्मजा।  
@@ -707,6 +832,11 @@ And as she had been bestowed with delight by the goddess Savitri by virtue of th
 And the king's daughter grew like unto Sree herself in an embodied form. And in due time, that damsel attained her puberty. And beholding that graceful maiden of slender waist and ample hips, and resembling a golden image, people thought, 'We have received a goddess.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ सुमध्यमॆ, पृथुश्रोणि, बंगारद पुत्थळियंतिद्द अवळन्नु नोडि जनरु देवकन्यॆये तम्म नडुवॆ बंदिद्दाळो ऎंदु अच्चरि पडुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां सुमध्यां पृथुश्रोणीं प्रतिमां काञ्चनीमिव।  
@@ -730,6 +860,11 @@ And the king's daughter grew like unto Sree herself in an embodied form. And in 
 <details><summary>Ganguli</summary>
 
 And overpowered by her energy, none could wed that girl of eyes like lotus-leaves, and possessed of a burning splendour.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पद्मपलाशाक्षियादरो तेजस्सिनिंद प्रज्वलिसुत्तिरलु अवळ तेजस्सिगॆ हिंजरिद यारू अवळन्नु वरिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -762,6 +897,11 @@ And overpowered by her energy, none could wed that girl of eyes like lotus-leave
 'And it came to pass that once on the occasion of a parva, having fasted and bathed her head, she presented herself before the (family) deity and caused the Brahmanas to offer oblations with due rites to the sacrificial fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ उत्तम दिनदंदु उपवासदिंदिद्दु, तलॆगॆ स्नानमाडि देवतॆगळन्नु पूजिसि अवळु विधिवत्तागि ब्राह्मणरु वाचिसुत्तिरलु अग्नियल्लि आहुतिगळन्नित्तळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथोपोष्य शिरःस्नाता देवतामभिगम्य सा।  
@@ -781,6 +921,11 @@ And overpowered by her energy, none could wed that girl of eyes like lotus-leave
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर सुमनस्कळागि, उळिद प्रसादवन्नु हिडिदु श्रीयंतॆ रूपवतियाद आ देवियु महात्म तंदॆय बळिगॆ होदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -812,6 +957,11 @@ And overpowered by her energy, none could wed that girl of eyes like lotus-leave
 And taking the flowers that had been offered to the god, that lady, beautiful as Sree herself, went to her high-souled sire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु प्रसादवन्नु अवनिगित्तु तंदॆय पादगळिगॆ नमस्करिसि, अंजलीबद्धळागि आ वरारोहॆयु नृपतिय पक्कदल्लि निंतुकॊंडळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साभिवाद्य पितुः पादौ शेषाः पूर्वं निवेद्य च।  
@@ -831,6 +981,11 @@ And taking the flowers that had been offered to the god, that lady, beautiful as
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+यौवनावस्थॆयल्लिरुव तन्न देवरूपिणि मगळन्नु नोडि नृपतियु अवळन्नु केळिकॊंडु इदूवरॆगॆ यारू वररु बरलिल्लवल्ला ऎंदु दुःखिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -868,6 +1023,11 @@ And taking the flowers that had been offered to the god, that lady, beautiful as
 And having reverenced the feet of her father and offering him the flowers she had brought, that maiden of exceeding grace, with joined hands, stood at the side of the king. And seeing his own daughter resembling a celestial damsel arrived at puberty, and unsought by people, the king became sad. And the king said, 'Daughter, the time for bestowing thee is come! Yet none asketh thee. Do thou (therefore) thyself seek for a husband equal to thee in qualities! That person who may be desired by thee should be notified to me. Do thou choose for thy husband as thou listest. I shall bestow thee with deliberation. Do thou, O auspicious one, listen to me as I tell thee the words which I heard recited by the twice-born ones.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हेळिदनु: “पुत्रि! निन्नन्नु कॊडुव कालवु बंदिदॆ. आदरॆ इदूवरॆगॆ यारू निन्नन्नु केळिकॊंडु बंदिल्ल. गुणदल्लि निन्नंतॆये इरुव पतियन्नु नीने इष्टपट्टु आरिसिको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रि प्रदानकालस्ते न च कश्चिद्‌ वृणोति माम्।  
@@ -887,6 +1047,11 @@ _राजा बोले—_ बेटी! अब किसी वरके �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु बयसिद पुरुषन कुरितु नन्नल्लि हेळु. विमर्शिसि नानु निनगिष्टनाद वरनिगॆ निन्नन्नु कॊडुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -918,6 +1083,11 @@ _राजा बोले—_ बेटी! अब किसी वरके �
 The father that doth not bestow his daughter cometh by disgrace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कल्याणी! धर्मशास्त्रगळन्नु ओदि तिळिद द्विजरिंद केळिदुदन्नु नानु निनगॆ हेळुत्तिद्देनॆ. नीनू कूड नानु हेळुत्तिरुव ई मातन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतं हि धर्मशास्त्रेषु पठ्यमानं द्विजातिभिः।  
@@ -937,6 +1107,11 @@ The father that doth not bestow his daughter cometh by disgrace.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वयस्सिगॆ बंदिरुव मगळन्नु कॊडदे इरुव तंदॆयन्नु निंदिसबेकु; मक्कळन्नु पडॆयद पतियन्नु निंदिसबेकु; विधवॆ तायियन्नु नोडिकॊळ्ळद पुत्रनन्नु निंदिसबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -976,6 +1151,11 @@ And the husband that knoweth not his wife in her season meeteth with disgrace. A
 "Markandeya said, 'Having said these words to his daughter and his old counsellors, he instructed the attendants to follow her, saying,--Go!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न ई मातन्नु केळि बेगने पतियन्नु हुडुकु. नानु देवतॆगळ निंदनॆगॊळगागदंतॆ माडु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इदं मे वचनं श्रुत्वा भर्तुरन्वेषणे त्वर।  
@@ -1004,6 +1184,11 @@ And the husband that knoweth not his wife in her season meeteth with disgrace. A
 <details><summary>Ganguli</summary>
 
 Thereat, bashfully bowing down unto her father's feet, the meek maid went out without hesitation, in compliance with the words of her sire.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मार्कंडेयनु हेळिदनु: “मगळिगॆ ई रीति हेळि अवनु वृद्ध मंत्रिगळिगॆ प्रयाणक्कॆ सिद्धतॆयन्नु माडिकॊंडु अवळॊंदिगॆ हॊरडलु आज्ञापिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1038,6 +1223,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नाचिकॊंडु आ मनस्विनियु तंदॆय पादगळिगॆ वंदिसि पितृवचनवन्नु आज्ञॆयॆंदु स्वीकरिसि तक्षणवे हॊरटळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 साभिवाद्य पितुः पादौ व्रीडितेव मनस्विनी।  
@@ -1069,6 +1259,11 @@ _मार्कण्डेयजी कहते हैं—_ युधिष
 And ascending a golden car, she went to the delightful asylum of the royal sages, accompanied by her father's aged counsellors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बंगारद रथदल्लि कुळितु सचिवरिंद सुत्तुवरॆदु रम्य वनगळल्लि राजर्षिगळ तपोवनगळल्लि सुत्तिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सा हैमं रथमास्थाय स्थविरैः सचिवैर्वृता।  
@@ -1088,6 +1283,11 @@ And ascending a golden car, she went to the delightful asylum of the royal sages
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि वृद्धरन्नु गौरविसि अवर पादगळिगॆ वंदिसि क्रमवागि ऎल्ल वनगळिगॆ होदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1114,6 +1314,11 @@ And ascending a golden car, she went to the delightful asylum of the royal sages
 There, O son, worshipping the feet of the aged ones, she gradually began to roam over all the woods. Thus the king's daughter distributing wealth in all sacred regions, ranged the various places belonging to the foremost of the twice-born ones.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सर्व तीर्थगळल्लि धनवन्नु नीडुत्ता आ नृपतात्मजॆयु द्विजमुख्यरिरुव बेरॆ बेरॆ देशगळिगॆ प्रयाण माडिदळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं तीर्थेषु सर्वेषु धनोत्सर्गं नृपात्मजा।  
@@ -1123,6 +1328,11 @@ There, O son, worshipping the feet of the aged ones, she gradually began to roam
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इस प्रकार राजकुमारी सावित्री सभी तीर्थोंमें जाकर श्रेष्ठ ब्राह्मणोंको धनदान करती हुई विभिन्न देशोंमें घूमती फिरी॥४१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि द्रौपदीहरणपर्वदल्लि पतिव्रतामहात्म्यॆयल्लि सावित्र्युपाख्यानदल्लि इन्नूराऎप्पत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

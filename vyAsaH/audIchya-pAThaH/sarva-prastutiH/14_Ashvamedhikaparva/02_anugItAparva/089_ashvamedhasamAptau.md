@@ -14,6 +14,11 @@ title_full = "089 युधिष्ठिरका ब्राह्मणो�
 
 युधिष्ठिरका ब्राह्मणोंको दक्षिणा देना और राजाओंको भेंट देकर विदा करना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अश्वद आलंभन (1-5). युधिष्ठिरन दान (6-28). यज्ञसमाप्ति (29-41).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "089 युधिष्ठिरका ब्राह्मणो�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ द्विजातिय द्विजसत्तमरु अन्य पशुगळन्नु विधिवत्तागि होममाडिद नंतर आ तुरगवन्नु आलंभन माडिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -58,6 +68,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Having cooked, according to due rites, the other excellent animals that were sacrificed, the priests then sacrificed, agreeably to the injunctions of the scriptures, that steed (which had wandered over the whole world). After cutting that horse into pieces, conformably to scriptural directions, they caused Draupadi of great intelligence, who was possessed of the three requisites of mantras, things, and devotion, to sit near the divided animal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर याजकर्षभरु विधिवत्तागि तुरगवन्नु संज्ञापिसि अदर बळि मूरु कलॆगळिंद युक्तळाद मनस्विनी द्रुपदात्मजॆयन्नु कुळ्ळिरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -97,6 +112,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The Brahmanas then with cool minds, taking up the marrow of that steed, cooked it duly, O chief of Bharata's race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! शास्त्रोक्तवागि कुदुरॆय वपॆयन्नु तॆगॆदु अव्यग्र द्विजर्षभरु शास्त्रानुसारवागि बेयिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उद्‌धृत्य तु वपां तस्य यथाशास्त्रं द्विजातयः ॥ ३ ॥  
@@ -122,6 +142,11 @@ The Brahmanas then with cool minds, taking up the marrow of that steed, cooked i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनंतर समस्त पापगळन्नू कळॆयुव आ वपॆय हॊगॆय वासनॆयन्नु अनुजरॊंदिगॆ धर्मराजनु आघ्राणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -152,6 +177,11 @@ The Brahmanas then with cool minds, taking up the marrow of that steed, cooked i
 <details><summary>Ganguli</summary>
 
 King Yudhishthira the just, with all his younger brothers, then smelled, agreeably to the scriptures, the smoke, capable of cleansing one from every sin, of the marrow that was thus cooked. The remaining limbs, O king, of that horse, were poured into the fire by the sixteen sacrificial priests possessed of great wisdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! कुदुरॆय उळिद अंगगळन्नु ऎल्लवन्नू हदिनारु धीर ऋत्विजरु अग्नियल्लि होममाडिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -190,6 +220,11 @@ King Yudhishthira the just, with all his younger brothers, then smelled, agreeab
 Having thus completed the sacrifice of that monarch, who was endued with the energy of Sakra himself, the illustrious Vyasa with his disciples eulogised the king greatly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शक्रतेजस्सिनिंद कूडिद्द राजन आ यज्ञवन्नु संस्थापिसि शिष्यरॊंदिगॆ भगवान् व्यासनु नृपनिगॆ अभ्युदयपूर्वक आशीर्वादगळन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्थाप्यैवं तस्य राज्ञस्तं यज्ञं शक्रतेजसः ॥ ६ ॥  
@@ -226,6 +261,11 @@ Having thus completed the sacrifice of that monarch, who was endued with the ene
 Then Yudhishthira gave away unto the Brahmanas a thousand crores of golden nishkas, and unto Vyasa he gave away the whole Earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग युधिष्ठिरनु यथाविधियागि सदस्यरिगॆ सहस्र कोटि सुवर्णनाण्यगळन्नु मत्तु व्यासनिगॆ इडी वसुंधरॆयन्नु दानमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो युधिष्ठिरः प्रादाद् ब्राह्मणेभ्ये यथाविधि ॥ ७ ॥  
@@ -255,6 +295,11 @@ Then Yudhishthira gave away unto the Brahmanas a thousand crores of golden nishk
 <details><summary>Ganguli</summary>
 
 Satyavati's son Vyasa, having accepted the Earth, addressed that foremost one of Bharata's race, viz., king Yudhishthira the just, and said, 'O best of kings, the Earth which thou hast given me I return unto thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! धरॆयन्नु स्वीकरिसि सत्यवतीसुत व्यासनु भरतश्रेष्ठ धर्मात्म युधिष्ठिरनिगॆ इंतॆंदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -293,6 +338,11 @@ Satyavati's son Vyasa, having accepted the Earth, addressed that foremost one of
 Do thou give me the purchasing value, for Brahmanas are desirous of wealth (and have no use with the Earth).'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“राजसत्तम! निन्न ई पृथ्वियन्नु निन्नल्लिये इडुत्तेनॆ. इदर बॆलॆयन्नु नीनु ननगॆ कॊडु. ब्राह्मणरु धनार्थिगळल्लवे?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वसुधा भवतस्त्वेषा संन्यस्ता राजसत्तम ॥ ९ ॥  
@@ -322,6 +372,11 @@ Do thou give me the purchasing value, for Brahmanas are desirous of wealth (and 
 <details><summary>Ganguli</summary>
 
 The high-souled Yudhishthira of great intelligence staying with his brothers in the midst of the kings invited to his sacrifice, said unto those Brahmanas, The 'Dakshina ordained in the scriptures for the great Horse-sacrifice is the Earth.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महात्म राजर मध्यदल्लि सहोदररॊंदिगिद्द धीमान् महामनस्वि युधिष्ठिरनु आ विप्ररिगॆ उत्तरिसिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -357,6 +412,17 @@ The high-souled Yudhishthira of great intelligence staying with his brothers in 
 <details><summary>Ganguli</summary>
 
 Hence, I have given away unto the sacrificial priests the Earth conquered by Arjuna. Ye foremost of Brahmanas, I shall enter the woods. Do ye divide the Earth among yourselves. Indeed, do you divide the Earth into four parts according to what is done in the Chaturhotra sacrifice. Ye best of regenerate ones I do not desire to appropriate what now belongs to the Brahmanas. Even this, ye learned Brahmanas, has been the intention always cherished by myself and my brothers.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अश्वमेध महायज्ञदल्लि पृथ्वियन्ने दक्षिणॆयन्नागि कॊडबेकॆंब विधियिदॆ. अर्जुननु गॆद्द इदन्नु नानु ऋत्विजरिगॆ नीडुत्तिद्देनॆ.
+
+विप्रेंद्ररे! नानिन्नु वनवन्नु प्रवेशिसुत्तेनॆ. ई महियन्नु नीवु विभजिसिकॊळ्ळिरि. चातुर्होत्र[^bmr_14_091_91_1]द प्रमाणदंतॆ पृथ्वियन्नु नाल्कु भागगळन्नागि माडिकॊळ्ळि.
+
+[^bmr_14_091_91_1]: अध्वर्यु, उद्गात्र, होतृ मत्तु ब्रह्मरूपवाद नाल्करिंद नडॆयुव यागवे चातुर्होत्र यज्ञ. ऒंदॊंदु गुंपिनल्लि नाल्कु नाल्कु जन ऋत्विजरु. ऒट्टु हदिनारु मंदि. अवरल्लि प्रधानरु ब्रह्मा, अध्वर्यु, होतृ, मत्तु उद्गात्र. इवरल्लि दक्षिणॆय विभजनक्रमद वर्णनॆयु वेददल्लि हेळल्पट्टिदॆ.
+
+मुनिसत्तमरे! अनघरे! ब्राह्मणराद निम्म स्वत्तन्नु तॆगॆदुकॊळ्ळलु नानु इष्टपडुवुदिल्ल. नन्न सहोदरर मतवू नित्यवू इदे आगिदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -398,6 +464,11 @@ Hence, I have given away unto the sacrificial priests the Earth conquered by Arj
 When the king said these words, his brothers and Draupadi also said, 'Yes, it is even so.' Great was the sensation created by this announcement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु हीगॆ हेळलु सहोदररु मत्तु द्रौपदियू “इदु हीगॆये सरि” ऎंदु हेळिदरु. अदु रोमांचकारियागित्तु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तवति तस्मिंस्तु भ्रातरो द्रौपदी च सा ॥ १४ ॥  
@@ -429,6 +500,11 @@ When the king said these words, his brothers and Draupadi also said, 'Yes, it is
 Then, O Bharata, an invisible voice was heard in the welkin, saying,--'Excellent, Excellent!' The murmurs also of crowds of Brahmanas as they spoke arose.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग अंतरिक्षदल्लि “साधु! साधु!” ऎंब मातू केळिबंदितु. हागॆये द्विजसंघगळ प्रशंसॆय ध्वनिगळू केळिबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्तरिक्षे वागासीत् साधु साध्विति भारत ॥ १५ ॥  
@@ -458,6 +534,11 @@ Then, O Bharata, an invisible voice was heard in the welkin, saying,--'Excellent
 <details><summary>Ganguli</summary>
 
 The Island-born Krishna, highly applauding him, once more addressed Yudhishthira, in the presence of the Brahmanas, saying, 'The Earth has been given by thee to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अदन्नु गौरविसि विप्रर मध्यदल्लि मुनि द्वैपायननु पुनः युधिष्ठिरनिगॆ हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -493,6 +574,11 @@ I, however, give her back to thee. Do thou give unto these Brahmanas gold.
 Let the Earth be thine.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“ननगॆ नीनु भूमियन्नु कॊट्टिरुवॆ. अदन्ने नानु निनगॆ वहिसिकॊडुत्तिद्देनॆ. द्विजातियरिगॆ भूमिय प्रत्याम्नायवागि सुवर्णवन्नु नीडु. भूमियु निन्न अधिकारदल्लिये इरलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दत्तैषा भवता मह्यं तां ते प्रतिददाम्यहम् ॥ १७ ॥  
@@ -522,6 +608,11 @@ Let the Earth be thine.'
 <details><summary>Ganguli</summary>
 
 Then Vasudeva, addressing king Yudhishthira the just, said, 'It behoveth thee to do as thou art bid by the illustrious Vyasa.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वासुदेवनु धर्मराज युधिष्ठिरनिगॆ “भगवान् व्यासनु हेळिदंतॆये माडबेकु!” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -555,6 +646,11 @@ Then Vasudeva, addressing king Yudhishthira the just, said, 'It behoveth thee to
 Thus addressed, the foremost one of Kuru's race, along with all his brothers, became glad of soul, and gave away millions of golden coins, in fact, trebling the Dakshina ordained for the Horse-sacrifice.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनु हीगॆ हेळलु कुरुश्रेष्ठ युधिष्ठिरनु प्रीतात्मनागि सहोदररॊंदिगॆ मूरु क्रतुगळिगॆ आगुवष्टु कोटि कोटिगट्टलॆ दक्षिणॆगळन्नु नीडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स कुरुश्रेष्ठः प्रीतात्मा भ्रातृभिः सह ॥ १९ ॥  
@@ -584,6 +680,11 @@ Thus addressed, the foremost one of Kuru's race, along with all his brothers, be
 <details><summary>Ganguli</summary>
 
 No other king will be able to accomplish what the Kuru king accomplished on that occasion after the manner of Marutta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“मरुत्तनन्ने अनुसरिसि नराधिप कुरुसिंहनु माडिदुदन्नु ई लोकदल्लि बेरॆ यारू माडुवुदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -617,6 +718,11 @@ No other king will be able to accomplish what the Kuru king accomplished on that
 Accepting that wealth, the Island-born sage, Krishna, of great learning, gave it unto the sacrificial priests, dividing it into four parts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ द्रव्यवन्नु स्वीकरिसिद प्रभु कृष्णद्वैपायननु अदन्नु ऋत्विजरिगॆ नीडिदरु. आ विद्वानरु अदन्नु नाल्कु भागगळन्नागि विभागिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्य तु तद् रत्नं कृष्णद्वैपायनो मुनिः ॥ २१ ॥  
@@ -646,6 +752,11 @@ Accepting that wealth, the Island-born sage, Krishna, of great learning, gave it
 <details><summary>Ganguli</summary>
 
 Having paid that wealth as the price of the Earth, Yudhishthira, cleansed of his sins and assured of Heaven rejoiced with his brothers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथ्विय बॆलॆयन्नु हिरण्यरूपदल्लि नीडि सहोदररॊंदिगॆ युधिष्ठिरनु पापगळन्नु तॊळॆदुकॊंडु स्वर्गवन्ने जयिसि आनंदिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -679,6 +790,11 @@ Having paid that wealth as the price of the Earth, Yudhishthira, cleansed of his
 The sacrificial priests, having got that unlimited quantity of wealth, distributed it among the Brahmanas gladly and according to the desire of each recipient.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋत्विजरु आ सुवर्णराशियन्नु पडॆदु उत्साहविद्दंतॆ यथाबलवागि द्विजातियरल्लि हंचिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ऋत्विजस्तमपर्यन्तं सुवर्णनिचयं तथा ॥ २३ ॥  
@@ -709,6 +825,11 @@ The sacrificial priests, having got that unlimited quantity of wealth, distribut
 <details><summary>Ganguli</summary>
 
 The Brahmanas also divided amongst themselves, agreeably to Yudhishthira's permission, the diverse ornaments of gold that were in the sacrificial compound, including the triumphal arches, the stakes, the jars, and diverse kinds of vessels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यज्ञवाटियल्लि इद्द एनॆल्ल हिरण्य, भूषण, तोरण, यूप, घट, पात्रॆ मत्तु ऎल्लवन्नू यथेष्टवागि द्विजरु, युधिष्ठिरन अप्पणॆयंतॆ, तम्मल्लि विभजिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -745,6 +866,11 @@ The Brahmanas also divided amongst themselves, agreeably to Yudhishthira's permi
 After the Brahmanas had taken as much as they desired, the wealth that remained was taken away by Kshatriyas and Vaisyas and Sudras and diverse tribes of Mlechechas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर हागॆये अल्लिद्द क्षत्रियरु, वैश्यरु, शूद्ररु मत्तु अन्य म्लेच्छजातियवरु ब्राह्मणरिगॆ धनवन्नित्तरु. आ समयदल्लि आगाग महा सुवर्णवन्नु दानमाडलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनन्तरं द्विजातिभ्यः क्षत्रिया जह्रिरे वसु।  
@@ -775,6 +901,11 @@ After the Brahmanas had taken as much as they desired, the wealth that remained 
 Thus gratified with presents by king Yudhishthira of great intelligence, the Brahmanas, filled with joy, returned to their respective abodes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महात्म धर्मराजन आ ऐश्वर्यदिंद तृप्तराद ब्राह्मणरॆल्लरू मुदितरागि तम्म तम्म मनॆगळिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्ते ब्राह्मणाः सर्वे मुदिता जग्मुरालयान्।  
@@ -798,6 +929,11 @@ Thus gratified with presents by king Yudhishthira of great intelligence, the Bra
 <details><summary>Ganguli</summary>
 
 The holy and illustrious Vyasa respectfully presented his own share, which was very large, of that gold unto Kunti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाद्युति भगवान् व्यासनु तन्न भागक्कॆ बंदिद्द महा हिरण्यराशियन्नु आदरदिंद कुंतिगॆ नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -825,6 +961,11 @@ The holy and illustrious Vyasa respectfully presented his own share, which was v
 Receiving that gift of affection from her father-in-law, Pritha became glad of heart and devoted it to the accomplishment of diverge acts of merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मावनिंद प्रीतिपूर्वकवागि पडॆद आ महाधनवन्नु पृथॆयु प्रीतिमनस्सिनिंद जनरिगॆ पुण्यवागुव कार्यगळन्नु माडिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्वशुरात् प्रीतिदायं तं प्राप्य सा प्रीतमानसा।  
@@ -848,6 +989,11 @@ Receiving that gift of affection from her father-in-law, Pritha became glad of h
 <details><summary>Ganguli</summary>
 
 King Yudhishthira, having bathed at the conclusion of his sacrifice and become cleansed of all his sins, shone in the midst of his brothers, honoured by all, like the chief of the celestials in the midst of the denizens of Heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवभृतस्नानगैदु पापगळन्नु कळॆदुकॊंडु सहोदररॊंदिगॆ राजा युधिष्ठिरनु देवतॆगळिंद सेविसल्पट्ट महेंद्रनंतॆ शोभिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -875,6 +1021,11 @@ King Yudhishthira, having bathed at the conclusion of his sacrifice and become c
 The sons of Pandu, surrounded by the assembled kings, looked as beautiful, O king, as the planets in the midst of the stars.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! बंदु सेरिद्द महीपालरिंद सुत्तुवरॆयल्पट्ट पांडवरू कूड ग्रहगळिंद सुत्तुवरॆयल्पट्ट तारागणगळंतॆ शोभिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवाश्च महीपालैः समेतैरभिसंवृताः ।  
@@ -898,6 +1049,11 @@ The sons of Pandu, surrounded by the assembled kings, looked as beautiful, O kin
 <details><summary>Ganguli</summary>
 
 Unto those kings they made presents of various jewels and gems, and elephants and horses and ornaments of gold, and female slaves and cloths and large measures of gold.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग युधिष्ठिरनु राजरिगॆ कूड विविध रत्नगळन्नू, आनॆ-कुदुरॆगळ अलंकारगळन्नू, स्त्रीयरन्नू, कांचन-वस्त्रगळन्नू नीडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -925,6 +1081,11 @@ Unto those kings they made presents of various jewels and gems, and elephants an
 Indeed, Pritha's son by distributing that untold wealth among the invited monarchs, shone, O king, like Vaisravana, the lord of treasures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॊनॆयिल्लद आ धनराशियन्नु दानवन्नागित्त राजा पार्थनु पार्थिवमंडलदल्लि वैश्रवण कुबेरनंतॆ शोभिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तद् धनौघमपर्यन्तं पार्थः पार्थिवमण्डले।  
@@ -948,6 +1109,11 @@ Indeed, Pritha's son by distributing that untold wealth among the invited monarc
 <details><summary>Ganguli</summary>
 
 Summoning next the heroic king Vabhruvahana, Yudhishthira gave unto him diverse kinds of wealth in profusion and gave him permission to return home.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये वीर राज बभ्रुवाहननन्नु करॆयिसि अवनिगॆ विपुल वित्तवन्नित्तनु. आग अवनु तन्न मनॆगॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -975,6 +1141,11 @@ Summoning next the heroic king Vabhruvahana, Yudhishthira gave unto him diverse 
 The son of Pandu, for gratifying his sister Dussala, established her infant grandson in his paternal kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिवर्षभ! दुःशलॆय मॊम्मग आ बालकनन्नु अवन तंदॆय स्वराज्यक्के राजनन्नागि अभिषेकिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुःशलायाश्च तं पौत्रं बालकं भरतर्षभ।  
@@ -998,6 +1169,11 @@ The son of Pandu, for gratifying his sister Dussala, established her infant gran
 <details><summary>Ganguli</summary>
 
 The Kuru king Yudhishthira, having a full control over his senses, then dismissed the assembled kings all of whom had been properly classed and honoured by him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संयमि कुरुराज युधिष्ठिरनु आ ऎल्ल राजरन्नू प्रत्येकवागि पूजिसि कळुहिसिकॊट्टनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1056,6 +1232,13 @@ The illustrious son of Pandu, that chastiser of foes, then duly worshipped the h
 Assisted by his brothers, he then dismissed them for returning to Dwaraka. Even thus was celebrated that sacrifice of king Yudhishthira the just, which was distinguished by a profuse abundance of food and wealth and jewels and gems, and oceans of wines of different kinds. There were lakes whose mire consisted of ghee, and mountains of food. There were also, O chief of Bharata's race, miry rivers made of drinks having the six kinds of taste.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ बहळ अन्न-धन-रत्नगळ राशिगळिद्द मत्तु सुरॆ-मैरेयगळ सागरगळिद्द आ यज्ञवु नडॆयितु.
+
+भरतर्षभ! अल्लि तुप्पवे कॆसराद सरोवरगळू, अनेक पर्वतगळंतिद्द अन्नगळ राशिगळू, कॆसरिल्लद रसगळ कालुवॆगळू इद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं बभूव यज्ञः स धर्मराजस्य धीमतः।  
@@ -1088,6 +1271,11 @@ Assisted by his brothers, he then dismissed them for returning to Dwaraka. Even 
 Of men employed in making and eating the sweetmeats called Khandavaragas, and of animals slain for food, there was no end. The vast space abounded with men inebriated with wine, and with young ladies filled with joy. The extensive grounds constantly echoed with the sounds of drums and the blare of conches. With all these, the sacrifice became exceedingly delightful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि भक्ष्य-भोज्यगळन्नु माडुववर, ऊटमाडि ऎंदु हेळुववर, मत्तु पशुगळन्नु वधिसुत्तिद्दवर कॊनॆये काणुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भक्ष्यखाण्डवरागाणां क्रियतां भुज्यतां तथा।  
@@ -1113,6 +1301,11 @@ Of men employed in making and eating the sweetmeats called Khandavaragas, and of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तोन्मत्तरागि आनंदिसुत्तिद्द, हाडुत्तिद्द युवती जनरिंद, मृदंग-शंख शब्धगळिंद अदु मनोरमवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मत्तप्रमत्तमुदितं सुप्रीतयुवतीजनम् ।  
@@ -1137,6 +1330,11 @@ Of men employed in making and eating the sweetmeats called Khandavaragas, and of
 <details><summary>Ganguli</summary>
 
 'Let agreeable things be given away,'--'Let agreeable food be eaten,'--these were the sounds that were repeatedly heard day and night in that sacrifice. It was like a great festival, full of rejoicing and contented men. People of diverse realms speak of that sacrifice to this day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“कॊडि! भोजन माडि!” ऎंब कूगुगळु हगलु-रात्रिगळू अल्लि केळिबरुत्तिद्दवु. आ महोत्सवक्कॆ बंदिद्द नाना देशनिवासि जनरु अत्यंत हर्षितरागि अदर कुरिते मातनाडिकॊळ्ळुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1171,6 +1369,11 @@ Of men employed in making and eating the sweetmeats called Khandavaragas, and of
 Having showered wealth in torrents, and diverse objects of desire, and jewels and gems, and drinks of various kinds, the foremost one of Bharata's race, cleansed of all his sins, and his purpose fulfilled, entered his capital. '"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धन मत्तु बयसिद रत्नधनगळ धारॆगळन्ने मळॆयागि सुरिसिद आ भरतश्रेष्ठनु पापगळन्नु कळॆदुकॊंडु कृतार्थनागि पुरवन्नु प्रवेशिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वर्षित्वा धनधाराभिः कामै रत्नै रसैस्तथा।  
@@ -1180,6 +1383,11 @@ Having showered wealth in torrents, and diverse objects of desire, and jewels an
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतश्रेष्ठ राजा युधिष्ठिरने उस यज्ञमें धनकी मूसलाधार वर्षा की। सब प्रकारकी कामनाओं, रत्नों और रसोंकी भी वर्षा की। इस प्रकार पापरहित और कृतार्थ होकर उन्होंने अपने नगरमें प्रवेश किया॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अश्वमेधसमाप्ति ऎन्नुव तॊंभत्तॊंदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

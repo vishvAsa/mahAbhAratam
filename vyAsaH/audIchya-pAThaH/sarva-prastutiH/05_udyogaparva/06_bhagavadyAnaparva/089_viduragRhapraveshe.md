@@ -14,6 +14,11 @@ title_full = "089 श्रीकृष्णका स्वागत, धृ�
 
 श्रीकृष्णका स्वागत, धृतराष्ट्र तथा विदुरके घरोंपर उनका आतिथ्य
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु हस्तिनापुरवन्नु प्रवेशिसि धृतराष्ट्रनन्नु मत्तु इतर राजरन्नु भेटियादुदु (1-21). अनंतर विदुरन मनॆगॆ नडॆदुदु (22-26).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "089 श्रीकृष्णका स्वागत, धृ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “कृष्णनादरो बॆळिग्गॆ ऎद्दु आह्नीकवन्नॆल्ल पूरैसि, ब्राह्मणरिंद अनुज्ञॆयन्नु पडॆदु नगरद कडॆ प्रयाणिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Rising up (from his bed) at day-dawn, Krishna went through his morning rites, and taking leave of the Bharatas, set out for the city (of the Kurus). Ana all the inhabitants of Vrikasthala, bidding farewell unto that mighty one of long arms while he was about to depart, all returned to their homes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! हॊरट आ महाबाहुवुवन्नु बीळ्कॊंडु वृकस्थल निवासिगळॆल्लरू हिंदिरुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं प्रयान्तं महाबाहुमनुज्ञाप्य महाबलम्।  
@@ -82,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 And all the Dhartarashtras except Duryodhana, attired in excellent robes, and with Bhishma, Drona, Kripa, and others, went out to meet him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननन्नु बिट्टु ऎल्ल धार्तराष्ट्ररू, भीष्म, द्रोण, कृप मॊदलादवरू स्वलंकृतरागि अवनन्नु भेटिमाडलु हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -109,6 +129,11 @@ And all the Dhartarashtras except Duryodhana, attired in excellent robes, and wi
 And the citizens by thousands, O king, on cars of diverse kinds, and many on foot, also came out, desirous of beholding Hrishikesa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! बहळ मंदि पौररू कूड बहुविधद यानगळ मेलॆ मत्तु इतररु काल्नडुगॆयल्लि, हृषीकेशनन्नु नोडलु हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पौराश्च बहुला राजन् हृषीकेशं दिदृक्षवः।  
@@ -134,6 +159,11 @@ And the citizens by thousands, O king, on cars of diverse kinds, and many on foo
 And meeting on the way Bhishma of spotless deed, and Drona, and Dhritarashtra's sons, he entered the city, surrounded by them all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारियल्लि अक्लिष्टकर्मि भीष्म, द्रोण, मत्तु धार्तराष्ट्ररन्नु भेटि माडि अवरिंद सुत्तुवरॆदु नगरक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स वै पथि समागम्य भीष्मेणाक्लिष्टकर्मणा।  
@@ -153,6 +183,11 @@ And meeting on the way Bhishma of spotless deed, and Drona, and Dhritarashtra's 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णन सम्मानार्थवागि नगरवु सुंदरवागि अलंकरिसल्पट्टित्तु. राजमार्गगळन्नु बहुविधद रत्नगळिंद अलंकरिसलागित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +212,11 @@ And meeting on the way Bhishma of spotless deed, and Drona, and Dhritarashtra's 
 <details><summary>Ganguli</summary>
 
 And in honour of Krishna, the city was beautifully adorned, and the principal streets were decorated with diverse jewels and gems. And, O king, O bull of the Bharata race, on that occasion no one,--man, woman, or child,--remained in doors, so eager were the citizens for beholding Vasudeva.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भरतर्षभ! आग वासुदेवनन्नु नोडुव इच्छॆयिंद याव स्त्रीयू, वृद्धनू, शिशुवू, यावुदे मनॆय ऒळगॆ इद्दिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -204,6 +244,11 @@ And in honour of Krishna, the city was beautifully adorned, and the principal st
 And all the citizens came out and lined the streets and bent their heads down to the ground singing eulogies in his honour, O king, when Hrishikesa entered the city and passed through it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हृषीकेशनु प्रवेशिसुवाग राज मार्गगळल्लि बहुसंख्यॆगळल्लि नररु निंतु नॆलवन्नु नोडुत्ता अवनन्नु गौरविसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजमार्गे नरास्तस्मिन् संस्तुवन्त्यवनिं गताः।  
@@ -227,6 +272,11 @@ And all the citizens came out and lined the streets and bent their heads down to
 <details><summary>Ganguli</summary>
 
 And substantial mansions, filled with high-born ladies, seemed to be on the point of falling down on the ground in consequence of their living weight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎत्तरद मनॆगळ गच्चुगळु बहु संख्यॆगळ वरस्त्रीयर भारदिंद कुसिदु बीळुत्तवॆयो ऎंबंतॆ तोरुत्तिद्दवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +304,11 @@ And substantial mansions, filled with high-born ladies, seemed to be on the poin
 And although Vasudeva's steeds were endued with great speed, yet they moved very slowly through that dense mass of human beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवन कुदुरॆगळु अति वेगदल्लि चलिसबहुदागिद्दरू, मनुष्यरिंद तुंबिहोगिद्द राजमार्गदल्लि तम्म वेगवन्नु कळॆदुकॊंडवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा च गतिमन्तस्ते वासुदेवस्य वाजिनः।  
@@ -277,6 +332,11 @@ And although Vasudeva's steeds were endued with great speed, yet they moved very
 <details><summary>Ganguli</summary>
 
 And that lotus-eyed grinder of foes then entered Dhritarashtra's ash-coloured palace which was enriched with numerous buildings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुंडरीकाक्ष शत्रुकर्शननु उप प्रासादगळिंद शोभिसुत्तिद्द धृतराष्ट्रन बूदुबण्णद अरमनॆयन्नु प्रवेशिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -310,6 +370,11 @@ And that lotus-eyed grinder of foes then entered Dhritarashtra's ash-coloured pa
 And having passed through the first three chambers of the palace, that chastiser of foes, Kesava, came upon the royal son of Vichitravirya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ राजगृहद मूरु कक्षॆगळन्नु दाटि अरिंदम केशवनु राज वैचित्रवीर्यन बळि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिस्रः कक्ष्या व्यतिक्रम्य केशवो राजवेश्मनः।  
@@ -329,6 +394,11 @@ And having passed through the first three chambers of the palace, that chastiser
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दाशार्हनु आगमिसुत्तिद्दंतॆ प्रज्ञाचक्षु नरेश्वरनु महायशराद द्रोण-भीष्मादिगळॊंदिगॆ मेलॆद्दु निंतनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -353,6 +423,11 @@ And having passed through the first three chambers of the palace, that chastiser
 <details><summary>Ganguli</summary>
 
 And upon that son of Dasarha's race approaching his presence, the blind monarch of great fame stood up along with Drona and Bhishma, Kripa and Somadatta, and king Vahlika also,--all stood up for honouring Janardana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कृप, सोमदत्त, मत्तु महाराज बाह्लिक ऎल्लरू जनार्दननन्नु गौरविसुत्ता आसनगळिंद मेलॆद्दु निंतरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -380,6 +455,11 @@ And upon that son of Dasarha's race approaching his presence, the blind monarch 
 And the Vrishni hero, having approached king Dhritarashtra of great fame, worshipped him and Bhishma with proper words and without losing any time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वार्ष्णेयनु यशस्वि राज धृतराष्ट्रनन्नू भीष्मनन्नू समीपिसि पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो राजानमासाद्य धृतराष्ट्रं यशस्विनम्।  
@@ -403,6 +483,11 @@ And the Vrishni hero, having approached king Dhritarashtra of great fame, worshi
 <details><summary>Ganguli</summary>
 
 And having offered that worship unto them according to established usage, Madhava the slayer of Madhu, greeted the other kings according to their seniority in years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदन माधवनु धर्मानुसारवागि, वयस्सिगॆ तक्कंतॆ अल्लिरुव राजरन्नु भेटिमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -430,6 +515,11 @@ And having offered that worship unto them according to established usage, Madhav
 And Janardana then accosted the illustrious Drona and his son, and Vahlika, and Kripa, and Somadatta.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग पुत्रनॊंदिगॆ द्रोण, यशस्वि बाह्लीक, कृप मत्तु सोमदत्तरन्नु भेटिमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ द्रोणं सबाह्लीकं सपुत्रं च यशस्विनम्।  
@@ -453,6 +543,11 @@ And Janardana then accosted the illustrious Drona and his son, and Vahlika, and 
 <details><summary>Ganguli</summary>
 
 And there in that chamber Jay a spacious seat of beautiful workmanship, made of gold and set with jewels.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिद्द दॊड्डदाद गट्टियाद कांचनदिंद माडल्पट्ट आसनदल्लि धृतराष्ट्रन शासनदंतॆ अच्युतनु कुळितुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +580,11 @@ And there in that chamber Jay a spacious seat of beautiful workmanship, made of 
 And at Dhritarashtra's request, Achyuta took that seat; and the priests of Dhritarashtra duly offered Janardana a cow, honey and curds and water.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धृतराष्ट्रन पुरोहितरु जनार्दननिगॆ यथान्यायवागि गोवु, मधुपर्क मत्तु नीरन्नु नीडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ गां मधुपर्कं चाप्युदकं च जनार्दने।  
@@ -508,6 +608,11 @@ And at Dhritarashtra's request, Achyuta took that seat; and the priests of Dhrit
 <details><summary>Ganguli</summary>
 
 And after the rites of hospitality were over, Govinda remained there for a while, surrounded by the Kurus, laughing and jesting with them according to their relationship with him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आतिथ्यवाद नंतर गोविंदनु ऎल्ल कुरुगळिंद सुत्तुवरॆयल्पट्टु नगुत्ता ऎल्लरॊडनॆ व्यवहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -540,6 +645,11 @@ And after the rites of hospitality were over, Govinda remained there for a while
 And that illustrious grinder of foes, honoured and worshipped by Dhritarashtra, came out with the king's permission.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनिंद अर्चितनागि, महायशरिंद पूजितनागि आ अरिंदमनु राजन अनुमतियन्नु पडॆदु बीळ्कॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽर्चितो धृतराष्ट्रेण पूजितश्च महायशाः।  
@@ -565,6 +675,11 @@ And that illustrious grinder of foes, honoured and worshipped by Dhritarashtra, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यथान्यायवागि कुरुसंसदियल्लि कुरुगळॊंदिगॆ कलॆतु माधवनु विदुरन रम्य वसतियकडॆ नडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तैः समेत्य यथान्यायं कुरुभिः कुरुसंसदि।  
@@ -588,6 +703,11 @@ And that illustrious grinder of foes, honoured and worshipped by Dhritarashtra, 
 <details><summary>Ganguli</summary>
 
 And Madhava having duly greeted all the Kurus in their assembly, then went to the delightful abode of Vidura; and Vidura, having approached Janardana of Dasarha's race thus arrived at his abode, worshipped him with every auspicious and desirable offering.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विदुरनु सर्व कल्याणगळिंद जनार्दननन्नु स्वागतिसि दाशार्हनिगॆ बेकादुदॆल्लवन्नू तंदिट्टु अर्चिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,6 +760,11 @@ And he said, 'What use, O lotus-eyed one, in telling thee of the joy I feel at t
 And after the hospitable reception was over, Vidura, conversant with all the principles of morality, enquired of Govinda, the slayer of Madhu, about the welfare of Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गोविंदनिगॆ आतिथ्यवन्नु पूरैसि सर्वधर्मविदु विदुरनु मधुसूदननिगॆ पांडुपुत्रर कुशलद कुरितु प्रश्निसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतातिथ्यं तु गोविन्दं विदुरः सर्वधर्मवित्।  
@@ -667,6 +792,11 @@ And after the hospitable reception was over, Vidura, conversant with all the pri
 And that scion of Dasarha's race, that chief of the Vrishnis, unto whom the past and the future were as the present, knowing that Vidura was loved by the Pandavas and friendly towards them, and learned, and firm in morality, and honest, and harbouring no wrath (against the Pandavas), and wise, began to tell him everything in detail about the doings of the sons of Pandu.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग तन्न प्रीतिय गॆळॆय, विदुष, बुद्धिसत्तम, धर्मनित्य, दोषगळिल्लद धीमंत क्षत्तनिगॆ ऎल्लवन्नु प्रत्यक्षवागि कंडिरुव दाशार्हनु पांडवरु नडॆसिदुदन्नु ऎल्लवन्नू सविस्तारवागि हेळिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीयमाणस्य सुहृदो विदुरो बुद्धिसत्तमः।  
@@ -678,6 +808,11 @@ And that scion of Dasarha's race, that chief of the Vrishnis, unto whom the past
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 विदुरजी बुद्धिमानोंमें श्रेष्ठ थे। सब कुछ प्रत्यक्ष देखनेवाले श्रीकृष्णने सदा धर्ममें ही तत्पर रहनेवाले, रोषशून्य प्रेमी सुहृद् बुद्धिमान् विदुरसे पाण्डवोंकी सारी चेष्टाएँ विस्तारपूर्वक कह सुनायीं॥२६-२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि धृतराष्ट्रन गृहप्रवेशद पूर्वकवागि श्रीकृष्णनु विदुरन गृहप्रवेशिसिदुदु ऎन्नुव ऎंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

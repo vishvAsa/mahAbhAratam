@@ -15,6 +15,11 @@ title_full = "106 कालकवृक्षीय मुनिका विद
 
 कालकवृक्षीय मुनिका विदेहराज तथा कोसलराजकुमारमें मेल कराना और विदेहराजका कोसलराजको अपना जामाता बना लेना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कालकवृक्षीयनु कोसलराजनिगॆ विदेहराजनन्नु भेटि माडिसिदुदु; विदेहराजनु कोसलराजनन्नु तन्न अळियनन्नागि माडिकॊंडिदुदु (1-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "106 कालकवृक्षीय मुनिका विद
 <details><summary>Ganguli</summary>
 
 "The king said, 'I do not desire, O Brahmana, to support life by deceit or fraud. I do not desire wealth, however great, which is to be earned by unrighteous means. At the very outset of our present discourse I excepted these means.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजपुत्रनु हेळिदनु: “ब्रह्मन्! नानु मोसदिंद मत्तु दंभदिंद जीविसलु इच्छिसुवुदिल्ल. अधर्मवन्नु बळसि ननगॆ महा संपत्ते दॊरॆयुव हागिद्दरू अदन्नु नानु बयसुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -60,6 +70,11 @@ _राजाने कहा—_ ब्रह्मन्! मैं कपट 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भगवन्! ई ऎल्ल दुर्गुणगळन्नू मॊदले नानु परित्यजिसिद्देनॆ. यारू नन्न मेलॆ शंकिसद हागॆ इरुवंतह मत्तु यावुदरिंद ऎल्लवक्कू हितवागुवुदो अदर कुरितु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरस्तादेव भगवन् मयैतदपवर्जितम् ।  
@@ -83,6 +98,11 @@ _राजाने कहा—_ ब्रह्मन्! मैं कपट 
 <details><summary>Ganguli</summary>
 
 By the adoption of only such means as would not lead to censure, of such means as would benefit me in every respect, by practising only such acts as are not harmful in their consequences, I desire to live in this world.. I am incapable of adopting these ways that thou pointest out to me. Indeed, these instructions do not become thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अहिंसा धर्मवन्ने आश्रयिसि लोकदल्लि जीविसिरलु बयसुत्तिरुव नानु नीवु हेळिदंतॆ माडलारॆ. इंतह अधर्ममार्गगळन्नु उपदेशिसुवुदू निन्नंथवरिगॆ तक्कुदल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -115,6 +135,11 @@ By the adoption of only such means as would not lead to censure, of such means a
 "The sage said, 'These words, O Kshatriya, that thou speakest indicate thee to be possessed of righteous feelings. Indeed, thou art righteous in disposition and understanding, O thou of great experience. I shall strive for the good of you both, viz., for thyself and him. I shall cause a union, eternal and incapable of breach, to be brought about between thee and that king. Who is there that would not like to have a minister like thee that art born of noble race, that abstainest from all acts of unrighteousness and cruelty, that art possessed of great learning, and that art well versed in the art of government and of conciliating all persons? I say this because, O Kshatriya, though divested of kingdom and plunged into great misery, thou still desirest to live adopting a behaviour that is righteous.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनियु हेळिदनु: “क्षत्रियनाडुवंतॆ निन्न गुणसंपन्नतॆगॆ अनुरूपवागिये मातनाडिरुवॆ. स्वभावतः नीनु गुणसंपन्ननागिद्दीयॆ. बुद्धियिंद नीनु अद्भुतवन्नु कंडिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपपन्नस्त्वमेतेन यथा क्षत्रिय भाषसे।  
@@ -134,6 +159,11 @@ _मुनिने कहा—_ राजकुमार! तुम जैस�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु मत्तु विदेहराज इब्बर हितार्थवागि नानीगले प्रयत्निसुत्तेनॆ. निम्मिब्बर नडुवॆ शाश्वतवाद मत्तु बिट्टुहोगद संबंधवन्नु कल्पिसुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -163,6 +193,11 @@ _मुनिने कहा—_ राजकुमार! तुम जैस�
 <details><summary>Ganguli</summary>
 
 The ruler of the Videhas, firmly adhering to truth, will come to my abode soon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नंथह उत्तम कुलप्रसूत, दयाळु, विद्वांस, राज्यव्यवहारगळल्लि कोविदनन्नु यारु ताने अमात्यनन्नागि माडिकॊळ्ळुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -195,6 +230,11 @@ The ruler of the Videhas, firmly adhering to truth, will come to my abode soon.
 Without doubt, he will do what I will urge to do.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज्यवन्नु कळॆदुकॊंडु महा व्यसनदल्लि सिलुकिरुव नीनु दयापूर्णवाद क्षत्रिय वृत्तियिंद जीविसलु बयसुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यस्त्वं प्रच्यावितो राज्याद् व्यसनं चोत्तमं गतः।  
@@ -219,6 +259,11 @@ Without doubt, he will do what I will urge to do.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! सत्यसंगर वैदेहनु नन्न आश्रमक्कॆ बरुववनिद्दानॆ. नानु हेळिदंतॆये अवनु माडुत्तानॆ ऎन्नुवुदरल्लि संशयविल्ल.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -249,6 +294,11 @@ Without doubt, he will do what I will urge to do.'
 "Bhishma continued, "The sage, after this, inviting the ruler of the Videhas, said these words unto him: 'This personage is of royal birth. I know his very heart.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अनंतर मुनियु वैदेहनन्नु करॆदु हेळिदनु: “इवनु राजकुलदल्लि हुट्टिदवनु. इवन आंतरिक व्यवहारगळॆल्लवू ननगॆ तिळिदिवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत आहूय वैदेहं मुनिर्वचनमब्रवीत्।  
@@ -268,6 +318,11 @@ Without doubt, he will do what I will urge to do.'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कन्नडियंतॆ इवनु शुद्धात्मनु. शरदृतुविन चंद्रनंतॆ इद्दानॆ. नन्निंद सर्वप्रकारदल्लियू परीक्षिसल्पट्ट इवनल्लि स्वल्पवू दोषवन्नु नानु काणुत्तिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -294,6 +349,11 @@ Without doubt, he will do what I will urge to do.'
 His soul is as pure as the surface of mirror or the disc of the autumnal moon. He has been examined by me in every way. I do not see any fault in him. Let there be friendship between him and thee. Do thou repose confidence on him as on myself. A king who is without a (competent) minister cannot govern his kingdom even for three days.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनॊंदिगॆ निन्न संधियागबेकु. नन्नल्लि इट्टिरुव विश्वासवन्ने अवनल्लियू नीनु इडबेकु. अमित्रहन्! अमात्यनिल्लदे राज्यशासनवन्नु माडलु शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन ते संधिरेवास्तु विश्वसास्मिन् यथा मयि।  
@@ -317,6 +377,11 @@ His soul is as pure as the surface of mirror or the disc of the autumnal moon. H
 <details><summary>Ganguli</summary>
 
 The minister should be courageous as also possessed of great intelligence. By these two qualities one may conquer both the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमात्यनु शूरनू बुद्धिसंपन्नन्नू आगिरबेकु. अंथवरिंदले राजनु भयपडबेकु मत्तु अंथवनन्नु नोडि राज्यदल्लि बळसबेकु. लोकदल्लि धर्मात्मरिगॆ इवरल्लदे बेरॆ यारु गति?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -369,6 +434,11 @@ The minister should be courageous as also possessed of great intelligence. By th
 Behold, O king, these two qualities are necessary for ruling a kingdom.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई राजपुत्रनु कृतात्मनु. संतर मार्गदल्लि नडॆयुववनु. धर्मवन्ने प्रधानवन्नागिट्टुकॊंडु इवनन्नु सन्मानपूर्वकवागि नियमिसिकॊंडरॆ इवनु निन्न सेवॆमाडि निन्न शत्रुगळ महासेनॆयन्नु स्वाधीपडिसिकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुसंगृहीतस्त्वेवैष त्वया धर्मपुरोगमः ।  
@@ -399,6 +469,11 @@ Behold, O king, these two qualities are necessary for ruling a kingdom.
 Righteous kings have no such refuge as a minister possessed of such attributes. The high-souled person is of royal descent. He walketh along, the path of the righteous. This one who always keeps righteousness in view has been a valuable acquisition. If treated by thee with honour, he will reduce all thy foes to subjection. If he engages in battle with thee, he will do what as a Kshatriya he should do. Indeed, if after the manner of his sires and grandsires he fights for conquering thee, it will be thy duty to fight him, observant as thou art of the Kshatriya duty of conquering antagonists.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदु वेळॆ इवनु तन्न पितृ-पितामहर राज्यद सलुवागि युद्धदल्लि निन्नन्नु गॆल्लुव इच्छॆयिंद निन्नॊडनॆ युद्धवन्नु माडिदरू अदु क्षत्रियनाद इवन स्वकर्मवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यद्ययं प्रतियुद्ध्येत् त्वां स्वकर्म क्षत्रियस्य तत्।  
@@ -418,6 +493,11 @@ Righteous kings have no such refuge as a minister possessed of such attributes. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैदेह! गॆल्लुव व्रतवन्ने कैगॊंडिरुव नीनू कूड इवनॊडनॆ युद्धमाडबहुदु. आदरॆ नन्न नियोगदंतॆ युद्धमाडदे इवनन्नु निन्न वशदल्लि तॆगॆदुको.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -442,6 +522,11 @@ Righteous kings have no such refuge as a minister possessed of such attributes. 
 <details><summary>Ganguli</summary>
 
 Without engaging in battle, however, do thou, at my command, employ him under thee from desire of benefiting thyself. Cast thy eyes on righteousness, giving up covetousness that is improper. It behoveth thee not to abandon the duties of thy order from lust or desire of battle.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+असांप्रत धर्मवन्नु त्यजिसि धर्मद मेलॆ दृष्टियन्निडु. कामदिंदागली द्रोहदिंदागली स्वधर्मवन्नु त्यजिसबारदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -472,6 +557,11 @@ Without engaging in battle, however, do thou, at my command, employ him under th
 <details><summary>Ganguli</summary>
 
 Victory O sire, is not certain. Defeat also is not certain. Remembering this, peace should be made with an enemy by giving him food and other articles of enjoyment. One may see victory and defeat in his own case. They that seek to exterminate a foe are sometimes exterminated themselves in course of their efforts.' Thus addressed, king Janaka, properly saluting and honouring that bull among Brahmanas who deserved every honour, replied unto him, saying, 'Thou art of great learning and great wisdom.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! निरंतर जयवू इरुवुदिल्ल. निरंतर पराजयवू इरुवुदिल्ल. इतररन्नु जयिसि अवर संपत्तन्नु उपभोगिसुवंतॆ राजनादवनु इतररिगू तन्न संपत्तन्नु हंचिकॊडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +600,11 @@ Victory O sire, is not certain. Defeat also is not certain. Remembering this, pe
 That which thou hast said from desire of benefiting us, is certainly advantageous for both of us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जय-अपजय ऎरडन्नू तन्नल्लिये कंडुकॊळ्ळबेकु. मगू! सर्ववन्नू अपहरिसिदवनिगॆ सर्ववू अपहृतवागुव भयविरुत्तदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मन्यपि च संदृश्यावुभौ जयपराजयौ।  
@@ -529,6 +624,11 @@ That which thou hast said from desire of benefiting us, is certainly advantageou
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळिद पूजार्हनू मान्यनू आद आ ब्राह्मणर्षभनन्नु पूजिसि सत्करिसि विदेहराजनु उत्तरिसिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -555,6 +655,11 @@ That which thou hast said from desire of benefiting us, is certainly advantageou
 Such a course of conduct is highly beneficial (to us).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञनु आडुव, बहुश्रुतनु आडुव मत्तु श्रेयस्सन्नु बयसुववरु हेळुव मातुगळन्ने नीनू आडिद्दीयॆ. नीनु हेळिदंतॆ नाविब्बरू माडुवुदु सरियागिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा ब्रूयान्महाप्राज्ञो यथा ब्रूयान्महाश्रुतः।  
@@ -578,6 +683,11 @@ Such a course of conduct is highly beneficial (to us).
 <details><summary>Ganguli</summary>
 
 I have no hesitation in saying this.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हेळिदंतॆये माडुत्तेनॆ. इदे ननगॆ परम श्रेयस्करवादुदु. इदरल्लि विचारमाडुवुदेनू इल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -607,6 +717,15 @@ I have no hesitation in saying this.
 The ruler of Videha then, addressing the prince of Kosala, said these words: 'In observance of Kshatriya duties as also with aid of Policy, I have conquered the world. I have, however, O best of kings, been conquered by thee with thy good qualities. Without cherishing any sense of humiliation (if thou remainest by my side), live thou with me as a victor. I honour thy intelligence, and I honour thy prowess. I do not disregard thee, saying that I have conquered thee. On the other hand, live thou with me as a victor. Honoured duly by me, O king, thou wilt go to my abode. Both the kings then worshipped that Brahmana, and trusting each other, proceeded to the capital of Mithila. The ruler of the Videhas, causing the prince of Kosala to enter his abode, honoured him, who deserved every honour, with offerings of water to wash his feet, honey and curds and the usual articles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर वैदेहनु कौशल्यनन्नु करॆदु ई मातन्नाडिदनु: “धर्म, नीति मत्तु बलगळिंद नानु गॆद्दिद्देनॆ. [^bmr_12_107_107_1]
+
+[^bmr_12_107_107_1]: लोकश्च (भारत दर्शन).
+
+पार्थिवसत्तम! आदरॆ ईग नीनु निन्न आत्मगुणगळिंदले नन्नन्नु गॆद्दिरुवॆ. आदुदरिंद नीनु सोतवनॆंदु तिळियदे गॆद्दवनंतॆये नडॆदुको.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कौसल्यमाहूय मैथिलो वाक्यमब्रवीत्।  
@@ -633,6 +752,11 @@ The ruler of Videha then, addressing the prince of Kosala, said these words: 'In
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न बुद्धियन्नु अपमानिसुवुदिल्ल. निन्न पौरुषवन्नू अपमानिसुवुदिल्ल. नाने गॆद्दवनॆंदु निन्नन्नु अपमानिसुवुदिल्ल. नीनु गॆद्दवनंतॆये व्यवहरिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -665,6 +789,11 @@ The ruler of Videha then, addressing the prince of Kosala, said these words: 'In
 King Janaka also bestowed upon his guest his own daughter and diverse kinds of gems and jewels.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! यथावत्तागि पूजितनागि नीनु नन्न मनॆगॆ आगमिसु.” अनंतर अवरिब्बरू विप्रनन्नु संपूजिसि परस्परररल्लि विश्वासवन्निट्टु अरमनॆगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथावत् पूजितो राजन् गृहं गन्तासि मे भृशम्।  
@@ -692,6 +821,11 @@ This (the establishment of peace) is the high duty of kings; victory and defeat 
 [^g12_12_106_3_n1]: Jitavat is explained by Nilakantha as prapta jaya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वैदेहनु कौसल्यनन्नु तन्न मनॆगॆ करॆदुकॊंडु होगि पाद्य-अर्घ्य-मधुपर्कगळिंद आ पूजार्हनन्नु पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वैदेहस्त्वथ कौसल्यं प्रवेश्य गृहमञ्जसा।  
@@ -712,6 +846,11 @@ This (the establishment of peace) is the high duty of kings; victory and defeat 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मत्तु अवनिगॆ तन्न मगळन्नू विविध रत्नगळन्नू नीडिदनु. जयापजयगळल्लि इदे राजर परम धर्मवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ददौ दुहितरं चास्मै रत्नानि विविधानि च।  
@@ -721,6 +860,11 @@ This (the establishment of peace) is the high duty of kings; victory and defeat 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् उनके साथ अपनी पुत्रीका विवाह कर दिया और दहेजमें नाना प्रकारके रत्न भेंट किये। यही राजाओंका परम धर्म है, जय और पराजय तो अनित्य हैं॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि शांति पर्वदल्लि राजधर्मपर्वदल्लि कालकवृक्षीय ऎन्नुव नूराएळने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -14,6 +14,11 @@ title_full = "266 महर्षि गौतम और चिरकारी�
 
 महर्षि गौतम और चिरकारीका उपाख्यान—दीर्घकालतक सोच-विचारकर कार्य करनेकी प्रशंसा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+महर्षि गौतम मत्तु अवन मग चिरकारिय उपाख्यान (1-75)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "266 महर्षि गौतम और चिरकारी�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'Thou, O grandsire, art our highest preceptor in the matter of all acts that are difficult of accomplishment (in consequence of the commands of superiors on the one hand and the cruelty that is involved in them on the other). I ask, how should one judge of an act in respect of either one's obligation to do it or of abstaining from it? Is it to be judged speedily or with delay?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सर्वथा दुर्गम परिस्थितियल्लि माडबेकादुदन्नु हेगॆ माडबेकु? हिंदॆ मुंदॆ नोडदे औचित्यवन्नु परीक्षिसहोगदॆ माडबेके अथवा युक्तायुक्ततॆयन्नु विवेचिसि सावकाशवागि कार्य माडबेके? नीने नमगॆ परम गुरुवु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ पितामह! आप �
 "Bhishma said, 'In this connection is cited the old story of what occurred with respect to Chirakarin born in the race of Angirasa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ हिंदॆ आंगिरस कुलदल्लि हुट्टिद चिरकारियु हेगॆ नडॆदुकॊंडनु ऎंब पुरातन इतिहासवन्नु उदाहरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -87,6 +102,11 @@ _भीष्मजीने कहा—_ बेटा! इस विषयम�
 <details><summary>Ganguli</summary>
 
 Twice blessed be the man that reflects long before he acts. One that reflects long before he acts is certainly possessed of great intelligence. Such a man never offends in respect of any act.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवन कार्यविधानवन्नु नोडि अवन तंदॆये अवनन्नु हीगॆ प्रशंसिसिद्दनु: “चिरकारी! निनगॆ मंगळवागलि! चिरकारी! निनगॆ शुभवागलि! चिरकारियु मेधावियु मत्तु अवनु कर्मगळल्लि ऎंदू तप्पन्नु माडुवुदिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ Twice blessed be the man that reflects long before he acts. One that reflects lo
 There was once a man of great wisdom, of the name of Chirakarin, who was the son of Gautama. Reflecting for a long time upon every consideration connected with proposed acts, he used to do all he had to do. He came to be called by the name of Chirakarin because he used to reflect long upon all matters, to remain awake for a long time, to sleep for a long time, and to take a long time in setting himself to the accomplishment of such acts as he accomplished.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ चिरकारियु गौतमन मगनागिद्दनु. अवनु ऎल्ल कार्यगळन्नू अवुगळिंदुंटागुव परिणामगळ सहित चॆन्नागि विमर्शिसिद नंतरवे निधानवागि युक्तकार्यगळन्नु माडुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरकारी महाप्राज्ञो गौतमस्याभवत् सुतः।  
@@ -133,6 +158,11 @@ There was once a man of great wisdom, of the name of Chirakarin, who was the son
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु यावुदे विषयदल्लागली बहळ काल विचार माडुत्तिद्दनु. बहळ समयदवरॆगू ऎच्चरवागिये इरुत्तिद्दनु. मलगिदनॆंदरॆ बहळ हॊत्तिनवरॆगू निद्रिसुत्तिद्दनु. बहळ सावकाशवागि अवनु ऎल्ल कॆलसगळन्नू पूरैसुत्तिद्दनु. इदरिंदागि अवनन्नु ऎल्लरू “चिरकारि” ऎंदु करॆयुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -159,6 +189,11 @@ There was once a man of great wisdom, of the name of Chirakarin, who was the son
 The clamour of being an idle man stuck to him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीर्घदर्शिगळल्लद अल्पबुद्धिय जनरु अवनन्नु मंदस्वभावदवनॆंदू, दुर्बुद्धियवनॆंदू करॆयुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलसग्रहणं प्राप्तो दुर्मेधावी तथोच्यते।  
@@ -178,6 +213,11 @@ The clamour of being an idle man stuck to him.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ तन्न पत्नियु माडिद व्यभिचारदिंद कुपितनाद गौतमनु तन्न इतर मक्कळन्नु बिट्टु चिरकारिगॆ “निन्न जननियन्नु संहरिसु!” ऎंदु आज्ञापिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +271,11 @@ On a certain occasion, witnessing an act of great fault in his wife, the sire Ga
 Having after a long while assented to it, saying, 'So be it,' Chirakarin, in consequence of his very nature, and owing to his habit of never accomplishing any act without long reflection, began to think for a long while (upon the propriety or otherwise of what he was commanded by his sire to do).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वभावतः निधानियागिद्द चिरकारिकनु बहळ हॊत्तिन नंतर हागॆये आगलि ऎंदनु. तंदॆय आज्ञॆयन्नु विमर्शिसि बहळ समयदवरॆगॆ चिरकारियु चिंतिसतॊडगिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथेति चिरेणोक्त्वा स्वभावाच्चिरकारिकः।  
@@ -254,6 +299,11 @@ Having after a long while assented to it, saying, 'So be it,' Chirakarin, in con
 <details><summary>Ganguli</summary>
 
 How shall I obey the command of my sire and yet how avoid slaying my mother?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“तंदॆय आज्ञॆयन्नु हेगॆ पालिसलि? तायियन्नु हेगॆ कॊल्लदे इरलि? कॆट्टवनंतॆ ई धर्मसंकटदल्लि मुळुगिहोगिरुव नानु हेगॆ मेलेळबहुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -281,6 +331,11 @@ How shall I obey the command of my sire and yet how avoid slaying my mother?
 How shall I avoid sinking, like a wicked person, into sin in this situation in which contradictory obligations are dragging me into opposite directions? Obedience to the commands of the sire constitutes the highest merit. The protection of the mother again is a clear duty. The status of a son is fraught with dependence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय आज्ञॆयन्नु पालिसुवुदु परम धर्मवु. तायियन्नु रक्षिसुवुदु स्वधर्मवु. पुत्रत्ववु स्वतंत्रवादुदल्ल. ईग नानु ननगॆ अधर्मदिंद पीडॆयागदंतॆ एनु माडबहुदु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितुराज्ञा परो धर्मः स्वधर्मो मातृरक्षणम्।  
@@ -300,6 +355,11 @@ How shall I avoid sinking, like a wicked person, into sin in this situation in w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीयन्नु अदरल्लू तायियन्नु कॊंदु यारु ताने सुखियागिरबल्लनु? हागॆये तंदॆय आज्ञॆयन्नु परिपालिसदे इरुव यारु ताने समाजदल्लि गौरववन्नु पडॆदुकॊळ्ळबल्लनु?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +386,11 @@ How shall I avoid sinking, like a wicked person, into sin in this situation in w
 How shall I avoid being afflicted by sin? Who is there that can be happy after having slain a woman, especially his mother? Who again can obtain prosperity and fame by disregarding his own sire? Regard for the sire's behest is obligatory.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय आज्ञॆयन्नु तिरस्करिसदिरुवुदु युक्तवादुदु. मातृरक्षणॆयन्नु माडबेकु. इवॆरडू युक्तवागिरुवाग इवॆरडन्नू उल्लंघिसदिरलु हेगॆ साध्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनवज्ञा पितुर्युक्ता धारणं मातृरक्षणम्।  
@@ -345,6 +410,11 @@ How shall I avoid being afflicted by sin? Who is there that can be happy after h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆयादवनु तन्न शील, सदाचार, कुल मत्तु गोत्रगळन्नु रक्षिसुव सलुवागिये तन्न पत्निय गर्भदल्लि तन्नन्ने रेतस्सिन रूपदल्लि निक्षेपिसुत्तानॆ मत्तु पुत्ररूपदल्लि हॊरबरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -369,6 +439,11 @@ How shall I avoid being afflicted by sin? Who is there that can be happy after h
 <details><summary>Ganguli</summary>
 
 The protection of my mother is equally a duty.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु तायियिंदलू मत्तु तंदॆयिंदलू पुत्ररूपदल्लि जन्मताळिद्देनॆ. नन्न हुट्टिगॆ तायि-तंदॆगळिब्बरू कारणरॆंदु तिळिदुकॊंडिद्देनॆ. आदरू तंदॆय आज्ञॆयन्नु अनादरणॆमाडदंतह मत्तु तायियन्नु रक्षिसुवंतह विशेषज्ञानवु इन्नू ननगेकॆ उंटागिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -396,6 +471,11 @@ The protection of my mother is equally a duty.
 How shall I so frame my conduct that both obligations may be discharged?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जातकर्मद समयदल्लि “आत्मा वै पुत्रनामासि” ऎंदु हेळुवुदू मत्तु उपनयनद समयदल्लि “आचार्यदेवो भव।   आपोशान।   कर्म कुरु” ऎंदु मुंतागि आज्ञॆमाडुवुदू – इवुगळु तंदॆये अत्यधिकनादवनॆंब निश्चयवन्नु साकष्टु दृढीकरिसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जातकर्मणि यत् प्राह पिता यच्चोपकर्मणि।  
@@ -415,6 +495,11 @@ How shall I so frame my conduct that both obligations may be discharged?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆयु भरण-पोषणादिगळन्नु माडुवुदरिंदलू ऒळ्ळॆय शिक्षणवन्नु कॊडिसुवुदरिंदलू पुत्रनिगॆ प्रधान गुरुवे आगुत्तानॆ. अवनु धर्मद साक्षात् स्वरूपने हौदु. तंदॆयु हेळिद्दुदु धर्मवे आगुत्तदॆ. वेदगळल्लियू इदु निश्चितवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -443,6 +528,11 @@ The father places his own self within the mother's womb and takes birth as the s
 The words uttered by the sire while performing the initial rite after birth, and those that were uttered by him on the occasion of the subsidiary rite (after the return from the preceptor's abode) are sufficient (evidence) for settling the reverence due to him and indeed, confirm the reverence actually paid to him. In consequence of his bringing up the son and instructing him, the sire is the son's foremost of superiors and the highest religion. The very Vedas lay it down as certain that the son should regard what the sire says as his highest duty. Unto the sire the son is only a source of joy. Unto the son, however, the sire is all in all. The body and all else that the son owns have the sire alone for their giver.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆगॆ मगनु प्रीतिस्वरूपनागिरुत्तानॆ. पुत्रनिगॆ तंदॆयु सर्वस्ववागिरुत्तानॆ. तंदॆयादवनु मात्र मगनिगॆ शरीरवे मॊदलाद कॊडबहुदादवुगळॆल्लवन्नू कॊडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतिमात्रं पितुः पुत्रः सर्वं पुत्रस्य वै पिता।  
@@ -468,6 +558,11 @@ The words uttered by the sire while performing the initial rite after birth, and
 Hence, the behests of the sire should be obeyed without ever questioning them in the least. The very sins of one that obeys one's sire are cleansed (by such obedience). The sire is the giver of all articles of food, of instructions in the Vedas, and of all other knowledge regarding the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद तंदॆय मातन्नु नडॆसिकॊडले बेकु. अदरल्लि एनू विचारमाडबारदु. तंदॆय मातन्नु माडिकॊट्टवरु पातकरागिद्दरू पावनरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मात् पितुर्वचः कार्यं न विचार्यं कदाचन।  
@@ -491,6 +586,11 @@ Hence, the behests of the sire should be obeyed without ever questioning them in
 <details><summary>Ganguli</summary>
 
 (Prior to the son's birth) the sire is the performer of such rites as Garbhadhana and Simantonnayana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भोग, भाग्य, प्रसवन, सर्वलोकनिदर्शन, गर्भाधान-पुंसवन-सीमंतोन्नयनवे मॊदलाद संस्कारगळल्लियू तंदॆये प्रभुवागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +624,11 @@ Hence, the behests of the sire should be obeyed without ever questioning them in
 The sire is religion.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆये स्वर्ग. तंदॆये धर्म. तंदॆये परम तपस्सु. तंदॆयु प्रीतनादरॆ समस्त देवतॆगळू प्रीतरागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता धर्मः पिता स्वर्गः पिता हि परमं तपः।  
@@ -543,6 +648,13 @@ The sire is religion.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषन पितनु हेळिद ऎल्लवू अवनिगॆ आशीर्वादवागुत्तदॆ. तंदॆयु अभिनंदिसिदरॆ अवनु माडिद सर्वपापगळू एनू माडलारवु. [^bmr_12_258_258_1]
+
+[^bmr_12_258_258_1]: परुषं प्राह यत्पिता।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -567,6 +679,13 @@ The sire is religion.
 <details><summary>Ganguli</summary>
 
 The sire is heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हूवु तॊट्टिनिंद कळचि कॆळगॆ बीळुत्तदॆ. हण्णु बळ्ळियिंद बीळुत्तदॆ. आदरॆ यावुदे कष्टसमयदल्लियू तंदॆयु सुतनन्नु तन्न स्नेहदिंद बिडुवुदिल्ल. [^bmr_12_258_258_2]
+
+[^bmr_12_258_258_2]: वृक्षात् (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +713,11 @@ The sire is heaven.
 The sire is the highest penance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ नानु पुत्रनिगॆ तंदॆय मेलॆ इरबेकागिरुव गौरवद कुरितु योचिसिद्दायितु. तंदॆय स्थानवु चिक्कदेनल्ल. ईग तायिय कुरितु विचार माडुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् विचिन्तितं तावत् पुत्रस्य पितृगौरवम्।  
@@ -613,6 +737,15 @@ The sire is the highest penance.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आरणियु अग्नियन्नु हुट्टिसलु हेगॆ कारणवो हागॆ ननगॆ ई पांचभौतिक मर्त्यत्ववन्नु नीडिरुव आ संघातदल्लि नन्न जननियू कारणवागिद्दाळॆ. तायियु मनुष्यरिगॆ शरीररूपद अग्नियन्नु प्रकटगॊळिसुव आरणिये आगिद्दाळॆ.
+
+.[^bmr_12_258_258_3]12258025a न च शोचति नाप्येनं स्थाविर्यमपकर्षति।
+
+[^bmr_12_258_258_3]: भारतदर्शनदल्लि इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: मातृलाभे सनाथत्वमनाथत्वं विपर्यये।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -673,6 +806,11 @@ The sire being gratified, all the deities are gratified. Whatever words are pron
 The fruit is seen to fall away from the tree. But the sire, whatever his distress, moved by parental affection, never abandons the son. These then are my reflections upon the reverence due from the son to the sire. Unto the son the sire is not an ordinary object. I shall now think upon (what is due to) the mother.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायियिरुववरॆगॆ अवनु शोकपडबेकागिल्ल. अल्लियवरॆगॆ अवनन्नु वृद्धाप्यवू आक्रमिसुवुदिल्ल. अम्मा ऎंदु मनॆयॊळगॆ प्रवेशिसुववनु निर्धननागिद्दरू संपत्तु इद्दवनंतॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न च शोचति नाप्येनं स्थाविर्यमपकर्षति।  
@@ -698,6 +836,11 @@ The fruit is seen to fall away from the tree. But the sire, whatever his distres
 Of this union of the five (primal) elements in me due to my birth as a human being, the mother is the (chief) cause as the firestick of fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुत्र-पौत्ररिंद कूडिद्दरू मत्तु नूरु वर्षगळवनागिद्दरू तायिय बळि कुळिताग अवनु ऎरडु वर्षद मगुविनंतॆये वर्तिसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुत्रपौत्रोपपन्नोऽपि जननीं यः समाश्रितः।  
@@ -717,6 +860,11 @@ Of this union of the five (primal) elements in me due to my birth as a human bei
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगनु समर्थनागिरलि अथवा असमर्थनागिरलि, कृशनागिरलि अथवा बलिष्ठनागिरलि तायियु याव विधद तारतम्यवन्नू तोरदे रक्षिसुत्ताळॆ. बेरॆ यारू ई रीति इरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -743,6 +891,11 @@ Of this union of the five (primal) elements in me due to my birth as a human bei
 The mother is as the fire-stick with respect to the bodies of all men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु यावाग तायियिंद वियोगवन्नु हॊंदुवनो आग अवनु वृद्धनागुत्तानॆ. दुःखितनागुत्तानॆ. आग अवनिगॆ जगत्तॆल्लवू शून्यवागि काणुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदा स वृद्धो भवति तदा भवति दुःखितः।  
@@ -766,6 +919,13 @@ The mother is as the fire-stick with respect to the bodies of all men.
 <details><summary>Ganguli</summary>
 
 She is the panacea for all kinds of calamities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तायियंथह नॆरळु इल्ल. तायियंथह गतियु इल्ल. तायियंथह त्राणविल्ल. तायियंथह प्रियवादुदु इल्ल. [^bmr_12_258_258_4]
+
+[^bmr_12_258_258_4]: प्रिया (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -801,6 +961,11 @@ The existence of the mother invests one with protection; the reverse deprives on
 For having borne him in her womb the mother is the son's Dhatri. For having been the chief cause of his birth, she is his Janani. For having nursed his young limbs into growth, she is called Amva. For bringing forth a child possessed of courage she is called Virasu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हॊट्टॆयल्लि धारणॆमाडुवुदरिंद अवळु धात्री. जनननीडुवुदरिंद अवळन्नु जननियॆंदु करॆयुत्तारॆ. अंगांगगळन्नु वर्धिसुवुदरिंद अवळु अंबा मत्तु वीरसंतानवन्नु पडॆयुवुदरिंद अवळु वीरसू.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुक्षिसंधारणाद् धात्री जननाज्जननी स्मृता।  
@@ -826,6 +991,11 @@ For having borne him in her womb the mother is the son's Dhatri. For having been
 For nursing and looking after the son she is called Sura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिशुविन शुश्रूषणॆ माडुवुदरिंद तायिगॆ शुश्रू ऎंब हॆसरू बंदिदॆ. अवळु मगुविन मत्तॊंदु शरीरवष्टॆ. चेतनावान् नरनु तन्न तायियन्नॆंदिगू कॊल्ललारनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शिशोः शुश्रूषणाच्छुश्रूर्माता देहमनन्तरम् ।  
@@ -845,6 +1015,11 @@ For nursing and looking after the son she is called Sura.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दंपतिगळु कूडुव कालदल्लि याव रीतिय संतानवु हुट्टबेकॆंब अभिलाषॆगळु माता-पित इब्बरल्लि इद्दरू ई अभिलाषॆगळु तायिय हृदयदल्लि विशेषवागिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -871,6 +1046,11 @@ For nursing and looking after the son she is called Sura.
 The mother is one's own body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तायियु हुट्टुववनु यार मगनु मत्तु याव गोत्रदवनु ऎंदु तिळिदिरुत्ताळॆ. ऒंभत्तु तिंगळु आ मगुवन्नु हॊट्टॆयल्लि बॆळॆसिदुदरिंद अवळिगॆ मगुविन मेलॆ प्रीति-स्नेहगळु हॆच्चागिद्दरू मगनु तंदॆगॆ सेरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 माता जानाति यद्गोत्रं माता जानाति यस्य सः।  
@@ -894,6 +1074,13 @@ The mother is one's own body.
 <details><summary>Ganguli</summary>
 
 What rational man is there that would slay his mother, to whose care alone it is due that his own head did not lie on the street-side like a dry gourd? When husband and wife unite themselves for procreation, the desire cherished with respect to the (unborn) son are cherished by both, but in respect of their fruition more depends upon the mother than on the sire. The mother knows the family in which the son is born and the father who has begotten him. From the moment of conception the mother begins to show affection to her child and takes delight in her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्वयं पाणिग्रहण माडि सहधर्मियॆंदु वचनवन्नित्त पुरुषनु ऒंदु वेळॆ केळुमट्टक्किळिदरू स्त्रीयन्नु कीळागि काणबारदु. [^bmr_12_258_258_5]
+
+[^bmr_12_258_258_5]: यदा यास्यंति पुरुषाः स्त्रियो नार्हंति वाच्यताम्।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -929,6 +1116,11 @@ What rational man is there that would slay his mother, to whose care alone it is
 Then again woman can commit no fault. It is man only that commits faults. By perpetrating an act of adultery, the man only becomes stained with guilt. It has been said that the husband is the highest object with the wife and the highest deity to her.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्त्रीय भरण-पोषणगळन्नु माडुवुदरिंद पुरुषनु भर्तनॆनिसिकॊळ्ळुत्तानॆ. स्त्रीयन्नु पालनॆमाडुवुदरिंद पतियॆंदु ऎनिसिकॊळ्ळुत्तानॆ. ई ऎरडू गुणगळु इल्लदिद्द पतियु भर्तनू आगुवुदिल्ल पतियू आगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भरणाद्धि स्त्रियो भर्ता पालनाद्धि पतिस्तथा।  
@@ -960,6 +1152,11 @@ Then again woman can commit no fault. It is man only that commits faults. By per
 My mother gave up her sacred person to one that came to her in the form and guise of her husband. Women can commit no fault. It is man who becomes stained with fault.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ स्त्रीयु अपराधियागुवुदिल्ल. पुरुषने अपराधवन्नॆसगुत्तानॆ. व्यभिचारवॆंब महादोषवन्नु पुरुषने माडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स्त्री नापराध्नोति नर एवापराध्यति।  
@@ -983,6 +1180,13 @@ My mother gave up her sacred person to one that came to her in the form and guis
 <details><summary>Ganguli</summary>
 
 Indeed, in consequence of the natural weakness of the sex as displayed in every act, and their liability to solicitation, women cannot be regarded as offenders. Then again the sinfulness (in this case) is evident of Indra himself who (by acting in the way he did) caused the recollection of the request that had been made to him in days of yore by woman (when a third part of the sin of Brahmanicide of which Indra himself was guilty was cast upon her sex).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+स्त्रीगॆ पतिये श्रेष्ठनु. परम दैवतवॆंदु हेळुत्तारॆ. तन्न पतिय समान शरीरवन्नु धरिसि बंदिद्द इंद्रनन्नु नोडि तन्न श्रेष्ठ शरीरवन्नु कॊट्टळु. सर्वकार्यगळल्लि स्त्रीयरिगॆ श्रेष्ठतॆये इल्लदिरुवुदरिंद अंगनॆयरु अपराध माडुवुदे इल्ल. [^bmr_12_258_258_6]
+
+[^bmr_12_258_258_6]: इदक्कॆ मॊदलु भारत दर्शनदल्लि नापराधोऽस्ति नारीणां नर एवापराध्यति।   ऎंब श्लोकार्धविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1030,6 +1234,11 @@ Indeed, in consequence of the natural weakness of the sex as displayed in every 
 There is no doubt that my mother is innocent. She whom I have been commanded to slay is a woman. That woman is again my mother. She occupies, therefore, a place of greater reverence. The very beasts that are irrational know that the mother is unslayable. The sire must be known to be a combination of all the deities together.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मैथुन तृप्तिगॆ स्त्रीयु केळदिद्दरू अवळन्नु प्रचोदिसुव पुरुषनिगे अदरल्लि पापद संघटनॆयागुत्तदॆ. इदरल्लि संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यश्च नोक्तोऽथ निर्देशः स्त्रिया मैथुनतृप्तये।  
@@ -1056,6 +1265,11 @@ There is no doubt that my mother is innocent. She whom I have been commanded to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ तंदॆगिंतलू अधिक स्थानदल्लिरुव तायि नारियु अवध्यळु ऎंदु अज्ञानि पशुगळू तिळिदुकॊंडिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं नारीं मातरं च गौरवे चाधिके स्थिताम्।  
@@ -1079,6 +1293,13 @@ There is no doubt that my mother is innocent. She whom I have been commanded to 
 <details><summary>Ganguli</summary>
 
 To the mother, however, attaches a combination of all mortal creatures and all the deities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तंदॆयिरुवल्लि देवतॆगळु एकत्र सेरिरुवरॆंदु हेळुत्तारॆ. आदरॆ तायिय स्नेहविरुवल्लि मर्त्यरु मत्तु देवतॆगळु इब्बरू सेरिरुत्तारॆ[^bmr_12_258_258_7].”
+
+[^bmr_12_258_258_7]: ई श्लोकद भावार्थवन्नु व्याख्यानकाररु हीगॆ कॊडुत्तारॆ: पितृ तोषणेन स्वर्गप्राप्तिः।   माता तु अदृष्टद्वारा लोकद्वयप्रदा।।   अर्थात् पितृ शुश्रूषॆयिंद स्वर्गप्राप्तियागुत्तदॆ. तायियादरो अदृष्टद मूलक इह मत्तु परलोकगळल्लि सुखवन्नुंटुमाडुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1112,6 +1333,11 @@ To the mother, however, attaches a combination of all mortal creatures and all t
 --In consequence of his habit of reflecting long before acting, Gautama's son Chirakarin, by indulging in those reflections, passed a long while (without accomplishing the act he had been commanded by his sire to accomplish). When many days had expired, his sire Gautama's returned.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ चिरकारियु बहळवागि विमर्शिसि दीर्घकालवु कळॆदुहोगलु अवन तंदॆयु हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं विमृशतस्तस्य चिरकारितया बहु।  
@@ -1137,6 +1363,13 @@ To the mother, however, attaches a combination of all mortal creatures and all t
 <details><summary>Ganguli</summary>
 
 Endued with great wisdom, Medhatithi of Gautama's race, engaged in the practice of penances, came back (to his retreat), convinced, after having reflected for that long time, of the impropriety of the chastisement he had commanded to be inflicted upon his wife.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मेधातिथि महाप्राज्ञ गौतमनादरो तपस्सिनल्लि निरतनागि अष्टॊंदु कालवू तन्न पत्निय व्यभिचार्यवन्नु विमर्शिसिद्दनु.
+
+दुःखसंतप्तनागिद्द गौतमनु कण्णीरुसुरिसुत्ता वेदाध्ययन मत्तु धैर्यद प्रभावदिंद हीगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1168,6 +1401,13 @@ Endued with great wisdom, Medhatithi of Gautama's race, engaged in the practice 
 Burning with grief and shedding copious tears, for repentance had come to him in consequence of the beneficial effects of that calmness of temper which is brought about by a knowledge of the scriptures, he uttered these words, 'The lord of the three worlds, viz., Purandara, came to my retreat, in the guise of a Brahmana asking for hospitality. He was received by me with (proper) words, and honoured with a (proper) welcome, and presented in due form with water to wash his feet and the usual offerings of the Arghya.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“त्रिलोकेश पुरंदरनु ब्राह्मण रूपवन्नु धरिसि अतिथिव्रतवन्नु आश्रयिसि नन्न आश्रमक्कॆ बंदनु.
+
+नानु अवनन्नु सांत्वन मातुगळिंद स्वागतिसि पूजिसिदॆनु. यथान्यायवागि अर्घ्य-पाद्यगळन्नू अवनिगॆ नीडिदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमं मम सम्प्राप्तस्त्रिलोकेशः पुरंदरः।  
@@ -1190,6 +1430,13 @@ Burning with grief and shedding copious tears, for repentance had come to him in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रीतियिंद मत्तु नयदिंद नानु निन्न अधीनदल्लिद्देनॆ ऎंदू अवनिगॆ हेळिदॆ. आदरू अल्लि अकुशल घटनॆयु नडॆदुहोयितु. इदरल्लि नन्न पत्निय अपराधवेनू इल्ल. [^bmr_12_258_258_8]
+
+[^bmr_12_258_258_8]: प्रणयिष्यति तेन च।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परवानस्मि चेत्युक्तः प्रणयिष्यति तेन च।  
@@ -1209,6 +1456,11 @@ Burning with grief and shedding copious tears, for repentance had come to him in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदरल्लि नन्न पत्नियागली, नानागली अथवा त्रिदशेश्वरनागली अपराधिगळल्ल. प्रमाददिंद अधर्मवन्नॆसगलु मगनिगॆ आज्ञॆमाडिदुदे अपराधवागिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1230,6 +1482,11 @@ Burning with grief and shedding copious tears, for repentance had come to him in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऊर्ध्वरेतसरु इदन्नु ईर्ष्यॆयिंद हुट्टिद व्यसनवॆन्नुत्तारॆ. ईर्ष्यॆयिंदले नानु पापसागरदल्लि ऎसॆयल्पट्टु मुळुगिहोदॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईर्ष्याजं व्यसनं प्राहुस्तेन चैवोर्ध्वरेतसः।  
@@ -1249,6 +1506,13 @@ Burning with grief and shedding copious tears, for repentance had come to him in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भरण-पोषण माडबेकादुदरिंद भार्यॆयागिरुव, मनॆयल्लिये वासिसबेकागिद्द आ साध्वी नारियन्नु  कॊंद नन्नन्नु यारु ताने पारुमाडुत्तारॆ? [^bmr_12_258_258_9]
+
+[^bmr_12_258_258_9]: वासिताम्।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1276,6 +1540,11 @@ Burning with grief and shedding copious tears, for repentance had come to him in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उदारधी चिरकारिगॆ नानु अवन तायियन्नु कॊल्लुवंतॆ आज्ञॆयन्नित्तॆद्दॆनु. ऒंदु वेळॆ इंदु चिरकारियु ई विषयदल्लि विळंबमाडिद्दुदे आदरॆ नानु ई पातकदिंद मुक्तनादेनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्तरेण मयाऽऽज्ञप्तश्चिरकारीत्युदारधीः ।  
@@ -1299,6 +1568,11 @@ Burning with grief and shedding copious tears, for repentance had come to him in
 <details><summary>Ganguli</summary>
 
 I also granted him the rest he had asked for. I further told him that I had obtained a protector in him. I thought that such conduct on my part would induce him to behave towards me as a friend. When, however, notwithstanding all this, he misbehaved himself, my wife Ahalya could not be regarded to have committed any fault.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चिरकारिक! निनगॆ मंगळवागलि! चिरकारिक! निनगॆ मंगळवागलि! ऒंदु वेळॆ इंदु नीनु नन्न आज्ञॆयन्नु पालिसुवुदरल्लि विळंब माडिद्दे आदरॆ नीनु चिरकारियॆंदे आगुवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1326,6 +1600,11 @@ I also granted him the rest he had asked for. I further told him that I had obta
 It seems that neither my wife, nor myself, nor Indra himself who while passing through the sky had beheld my wife (and become deprived of his senses by her extraordinary beauty), could be held to have offended. The blame really attaches to the carelessness of my Yoga puissance.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्नन्नु, निन्न तायियन्नु मत्तु नानु गळिसिद्द तपस्सन्नु, हागू निन्नन्नू पापदिंद रक्षिसि इंदु नीनु चिरकारिकनागु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्राहि मां मातरं चैव तपो यच्चार्जितं मया।  
@@ -1351,6 +1630,13 @@ It seems that neither my wife, nor myself, nor Indra himself who while passing t
 The sages have said that all calamities spring from envy, which, in its turn, arises from error of judgment.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दीर्घप्रज्ञॆयिरुव निनगॆ चिरकारित्ववु सहजवे आगिदॆ. इंदु अदु सफलवागुवंतॆ माडि चिरकारिकनागु. [^bmr_12_258_258_10]
+
+[^bmr_12_258_258_10]: अतिप्रज्ञतया (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहजं चिरकारित्वमतिप्रज्ञतया तव ।  
@@ -1370,6 +1656,11 @@ The sages have said that all calamities spring from envy, which, in its turn, ar
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नंतह मगनन्नु पडॆयबेकॆंदु निन्न तायियु बहुकाल आशॆयन्निट्टुकॊंडिद्दळु मत्तु बहुकाल निन्नन्नु गर्भदल्लि धरिसिद्दळु. चिरकारिक! निन्न चिरकारित्ववन्नु सफलगॊळिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1394,6 +1685,11 @@ The sages have said that all calamities spring from envy, which, in its turn, ar
 <details><summary>Ganguli</summary>
 
 By that envy, also, I have been dragged from where I was and plunged into an ocean of sin (in the form of wife-slaughter).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+संतापवे सन्निहितवागिद्दरू नीनु विळंबिसि कार्यमाडुवुदन्नु बिडुववनल्ल. बेडवॆंदरू बहळ हॊत्तिनवरॆगू मलगिकॊंडिरुववनु. नमगॆ प्राप्तवागुव चिरकालद संतापवन्नु गमनिसियादरू इंदु इवनु तन्न कॆलसदल्लि विळंबमाडिरलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1429,6 +1725,11 @@ Alas, I have slain a woman,--a woman that is again my wife--one, that is, who, i
 Thy mother had expected thy advent for a long time. For a long time did she bear thee in her womb. O Chirakaraka, let thy habit of reflecting long before acting be productive of beneficial results today. Perhaps, my son Chirakaraka is delaying today (to achieve my bidding) in view of the sorrow it would cause me (to see him execute that bidding). Perhaps, he is sleeping over that bidding, bearing it in his heart (without any intention of executing it promptly). Perhaps, he is delaying, in view of the grief it would cause both him and me, reflecting upon the circumstances of the case.' Indulging in such repentance, O king, the great Rishi Gautama then beheld his son Chirakarin sitting near him. Beholding his sire come back to their abode, the son Chirakarin, overwhelmed with grief, cast away the weapon (he had taken up) and bowing his head began to pacify Gautama.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ दुःखितनाद महर्षि गौतमनु हत्तिरदल्लिये निंतिद्द पुत्र चिरकारियन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स दुःखितों राजन् महर्षिर्गौतमस्तदा।  
@@ -1460,6 +1761,11 @@ Thy mother had expected thy advent for a long time. For a long time did she bear
 Observing his son prostrated before him with bent head, and beholding also his wife almost petrified with shame, the Rishi became filled with great joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चिरकारियादरो तंदॆयन्नु नोडि परम दुःखितनागि शस्त्रवन्नु बिसुटु शिरबागि तंदॆयन्नु प्रसन्नगॊळिसलु तॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरकारी तु पितरं दृष्ट्‌वा परमदुःखितः।  
@@ -1487,6 +1793,11 @@ From that time the highsouled Rishi, dwelling in that lone hermitage, did not li
 Beholding that his son prostrated at his feet, the sire thought that, struck with fear, he was asking for pardon for the offence he had committed in taking up a weapon (for killing his own mother). The sire praised his son for a long time, and smelt his head for a long time, and for a long time held him in a close embrace, and blessed him, uttering the words, 'Do thou live long!' Then, filled with joy and contented with what had occurred, Gautama, O thou of great wisdom, addressed his son and said these words, 'Blessed be thou, O Chirakaraka!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनादरो भूमिय मेलॆ शिरसा बिद्दिद्द मगनन्नु मत्तु निराकारळागिद्द पत्नियन्नू नोडि परम मुदितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गौतमस्तं ततो दृष्ट्‌वा शिरसा पतितं भुवि।  
@@ -1506,6 +1817,11 @@ Beholding that his son prostrated at his feet, the sire thought that, struck wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ विजन आश्रमदल्लिद्द महात्म गौतमनु पत्नियन्नू मत्तु समाहितनागिद्द पुत्रनन्नू पुनः यावागलू बिट्टु होगलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1530,6 +1846,11 @@ Beholding that his son prostrated at his feet, the sire thought that, struck wit
 <details><summary>Ganguli</summary>
 
 Do thou always reflect long before acting.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अपवाददिंद कॊल्ललु शस्त्रवन्नु हिडिदु मगनु विनीतनागि तंदॆय आज्ञॆयन्ने प्रश्निसुत्ता बहळहॊत्तिन वरॆगॆ हागॆये निंतिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1563,6 +1884,11 @@ Do thou always reflect long before acting.
 By thy delay in accomplishing my bidding thou hast today made me happy for ever.' That learned and best of Rishis then uttered these verses upon the subject of the merits of such cool men as reflect for a long time before setting their hands to any action. If the matter is the death of a friend, one should accomplish it after a long while.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय चरणगळल्लि बिद्दिद्द मगनन्नु नोडि गौतमनु “भयदिंदागि इवनु शस्त्रग्रहणमाडिदुदन्नु मरॆमाचुत्तिद्दानॆ” ऎंदु भाविसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिश्चासीत्‌ सुतं दृष्ट्‌वा पितुश्चरणयोर्नतम्।  
@@ -1594,6 +1920,11 @@ By thy delay in accomplishing my bidding thou hast today made me happy for ever.
 If it is the abandonment of a project already begun, one should abandon it after a long while. A friendship that is formed after a long examination lasts for a long time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर तंदॆ गौतमनु मगनन्नु बहळ हॊत्तिनवरॆगू प्रशंसिसि, बहळ हॊत्तिनवरॆगू अवन नॆत्तियन्नु आघ्राणिसि, बहळ हॊत्तिनवरॆगू ऎरडू तोळुगळिंद अवनन्नु आलंगिसि “बहळ कालदवरॆगू जीविसिरु” ऎंदु आशीर्वदिसिदनु कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पित्रा चिरं स्तुत्वा चिरं चाघ्राय मूर्धनि।  
@@ -1619,6 +1950,11 @@ If it is the abandonment of a project already begun, one should abandon it after
 In giving way to wrath, to haughtiness, to pride, to disputes, to sinful acts, and in accomplishing all disagreeable tasks he that delays long deserves applause.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! ई रीति प्रीतिहर्षसमन्वितनाद गौतमनु मगनन्नु अभिनंदिसि ई मातन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स गौतमः पुत्रं प्रीतिहर्षगुणैर्युतः।  
@@ -1638,6 +1974,13 @@ In giving way to wrath, to haughtiness, to pride, to disputes, to sinful acts, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“चिरकारिक! निनगॆ मंगळवागलि! चिरकाल चिरकारियागिये इरु. विळंब माडदे इद्दिद्दरॆ नानु बहळ काल दुःखितनागिरुत्तिद्दॆ.” [^bmr_12_258_258_11]
+
+[^bmr_12_258_258_11]: चिराय यदि ते सौम्य चिरमस्मि न दुःखितः।   (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1664,6 +2007,11 @@ In giving way to wrath, to haughtiness, to pride, to disputes, to sinful acts, a
 When the offence is not clearly proved against a relative, a friend, a servant, or a wife, he that reflects long before inflicting the punishment is applauded.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनिसत्तम विद्वान् गौतमनु धीर चिरकारिगळ गुण-उद्देशगळन्नु आश्रयिसिद ई गाथॆयन्नू हाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाथाश्चाप्यब्रवीद् विद्वान् गौतमो मुनिसत्तमः।  
@@ -1683,6 +2031,11 @@ When the offence is not clearly proved against a relative, a friend, a servant, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“बहळ कालदवरॆगू योचिसि मैत्रियन्नु बॆळॆसबेकु. बहळ कालदवरॆगू मैत्रियन्नु बिडबारदु. बिडबेकागि बंदरू बहळ कालदवरॆगॆ योचिसि नंतरवे मैत्रियन्नु बिडबेकु. बहळकाल योचिसि माडिकॊंड मित्रनन्नु बहळकालदवरॆगॆ इरिसिकॊळ्ळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1704,6 +2057,11 @@ When the offence is not clearly proved against a relative, a friend, a servant, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राग, दर्प, अभिमान, द्रोह, पापकर्म मत्तु अप्रिय कार्य – इवुगळल्लि विळंबमाडुववनु प्रशंसॆगॆ पात्रनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रागे दर्पे च माने च द्रोहे पापे च कर्मणि।  
@@ -1723,6 +2081,11 @@ When the offence is not clearly proved against a relative, a friend, a servant, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बंधुगळु, गॆळॆयरु, सेवकरु मत्तु स्त्रीयरु – इवर अव्यक्त अपराधगळल्लि निर्णयवन्नु तॆगॆदुकॊळ्ळबेकागि बंदाग बहळ काल योचिसि कार्यमाडुव चिरकारियु प्रशंसॆगॆ पात्रनागुत्तानॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1749,6 +2112,11 @@ When the offence is not clearly proved against a relative, a friend, a servant, 
 Thus, O Bharata, was Gautama pleased with his son, O thou of Kuru's race, for that act of delay on the latter's part in doing the former's bidding. In all acts a man should, in this way, reflect for a long time and then settle what he should do. By conducting himself in this way one is sure to avoid grief for a long time. That man who never nurses his wrath for a long while, who reflects for a long time before setting himself to the performance of any act, never does any act which brings repentance. One should wait for a long while upon those that are aged, and sitting near them show them reverence. One should attend to one's duties for a long time and be engaged for a long while in ascertaining them.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! कौरव्य! हीगॆ गौतमनु विळंबिसि कार्यमाडुव तन्न मगन कर्मगळिंद प्रीतनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं स गौतमस्तत्र प्रीतः पुत्रस्य भारत।  
@@ -1768,6 +2136,11 @@ Thus, O Bharata, was Gautama pleased with his son, O thou of Kuru's race, for th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ सर्व कार्यगळल्लियू विमर्शॆमाडिये कार्यमाडबेकु. निधानवागि निश्चयमाडिदवनु बहळ कालदवरॆगॆ परितपिसुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1792,6 +2165,11 @@ Thus, O Bharata, was Gautama pleased with his son, O thou of Kuru's race, for th
 <details><summary>Ganguli</summary>
 
 Waiting for a long time upon those that are learned, are reverentially serving for a long time those that are good in behaviour, and keeping one's soul for a long while under proper restraint, one succeeds in enjoying the respect of the world for a long time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ कालदवरॆगॆ रोषवन्नु सहिसिकॊळ्ळुव मत्तु रोषसंबंधद कर्मवन्नु बहळ कालदवरॆगू तडॆदु निल्लिसिरुववनु माडुव यावुदे कर्मवू पश्चात्तापकरवागुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1820,6 +2198,11 @@ Waiting for a long time upon those that are learned, are reverentially serving f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ कालद वरॆगू वृद्धर सेवॆयन्नु माडुत्तिरबेकु. चिरकालदवरॆगू अवरन्नु पूजिसि, अवर धर्मवन्नु उपासिसबेकु मत्तु अनुसरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चिरं वृद्धानुपासीत चिरमन्वास्य पूजयेत्।  
@@ -1843,6 +2226,11 @@ Waiting for a long time upon those that are learned, are reverentially serving f
 <details><summary>Ganguli</summary>
 
 One engaged in instructing others on the subject of religion and duty, should, when asked by another for information on those subjects, take a long time to reflect before giving an answer.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बहळ कालदवरॆगॆ विद्वांसर जॊतॆयल्लिये इरुत्ता शिष्यरन्नु सेविसुत्ता दीर्घकाल मनस्सन्नु निग्रहिसिकॊंडिरुववनु बहळ कालदवरॆगॆ तिरस्करणीयनागिरुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1870,6 +2258,11 @@ One engaged in instructing others on the subject of religion and duty, should, w
 He may then avoid indulging in repentance (for returning an incorrect answer whose practical consequences may lead to sin).--As regards Gautama of austere penances, that Rishi, having adored the deities for a long while in that retreat of his, at last ascended to heaven with his son.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मक्कॆ संबंधिसिद मातुगळन्नु हेळुववनु धर्मसंबंध प्रश्नॆगळन्नु केळिदाग बहळ काल योचिसिये उत्तरिसबेकु. इदरिंद उपदेश नीडुववनागली अथवा प्रश्नॆमाडिदवनागली बहुकालदवरॆगॆ पश्चात्ताप पडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रुवतश्च परस्यापि वाक्यं धर्मोपसंहितम्।  
@@ -1890,6 +2283,11 @@ He may then avoid indulging in repentance (for returning an incorrect answer who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ सुमहातपस्वी विप्र गौतमनु अनेक वर्षगळु अदे आश्रमदल्लिद्दुकॊंडु पुत्रनॊंदिगॆ स्वर्गक्कॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उपास्य बहुलास्तस्मिन्नाश्रमे सुमहातपाः ।  
@@ -1899,6 +2297,11 @@ He may then avoid indulging in repentance (for returning an incorrect answer who
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 वे महातपस्वी ब्रह्मर्षि गौतम उस आश्रममें बहुत वर्षोंतक रहकर अन्तमें पुत्र चिरकारीके साथ ही स्वर्गलोकको सिधारे॥७८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि चिरकारुपाख्यान ऎन्नुव इन्नूराऐवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

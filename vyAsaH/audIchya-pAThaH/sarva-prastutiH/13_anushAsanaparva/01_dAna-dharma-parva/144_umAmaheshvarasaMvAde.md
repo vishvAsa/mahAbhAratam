@@ -14,6 +14,16 @@ title_full = "144 बन्धन-मुक्ति, स्वर्ग, नर
 
 बन्धन-मुक्ति, स्वर्ग, नरक एवं दीर्घायु और अल्पायु प्रदान करनेवाले शरीर, वाणी और मनद्वारा किये जानेवाले शुभाशुभ कर्मोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+स्वर्ग-नरकगळिगू, उत्तमाधम वर्णगळल्लि जन्मप्राप्तिगू कारणगळाद कर्मगळ वर्णनॆ (1-63).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मातु, मनस्सु मत्तु क्रियॆगळ मूलक मनुष्यनु माडुव धर्माधर्मगळिंद पडॆयुव गतिगळ कुरिताद उमा-महेश्वर संवाद (1-58).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +42,11 @@ title_full = "144 बन्धन-मुक्ति, स्वर्ग, नर
 <details><summary>Ganguli</summary>
 
 "Uma said, 'O holy one, O Lord of all beings, O thou that art worshipped by the deities and Asuras equally, tell me what are the duties and derelictions of men.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उमॆयु हेळिदळु: “भगवन्! सर्वभूतेश! सुरासुरनमस्कृत! देव! विभो! मनुष्यर धर्माधर्मगळ कुरितु ननगॆ संशयविदॆ. अवुगळ कुरितु हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +81,11 @@ _उमाने पूछा—_ भगवन्! सर्वभूतेश�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु क्रियॆ, मनस्सु मत्तु मातु ई मूररिंद सदा बंधनगळिंद बद्धनागुत्तानॆ मत्तु पुनः अवुगळ मूलकवे पाशगळिंद मुक्तनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा मनसा वाचा त्रिविधं हि नरः सदा।  
@@ -97,6 +117,11 @@ _उमाने पूछा—_ भगवन्! सर्वभूतेश�
 Indeed, O puissant one, resolve my doubts. It is by these three, viz., thought, word, and deed, that men become bound with bonds. It is by these same three that they become freed from those bonds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देव! याव शीलदिंद अथवा ऎंथह कर्मगळिंद अथवा ऎंथह सदाचारगळिंद अथवा गुणगळिंद अथवा मातुगळिंद मानवरु स्वर्गवन्नु पडॆयुत्तारॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केन शीलेन वृत्तेन कर्मणा कीदृशेन वा।  
@@ -125,6 +150,11 @@ Indeed, O puissant one, resolve my doubts. It is by these three, viz., thought, 
 <details><summary>Ganguli</summary>
 
 By pursuing what conduct, O god,--indeed, by what kind of acts,--by what behaviour and attributes and words, do men succeed in ascending to heaven?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “देवि! धर्मार्थतत्त्वज्ञे! सत्यनित्ये! इंद्रियसंयमदल्लि निरतळागिरुववळे! सर्वप्राणिगळिगू हितवागिरुव मत्तु बुद्धियन्नु वर्धिसुव प्रश्नॆयन्ने केळिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -158,6 +188,13 @@ _श्रीमहेश्वरने कहा—_ धर्म और अ�
 "The god of gods said, 'O goddess, thou art well-conversant with the true import of duties. Thou art ever devoted to righteousness and self-restraint. The question thou hast asked me is fraught with the benefit of all creatures. It enhances the intelligence of all persons. Do thou, therefore, listen to the answer. Those persons that are devoted to the religion of Truth, that are righteous and destitute of the indications of the several modes of life, and that enjoy the wealth earned by righteous means, succeed in ascending to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व आसॆगळन्नु तॊरॆदिरुव, मत्तु  संशयगळिल्लदिरुव सत्यधर्मरत संतरु अधर्म अथवा धर्मदिंद बंधिसल्पडुवुदिल्ल. [^bmr_13_132_132_1]
+
+[^bmr_13_132_132_1]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकार्धविदॆ: धर्मलब्धार्थभोक्तारस्ते नराः स्वर्गगामिनः।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यधर्मरताः सन्तः सर्वलिङ्गविवर्जिताः ।  
@@ -182,6 +219,11 @@ _श्रीमहेश्वरने कहा—_ धर्म और अ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्पत्ति-प्रळयगळ तत्त्वगळन्नु तिळिदिरुव, ऎल्लवन्नू समनागि काणुव, राग-द्वेषगळिंद मुक्तराद सर्वज्ञ पुरुषरु सर्वबंधनगळिंदलू मुक्तरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -208,6 +250,11 @@ _श्रीमहेश्वरने कहा—_ धर्म और अ�
 Those men that are freed from all doubts, that are possessed of omniscience, and that have eyes to behold all things, are never enchained by either virtue or sin.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रियॆ-मनस्सु-मातुगळिंद यारन्नू हिंसिसदे इरुव मत्तु यावुदरल्लियू आसक्तरागिरदवरु कर्मबंधनगळिगॆ ऒळगागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वीतरागा विमुच्यन्ते पुरुषाः कर्मबन्धनैः।  
@@ -228,6 +275,11 @@ Those men that are freed from all doubts, that are possessed of omniscience, and
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणहत्यॆयन्नु माडदिरुव, शीलवंत, दयान्वित, शत्रु-मित्ररन्नु समनागि काणुव जितेंद्रियरु कर्मबंधनगळिंद मुक्तरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -266,6 +318,11 @@ Those men that are freed from all doubts, that are possessed of omniscience, and
 Those men that are freed from all attachments can never be bound by the chains of action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळल्लियू दयावंतराद, सर्वजंतुगळ विश्वासक्कू पात्रराद, हिंसाचारगळन्नु त्यजिसिद नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वभूतदयावन्तो विश्वास्याः सर्वजन्तुषु ॥ ९ ॥  
@@ -291,6 +348,11 @@ Those men that are freed from all attachments can never be bound by the chains o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतरर स्वत्तन्नु आशिसदिरुव, परपत्नियरिंद नित्यवू दूरविरुव, धर्मदिंद लभिसिद संपत्तन्ने भोगिसुव नररु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -323,6 +385,11 @@ Those men that are freed from all attachments can never be bound by the chains o
 They who never injure others in thought, word, or deed, and who never attach themselves to anything, can never be bound by acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परर पत्नियरन्नु नित्यवू तायियंतॆयो अथवा सहोदरियरंतॆयो अथवा मगळंतॆयो भाविसि व्यवहरिसुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातृवत् स्वसृवच्चैव नित्यं दुहितृवच्च ये ॥ ११ ॥  
@@ -348,6 +415,11 @@ They who never injure others in thought, word, or deed, and who never attach the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कळ्ळतन माडदिरुव, सततवू स्वधनदिंद संतुष्टरागिरुव मत्तु तम्म भाग्यदल्लिरुवुदरिंदले जीवन नडॆसुव नररु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -380,6 +452,11 @@ They who never injure others in thought, word, or deed, and who never attach the
 They who abstain from taking the lives of any creature, who are pious in conduct, who have compassion, who regard friends and foes in an equal light and who are self-restrained, can never be bound by acts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न पत्नियल्लि मात्र असक्तनागिद्दु ऋतुकालदल्लि मात्र अवळन्नु कूडुत्ता ग्राम्य मैथुन सुखभोगगळल्लि तॊडगिरद नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वदारनिरता ये च ऋतुकालाभिगामिनः ॥ १३ ॥  
@@ -405,6 +482,11 @@ They who abstain from taking the lives of any creature, who are pious in conduct
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू परपत्नियरन्नु तलॆयॆत्तियू नोडदिरुव, नियतेंद्रिय शीलपर नररु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -441,6 +523,11 @@ Those men that are endued with compassion towards all beings, that succeed in in
 "Maheswara said, 'Those men who never tell lies for either themselves or for others, or in jest or for exciting laughter, succeed in ascending to Heaven. They who never tell lies for earning their subsistence or for earning merit or through mere caprice, succeed in ascending to Heaven. They who utter words that are smooth and sweet and faultless, and who welcome all whom they meet with sincerity, succeed in ascending to Heaven. They who never utter words that are harsh and bitter and cruel. and who are free from deceitfulness and evil of every kind, succeed in ascending to Heaven. Those men who never utter words that are fraught with deceit or that cause breach of understanding between friends, and who always speak what is true and what promotes good feelings, succeed in ascending to Heaven. Those men who avoid harsh speeches and abstain from quarrels with others, who are impartial in their behaviour to all creatures, and who have subjugated their souls, succeed in ascending to Heaven. They who abstain from evil speech or sinful conversation, who avoid such speeches as are disagreeable, and who utter only such words as are auspicious and agreeable, succeed in ascending to Heaven. They who never utter, under anger, such words as tear the hearts of other people, and who, even when under the influence of wrath, speak words that are peaceful and agreeable, succeed in ascending to Heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु माडिकॊट्टिरुव ई मार्गवन्नु मनुष्यरु सदा अनुसरिसबेकु. राग-द्वेषगळ निरसनक्कागिरुव ई मार्गवन्नु विद्वांसरु सदा आश्रयिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष देवकृतो मार्गः सेवितव्यः सदा नरैः ॥ १५ ॥  
@@ -467,6 +554,11 @@ Those men that are endued with compassion towards all beings, that succeed in in
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दान-धर्म-तपोयुक्तवाद मत्तु शील-शौच-दयात्मकवाद ई मार्गवन्नु मनुष्यरु तम्म बदुकिगागि अथवा धर्मक्कागि आश्रयिसबेकु. स्वर्गवासवन्नु बयसुववरिगॆ इदकिंतलू श्रेष्ठ मार्गवु इन्नॊंदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -507,6 +599,11 @@ Those men that are endued with compassion towards all beings, that succeed in in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उमॆयु हेळिदळु: “भूतपते! अनघ! देव! याव मातुगळु अथवा क्रियॆगळु बंधनक्कीडुमाडुत्तवॆ मत्तु याव मातु-क्रियॆगळु पुनः बंधनगळिंद मुक्तगॊळिसुत्तवॆ? अदर कुरितु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाचा तु बद्‌‌ध्यते येन मुच्यतेऽप्यथवा पुनः।  
@@ -539,6 +636,11 @@ _उमाने पूछा—_ निष्पाप भूतनाथ! म�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “तम्म सलुवागली, इतरर सलुवागली, हास्य-विनोदक्कागली सुळ्ळु हेळदिरुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्महेतोः परार्थे वा नर्महास्याश्रयात् तथा।  
@@ -570,6 +672,11 @@ _श्रीमहेश्वरने कहा—_ जो हँसी औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बदुकिगागि, धर्मद सलुवागि, मत्तु फलद आसॆयिंदागि सुळ्ळु हेळदिरुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वृत्त्यर्थं धर्महेतोर्वा कामकारात् तथैव च।  
@@ -590,6 +697,11 @@ _श्रीमहेश्वरने कहा—_ जो हँसी औ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+स्नेहयुक्त, मधुर, निरातंक, पापवर्जित मत्तु स्वागत-सत्कार भावद मातन्नाडुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्लक्ष्णां वाणीं निराबाधां मधुरां पापवर्जिताम्।  
@@ -609,6 +721,11 @@ _श्रीमहेश्वरने कहा—_ जो हँसी औ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कटुकाद, क्रूर, मत्तु निष्ठुर मातन्नाडदिरुव मत्तु चाडिय मातुगळल्लि आसक्तरल्लद संत नररु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -635,6 +752,11 @@ _श्रीमहेश्वरने कहा—_ जो हँसी औ�
 The religion, O goddess, appertaining to speech, should always be followed by men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्ररल्लि भेदवन्नुंटुमाडुव चाडिय मातन्नाडदिरुव, सत्य मत्तु मैत्रीभावदिंद कूडिद मातन्नाडुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिशुनां न प्रभाषन्ते मित्रभेदकरीं गिरम्।  
@@ -654,6 +776,13 @@ The religion, O goddess, appertaining to speech, should always be followed by me
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतररन्नु नोयिसुवुदु मत्तु परद्रोह – इवुगळन्नु सदा वर्जिसिद, सर्वभूतगळन्नु समनागि काणुव जितेंद्रिय नररु स्वर्गगामिगळु. [^bmr_13_132_132_2]
+
+[^bmr_13_132_132_2]: ये वर्जयंति परुषं (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -680,6 +809,11 @@ The religion, O goddess, appertaining to speech, should always be followed by me
 It is auspicious and characterised by truth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उद्धटतन-प्रलाप रहितराद, विरोधिसुवुदन्नु बिट्टिरुव, मत्तु नित्यवू सौम्यवागिये मातनाडुव नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शठप्रलापाद् विरता विरुद्धपरिवर्जकाः ।  
@@ -699,6 +833,11 @@ It is auspicious and characterised by truth.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कोपदिंद हृदयवन्ने सीळुवंथह मातन्नाडद मत्तु कोपदल्लियू सांत्वनद मातुगळन्ने आडुव नररु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -723,6 +862,11 @@ It is auspicious and characterised by truth.
 <details><summary>Ganguli</summary>
 
 They that are possessed of wisdom should always avoid untruth.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! इदु नररु सदा सेविसबेकाद मातनाडुव धर्मवु. सत्यवु नित्यवू शुभवाद गुणवु. विद्वांसरु सुळ्ळन्नु सर्वथा वर्जिसबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -757,6 +901,11 @@ They that are possessed of wisdom should always avoid untruth.'
 "Uma said, 'Do thou tell me, O god of gods, O wielder of Pinaka, O thou that art highly blessed, what those mental acts or thoughts are by which a person may be enchained.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उमॆयु हेळिदळु: “महाभाग! देवदेव! पिनाकधृक्! मनस्सिन याव कर्मदिंद पुरुषनु सदा बंधनक्कॊळगागुत्तानॆ? इदर कुरितु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसा बद्‌ध्यते येन कर्मणा पुरुषः सदा।  
@@ -789,6 +938,11 @@ _उमाने पूछा—_ महाभाग! पिनाकधार�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “कल्याणि! मनस्सिनल्लि सदा धर्मद कुरिते योचिसुत्तिरुव पुरुषरु स्वर्गक्कॆ होगुत्तारॆ. ई विषयदल्लि नन्न विवरणॆयन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मानसेनेह धर्मेण संयुक्ताः पुरुषाः सदा।  
@@ -814,6 +968,11 @@ _श्रीमहेश्वरने कहा—_ कल्याणि! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दुर्विचारवुळ्ळ मनस्सु दुराचारगळन्ने माडिसुत्तदॆ. शुभानने! मानवनन्नु बंधिसुवुदु यावुदॆन्नुवुदन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -841,6 +1000,11 @@ _श्रीमहेश्वरने कहा—_ कल्याणि! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+निर्जन वनदल्लि इट्टिद्द परर स्वत्तन्नु नोडियू याव नररु मनसारॆयू अदन्नु अपहरिसलु योचिसुवुदिल्लवो अंतह नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अरण्ये विजने न्यस्तं परस्वं दृश्यते यदा।  
@@ -866,6 +1030,11 @@ _श्रीमहेश्वरने कहा—_ कल्याणि! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ग्रामदल्लियागली, मनॆयल्लागली अथव निर्जन स्थळदल्लियागली इट्टिद्द परर वस्तुगळन्नु तॆगॆदुकॊळ्ळलु ऎंदू बयसद नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रामे गृहे वा ये द्रव्यं पारक्यं विजने स्थितम्।  
@@ -886,6 +1055,11 @@ _श्रीमहेश्वरने कहा—_ कल्याणि! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये कामासक्तळागि एकांतदल्लि संधिसिद परपत्नियन्नु मनस्सिनिंदलू कामिसद नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव परदारान् ये कामवृत्तान् रहोगतान्।  
@@ -905,6 +1079,11 @@ _श्रीमहेश्वरने कहा—_ कल्याणि! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनसारॆ नित्यवू शत्रु-मित्ररन्नु समनागि काणुव मत्तु ऎल्लरॊडनॆयू मैत्रीभावदिंदिरुव नररु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -939,6 +1118,11 @@ _श्रीमहेश्वरने कहा—_ कल्याणि! �
 "Uma said, 'I have a great doubt, O Maheswara, on a subject connected with human beings. It behoveth thee to explain it to me carefully. By what acts does a man succeed, O puissant deity, in acquiring a long life?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म संपत्तिनिंदले परिसंतुष्टराद विद्यावंत दयावंत शुचि सत्यसंगर नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रुतवन्तो दयावन्तः शुचयः सत्यसंगराः।  
@@ -959,6 +1143,11 @@ _श्रीमहेश्वरने कहा—_ कल्याणि! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैरवे इल्लद, आयासवे इल्लदे, सदा मैत्रभावदिंद पूर्णहृदयरागिरुव, मत्तु सर्वभूतदयावंत नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवैरा ये त्वनायासा मैत्रीचित्तरताः सदा।  
@@ -978,6 +1167,11 @@ _श्रीमहेश्वरने कहा—_ कल्याणि! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रद्धावंत, दयावंत, शुद्धजनप्रिय, मत्तु नित्यवू धर्माधर्मगळन्नु तिळिदिरुव नररु स्वर्गगामिगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1004,6 +1198,11 @@ _श्रीमहेश्वरने कहा—_ कल्याणि! �
 By what penances also does one acquire a long life?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवि! शुभाशुभ कर्मगळ फलसंचय मत्तु पापकर्मगळ फलगळ कुरितु तिळिद नररु स्वर्गगामिगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शुभानामशुभानां च कर्मणां फलसंचये।  
@@ -1023,6 +1222,13 @@ By what penances also does one acquire a long life?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+न्यायोपेत, गुणोपेत, सदा देव-द्विजर पररागिरुव, मत्तु समत्ववन्नु पडॆदुकॊंड नररु स्वर्गगामिगळु. [^bmr_13_132_132_3]
+
+[^bmr_13_132_132_3]: समुत्थानमनुप्राप्तास्ते (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1047,6 +1253,11 @@ By what penances also does one acquire a long life?
 <details><summary>Ganguli</summary>
 
 By what acts does one become shortlived on earth?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! शुभकर्मफलगळिंद स्वर्गमार्गदल्लि होगुववर कुरितु हेळिद्देनॆ. इन्नू बेरॆ एनन्नु केळबयसुत्तीयॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1074,6 +1285,11 @@ By what acts does one become shortlived on earth?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+उमॆयु हेळिदळु: “महेश्वर! मनुष्यर कुरितु नन्नल्लि ऒंदु महा संशयविदॆ. नैपुण्यदिंद नीनु ननगॆ अदर कुरितु हेळबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महान् मे संशयः कश्चिन्मर्त्यान् प्रति महेश्वर।  
@@ -1099,6 +1315,11 @@ _उमाने पूछा—_ महेश्वर! मुझे मनु�
 O thou that art perfectly stainless, it behoveth thee to tell me what the consequences are of acts (in the matter of bestowing a long or a short life on the doer). Some are seen to be possessed of great good fortune and some weighted with misfortune. Some are of noble birth while others of ignoble birth. Some are of such repulsive features as if they are made of wood, while others are of very agreeable features at even the first sight.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! मनुष्यनु याव कर्मगळिंद दीर्घायुस्सन्नु पडॆयुत्तानॆ? अथवा ऎंथह तपस्सिनिंद दीर्घायुस्सु दॊरॆयुत्तदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केनायुर्लभते दीर्घं कर्मणा पुरुषः प्रभो।  
@@ -1118,6 +1339,11 @@ O thou that art perfectly stainless, it behoveth thee to tell me what the conseq
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देव! अनिंदित! भुवियल्लि मानवनु याव कर्मगळिंद अल्पायुवागुत्तानॆ? कर्मगळ परिणामगळ कुरितु हेळबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1144,6 +1370,13 @@ O thou that art perfectly stainless, it behoveth thee to tell me what the conseq
 Some appear to be destitute of wisdom while others are possessed of it. Some, again, are seen endued with high intelligence and wisdom, enlightened by knowledge and science. Some have to endure little pain, while others there are that are weighted with heavy calamities. Even such diverse sights are seen with respect to men. It behoveth thee, O illustrious one, to tell me the reason of all this.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु महाभोग्यरागिरुत्तारॆ. इन्नु कॆलवरु मंदभोग्यरागिरुत्तारॆ. कॆलवरु उत्तम कुलीनरागिद्दरॆ कॆलवरु दुष्कुलदल्लि हुट्टुत्तारॆ. [^bmr_13_132_132_4]
+
+[^bmr_13_132_132_4]: अपरे च महाभाग्या मंदभाग्यास्तथापरे।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपरे च महाभाग्या मन्दभाग्यास्तथापरे।  
@@ -1163,6 +1396,11 @@ Some appear to be destitute of wisdom while others are possessed of it. Some, ag
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु मरद कट्टिगॆयो ऎन्नुवंतॆ चॆन्नागि काणुवुदिल्ल. इन्नु कॆलवु मानवरु प्रियदर्शनरागिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1187,6 +1425,11 @@ Some appear to be destitute of wisdom while others are possessed of it. Some, ag
 <details><summary>Ganguli</summary>
 
 "The god of gods said, 'Verily, O goddess, I shall discourse to thee on the manifestation of the fruits of acts. It is by the rules of that manifestation that all human beings in this world enjoy or endure the consequences of their acts. That man who assumes a fierce aspect for the purpose of taking the lives of other creatures, who arms himself with stout sticks for injuring other creatures, who is seen with uplifted weapons, who slays living creatures, who is destitute of compassion, who always causes agitation to living beings, who refuses to grant protection to even worms and ants, who is endued with cruelty,--one who is such, O goddess, sinks in Hell. One who is endued with an opposite disposition and who is righteous in acts, is born as a handsome man. The man who is endued with cruelty, goes to Hell, while he that is endued with compassion ascends to Heaven. The man who goes to Hell has to endure excruciating misery.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कॆलवरु प्रज्ञॆये इल्लदवरंतॆ तोरुत्तारॆ. इन्नु कॆलवरु पंडितरागि तोरुत्तारॆ. इन्नु कॆलवरु महाप्राज्ञरू ज्ञान-विज्ञानदर्शिगळू आगिरुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1214,6 +1457,11 @@ Some appear to be destitute of wisdom while others are possessed of it. Some, ag
 One who, having sunk in Hell, rises therefrom, take birth as a man endued with short life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवरिगॆ अल्पवे बाधॆगळागुत्तवॆ. इन्नु कॆलवरिगॆ महा बाधॆगळुंटागुत्तवॆ. हीगॆ अनेक विधदल्लि मनुष्यरु काणुत्तारॆ. अदर कुरितु हेळबेकु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अल्पाबाधास्तथा केचिन्महाबाधास्तथापरे ।  
@@ -1238,6 +1486,11 @@ One who, having sunk in Hell, rises therefrom, take birth as a man endued with s
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महेश्वरनु हेळिदनु: “देवि! निल्लु! निनगॆ मर्त्यलोकदल्लि मनुष्यरॆल्लरू यावुदरिंद याव फलगळन्नु अनुभविसुत्तारो आ फलोदयद कुरितु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1271,6 +1524,11 @@ _श्रीमहेश्वरने कहा—_ देवि! अब म�
 <details><summary>Ganguli</summary>
 
 That man who is addicted to slaughter and injury, O goddess, becomes, through his sinful deeds, liable to destruction.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! प्राणिगळन्नु कॊल्लुव सलुवागि सदा कैयल्लि दंडवन्नु हिडिदु रौद्रनागिरुव, नित्यवू शस्त्रवन्नु हिडिदु भूतगणगळन्नु कॊल्लुव, सर्वभूतगळिगू निर्दयनागिरुव, नित्यवू उद्वेगवन्नुंटुमाडुव, कीट-इरुवॆगळिगू आश्रयवन्नु नीडद क्रूरि नरनु नरकवन्नु पडॆयुत्तानॆ. इदक्कॆ विपरीतवागि नडॆदुकॊळ्ळुव धर्मात्मनु रूपवंतनागि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1339,6 +1597,11 @@ That man who is addicted to slaughter and injury, O goddess, becomes, through hi
 Such a person becomes disagreeable to all creatures and endued with a short life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अहिंसकनु स्वर्गक्कॆ होगुत्तानॆ मत्तु हिंसात्मनु नरकक्कॆ होगुत्तानॆ. नरकदल्लि आ नरनु कष्टकर रौद्र यातनॆयन्नु अनुभविसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निरयं याति हिंसात्मा याति स्वर्गमहिंसकः।  
@@ -1364,6 +1627,11 @@ Such a person becomes disagreeable to all creatures and endued with a short life
 That man who belongs to what is called the White class, who abstains from the slaughter of living creatures, who has thrown away all weapons, who never inflicts any chastisement on any body, who never injures any creatures, who never causes any body to slay creatures for him, who never slays or strikes even when struck or attempted to be slain, who never sanctions or approves an act of slaughter, who is endued with compassion towards all creatures, who behaves towards others as towards his own self,--such a superior man, O goddess, succeeds in attaining to the status of a deity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆ नरकदल्लि बिद्दवरल्लि यारादरू यावागलादरू मेलॆद्दु मनुष्यनागि हुट्टिदरू अवनु अल्पायुवागिये हुट्टुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यः कश्चिन्निरयात्‌ तस्मात्‌ समुत्तरति कर्हिचित्।  
@@ -1383,6 +1651,13 @@ That man who belongs to what is called the White class, who abstains from the sl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवि! हिंसारति नरनु पापकर्मगळिंद बद्धनागि सर्वभूतगळिगू अप्रियनागि मत्तु अल्पायुवागि हुट्टुत्तानॆ. [^bmr_13_132_132_5]
+
+[^bmr_13_132_132_5]: वध्यो (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1411,6 +1686,11 @@ That man who belongs to what is called the White class, who abstains from the sl
 <details><summary>Ganguli</summary>
 
 Filled with joy, such a man enjoys diverse kinds of luxurious articles. If such a person ever takes birth in the world of men, he becomes endued with longevity and enjoys great happiness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ व्यतिरिक्तवागि सत्कुलप्रसूत, प्राणिहिंसॆयन्नु वर्जिसिरुव, शस्त्र-दंडगळन्नु त्यजिसिरुव, यावुदे कारणदिंदलू यावागलू प्राणिगळन्नु हिंसिसद, प्राणिगळन्नु गायगॊळिसद, कॊल्ललु मत्तॊब्बरिगॆ हेळद, तानू कॊल्लद, कॊल्लुववनन्नू अनुमोदिसद, ऎल्लप्राणिगळ विषयदल्लियू स्नेहपरनागिरुव, तन्नंतॆये बेरॆयवरॆंदु तिळिदिरुव पुरुषश्रेष्ठनु देवत्ववन्नु हॊंदुत्तानॆ. देवलोकदल्लि दॊरॆयुव सुखोपभोगगळन्नु संतोषदिंद अनुभविसुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1447,6 +1727,11 @@ Filled with joy, such a man enjoys diverse kinds of luxurious articles. If such 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अंथवनेनादरू यावागलादरू मनुष्यलोकदल्लि हुट्टिद्दे आदरॆ अवनु दीर्घायुवागि इह-परगळॆरडरल्लू सुखवन्नु अनुभविसुत्तानॆ मत्तु वृद्धिहॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ चेन्मानुषे लोके कदाचिदुपपद्यते।  
@@ -1472,6 +1757,13 @@ Filled with joy, such a man enjoys diverse kinds of luxurious articles. If such 
 Even this is the way of those that are of righteous conduct and righteous deeds and that are blessed with longevity, the way that was indicated by the Self-born Brahman himself and that is characterised by abstention from the slaughter of living creatures.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु ब्रह्मने उपदेशिसिरुव सदाचारी पुण्यवंत दीर्घायुषिगळ मार्गवु. प्राणिहिंसॆयन्नु त्यजिसुवुदरिंद ई मार्गवु दॊरॆयुत्तदॆ.”
+
+उमॆयु हेळिदळु: “याव शीलवुळ्ळवरु, याव सदाचारवुळ्ळवरु मत्तु याव कर्मगळिंद अथवा यावुदन्नु दानमाडुवुदरिंद पुरुषरु स्वर्गवन्नु पडॆयुत्तारॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष दीर्घायुषां मार्गः सुवृत्तानां सुकर्मिणाम्।  
@@ -1481,6 +1773,11 @@ Even this is the way of those that are of righteous conduct and righteous deeds 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 यह सत्कर्मका अनुष्ठान करनेवाले सदाचारी एवं दीर्घजीवी मनुष्योंका लक्षण है। स्वयं ब्रह्माजीने इस मार्गका उपदेश किया है। समस्त प्राणियोंकी हिंसाका परित्याग करनेसे ही इसकी उपलब्धि होती है॥६०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि उमामहेश्वरसंवाद ऎन्नुव नूरामूवत्तॆरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

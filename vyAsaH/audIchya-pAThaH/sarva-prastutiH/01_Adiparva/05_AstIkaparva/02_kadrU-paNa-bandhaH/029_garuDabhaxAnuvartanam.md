@@ -18,6 +18,11 @@ title_full = "029 कश्यपजीका गरुडको हाथी �
 
 कश्यपजीका गरुडको हाथी और कछुएके पूर्वजन्मकी कथा सुनाना, गरुडका उन दोनोंको पकड़कर एक दिव्य वटवृक्षकी शाखापर ले जाना और उस शाखाका टूटना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अकस्मात्तागि नुंगिद ब्राह्मणनन्नु गरुडनु बिडुगडॆमाडुवुदु (1-5). तंदॆ कश्यपनन्नु भेटियादुदु (6-9). आनॆ-कच्छपर जन्मवृत्तांत (10-25). गरुडनु आनॆ-कच्छपरन्नु हिडिदु हारिदुदु (26-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,13 @@ title_full = "029 कश्यपजीका गरुडको हाथी �
 (Astika Parva continued)
 
 "Sauti continued, 'A certain Brahmana with his wife had entered the throat of that ranger of the skies. The former began to burn the bird's throat like a piece of flaming charcoal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “पत्निसहित ओर्व ब्राह्मणनु अवन गंटलन्नु सेरि उरियुत्तिरुव बॆंकिय कॆंडदहागॆ सुडुत्तिरलु आ अंतरिक्षगनु अवनन्नुद्देशिसि हेळिदनु:
+
+“द्विजोत्तम! निनगागि नन्न बायियन्नु तॆरॆयुत्तेनॆ. तक्षणवे हॊरगॆ बा. सदा पाप-कर्मगळल्लि निरतनादवनागिद्दरू सह नानु याव ब्राह्मणनन्नू वधिसुवुदिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -74,6 +86,11 @@ _उग्रश्रवाजी कहते हैं—_ निषादो
 Him Garuda addressed, saying, 'O best of Brahmanas, come out soon from my mouth which I open for thee.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गरुडनु हीगॆ हेळिदुदक्कॆ ब्राह्मणनू सह हेळिदनु: “नन्न जॊतॆगॆ नन्न पत्नि निषदियू हॊरबरलि.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रुवाणमेवं गरुडं ब्राह्मणः प्रत्यभाषत।  
@@ -102,6 +119,11 @@ Him Garuda addressed, saying, 'O best of Brahmanas, come out soon from my mouth 
 <details><summary>Ganguli</summary>
 
 A Brahmana must never be slain by me, although he may be always engaged in sinful practices.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+गरुडनु हेळिदनु: “निषदियन्नू कूड निन्न संगड करॆदुकॊंडु कूडले हॊरबीळु. नन्न तेजस्सिनिंद इन्नू जीर्णवागिरदे इद्द नीवु तडमाडदे निम्म जीववन्नु उळिसिकॊळ्ळि.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +170,11 @@ Unto Garuda who had thus addressed him that Brahmana said, 'O, let this woman of
 "Garuda replied, 'My mother is ever well.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “आग आ विप्रनु निषदिय सहित हॊरबंदनु मत्तु गरुडनिगॆ कृतघ्नतॆगळन्नु हेळि तनगिष्ट प्रदेशक्कॆ तॆरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स विप्रो निष्क्रान्तो निषादीसहितस्तदा।  
@@ -167,6 +194,11 @@ _उग्रश्रवाजी कहते हैं—_ उनके ऐ�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रनु तन्न पत्निय सहित हॊरबंद तक्षण आ पक्षिराजनु ऒंदु क्षणदल्लि तन्न रॆक्कॆगळन्नु बिच्चि मनोवेगदल्लि गगनवन्नेरिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -301,6 +333,11 @@ _गरुडने कहा—_ मेरी माता सदा कुश�
 Indeed, I shall fetch it today for emancipating my mother from her bondage.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दारियल्लि कंड तन्न तंदॆयु प्रश्निसलु हेळिदनु: “सर्पगळिंद कळुहिसल्पट्ट नानु सोमवन्नु तरलु हॊरटिरुवॆ. अदन्नु तंदु इंदु नानु तायिगॆ दासत्वदिंद विमोचनॆ दॊरकिसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहं हि सर्पैः प्रहितः सोममाहर्तुमुत्तमम्।  
@@ -337,6 +374,11 @@ Indeed, I shall fetch it today for emancipating my mother from her bondage.
 My mother command me, saying, 'Eat thou the Nishadas.' I have eaten them by thousands, but my hunger is not appeased. Therefore, O worshipful one, point out to me some other food, by eating which, O master, I may be strong enough to bring away amrita by force. Thou shouldst indicate some food wherewith I may appease my hunger and thirst.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निषादरन्नु भक्षिसलु तायियु हेळिदळु. अवरन्नु सहस्रारु संख्यॆगळल्लि भक्षिसिदॆनादरू ननगॆ तृप्तियागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मात्रा चात्र समादिष्टो निषादान् भक्षयेति ह।  
@@ -361,6 +403,11 @@ My mother command me, saying, 'Eat thou the Nishadas.' I have eaten them by thou
 <details><summary>Ganguli</summary>
 
 "Kasyapa replied, 'This lake thou seest is sacred. It hath been heard, of even in the heavens. There is an elephant, with face downwards, who continually draggeth a tortoise, his elder brother. I shall speak to you in detail of their hostility in former life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भगवन्! प्रभो! भुंजिसि अमृतवन्नु तरलु समर्थनागुवंतॆ बेरॆ यावुदादरू भोजनवन्नु तोरिसिकॊडु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -474,6 +521,11 @@ Just listen as I tell you why they are here.
 "There was of old a great Rishi of the name of Vibhavasu. He was exceedingly wrathful.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कश्यपनु हेळिदनु: “हिंदॆ विभावसु ऎंब हॆसरिन कोपस्वभावद महर्षियॊब्बनिद्दनु. अवनिगॆ महातपस्वि सुप्रतीकनॆंब तम्मनिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीद् विभावसुर्नाम महर्षिः कोपनो भृशम् ॥ १५ ॥  
@@ -508,6 +560,11 @@ Just listen as I tell you why they are here.
 He had a younger brother of the name of Supritika. The latter was averse to keeping his wealth jointly with his brother's. And Supritika would always speak of partition. After some time his brother Vibhavasu told Supritika, 'It is from great foolishness that persons blinded by love of wealth always desire to make a partition of their patrimony. After effecting a partition they fight with each other, deluded by wealth. Then again, enemies in the guise of friends cause estrangements between ignorant and selfish men alter they become separated in wealth, and pointing out faults confirm their quarrels, so that the latter soon fall one by one. Absolute ruin very soon overtakes the separated. For these reasons the wise never speak approvingly of partition amongst brothers who, when divided, do not regard the most authoritative Sastras and live always in fear of each other. But as thou, Supritika, without regarding my advice impelled by desire of separation, always wishest to make an arrangement about your property, thou shall become an elephant.' Supritika, thus cursed, then spake unto Vibhavasu, 'Thou also shall become a tortoise moving in the midst of the waters.'
 
 "And thus on account of wealth those two fools, Supritika and Vibhavasu, from each other's curse, have become an elephant and a tortoise respectively.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामुनि सुप्रतीकनु अण्णनल्लि धनवन्नु इडलु इच्छिसदे अदर विभजनॆयागबेकॆंदु नित्यवू केळुत्तिद्दनु. आग विभावसुवु तम्म सुप्रतीकनिगॆ हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -547,6 +604,11 @@ He had a younger brother of the name of Supritika. The latter was averse to keep
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“बहळष्टु जनरु मोहदिंद विभजनॆयन्नु माडलु सदा बयसुत्तिरुत्तारॆ. आदरॆ विभजनॆयाद नंतर अर्थमोहितरागि अवरु अन्योन्यरन्नु कडॆगणिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विभागं बहवो मोहात् कर्तुमिच्छन्ति नित्यशः।  
@@ -567,6 +629,11 @@ He had a younger brother of the name of Supritika. The latter was averse to keep
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु बेरॆबेरॆयादद्दन्नु तिळिदु स्वार्थि शत्रुगळु मित्ररूपदल्लि बंदु अदे धनद सलुवागि अवरल्लि इन्नू दॊड्ड बिरुकन्नु हुट्टिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स्वार्थपरान् मूढान् पृथग्भूतान् स्वकैर्धनैः।  
@@ -586,6 +653,11 @@ He had a younger brother of the name of Supritika. The latter was averse to keep
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नू दूरवागिद्दारॆंदु तिळिदु इतररु अवर पतनक्कॆ कारणरागुत्तारॆ. हीगॆ बेरॆबेरॆयाद सहोदररु बेगने नाशवन्नु हॊंदुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -615,6 +687,11 @@ He had a younger brother of the name of Supritika. The latter was averse to keep
 <details><summary>Ganguli</summary>
 
 Owing to their wrath, they have both become inferior animals. And they are engaged in hostilities with each other, proud of their excessive strength and the weight of their bodies.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आद्दरिंद गुरुशास्त्रगळल्लि निबद्ध पंडितरु अन्योन्यरल्लि प्रीतियिरुववर नडुवॆ अर्थविभजनॆयन्नु ऒप्पुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -650,6 +727,11 @@ Owing to their wrath, they have both become inferior animals. And they are engag
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ सुप्रतीक! धनवन्नु विंगडिसलु इच्छिसुत्तिरुव निन्नन्नु नियंत्रिसुवुदु कष्टवागुत्तिदॆ. आदुदरिंद नीनु ऒंदु आनॆयागुत्तीयॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नियन्तुं न हि शक्यस्त्वं भेदतो धनमिच्छसि।  
@@ -673,6 +755,11 @@ Owing to their wrath, they have both become inferior animals. And they are engag
 <details><summary>Ganguli</summary>
 
 And in this lake those two beings of huge bodies are engaged in acts according to their former hostility. Look here, one amongst them, the handsome elephant of huge body, is even now approaching. Hearing his roar, the tortoise also of huge body, living within the waters, cometh out, agitating the lake violently. And seeing him the elephant, curling his trunk, rusheth into the water. And endued with great energy, with motion of his tusks and fore-part of his trunk and tail and feet, he agitates the water of the lake abounding with fishes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति शपिसल्पट्ट सुप्रतीकनु विभावसुविगॆ हेळिदनु: “नीनू कूड नीरिनल्लि चलिसुव आमॆयागुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -707,6 +794,11 @@ And in this lake those two beings of huge bodies are engaged in acts according t
 And the tortoise also of great strength, with upraised head, cometh forward for an encounter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई रीति संपत्तिन सलुवागि मूढचेतस सुप्रतीक मत्तु विभावसु इब्बरू अन्योन्यरिगॆ शापवन्नित्तु गज-कच्छप रूपगळन्नु हॊंदिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमन्योन्यशापात् तौ सुप्रतीकविभावसू ।  
@@ -735,6 +827,15 @@ And the tortoise also of great strength, with upraised head, cometh forward for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+रोषदोषदिंद कीळुयोनिगळल्लि जनिसिदरू कूड अवरवर प्रमाण मत्तु बलदिंद दर्पित अवरीर्वरु परस्पररल्लि द्वेषवन्नु साधिसिकॊंडे बंदिद्दारॆ.
+
+आ ईर्वरु महाकायरु ई सरोवरदल्लि अवर पूर्व वैरत्ववन्नु मुंदुवरिसिद्दारॆ. नोडु! आ सुंदर महागजवु नीरिनकडॆगॆ बरुत्तिदॆ.
+
+अवन कूगिन शब्धदिंद नीरिन ऒळगिद्द महाकाय आमॆयु सरोवरवन्नु अल्लोल कल्लोलगॊळिसुत्ता मेलॆ एरुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -767,6 +868,13 @@ And the tortoise also of great strength, with upraised head, cometh forward for 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडिद वीर आनॆयु तन्न दंत, सॊंडिलु, मत्तु बालगळन्नु सुरुळिसुत्ति वेगदिंद नीरन्नु प्रवेशिसुत्तिदॆ.
+
+मीनुगळिंद तुंबिद सरोवरवन्नु अदु अल्लोलकल्लोलगॊळिसुत्तिदॆ. वीर आमॆयू कूड तन्न तलॆयन्नु मेलॆत्ति युद्धक्कागि मुंदॆ बरुत्तिदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +916,11 @@ And the tortoise also of great strength, with upraised head, cometh forward for 
 And the elephant is six yojanas in height and twice that measure in circumference. And the height of the tortoise also is three yojanas and his circumference ten.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ अनॆय ऎत्तर आरु योजन मत्तु परिधियु अदर ऎरडरष्टु. आमॆयू कूड मूरु योजन ऎत्तर मत्तु अदर ऎरडु पट्टु अगलवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षडुच्छ्रितो योजनानि गजस्तद्‌द्विगुणायतः ।  
@@ -836,6 +949,11 @@ And the elephant is six yojanas in height and twice that measure in circumferenc
 <details><summary>Ganguli</summary>
 
 Eat thou up both of them that are madly engaged in the encounter and bent upon slaying each other, and then accomplish the task that thou desirest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति परस्पररन्नु कॊल्लुव हठदिंद युद्धनिरतराद इवरीर्वरन्नू भक्षिसि निन्न कार्यवन्नु मुंदुवरॆसु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -990,6 +1108,11 @@ So ends the twenty-ninth section in the Astika Parva of the Adi Parva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सूतनु हेळिदनु: “पितृवाक्यवन्नु केळिद आ अंतरिक्षगनु भीमवेगदल्लि ऒंदु नखदिंद आनॆयन्नू इन्नॊंदरिंद आमॆयन्नू हिडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अपश्यन्निर्मलजलं नानापक्षिसमाकुलम् ।  
@@ -1024,6 +1147,13 @@ So ends the twenty-ninth section in the Astika Parva of the Adi Parva.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बयसिद फलगळन्नु कॊडुव आ वृक्षगळु हॆदरि तत्तरिसुवुदन्नु कंड खेचरनु रूपदल्लि सरिसाटि इरद अन्य वृक्षगळ कडॆ हारिदनु.
+
+कांचन-रजत फल मत्तु वैढूर्यद रॆंबॆगळिंद कूडिद आ महाद्रुमगळु सागरद अलॆगळिंद तॊळॆयल्पट्टु हॊळॆयुत्तिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1064,6 +1194,11 @@ So ends the twenty-ninth section in the Astika Parva of the Adi Parva.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिये विस्तारवागि बॆळॆदिद्द रोहिणपापदवॊंदु मनोवेगदल्लि इळियुत्तिद्द आ खगश्रेष्ठनिगॆ “शतयोजन विस्तीर्णवुळ्ळ नन्न ई महाशाखॆगळ मेलॆ बंदिळिदु आ आनॆ-आमॆगळन्नु तिन्नु!” ऎंदु हेळितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1122,6 +1257,11 @@ _वटवृक्ष बोला—_ पक्षिराज! यह जो 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+खगोत्तमनु तन्न वेगवन्नु कडिमॆ माडुत्ता निधानवागि बंदिळिदाग, सहस्रारु पक्षिगळन्नॊडगूडिद आ पर्वत समान वृक्षवु तत्तरिसि, दप्प दप्प ऎलॆगळ आ रॆंभॆयु तुंडायितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्रुमं पतगसहस्रसेवितं  
@@ -1133,6 +1273,11 @@ _वटवृक्ष बोला—_ पक्षिराज! यह जो 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तब पर्वतके समान विशाल शरीरवाले, पक्षियोंमें श्रेष्ठ, वेगशाली गरुड सहस्रों विहंगमोंसे सेवित उस महान् वृक्षको कम्पित करते हुए तुरंत उसपर जा बैठे। बैठते ही अपने असह्य वेगसे उन्होंने सघन पल्लवोंसे सुशोभित उस विशाल शाखाको तोड़ डाला॥४४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारदल्लि आदिपर्वदल्लि आस्तीकपर्वदल्लि सौपर्णदल्लि इप्पत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

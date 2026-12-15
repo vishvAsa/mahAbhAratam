@@ -14,6 +14,11 @@ title_full = "045 देहरूपी कालचक्रका तथा �
 
 देहरूपी कालचक्रका तथा गृहस्थ और ब्रह्मणके धर्मका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्णनु अर्जुननिगॆ मोक्ष विषयक गुरु-शिष्यर संवादवन्नु मुंदुवरिसि हेळिदुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -48,6 +53,17 @@ title_full = "045 देहरूपी कालचक्रका तथा �
 <details><summary>Ganguli</summary>
 
 "Brahmana said, 'The wheel of life moves on. It has the understanding for its strength; the mind for the pole (on which it rests); the group of senses for its bonds, the (five) great elements for its nave, and home for its circumference.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनोवेगद कालचक्रवु आयासविल्लदे तिरुगुत्तले इरुत्तदॆ. ई कालचक्रक्कॆ बुद्धिये सार, मनस्से स्थंभ मत्तु इंद्रियग्रामवु इदर बंधन. पंचमहाभूतगळु इदर अविष्कंभ मत्तु निमेषवु ई चक्रक्कॆ सुत्तुवरॆद पट्टि. मुप्पु-शोकगळिंद कूडिद ई कालचक्रक्कॆ व्याधि-व्यसनगळे संचारगळु. देश-कालगळल्लि संचरिसुव ई कालचक्रक्कॆ श्रम-व्यायामगळे शब्ध. हगलु-रात्रिगळे ई कालचक्रद सुत्तुगळु. इदु शीत-उष्णगळिंद सुत्तुवरॆयल्पट्टिदॆ. सुख-दुःखगळु इदर संधिगळु. हसिवु-बायारिकॆगळु इदक्कॆ चुच्चिद मॊळॆगळु. बिसिलु-नॆरळुगळु इदर नडुगॆ मत्तु रॆप्पॆगळ बडितवु इदर हंदाडुविकॆ. ई चक्रवु मोहवॆंब घोर कॆसरिनल्लि हुदुगिकॊंडिदॆ मत्तु अरिविल्लदॆये उरुळिकॊंडु होगुत्तिरुत्तदॆ. मास-अर्धमासगळु इदर लॆख्क. बदलागुत्तले इरुव ई चक्रवु लोकदल्लॆल्ला संचरिसुत्तदॆ. तमोगुणवु इदर चलनॆयन्नु निग्रहिसुव कॆसरु. रजोगुणवु इदर वेगवन्नु हॆच्चिसुवंथहुदु मत्तु सत्त्वगुणवु इदर अलंकार-दीप. ई रीति गुणगळु इदर मेलॆ प्रभावबीरुत्तवॆ. स्वरविग्रहगळे इदर नाभि. शोकसंघातदंतॆ वर्तिसुत्तदॆ. क्रिया-कारणसंयुक्तवाद ई कालचक्रद विस्तारवु अनुराग. लोभ-तृष्णॆगळे इदु मेलॆ-कॆळगॆ होगुवंतॆ माडुत्तवॆ. ई चक्रवु अज्ञानदिंद हुट्टिदॆ. भय-मोहगळे इदर परिवारवु. इदु भूतगळ संमोहनक्कॆ कारण. आनंद-प्रीतिगळन्ने अरसिकॊंडु इदु होगुत्तिरुत्तदॆ. काम-क्रोधगळन्नु संग्रहिसिकॊळ्ळुत्तिरुत्तदॆ. ऎल्लवुगळ मूलवाद ई अव्ययवु महत्तिनिंद प्रारंभवागि विशेषद अंत्यदवरॆगू यावुदे तडॆयिल्लदॆयू सुत्तुत्तिरुत्तदॆ. [^bmr_14_045_45_1] [^bmr_14_045_45_2] [^bmr_14_045_45_3]
+
+[^bmr_14_045_45_1]: महाभूतपरिस्कंधं निवेशपरिवेशनम्।   ऎंब पाठांतरविदॆ.
+
+[^bmr_14_045_45_2]: जराशोकसमाविष्टं व्याधिव्यसनसंभवम्।   ऎंब पाठांतरविदॆ.
+
+[^bmr_14_045_45_3]: महाहंकार दीप्तं च गुणसंजातवर्तनम्।   अरतिग्रहणानीकं शोकसंहारवर्तनम्।।   ऎंब पाठांतरविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -135,6 +151,11 @@ _ब्रह्माजीने कहा—_ महर्षियो! म�
 It is overwhelmed by decrepitude and grief, and it has diseases and calamities for its progeny. That wheel relates in time and place. It has toil and exercise for its noise. Day and Night are the rotations of that wheel. It is encircled by heat and cold. Pleasure and pain fire its joints, and hunger and thirst are the nails fixed into it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्वंद्वगळिंद कूडिद चेतनविल्लद ई कालचक्रवु अमररॊंदिगिन ई जगत्तिगॆ सृष्टि-लयगळन्नु तिळिसिकॊडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् द्वन्द्वसमायुक्तं कालचक्रमचेतनम् ।  
@@ -163,6 +184,11 @@ It is overwhelmed by decrepitude and grief, and it has diseases and calamities f
 <details><summary>Ganguli</summary>
 
 Sun-shine and shade are the ruts (it causes). It is capable of being agitated during even such a short space of time as is taken up by the opening and the closing of the eyelid. It is enveloped in the terrible waters of delusion. It is ever revolving and void of consciousness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कालचक्रद प्रवृत्ति-निवृत्तिगळन्नु तत्त्वतः तिळिदुकॊंड नरनु इरुववुगळल्लि नित्यवू मोहवन्निडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +227,11 @@ Sun-shine and shade are the ruts (it causes). It is capable of being agitated du
 It is measured by months and half-months. It is not uniform (being ever-changing), and moves through all the worlds. Penances and vows are its mud. Passion's force is its mover. It is illuminated by the great egoism, and is sustained by the qualities.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अंथह मुनियु सर्वसंक्लेशगळिंद विमुक्तनागि, सर्वद्वंद्वगळन्नु मीरि सर्वपापगळिंद विमुक्तनागि परमगतियन्नु पडॆयुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विमुक्तः सर्वसंस्कारैः सर्वद्वन्द्वविवर्जितः ।  
@@ -226,6 +257,11 @@ It is measured by months and half-months. It is not uniform (being ever-changing
 Vexations (caused by the non-acquisition of what is desired) are the fastenings that bind it around. It revolves in the midst of grief and destruction.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ग्रहस्थ, ब्रह्मचारी, वानप्रस्थ मत्तु भिक्षुक – ई नाल्कु आश्रमगळल्लि ग्रहस्थाश्रमवे मूलवादुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहस्थो ब्रह्मचारी च वानप्रस्थोऽथ भिक्षुकः।  
@@ -245,6 +281,11 @@ Vexations (caused by the non-acquisition of what is desired) are the fastenings 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ई लोकदल्लि याव याव आगमगळिवॆयॆंदु हेळुत्तारो अवुगळन्नु तिळिदुकॊळ्ळुवुदु श्रेयस्सु ऎंब सनातन उक्तिये इदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +317,11 @@ Vexations (caused by the non-acquisition of what is desired) are the fastenings 
 It is endued with actions and the instruments of action.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु संस्कारगळिंद संस्कृतनागि यथावत्तागि व्रतचरितनागिद्दुकॊंडु समावर्तवन्नु माडिकॊंडु गुणविशिष्टकुलदल्लि हुट्टिदवळन्नु वेदवत्तागि विवाहवागबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्कारैः संस्कृतः पूर्वं यथावच्चरितव्रतः।  
@@ -303,6 +349,11 @@ It is large and is extended by attachments. It is rendered unsteady by cupidity 
 It is attended upon by fear and delusion, and is the cause of the delusion of all beings. It moves towards joy and pleasure, and has desire and wrath for its possession.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न पत्नियल्लि अनुरतनागि, जितेंद्रियनू, शिष्टाचारियू, दांतनू आगिद्दुकॊंडु, ऐदु महायज्ञगळन्नु श्रद्धावंतनागि यजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वदारनिरतो नित्यं शिष्टाचारो जितेन्द्रियः।  
@@ -326,6 +377,11 @@ It is attended upon by fear and delusion, and is the cause of the delusion of al
 <details><summary>Ganguli</summary>
 
 It is made up of entities beginning with Mahat and ending with the gross elements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु मत्तु अतिथिगळिगॆ नीडि उळिद शिष्टवन्नु ऊटमाडबेकु. वेदकर्मगळल्लि निरतनागिरबेकु. यथाशक्तियागि यथाविधियागि यज्ञ-दानगळल्लि तॊडगिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -353,6 +409,11 @@ It is made up of entities beginning with Mahat and ending with the gross element
 It is characterised by production and destruction going on ceaselessly.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुनियादवनु कै-कालुगळ चपलतॆ, कण्णुगळ चपलतॆ मत्तु मातु-अंगगळ चपलतॆयन्निट्टुकॊंडिरबारदु. इदे शिष्टनन्नु गुरुतिसुव लक्षणवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न पाणिपादचपलो न नेत्रचपलो मुनिः।  
@@ -377,6 +438,11 @@ It is characterised by production and destruction going on ceaselessly.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू यज्ञोपवीतवन्नु धरिसिकॊंडिरबेकु. बिळिय वस्त्रगळन्नु उडबेकु. शुचियागिरबेकु. नियतनागि, सदा दम-दानगळल्लि निरतनागिरबेकु. मत्तु शिष्टर सहवासदल्लिरबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -408,6 +474,11 @@ It is characterised by production and destruction going on ceaselessly.
 Its speed is like that of the mind, and it has the mind for its boundary. This wheel of life that is associated with pairs of opposites and devoid of consciousness, the universe with the very immortals should cast away, abridge, and check. That man who always understands accurately the motion and stoppage of this wheel of life, is never seen to be deluded, among all creatures. Freed from all impressions, divested of all pairs of opposites, released from all sins, he attains to the highest goal. The householder, the Brahmacharin, the forest recluse and the mendicant,--these four modes of life have all been said to have the householder's mode for their foundation. Whatever system of rules is prescribed in this world, their observance is beneficial. Such observance has always been highly spoken of. He who has been first cleansed by ceremonies, who has duly observed vows, who belongs in respect of birth to a race possessed of high qualifications, and who understands the Vedas, should return (from his preceptor's house).
 
 Always devoted to his wedded spouse, conducting himself after the manner of the good, with his senses under subjugation, and full of faith, one should in this world perform the five sacrifices. He who eats what remains after feeding deities and guests, who is devoted to the observance of Vedic rites, who duly performs according to his means sacrifices and gifts, who is not unduly active with his hands and feet, who is not unduly active with his eye, who is devoted to penances, who is not unduly active with his speech and limits, comes under the category of Sishta or the good. One should always bear the sacred thread, wear white (clean) clothes, observe pure vows, and should always associate with good men, making gifts and practising self-restraint. One should subjugate one's lust and stomach, practise universal compassion, and be characterised by behaviour that befits the good. One should bear a bamboo-stick, and a water-pot filled with water. Having studied, one should teach; likewise should also make sacrifices himself and officiate at the sacrifices of others. One should also make gifts made to oneself. Verily, one's conduct, should be characterised by these six acts.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिश्न-उदरगळन्नु गॆद्दु, ऎल्लरॊडनॆयू मैत्रभावदिंदिद्दुकॊंडु शिष्टाचारसमाहितनागिरबेकु. बिदिरिन दंडवन्नू नीरुतुंबिद कमंडलुवन्नू धरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -457,6 +528,11 @@ Always devoted to his wedded spouse, conducting himself after the manner of the 
 Know that three of these acts should constitute the livelihood of the Brahmanas, viz., teaching (pupils), officiating at the sacrifices of others, and the acceptance of gifts from a person that is pure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अध्ययन, अध्यापन, यजन, याजन, दान मत्तु प्रतिग्रहण ई आरु गुणगळिरुव वृत्तियन्नु आचरिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अधीत्याध्यापनं कुर्यात् तथा यजनयाजने।  
@@ -482,6 +558,11 @@ Know that three of these acts should constitute the livelihood of the Brahmanas,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवुगळल्लि यज्ञमाडिसुवुदु, अध्ययन माडिसुवुदु मत्तु शुद्धरिंद दानवन्नु स्वीकरिसुवुदु – ई मूरु ब्राह्मणर जीविकॆगॆ साधनगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 त्रीणि कर्माणि जानीत ब्राह्मणानां तु जीविका।  
@@ -505,6 +586,11 @@ Know that three of these acts should constitute the livelihood of the Brahmanas,
 <details><summary>Ganguli</summary>
 
 As to the other duties that remain, numbering three, viz., making of gifts, study, and sacrifice, these are accompanied by merit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+उळिद अन्य मूरु कर्मगळु – दानमाडुवुदु, अध्ययन माडुवुदु मत्तु यज्ञगळन्नु माडुवुदु – धर्मार्जनॆय साधनगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +620,13 @@ As to the other duties that remain, numbering three, viz., making of gifts, stud
 Observant of penances, self-restrained, practising universal compassion and forgiveness, and looking upon all creatures with an equal eye, the man that is conversant with duties should never be heedless with regard to those three acts. The learned Brahmana of pure heart, who observes the domestic mode of life and practises rigid vows, thus devoted and thus discharging all duties to the best of his power, succeeds in conquering Heaven.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धर्मविदुवु ई मूरु कर्मगळल्लि अप्रमादनागिरबेकु - जितेंद्रियनू, मैत्रभावनॆयुळ्ळवनू, क्षमायुक्तनू, सर्वभूतगळिगॆ समनू, मुनियू आगिरबेकु.
+
+ई ऎल्लवन्नू शुचियाद विप्रनु यथाशक्ति पालिसिकॊंडु बंदरॆ अंथह संशितव्रत गृहस्थनु स्वर्गवन्नु गॆल्लुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेष्वप्रमादं कुर्वीत त्रिषु कर्मसु धर्मवित्।  
@@ -545,6 +638,11 @@ Observant of penances, self-restrained, practising universal compassion and forg
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 धर्मज्ञ ब्राह्मणको इनके पालनमें कभी प्रमाद नहीं करना चाहिये। इन्द्रियसंयमी, मित्रभावसे युक्त, क्षमावान्, सब प्राणियोंके प्रति समानभाव रखनेवाला, मननशील, उत्तम व्रतका पालन करनेवाला और पवित्रतासे रहनेवाला गृहस्थ ब्राह्मण सदा सावधान रहकर अपनी शक्तिके अनुसार यदि उपर्युका नियमोंका पालन करता है तो वह स्वर्गलोकको जीत लेता है॥२४-२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अनुगीतायां गुरुशिष्यसंवाद ऎन्नुव नल्वत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

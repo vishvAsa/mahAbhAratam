@@ -14,6 +14,11 @@ title_full = "051 सारस्वततीर्थकी महिमाक�
 
 सारस्वततीर्थकी महिमाके प्रसंगमें दधीच ऋषि और सारस्वत मुनिके चरित्रका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+महर्षि दधीचियिंद सरस्वतियल्लि ऋषि सारस्वतन जनन (1-24). दधीचिय अस्थिगळिंद इंद्रनु आयुधगळन्नु तयारिसि दैत्य-दानवरन्नु संहरिसिदुदु (25-33). सारस्वत मुनियु हन्नॆरडु वर्षगळ बरगालदल्लि इतर मुनिगळिगॆ वेदाध्ययनगळन्नु माडिसिदुदु (34-51).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "051 सारस्वततीर्थकी महिमाक�
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "There, in that tirtha, O Bharata, where the Lord of stars had in former days performed the rajasuya sacrifice, a great battle was fought in which Taraka was the root of the evil.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! सोमतीर्थदल्लि उडुपती चंद्रनु राजसूयवन्नु नडॆसिद्दनु. अल्लिये तारकामय महा संग्रामवू नडॆदित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ भरतनन्
 Bathing in that tirtha and making many presents, the virtuous Bala of cleansed soul proceeded to the tirtha of the muni named Sarasvata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कूड स्नानमाडि दानगळन्नित्तु आत्मवान् बलरामनु धर्मात्म सारस्वत मुनिय तीर्थक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राप्युपस्पृश्य बले दत्त्वा दानानि चात्मवान्।  
@@ -89,6 +104,11 @@ Bathing in that tirtha and making many presents, the virtuous Bala of cleansed s
 There, during a drought extending for twelve years, the sage Sarasvata, in former days, taught the Vedas unto many foremost of brahmanas."
 
 Janamejaya said, "Why did the sage Sarasvata, O thou of ascetic merit, teach the Vedas unto the rishis during a twelve years' drought?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि हिंदॆ सारस्वत मुनियु हन्नॆरडु वर्षगळ अनावृष्टियिंद पीडितरागिद्द द्विजोत्तमरिगॆ वेदाध्ययवन्नु माडिसिद्दनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -127,6 +147,11 @@ Janamejaya said, "Why did the sage Sarasvata, O thou of ascetic merit, teach the
 Vaishampayana continued, "In days of yore, O monarch, there was an intelligent sage of great ascetic merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “हिंदॆ तपोधन सारस्वत मुनियु हन्नॆरडु वर्षगळ बरगालविद्दाग हेगॆ वेदाध्ययन माडिसिदनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं द्वादशवार्षिक्यामनावृष्ट्‌यां द्विजोत्तमान् ।  
@@ -157,6 +182,11 @@ _जनमेजयने पूछा—_ मुने! प्राचीन�
 He was celebrated by the name of Dadhica. Possessing a complete control over his senses, he led the life of a brahmacari.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! हिंदॆ दधीच ऎंदु विख्यातनाद ब्रह्मचारी जितेंद्रिय महातपस्वि धीमान् मुनियिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीत् पूर्वं महाराज मुनिर्धीमान् महातपाः।  
@@ -180,6 +210,11 @@ _वैशम्पायनजीने कहा—_ महाराज! प�
 <details><summary>Ganguli</summary>
 
 In consequence of his excessive ascetic austerities Shakra was afflicted with a great fear. The sage could not be turned (away from his penance) by the offer of even diverse kinds of rewards.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विभो! अवन तपस्सिनिंद शक्रनु सततवू भयपडुत्तिद्दनु. बहुविधद फलगळिंदलू अवनन्नु लोभगॊळिसलु शक्यवागलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +242,11 @@ In consequence of his excessive ascetic austerities Shakra was afflicted with a 
 At last the chastiser of Paka, for tempting the sage, despatched unto him the exceedingly beautiful and celestial apsara, by name Alambusa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु लोभगॊळिसलु पाकशासननु दिव्य पुण्यॆ सुंदरि अप्सरॆ अलंबुसळन्नु कळुहिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रलोभनार्थं तस्याथ प्राहिणोत् पाकशासनः।  
@@ -230,6 +270,11 @@ At last the chastiser of Paka, for tempting the sage, despatched unto him the ex
 <details><summary>Ganguli</summary>
 
 Thither where on the banks of the Sarasvati the high-souled sage was engaged in the act of gratifying the gods, the celestial damsel named above, O monarch, made her appearance.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ महात्मनु सरस्वती तीरदल्लि देवतॆगळिगॆ तर्पणॆगळन्नु नीडुत्तिरुवाग आ भामिनियु अवन समीप होदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -257,6 +302,11 @@ Thither where on the banks of the Sarasvati the high-souled sage was engaged in 
 Beholding that damsel of beautiful limbs, the vital seed of that ascetic of cleansed soul came out. It fell into the Sarasvati, and the latter held it with care.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळ दिव्य देहवन्नु कंडु भावितात्म ऋषिय रेतस्सु सरस्वतियल्लिये स्खलनवायितु. अदन्नु आ नदियु स्वीकरिसिदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां दिव्यवपुषं दृष्ट्वा तस्यर्षेर्भावितात्मनः।  
@@ -276,6 +326,11 @@ Beholding that damsel of beautiful limbs, the vital seed of that ascetic of clea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषर्षभ! तन्न मडिलल्लि बिद्द आ रेतस्सन्नु नोडि पुत्रनिगोस्कर आ महानदियु अदन्नु गर्भदल्लि धरिसिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -303,6 +358,11 @@ Beholding that damsel of beautiful limbs, the vital seed of that ascetic of clea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभो! समयानंतरदल्लि आ श्रेष्ठ नदियु हॆत्तु, मगनन्नु ऎत्तिकॊंडु ऋषिय बळि होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुषुवे चापि समये पुत्रं सा सरितां वरा।  
@@ -322,6 +382,11 @@ Beholding that damsel of beautiful limbs, the vital seed of that ascetic of clea
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! ऋषिसंसदियल्लिद्द आ मुनिसत्तमनन्नु कंडु अवनिगॆ पुत्रनन्नु नीडुत्ता नदियु हेळिदळु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +414,13 @@ Beholding that damsel of beautiful limbs, the vital seed of that ascetic of clea
 <details><summary>Ganguli</summary>
 
 Indeed, O bull among men, the River, beholding that seed, held it in her womb. In time the seed developed into a foetus and the great river held it so that it might be inspired with life as a child. When the time came, the foremost of rivers brought forth that child and then went, O lord, taking it with her, to that rishi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ब्रह्मर्षे! इवनु निन्न मग. हिंदॆ अप्सरॆ अलंबुसळन्नु नोडि निन्न रेतस्कलनवादाग निन्न मेलिन भक्तियिंद इवनन्नु नन्न गर्भदल्लि धरिसिद्दॆ.
+
+ब्रह्मर्षे! निन्न तेजस्सु नाशवागबारदॆंदु निश्चयिसि निन्न मेलिन भक्तियिंद नानु अदन्नु नन्न उदरदल्लि धरिसिद्दॆ. नानु निनगॊप्पिसुत्तिरुव निन्न ई अनिंदित मगनन्नु स्वीकरिसु!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -393,6 +465,15 @@ Beholding that best of rishis in a conclave, Sarasvati, O monarch, while making 
 Having said so unto that great river, the sage, gratified and filled with joy, then praised her in these words.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु संतोषदिंद आ द्विजोत्तमनु पुत्रनन्नु कैगॆत्तिकॊंडु प्रीतियिंद अवन नॆत्तियन्नु आघ्राणिसिदनु,
+
+भरतसत्तम! अवनन्नु बहळ हॊत्तु अप्पिकॊंडे इद्द आ महामुनियु प्रीतियिंद सरस्वतिगॆ वरवन्नित्तनु.
+
+“सुभगे! निन्न नीरिनिंद तर्पणॆयन्नु स्वीकरिसिद विश्वेदेवरु, मत्तु पितृगणगळॊंदिगॆ गंधर्वाप्सर गणगळु तृप्तिहॊंदुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः प्रतिजग्राह प्रीतिं चावाप पुष्कलाम् ॥ १५ ॥  
@@ -427,6 +508,11 @@ Having said so unto that great river, the sage, gratified and filled with joy, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! हीगॆ हेळि परमहृष्टनाद अवनु आ महानदियन्नु स्तुतिसिदनु. अदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्त्वा स तु तुष्टाव वचोभिर्वै महानदीम् ॥ १८ ॥  
@@ -459,6 +545,15 @@ Having said so unto that great river, the sage, gratified and filled with joy, t
 <details><summary>Ganguli</summary>
 
 Listen to them duly, O king! 'Thou hast taken thy rise, O highly blessed one, from the lake of Brahman in days of old. All ascetics of rigid vows know thee, O foremost of rivers! Always of agreeable features, thou hast done me great good!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“महाभागे! हिंदॆ नीनु ब्रह्मसरस्सिनिंद हरिदुबंदॆ. नदिश्रेष्ठळे! संशितव्रत मुनिगळु निन्नन्नु तिळिदिद्दारॆ.
+
+प्रियदर्शने! ननगॆ कूड नीनु सततवू प्रियवन्नुंटुमाडुत्तिरुवॆ. आदुदरिंद वरवर्णिनी! निन्न ई मगनु महान् सारस्वतनॆंदागुत्तानॆ.
+
+निन्न लोकभावन मगनु निन्नदे हॆसरिनिंद प्रथितनागुवनु. सारस्वतनॆंदु ख्यातनागि महातपस्वियागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -500,6 +595,11 @@ Listen to them duly, O king! 'Thou hast taken thy rise, O highly blessed one, fr
 This thy great child, O thou of the fairest complexion, will be known by the name of Sarasvata! This thy son, capable of creating new worlds, will become known after thy name! Indeed, that great ascetic will be known by the name of Sarasvata! During a drought extending for twelve years, this Sarasvata, O blessed one, will teach the Vedas unto many foremost of brahmanas!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाभागे! ई सारस्वतनु हन्नॆरडु वर्षगळ अनावृष्टियादाग द्विजर्षभरिगॆ वेदाध्ययवन्नु नीडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सारस्वत इति ख्यातो भविष्यति महातपाः।  
@@ -530,6 +630,11 @@ This thy great child, O thou of the fairest complexion, will be known by the nam
 <details><summary>Ganguli</summary>
 
 O blessed Sarasvati, through my grace, thou shalt, O beautiful one, always become the foremost of all sacred rivers!' Even thus was the great River praised by the sage after the latter had granted her boons.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभे! महाभागे! सरस्वती! नन्न प्रसाददिंद नीनु ऎल्ल पुण्य नदिगळिगिंतलू हॆच्चिन पुण्यॆयागुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -563,6 +668,11 @@ O blessed Sarasvati, through my grace, thou shalt, O beautiful one, always becom
 The River then, in great joy, went away, O bull of Bharata's race, taking with her that child.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! हीगॆ अवनिंद स्तुतिसल्पट्टु मत्तु वरवन्नु पडॆदु महानदियु संतसदिंद पुत्रनन्नु करॆदुकॊंडु होदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं सा संस्तुतानेन वरं लब्ध्वा महानदी ॥ २४ ॥  
@@ -594,6 +704,11 @@ The River then, in great joy, went away, O bull of Bharata's race, taking with h
 Meanwhile, on the occasion of a war between the gods and the danavas, Shakra wandered through the three worlds in search of weapons. The great god, however, failed to find such weapons as were fit to slay the foes of the celestials.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे समयदल्लि देव-दानवर विरोधवुंटागलु शक्रनु आयुधगळन्नु हुडुकुत्ता मूरु लोकगळल्लियू संचरिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतस्मिन्नेव काले तु विरोधे देवदानवैः ॥ २५ ॥  
@@ -623,6 +738,11 @@ Meanwhile, on the occasion of a war between the gods and the danavas, Shakra wan
 <details><summary>Ganguli</summary>
 
 Shakra then said unto the gods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ देवद्वेषिगळन्नु वधिसलु योग्यवाद आयुधगळु अवनिगॆ दॊरकले इल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -658,6 +778,11 @@ Shakra then said unto the gods.
 Besought by them for his bones, that foremost of rishis, O chief of Kuru's race, unhesitatingly gave up his life. Having done what was agreeable to the gods, the sage obtained many regions of inexhaustible merit. With his bones, meanwhile, Shakra joyfully caused to be made many kinds of weapons, such as thunderbolts, discs, heavy maces, and many kinds of clubs and bludgeons. Equal unto the Creator himself, Dadhica, had been begotten by the great rishi Bhrigu, the son of the Lord of all creatures, with the aid of his austere penances. Of stout limbs and possessed of great energy, Dadhica had been made the strongest of creatures in the world. The puissant Dadhica, celebrated for his glory, became tall like the king of mountains.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग शक्रनु सुररिगॆ हेळिदनु: “दधीचिय अस्थियल्लदे बेरॆ यावुदरिंदलू देवद्वेषी महासुररन्नु संहरिसलु ननगॆ शक्यविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽब्रवीत् सुरान् शक्रो न मे शक्या महासुराः ॥ २७ ॥  
@@ -689,6 +814,11 @@ Besought by them for his bones, that foremost of rishis, O chief of Kuru's race,
 The chastiser of Paka had always been anxious on account of his energy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद सुरसत्तमरे! ऋषिश्रेष्ठ दधीचियल्लिगॆ होगि अस्थियन्नु नीडॆंदु प्रार्थिसिकॊळ्ळि. अदरिंद नावु शत्रुगळन्नु वधिसबल्लॆवु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्माद् गत्वा ऋषिश्रेष्ठो याच्यतां सुरसत्तमाः ॥ २८ ॥  
@@ -715,6 +845,11 @@ The chastiser of Paka had always been anxious on account of his energy.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु प्रयत्नपट्टु अस्थिगळन्नु केळलु आ ऋषिवरनु एनू विचारमाडदे प्राणत्यागमाडुत्तेनॆंदु हेळि हागॆये माडिदनु. देवतॆगळ प्रियवादुदन्नु माडिद अवनु अक्षयलोकगळन्नु पडॆदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -746,6 +881,11 @@ The chastiser of Paka had always been anxious on account of his energy.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवन अस्थिगळिंद संतोषगॊंड शक्रनु अदरिंद नानारीतिय दिव्य आयुधगळन्नु – अनेक वज्रगळन्नू, चक्रगळन्नू, गदॆगळन्नू, गुरुदंडगळन्नू माडिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्थिभिरथो शक्रः सम्प्रहृष्टमनास्तदा ।  
@@ -773,6 +913,11 @@ The chastiser of Paka had always been anxious on account of his energy.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रजापतिसुत लोकभावन परमऋषि भृगुवु दधीचियन्नु तीव्र तपस्सिनिंद पडॆदुकॊंडिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -808,6 +953,11 @@ The chastiser of Paka had always been anxious on account of his energy.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकगळ सारगळिंद निर्मितनागिद्द अवनु अतिकायनू तेजस्वियू आगिद्दनु. पर्वतदंतॆ ऎत्तरवागियू भारवागियू इद्दनु. आ प्रभुवु तन्न महिमॆयिंद सर्वत्र विख्यातनागिद्दनु. पाकशासन इंद्रनु अवन महातेजस्सिगॆ हॆदरि सदा उद्विग्ननागुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जज्ञे शैलगुरुः प्रांशुर्महिम्ना प्रथितः प्रभुः।  
@@ -837,6 +987,11 @@ The chastiser of Paka had always been anxious on account of his energy.
 <details><summary>Ganguli</summary>
 
 With the thunderbolt born of brahma energy, and inspired with mantras, O Bharata, Indra made a loud noise when he hurled it, and slew nine and ninety heroes among the daityas. After a long and dreadful time had elapsed since then, a drought, O king, occurred that extended for twelve years.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! मंत्रयुक्तवाद ब्रह्मतेजस्सिनिंद हुट्टिद्द आ वज्रवन्नु तुंबा क्रोधदिंद प्रयोगिसि बगवान् इंद्रनु ऎंटुनूराहत्तु दैत्य-दानव वीररन्नु संहरिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -876,6 +1031,11 @@ With the thunderbolt born of brahma energy, and inspired with mantras, O Bharata
 During that drought extending for twelve years, the great rishis, for the sake of sustenance, fled away, O monarch, on all sides.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अनंतर कालवु कळॆयलु महाभयंकरवाद हन्नॆरडु वर्षगळ अनावृष्टियु बंदॊदगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ काले व्यतिक्रान्ते महत्यतिभयंकरे ॥ ३६ ॥  
@@ -906,6 +1066,11 @@ During that drought extending for twelve years, the great rishis, for the sake o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हन्नॆरडु वर्षगळ आ बरगालदल्लि हसिवु बायारिकॆगळिंद बळलिद महर्षिगळु जीविकॆगागि ऎल्ल दिक्कुगळिगू ओडि होदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -938,6 +1103,11 @@ During that drought extending for twelve years, the great rishis, for the sake o
 Beholding them scattered in all directions, the sage Sarasvata also set his heart on flight. The river Sarasvati then said unto him, 'Thou needst not, O son, depart hence, for I will always supply thee with food even here by giving thee large fishes!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दिक्कापालागि ओडि होगुत्तिरुव अवरन्नु नोडि सारस्वत मुनियु तानू होगलु मनस्सुमाडिदनु. आग सरस्वतियु अवनिगॆ हेळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिग्भ्यस्तान् प्रद्रुतान्‌ दृष्ट्वा मुनिः सारस्वतस्तदा ॥ ३८ ॥  
@@ -963,6 +1133,11 @@ Beholding them scattered in all directions, the sage Sarasvata also set his hear
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“मगने! इल्लिंद होगबेड! निनगॆ आहारवागि सदा उत्तम मीनुगळन्नु इल्लिये नीडुत्तेनॆ!” ऎंदु हेळिदळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -995,6 +1170,11 @@ Beholding them scattered in all directions, the sage Sarasvata also set his hear
 Stay thou, therefore, even here!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ हेळलु अवनु नित्यवू आहारवन्नु सेविसिकॊंडु प्राणगळन्नू वेदगळन्नू उळिसिकॊंडु पितृ-देवतॆगळन्नु तृप्तिपडिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तस्तर्पयामास स पितॄन् देवतास्तथा ॥ ४० ॥  
@@ -1020,6 +1200,11 @@ Stay thou, therefore, even here!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ अनावृष्टियु मुगियलु महर्षिगळु पुनः वेदाध्ययनद कारणदिंद अन्योन्यरन्नु प्रश्निसतॊडगिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1047,6 +1232,11 @@ Stay thou, therefore, even here!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! हसिवुबायारिकॆगळिंद बळलिद्द आ विद्वांसरल्लि वेदवु नष्टवागि होगित्तु. अवरॆल्लरल्लि वेदगळन्नु तिळिदिद्द ऒब्ब प्रतिभावंतनू इरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेषां क्षुधापरीतानां नष्टा वेदाभिधावताम् ॥ ४२ ॥  
@@ -1073,6 +1263,11 @@ Stay thou, therefore, even here!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लिये ऒब्ब ऋषियु वेदाध्ययन माडुत्तिद्द संशितात्म ऋषिसत्तम सारस्वतन बळि बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ कश्चिदृषिस्तेषां सारस्वतमुपेयिवान् ॥ ४३ ॥  
@@ -1098,6 +1293,11 @@ Stay thou, therefore, even here!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु होगि इतररिगॆ निर्जन वनदल्लि स्वाध्यायमाडुत्तिरुव अतिप्रभॆयुळ्ळ, अमरनंतिद्द सारस्वत मुनिय कुरितु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1126,6 +1326,13 @@ Stay thou, therefore, even here!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ ऎल्ल महर्षिगळू अल्लिगॆ ऒट्टागि होगि मुनिश्रेष्ठ सारस्वतनिगॆ हेळिदरु:
+
+“नमगू वेदाध्ययन माडिसु!” ऎंदु अवरु हेळलु मुनियु “नीवुगळु विधिवत्तागि नन्न शिष्यत्ववन्नु अंगीकरिसिरि!” ऎंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1159,6 +1366,13 @@ Stay thou, therefore, even here!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग आ ऋषिगणवु “पुत्रक! नीनु बालकनागिरुवॆ!” ऎंदु हेळिदरु. आग अवनु पुनः मुनिगळिगॆ हेळिदनु: “इदरिंद धर्मवु नशिसुवुदिल्ल!
+
+अधर्मदिंद यारु हेळिकॊडुत्तारो, अधर्मदिंद मत्तॆ यारु अदन्नु स्वीकरिसुत्तारो अवरिब्बरू बेगनॆ नाशहॊंदुत्तारॆ अथवा वैरिगळागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्राब्रुवन् मुनिगणा बालस्त्वमसि पुत्रक ॥ ४७ ॥  
@@ -1189,6 +1403,11 @@ Stay thou, therefore, even here!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सण्णवरु दॊड्दवरिगॆंदागली, संपत्तिरुववरिगागली, बंधुगळिगागली ऋषिगळु धर्मवन्नु माडिट्टिरुवुदिल्ल. धर्मवन्नु अनुसरिसुववने दॊड्डवनु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हायनैर्न पलितैर्न वित्तेन न बन्धुभिः ॥ ४९ ॥  
@@ -1214,6 +1433,11 @@ Stay thou, therefore, even here!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवन आ मातन्नु केळि मुनिगळु विधिपूर्वकवागि अवनिंद वेदगळन्नु पडॆदु पुनः धर्मनिरतरादरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1250,6 +1474,11 @@ After that twelve year's drought had passed away, the great rishis solicited one
 Hearing these words of his, those munis duly became his disciples and obtaining from him their Vedas, once more began to praise their rites. 60,000 munis became disciples of the regenerate rishi Sarasvata for the sake of acquiring their Vedas from him. Owning obedience to that agreeable rishi, though a boy, the munis each brought a handful of grass and offered it to him for his seat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरवत्तु साविर मुनिगळु वेदाध्ययन कारणदिंद विप्रर्षि सारस्वतन शिष्यत्ववन्नु वहिसिकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिर्मुनिसहस्राणि शिष्यत्वं प्रतिपेदिरे ॥ ५१ ॥  
@@ -1275,6 +1504,11 @@ Hearing these words of his, those munis duly became his disciples and obtaining 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बालकनागिद्दरू गुरुस्थानदल्लिद्द आ विप्रर्षिय आसनार्थवागि ऎल्लरू मुष्टि मुष्टि दर्भॆगळन्नु हिडिदुकॊंडु बरुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1310,6 +1544,11 @@ Hearing these words of his, those munis duly became his disciples and obtaining 
 The mighty son of Rohini, and elder brother of Keshava, having given away wealth in that tirtha, then joyfully proceeded to another place where lived (in days of yore) an old lady without having passed through the ceremony of marriage."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कूड महाबल केशवन अण्ण रौहिणेयनु संपत्तन्नु दानवन्नागित्तु संतोषदिंद क्रमेणवागि वृद्धकन्यॆयॆंदु महाख्यातिहॊंदिद्द तीर्थक्कॆ होदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि दत्त्वा वसु रौहिणेयो  
@@ -1321,6 +1560,11 @@ The mighty son of Rohini, and elder brother of Keshava, having given away wealth
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 श्रीकृष्णके बड़े भाई महाबली रोहिणीनन्दन बलरामजी वहाँ भी स्नान और धन दान करके प्रसन्नतापूर्वक क्रमशः सब तीर्थोंमें विचरते हुए उस विख्यात महातीर्थमें गये, जहाँ कभी वृद्धा कुमारी कन्या निवास करती थी॥५३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रा ऎन्नुव ऐवत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

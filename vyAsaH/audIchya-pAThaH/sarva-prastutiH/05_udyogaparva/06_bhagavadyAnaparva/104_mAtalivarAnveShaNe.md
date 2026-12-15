@@ -14,6 +14,11 @@ title_full = "104 नारदजीका नागराज आर्यकक
 
 नारदजीका नागराज आर्यकके सम्मुख सुमुखके साथ मातलिकी कन्याके विवाहका प्रस्ताव एवं मातलिका नारदजी, सुमुख एवं आर्यकके साथ इन्द्रके पास आकर उनके द्वारा सुमुखको दीर्घायु प्रदान कराना तथा सुमुख-गुणकेशी-विवाह
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+नारदनु सुमुखन अज्ज आर्यकनिगॆ मातलिय परिचय माडिकॊट्टु, गुणकेशियन्नु सुमुखन पत्नियन्नागि स्वीकरिसबेकॆंदु केळिदुदु (1-11). आग आर्यकनु इन्नॊंदु तिंगळिनल्लि गरुडनु सुमुखनन्नु भक्षिसुववनिद्दानॆंदु तिळिसिदुदु (12-16). अनंतर मातलि-नारदरु सुमुखनन्नु करॆदुकॊंडु इंद्रनल्लिगॆ बंदु विषयवॆल्लवन्नू तिळिसलु अल्लिद्द विष्णुवु सुमुखनिगॆ अमृतवन्नु कॊडॆंदु सूचिसिदुदु मत्तु इंद्रनु अवनिगॆ दीर्घ आयुस्सन्नु नीडिदुदु (17-29).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -67,6 +72,11 @@ _कण्व मुनि कहते हैं—_ कुरुनन्द�
 He is besides a dear friend of Sakra. Pure in conduct, he hath an excellent disposition and possesses numerous virtues. Endued with strength of mind, he hath great energy and great might. He is the friend, counsellor, and charioteer of Sakra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारदनु हेळिदनु: “इवनु मातलियॆंब हॆसरिन शक्रन सूत मत्तु अवन प्रीतिय स्नेहित. इवनु शुचि, शीलगुणोपेत, तेजस्वी, वीर्यवंत मत्तु बलशालियू कूड.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सूतोऽयं मातलिर्नाम शक्रस्य दयितः सुहृत्।  
@@ -97,6 +107,11 @@ _नारदजी बोले—_ नागराज! ये इन्द्�
 It has been seen in every battle that small is the difference that exists between him and Vasava as regards prowess and strength.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु शक्रन सख, मंत्रि मत्तु सारथियू कूड. रण रणगळल्लियू प्रभावदल्लि इवन मत्तु वासवन नडुवॆ स्वल्पवे व्यत्यासविरुवुदु काणिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शक्रस्यायं सखा चैव मन्त्री सारथिरेव च।  
@@ -120,6 +135,11 @@ It has been seen in every battle that small is the difference that exists betwee
 <details><summary>Ganguli</summary>
 
 In all the battles between the gods and Asuras, it is this Matali that driveth, by his mind alone, that ever-victorious and best of cars belonging to Indra, which is drawn by thousand steeds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+देवासुरर युद्धगळल्लि इवने सहस्र कुदुरॆगळन्नु कट्टिद उत्तम चैत्र रथवन्नु मनस्सिनल्लिये नडॆसिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -147,6 +167,11 @@ In all the battles between the gods and Asuras, it is this Matali that driveth, 
 Vanquished by his management of the steeds, the enemies of the gods are subjugated by Vasava by the use of his hands. Defeated before-hand by Matali, the Asuras are subsequently slain by Indra. Matali hath an excellent daughter, who in beauty is unrivalled in the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवनु अश्वगळ मेलॆ विजयवन्नु साधिसिदुदरिंद वासवनु अरिगळन्नु जयिसिदनु. मॊदले इवनु हॊडॆदवर मेलॆ बलभितनु हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनेन विजितानश्वैर्दोर्भ्यां जयति वासवः।  
@@ -170,6 +195,11 @@ Vanquished by his management of the steeds, the enemies of the gods are subjugat
 <details><summary>Ganguli</summary>
 
 Truthful and possessed of every accomplishment, she is known by the name of Gunakesi.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवन कन्यॆ, वरारोहॆयु रूपदल्लि भुवियल्लिये असदृशळागिद्दाळॆ. सत्वशीलगुणोपेतळाद अवळु गुणकेशी ऎंदु विश्रुतळागिद्दाळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -197,6 +227,11 @@ Truthful and possessed of every accomplishment, she is known by the name of Guna
 He was searching the three worlds for an eligible bridegroom. O thou that art possessed of the splendour of a celestial, thy grandson, Sumukha, hath become acceptable to him as a husband for his daughter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई अमरद्युतियु अवळिगॆ वरनन्नु हुडुकिकॊंडु मूरु लोकगळल्लियू संचरिसुत्तिद्दानॆ. निन्न मॊम्मग सुमुखनु तन्न मगळिगॆ पतियागबेकॆंदु बयसिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्य यत्नाच्चरतस्त्रैलोक्यममरद्युते ।  
@@ -220,6 +255,11 @@ He was searching the three worlds for an eligible bridegroom. O thou that art po
 <details><summary>Ganguli</summary>
 
 If O best of serpents, his proposal be acceptable to thee, quickly make up thy mind, O Aryaka, to take his daughter in gift for thy grandson.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आर्यक! भुजगोत्तम! सौम्य! ऒंदुवेळॆ निनगू इदु इष्टवादरॆ, बेगने कन्यॆयन्नु स्वीकरिसुव मनस्सु माडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -247,6 +287,11 @@ If O best of serpents, his proposal be acceptable to thee, quickly make up thy m
 As Lakshmi in Vishnu's house, or Swaha in that of Agni so let the slender-waisted Gunakesi be a wife in thy race.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुविन कुलदल्लि लक्ष्मियु हेगो, विभावसुविनल्लि स्वाहाळु हेगो हागॆ सुमध्यमॆ गुणकेशियु निन्न कुलदल्लि इरुवंतागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा विष्णुकुले लक्ष्मीर्यथा स्वाहा विभावसोः।  
@@ -270,6 +315,11 @@ As Lakshmi in Vishnu's house, or Swaha in that of Agni so let the slender-waiste
 <details><summary>Ganguli</summary>
 
 Let Gunakesi, therefore be accepted by thee for thy grandson, like Sachi for Vasava who deserveth her.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नीनु मॊम्मगनिगागि वासवनिगॆ शचियंतॆ सदृशळू, प्रतिरूपळू आगिरुव गुणकेशियन्नु स्वीकरिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -296,6 +346,11 @@ Let Gunakesi, therefore be accepted by thee for thy grandson, like Sachi for Vas
 <details><summary>Ganguli</summary>
 
 Although this youth hath lost his father, yet we choose him for his virtues, and for the respectability of Airavata and thy own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न मत्तु ऐरावतन बहळ मानवन्नु अरितु, तंदॆयन्नु कळॆदुकॊंडिद्दरू, सुमुखन गुण, शील, शौचगळन्नु तिळिदु गुणवंतनाद इवनन्नु वरनन्नागि आरिसिकॊंडिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -328,6 +383,11 @@ Although this youth hath lost his father, yet we choose him for his virtues, and
 <details><summary>Ganguli</summary>
 
 Indeed, it is in consequence of Sumukha's merits, his disposition, purity, self-restraint and other qualifications that Matali hath become himself desirous of giving away his daughter unto him. It behoveth thee, therefore, to honour Matali.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु स्वयं बंदु कन्यॆयन्नु कॊडलु सिद्धनिद्दानॆ. नीनू कूड ई मातलिय सम्मानवन्नु माडबेकु.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +423,11 @@ Indeed, it is in consequence of Sumukha's merits, his disposition, purity, self-
 <details><summary>Ganguli</summary>
 
 "Kanwa continued, 'Thus addressed by Narada, Aryaka beholding his grandson elected as a bridegroom and remembering the death of his son was filled with delight and sorrow at the same time. And he then addressed Narada and said, 'How, O celestial Rishi, can I desire Gunakesi for a daughter-in-law'!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्वनु हेळिदनु: “नारदनु हीगॆ हेळलु आर्यकनु मगन मरणवन्नु नॆनॆदु दुःखितनू मत्तु मॊम्मगनन्नु केळुत्तिद्दारॆंदु हर्षितनू आगि हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +485,11 @@ _आर्यक पुनः बोले—_ ‘देवर्षे! मे�
 It cannot be, O great Rishi, that thy words are not highly honoured by me, for who is there that would not desire an alliance with the friend of Indra? I hesitate, however, O great Muni, in consequence of the instability of the very cause that would not make that alliance lasting.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“देवर्षे! निन्न मातिगॆ बहुमतविल्लदे इल्ल. यारु ताने शक्रन ई सखनॊंदिगॆ संबंधवन्नु बॆळॆसलु बयसुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे नैतद् बहुमतं महर्षे वचनं तव।  
@@ -457,6 +527,15 @@ It cannot be, O great Rishi, that thy words are not highly honoured by me, for w
 O thou of great effulgence, the author of this youth, viz., my son, hath been devoured by Garuda. We are afflicted with sorrow on that account.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महामुने! आदरॆ नम्म दौर्बल्यद कारणद कुरितु चिंतिसुत्तिद्देनॆ. अय्या! इवन तंदॆ, नन्न मग महाद्युतियन्नु वैनतेयनु भक्षिसिदनु. अदरिंदले नावु दुःखार्तरागिद्देवॆ.
+
+प्रभो! होगुवाग वैनतेयनु पुनः हेळिद्दानॆ - इन्नॊंदु तिंगळल्लि सुमुखनन्नु भक्षिसुत्तेनॆ - ऎंदु.
+
+अदरंतॆये निश्चयवागियू आगुत्तदॆ ऎंदु नमगॆ तिळिदिदॆ. सुपर्णन ई मातिनिंद नम्म संतोषवॆल्लवू नष्टवागिदॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कारणस्य तु दौर्बल्याच्चिन्तयामि महामुने।  
@@ -492,6 +571,11 @@ O thou of great effulgence, the author of this youth, viz., my son, hath been de
 But worse still, O lord, Vinata's son, at the time of leaving these regions, said, 'After a month I will devour this Sumukha also.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग मातलियु इदन्नु हेळिदनु: “नानॊंदु योचनॆयन्नु माडिद्देनॆ. निन्न मॊम्मग सुमुखनन्नु नन्न अळियनॆंदु आरिसिकॊंडिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलिस्त्वब्रवीदेनं बुद्धिरत्र कृता मया।  
@@ -515,6 +599,11 @@ _कण्व मुनि कहते हैं—_ राजन्! तब �
 <details><summary>Ganguli</summary>
 
 Surely, it will happen as he hath said, for we know with whom we have to deal.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई पन्नगनु नन्न मत्तु नारदनॊडनॆ बरलि. होगि त्रिलोकेश सुरपति वासवनन्नु काणोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -542,6 +631,11 @@ Surely, it will happen as he hath said, for we know with whom we have to deal.
 At these words, therefore, of Suparna we have become cheerless!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तम! सुपर्णन कार्यदल्लि विघ्नवन्नु तरलु प्रयत्निसुत्तेनॆ. इवनिगॆ साकष्टु आयुष्यवु उळियुवंतॆयू माडोण.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शेषेणैवास्य कार्येण प्रज्ञास्याम्यहमायुषः ।  
@@ -562,6 +656,11 @@ At these words, therefore, of Suparna we have become cheerless!'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कार्य सिद्धिगागि नन्नॊडनॆ सुमुखनू कूड देवेशनल्लिगॆ बरबेकु. भुजंगम! निनगॆ मंगळवागलि!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुमुखश्च मया सार्धं देवेशमभिगच्छतु।  
@@ -581,6 +680,11 @@ At these words, therefore, of Suparna we have become cheerless!'
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ महौजस सुमुखनन्नु करॆदुकॊंडु ऎल्लरू आसीननागिद्द देवराज, महाद्युति शक्रनन्नु कंडरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -605,6 +709,11 @@ At these words, therefore, of Suparna we have become cheerless!'
 <details><summary>Ganguli</summary>
 
 "Kanwa continued, 'Matali then said unto Aryaka, 'I have formed a plan.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अवनॊडनॆ चतुर्भुज भगवान् विष्णुवू इद्दनु. अवरिगॆ मातलि नारदरिब्बरू ऎल्लवन्नू हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -637,6 +746,11 @@ At these words, therefore, of Suparna we have become cheerless!'
 This thy grandson is elected by me as my son-in-law.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग विष्णुवु भुवनेश्वर पुरंदरनिगॆ हेळिदनु: “इवनिगॆ अमृतवन्नित्तु अमरर समनन्नागि माडु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः पुरंदरं विष्णुरुवाच भुवनेश्वरम्।  
@@ -664,6 +778,11 @@ Let this Naga then, proceeding with me and Narada, come to the Lord of heaven th
 "Kanwa continued, 'Hearing all that Narada said, Vishnu directed Purandara, the Lord of the universe, saying, 'Let Amrita be given to this youth, and let him be made immortal like gods themselves. Let Matali, and Narada, and Sumukha, O Vasava, all attain their cherished wish through thy grace.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासव! इदरिंद मातलि, नारद, सुमुखरिगॆ बेकादुदन्नु निन्न कृपॆयिंद पडॆयुवंतागुत्तदॆ.’
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मातलिर्नारदश्चैव सुमुखश्चैव वासव ।  
@@ -687,6 +806,11 @@ Let this Naga then, proceeding with me and Narada, come to the Lord of heaven th
 <details><summary>Ganguli</summary>
 
 Purandara, however, reflecting on the prowess of Vinata's son, said unto Vishnu, 'Let Amrita be given unto him by thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैनतेयन पराक्रमद कुरितु योचिसि पुरंदरनु विष्णुविगॆ “अदन्नु नीने कॊडु!” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -719,6 +843,11 @@ Purandara, however, reflecting on the prowess of Vinata's son, said unto Vishnu,
 Thus addressed, Vishnu said, 'Thou art the Lord of all mobile and immobile creatures. Who is there, O lord, that would refuse a gift that may be made by thee'?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विष्णुवु हेळिदनु: “विभो! चराचर लोकगळ ईशनु नीनु! नीनु कॊडुवुदन्नु कॊडबारदंतॆ माडलु यारु ताने मुंदॆबंदारु?””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ईशस्त्वं सर्वलोकानां चराणामचराश्च ये।  
@@ -744,6 +873,11 @@ _भगवान् विष्णु बोले—_ प्रभो! तु�
 At these words Sakra gave unto that Naga length of days. The slayer of Vala and Vritra did not make him a drinker of Amrita.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कण्वनु हेळिदनु: “बलवृत्रहनु आ पन्नगनिगॆ उत्तम आयुस्सन्नु अनुग्रहिसिदनु. अवनिगॆ अमृतप्राशनवन्नु माडिसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रादाच्छक्रस्ततस्तस्मै पन्नगायायुरुत्तमम् ।  
@@ -767,6 +901,11 @@ At these words Sakra gave unto that Naga length of days. The slayer of Vala and 
 <details><summary>Ganguli</summary>
 
 Sumukha, having obtained that boon, became Sumukha (in reality) for his face was suffused with marks of joy. And having married Matali's daughter, he cheerfully returned home.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुमुखनादरो आ वरवन्नु पडॆदु सुमुखनादनु. मदुवॆमाडिकॊंडु, संतोषदिंद मनॆगॆ तॆरळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -796,6 +935,11 @@ And Narada and Aryaka also filled with delight at the success of their object, w
 [^g5_5_104_4_n1]: Literally, one that hath a beautiful or excellent face.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नारद-आर्यकरू कूड कार्यगळन्नु पूरैसि संतोषगॊंडु महाद्युति देवराजनन्नु अर्चिसि हिंदिरुगिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नारदस्त्वार्यकश्चैव कृतकार्यौ मुदा युतौ।  
@@ -805,6 +949,11 @@ And Narada and Aryaka also filled with delight at the success of their object, w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नारद और आर्यक दोनों ही कृतकृत्य हो महातेजस्वी देवराजकी अर्चना करके प्रसन्नतापूर्वक अपने-अपने स्थानको चले गये॥३०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि मातलिवरान्वेषणॆयल्लि नूराऎरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

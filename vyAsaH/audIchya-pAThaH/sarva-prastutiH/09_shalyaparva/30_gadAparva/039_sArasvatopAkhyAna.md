@@ -14,6 +14,11 @@ title_full = "039 औशनस एवं कपालमोचनतीर्थ
 
 औशनस एवं कपालमोचनतीर्थकी माहात्म्यकथा तथा रुषंगुके आश्रम पृथूदकतीर्थकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+बलरामन तीर्थयात्रॆयु मुंदुवरॆदुदु (1-7). कपालमोचन तीर्थ महात्मॆ (8-20). रुषंगु चरितॆ (21-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "039 औशनस एवं कपालमोचनतीर्थ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हलायुधरामनु अल्लि तंगि आश्रमवासिगळन्नु पूजिसि मंकणकनिगॆ प्रीतियिंद शुभकर्मगळन्नु माडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,13 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 Vaishampayana said, "Having passed one night more, Rama, having the plough for his weapon, worshipped the dwellers of that tirtha and showed his regard for Mankanaka. Having given wealth unto the Brahmanas, and passed the night there, the hero having the plough for his weapon was worshipped by the Munis. Rising up in the morning, he took leave of all the ascetics, and having touched the sacred water, O Bharata, set out quickly for other tirthas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्विजातियवरिगॆ दानगळन्नु नीडि रात्रियन्नु अल्लिये कळॆदु लांगलियु बॆळिग्गॆ ऎद्दु मुनिसंघगळन्नु पूजिसिदनु.
+
+भारत! सर्व मुनिगळ अनुज्ञॆयन्नु पडॆदु, नीरिनल्लि स्नानाचमगळन्नु पूरैसि महाबल रामनु तीर्थगळ सलुवागि त्वरॆमाडि मुंदुवरॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -98,6 +115,13 @@ Vaishampayana said, "Having passed one night more, Rama, having the plough for h
 Baladeva then went to the tirtha known by the name of Usanas. It is also called Kapalamochana. Formerly, Rama (the son of Dasaratha) slew a Rakshasa and hurled his head to a great distance. That head, O king, fell upon the thigh of a great sage named Mahodara and struck to it. Bathing in this tirtha, the great Rishi became freed from the burthen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर हलायुधनु महामुनियु मुक्तनागिद्द कपालमोचन ऎंब हॆसरिन औशनस तीर्थक्कॆ होदनु.
+
+राजन्! महाराज! हिंदॆ रामनु ऎसॆयल्पट्ट राक्षसन महाशिरस्सु महोदरनॆंब मुनिय मॊणकालिगॆ अंटिकॊंडुबिट्टित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्त्वौशनसं तीर्थमाजगाम हलायुधः ।  
@@ -125,6 +149,11 @@ Baladeva then went to the tirtha known by the name of Usanas. It is also called 
 The high-souled Kavi (Sukra) had performed his ascetic penances there. It was there that the whole science of politics and morals (that goes by Sukra's name) appeared to him by inward light.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये हिंदॆ महात्म काव्यनु तपस्सन्नु तपिसुत्तिद्दाग आ महात्मनिगॆ अखिल नीतिगळू काणिसिकॊंडवु. अल्लिये अवनु दैत्य-दानवर युद्धद कुरितु योचिसुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र पूर्वं तपस्तप्तं काव्येन सुमहात्मना।  
@@ -149,6 +178,11 @@ The high-souled Kavi (Sukra) had performed his ascetic penances there. It was th
 <details><summary>Ganguli</summary>
 
 While residing there, Sukra meditated upon the war of the Daityas and the Danavas (with the gods). Arrived at that foremost of tirthas, Baladeva, O king, duly made presents unto the high-souled Brahmanas.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! बलरामनु आ उत्तम तीर्थप्रवरवन्नु तलुपि विधिवत्तागि महात्म ब्राह्मणरिगॆ संपत्तन्नु दानवागित्तनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -186,6 +220,11 @@ While residing there, Sukra meditated upon the war of the Daityas and the Danava
 <details><summary>Ganguli</summary>
 
 Janamejaya said, "Why is it called Kapalamochana, where the great Muni became freed (from the Rakshasa's head)? For what reason and how did that head stick unto him?"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ब्रह्मन्! कपालमोचनवॆंब हॆसरु हेगॆ बंदितु? अल्लि महामुनियु हेगॆ मुक्तनादनु? शिरस्सु याव कारणदिंदागि अवनल्लि अंटिकॊंडित्तु?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +268,15 @@ _जनमेजयने पूछा—_ ब्रह्मन्! उस त�
 Vaishampayana said, "Formerly, O tiger among kings, the high-souled Rama (the son of Dasaratha) lived (for some time) in the forest of Dandaka, from desire of slaying the Rakshasas. At Janasthana he cut off the head of a wicked-souled Rakshasa with a razor-headed shaft of great sharpness. That head fell in the deep forest. That head, coursing at will (through the welkin) fell upon the thigh of Mahodara while the latter was wandering through the woods. Piercing his thigh, O king, it struck to it and remained there.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजशार्दूल! हिंदॆ महात्म राघवनु दंडकारण्यदल्लि वासिसुत्तिद्दाग अल्लि राक्षसरन्नु संहरिसिदनु.
+
+जनस्थानदल्लि दुरात्म राक्षसन शिरवन्नु क्षुरद शितधारॆयिंद कत्तरिसल्पडलु अदु महावनदल्लि बिद्दितु.
+
+राजन्! दैवयोगदिंद अदु अल्लि संचरिसुत्तिद्द महोदरन मॊणकालन्नु सीळि अल्लिये अंटिकॊंडितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पुरा वै दण्डकारण्ये राघवेण महात्मना ॥ ९ ॥  
@@ -269,6 +317,11 @@ _वैशम्पायनजीने कहा—_ नृपश्रेष�
 In consequence of that head thus sticking to his thigh, the Brahmana (Mahodara) of great wisdom could not (with ease) proceed to tirthas and other sacred spots.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदु अवनिगॆ अंटिकॊंडिद्दुदरिंद आ ब्राह्मण महाप्राज्ञनु तीर्थ-देवालयगळिगॆ होगलु असमर्थनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन लग्नेन तदा द्विजातिर्न शशाक ह ॥ १२ ॥  
@@ -300,6 +353,11 @@ In consequence of that head thus sticking to his thigh, the Brahmana (Mahodara) 
 Afflicted with great pain and with putrid matter flowing from his thigh, he went to all the tirthas of the Earth (one after another), as heard by us. He went to all the rivers and to the ocean also. (Not finding any relief) the great ascetic spoke of his sufferings to many Rishis of cleansed souls about his having bathed in all the tirthas without having found the relief he sought.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कीवु हरिदु वेदनॆयिंद आर्तनागिद्द आ महामुनियु भूमिय सर्वतीर्थगळिगॆ होदनॆंदु नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पूतिना विस्रवता वेदनार्तो महामुनिः ॥ १३ ॥  
@@ -326,6 +384,11 @@ Afflicted with great pain and with putrid matter flowing from his thigh, he went
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आ महातपस्वियु सर्व नदि-समुद्रगळिगॆ होगि अल्लि सर्व भावितात्म ऋषिगळिगॆ ऎल्लवन्नू हेळिकॊळ्ळुत्तिद्दनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -362,6 +425,13 @@ Afflicted with great pain and with putrid matter flowing from his thigh, he went
 That foremost of Brahmanas then heard from those sages words of high import about this foremost of tirthas situate on the Sarasvati, and known by the name of Usanasa, which was represented as competent to cleanse from every sin and as an excellent spot for attaining to (ascetic) success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वतीर्थगळल्लि मुळुगिदरू अवनिगॆ आ शिरदिंद मोक्षवु दॊरकलिल्ल. आग आ विप्रेंद्रनु मुनिगळ ई महा वचनवन्नु केळिदनु:
+
+“सरस्वती तीरदल्लि औशनसवॆंब प्रख्यात श्रेष्ठ तीर्थविदॆ. आ अनुत्तम सिद्धक्षेत्रदल्लि ऎल्ल पापगळू प्रशमनगॊळ्ळुत्तवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु शुश्राव विप्रेन्द्र मुनीनां वचनं महत्।  
@@ -393,6 +463,11 @@ That foremost of Brahmanas then heard from those sages words of high import abou
 <details><summary>Ganguli</summary>
 
 That Brahmana, then, repairing to that Usanasa tirtha, bathed in its waters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ द्विजनु औशसन तीर्थक्कॆ होगि औशसन तीर्थदल्लि स्नानमाडुत्तिरलु आ शिरवु अवन कालन्नु बिट्टु नीरिनॊळगॆ बिद्दितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -454,6 +529,11 @@ Upon this, the Rakshasa's head, leaving the thigh, fell into the water. Freed fr
 Mahodara then, O king, freed from the Rakshasa's head, cheerfully returned, with cleansed soul and all his sins washed away, to his asylum after achieving success.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पूतात्मनू कल्मषगळन्नु कळॆदुकॊंडवनू, शिरदिंद मुक्तनादवनू आद कृतकृत्य महोदरनु प्रीतनागि तन्न आश्रमक्कॆ मरळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स विशिरा राजन् पूतात्मा वीतकल्मषः।  
@@ -479,6 +559,11 @@ Mahodara then, O king, freed from the Rakshasa's head, cheerfully returned, with
 The great ascetic thus freed, after returning to his sacred asylum, spoke of what had happened to those Rishis of cleansed souls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तन्न पुण्य आश्रमक्कॆ होगि मुक्तनाद महातपस्वि विप्रनु नडॆदुदॆल्लवन्नू अल्लिद्द भावितात्म ऋषिगळिगॆ हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽथ गत्वाऽऽश्रमं पुण्यं विप्रमुक्तो महातपाः।  
@@ -502,6 +587,11 @@ The great ascetic thus freed, after returning to his sacred asylum, spoke of wha
 <details><summary>Ganguli</summary>
 
 The assembled Rishis, having heard his words, bestowed the name of Kapalamochana on the tirtha.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मानद! अवन आ मातन्नु केळि अल्लि सेरिद्द मुनिगळु आ तीर्थक्कॆ कपालमोचन ऎंब हॆसरिन्नित्तरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -554,6 +644,11 @@ The great Rishi Mahodara, repairing once more to that foremost of tirthas, drank
 He of Madhu's race, having given away much wealth unto the Brahmanas and worshipped them, then proceeded to the asylum of Rushangu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि अनेक दानगळन्नित्तु विप्ररन्नु पूजिसि वृष्णिप्रवर माधवनु रुषंगुविन आश्रमक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र दत्त्वा बहून् दायान्‌ विप्रान् सम्पूज्य माधवः।  
@@ -577,6 +672,11 @@ He of Madhu's race, having given away much wealth unto the Brahmanas and worship
 <details><summary>Ganguli</summary>
 
 There, O Bharata, Arshtishena had in former days undergone the austerest of penances. There the great Muni Vishvamitra (who had before been a Kshatriya) became a Brahmana. That great asylum is capable of granting the fruition of every wish.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लिये आर्ष्टिषेणनु घोर तपस्सन्नु तपिसिद्दनु मत्तु महामुनि विश्वामित्रनु ब्राह्मण्यवन्नु पडॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -629,6 +729,11 @@ It is always, O lord, the abode of Munis and Brahmanas.
 Baladeva of great beauty, surrounded by Brahmanas, then went to that spot, O monarch, where Rushangu had, in former days, cast off his body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अनंतर श्रीमान् हलधरनु ब्राह्मणरिंद सुत्तुवरॆयल्पट्टु रुषंगुवु देहत्यागमाडिद स्थळक्कॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो हलधरः श्रीमान् ब्राह्मणैः परिवारितः।  
@@ -654,6 +759,13 @@ Baladeva of great beauty, surrounded by Brahmanas, then went to that spot, O mon
 <details><summary>Ganguli</summary>
 
 Rushangu, O Bharata, was an old Brahmana, who was always devoted to ascetic penances. Resolved to cast off his body, he reflected for a long while.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! रुषंगु ब्राह्मणनु वृद्धनू नित्य तपोनिरतनू आगिद्दनु. बहळष्टु चिंतिसि अवनु देहत्यागमाडलु निश्चयिसिदनु.
+
+आग आ महातपस्वि रुषंगुवु तन्न मक्कळॆल्लरन्नू करॆदु “नन्नन्नु पृथूदकक्कॆ कॊंडॊय्यिरि!” ऎंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -683,6 +795,11 @@ Rushangu, O Bharata, was an old Brahmana, who was always devoted to ascetic pena
 Endued with great ascetic merit, he then summoned all his sons and told them to take him to a spot where water was abundant.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ तपोधनरु अत्यंत वृद्धनागिद्द तपोधन रुषंगुवन्नु सरस्वतिय आ तीर्थक्कॆ कॊंडॊय्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विज्ञायातीतवयसं रुषङ्‌गुं ते तपोधनाः।  
@@ -709,6 +826,13 @@ Endued with great ascetic merit, he then summoned all his sons and told them to 
 <details><summary>Ganguli</summary>
 
 Those ascetics, knowing their sire had become very old, took that ascetic to a tirtha on the Sarasvati. Brought by his sons to the sacred Sarasvati containing hundreds of tirthas and on whose banks dwelt Rishis unconnected with the world, that intelligent ascetic of austere penance bathed in that tirtha according to due rites, and that foremost of Rishis conversant with the merits of tirthas, then cheerfully said, O tiger among men, unto all his sons, who were dutifully waiting upon him, these words, 'He that would cast off his body on the northern bank of the Sarasvati containing much water, while employed in mentally reciting sacred mantras, would never again be afflicted with death!' The righteoussouled Baladeva, touching the water of that tirtha and bathing in it, gave considerable wealth unto the Brahmanas, being devoted to them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुत्ररु आ धीमंतनन्नु नूरारु तीर्थगळिंद कूडिद्द, विप्रसंघगळु सेविसुत्तिद्द पुण्य सरस्वती तीर्थक्कॆ करॆतंदरु.
+
+राजन्! पुरुषव्याघ्र! अल्लि विधिवत्तागि स्नानमाडिद आ सुमहातपस्वि ऋषिसत्तमनु तीर्थगुणगळन्नु तिळिदु सुप्रीतनागि समीपदल्लिद्द ऎल्लमक्कळिगू हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -742,6 +866,11 @@ Those ascetics, knowing their sire had become very old, took that ascetic to a t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“सरस्वतिय उत्तरतीरद प्रथूदकदल्लि यारु जपिसुत्ता तम्म शरीरवन्नू त्यजिसुत्तारो अवरिगॆ मुंदॆ मरणवु काडुवुदिल्ल!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्वत्युत्तरे तीरे यस्त्यजेदात्मनस्तनुम् ॥ ३३ ॥  
@@ -767,6 +896,11 @@ Those ascetics, knowing their sire had become very old, took that ascetic to a t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि धर्मात्म हलायुधनु मुळुगि स्नानाचमनीयगळन्नु पूरैसि आ विप्रवत्सलनु विप्ररिगॆ अनेक दानगळन्नित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -809,6 +943,11 @@ Those ascetics, knowing their sire had become very old, took that ascetic to a t
 Possessed of great might and great prowess Baladeva then proceeded to that tirtha where the adorable Grandsire had created the mountains called Lokaloka, where that foremost of Rishis, Arshtishena of rigid vows, O thou of Kuru's race, had by austere penances acquired the status of Brahmanhood, where the royal sage Sindhudwipa, and the great ascetic Devapi, and the adorable and illustrious Muni Vishvamitra of austere penances and fierce energy, had all acquired a similar status."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर बलवान् प्रतापवान् बलभद्रनु सिंधुद्वीपक्कॆ होदनु. अल्लिये लोकपितामह भगवंतनु लोकालोकगळन्नु सृष्टिसिद्दनु. कौरव्य! अल्लिये संशितव्रत ऋषिसत्तम आर्ष्टिषेणनु महातपस्सिनिंद ब्राह्मण्यवन्नु पडॆदिद्दनु. अल्लिये राजर्षि सिंधुद्वीप, महामुनि देवापि, मत्तु महामुनि महातपस्वी उग्रतेजस्वी महातपस्वी भगवान् विश्वामित्ररु ब्राह्मण्यवन्नु पडॆदिद्दरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ससर्ज यत्र भगवाल्ँलोकाल्ँलोकपितामहः ॥ ३५ ॥  
@@ -823,6 +962,11 @@ Possessed of great might and great prowess Baladeva then proceeded to that tirth
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 कुरुवंशी नरेश! तत्पश्चात् बलवान् एवं प्रतापी बलभद्रजी उस तीर्थमें आ गये, जहाँ लोकपितामह भगवान् ब्रह्माने सृष्टि की थी, जहाँ कठोर व्रतका पालन करनेवाले मुनिश्रेष्ठ आर्ष्टिषेणने बड़ी भारी तपस्या करके ब्राह्मणत्व पाया था तथा जहाँ राजर्षि सिन्धुद्वीप, महान् तपस्वी देवापि और महायशस्वी, उग्रतेजस्वी एवं महातपस्वी भगवान् विश्वामित्र मुनिने भी ब्राह्मणत्व प्राप्त किया था॥३५—३८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शल्यपर्वदल्लि सारस्वतपर्वदल्लि बलदेवतीर्थयात्रायां सारस्वतोपाख्यान ऎन्नुव मूवत्तॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

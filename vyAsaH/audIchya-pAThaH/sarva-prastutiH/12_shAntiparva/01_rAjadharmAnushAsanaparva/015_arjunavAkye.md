@@ -14,6 +14,11 @@ title_full = "015 अर्जुनके द्वारा राजदण्
 
 अर्जुनके द्वारा राजदण्डकी महत्ताका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु राजदंडद महत्ववन्नु वर्णिसिदुदु (1-58).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "015 अर्जुनके द्वारा राजदण्
 Vaisampayana said, "Hearing these words of Yajnasena's daughter, Arjuna once more spoke, showing proper regard for his mighty-armed eldest brother of unfading glory.
 
 "Arjuna said, 'The man armed with the rod of chastisement governs all subjects and protects them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “याज्ञसेनिय मातन्नु केळि पुनः अर्जुननु महाबाहु ज्येष्ठ भ्राता ईश्वर युधिष्ठिरनन्नु गौरविसि ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“दंडवु प्रजॆगळन्नु आळुत्तदॆ हागू रक्षिसुत्तदॆ. ऎल्लरू मलगिरुवाग दंडवु ऎच्चॆत्तिरुत्तदॆ. आदुदरिंद तिळिदवरु दंडवे धर्मवॆंदू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डः शास्ति प्रजाः सर्वा दण्ड एवाभिरक्षति।  
@@ -90,6 +105,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! दंडवु धर्मवन्नु रक्षिसुत्तदॆ. दंडवु अर्थवन्नू हागॆये कामवन्नू रक्षिसुत्तदॆ. आदुदरिंद दंडवु त्रिवर्गरूपवागिरुवुदॆंदु हेळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -116,6 +136,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दंडदिंद धान्यद रक्षणॆयागुत्तदॆ. दंडदिंद धनद रक्षणॆयू आगुत्तदॆ. आदुदरिंद नीनू दंडधारणॆमाडु मत्तु लोकद स्वभावद कडॆ गमनहरिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -150,6 +175,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजदंडद भयदिंद कॆलवु पापिगळु पापकर्मगळन्नॆसगुवुदिल्ल. इन्नु कॆलवु पापिगळु यमदंडद भयदिंद मत्तु परलोकद भयदिंद पापकर्मगळन्नॆसगुवुदिल्ल. कॆलवु पापिगळु परस्परर भयदिंदागि पापकर्मगळन्नॆसगुवुदिल्ल. ई रीति ऎल्लवू दंडवन्नवलंबिसिवॆ ऎंदु लोकदल्लि सिद्धवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 राजदण्डभयादेके पापाः पापं न कुर्वते।  
@@ -177,6 +207,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दंडद भयवॊंदरिंदले परस्पररन्नु नुंगिहाकुत्तिल्ल! राजनु दंडदिंद प्रजॆगळन्नु पालिसदे इद्दरॆ प्रजॆगळॆल्लरू अनायकत्ववॆंब अंधकारदल्लि मुळुगिहोगुत्तिद्दरु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डस्यैव भयादेके न खादन्ति परस्परम्।  
@@ -196,6 +231,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+स्वेच्छाचारिगळन्नु दमनमाडुवुदरिंद, मत्तु दुष्टरन्नु शिक्षिसुवुदरिंद इदन्नु दंडवॆन्नुत्तारॆ. दमन-दंडनॆगळन्नु माडुवुदरिंद इदन्नु तिळिदवरु दंड ऎन्नुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -222,6 +262,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणरन्नु मातिनिंद दंडिसबेकु. क्षत्रियरन्नु अवर ऊटक्कॆ साकागुवष्टे वेतनवन्नु नीडुवुदर मूलक दंडिसबेकु. कप्प-काणिकॆगळन्नु तॆगॆदुकॊळ्ळुवुदर मूलक वैश्यरन्नु दंडिसबेकु. मत्तु शूद्ररिगॆ दंडनॆये इल्ल ऎंदु हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वाचा दण्डो ब्राह्मणानां क्षत्रियाणां भुजार्पणम्।  
@@ -247,6 +292,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! लोकदल्लि मनुष्यरु मोहपरवशरागदंतॆ माडलु मत्तु धनद संरक्षणॆगागि दंडवॆंदु करॆयल्पडुव मर्यादॆयु स्थापितवागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असम्मोहाय मर्त्यानामर्थसंरक्षणाय च ।  
@@ -266,6 +316,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि श्यामलवर्णद कॆंपुकण्णुगळुळ्ळ दंडवन्नु सरियाद रीतियल्लि प्रयोगिसुत्तारॆयो अल्लि प्रजॆगळु मोहपरवशरागुवुदिल्ल मत्तु अल्लि असाधु जनरु कंडुबरुवुदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -291,6 +346,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दंडद भयदिंदले मनुष्यरु ब्रह्मचारी, गृहस्थ, वानप्रस्थ मत्तु भिक्षुक मॊदलाद आश्रमगळल्लि सरियागि नडॆदुकॊंडिरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -318,6 +378,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भयविल्लदवनु यज्ञमाडुवुदिल्ल. भयविल्लदवनु दानवन्नू नीडलु इच्छिसुवुदिल्ल. भयविल्लद पुरुषनु तानु माडिद प्रमाणवचनगळंतॆयू नडॆदुकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाभीतो यजते राजन् नाभीतो दातुमिच्छति।  
@@ -337,6 +402,11 @@ _अर्जुन बोले—_ राजन्! दण्ड समस्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+बॆस्तनंतॆ शत्रुगळ मर्मस्थानगळन्नु सीळदे, दारुण कर्मगळन्नॆसगदॆ, संहरिसदे महदैश्वर्यवन्नु संपादिसलु साध्यविल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -370,6 +440,11 @@ The rod of chastisement is awake when all else is sleep. For this, the wise have
 of Vaisyas, by the imposition of fines and forfeitures of property, while for Sudras there is no punishment. For keeping men awake (to their duties) and for the protection of property, ordinances, O king, have been established in the world, under the name of chastisement (or punitive legislation). Thither where chastisement, of dark complexion and red eyes, stands in an attitude of readiness (to grapple with every offender) and the king is of righteous vision, the subjects never forget themselves. The Brahmacharin and the house-holder, the recluse in the forest and the religious mendicant, all these walk in their respective ways through fear of chastisement alone. He that is without any fear, O king, never performs a sacrifice. He that is without fear never giveth away. The man that is without any fear never desires to adhere to any engagement or compact. Without piercing the vitals of others, without achieving the most difficult feats and without staying creatures like a fisherman (slaying fish), no person can obtain great prosperity. Without slaughter, no man has been able to achieve fame in this world or acquire wealth or subjects. Indra himself, by the slaughter of Vritra, became the great Indra. Those amongst the gods that are given to slaughtering others are adored much more by men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुगळन्नु संहरिसदे कीर्तियिल्ल, संपत्तिल्ल मत्तु प्रजॆगळू इरुवुदिल्ल. वृत्रन वधॆगैदे इंद्रनु महेंद्रपदवियन्नु पडॆदनु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाघ्नतः कीर्तिरस्तीह न वित्तं न पुनः प्रजाः।  
@@ -398,6 +473,11 @@ of Vaisyas, by the imposition of fines and forfeitures of property, while for Su
 Rudra, Skanda, Sakra, Agni, Varuna, are all slaughterers.
 
 Kala and Mrityu and Vayu and Kuvera and Surya, the Vasus, the Maruts, the Sadhyas, and the Viswadevas, O Bharata, are all slaughterers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति हंतकराद देवतॆगळन्ने लोकगळु बहळवागि पूजिसुत्तवॆ. रुद्र मत्तु हागॆये स्कंद, शक्र, वरुण मत्तु यमरू हंताररे! भारत! काल, वायु, मृत्यु, वैश्रवण, रवि, वसवरु, मरुतरु, साध्यरु, मत्तु विश्वेदेवरू कूड हंताररे!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -437,6 +517,13 @@ Kala and Mrityu and Vayu and Kuvera and Surya, the Vasus, the Maruts, the Sadhya
 Humbled by their prowess, all people bend to those gods, but not to Brahman or Dhatri or Pushan at any time.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+प्रतापगळिंद कूडिरुव ई देवतॆगळन्ने जनरु नमस्करिसुत्तारॆ. ब्रह्मनन्नल्ल, धातारनन्नल्ल मत्तु पूषाणनन्नल्ल!
+
+सर्वभूतगळल्लू समभावदिंदिरुव जितेंद्रिय शांतिपरायण देवतॆगळन्नु प्रशांतराद कॆलवे मानवरु सर्वकर्मगळल्लि पूजिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न ब्रह्माणं न धातारं न पूषाणं कथंचन ॥ १८ ॥  
@@ -466,6 +553,11 @@ Humbled by their prowess, all people bend to those gods, but not to Brahman or D
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि केवल अहिंसॆयिंद जीविसुत्तिरुववर्यारन्नू नानु काणुत्तिल्ल! बलशाली सत्त्वगळु दुर्बलर सत्त्वगळिंद जीविसुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पश्यामि जीवन्तं लोके कञ्चिदहिंसया।  
@@ -489,6 +581,11 @@ Humbled by their prowess, all people bend to those gods, but not to Brahman or D
 <details><summary>Ganguli</summary>
 
 Only a few men that are noble of disposition adore in all their acts those among the gods that are equally disposed towards all creatures and that are self-restrained and peaceful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! मुंगुसियु इलिगळन्नु, बॆक्कु मुंगुसियन्नु, बॆक्कन्नु नायि मत्तु नायियन्नु चिरतॆ हीगॆ ऒंदु इन्नॊंदन्नु तिन्नुत्तिरुत्तवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -522,6 +619,11 @@ Only a few men that are noble of disposition adore in all their acts those among
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+इवॆल्लवुगळन्नू मनुष्यनु कॊंदु तिन्नुत्तानॆ. हीगॆ नडॆदुकॊंडुबंदिरुव धर्मवन्नादरो नीनु नोडु! स्थावर-जंगमगळॆल्लवू प्राणधारणॆगॆ अन्नरूपवागिये इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तानत्ति पुरुषः सर्वान् पश्य कालो यथागतः।  
@@ -545,6 +647,11 @@ Only a few men that are noble of disposition adore in all their acts those among
 <details><summary>Ganguli</summary>
 
 I do not behold the creature in this world that supports life without doing any act of injury to others. Animals live upon animals, the stronger upon the weaker. The mongoose devours mice; the cat devours the mongoose; the dog devours the cat; the dog again is devoured by the spotted leopard.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! प्राणिगळु प्राणिगळन्नवलंबिसिये जीविसबेकु ऎंब ई विधानवु देवविहितवादुदु. तिळिदवनु ई विषयदल्लि भ्रांतनागुवुदिल्ल. नीनु हेगॆ सृष्टिसल्पट्टिरुवियो अदेरीति नीनु इरबेकागुत्तदॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -571,6 +678,11 @@ I do not behold the creature in this world that supports life without doing any 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+क्रोध-हर्षगळन्नु हतोटियल्लिट्टुकॊंडु वनवन्नु सेरुव मूढ क्षत्रिय तापसरु वधॆगैयदे जीवंतवागिरलाररु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +714,11 @@ I do not behold the creature in this world that supports life without doing any 
 Behold all things again are devoured by the Destroyer when he comes! This mobile and immobile universe is food for living creatures. This has, been ordained by the gods. The man of knowledge, therefore, is never stupefied at it. It behoveth thee, O great king, to become that which thou art by birth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुडियुव नीरिनल्लि, गॆड्डॆ-गॆणसुगळल्लि मत्तु हण्णुगळल्लि अनेक जीविगळिरुत्तवॆ. इवुगळन्नु कॊल्लदे यारू जीवंतवागिरलाररु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उदके बहवः प्राणाः पृथिव्यां च फलेषु च।  
@@ -621,6 +738,11 @@ Behold all things again are devoured by the Destroyer when he comes! This mobile
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सूक्ष्मयोनिगळ इरुविकॆयन्नु केवल तर्कदिंद प्रमाणीकरिसबहुदु. नम्म ऒंदु रॆप्पॆय कूदलू अवुगळ मेलॆ बिद्दरॆ अवुगळ अवयवगळु मुरिदुहोगुत्तवॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -652,6 +774,11 @@ Behold all things again are devoured by the Destroyer when he comes! This mobile
 Foolish (Kshatriyas) alone, restraining wrath and joy take refuge in the woods. The very ascetics cannot support their lives without killing creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोध-मत्सरगळन्नु तॊरॆदु मुनिगळु ग्रामदिंद हॊरटु वनदल्लि मोहितरागि कुटुंबधर्मवन्नु अनुसरिसुत्तिरुवुदन्नु नावु नोडुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रामान् निष्क्रम्य मुनयो विगतक्रोधमत्सराः।  
@@ -677,6 +804,11 @@ Foolish (Kshatriyas) alone, restraining wrath and joy take refuge in the woods. 
 In water, on earth, and fruits, there are innumerable creatures. It is not true that one does not slaughter them. What higher duty is there than supporting one's life? There are many creatures that are so minute that their existence can only be inferred. With the failing of the eyelids alone, they are destroyed.
 
 There are men who subduing wrath and pride betake themselves to ascetic courses of life and leaving village and towns repair to the woods. Arrived there, those men may be seen to be so stupefied as to adopt the domestic mode of life once more. Others may be seen, who (in the observance of domesticity) tilling the soil, uprooting herbs, cutting off trees and killing birds and animals, perform sacrifices and at last attain to heaven.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भूमियन्नु हूळि, अल्लिरुव औषधि-लतॆगळन्नु कित्तु, वृक्ष-पक्षि-प्राणिगळन्नु हननमाडि, यज्ञगळन्नु माडुव मनुष्यनु स्वर्गवन्नु पडॆयुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -714,6 +846,11 @@ Yielding to the fear of chastisement, man becomes disposed to observe rules and 
 Thither where foe-destroying chastisement is well applied, no sin, no deception, and no wickedness, is to be seen. If the rod of 'chastisement be not uplifted, the dog will lick the sacrificial butter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! दंडनीतियन्नु अनुसरिसिद्दे आदरॆ सर्वभूतगळू प्रयत्निसुव सिद्धिगळु दॊरॆयुत्तवॆ ऎन्नुवुदरल्लि ननगॆ संशयवे इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दण्डनीत्यां प्रणीतायां सर्वे सिद्ध्यन्त्युपक्रमाः।  
@@ -738,6 +875,11 @@ Thither where foe-destroying chastisement is well applied, no sin, no deception,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+लोकदल्लि दंडनीतिये इरदिद्दरॆ ई प्रजॆगळु विनाशहॊंदुत्तिद्दरु. दॊड्ड मीनुगळु चिक्कमीनुगळन्नु तिन्नुवंतॆ बलशालिगळु दुर्बलरन्नु विनाशगॊळिसिबिडुत्तिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -777,6 +919,11 @@ Thither where foe-destroying chastisement is well applied, no sin, no deception,
 The crow also would take away the first (sacrificial) offering, if that rod were not kept uplifted.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सरियाद रीतियल्लि बळसिद दंडनीतियु प्रजॆगळन्नु रक्षिसुत्तदॆयॆंब सत्यवन्नु ब्रह्मने हिंदॆ हेळिद्दनु. ई अग्निगळन्नादरू नोडु! आरिहोगुत्तिरुव बॆंकियन्नु ऊदिदाग दंडभयदिंदले अदु पुनः हत्तिकॊंडु उरियुत्तदॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं चेदं ब्रह्मणा पूर्वमुक्तं  
@@ -804,6 +951,11 @@ The crow also would take away the first (sacrificial) offering, if that rod were
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆयदु यावुदु मत्तु कॆट्टदु यावुदु ऎन्नुवुदन्नु विभजिसुव दंडनीतिये ई लोकदल्लि इरदिद्दरॆ प्रजॆगळॆल्लरू कुरुडर अंधकारवन्नु अनुभविसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्धं तम इवेदं स्यान्न प्राज्ञायत किंचन।  
@@ -823,6 +975,11 @@ The crow also would take away the first (sacrificial) offering, if that rod were
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मर्यादॆगळन्नु ऒडॆदु वेदगळन्नु निंदिसुव नास्तिकरू कूड दंडद पीडॆगॊळपट्टु मर्यादॆगळन्नु मीरदे सुखपडुवंतवरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -849,6 +1006,11 @@ The crow also would take away the first (sacrificial) offering, if that rod were
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दंडदिंदले ऎल्लवन्नू गॆल्लबहुदु. स्वभावदिंदले शुचियागिरुव मनुष्यरु ई लोकदल्लि दुर्लभ. दंडद भयदिंदले भीतरागि मनुष्यरु धर्मवन्ननुसरिसि नडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वो दण्डजितो लोको दुर्लभो हि शुचिर्जनः।  
@@ -868,6 +1030,11 @@ The crow also would take away the first (sacrificial) offering, if that rod were
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नाल्कुवर्णदवरू आनंददिंदिरलु, नीतिवंतरागि बाळलु मत्तु धर्म-अर्थगळन्नु रक्षिसलु विधातनु दंडवन्नु विधिसिद्दानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -894,6 +1061,11 @@ The crow also would take away the first (sacrificial) offering, if that rod were
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दंडद भयवे इरदिद्दरॆ क्रूरमृगगळागली पक्षिगळागली इदूवरॆगॆ यज्ञ पशुगळन्नु, मनुष्यरन्नु, यज्ञसलकरणॆगळन्नु मत्तु हविस्सुगळन्नु तिंदुहाकिबिडुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि दण्डान्न बिभ्येयुर्वयांसि श्वापदानि च।  
@@ -913,6 +1085,11 @@ The crow also would take away the first (sacrificial) offering, if that rod were
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दंडवॆन्नुवुदु इल्लदे इद्दिद्दरॆ ब्रह्मचारियु अध्ययन माडुत्तिरलिल्ल, कल्याणी गोवु हालन्नु नीडुत्तिरलिल्ल, मत्तु कन्यॆयु विवाहवागुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -945,6 +1122,11 @@ The crow also would take away the first (sacrificial) offering, if that rod were
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+दंडदिंद प्रजापालनॆयागदे इरुत्तिद्दरॆ विश्वदल्लि धर्मलोपवागुत्तित्तु. सर्व सेतुवॆगळू मुरिदुबीळुत्तिद्दवु. नन्नद्यावुदु मत्तु नन्नदु यावुदल्ल ऎन्नुव भावनॆये हुट्टुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विष्वग्लोपः प्रवर्तेत भिद्येरन् सर्वसेतवः।  
@@ -975,6 +1157,11 @@ The crow also would take away the first (sacrificial) offering, if that rod were
 Righteously or unrighteously, this kingdom hath now become ours.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दंडदिंद प्रजापालनॆयागदे इरुत्तिद्दरॆ निर्भयदिंद विधिवत्तागि मत्तु दक्षिणॆगळॊंदिगॆ नडॆयुत्तिद्द संवत्सर सत्रगळु निंतुहोगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न संवत्सरसत्राणि तिष्ठेयुरकुतोभयाः ।  
@@ -999,6 +1186,11 @@ Righteously or unrighteously, this kingdom hath now become ours.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दंडदिंद प्रजापालनॆयागदे इरुत्तिद्दरॆ विधियन्ननुसरिसि यथोक्तवाद आश्रम धर्मगळन्नु नडॆसुत्तिरलिल्ल मत्तु यारू विद्यॆयन्नु पडॆयुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1030,6 +1222,11 @@ Righteously or unrighteously, this kingdom hath now become ours.
 Our duty now is to abandon grief.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दंडदिंद प्रजापालनॆयागदे इरुत्तिद्दरॆ ऒंटॆ-ऎत्तु-कुदुरॆ-हेसरगत्तॆ मत्तु कत्तॆगळन्नु कट्टिद्दरू अवु यानगळन्नु ऎळॆदुकॊंडु होगुत्तिरलिल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चोष्ट्रा न बलीवर्दा नाश्वाश्वतरगर्दभाः।  
@@ -1049,6 +1246,11 @@ Our duty now is to abandon grief.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दंडदिंद प्रजापालनॆयागदे इरुत्तिद्दरॆ सेवकरु यजमानन मातिनंतॆ नडॆयुत्तिरलिल्ल, मत्तु बालकरु तंदॆय धर्मवन्नु पालिसुत्तिरलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1073,6 +1275,11 @@ Our duty now is to abandon grief.
 <details><summary>Ganguli</summary>
 
 Do thou, therefore, enjoy it and perform sacrifices.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दंडदिंद मत्तु दंडद भयदिंदागि प्रजॆगळॆल्लरू तम्म तम्म धर्मगळल्लि नॆलॆसिद्दारॆ ऎंदु तिळिदवरु तिळिदुकॊंडिरुत्तारॆ. मनुष्यर ई लोकवू स्वर्गवू दंडद मेलॆये अवलंबिसिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1100,6 +1307,11 @@ Do thou, therefore, enjoy it and perform sacrifices.
 Men that are fortunate, living with their dear wives (and children), eat good food, wear excellent clothes, and cheerfully acquire virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शत्रुनाशक दंडनीतियु ऎल्लि चॆन्नागि बळसल्पट्टिदॆयो अल्लि मोसवागली, पापकर्मगळागली अथवा वंचनॆयागली कंडुबरुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तत्र कूटं पापं वा वञ्चना वापि दृश्यते।  
@@ -1119,6 +1331,11 @@ Men that are fortunate, living with their dear wives (and children), eat good fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+दंडदिंद आळदे इद्दरॆ हविस्सन्नु नोडिद नायियु अदन्नु नॆक्कलु होगुत्तदॆ. कागॆयु पुरोडाशवन्ने ऎत्तिकॊंडु होगुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1146,6 +1363,11 @@ Men that are fortunate, living with their dear wives (and children), eat good fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ई राज्यवन्नु नावु धर्मदिंद पडॆदवो अथवा अधर्मदिंद पडॆदवो ऎन्नुवुदर कुरितु योचिसुव कालविदल्ल. शोकपडबेड! भोगगळन्नु भोगिसु मत्तु यज्ञगळन्नु माडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदीदं धर्मतो राज्यं विहितं यद्यधर्मतः।  
@@ -1165,6 +1387,11 @@ Men that are fortunate, living with their dear wives (and children), eat good fo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+श्रीमंतरु सुखदिंदले शुभ्रवस्त्रगळन्नु धरिसि धर्मवन्नाचरिसुत्तारॆ. अवरु प्रिय पत्नियरॊंदिगॆ वासिसुत्तारॆ मत्तु उत्तम आहारवन्नु सेविसुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1197,6 +1424,11 @@ Men that are fortunate, living with their dear wives (and children), eat good fo
 All our acts, without doubt, are dependent on wealth; that wealth again is dependent on chastisement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व समारंभगळू धनद मेलॆ अवलंबिसिवॆ ऎन्नुवुदरल्लि संशयविल्ल. आदरॆ धनवु दंडवन्नु अवलंबिसिदॆ. दंडक्किरुव गौरववन्नादरू नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्थे सर्वे समारम्भाः समायत्ता न संशयः।  
@@ -1220,6 +1452,13 @@ All our acts, without doubt, are dependent on wealth; that wealth again is depen
 <details><summary>Ganguli</summary>
 
 Behold, therefore, the importance of chastisement. Duties have been declared for only the maintenance of the relations of the world. There are two things here, viz., abstention from injury and injury prompted by righteous motives.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोकयात्रॆय निर्वहणॆगॆ अहिंसॆयु साधुवॆंदु धर्मप्रवचनवन्नु माडुत्तारॆ. आदरॆ हिंसॆयु कॆलवु समयगळल्लि श्रेयस्सन्नु नीडुव धर्मकार्यवागबहुदु[^bmr_12_015_15_1].
+
+[^bmr_12_015_15_1]: गोशालॆगॆ हुलियु बंदरॆ अदन्नु हिंसिसुवुदे उचितवागुत्तदॆ एकॆंदरॆ अदन्नु वधिसदे इद्दरॆ अनेक गोवुगळ हिंसॆयागुत्तदॆ. आदुदरिंद आर्त-रक्षणा धर्मद सिद्धिगागि आ हिंसाप्राणियन्नु वधिसुवुदे श्रेयस्करवागुत्तदॆ. (गीता प्रॆस्)
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1249,6 +1488,11 @@ Behold, therefore, the importance of chastisement. Duties have been declared for
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यावुदे कार्यवु अत्यंत गुणयुक्तवागियू अथवा अत्यंत निर्गुणवागियू इरुवुदिल्ल. सर्वकार्यगळल्लि ऒळ्ळॆयदु यावुदु मत्तु यावुदु ऒळ्ळॆयदल्ल ई ऎरडन्नू नोडबेकागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नात्यन्तं गुणवत् किंचिन्न चाप्यत्यन्तनिर्गुणम्।  
@@ -1272,6 +1516,11 @@ Behold, therefore, the importance of chastisement. Duties have been declared for
 <details><summary>Ganguli</summary>
 
 Of these, two, that is superior by which righteousness may be acquired. There is no act that is wholly meritorious, nor any that is wholly wicked. Right or wrong, in all acts, something of both is seen. Subjecting animals to castration, their horns again are cut off.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+होरिय बीजवन्नु ऒडॆदु, कोडुगळन्नु कत्तरिसुत्तारॆ. हीगॆ कष्टक्कॊळगाद होरियु अति भारवन्नु हॊरुत्तदॆ मत्तु कट्टिदरॆ बंडियन्नु ऎळॆदुकॊंडू होगुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1310,6 +1559,11 @@ Of these, two, that is superior by which righteousness may be acquired. There is
 They are then made to bear weights, are tethered, and chastised. In this world that is unsubstantial and rotten with abuses and rendered painful, O monarch, do thou practise the ancient customs of men, following the rules and analogies cited above.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! अधर्मदिंद जर्जरगॊंडु ऒडॆदुहोगुत्तिरुव लोकवन्नु न्याय मत्तु पुरातन धर्मवन्नु आचरिसि आळु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवं पर्याकुले लोके वितथैर्जर्जरीकृते।  
@@ -1338,6 +1592,11 @@ They are then made to bear weights, are tethered, and chastised. In this world t
 <details><summary>Ganguli</summary>
 
 Perform sacrifices, give alms, protect thy subjects, and practise righteousness. Slay thy foes, O son of Kunti, and protect thy friends. Let no cheerlessness be thine. O king, while slaying foes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! यज्ञमाडु. दानगळन्नु नीडु. प्रजॆगळन्नु रक्षिसि धर्मवन्नु पालिसु. शत्रुगळन्नु संहरिसु मत्तु मित्ररन्नु परिपालिसु!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1371,6 +1630,11 @@ Perform sacrifices, give alms, protect thy subjects, and practise righteousness.
 He that does it, O Bharata, does not incur the slightest sin. He that takes up a weapon and slays an armed foe advancing against him, does not incur the sin of killing a foetus, for it is the wrath of the advancing foe that provokes the wrath of the slayer.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! शत्रुगळन्नु संहरिसुवाग निनगॆ दीनतॆयुंटागदिरलि! भारत! शत्रुविनाशदल्लि स्वल्पवू पापविल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा च ते निघ्नतः शत्रून् मन्युर्भवतु पार्थिव।  
@@ -1395,6 +1659,11 @@ He that does it, O Bharata, does not incur the slightest sin. He that takes up a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आयुधगळन्नु हिडिदु ऎदुरादवनन्नु आयुधगळिंद संहरिसुवुदरिंद भ्रूणहत्यॆय दोषवु बरुवुदिल्ल. एकॆंदरॆ अल्लि कोपवु कोपवन्नु ऎदुरिसि होराडुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1432,6 +1701,11 @@ He that does it, O Bharata, does not incur the slightest sin. He that takes up a
 The inner soul of every creature is incapable of being slain. When the soul is incapable of being slain, how then can one be slain by another? As a person enters a new house, even so a creature enters successive bodies. Abandoning forms that are worn out, a creature acquires new forms. People capable of seeing the truth regard this transformation to be death.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्वजीविगळल्लिरुव अंतरात्मनु अवध्य ऎन्नुवुदरल्लि संशयवे इल्ल. अवध्यवाद आत्मवन्नु यारुताने हेगॆ वधिसबल्लरु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अवध्यः सर्वभूतानामन्तरात्मा न संशयः।  
@@ -1466,6 +1740,13 @@ The inner soul of every creature is incapable of being slain. When the soul is i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनुष्यनु हॊस हॊस मनॆगळल्लि वासमाडुवंतॆ जीववु बेरॆ बेरॆ शरीरगळन्नु पडॆयुत्तदॆ.
+
+हळॆयदाद देहगळन्नु विसर्जिसि हॊस शरीरगळन्नु पडॆयुत्तदॆ. इदन्ने तत्त्वदर्शी जनरु मृत्युमुखवॆंदु हेळुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा हि पुरुषः शालां पुनः सम्प्रविशेन्नवाम्।  
@@ -1477,6 +1758,11 @@ The inner soul of every creature is incapable of being slain. When the soul is i
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे मनुष्य बारंबार नये घरोंमें प्रवेश करता है, उसी प्रकार जीव भिन्न-भिन्न शरीरोंको ग्रहण करता है। पुराने शरीरोंको छोड़कर नये शरीरोंको अपना लेता है। इसीको तत्त्वदर्शी मनुष्य मृत्युका मुख बताते हैं॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि अर्जुनवाक्य ऎन्नुव हदिनैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

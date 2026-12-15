@@ -14,6 +14,11 @@ title_full = "172 कृतघ्न गौतमद्वारा मित्
 
 कृतघ्न गौतमद्वारा मित्र राजधर्माका वध तथा राक्षसोंद्वारा उसकी हत्या और कृतघ्नके मांसको अभक्ष्य बताना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृतघ्न गौतमनु मित्र राजधर्मनन्नु वधिसिदुदु मत्तु राक्षसरिंद अवन हत्यॆ; कृतघ्नन मांसवु अभक्ष्यवॆंदु हेळिदुदु (1-25).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "172 कृतघ्न गौतमद्वारा मित्
 <details><summary>Ganguli</summary>
 
 "Bhishma said, 'There, under that banian, for the protection of his guest, the prince of birds had kindled and kept up a fire with high and blazing flames. On one side of the fire, the bird slept trustfully.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “आग अल्लिये स्वल्प दूरदल्लि गौतमन रक्षणॆगागि खगेंद्रनु अग्नियन्नु हॊत्तिसिद्दनु. गाळिय सहायदिंद आ बॆंकियु किडिगळन्नु हारिसुत्ता प्रज्वलितवागि उरियुत्तित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _भीष्मजी कहते हैं—_ राजन्! पक्ष�
 <details><summary>Ganguli</summary>
 
 The ungrateful and wicked-souled wretch prepared to slay his sleeping host. With the aid of that blazing fire he killed the trustful bird, and having despatched him, became filled with delight, never thinking there was sin in what he did.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+बकराजनादरो विश्वासदिंद बॆंकिय हत्तिरवे मलगिकॊंडिद्दनु. दुष्टात्मा कृतघ्ननादरो अवनन्नु कॊल्ललु बयसि ऎद्दु उरियुत्तिद्द कॊळ्ळियिंद विश्वासदिंद मलगिद्द अवनन्नु कॊंदनु. अवनन्नु कॊंदु संतोषगॊंडनु. अदरिंदागि अवनु कट्टिकॊंडिद्द पापवन्नु अवनु काणलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -100,6 +115,11 @@ The ungrateful and wicked-souled wretch prepared to slay his sleeping host. With
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्त आ पक्षिय रॆक्कॆ-रोमगळन्नु सुलिदु, अग्नियल्लि बेयिसि जॊतॆयल्लि तॆगॆदुकॊंडु चिन्नद भारवन्नु हॊत्तु आ ब्राह्मणनु बेग बेगने अल्लिंद हॊरटु होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -157,6 +177,13 @@ Peeling off the feathers and the down, he roasted the flesh on that fire. Then t
 The next day, the Rakshasa king, Virupaksha, addressing his son, said, 'Alas, O son, I do not behold Rajadharman, that best of birds, today. Every morning he repairs to the regions of Brahman for adoring the Grandsire. While returning, he never goes home without paying me a visit. These two mornings and two nights have passed away without his having come to my abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऎरडने दिनवू कळॆयलु विरूपाक्षनु तन्न मगनिगॆ हेळिदनु: “पुत्र! खगोत्तम राजधर्मनन्नु इंदु कूड काणुत्तिल्ल. [^bmr_12_166_166_1]
+
+[^bmr_12_166_166_1]: इदक्कॆ मॊदलु ई ऒंदु अधिक श्लोकविदॆ: ततो दाक्षायणीपुत्रं नागतं तं तु भारत। विरूपाक्षश्चिंतयन्वै हृदयेन विदूयता।। अर्थात्: भारत! आ दिन दाक्षायणिय पुत्र राजधर्मनु बरदे इद्दुदन्नु नोडु विरूपाक्षनु व्याकुल हृदयियागि चिंतिसतॊडगिदनु. (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽन्यस्मिन्‌ गते चाह्नि विरूपाक्षोऽब्रवीत्‌ सुतम्।  
@@ -188,6 +215,11 @@ The next day, the Rakshasa king, Virupaksha, addressing his son, said, 'Alas, O 
 My mind, therefore, is not in peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पक्षियु प्रतिदिन बॆळिग्गॆ ब्रह्मनन्नु वंदिसलु होगुत्तिद्दनु मत्तु अल्लिंद हिंदिरुवाग नन्नन्नु भेटिमाडदे मनॆगॆ होगुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स पूर्वसंध्यां ब्रह्माणं वन्दितुं याति सर्वदा।  
@@ -207,6 +239,11 @@ My mind, therefore, is not in peace.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इंदिगॆ ऎरडु संध्यॆगळु कळॆदवु. आदरू अवनु नन्न मनॆगॆ बरलिल्ल. आदुदरिंद नन्न मनस्सिनल्लि संदेहवुंटागिदॆ. नीनु नन्न मित्रन कुरितु तिळिदुकॊंडु बा.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -231,6 +268,11 @@ My mind, therefore, is not in peace.
 <details><summary>Ganguli</summary>
 
 Let my friend be enquired after.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ द्विजाधमनु स्वाध्यायरहितनागिद्दनु मत्तु ब्रह्मवर्चस्सिनल्लि शून्यनागिद्दनु. अवन मेलॆये नन्न शंकॆयिदॆ. अवने नन्न मित्रनन्नु कॊंदिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -261,6 +303,11 @@ Let my friend be enquired after.
 <details><summary>Ganguli</summary>
 
 Gautama, who came here, is without Vedic studies and destitute of Brahmanic splendour. He has found his way to the abode of my friend.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लक्षणगळिंद अवनु ननगॆ दुराचारि दुर्बुद्धि मत्तु दयाहीन ऎंदु अनिसित्तु. अवनु आकारदल्लिये अत्यंत भयानक दुष्ट दस्युविनंतॆ अधमनागि काणुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -295,6 +342,11 @@ Gautama, who came here, is without Vedic studies and destitute of Brahmanic sple
 I greatly fear, that worst of Brahmanas has slain Rajadharman. Of evil practices and wicked understanding, I read him through by the signs he showed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ गौतमनु इल्लिंद हॊरटु अल्लिगे होगिद्दनु. आदुदरिंद नन्न मनस्सु उद्विग्नगॊंडिदॆ. पुत्र! शीघ्रवे इल्लिंद राजधर्मन मनॆगॆ होगु. आ विशुद्धात्मनु जीवंत इद्दानो इल्लवो ऎंदु तिळिदुकॊंडु बा. विलंबमाडबेड.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गौतमः स गतस्तत्र तेनोद्विग्नं मनो मम।  
@@ -327,6 +379,11 @@ I greatly fear, that worst of Brahmanas has slain Rajadharman. Of evil practices
 Without compassion, of cruel and grim visage, and wicked, that vilest of men is like a robber. That Gautama has gone to the abode of my friend. For this reason, my heart has become extremely anxious. O son, proceeding hence with great speed to the abode of Rajadharman, ascertain whether that pure-souled bird is still alive.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि अवनु त्वरॆमाडि राक्षसरॊंदिगॆ न्यग्रोधद बळि बंदनु. अल्लि अवनु राजधर्मन रॆक्कॆगळु, ऎलुबुगळु मत्तु कालुगळ राशियन्नु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तस्त्वरितो रक्षोभिः सहितो ययौ ॥ ११ ॥  
@@ -356,6 +413,11 @@ Without compassion, of cruel and grim visage, and wicked, that vilest of men is 
 <details><summary>Ganguli</summary>
 
 Do not tarry.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राक्षसेंद्रन आ धीमंत पुत्रनु रोदिसतॊडगिदनु मत्तु परम शक्तियिंद आ गौतमनन्नु हिडियलु त्वरॆमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -394,6 +456,11 @@ Do not tarry.'
 Thus addressed by his sire, the prince, accompanied by other Rakshasas, proceeded with great speed. Arrived at the foot of that banian, he saw the remains of Rajadharman. Weeping with grief, the son of the intelligent king of the Rakshasas, ran with great speed and to the utmost of his power, for seizing Gautama. The Rakshasas had not to go far when they succeeded in catching the Brahmana and discovering the body of Rajadharman destitute of wings, bones, and feet.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अनतिदूरदल्लिये आ राक्षसरु गौतमनन्नु हिडिदरु. अवन जॊतॆयल्लि रॆक्कॆ-ऎलुबु-कालुगळिल्लद राजधर्मन शरीरवन्नू हिडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽविदूरे जगृहुर्गौतमं राक्षसास्तदा ॥ १३ ॥  
@@ -426,6 +493,11 @@ Thus addressed by his sire, the prince, accompanied by other Rakshasas, proceede
 Taking the captive with them, the Rakshasas returned with great speed to Meruvraja, and showed the king the mutilated body of Rajadharman, and that ungrateful and singing wretch, viz., Gautama. Beholding the remains of his friend the king, with his counsellors and priest, began to weep aloud.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गौतमनन्नु हिडिदुकॊंडु आ राक्षसरु शीघ्रवे मेरुव्रजक्कॆ होदरु. अल्लि अवरु राजनिगॆ राजधर्मन मृत शरीरवन्नु तोरिसिदरु मत्तु पापाचारी कृतघ्न गौतमनन्नु ऎदिरु निल्लिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमादायाथ रक्षांसि द्रुतं मेरुव्रजं ययुः ॥ १४ ॥  
@@ -455,6 +527,11 @@ Taking the captive with them, the Rakshasas returned with great speed to Meruvra
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु नोडि राजनु अमात्य-पुरोहितरॊंदिगॆ रोदिसिदनु. अवन मनॆयल्लि स्त्री-कुमारर जोराद आर्तनाददिंद पुरवे अस्वस्थमानसवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -486,6 +563,11 @@ Taking the captive with them, the Rakshasas returned with great speed to Meruvra
 <details><summary>Ganguli</summary>
 
 Indeed, loud was the voice of lamentation that was heard in his abode.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग आ नृपनु तन्न मगनिगॆ ई पापियन्नु वधिसु ऎंदु हेळिदनु. “इवन मांसवन्नु सर्व राक्षसरू यथेष्टवागि उपयोगिसलि. राक्षसरे! इवनु पापाचारि, पापकर्मि मत्तु पापात्मनु. इवन ऎल्ल साधनगळू पापमयवे आगिवॆ. आदुदरिंद नीवु इवनन्नु वधिसबेकु. इदु नन्न मत.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -550,6 +632,11 @@ The entire city of the Rakshasa king, men, women, and children, became plunged i
 The king then addressed his son saying, 'Let this sinful wretch be slain. Let these Rakshasas here feast merrily on his flesh. Of sinful deeds, of sinful habits, of sinful soul, and inured to sin, this wretch, I think, should be slain by you.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राक्षसेंद्रनु हीगॆ हेळलु घोरविक्रमि राक्षसरु आ पापकर्मियन्नु तिन्नलु बयसलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ता राक्षसेन्द्रेण राक्षसा घोरविक्रमाः ॥ १९ ॥  
@@ -581,6 +668,11 @@ The king then addressed his son saying, 'Let this sinful wretch be slain. Let th
 <details><summary>Ganguli</summary>
 
 Thus addressed by the Rakshasa king, many Rakshasas of terrible prowess expressed their unwillingness to eat the flesh of that sinner. Indeed, those wanderers of the night, addressing their king, said, 'Let this vilest of men be given away to the robbers.' Bending their heads to their king, they told him so, adding, 'It behoveth thee not to give us this sinful wretch for our food.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ निशाचररु राक्षसराजनिगॆ इंतॆंदरु: “प्रभो! ई नराधमन मांसवन्नु दस्युगळिगॆ कॊडबेकु. इवन पापवन्नु तिन्नलु नमगॆ कॊडबेड.” हीगॆ समस्त राक्षसरू राक्षसराजन चरणगळल्लि तलॆगळन्निट्टु प्रार्थिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -618,6 +710,11 @@ Thus addressed by the Rakshasa king, many Rakshasas of terrible prowess expresse
 The king said unto them, 'Let it be so! Let this ungrateful wight be given to the robbers then without delay.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदन्नु केळि राक्षसराजनु आ निशाचररिगॆ हेळिदनु: “राक्षसरे! हागॆये आगलि! ई कृतघ्ननन्नु इंदे दस्युगळिगॆ नीडबेकु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमस्त्विति तानाह राक्षसेन्द्रो निशाचरान् ॥ २२ ॥  
@@ -649,6 +746,11 @@ The king said unto them, 'Let it be so! Let this ungrateful wight be given to th
 Thus addressed by him, the Rakshasas armed with lances and battle-axes, hacked that vile wretch into pieces and gave them away to the robbers.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजनु हीगॆ हेळलु अवन दासरु शूल-मुद्गरगळन्नु हिडिदु आ पापियन्नु कडिदु तुंडु तुंडु माडि दस्युगळिगॆ नीडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्ता राक्षसास्तेन शूलपट्टिशपाणयः ॥ २३ ॥  
@@ -678,6 +780,11 @@ Thus addressed by him, the Rakshasas armed with lances and battle-axes, hacked t
 <details><summary>Ganguli</summary>
 
 It so happened, however, that the very robbers refused to eat the flesh of that vile man.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! आ दस्युगळू कूड आ पापकारिणिय मांसवन्नु तिन्नलु बयसलिल्ल. मांसाहारी जीवजंतुगळू कूड कृतघ्नन मांसवन्नु तिन्नुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +819,11 @@ It so happened, however, that the very robbers refused to eat the flesh of that 
 Though cannibals, O monarch, they would not eat an ungrateful person. For one that slays a Brahmana, for one that drinks alcohol, for one that steals, for one that has fallen away from a vow, there is expiation, O king. But there is no expiation for an ungrateful person. That cruel and vile man who injures a friend and becomes ungrateful, is not eaten by the very cannibals nor by the worms that feed on carrion.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ब्रह्मघ्न, कुडुक, कळ्ळ मत्तु व्रतभंगमाडुववरिगॆ शास्त्रगळल्लि प्रायश्चित्त विधिगळिवॆ. आदरॆ कृतघ्ननिगॆ उद्धारहॊंदलु याव उपायवन्नू हेळिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मघ्ने च सुरापे च चौरे भग्नव्रते तथा।  
@@ -739,6 +851,11 @@ Though cannibals, O monarch, they would not eat an ungrateful person. For one th
 [^g12_12_172_1_n1]: Agni or fire is a deity that is said to have Vayu (the wind-god) for his charioteer. The custom, to this day, with all travellers in India is to kindle a large fire when they have to pass the night in woods and forests or uninhabited places. Such fires always succeed in scaring off wild beasts. In fact, even tigers, raging with hunger, do not approach the place where a blazing fire is kept up.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मित्रद्रोही, नृशंस, कृतघ्न मत्तु नराधम – इंतह मनुष्यर मांसवन्नु मांसभक्षी जीव-जंतुगळू मत्तु हुळगळू तिन्नुवुदिल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मित्रद्रोही नृशंसश्च कृतघ्नश्च नराधमः।  
@@ -748,6 +865,11 @@ Though cannibals, O monarch, they would not eat an ungrateful person. For one th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मित्रद्रोही, नृशंस, नराधम तथा कृतघ्न—ऐसे मनुष्योंका मांस मांसभक्षी जीव-जन्तु तथा कीड़े भी नहीं खाते हैं॥२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि आपद्धर्मपर्वदल्लि कृतघ्नोपाख्यान ऎन्नुव नूराअरवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

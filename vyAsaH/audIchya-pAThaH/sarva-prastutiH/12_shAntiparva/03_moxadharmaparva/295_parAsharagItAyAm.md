@@ -14,6 +14,11 @@ title_full = "295 पराशरगीता—विषयासक्त म�
 
 पराशरगीता—विषयासक्त मनुष्यका पतन, तपोबलकी श्रेष्ठता तथा दृढ़तापूर्वक स्वधर्मपालनका आदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विषयासक्तन पतन, तपोबलद श्रेष्ठतॆ मत्तु स्वधर्मपालनॆय आदेश (1-39).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "295 पराशरगीता—विषयासक्त म�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पराशरनु हेळिदनु: “अय्या! इदूवरॆगॆ गृहस्थन धर्मविधिगळन्नु हेळिदॆनु. ईग तपोविधियन्नु हेळुत्तेनॆ. नन्निंद अदन्नु केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -61,6 +71,11 @@ _पराशरजी कहते हैं—_ तात! यह मैंन
 "Parasara said, 'In the Brahmana, wealth acquired by acceptance of gifts, in the Kshatriya that won by victory in battle, in the Vaisya that obtained by following the duties laid down for his order, and in the Sudra that earned by serving the three other orders, however small its measure, is worthy of praise, and spent for the acquisition of virtue is productive of great benefits. The Sudra is said to be the constant servitor of the three other classes. If the Brahmana, pressed for a living, betakes himself to the duties of either the Kshatriya or the Vaisya, he does not fall off from righteousness. When, however, the Brahmana betakes himself to the duties of the lowest order, then does he certainly fall off.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! प्रायशः तामस मत्तु राजस भावगळिंद गृहस्थनल्लि संसर्गवशदिंद पदार्थ मत्तु व्यक्तिगळल्लि ममतॆयुंटागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रायेण च गृहस्थस्य ममत्वं नाम जायते।  
@@ -86,6 +101,11 @@ _पराशरजी कहते हैं—_ तात! यह मैंन
 When the Sudra is unable to obtain his living by service of the three other orders, then trade, rearing of cattle, and the practice of the mechanical arts are lawful for him to follow.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गृहवन्नाश्रयिसिद नरनिगॆ गोवुगळु, हॊलगळु, धनसंपत्तु, पत्नि-पुत्ररु, सेवकरु मॊदलादवुगळॊंदिगॆ संबंधवुंटागिबिडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहाण्याश्रित्य गावश्च क्षेत्राणि च धनानि च।  
@@ -105,6 +125,11 @@ When the Sudra is unable to obtain his living by service of the three other orde
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ प्रवृत्तिमार्गदल्लिद्दुकॊंडु अवनु नित्यवू ई वस्तुगळन्नु नोडुत्तिरुत्तानॆ, आदरॆ अवुगळ अनित्यतॆय कुरितु दृष्टिहायिसुवुदिल्ल. इदरिंदागि अवन मनस्सिनल्लि अवुगळ कुरितु राग-द्वेषगळु हॆच्चागुत्तिरुत्तवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -129,6 +154,11 @@ When the Sudra is unable to obtain his living by service of the three other orde
 <details><summary>Ganguli</summary>
 
 Appearance on the boards of a theatre and disguising oneself in various forms, exhibition of puppets, the sale of spirits and meat, and trading in iron and leather, should never be taken up for purposes of a living by one who had never before been engaged in those professions every one of which is regarded as censurable in the world.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! राग-द्वेषगळ वशनागि द्रव्यगळल्लि आसक्तनाद मनुष्यन बळि मोहद कन्यॆ रतियु बरुत्ताळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -156,6 +186,11 @@ Appearance on the boards of a theatre and disguising oneself in various forms, e
 It hath been heard by us that if one engaged in them can abandon them, one then acquires great merit.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रतिपरायणराद ऎल्लरू भोगदिंदले कृतार्थरादवॆंदु तिळिदु, रतियिंद दॊरकुव इंद्रिय सुखक्किंतलू इरुव अन्य लाभवन्नु तिळिदुकॊळ्ळुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतार्थं भोगिनं मत्वा सर्वो रतिपरायणः।  
@@ -181,6 +216,11 @@ It hath been heard by us that if one engaged in them can abandon them, one then 
 When one that has become successful in life behaves sinfully in consequence of one's mind being filled with arrogance, one's acts under such circumstances can never pass for authority.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर अवनु लोभवशनागि आसक्तिवश तन्न परिजनर संख्यॆयन्नु हॆच्चिसिकॊळ्ळुत्तानॆ. तदनंतर आ कुटुंबीजनर पालन-पोषणॆगागि धनसंग्रहवन्नु बयसुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो लोभाभिभूतात्मा संगाद् वर्धयते जनम्।  
@@ -200,6 +240,11 @@ When one that has become successful in life behaves sinfully in consequence of o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पापकर्मवॆंदु तिळिदरू धनक्कोस्कर नरनु पापकर्मगळन्नु माडुत्तानॆ. बालमक्कळ कुरितु अतियाद स्नेहदिंदिद्दु अवरल्लि यारादरू तीरिकॊंडरॆ पुनः पुनः संतापपडुत्तिरुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -221,6 +266,11 @@ When one that has become successful in life behaves sinfully in consequence of o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+धनसंग्रहदिंद मानसंपन्ननादाग तन्नन्नु पराजयदिंद रक्षिसिकॊळ्ळलु प्रयत्निसुत्तानॆ मत्तु तानु भोगसामाग्रिगळ संपन्ननागबेकु ऎंदु अदे कार्यगळन्नु पुनः  पुनः माडुत्ता ऒंदु दिन सायुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो मानेन सम्पन्नो रक्षन्नात्मपराजयम्।  
@@ -241,6 +291,13 @@ When one that has become successful in life behaves sinfully in consequence of o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+समत्वदिंद शुभकर्मगळन्नु माडुव मत्तु अनित्यवाद प्रापंचिक सुखवन्नु त्यागमाडुव तपस्से बुद्धियुक्तरिगॆ शाश्वत ब्रह्मदर्शनवन्नु नीडुवंथहुदु. [^bmr_12_284_284_1]
+
+[^bmr_12_284_284_1]: तथा (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा हि बुद्धियुक्तानां शाश्वतं ब्रह्मवादिनाम्।  
@@ -260,6 +317,11 @@ When one that has become successful in life behaves sinfully in consequence of o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! संसारिगळिगॆ तम्म स्नेहदल्लिरुव पत्नि-पुत्रर नाशवादाग, धनवु नाशवादाग मत्तु रोग मत्तु चिंतॆगळिंद कष्टबंदॊदगिदाग मात्र वैराग्यवुंटागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +348,11 @@ When one that has become successful in life behaves sinfully in consequence of o
 It is heard in the Puranas that formerly mankind were self-restrained; that they held righteousness in great esteem; that the practices they followed for livelihood were all consistent with propriety and the injunctions laid down in the scriptures: and that the only punishment that was required for chastising them when they went wrong was the crying of fie on them. At the time of which we speak, O king, Righteousness, and nothing else, was much applauded among men. Having achieved great progress in righteousness, men in those days worshipped only all good qualities that they saw.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैराग्यदिंद मनुष्यनल्लि आत्मतत्त्वद जिज्ञासॆयुंटागुत्तदॆ. आ जिज्ञासॆयिंद अवनु शास्त्रगळ स्वाध्यायदल्लि मनस्सन्नु तॊडगिसिकॊळ्ळुत्तानॆ मत्तु शास्त्रगळ अर्थ मत्तु भावगळ ज्ञानद मूलक तपस्से कल्याणक्कॆ साधनवॆंदु अरितुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निर्वेदादात्मसम्बोधः सम्बोधाच्छास्त्रदर्शनम् ।  
@@ -305,6 +372,11 @@ It is heard in the Puranas that formerly mankind were self-restrained; that they
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्येंद्र! संसारदल्लि  स्त्री-पुत्रादि प्रियजनरिंद दॊरकुव सुखविल्लदे होदाग तपस्सिनल्लि प्रवृत्तगॊळ्ळुव मनुष्यनु दुर्लभनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +409,11 @@ It is heard in the Puranas that formerly mankind were self-restrained; that they
 The Asuras, however, O child, could not bear that righteousness which prevailed in the world.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अय्या! ऎल्लरिगू तपस्सिन अधिकारविदॆ. जितेंद्रिय मत्तु मनोनिग्रहसंपन्न हीन वर्णदवरिगू कूड तपस्सिन विधानविदॆ. एकॆंदरॆ तपस्सु मनुष्यनन्नु स्वर्गमार्गदल्लिरुवंतॆ माडुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तपः सर्वगतं तात हीनस्यापि विधीयते।  
@@ -364,6 +441,11 @@ Multiplying (in both number and energy), the Asuras (in the form of Lust and Wra
 When men became such, the punishment of only crying fie on offenders failed to be of any effect. Men, showing no reverence for either the gods or Brahmanas, began to indulge their senses to their fill. At that time the deities repaired to that foremost of gods, viz., Siva, possessed of patience, of multiform aspect, and endued with the foremost of attributes, and sought his protection. The deities imparted unto him their conjoined energy, and thereupon the great god, with a single shaft, felled on the earth those three Asuras, viz., Desire, Wrath, and Cupidity, who were staying in the firmament, along with their very habitations.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! हिंदॆ विभु प्रजापतियु तपस्सिनिंद मत्तु इन्नू याव्यावुदो व्रतगळन्नाचरिसि प्रजॆगळन्नु सृष्टिसिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रजापतिः प्रजाः पूर्वमसृजत् तपसा विभुः।  
@@ -389,6 +471,11 @@ When men became such, the punishment of only crying fie on offenders failed to b
 <details><summary>Ganguli</summary>
 
 The fierce chief of those Asuras possessed of fierce, prowess, who had struck the Devas with terror, was also slain by Mahadeva armed with the lance. When this chief of the Asuras was slain, men once more obtained their proper natures, and once more began to study the Vedas and the other scriptures as was in former times. Then the seven ancient Rishis came forward and installed Vasava as the chief of the gods and the ruler of heaven. And they took upon themselves the task of holding the rod of chastisement over mankind.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अय्या! आदित्यरु, वसुगळु, रुद्ररु, अग्नि, अश्विनी कुमाररु, वायु, विश्वेदेवरु, साध्यरु, पितृगळु, मरुद्गणगळु, यक्ष-राक्षस-गंधर्वरु, सिद्धरु मत्तु अन्य दिवौकसरु हागू अन्य स्वर्गवासिगळु – ऎल्लरू तपस्सिनिंदले सिद्धियन्नु पडॆदुकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -420,6 +507,11 @@ After the seven Rishis came king Viprithu (to rule mankind), and many other king
 (When Mahadeva dispelled all evil passions from the minds of creatures) there were, in those ancient times, certain elderly men from whose minds all wicked feelings did not fly away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पूर्वकालदल्लि ब्रह्मनु मरीचिये मॊदलाद याव ब्राह्मणरन्नु सृष्टिसिद्दनो अवरू कूड तपस्सिन प्रभावदिंदले पृथ्वि मत्तु आकाशगळन्नु पवित्रगॊळिसुत्ता संचरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ये चादौ ब्राह्मणाः सृष्टा ब्रह्मणा तपसा पुरा।  
@@ -439,6 +531,11 @@ After the seven Rishis came king Viprithu (to rule mankind), and many other king
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मर्त्यलोकदल्लि याव राजरिरुवरो मत्तु अन्य गृहस्थ महाकुलगळल्लि उत्पन्नरादवरन्नु नोडुत्तेवो अवरॆल्लरू अवर तपस्सिन फलगळे आगिद्दारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +557,11 @@ After the seven Rishis came king Viprithu (to rule mankind), and many other king
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+रेष्मॆ वस्त्र, सुंदर आभूषणगळु, वाहन, आसन मत्तु उत्तम खाद्यगळु ऎल्लवू तपस्सिनदे फलगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कौशिकानि च वस्त्राणि शुभान्याभरणानि च।  
@@ -480,6 +582,11 @@ After the seven Rishis came king Viprithu (to rule mankind), and many other king
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मनोनुकूलरागिरुव सहस्रारु रूपवती युवतियरु, उत्तम भवनगळल्लि वास इवॆल्लवू तपस्सिनदे फलगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनोऽनुकूलाः प्रमदा रूपवत्यः सहस्रशः।  
@@ -499,6 +606,13 @@ After the seven Rishis came king Viprithu (to rule mankind), and many other king
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृतकर्मिगळिगॆ श्रेष्ठ हासिगॆगळू, विविध भोज्यगळू, मत्तु बयसिद ऎल्लवू दॊरॆयुत्तवॆ. [^bmr_12_284_284_2]
+
+[^bmr_12_284_284_2]: शुभकर्मिणाम्।   (गीता प्रॆस्/भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -523,6 +637,11 @@ After the seven Rishis came king Viprithu (to rule mankind), and many other king
 <details><summary>Ganguli</summary>
 
 Hence, in consequence of that wicked state of their minds and of those incidents that were connected with it, there appeared many kings of terrible prowess who began to indulge in only such acts as were fit for Asuras.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परंतप! तपस्सिनिंद लभ्यवागदे इरुवंथहुदु मूरू लोकगळल्लि यावुदू इल्ल. तपस्सन्नु माडदे इरुववरिगॆ ई ऎल्ल उपभोगगळ परित्यागवे फलवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -550,6 +669,11 @@ Hence, in consequence of that wicked state of their minds and of those incidents
 Those human beings that are exceedingly foolish adhere to those wicked acts, establish them as authorities, and follow them in practice to this day.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृपसत्तम! मनुष्यनु सुखियागिरलि अथवा दुःखियागिरलि, मनस्सु-बुद्धिगळिंद शास्त्रगळन्नु परिशीलिसि, लोभवन्नु त्यजिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखितो दुःखितो वापि नरो लोभं परित्यजेत्।  
@@ -570,6 +694,11 @@ Those human beings that are exceedingly foolish adhere to those wicked acts, est
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+असंतोषवु केवल दुःखद कारणवागुत्तदॆ. लोभदिंद इंद्रियगळु भ्रमॆगॊळगागुत्तवॆ. आग अभ्यासविल्लद विद्यॆयंतॆ प्रज्ञॆयू नष्टवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंतोषोऽसुखायेति लोभादिन्द्रियसम्भ्रमः ।  
@@ -589,6 +718,11 @@ Those human beings that are exceedingly foolish adhere to those wicked acts, est
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रज्ञॆयु नष्टवादाग मनुष्यनु न्यायवन्नु काणुवुदिल्ल. आदुदरिंदले सुखद क्षयवुंटादाग मनुष्यनु उग्र तपस्सन्नु माडबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -613,6 +747,11 @@ Those human beings that are exceedingly foolish adhere to those wicked acts, est
 <details><summary>Ganguli</summary>
 
 For this reason, O king, I say unto thee, having reflected properly with the aid of the scriptures, that one should abstain from all acts that are fraught with injury or malice and seek to acquire a knowledge of the Soul.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इष्टवादुदे सुखवॆंदु हेळुत्तारॆ. द्वेषवु दुःख ऎंदु हेळुत्तारॆ. तपस्सु माडिदरॆ सुखवुंटागुत्तदॆ मत्तु तपस्सु माडदिद्दरॆ दुःखवुंटागुत्तदॆ. तपस्सिन ई रीतिय फलवन्नु नोडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -640,6 +779,11 @@ For this reason, O king, I say unto thee, having reflected properly with the aid
 The man possessed of wisdom would not seek wealth for the performance of religious rites by ways that are unrighteous and that involve an abandonment of morality. Wealth earned by such means can never prove beneficial.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निष्कल्मष तपस्सन्नाचरिसि मनुष्यनु नित्यवू कल्याणवन्ने काणुत्तानॆ. विषयगळन्नु भोगिसुत्तानॆ. मत्तु जन-समाजदल्लि विख्यातनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नित्यं भद्राणि पश्यन्ति विषयांश्चोपभुञ्जते।  
@@ -665,6 +809,11 @@ The man possessed of wisdom would not seek wealth for the performance of religio
 Do thou then become a Kshatriya of this kind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विषयात्मक पलार्थियागि सत्पथवन्नु त्यजिसुववनु बहुविधद अप्रियगळन्नू, अपमानगळन्नू मत्तु दुःखगळन्नु हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रियाण्यवमानांश्च दुःखं बहुविधात्मकम् ।  
@@ -684,6 +833,11 @@ Do thou then become a Kshatriya of this kind.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्म, तपस्सु मत्तु दानदल्लि संशयविरुववनु पापकर्मगळन्नु माडि नरकदल्लि बीळुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -716,6 +870,11 @@ Do thou then become a Kshatriya of this kind.
 Do thou restrain thy senses, be agreeable to thy friends, and cherish, according to the duties of thy order, thy subjects, servants, and children.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नरोत्तम! मनुष्यनु सुखदल्लिरलि अथवा दुःखदल्लिरलि, तन्न धर्मदिंद विचलितनागदवने शास्त्रवन्नु तिळिदवनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुखे तु वर्तमानो वै दुःखे वापि नरोत्तम।  
@@ -739,6 +898,11 @@ Do thou restrain thy senses, be agreeable to thy friends, and cherish, according
 <details><summary>Ganguli</summary>
 
 Through the union of both prosperity and adversity (in man's life), there arise friendships and animosities.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! धनुस्सिनिंद हॊरट बाणवु भूमिय मेलॆ बीळलु ऎष्टु समय बेकागुवुदो अष्टे समय स्पर्शेंद्रिय, रसन, नेत्र, नासिक मत्तु श्रवण विषयगळ सुखद अनुभववागुत्तदॆ. अर्थात्, विषयगळ सुखवु क्षणिकवादुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -766,6 +930,13 @@ Through the union of both prosperity and adversity (in man's life), there arise 
 Thousands and thousands of existences are continually revolving (in respect of every Jiva), and in every mode of Jiva's existence these must occur.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुनः इंद्रिय जनित सुखद समाप्तियागलु तीव्र दुःखवुंटागुत्तदॆ. तिळिदवरु इदन्नु प्रशंसिसुवुदिल्ल. अवरु अनुत्तम मोक्षसुखवन्नु प्रशंसिसुत्तारॆ. [^bmr_12_284_284_3]
+
+[^bmr_12_284_284_3]: अबुधा न प्रशंसंति (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽस्य जायते तीव्रा वेदना तत्क्षयात् पुनः।  
@@ -785,6 +956,13 @@ Thousands and thousands of existences are continually revolving (in respect of e
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद विवेकिय मनदल्लि मोक्षफलद प्राप्तिगागिये शम-दमादि गुणगळु हुट्टिकॊळ्ळुत्तवॆ. सततवू धर्माचरणॆयल्लिरुववनु ऎंदू धन मत्तु कामगळिंद वंचितनागुवुदिल्ल. [^bmr_12_284_284_4]
+
+[^bmr_12_284_284_4]: सर्वस्य (गीता प्रॆस्).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -811,6 +989,11 @@ Thousands and thousands of existences are continually revolving (in respect of e
 For this reason, be thou attached to good qualities of every kind, but never to faults.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद गृहस्थनादवनु सदा भोगक्कॆ प्रयत्नपडदे तनगॆ प्राप्तवाद विषयगळन्नु सेविसबेकु मत्तु प्रयत्नपट्टु तन्न धर्मवन्नु पालिसबेकु. इदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अप्रयत्नागताः सेव्या गृहस्थैर्विषयाः सदा।  
@@ -832,6 +1015,11 @@ For this reason, be thou attached to good qualities of every kind, but never to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उत्तम कुलदल्लि जन्मताळिद, सन्मानित, शास्त्रगळ अर्थगळन्नु कंडुकॊंडिरुव पुरुषरिगॆ हागू असमर्थरागिरुव, कर्म-धर्मरहित, आत्मतत्त्ववन्नु तिळियदिरुव मनुष्यरु – इब्बरू माडिद लौकिक कर्मगळु नष्टवागि होगुत्तवॆ ऎन्नुवुदु तिळियुत्तदॆ. इदरिंद जगत्तिनल्लि तपस्सल्लदे बेरॆ याव सत्कर्मवू इल्ल ऎन्नुवुदु निश्चयवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -860,6 +1048,11 @@ For this reason, be thou attached to good qualities of every kind, but never to 
 Such is the character of good qualities that if the most foolish person, bereft of every virtue, hears himself praised for any good quality, he becomes filled with joy. Virtue and sin exist, O king, only among men. These do not exist among creatures other than man. One should therefore, whether in need of food and other necessaries of life or transcending such need, be of virtuous disposition, acquire knowledge, always look upon all creatures as one's own self, and abstain totally from inflicting any kind of injury.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! गृहस्थनिगॆ सर्वथा तन्न कर्तव्यगळन्नु निश्चयिसि स्वधर्मवन्नु पालिसिकॊंडु कौशल्यदिंद हव्य-कव्यगळन्नु माडुत्तिरबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वात्मनानुकुर्वीत गृहस्थः कर्मनिश्चयम् ।  
@@ -885,6 +1078,11 @@ Such is the character of good qualities that if the most foolish person, bereft 
 When one's mind becomes divested of desire, and when all Darkness is dispelled from it, it is then that one succeeds in obtaining what is auspicious.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्व नदीनदगळू सागरदल्लि आश्रयवन्नु हॊंदुवंतॆ समस्त आश्रमिगळू गृहस्थनल्लि आश्रयवन्नु पडॆयुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथा नदीनदाः सर्वे सागरे यान्ति संस्थितिम्।  
@@ -894,6 +1092,11 @@ When one's mind becomes divested of desire, and when all Darkness is dispelled f
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जैसे सम्पूर्ण नदियाँ और नद समुद्रमें जाकर मिलते हैं, उसी प्रकार समस्त आश्रम गृहस्थका ही सहारा लेते हैं॥३९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि पराशरगीता ऎन्नुव इन्नूराऎंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

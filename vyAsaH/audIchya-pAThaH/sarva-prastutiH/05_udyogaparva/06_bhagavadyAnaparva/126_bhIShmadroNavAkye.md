@@ -14,6 +14,11 @@ title_full = "126 भीष्म और द्रोणका दुर्य�
 
 भीष्म और द्रोणका दुर्योधनको पुनः समझाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्म-द्रोणरु पुनः अविधेय दुर्योधननिगॆ वैषम्यवन्नु मुगिसॆंदु हेळिदुदु (1-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "126 भीष्म और द्रोणका दुर्य�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Hearing these words of Dhritarashtra, both Bhishma and Drona who sympathised with the old king, again addressed disobedient Duryodhana and said, 'As yet the two Krishnas are not accoutred in mail, as yet Gandiva resteth inactive, as yet Dhaumya doth not consume the enemy's strength by pouring libations on the war-fire, as yet that mighty bowman Yudhishthira, having modesty for his ornament, doth not cast angry glances on thy troops, so let hostility cease.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धृतराष्ट्रन मातन्नु केळि समर्थराद भीष्म-द्रोणरु अविधेय दुर्योधननिगॆ ई मातन्नु आडिदरु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 As yet that mighty bowman, Bhimasena, the son of Pritha, is not seen stationed in the midst of his division, so let hostility cease. As yet Bhimasena, doth not, mace in band, stalk on the field of battle, grinding (hostile) divisions, so let peace be made with the Pandavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“इन्नू कृष्णरिब्बरु सन्नद्धरागिल्ल. इन्नू गांडीववन्नु ऎत्ति हिडिदिल्ल. शत्रुगळ बलनाशनक्कॆ धौम्यनु इन्नू अग्नियल्लि आहुतिगळन्नु हाकिल्ल. विनयतॆयन्नु आभरणवन्नागिसिकॊंडिरुव महेष्वास युधिष्ठिरनु इन्नू कृद्धनागि निन्न सेनॆयन्नु नोडुत्तिल्ल. आदुदरिंद वैशम्यवु ईगले मुगियलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावत्‌ कृष्णावसंनद्धौ यावत् तिष्ठति गाण्डिवम्।  
@@ -94,6 +109,11 @@ As yet that mighty bowman, Bhimasena, the son of Pritha, is not seen stationed i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इदूवरॆगॆ पार्थ महेष्वास भीमसेननु तन्न सेनॆय केंद्रस्थानदल्लि निंतिल्ल. आदुदरिंद वैशम्यवु ईगले मुगियलि.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -141,6 +161,11 @@ As yet that mighty bowman, Bhimasena, the son of Pritha, is not seen stationed i
 As yet Bhima doth not, with his hero-slaying mace, make the heads of warriors fighting from the backs of elephants roll on the field of battle, like the palmyra-fruits in the season of their ripening, so let hostility cease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इन्नू अवनु मार्गदल्लि संचरिसुत्ता तन्न सेनॆयन्नु हर्षगॊळिसुत्तिल्ल. इन्नू अवनु आनॆय मेलॆ कुळित योद्धर तलॆयन्नु वीरघाति गदॆयिंद परिपक्ववाद वनस्पतिय फलगळन्नु कालबंदाग कत्तरिसुवंतॆ माडुत्तिल्ल. आदुदरिंद ईगले ई वैषम्यवु मुगियलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावन्न शातयत्याजौ शिरांसि गजयोधिनाम्।  
@@ -173,6 +198,11 @@ As yet Bhima doth not, with his hero-slaying mace, make the heads of warriors fi
 <details><summary>Ganguli</summary>
 
 As yet Nakula, and Sahadeva, Dhrishtadyumna of Prishata's race, and Virata, and Sikhandin, and Sisupal's son, accoutred in mail and all well-versed in arms, do not penetrate thy ranks, like huge crocodiles penetrating the deep, and pour their arrowy showers, so let hostility cease.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नकुल-सहदेवरु, पार्षत धृष्टद्युम्न, विराट, शिखंडि, कोपगॊंडिरुव शिशुपालन मग मॊदलाद कृतास्त्ररु, क्षिप्रवागि बाणप्रयोगिसुववरु, मॊसळॆगळु सागरद मेलॆ हेगो हागॆ आक्रमणवन्नु माडुवुदर मॊदले ई वैशम्यवु कॊनॆगॊळ्ळलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +240,11 @@ As yet Nakula, and Sahadeva, Dhrishtadyumna of Prishata's race, and Virata, and 
 As yet fierce-winged shafts do not fall upon the delicate bodies of the assembled kings, so let hostility cease.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हद्दिन गरिय बाणगळु महीक्षितर सुकुमार शरीरगळिगॆ हॊगुव मॊदलु ई वैरवु कॊनॆगॊळ्ळलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यावन्न सुकुमारेषु शरीरेषु महीक्षिताम् ॥ ९ ॥  
@@ -241,6 +276,11 @@ As yet fierce-winged shafts do not fall upon the delicate bodies of the assemble
 <details><summary>Ganguli</summary>
 
 As yet fierce weapons made of iron and steel, shot unerringly by mighty bowmen well-skilled in arms, endued with lightness of hand and capable of hitting howsoever long distance, do not penetrate the breasts of warriors, smeared with sandal and other fragrant unguents, and adorned with golden garlands and gems, so let hostility cease.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+चंदन अगरुगळन्नु बळिदुकॊंड, हार मत्तु चिन्नद कवचगळन्नु धरिसिरुव नम्म योद्धर ऎदॆगळन्नु महेष्वास, कृतास्त्ररादवरु क्षिप्रवागि बहुदूरदिंद प्रयोगिसिद उक्किन बाणगळु तागि बीळुवुदक्किंत मॊदले ई वैशम्यवु मुगियलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -284,6 +324,11 @@ As yet fierce weapons made of iron and steel, shot unerringly by mighty bowmen w
 Let that elephant among kings, Yudhishthira the Just, receive thee with an embrace while thou salutest him bending thy head.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिरदिंद अभिवादिसुव निन्नन्नु आ राजकुंजर धर्मराज युधिष्ठिरनु तन्न ऎरडू कैगळिंद मेलॆत्ति स्वीकरिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवादयमानं त्वां शिरसा राजकुञ्जरः।  
@@ -309,6 +354,11 @@ Let that elephant among kings, Yudhishthira the Just, receive thee with an embra
 O bull of Bharata's race, let that king, distinguished for the liberality of his sacrificial presents, place on thy shoulder that right arm of his, the palm of which beareth the marks of the banner and the hook.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! शांतिय गुरुतागि अवनु तन्न सुदक्षिण, ध्वज-अंकुश-पताकॆगळ गुरुतिरुव बलगैयन्नु निन्न बाहुगळ मेलिरिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ध्वजाङ्कुशपताकाङ्कं दक्षिणं ते सुदक्षिणः।  
@@ -332,6 +382,11 @@ O bull of Bharata's race, let that king, distinguished for the liberality of his
 <details><summary>Ganguli</summary>
 
 Let him, with hands begemmed and red, adorned with fingers, pat thy back while thou art seated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु कुळितिरुवाग अवनु रत्नौषधिगळिंद कूडिद रत्नांगुलित कैगळिंद निन्न बॆन्नन्नु तट्टलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -370,6 +425,11 @@ Let him, with hands begemmed and red, adorned with fingers, pat thy back while t
 Let the mighty-armed Vrikodara, with shoulder broad as those of the sala tree, embrace thee, O bull of Bharata's race, and gently converse with thee for peace.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आ शालस्कंध, महाबाहु वृकोदरनु शांतियिंद निन्नन्नु अप्पिकॊंडु सामदिंद अभिनंदिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शालस्कन्धो महाबाहुस्त्वां स्वजानो वृकोदरः।  
@@ -400,6 +460,11 @@ Let the mighty-armed Vrikodara, with shoulder broad as those of the sala tree, e
 And, O king, saluted with reverence by those three, viz., Arjuna and the Twins, smell thou their heads and converse with them affectionately.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अर्जुन मत्तु यमळरु ई मूवरू निनगॆ वंदिसलु नीनु अवर नॆत्तियन्नु आघ्राणिसि प्रेमदिंद अभिनंदिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनेन यमाभ्यां च त्रिभिस्तैरभिवादितः।  
@@ -423,6 +488,11 @@ And, O king, saluted with reverence by those three, viz., Arjuna and the Twins, 
 <details><summary>Ganguli</summary>
 
 And beholding the united with thy heroic brothers--the sons of Pandu--let all these monarchs shed tears of joy. Let the tidings of this cordial union be proclaimed in the cities of all the kings.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु वीर सहोदर पांडवरॊंदिगॆ सेरिकॊंडिद्दुदन्नु नोडि नराधिपरु आनंद बाष्पगळन्नु सुरिसलि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +520,11 @@ And beholding the united with thy heroic brothers--the sons of Pandu--let all th
 Let the Earth be ruled by thee with feelings of brotherly affection (in thy bosom), and let thy heart be freed from the fever (of jealousy and wrath).'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजधानिगळल्लि घोषिसल्पडलि. महीक्षितरु सर्वसंपन्नरागि आनंदिसलि. भ्रातृभावदिंद पृथ्वियन्नु भोगिसलि. विज्वरनागु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 घुष्यतां राजधानीषु सर्वसम्पन्महीक्षिताम् ।  
@@ -459,6 +534,11 @@ Let the Earth be ruled by thee with feelings of brotherly affection (in thy boso
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘राजाओंकी सभी राजधानियोंमें यह घोषणा करा दी जाय कि कौरव-पाण्डवोंका सारा झगड़ा समाप्त होकर परस्पर प्रेमपूर्वक उनका समस्त कार्य सम्पन्न हो गया। फिर तुम और युधिष्ठिर परस्पर भ्रातृभाव रखते हुए इस राज्यका समानरूपसे उपभोग करो, तुम्हारी सारी चिन्ताएँ दूर हो जायँ’॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि भगवद्यान पर्वदल्लि भीष्मद्रोणवाक्यदल्लि नूराइप्पत्नाल्कनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

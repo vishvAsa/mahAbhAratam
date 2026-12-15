@@ -22,6 +22,11 @@ title_full = "144 पाण्डवोंकी वारणावत-यात
 
 पाण्डवोंकी वारणावत-यात्रा तथा उनको विदुरका गुप्त-उपदेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अनुसरिसि बंद पौरजनरन्नु युधिष्ठिरनु हिंदॆ कळुहिसिदुदु (1-17). पांडवरु हॊरडुवाग विदुरनु म्लेच्छ भाषॆयल्लि युधिष्ठिरनिगॆ ऒगटिन रूपदल्लि दुर्योधनन शल्यंत्रद कुरितु ऎच्चरिसिदुदु (18-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -46,6 +51,13 @@ title_full = "144 पाण्डवोंकी वारणावत-यात
 (Jatugriha Parva continued)
 
 "Vaisampayana said, 'Meanwhile the Pandavas got into their cars, yoking thereto some fine horses endued with the speed of wind. While they were on the point of entering their cars, they touched, in great sorrow, the feet of Bhishma, of king Dhritarashtra, of the illustrious Drona, of Kripa, of Vidura and of the other elders of the Kuru race. Then saluting with reverence all the older men, and embracing their equals, receiving the farewell of even the children, and taking leave of all the venerable ladies in their household, and walking round them respectfully, and bidding farewell unto all the citizens, the Pandavas, ever mindful of their vows, set out for Varanavata. And Vidura of great wisdom and the other bulls among the Kurus and the citizens also, from great affliction, followed those tigers among men to some distance. And some amongst the citizens and the country people, who followed the Pandavas, afflicted beyond measure at beholding the sons of Pandu in such distress, began to say aloud, 'King Dhritarashtra of wicked soul seeth no things with the same eye.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “अनिलोपम उत्तम अश्वगळन्नु कट्टिद्द रथगळन्नु एरुवाग आर्त पांडवरु भीष्म, राज धृतराष्ट्र, महात्म द्रोण, विदुर, कृप मत्तु अन्य वृद्धर पादगळिगॆरगिदरु.
+
+हीगॆ ऎल्ल कुरुवृद्धरिगू अभिवंदिसि यतव्रतरु समानरन्नु आलिंगिसिदरु मत्तु किरियरिंद अभिवंदिसल्पट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +100,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऎल्ल तायंदिरिगू प्रदक्षिणॆ नमस्कारगळन्नु माडि ऎल्ल प्रजॆगळिंद बीळ्कॊंडु वारणावतक्कॆ हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वा मातॄस्तथाऽऽपृच्छ्य कृत्वा चैव प्रदक्षिणम्।  
@@ -120,6 +137,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 The Kuru monarch casteth not his eye on virtue.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ विदुर, अन्य कुरुपुंगवरु मत्तु शोकार्त पौररु आ पुरुषव्याघ्ररन्नु हिंबालिसिदरु.
+
+भरतर्षभ! अल्लिये इद्द कॆल निर्भय ब्राह्मणरु पांडुपुत्ररिगागि अतीव दुःखितरागि हेळिकॊळ्ळुत्तिद्दरु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरश्च महाप्राज्ञस्तथान्ये कुरुपुङ्गवाः ।  
@@ -147,6 +171,11 @@ The Kuru monarch casteth not his eye on virtue.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“विषम राज धृतराष्ट्रनु ऎल्लॆडॆयल्लियू कत्तलॆयन्ने काणुत्तिद्दानॆ. दुर्भुद्धियु धर्मवन्ने नोडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विषमं पश्यते राजा सर्वथा स सुमन्दधीः।  
@@ -172,6 +201,11 @@ The Kuru monarch casteth not his eye on virtue.
 Neither the sinless Yudhishthira, nor Bhima the foremost of mighty men, nor Dhananjaya the (youngest) son of Kunti, will ever be guilty (of the sin of waging a rebellious war).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अपापात्म पांडवनु पापगैयुववने अल्ल; बलिगळल्लि श्रेष्ठ भीमनागली, कौंतेय धनंजयनागली, महाप्राज्ञ माद्रीपुत्ररागली पापवन्नॆंदू ऎसगुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न हि पापमपापात्मा रोचयिष्यति पाण्डवः।  
@@ -195,6 +229,11 @@ Neither the sinless Yudhishthira, nor Bhima the foremost of mighty men, nor Dhan
 <details><summary>Ganguli</summary>
 
 When these will remain quiet, how shall the illustrious son of Madri do anything? Having inherited the kingdom from their father, Dhritarashtra could not bear them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु पितृविनिंद राज्यवन्नु पडॆदिद्दुदु धृतराष्ट्रनिगॆ सहिसलिक्कागलिल्ल. भरतर्षभ कौंतेयरन्नु एनू कारणविल्लदे हॊरगट्टुव ई अतिदॊड्ड अधर्मक्कॆ भीष्मनादरू हेगॆ अनुमतियन्नित्त?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +292,11 @@ When these will remain quiet, how shall the illustrious son of Madri do anything
 How is that Bhishma who suffers the exile of the Pandavas to that wretched place, sanctions this act of great injustice? Vichitravirya, the son of Santanu, and the royal sage Pandu of Kuru's race both cherished us of old with fatherly care.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ शांतनव विचित्रवीर्य मत्तु कुरुनंदन पांडु इब्बरू नम्म तंदॆगळंतिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितेव हि नृपोऽस्माकमभूच्छांतनवः पुरा।  
@@ -276,6 +320,11 @@ How is that Bhishma who suffers the exile of the Pandavas to that wretched place
 <details><summary>Ganguli</summary>
 
 But now that Pandu that tiger among men, hath ascended to heaven, Dhritarashtra cannot bear with these princes his children.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ पुरुषव्याघ्रनु दैवाधीननाद नंतर बालकराद ई राजपुत्ररन्नु धृतराष्ट्रनिगॆ सहिसलागुत्तिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -314,6 +363,11 @@ But now that Pandu that tiger among men, hath ascended to heaven, Dhritarashtra 
 We who do not sanction this exile shall all go, leaving this excellent town and our own homes, where Yudhishthira will go.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नमगॆ कूड अवनन्नु सहिसलागुत्तिल्ल. नावॆल्लरू ई उत्तम नगरि- मनॆगळन्नु तॊरॆदु युधिष्ठिरनु होगुवल्लिगॆ होगोण.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयमेतदनिच्छन्तः सर्व एव पुरोत्तमात्।  
@@ -344,6 +398,11 @@ We who do not sanction this exile shall all go, leaving this excellent town and 
 "Unto those distressed citizens talking in this way, the virtuous Yudhishthira, himself afflicted with sorrow, reflecting for a few moments said, 'The king is our father, worthy of regard, our spiritual guide, and our superior.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुःखित पौररु ई रीति मातनाडिकॊळ्ळुत्तिरुवाग दुःखकर्शित धर्मराज युधिष्ठिरनु परमप्रीतनागि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तांस्तथावादिनः पौरान् दुःखितान् दुःखकर्शितः।  
@@ -370,6 +429,11 @@ We who do not sanction this exile shall all go, leaving this excellent town and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“गुरुविनंतॆ श्रेष्ठ पृथ्वीपतियन्नु तंदॆयंतॆ मन्निसबेकु. अवनु ननगॆ एनन्नु हेळुत्तानो अदन्नु स्वल्पवू शंकिसदे माडुत्तेवॆ ऎन्नुवुदु नम्म व्रत.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पिता मान्यो गुरुः श्रेष्ठो यदाह पृथिवीपतिः।  
@@ -395,6 +459,13 @@ We who do not sanction this exile shall all go, leaving this excellent town and 
 <details><summary>Ganguli</summary>
 
 To carry out with unsuspicious hearts whatever he biddeth, is indeed, our duty. Ye are our friends. Walking round us and making us happy by your blessings, return ye to your abodes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीवु नम्म सुहृदयरु. नमगॆ प्रदक्षिणॆ माडि आशीर्वदिसि नम्मन्नु अभिनंदिसि निम्म निम्म मनॆगळिगॆ तॆरळि.
+
+निम्मिंद नमगॆ यावागलादरू कार्यवागबेकॆंदाग ननगॆ प्रिय मत्तु हितकरवादवुगळन्नु माडुविरंतॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +503,11 @@ To carry out with unsuspicious hearts whatever he biddeth, is indeed, our duty. 
 When the time cometh for anything to be done for us by you, then, indeed, accomplish all that is agreeable and beneficial to us.' Thus addressed, the citizens walked round the Pandavas and blessed them with their blessings and returned to their respective abodes.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु हागॆये आगलॆंदु प्रतिज्ञॆमाडि अवरिगॆ प्रदक्षिणॆ माडि आशीर्वदिसि-अभिनंदिसि नगरक्कॆ हिंदिरुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तास्तदा पौराः कृत्वा चापि प्रदक्षिणम्।  
@@ -455,6 +531,11 @@ When the time cometh for anything to be done for us by you, then, indeed, accomp
 <details><summary>Ganguli</summary>
 
 "And after the citizens had ceased following the Pandavas, Vidura, conversant with all the dictates of morality, desirous of awakening the eldest of the Pandavas (to a sense of his dangers), addressed him in these words. The learned Vidura, conversant with the jargon (of the Mlechchhas), addressed the learned Yudhishthira who also was conversant with the same jargon, in the words of the Mlechchha tongue, so as to be unintelligible to all except Yudhishthira.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पौररु हिंदिरुगिद नंतर सर्व धर्मविदु विदुरनु पांडवश्रेष्ठनिगॆ बोधिसुत्ता प्राज्ञनु धर्मार्थदर्शि ऒगटुगळन्नु अरियबल्ल प्राज्ञनिगॆ हेळुवंतॆ ई मातुगळन्नाडिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -543,6 +624,11 @@ When the time cometh for anything to be done for us by you, then, indeed, accomp
 He said, 'He that knoweth the schemes his foes contrive in accordance with the dictates of political science, should, knowing them, act in such a way as to avoid all danger. He that knoweth that there are sharp weapons capable of cutting the body though not made of steel, and understandeth also the means of warding them off, can never be injured by foes. He liveth who protecteth himself by the knowledge that neither the consumer of straw and wood nor the drier of the dew burneth the inmates of a hole in the deep woods.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“तिळिदिरुववनु आपत्तन्नु गॆल्ललु प्रयत्निसुत्तानॆ. लोहवल्लद आदरू मॊनचाद शस्त्रवॊंदु शरीरवन्नु आवरिसिदॆ. इदन्नु तिळिदवनन्नु याव आयुधवू कॊल्लुवुदिल्ल आदरॆ शत्रुवन्नु ऎदुरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलोहं निशितं शस्त्रं शरीरपरिकर्तनम्।  
@@ -575,6 +661,11 @@ He said, 'He that knoweth the schemes his foes contrive in accordance with the d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कक्षगळन्नु मत्तु छळियन्नु कॊल्लुवंतह आयुधवु विशाल बिलदल्लिरुवुदन्नु कॊल्लुवुदिल्ल ऎंदु तिळिदवनु तन्नन्नु ताने रक्षिसिकॊंडु जीविसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -614,6 +705,11 @@ He said, 'He that knoweth the schemes his foes contrive in accordance with the d
 The blind man seeth not his way: the blind man hath no knowledge of direction. He that hath no firmness never acquireth prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुडनिगॆ दारि काणुवुदिल्ल, कुरुडनिगॆ दिक्के काणुवुदिल्ल मत्तु तन्न रक्षणॆयन्नु माडिकॊळ्ळदिरुववनु श्रेयस्सन्नु हॊंदलार. इदन्नु तिळिदु जागरूकनागिरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नाचक्षुर्वेत्ति पन्थानं नाचक्षुर्विन्दते दिशः।  
@@ -647,6 +743,11 @@ The blind man seeth not his way: the blind man hath no knowledge of direction. H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरनु आप्तरल्लदवरिंद कॊडल्पट्ट लोहवल्लद ई शस्त्रवन्नु तॆगॆदुकॊंडु मुळ्ळुहंदिय आसरॆयन्नु पडॆदु बॆंकियिंद बिडुगडॆ हॊंदुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनाप्तैर्दत्तमादत्ते नरः शस्त्रमलोहजम् ।  
@@ -677,6 +778,11 @@ The blind man seeth not his way: the blind man hath no knowledge of direction. H
 <details><summary>Ganguli</summary>
 
 Remembering this, be upon your guard. The man who taketh a weapon not made of steel (i.e., an inflammable abode) given him by his foes, can escape from fire by making his abode like unto that of a jackal (having many outlets). By wandering a man may acquire the knowledge of ways, and by the stars he can ascertain the direction, and he that keepeth his five (senses) under control can never be oppressed y his enemies.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नडॆयुत्तिरुव मार्गगळन्नु मत्तु दिक्कुगळन्नु नक्षत्रगळ मूलक तिळिदुकॊळ्ळुत्तानॆ; ताने तन्न पंच इंद्रियगळन्नु नियंत्रणदल्लिट्टुकॊंडु मुळुगिहोगुवुदरिंद तन्नन्नु रक्षिसिकॊळ्ळुत्तानॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -738,6 +844,11 @@ Remembering this, be upon your guard. The man who taketh a weapon not made of st
 He said unto me, 'The path of escape too shall not be unknown to thee,'--and further,--'Those that can control their senses can acquire the sovereignty of the whole world.'--The reply that I gave unto Vidura was, 'I have understood thee.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरन्नु अनुसरिसि होगुत्तिरुवाग ई सूचनॆगळन्नित्त विदुरनु पांडवरिगॆ प्रदक्षिणॆमाडि अवरन्नु बीळ्कॊट्टु तन्न मनॆगॆ हिंदिरुगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनुशिक्ष्यानुगम्यैतान् कृत्वा चैव प्रदक्षिणम्।  
@@ -758,6 +869,11 @@ He said unto me, 'The path of escape too shall not be unknown to thee,'--and fur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विदुर, भीष्म, मत्तु पौरजनरु हिंदिरुगिद नंतर कुंतियु अजातशत्रुवन्नु करॆदु केळिदळु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निवृत्ते विदुरे चापि भीष्मे पौरजने तथा।  
@@ -777,6 +893,11 @@ He said unto me, 'The path of escape too shall not be unknown to thee,'--and fur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“जनर मध्यदल्लि क्षत्तनु एनु हेळिदनु? नीनु अदक्कॆ हागॆये आगलि ऎंदॆ. नमगॆ इदु अर्थवागलिल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -802,6 +923,11 @@ He said unto me, 'The path of escape too shall not be unknown to thee,'--and fur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नावॆल्लरू अदन्नु केळबहुदंथद्दागिद्दरॆ, कॆट्ट विषयवल्लदिद्दरॆ निन्न मत्तु अवन संवादवॆल्लवन्नु तिळियलु बयसुत्तेनॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -834,6 +960,11 @@ He said unto me, 'The path of escape too shall not be unknown to thee,'--and fur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “विदुरनु ननगॆ विष मत्तु अग्निगळ कुरितु जागरूकनागिरलु हेळिदनु. दारिगळ्यावुवू ननगॆ तिळियदॆ इरबारदॆंदू हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गृहादग्निश्च बोद्धव्य इति मां विदुरोऽब्रवीत्।  
@@ -853,6 +984,11 @@ _युधिष्ठिरने कहा—_ माँ! जिनकी ब�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जितेंद्रियनागिद्दु वसुधॆयन्नु प्राप्तगॊळिसिकॊळ्ळबहुदु ऎंदू हेळिदनु. अवॆल्लवू अर्थवायितॆंदु नानु विदुरनिगॆ उत्तरवित्तॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -884,6 +1020,11 @@ _युधिष्ठिरने कहा—_ माँ! जिनकी ब�
 "Vaisampayana continued, 'The Pandavas set out on the eighth day of the month of Phalguna when the star Rohini was in the ascendant, and arriving at Varanavata they beheld the town and the people.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “फल्गुणद ऎंटने दिन रोहिणी नक्षत्रदल्लि अवरु वारणावतवन्नु सेरि नगर मत्तु जनरन्नु नोडिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अष्टमेऽहनि रोहिण्यां प्रयाताः फाल्गुनस्य ते।  
@@ -893,6 +1034,11 @@ _युधिष्ठिरने कहा—_ माँ! जिनकी ब�
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! पाण्डवोंने फाल्गुन शुक्ला अष्टमीके दिन रोहिणी नक्षत्रमें यात्रा की थी। वे यथासमय वारणावत पहुँचकर वहाँके नागरिकोंसे मिले॥३४॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि जतुगृहदाह पर्वदल्लि वारणावतगमन ऎन्नुव नूरामूवत्त्मूरनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

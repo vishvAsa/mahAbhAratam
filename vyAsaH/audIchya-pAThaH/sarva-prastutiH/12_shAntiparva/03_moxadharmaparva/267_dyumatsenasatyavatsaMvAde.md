@@ -14,6 +14,11 @@ title_full = "267 द्युमत्सेन और सत्यवान्
 
 द्युमत्सेन और सत्यवान्‌का संवाद—अहिंसापूर्वक राज्यशासनकी श्रेष्ठताका कथन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अहिंसापूर्वकवाद राज्यशासनद कुरितागि द्युमत्सेन-सत्यवानर संवाद (1-35).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,13 @@ title_full = "267 द्युमत्सेन और सत्यवान्
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'How, indeed, should the king protect his subjects without injuring anybody. I ask thee this, O grandsire, tell me, O foremost of good men!'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! सत्पुरुषरल्लि श्रेष्ठ! यारन्नू हिंसिसदे राजनादवनु हेगॆ प्रजॆगळन्नु रक्षिसबेकु? इदन्नु निन्नल्लि केळुत्तेनॆ. अदन्नु ननगॆ हेळु.” [^bmr_12_259_259_1]
+
+[^bmr_12_259_259_1]: प्रघातयेत्।   (भारत दर्शन).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +80,13 @@ _युधिष्ठिरने पूछा—_ सत्पुरुषो�
 "Dyumatsena said, 'If the sparing of those that deserve to be slain be righteousness, if robbers be spared, O Satyavat, then all distinctions (between virtue and vice) would disappear.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदक्कॆ संबंधिसिदंतॆ पुरातन इतिहासवाद, सत्यवाननॊंदिगॆ राजा द्युमत्सेन[^bmr_12_259_259_2]न, संवादवन्नु उदाहरिसुत्तारॆ.
+
+[^bmr_12_259_259_2]: अरण्य पर्वद अध्याय 377-283रल्लि बरुव सावित्रिय कथॆयल्लिन सत्यवानने इवनु मत्तु अवन तंदॆ द्युमत्सेन, शाल्वदेशद राज.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।  
@@ -93,6 +112,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 'This is mine',--'This (other) is not his'--ideas like these (with respect to property) will not (if the wicked be not punished) prevail in the Kali age.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तंदॆय अनुशासनदंतॆ ओर्वनन्नु वधॆगॆ कॊंडॊय्युत्तिद्दाग सत्यवाननु अदक्कॆ मॊदलु यारू माडदिद्दुदन्नु माडिदनॆंदु नावु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्याहृतं व्याजहार सत्यवानिति नः श्रुतम्।  
@@ -116,6 +140,11 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 <details><summary>Ganguli</summary>
 
 (If the wicked be not punished) the affairs of the world will come to a deadlock. If thou knowest how the world may go on (without punishing the wicked), then discourse to me upon it.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“वधिसुवुदु धर्मवॆंदादरॆ, धर्मवु अधर्मत्ववन्नु पडॆदुकॊळ्ळुत्तदॆ. अधर्मवू धर्मत्ववन्नु पडॆदुकॊळ्ळुत्तदॆ. अदु हागागबारदु!” ऎंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -148,6 +177,13 @@ _भीष्मजीने कहा—_ युधिष्ठिर! इस �
 "Satyavat said, 'The three other orders (viz., the Kshatriyas, Vaisyas, and Sudras) should be placed under the control of the Brahmanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+द्युमत्सेननु हेळिदनु: “सत्यवन्! वधिसदिरुवुदु धर्मवॆंदादरॆ एनागबहुदु? दस्युगळन्नु कॊल्लदिद्दरॆ धर्मसंकरवागुत्तदॆ. [^bmr_12_259_259_3]
+
+[^bmr_12_259_259_3]: धर्मोऽधर्मः (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ चेदवधो धर्मोऽधर्मः को जातु चिद् भवेत्।  
@@ -171,6 +207,11 @@ _द्युमत्सेनने कहा—_ बेटा सत्यव
 <details><summary>Ganguli</summary>
 
 If those three orders be kept within the bonds of righteousness, then the subsidiary classes (that have sprung from intermixture) will imitate them in their practices. Those amongst them that will transgress (the commands of the Brahmanas) shall be reported to the king.--'This one heeds not my commands,'--upon such a complaint being preferred by a Brahmana, the king shall inflict punishment upon the offender.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कलियुगदल्लि इदु नन्नदु अवनद्दल्ल ऎन्नुवुदे नडॆयुत्तदॆ. लोकव्यवहारगळे नडॆयुवुदिल्ल. इदर कुरितु निन्नल्लि उपायवेनादरू इद्दरॆ नमगॆ हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -198,6 +239,11 @@ If those three orders be kept within the bonds of righteousness, then the subsid
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवाननु हेळिदनु: “मूरू वर्णदवरन्नू ब्राह्मणरिगॆ अधीनरन्नागि माडबेकु. ई रीति धर्मपाशदिंद कट्टल्पट्टाग उळिदवरु हागॆये नडॆदुकॊळ्ळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्व एते त्रयो वर्णाः कार्या ब्राह्मणबन्धनाः।  
@@ -221,6 +267,11 @@ _सत्यवान् बोले—_ पिताजी! क्षत्�
 <details><summary>Ganguli</summary>
 
 Without destroying the body of the offender the king should do that unto him which is directed by the scriptures. The king should not act otherwise, neglecting to reflect properly upon the character of the offence and upon the science of morality. By slaying the wicked, the king (practically) slays a large number of individuals that are innocent. Behold, by slaying a single robber, his wife, mother, father and children are all slain (because they become deprived of the means of life).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि यारादरू अपचारवन्नॆसगिदरॆ द्विजनु “इवनु नन्न मातन्नु केळुत्तिल्ल” ऎंदु राजनिगॆ दूरिडबेकु. आग राजनु अपराधिगॆ शिक्षॆयन्नु विधिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -248,6 +299,11 @@ Without destroying the body of the offender the king should do that unto him whi
 When injured by a wicked person, the king should, therefore, reflect deeply on the question of chastisement. Sometimes a wicked man is seen to imbibe good behaviour from a righteous person. Then again from persons that are wicked, good children may be seen to spring. The wicked, therefore, should not be torn up by the roots. The extermination of the wicked is not consistent with eternal practice. By smiting them gently they may be made to expiate their offences. By depriving them of all their wealth, by chains and immurement in dungeons, by disfiguring them (they may be made to expiate their guilt). Their relatives should not be persecuted by the infliction of capital sentences on them. If in the presence of the Purohita and others, they give themselves up to him from desire of protection, and swear, saying, 'O Brahmana, we shall never again commit any sinful act,' they would then deserve to be let off without any punishment. This is the command of the Creator himself. Even the Brahmana that wears a deer-skin and the wand of (mendicancy) and has his head shaved, should be punished (when he transgresses). If great men transgress, their chastisement should be proportionate to their greatness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिक्षिसुवाग पंचभूतगळु प्रत्येकवागद रीतियल्लि शिक्षिसबेकु. अन्यथा वधिसबारदु. नीतिशास्त्रदंतॆ यथाविधियागि कर्मगळन्नु समीक्षिसदे शिक्षिसबारदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्त्वाभेदेन यच्छास्त्रं तत् कार्यं नान्यथाविधम्।  
@@ -272,6 +328,11 @@ When injured by a wicked person, the king should, therefore, reflect deeply on t
 <details><summary>Ganguli</summary>
 
 As regards them that offend repeatedly, they do not deserve to be dismissed without punishment as on the occasion of their first offence.' "Dyumatsena said, 'As long as those barriers within which men should be kept are not transgressed, so long are they designated by the name of Righteousness. If they who transgressed those, barriers were not punished with death, those barriers would soon be destroyed. Men of remote and remoter times were capable of being governed with ease. They were very truthful (in speech and conduct). They were little disposed to disputes and quarrels. They seldom gave way to anger, or, if they did, their wrath never became ungovernable. In those days the mere crying of fie on offenders was sufficient punishment. After this came the punishment represented by harsh speeches or censures. Then followed the punishment of fines and forfeitures. In this age, however, the punishment of death has become current.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजनु दस्यरन्नु वधिसुवुदरॊंदिगॆ अनेक निरपराधिगळन्नू वधिसुत्तानॆ. पुरुषनु हतनागलु अवन भार्यॆ, माता, पिता मत्तु पुत्ररू हतरागुत्तारॆ. पररिंद अपकृतनाद राजनु अवरिगॆ शिक्षॆयन्नु विधिसुव मॊदलु चॆन्नागि विचारमाडबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -302,6 +363,13 @@ As regards them that offend repeatedly, they do not deserve to be dismissed with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+असाधुवागिद्दरू पुरुषनु ऒम्मॊम्मॆ उत्तम शीलवन्नु पडॆदुकॊळ्ळुत्तानॆ. साधु मत्तु असाधुगळिब्बरू अशोभन प्रजॆगळिगॆ जन्मवीयुत्तारॆ. [^bmr_12_259_259_4]
+
+[^bmr_12_259_259_4]: साधोश्चापि ह्यसादुभ्यः शोभना जायते प्रजा।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असाधुश्चैव पुरुषो लभते शीलमेकदा।  
@@ -322,6 +390,11 @@ As regards them that offend repeatedly, they do not deserve to be dismissed with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वंशद मूलवन्ने नाशमाडबारदु. अदु सनातन धर्मवल्ल. वधॆगिंतलू अल्पवाद प्रायश्चित्तवन्ने विधिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मूलघातः कर्तव्यो नैष धर्मः सनातनः।  
@@ -341,6 +414,11 @@ As regards them that offend repeatedly, they do not deserve to be dismissed with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+उद्वेगवन्नुंटुमाडुवुदु, बंधन, विरूपगॊळिसुवुदु मॊदलाद शिक्षॆगळन्नु विधिसबेके हॊरतु वधदंडनॆयन्नु कॊट्टु अवन बंधु-मित्ररिगॆ क्लेशवुंटागुवंतॆ माडबारदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -364,6 +442,11 @@ As regards them that offend repeatedly, they do not deserve to be dismissed with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अथवा अवरु पुरोहितनिगॆ शरणुबंदु “ब्रह्मन्! पुनः ई पापवन्नु माडुवुदिल्ल” ऎंदवरन्नु बंधनदिंद मुक्तगॊळिसबेकु ऎन्नुवुदु ब्रह्मन शासनवे आगिदॆ. दंड-जिनगळन्नु धरिसिद ब्राह्मण संन्यासियू अपराधमाडिदल्लि शिक्षार्हनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा पुरोहितं वा ते पर्येयुः शरणैषिणः।  
@@ -385,6 +468,11 @@ As regards them that offend repeatedly, they do not deserve to be dismissed with
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पुनः पुनः अपराधवन्नॆसगिदवनिगॆ हॆच्चु हॆच्चिन शिक्षॆयन्ने विधिसबेकु. मॊदलनॆय अपराधदल्लि ऎच्चरिकॆ कॊट्टु बंधनदिंद मुक्तगॊळिसलु हेगॆ योग्यवो हागॆ पुनः पुनः अपराधवन्नॆसगिदवनु शिक्षॆयन्नु पडॆयदे बिडुगडॆहॊंदलु अर्हनागुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -411,6 +499,11 @@ As regards them that offend repeatedly, they do not deserve to be dismissed with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्युमत्सेननु हेळिदनु: “ऎल्लॆल्लि मत्तु समयदल्लि प्रजॆगळन्नु धर्मद चौकट्टिनल्लि इरिसिकॊळ्ळलु साध्यवागुत्तदॆयो अदन्ने धर्म ऎंदु हेळुत्तारॆ. ऎल्लियवरॆगॆ धर्मद उल्लंघनॆयागुवुदिल्लवो अल्लियवरॆगॆ धर्मवॆंबुदु उळिदिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यत्र यत्रैव शक्येरन् संयन्तुं समये प्रजाः।  
@@ -432,6 +525,13 @@ _द्युमत्सेनने कहा—_ बेटा! जहाँ-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मवन्नु उल्लंघिसिदवरन्नु संहरिसदे इद्दरॆ ऎल्ल प्राकारद आडळितगळू पराभवगॊळ्ळुत्तवॆ. हिंदिन मत्तु अदक्कू हिंदिन प्रजॆगळन्नु आळुवुदु सुलभवागित्तु.
+
+आग जनरु मृदुवागिद्दरु, सत्यदल्लिये नॆलॆसिद्दरु. अल्पद्रोहिगळागिद्दरु मत्तु अल्पकोपिष्टरागिद्दरु. हिंदॆ “धिक्कार” ऎन्नुवुदे दंडवागित्तु. अनंतर वाग्दंडवु प्रारंभवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -460,6 +560,13 @@ _द्युमत्सेनने कहा—_ बेटा! जहाँ-�
 The measure of wickedness has increased to such an extent that by slaying one others cannot be restrained.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अदानदंडवू[^bmr_12_259_259_5] इत्तु. ईग वधदंडनॆयु नडॆयुत्तिदॆ. वधदंडनॆयिंद कूड कैगॆ सिक्किदवरन्नु बिट्टु इतर जनरन्नू नियंत्रिसलु शक्यविल्ल.
+
+[^bmr_12_259_259_5]: अपराधिय आस्ति-पास्तिगळन्नु मुट्टुगोलु हाकिकॊळ्ळुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीदादानदण्डोऽपि वधदण्डोऽद्य वर्तते ।  
@@ -485,6 +592,13 @@ The measure of wickedness has increased to such an extent that by slaying one ot
 The robber has no connection with men, with the deities, with the Gandharvas, and with the Pitris. What is he to whom? He is not anybody to any one. This is the declaration of the Srutis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दस्युगळु मनुषरल्लि मात्रवल्लदॆ देवतॆगळल्लि, गंधर्वरल्लि मत्तु पितृगळल्लि कूड यारिगू बेडवादवरु. हागिरुवाग दस्युगळु[^bmr_12_259_259_6] यारिगू बेडवादवरु ऎन्नुवुदे यथार्थ.
+
+[^bmr_12_259_259_6]: दरोडॆकोररु .
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव दस्युर्मनुष्याणां न देवानामिति श्रुतिः।  
@@ -508,6 +622,11 @@ The robber has no connection with men, with the deities, with the Gandharvas, an
 <details><summary>Ganguli</summary>
 
 The robber takes away the ornaments of corpses from cemeteries, and swearing apparel from men afflicted by spirits (and, therefore, deprived of senses).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दस्युगळु श्मशानदिंदलू पद्मवन्नु कदियुत्तारॆ मत्तु पिचाचिगळन्ने दैवतवॆंदु पूजिसुत्तारॆ. अंथह बुद्धियन्नु कळॆदुकॊंडवर विषयदल्लि अज्ञानदिंद यारु ताने ऒप्पंदवन्नु माडिकॊळ्ळुत्तानॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -558,6 +677,11 @@ That man is a fool who would make any covenant with those miserable wretches or 
 "Satyavat said, 'If thou dost not succeed in making honest men of those rogues and in saving them by means unconnected with slaughter, do thou then exterminate them by performing some sacrifice. Kings practise severe austerities for the sake of enabling their subjects go on prosperously in their avocations. When thieves and robbers multiply in their kingdoms they become ashamed.. They, therefore, betake themselves to penances for suppressing thefts and robberies and making their subjects live happily.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवाननु हेळिदनु: “दस्युगळन्नु संहरिसदे अहिंसापूर्वकवागि सत्पुरुषरन्नु रक्षिसलु साध्यवागदे इद्द पक्षदल्लि लोककल्याणक्कागि अवरन्नु संहरिसु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तान् न शक्नोषि चेत्‌ साधून् परित्रातुमहिंसया।  
@@ -577,6 +701,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्युमत्सेननु हेळिदनु: “लोकवु सुखकरवागि नडॆयलॆंदु राजरु परम तपस्सन्नु तपिसुत्तारॆ. तम्म अधिकारदल्लि दस्युगळिंद तॊंदरॆयादल्लि अवरिगॆ नाचिकॆयागुत्तदॆ मत्तु अदक्कॆ तक्कंतॆ नडॆदुकॊळ्ळुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -601,6 +730,11 @@ _सत्यवान्‌ने कहा—_ पिताजी! यदि �
 <details><summary>Ganguli</summary>
 
 Subjects can be made honest by being only frightened (by the king). Good kings never slay the wicked from motives of retribution. (On the other hand, if they slay, they slay in sacrifices, when the motive is to do good to the slain), Good kings abundantly succeed in ruling their subjects properly with the aid of good conduct (instead of cruel or punitive inflictions).
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शिक्षॆयागुवुदॆंब भयदिंदले प्रजॆगळु सुकृतरागिरुत्तारॆ. नयवु दुष्कृतिगळन्नु कॊल्लुवुदिल्ल. प्रजॆगळु सुकृतरागिद्दरे राजरु अभिवृद्धियत्त शासन माडबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -634,6 +768,11 @@ Subjects can be made honest by being only frightened (by the king). Good kings n
 If the king acts properly, the superior subjects imitate him. The inferior people, again in their turn, imitate their immediate superiors. Men are so constituted that they imitate those whom they regard as their superiors.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदे श्रेयस्करवादुदॆंदु श्रेयस्कर आचार-व्यवहारगळन्ने जनरु अनुसरिसुत्तारॆ. मनुष्यरु सदा श्रेष्ठर आचार-विचारगळन्ने अनुकरिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रेयसः श्रेयसोऽप्येवं वृत्तं लोकोऽनुवर्तते।  
@@ -653,6 +792,11 @@ If the king acts properly, the superior subjects imitate him. The inferior peopl
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+तन्नन्नु तानु हतोटियल्लिट्टुकॊळ्ळदे यारु इतररन्नु आळुत्तारो मत्तु इंद्रिय विषयगळ वशरागि वर्तिसुत्तारो अवरन्नु नोडि जनरु नगुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -677,6 +821,11 @@ If the king acts properly, the superior subjects imitate him. The inferior peopl
 <details><summary>Ganguli</summary>
 
 That king who, without restraining himself, seeks to restrain others (from evil ways) becomes an object of laughter with all men in consequence of his being engaged in the enjoyment of all worldly pleasures as a slave of his senses. That man who, through arrogance or error of judgment, offends against the king in any way, should be restrained by every means. It is by this way that he is prevented from committing offences anew.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दंभदिंदलो मोहदिंदलो राजन कुरितु अनुचितवागि नडॆदुकॊंडववनन्नु सर्वोपायगळिंद नियंत्रिसबेकु. अदरिंदले जनरु पापमाडुवुदरिंद हिम्मॆट्टुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -710,6 +859,11 @@ That king who, without restraining himself, seeks to restrain others (from evil 
 The king should first restrain his own self if he desires to restrain others that offend.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुष्कृतगळन्नु तडॆयबेकॆंदु बयसुववनु मॊदलु तन्नन्नु तानु नियंत्रिसिकॊंडिरबेकु. अपराध माडिद तन्न बंधुगळन्नू, महादंडवन्ने इत्तु, दंडिसबेकु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मैवादौ नियन्तव्यो दुष्कृतं संनियच्छता।  
@@ -733,6 +887,11 @@ The king should first restrain his own self if he desires to restrain others tha
 <details><summary>Ganguli</summary>
 
 He should punish heavily (if necessary) even friends and near relatives. In that kingdom where a vile offender does not meet with heavy afflictions, offences increase and righteousness decreases without doubt. Formerly, a Brahmana. endued with clemency and possessed of learning, taught me this. Verily, to this effect, O sire, I have been instructed by also our grandsire of olden days, who gave such assurances of harmlessness to people, moved by pity.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लि पापकर्मिगळु महादुःखवन्नु अनुभविसुवुदिल्लवो अल्लि पापकर्मगळु हॆच्चुत्तले इरुत्तवॆ मत्तु धर्मवू निश्चयवागि क्षीणिसुत्तिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -766,6 +925,11 @@ He should punish heavily (if necessary) even friends and near relatives. In that
 <details><summary>Ganguli</summary>
 
 Their words were, 'In the Krita age, kings should rule their subjects by adopting ways that are entirely harmless.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हीगॆ कारुण्यशील विद्वांस ब्राह्मणनॊब्बनु ननगॆ हेळिद्दनु. मगू! हिंदिनिंदलू पितमाहरु अनुसरिसिकॊंडु बंदिरुवंतॆये नडॆदुकॊळ्ळुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -803,6 +967,11 @@ Their words were, 'In the Krita age, kings should rule their subjects by adoptin
 In the Treta age, kings conduct themselves according to ways that conform with righteousness fallen away by a fourth from its full complement. In the Dwapara age, they proceed according to ways conforming with righteousness fallen away by a moiety, and in the age that follows, according to ways conforming with righteousness fallen away by three-fourth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृतयुगदल्लि राजनु अहिंसॆयिंदले प्रजॆगळन्नु नियंत्रिसबेकु. त्रेतायुगवु प्रारंभवागुत्तले धर्मद ऒंदु पादवु ऊनवागुत्तदॆ. द्वापरदल्लि धर्मद नाल्कु पादगळल्लि इरडु पादगळु मात्रवे उळिदिरुत्तदॆ. कलियुगदल्लि ऒंदु पादवु मात्रवे उळिदिरुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पादोनेनापि धर्मेण गच्छेत् त्रेतायुगे तथा।  
@@ -826,6 +995,11 @@ In the Treta age, kings conduct themselves according to ways that conform with r
 <details><summary>Ganguli</summary>
 
 When the Kati age sets in, through the wickedness of kings and in consequence of the nature of the epoch itself, fifteen parts of even that fourth portion of righteousness disappear, a sixteenth portion thereof being all that then remains of it.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कलियुगवु मुंदुवरॆयुत्तिद्दंतॆ राजर दुष्कर्मगळिम्दागि मत्तु कालविशेषदिंद धर्मद हदिनारनॆय ऒंदु भागवु मात्र उळिदिरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -857,6 +1031,11 @@ When the Kati age sets in, through the wickedness of kings and in consequence of
 <details><summary>Ganguli</summary>
 
 If, O Satyavat, by adopting the method first mentioned (viz., the practice of harmlessness), confusion sets in, the king, considering the period of human life, the strength of human beings, and the nature of the time that has come, should award punishments.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यवान्! आग मॊदलनॆय अहिंसात्मक आडळितवन्नु नडॆसिदरॆ वर्णसांकर्यवुंटागुत्तदॆ. अपराधिय वयस्सु, शक्ति मत्तु कालगळन्नु नोडिये शिक्षॆयन्नु विधिसबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -892,6 +1071,11 @@ Indeed, Manu, the son of the Self-born, has, through compassion for human beings
 [^g12_12_267_5_n4]: The word satya is used here for Emancipation. Mahaddahrmaphalam is true knowledge, so called because, of its superiority to heaven, etc. The way pointed out by Manu is, of course, the religion of harmlessness. In verse 35, there is an address to prince Satyavat. It seems, as I have pointed out, that verses 32 to 35 represent the words of the grandsire to whom the prince refers in verse 31.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इरुववुगळ मेलिन अनुकंपदिंद स्वायंभुव मनुवु हीगॆ हेळिद्दनु: “सत्यक्कागि महत्तर अहिंसाधर्मवन्नु बिडबारदु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्याय हि यथा नेह जह्याद् धर्मफलं महत्।  
@@ -901,6 +1085,11 @@ Indeed, Manu, the son of the Self-born, has, through compassion for human beings
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘स्वायम्भुव मनुने प्राणियोंपर अनुग्रह करनेके लिये धर्मका उपदेश किया है, जिससे इस जगत्‌में वह सत्यस्वरूप परमात्माकी प्राप्ति करानेवाले धर्मके महान् फलसे वंचित न रह जाय’॥३६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांतिपर्वदल्लि मोक्षधर्मपर्वदल्लि द्युमत्सेनसत्यवत्संवाद ऎन्नुव इन्नूराऐवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

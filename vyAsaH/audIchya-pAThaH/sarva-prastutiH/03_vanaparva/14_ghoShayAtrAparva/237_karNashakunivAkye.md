@@ -14,6 +14,11 @@ title_full = "237 शकुनि और कर्णका दुर्यो�
 
 शकुनि और कर्णका दुर्योधनकी प्रशंसा करते हुए उसे वनमें पाण्डवोंके पास चलनेके लिये उभाड़ना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+परम संपत्तिनिंद कूडि पांडवरु वासिसुत्तिरुव द्वैतसरोवरक्कॆ होगि पांडुपुत्ररन्नु सुडु ऎंदु कर्णनु दुर्योधननिगॆ सलहॆ नीडुवुदु (1-22).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "237 शकुनि और कर्णका दुर्यो�
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "Hearing those words of Dhritarashtra, Sakuni, when the opportunity presented itself, aided by Kama, spoke unto Duryodhana these words, 'Having exiled the heroic Pandavas by thy own prowess, O Bharata, rule thou this earth without a rival like the slayer of Samvara ruling the heaven!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “धृतराष्ट्रन आ मातुगळन्नु केळिद कर्णनु दुर्योधन-सौबलरु जॊतॆयिरुवाग ई मातुगळन्नाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“भारत! वीर पांडवरन्नु निन्नदे वीर्यदिंद हॊरगट्टिद नीनु शंबरनन्नु कॊंदवनु स्वर्गवन्नु हेगो हागॆ ऒब्बने इडी भूमियन्नु भोगिसु!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -110,6 +125,11 @@ O monarch, the kings of the east, the south, the west, and the north, have all b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! पूर्व-दक्षिण-पश्चिम मत्तु उत्तरगळ राजरॆल्लरू निनगॆ करवन्नु कॊंडुवंतॆ माडियागिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राच्याश्च दाक्षिणात्याश्च प्रतीच्योदीच्यवासिनः ।  
@@ -146,6 +166,11 @@ O monarch, the kings of the east, the south, the west, and the north, have all b
 O lord of earth, that blazing Prosperity which had before paid her court to the sons of Pandu, hath now been acquired by thee along with thy brothers!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हिंदॆ पांडवरन्नु सेविसुत्तिद्द दीप्यमान लक्ष्मियन्नु सहोदररॊंदिगॆ नीनु पडॆदिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 या हि सा दीप्यमानेव पाण्डवानभजत् पुरा।  
@@ -176,6 +201,11 @@ O lord of earth, that blazing Prosperity which had before paid her court to the 
 That blazing Prosperity, O king, which we not many days ago saw with heavy hearts in Yudhishthira at Indraprastha, is today seen by us to be owned by thee, she having, O mighty-armed monarch, been snatched by thee from the royal Yudhishthira by force of intellect alone.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इंद्रप्रस्थक्कॆ होदाग युधिष्ठिरनल्लि दीप्यमान श्रीयन्नु नावु नोडि तक्षणवे शोकदिंद सण्णवरागिद्दॆवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रप्रस्थगते यां तां दीप्यमानां युधिष्ठिरे।  
@@ -200,6 +230,11 @@ That blazing Prosperity, O king, which we not many days ago saw with heavy heart
 <details><summary>Ganguli</summary>
 
 O slayer of hostile heroes, all the kings of the earth now living in subjection to thee, await thy commands, as they did before under Yudhishthira, awaiting his.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! नीनु बुद्धिबलवन्नु उपयोगिसि युधिष्ठिरनिंद आ राज्यवन्नु कसिदुकॊंडु दीप्यमाननागि काणुत्तिद्दीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -234,6 +269,11 @@ O slayer of hostile heroes, all the kings of the earth now living in subjection 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! परवीरह! हागॆये ऎल्ल राजरू निन्न शासनदडियल्लि इद्दारॆ मत्तु एनु माडबेकॆंदु निन्नन्ने केळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तव राजेन्द्र राजानः परवीरहन् ॥ ७ ॥  
@@ -264,6 +304,11 @@ O slayer of hostile heroes, all the kings of the earth now living in subjection 
 <details><summary>Ganguli</summary>
 
 O monarch, the goddess Earth with her boundless extent with girth of seas, with her mountains and forests, and towns and cities and mines, and decked with woodlands and hills is now thine!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! इंदु सागर, आकाश, पर्वत, ग्राम, नगर, आकरगळु, नाना वनोद्देशगळु, सुंदरवागि शोभिसुव पट्टणगळिंद कूडिद इडी पृथ्वि देवियु निन्नदागिद्दाळॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -318,6 +363,11 @@ O monarch, the goddess Earth with her boundless extent with girth of seas, with 
 Adored by the Brahmanas and worshipped by the kings, thou blazest forth, O king, in consequence of thy prowess, like the Sun among the gods in heaven!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! द्विजरिंद वंदिसल्पट्टु, राजरिंद पूजिसल्पट्टु, नीनु पौरुषदल्लि देवतॆगळ मध्यॆ रवियंतॆ बॆळगुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वन्द्यमानो द्विजै राजन् पूज्यमानश्च राजभिः।  
@@ -348,6 +398,11 @@ Adored by the Brahmanas and worshipped by the kings, thou blazest forth, O king,
 Surrounded by the Kurus, O king, like Yama by the Rudra, or Vasava by the Maruts, thou shinest, O monarch, like the Moon among the stars!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! रुद्ररल्लि यमनंतॆ, मरुत्तरल्लि वासवनंतॆ, कुरुगळिंद आवृतनागि नक्षत्रराजनंतॆ बॆळगुत्तिरुवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रुद्रैरिव यमो राजा मरुद्भिरिव वासवः।  
@@ -371,6 +426,11 @@ Surrounded by the Kurus, O king, like Yama by the Rudra, or Vasava by the Maruts
 <details><summary>Ganguli</summary>
 
 Let us, therefore, O king, go and look at the sons of Pandu--them who are now divested of prosperity, them who never obeyed commands, them who never owed subjection!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+निन्नन्नु यावागलू निर्लक्षिसिद, निन्नन्नु अर्थमाडिकॊळ्ळद पांडवरु ईग हेगॆ संपत्तन्नु कळॆदुकॊंडु वनवासिगळागिद्दारॆ ऎन्नुवुदन्नु नोडुत्तिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -403,6 +463,11 @@ Let us, therefore, O king, go and look at the sons of Pandu--them who are now di
 It hath been heard by us, O monarch, that the Pandavas are now living on the banks of the lake called Dwaitavana, with a multitude of Brahmanas, having the wilderness for their home. Go thither, O king, in all thy prosperity, scorching the son of Pandu with a sight of thy glory, like the Sun scorching everything with his hot rays!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! पांडवरु वनवासिगळाद ब्राह्मणरॊंदिगॆ द्वैतवनद सरोवरद हत्तिर वासिसुत्तिद्दारॆंदु केळुत्तेवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रूयते हि महाराज सरो द्वैतवनं प्रति।  
@@ -422,6 +487,11 @@ It hath been heard by us, O monarch, that the Pandavas are now living on the ban
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! परम संपत्तिनिंद कूडि अल्लिगॆ होगि सूर्यनु तन्न तेजस्सिनिंद हेगो हागॆ पांडुपुत्ररन्नु सुडु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +524,11 @@ It hath been heard by us, O monarch, that the Pandavas are now living on the ban
 Thyself a sovereign and they divested of sovereignty, thyself in prosperity and they divested of it, thyself possessing affluence and they in poverty, behold now, O king, the sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! राज्यवन्नु पडॆद नीनु राज्यवन्नु कळॆदुकॊंड पांडवरन्नु, श्रीयन्नु कळॆदु कॊंड अवरन्नु श्रीयिंद आवृतनागि, असमृद्धराद अवरन्नु समृद्ध संपत्तिन नीनु नोडु!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्थितो राज्ये च्युतान् राज्याच्छ्रिया हीनाञ्छ्रिया वृतः।  
@@ -477,6 +552,11 @@ Thyself a sovereign and they divested of sovereignty, thyself in prosperity and 
 <details><summary>Ganguli</summary>
 
 Let the sons of Pandu behold thee like Yayati, the son of Nahusha, accompanied by a large train of followers and enjoying bliss that is great.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नाहुष ययातियो ऎंबंतॆ महाभिजनसंपन्ननाद, भद्रवागि महत्तरवागि स्थापितनागिरुव निन्नन्नु पांडवरु नोडलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -510,6 +590,11 @@ Let the sons of Pandu behold thee like Yayati, the son of Nahusha, accompanied b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! स्नेहितरू शत्रुगळू पुरुषनल्लि तेजस्सन्नु काणलु समर्थरु ऎन्नुवुदु अदृष्टद महत्ववे सरि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यां श्रियं सुहृदश्चैव दुर्हृदश्च विशाम्पते।  
@@ -540,6 +625,11 @@ Let the sons of Pandu behold thee like Yayati, the son of Nahusha, accompanied b
 O king, that blazing Prosperity which is seen by both one's friends and foes, is regarded as well-bestowed! What happiness can be more complete than that which he enjoyeth who while himself in prosperity, looketh upon his foes in adversity, like a person on the hill top looking down upon another crawling on the earth? O tiger among kings, the happiness that one derives from beholding his foes in grief, is greater than what one may derive from the acquisition of offering or wealth or kingdom!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+समप्रदेशदल्लि निंतु विषमस्थानदल्लिरुव शत्रुगळन्नु नोडुवुदक्किंतलू हॆच्चिन सुखवु ई जगत्तिनल्लि इन्नेनिदॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समस्थो विषमस्थान् हि दुर्हृदो योऽभिवीक्षते।  
@@ -565,6 +655,13 @@ O king, that blazing Prosperity which is seen by both one's friends and foes, is
 <details><summary>Ganguli</summary>
 
 What happiness will not be his who, himself in affluence, will cast his eyes on Dhananjaya attired in barks and deer-skins? Let thy wife dressed in costly robes look at the woeful Krishna clad in barks and deer-skins, and enhance the latter's grief! Let the daughter of Drupada reproach herself and her life, divested as she is of wealth, for the sorrow that she will feel upon beholding thy wife decked in ornaments will be far greater than what she had felt in the midst of the assembly (when Dussasana had dragged her there)!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपतिशार्दूल! मगनु हुट्टिदनॆन्नुवुदागली, धन अथवा राज्य लाभवायितॆन्नुवुदागली, शत्रुगळु कष्टदल्लिरुवुदन्नु नोडिदॆनॆन्नुवष्टु संतोषवन्नु तरुवुदिल्ल.
+
+यशस्वियाद यारु ताने आश्रमदल्लि वल्कल जिनगळन्नुट्टिरुव धनंजयनन्नु नोडि संतोषपडुवुदिल्ल?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -594,6 +691,11 @@ What happiness will not be his who, himself in affluence, will cast his eyes on 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+सुंदर वस्त्रगळन्नुट्टिरुव निन्न भार्यॆयरु वल्कल जिनगळन्नु उट्टिरुव असुखि कृष्णॆयन्नु नोडलि मत्तु अवळ दुःखवन्नु हॆच्चिसलि! धनवन्नु कळॆदुकॊंड तन्न जीवनवन्नु ताने निंदनॆमाडिकॊळ्ळुवंतागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुवाससो हि ते भार्या वल्कलाजिनसंवृताम्।  
@@ -619,6 +721,11 @@ What happiness will not be his who, himself in affluence, will cast his eyes on 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सभामध्यदल्लि अवळु अनुभविसिद दुःखवु स्वलंकृतराद निन्न भार्यॆयरन्नु नोडुवुदक्किंत हॆच्चिनदागलारदु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -651,6 +758,11 @@ What happiness will not be his who, himself in affluence, will cast his eyes on 
 Vaisampayana continued, "Having thus spoken unto the king, Karna and Sakuni both remained silent, O Janamejaya, after their discourse was over."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! हीगॆ शकुनियॊंदिगिद्द राजनिगॆ कर्णनु हेळलु, मातिन कॊनॆयल्लि अवरिब्बरू सुम्मनादरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा तु राजानं कर्णः शकुनिना सह।  
@@ -660,6 +772,11 @@ Vaisampayana continued, "Having thus spoken unto the king, Karna and Sakuni both
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 _वैशम्पायनजी कहते हैं—_ जनमेजय! शकुनि और कर्ण दोनों राजा दुर्योधनसे ऐसा कहकर (अपनी बात पूरी होनेपर) चुप हो गये॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि कर्णशकुनिवाक्ये इन्नूराइप्पत्तारनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

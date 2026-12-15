@@ -18,6 +18,11 @@ title_full = "090 अष्टक और ययातिका संवाद"
 
 अष्टक और ययातिका संवाद
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अष्टक मत्तु ययातियर संवाद (1-27)
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +45,11 @@ title_full = "090 अष्टक और ययातिका संवाद"
 (Sambhava Parva continued)
 
 "Ashtaka said, 'Capable of assuming any form at will, thou hast lived for a million years in the gardens of Nandana. For what cause, O foremost of those that flourished in the Krita age, hast thou been compelled to leave that region and come hither?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टकनु हेळिदनु: “कृतयुगप्रधान! कामरूपियागि नंदनवनदल्लि अनेक लक्षवर्षगळ काल वासिसुत्तिद्द नीनु याव कारणक्कागि अल्लिंद तॊगलि भूमिय मेलॆ बिद्दॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -88,6 +98,11 @@ Yayati answered, 'As kinsmen, friends, and relatives forsake, in this world, tho
 "Yayati answered, 'O pious one, they that speak of their own merits are doomed to suffer the hell called Bhauma.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “मानव लोकदल्लि ऐश्वर्यवन्नु कळॆदुकॊंडवनन्नु बंधुगळु मत्तु स्नेहितरु हेगॆ त्यजिसुत्तारो हागॆ पुण्यवन्नु कळॆदुकॊंड मनुष्यनन्नु ईश्वरनॊंदिगॆ देवसंघगळू कूड परित्यजिसुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञातिः सुहृत् स्वजनो वा यथेह  
@@ -122,6 +137,11 @@ _ययाति बोले—_ जैसे इस लोकमें जा�
 Though really emaciated and lean, they appear to grow on Earth (in the shape of their sons and grandsons) only to become food for vultures, dogs, and jackals. Therefore, O king, this highly censurable and wicked vice should be repressed. I have now, O king, told thee all. Tell me what more I shall say.'
 
 "Ashtaka said, 'When life is destroyed with age, vultures, peacocks, insects, and worms eat up the human body.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टकनु हेळिदनु: “अल्लि मनुष्यन पुण्यवु हेगॆ क्षीणवागुत्तदॆ? ई विषयदल्लि ननगॆ अतिदॊड्ड संशयवुंटागिदॆ. विशिष्टरादवरु याव कर्मगळन्नु माडि याव लोकगळन्नु पडॆयुत्तारॆ? अदन्नु हेळु. नीनॊब्ब आत्मज्ञानियॆंदु ननगन्निसुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -161,6 +181,11 @@ _अष्टकने पूछा—_ देवलोकमें मनुष
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “नरदेव! नानु-नन्नदु ऎंदु कॊच्चिकॊळ्ळुववरु ऎल्लरू भौमवॆंब ई नरकदल्लि बीळुत्तारॆ. अवरु रणहद्दु-नरि-कागॆगळिगॆ आहारवागि अनेकविधद देहगळन्नु धरिसुत्तले इरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -228,6 +253,11 @@ _ययाति बोले—_ नरदेव! जो अपने मुख
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद नररु लोकदल्लि दुष्ट-निंद्यकर्मगळन्नु त्यजिसबेकु. पार्थिव! इदर कुरितु ऎल्लवन्नू निनगॆ हेळिद्देनॆ. इन्नू हेळुवुदिद्दरॆ केळु. हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्मादेतद् वर्जनीयं नरेन्द्र  
@@ -267,6 +297,11 @@ _ययाति बोले—_ नरदेव! जो अपने मुख
 How doth he also come back to life? I have never heard of any hell called Bhauma on Earth!'
 
 "Yayati answered, 'After the dissolution of the body, man, according to his acts, re-entereth the womb of his mother and stayeth there in an indistinct form, and soon after assuming a distinct and visible shape reappeareth in the world and walketh on its surface. This is that Earth-hell (Bhauma) where he falleth, for he beholdeth not the termination of his existence and acteth not towards his emancipation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टकनु हेळिदनु: “शरीरवन्नु रणहद्दुगळू, नविलुगळू मत्तु क्रिमिकीटगळू तिंदनंतर अवनु ऎल्लिरुत्तानॆ मत्तु हेगिरुत्तानॆ? भौमवॆंब बेरॊंदु नरकवन्नु नानु केळिल्ल!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -313,6 +348,11 @@ _अष्टकने पूछा—_ जब मनुष्योंको �
 <details><summary>Ganguli</summary>
 
 Some dwell for sixty thousand years, some, for eighty-thousand years in heaven, and then they fall.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु: “देहवन्नु तॊरॆदरू कर्मफलगळिंद अनुलिप्तनाद जीवनु भूमिय मेलॆये संचरिसुत्तिरुत्तानॆ. ई भौमवॆंब नरकदल्लि बिद्दु अनेकानेक वर्षगळादरू हिंदिन जन्मगळ स्मरणॆयिल्लदे इरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -362,6 +402,11 @@ _ययाति बोले—_ कर्मसे उत्पन्न ह�
 And as they fall, they are attacked by certain Rakshasas in the form of sons, grandsons, and other relatives, that withdraw their hearts from acting for their own emancipation.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अरवत्तु साविर अथवा ऎंभत्तु साविर वर्षगळ नंतर, पुण्यवु क्षीणवादाग अवरु आकाशदिंद कॆळगॆ अंत्यवे इल्लद तीक्ष्ण हल्लुगळ राक्षररिरुव ई भौमनरकदल्लि बीळुत्तारॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 षष्टिं सहस्राणि पतन्ति व्योम्नि  
@@ -406,6 +451,11 @@ And as they fall, they are attacked by certain Rakshasas in the form of sons, gr
 "Ashtaka asked, 'For what sin are beings, when they fall from heaven, attacked by these fierce and sharp-toothed Rakshasas? Why are they not reduced to annihilation?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अष्टकनु हेळिदनु: “यावकारणदिंद अवरु भयंकर भौमरॆंब राक्षसर तीक्ष्ण कोरॆदाडॆगळिगॆ बीळुत्तारॆ? जीववु हेगॆ इरुत्तदॆ मत्तु इल्लवागुत्तदॆ? अदु हेगॆ उंटागुत्तदॆ? अदु हेगॆ गर्भवन्नु सेरुत्तदॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदेनसस्ते पततस्तुदन्ति  
@@ -445,6 +495,11 @@ _अष्टकने पूछा—_ तीखी दाढ़ोंवाल
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ययातियु हेळिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1142,6 +1197,11 @@ Therefore, thou must not indulge in such feelings. Those learned men who accept 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 जो सबका आश्रय है, पुराण (कूटस्थ) है तथा जहाँ मनकी गति भी रुक जाती है वह (परब्रह्म परमात्मा) तुम सब लोगोंके लिये कल्याणकारी हो। जो विद्वान् उसे जानते हैं, वे उस परब्रह्म परमात्मासे संयुक्त होकर इहलोक और परलोकमें परम शान्तिको प्राप्त होते हैं॥२७॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि ययाति-उपाख्यानदल्लि ऎंभत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

@@ -22,6 +22,11 @@ title_full = "126 पाण्डु और माद्रीकी अस्�
 
 पाण्डु और माद्रीकी अस्थियोंका दाह-संस्कार तथा भाई-बन्धुओंद्वारा उनके लिये जलांजलिदान
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+पांडु मत्तु माद्रियर प्रेतकार्य (1-22). राजपरिवारद मत्तु पौरजनर शोक संताप (23-30).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -42,6 +47,11 @@ title_full = "126 पाण्डु और माद्रीकी अस्�
 (Sambhava Parva continued)
 
 "Vaisampayana continued, 'Dhritarashtra then said, 'O Vidura, celebrate the funeral ceremonies of that lion among kings viz., Pandu, and of Madri also, in right royal style. For the good of their souls, distribute cattle, cloths, gems and diverse kinds of wealth, every one receiving as much as he asketh for.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धृतराष्ट्रनु हेळिदनु: “विदुर! पांडु मत्तु माद्रियरिगॆ राजसिंहनिगॆ तक्कुदाद राजरीतिय सर्व प्रेतकार्यगळन्नू माडिसु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +93,13 @@ _धृतराष्ट्र बोले—_ विदुर! राजा�
 Make arrangements also for Kunti's performing the last rites of Madri in such a style as pleaseth her. And let Madri's body be so carefully wrapped up that neither the Sun nor Vayu (god of wind) may behold it.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडु मत्तु माद्रियर कडॆयिंद यार्यारु ऎष्टॆष्टु केळुत्तारो अष्टु विविध पशु, वस्त्र, रत्न मत्तु संपत्तुगळन्नु कॊडु.
+
+कुंतियु माद्रिगॆ हेगॆ सत्कार माडुववळो हागॆये नडॆयलि. वायुवागली आदित्यनागली नोडलारदंतॆ अवळ अलंकारवागलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पशून् वासांसि रत्नानि धनानि विविधानि च।  
@@ -110,6 +127,11 @@ Make arrangements also for Kunti's performing the last rites of Madri in such a 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ पांडुविगागि यारू शोकिसबारदु. सुरसुतोपम वीर ऐवरु मक्कळन्नु पडॆद आ नराधिपनिगॆ प्रशंसॆये इरलि.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -143,6 +165,11 @@ Lament not for the sinless Pandu. He was a worthy king and hath left behind him 
 "Vaisampayana continued, 'Then Vidura, O Bharata, saying, 'So be it,' in consultation with Bhishma, fixed upon a sacred spot for the funeral rites of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भारत! हेळिदुदॆल्लवन्नू विदुरनु भीष्मन सहायदिंद नॆरवेरिसिदनु. ऎल्लकडॆयिंदलू रक्षिसल्पट्ट प्रदेशदल्लि पांडुविगॆ संस्कार कार्यगळन्नु नॆरवेरिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विदुरस्तं तथेत्युक्त्वा भीष्मेण सह भारत।  
@@ -163,6 +190,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर राजपुरोहितरु पांडुविगॆ नगरदिंद आज्यहोमपुरस्कृत उरियुत्तिरुव बॆंकियन्नु तंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तु नगरात् तूर्णमाज्यगन्धपुरस्कृताः ।  
@@ -182,6 +214,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर अवनन्नु कट्टिगॆ राशिय मेलॆ मलगिसि ऎल्ल कडॆयिंदलू बट्टॆयन्नु सुत्ति, विविध श्रेष्ठ गंध-मालॆगळिंद सिंगरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -206,6 +243,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 <details><summary>Ganguli</summary>
 
 The family priests went out of the city without loss of time, carrying with them the blazing sacred fire fed with clarified butter and rendered fragrant therewith.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति मालॆगळिंद मत्तु अमूल्य वस्त्रगळिंद सिंगरिसिद नंतर अमात्यरु, नॆंटरिष्टरु मत्तु स्नेहितरु माद्रिय समेत आ नरसिंहनन्नु सुंदरवागि अलंकरिसिद, नररिंद ऎळॆयल्पट्ट, ऎल्लकडॆयिंदलू सुरक्षितवाद यानदल्लिरिसि हॊरटरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -259,6 +301,11 @@ The family priests went out of the city without loss of time, carrying with them
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बिळि छत्र मत्तु चामरगळन्नु अदक्कॆ कट्टिद्दरु. ऎल्ल रीतिय वाद्यगळ नाददॊंदिगॆ मॆरवणिगॆयल्लि हॊरटरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पाण्डुरेणातपत्रेण चामरव्यजनेन च ।  
@@ -284,6 +331,11 @@ The family priests went out of the city without loss of time, carrying with them
 Then friends, relatives, and adherents, wrapping it up in cloth, decked the body of the monarch with the flowers of the season and sprinkled various excellent perfumes over it. And they also decked the hearse itself with garlands and rich hangings. Then placing the covered body of the king with that of his queen on that excellent bier decked out so brightly, they caused it to be carried on human shoulders. With the white umbrella (of state) held over the hearse with waving yak-tails and sounds of various musical instruments, the whole scene looked bright and grand.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुविन देहवन्नु तॆगॆदु कॊंडॊय्युत्तिरुवाग जनरु नूरारु संख्यॆगळल्लि रत्नगळन्नु हिडिदु बेडुववरिगॆ कॊट्टरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रत्नानि चाप्युपादाय बहूनि शतशो नराः।  
@@ -303,6 +355,11 @@ Then friends, relatives, and adherents, wrapping it up in cloth, decked the body
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कौरवन परवागि शुभ्र श्वेत वर्णद छत्रगळन्नु मत्तु सुंदर वस्त्रगळन्नु हंचिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -337,6 +394,13 @@ Then friends, relatives, and adherents, wrapping it up in cloth, decked the body
 Hundreds of people began to distribute gems among the crowd on the occasion of the funeral rites of the king. At length some beautiful robes, and white umbrellas and larger yak-tails, were brought for the great ceremony. The priests clad in white walked in the van of the procession pouring libations of clarified butter on the sacred fire blazing in an ornamental vessel. And Brahmanas, and Kshatriyas, and Vaisyas, and Sudras by thousands followed the deceased king, loudly wailing in these accents, 'O prince, where dost thou go, leaving us behind, and making us forlorn and wretched for ever?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+श्वेतवर्णद बट्टॆगळन्नु धरिसिद्द याजकरु स्वलंकृत शरीरवन्नु हाकुवुदर मॊदलु उरियुत्तिरुव हुताशननल्लि आहुतियन्नु हाकिदरु.
+
+शोकसंतप्तरागि रोदिसुत्तिरुव ब्राह्मण, क्षत्रिय, वैश्य मत्तु शूद्ररु सहस्रारु संख्यॆगळल्लि नराधिपनन्नु हिंबालिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 याजकैः शुक्लवासोभिर्हूयमाना हुताशनाः ।  
@@ -358,6 +422,11 @@ Hundreds of people began to distribute gems among the crowd on the occasion of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नम्मॆल्लर परोनाथ नराधिपनु नम्मॆल्लरन्नू बिट्टु, ई शाश्वत दुःखदल्लि मुळुगिसि, अनाथरन्नागि माडि ऎल्लिगॆ होदनु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -391,6 +460,11 @@ Hundreds of people began to distribute gems among the crowd on the occasion of t
 And Bhishma, and Vidura, and the Pandavas, also all wept aloud. At last they came to a romantic wood on the banks of the Ganga. There they laid down the hearse on which the truthful and lion-hearted prince and his spouse lay.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+क्रोशांत पांडवरु, भीष्म, विदुर मॊदलाद सर्वरू आ सत्यवादि, अक्लिष्टकर्मि, नरसिंहन मत्तु अवन पत्निय शिबिकॆगळन्नु शुभ गंगातीरद रमणीय समतट्टु वनप्रदेशदल्लि तंदिरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 क्रोशन्तः पाण्डवाः सर्वे भीष्मो विदुर एव च।  
@@ -420,6 +494,13 @@ And Bhishma, and Vidura, and the Pandavas, also all wept aloud. At last they cam
 <details><summary>Ganguli</summary>
 
 Then they brought water in many golden vessels, washed the prince's body besmeared before with several kinds of fragrant paste, and again smeared it over with sandal paste.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर अवन शरीरवन्नु सर्व सुगंधगळिंद बळिदु शुचियाद कालीयकवन्नु सवरि, श्रेष्ठ तैलगळन्नु हच्चि, बंगारद कॊडगळिंद शुद्ध नीरन्नु सुरिसिदरु.
+
+श्रेष्ठ बिळि चंदन, कालागुरु मत्तु तुंगरसगळ मिश्रणवन्नु लेपिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -466,6 +547,11 @@ Then they brought water in many golden vessels, washed the prince's body besmear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर अवनन्नु बिळि हत्तिय वस्त्रदिंद सुत्तिदरु. वस्त्रदिंद सुत्तल्पट्ट अ नरर्षभ पुरुषव्याघ्रनु अमूल्य शयनक्कॆ अर्हनागि जीवविद्दवनंतॆ कंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संछन्नः स तु वासोभिर्जीवन्निव नराधिपः।  
@@ -497,6 +583,11 @@ Then they brought water in many golden vessels, washed the prince's body besmear
 <details><summary>Ganguli</summary>
 
 They then dressed it in a white dress made of indigenous fabrics. And with the new suit on, the king seemed as if he was living and only sleeping on a costly bed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्रेतकर्म निरत याजकरु अप्पणॆकॊट्ट नंतर तुंग-पद्मक मिश्रण, मत्तु सुगंधयुक्त चंदनदिंद मत्तु इतर विविध गंधगळिंद स्वलंकृतराद माद्रि सहित राजन मेलॆ तुप्पवन्नु सुरिदु अग्नियन्निट्टरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -562,6 +653,11 @@ They then dressed it in a white dress made of indigenous fabrics. And with the n
 "Then seeing the bodies aflame, Kausalya burst out, 'O my son, my son!'--and fell down senseless on the ground.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरीर्वर शरीरगळन्नु नोडि कौसल्यॆयु “हाहा पुत्र!”ऎंदु मूर्छितळागि कॆळगॆ बिद्दळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तयोः शरीरे द्वे दृष्ट्वा मोहवशं गता।  
@@ -592,6 +688,11 @@ They then dressed it in a white dress made of indigenous fabrics. And with the n
 And seeing her down the citizens and the inhabitants of the provinces began to wail from grief and affection for their king.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆळगॆ बिद्द तायियन्नु नोडिद नगर ग्रामीणप्रदेशद जनरॆल्लरू राजभक्तियल्लि कृपान्वितरागि ऒंदे स्वरदल्लि रोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां प्रेक्ष्य पतितामार्तां पौरजानपदो जनः।  
@@ -615,6 +716,11 @@ And seeing her down the citizens and the inhabitants of the provinces began to w
 <details><summary>Ganguli</summary>
 
 And the birds of the air and the beasts of the field were touched by the lamentations of Kunti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मनुष्यर ई आर्तनादद जॊतॆगॆ वन्यमृगगळन्नू सेरि सर्व भूतगळू रोदिसिदवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -642,6 +748,11 @@ And the birds of the air and the beasts of the field were touched by the lamenta
 And Bhishma, the son of Santanu, and the wise Vidura, and the others also that were there, became disconsolate.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये शांतनव भीष्मनू महामति विदुरनू मत्तु सर्व कौरवरू दुःखितरागि रोदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथा भीष्मः शान्तनवो विदुरश्च महामतिः।  
@@ -665,6 +776,11 @@ And Bhishma, the son of Santanu, and the wise Vidura, and the others also that w
 <details><summary>Ganguli</summary>
 
 "Thus weeping, Bhishma, Vidura, Dhritarashtra, the Pandavas and the Kuru ladies, all performed the watery ceremony of the king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नंतर भीष्म, विदुर मत्तु राजरु ऎल्ल कुरु स्त्रीयरु मत्तु इतर बंधुगळन्नॊडगूडि उदकवन्नित्तरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -712,6 +828,11 @@ And Bhishma, the son of Santanu, and the wise Vidura, and the others also that w
 And when all this was over, the people, themselves filled with sorrow, began to console the bereaved sons of Pandu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनिगागि शोककर्शितराद सर्व प्रजॆगळू शोचिसुत्ता उदक कॊडुववरन्नु आवरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतोदकांस्तानादाय पाण्डवाञ्छोककर्शितान् ।  
@@ -739,6 +860,20 @@ And when all this was over, the people, themselves filled with sorrow, began to 
 And the Pandavas with their friends began to sleep on the ground. Seeing this the Brahmanas and the other citizens also renounced their beds. Young and old, all the citizens grieved on account of the sons of king Pandu, and passed twelve days in mourning with the weeping Pandavas.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! पांडवरु तम्म बंधुगळ समेत नॆलद मेलॆये मलगिदरु मत्तु अवरंतॆ ब्राह्मणरे मॊदराद इतर नागरीकरू अल्लिये मलगिदरु.
+
+हन्नॆरडु रात्रिगळ वरॆगॆ नगरद सण्ण बालकनवरॆगॆ ऎल्लरू दुःख संतप्तरागि अस्वस्तरागिद्दरु.”
+
+
+
+
+
+
+[^]: सहितः ऎंब पाठांतरविदॆ (नीलकंठ).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यथैव पाण्डवा भूमौ सुषुपुः सह बान्धवैः।  
@@ -750,6 +885,11 @@ And the Pandavas with their friends began to sleep on the ground. Seeing this th
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! बारह रात्रियोंतक जिस प्रकार बन्धु-बान्धवों-सहित पाण्डव भूमिपर सोये, उसी प्रकार ब्राह्मण आदि नागरिक भी धरतीपर ही सोते रहे। उतने दिनोंतक हस्तिनापुर नगर पाण्डवोंके साथ आनन्द और हर्षोल्लाससे शून्य रहा। बूढ़ोंसे लेकर बच्चेतक सभी वहाँ दुःखमें डूबे रहे। सारा नगर ही अस्वस्थचित्त हो गया था॥३१-३२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि पांडुदाह ऎन्नुव नूराहदिनॆंटनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

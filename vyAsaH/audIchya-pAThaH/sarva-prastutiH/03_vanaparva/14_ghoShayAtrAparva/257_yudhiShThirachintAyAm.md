@@ -14,6 +14,11 @@ title_full = "257 दुर्योधनके यज्ञके विषय
 
 दुर्योधनके यज्ञके विषयमें लोगोंका मत, कर्णद्वारा अर्जुनके वधकी प्रतिज्ञा, युधिष्ठिरकी चिन्ता तथा दुर्योधनकी शासननीति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननन्नु कॊल्लुववरॆगॆ तानू यारिंदलू पादगळन्नु तॊळॆसिकॊळ्ळुवुदिल्ल मत्तु मांसवन्नु तिन्नुवुदिल्लवॆंदु कर्णनु प्रतिज्ञॆ माडिदुदु (1-17). कर्णन कुरितु युधिष्ठिरनु चिंतिसि द्वैतवनवन्नु बिट्टुहोगलु योचिसुवुदु (18-21). दुर्योधननु धनद फलवु कॊडुवुदरल्लि मत्तु भोगिसुवुदरल्लिदॆ ऎंदु मनस्सिनल्लि निश्चयिसि अदरंतॆ नडॆदुकॊंडिदुदु (22-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "257 दुर्योधनके यज्ञके विषय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराजनु प्रवेशिसुवाग सूतरु मत्तु जनरु आ अच्युत, महेष्वास राजसत्तमनन्नु हॊगळिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -66,6 +76,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 Vaisampayana said, "While, O great king, Duryodhana was entering (the city), the panegyrists eulogized the prince of unfailing prowess. And others also eulogized that mighty bowman and foremost of kings. And sprinkling over him fried paddy and sandal paste the citizens said, 'By good luck it is, O king, that thy sacrifice hath been completed without obstruction.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लाज चंदन चूर्णगळन्नु अवन मेलॆ ऎसॆयुत्ता जनरु “नृप! अदृष्टदिंद निन्न क्रतुवु निर्विघ्नवागि नडॆयितु” ऎंदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लाजैश्चन्दनचूर्णैश्च विकीर्य च जनास्ततः।  
@@ -89,6 +104,11 @@ Vaisampayana said, "While, O great king, Duryodhana was entering (the city), the
 <details><summary>Ganguli</summary>
 
 And some, more reckless of speech, that were present there, said unto that lord of the earth, 'Surely this thy sacrifice cannot be compared with Yudhishthira's: nor doth this come up to a sixteenth part of that (sacrifice).'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इन्नु इतररु, मातिनल्लि शूररु, महीपतिगॆ हेळिदरु: “निन्न क्रतुवु युधिष्ठिरन यज्ञक्कॆ स्वल्पवू होलुवुदिल्ल. निन्न ई क्रतुवु हदिनाररल्लि ऒंदाणॆयष्टू अल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +146,11 @@ And some, more reckless of speech, that were present there, said unto that lord 
 Thus spake unto that king some that were reckless of consequences. His friends, however, said, This sacrifice of thine hath surpassed all others.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हीगॆ परिणामद कुरितु योचिसदे इद्द कॆलवरु नरेश्वरनिगॆ हेळिदरु. अवन सुहृदयरु “इदु ऎल्ल क्रतुगळन्नू मिरिसुवंतित्तु” ऎंदु हेळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नैव तस्य क्रतोरेष कलामर्हति षोडशीम्।  
@@ -150,6 +175,11 @@ Thus spake unto that king some that were reckless of consequences. His friends, 
 <details><summary>Ganguli</summary>
 
 Yayati and Nahusha, and Mandhata and Bharata, having been sanctified by celebrating such a sacrifice, have all gone to heaven.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“ययाति, नहुष, मांधाता मत्तु भरतरु इंतह क्रतुवन्नु पूरैसि पुण्यरागि ऎल्लरू स्वर्गक्कॆ होदरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -184,6 +214,11 @@ Yayati and Nahusha, and Mandhata and Bharata, having been sanctified by celebrat
 Hearing such agreeable words from his friends, that monarch, O bull of the Bharata's race, well-pleased, entered the city and finally his own abode.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! सुहृदयर ई शुभ मातुगळन्नु केळि नराधिपनु संतोषगॊंडु पुरवन्नु मत्तु स्वगृहवन्नु प्रवेशिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एता वाचः शुभाः शृण्वन् सुहृदां भरतर्षभ ॥ ६ ॥  
@@ -216,6 +251,11 @@ Hearing such agreeable words from his friends, that monarch, O bull of the Bhara
 Then, O king, worshipping the feet of his father and mother and of others headed by Bhishma, Drona and Kripa, and of the wise Vidura, and worshipped in turn by his younger brothers, that delighter of brothers sat down upon an excellent seat, surrounded by the latter.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! आग तंदॆतायियर, भीष्म, द्रोण, कृप, मत्तु धीमंत विदुरर पादगळिगॆ वंदिसि, किरिय सहोदररिंद नमस्करिसल्पट्टु आ भ्रातृवत्सलनु सहोदररिंद सुत्तुवरॆदु प्रमुख आसनदल्लि कुळितुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अभिवाद्य ततः पादौ मातापित्रोर्विशाम्पते ॥ ७ ॥  
@@ -245,6 +285,11 @@ Then, O king, worshipping the feet of his father and mother and of others headed
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आग मेलॆद्दु सूतपुत्रनु हेळिदनु: “भरतश्रेष्ठ! निन्न ई महाक्रतुवु समाप्तवादुदु ऒळ्ळॆयदायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निषसादासने मुख्ये भ्रातृभिः परिवारितः।  
@@ -269,6 +314,11 @@ Then, O king, worshipping the feet of his father and mother and of others headed
 <details><summary>Ganguli</summary>
 
 And the Suta's son, rising up, said, 'By good luck it is, O foremost of the Bharata race, that this mighty sacrifice of thine hath been brought to a close. When, however, the sons of Pritha shall have been slain in battle and thou wilt have completed the Rajasuya sacrifice, once again, O lord of men, shall I honour thee thus.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदरॆ युद्धदल्लि पार्थरु हतरागि नीनु राजसूयवन्नु नॆरवेरिसिदाग नानु निनगॆ सभॆयल्लि पुनः ई जयघोषवन्नु हेळुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -303,6 +353,11 @@ And the Suta's son, rising up, said, 'By good luck it is, O foremost of the Bhar
 <details><summary>Ganguli</summary>
 
 Then that mighty king, the illustrious son of Dhritarashtra, replied unto him, 'Truly hath this been spoken by thee.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग महाराज महायशस्वि धार्तराष्ट्रनु अवनिगॆ हेळिदनु: “वीर! नीनु सत्यवन्ने हेळिद्दीयॆ. नरश्रेष्ठ! वीर! दुरात्म पांडवरु हतराद मेलॆ आ महाक्रतु राजसूयवन्नु पूरैसिद नंतर नीनु नन्नन्नु पुनः सत्करिसुवॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -345,6 +400,11 @@ Then that mighty king, the illustrious son of Dhritarashtra, replied unto him, '
 When, O foremost of men, the wicked-minded Pandavas have been slain, and when also the grand Rajasuya hath been celebrated by me, then thou shalt again, O hero, honour me thus.' And having said this, O Bharata, the Kaurava embraced Karna, and began, O mighty king, to think of the Rajasuya, that foremost of sacrifices.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हीगॆ हेळि आ महाप्राज्ञनु कर्णनन्नु अप्पिकॊंडनु मत्तु कौरवनु आ श्रेष्ठ क्रतु राजसूयद कुरितु आलोचिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्त्वा महाराज कर्णमाश्लिष्य भारत ॥ १३ ॥  
@@ -375,6 +435,11 @@ When, O foremost of men, the wicked-minded Pandavas have been slain, and when al
 <details><summary>Ganguli</summary>
 
 And that best of kings also addressed the Kurus around him, saying, 'When shall I, ye Kauravas, having slain all the Pandavas, celebrate that costly and foremost of sacrifices, the Rajasuya.' Then spake Karna unto him, saying, 'Hear me, O elephant among kings!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ नृपसत्तमनु पक्कदल्लिद्द सुहृदयरिगू हेळिदनु: “कौरवरे! पांडवरॆल्लरन्नू कॊंदु नंतर नानु आ क्रतुवर महाधनद राजसूयवन्नु आचरिसुत्तेनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,6 +476,11 @@ And that best of kings also addressed the Kurus around him, saying, 'When shall 
 <details><summary>Ganguli</summary>
 
 So long as I do not slay Arjuna, I shall not allow any one to wash my feet, nor shall I taste meat. And I shall observe the Asura vow and whoever may solicit me (for any thing), I never shall say, 'I have it not.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग कर्णनु अवनिगॆ हेळिदनु: “राजकुंजर! नन्नन्नु केळु. नानु अर्जुननन्नु कॊल्लुववरॆगॆ नन्न पादगळन्नु तॊळॆयलु यारिगू बिडुवुदिल्ल मत्तु मांसवन्नु तिन्नुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +520,11 @@ So long as I do not slay Arjuna, I shall not allow any one to wash my feet, nor 
 <details><summary>Ganguli</summary>
 
 When Karna had thus vowed to slay Phalguna in battle, those mighty charioteers and bowmen, the sons of Dhritarashtra, sent up a loud cheer; and Dhritarashtra's sons thought that the Pandavas had already been conquered.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि फल्गुननन्नु वधिसुत्तेनॆ” ऎंदु कर्णनु प्रतिज्ञॆमाडिदाग आ महेष्वास महारथि धार्तराष्ट्ररु हर्षोद्गार माडिदरु. धृतराष्ट्रन मक्कळु पांडवरन्नु ईगागले गॆद्दरो ऎन्नुवंतॆ तोरिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -492,6 +567,11 @@ Then that chief of kings, the graceful Duryodhana, leaving those bulls among men
 [^g3_3_255_1_n1]: The vow of the Asuras was (according to the Burdwan Pundits) never to drink wine. It is more rational to suppose that Karna swears to give up the refined manners and practices of the Aryas and adopt those of the Asuras till the consummation of the cherished desire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! दुर्योधननादरो नरपुंगवरन्नु कळुहिसि प्रभु चैत्ररथनंतॆ तन्न श्रीमंत अरमनॆयन्नु प्रवेशिसिदनु. भारत! उळिद ऎल्ल महेष्वासरू तम्म तम्म मनॆगळिगॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विजितांश्चाप्यमन्यन्त पाण्डवान् धृतराष्ट्रजाः ।  
@@ -513,6 +593,11 @@ Then that chief of kings, the graceful Duryodhana, leaving those bulls among men
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महेष्वास पांडवरादरो दूतर मातुगळन्नु केळि प्रचोदितरागि चिंतॆगॊळगादरु मत्तु अंदिनिंद स्वल्पवू  सुखवन्नु हॊंदलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -541,6 +626,11 @@ Then that chief of kings, the graceful Duryodhana, leaving those bulls among men
 experience the least happiness. Intelligence, further, O foremost of kings, had been brought by spies regarding the vow of the Suta's son to slay Vijaya. Hearing this, O lord of men, Dharma's son became exceedingly anxious.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! विजयन वधॆय कुरितु सूतपुत्रन प्रतिज्ञॆय विषयवन्नू चाररु संग्रहिसि वरदिमाडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयश्च चारै राजेन्द्र प्रवृत्तिरुपपादिता।  
@@ -565,6 +655,11 @@ experience the least happiness. Intelligence, further, O foremost of kings, had 
 <details><summary>Ganguli</summary>
 
 And considering Karna of the impenetrable mail to be of wonderful prowess, and remembering all their woes, he knew no peace.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! इदन्नु केळि धर्मसुतनु समुद्विग्ननादनु. कर्णन कवचवु अभेद्य मत्तु अवनु अद्भुत विक्रमियॆंदु तिळिदु कष्टगळन्नु नॆनपिसिकॊळ्ळुत्ता शांतियन्नु कळॆदुकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -599,6 +694,11 @@ And considering Karna of the impenetrable mail to be of wonderful prowess, and r
 And that high-souled one filled with anxiety, made up his mind to abandon the woods about Dwaitavana abounding with ferocious animals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+चिंतॆयिंद परितपिसुत्तिद्द आ महात्मन मनस्सिनल्लि, बहळ व्यालमृगगळिंद कूडिद द्वैतवनवन्नु बिडुव, योचनॆयु हुट्टितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य चिन्तापरीतस्य बुद्धिर्जज्ञे महात्मनः ॥ २४ ॥  
@@ -630,6 +730,11 @@ And that high-souled one filled with anxiety, made up his mind to abandon the wo
 <details><summary>Ganguli</summary>
 
 "Meanwhile the royal son of Dhritarashtra began to rule the earth, along with his heroic brothers as also with Bhishma and Drona and Kripa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपति धार्तराष्ट्रनादरो वीर भ्रातृगळ मत्तु भीष्म, द्रोण, कृपर सहित वसुंधरॆयन्नु आळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -667,6 +772,11 @@ And that high-souled one filled with anxiety, made up his mind to abandon the wo
 And with the assistance of the Suta's son crowned with martial glory, Duryodhana remained ever intent on the welfare of the rulers of the earth, and he worshipped the foremost of Brahmanas by celebrating sacrifices with profuse gifts.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युद्धदल्लि शोभिसुव सूतपुत्र कर्णनन्नु सेरि महीपति दुर्योधननु नित्यवू चॆन्नागि नडॆदुकॊंडिद्दनु मत्तु विप्रेंद्ररन्नु भूरिदक्षिणॆगळ क्रतुगळिंद पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनः प्रिये नित्यं वर्तमानो महीभृताम्।  
@@ -692,6 +802,11 @@ And with the assistance of the Suta's son crowned with martial glory, Duryodhana
 And that hero and subduer of foes, O king, was engaged in doing good to his brothers, concluding for certain in his mind that giving and enjoying are the only use of riches."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ परंतपनु धनद फलवु कॊडुवुदरल्लि मत्तु भोगिसुवुदरल्लिदॆ ऎंदु मनस्सिनल्लि निश्चयिसि भ्रातृगळिगॆ प्रियवादुदन्नु माडिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातॄणां च प्रियं राजन् स चकार परंतपः।  
@@ -701,6 +816,13 @@ And that hero and subduer of foes, O king, was engaged in doing good to his brot
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राजन्! शत्रुओंको संताप देनेवाला वीर दुर्योधन निरन्तर अपने भाइयोंका प्रिय कार्य किया करता था। ‘धनके दो ही फल हैं—दान और भोग’ ऐसा मन-ही-मन निश्चय करके वह इन्हींमें धनका उपयोग करता था॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि युधिष्ठिरचिंतॆयल्लि इन्नूरानल्वत्मूरनॆय अध्यायवु.  
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-39/100, अध्यायगळु-540/1995, श्लोकगळु-18031/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

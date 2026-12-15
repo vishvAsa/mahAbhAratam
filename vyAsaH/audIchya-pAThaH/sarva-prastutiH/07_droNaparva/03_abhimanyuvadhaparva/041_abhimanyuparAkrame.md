@@ -14,6 +14,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 
 अभिमन्युके द्वारा कर्णके भाईका वध तथा कौरव-सेनाका संहार और पलायन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अभिमन्युवु कर्णन सहोदरनन्नु संहरिसि कर्णनन्नु हिम्मॆट्टिसिदुदु (1-8). अभिमन्युविनिंद कुरुसेनॆय मेलॆ आक्रमण (9-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+संजयनु हेळिदनु: “अवनु गर्जिसुत्ता पुनः पुनः कैयिंद धनुस्सिन शिंजिनियन्नु ऎळॆयुत्ता बेगने आ महात्मर रथगळ मध्यॆ बंदु ऎरगिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -59,6 +69,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 "Sanjaya said, 'Then the younger brother of Karna, uttering loud roars, bow in hand, and repeatedly stretching the bow-string, quickly placed himself between those two illustrious warriors. And Karna's brother, with ten shafts, pierced invincible Abhimanyu and his umbrella and standard and charioteer and steeds, smiling the while. Beholding Abhimanyu thus afflicted with those arrows, although he had achieved those superhuman feats in the manner of his sire and grandsire, the warriors of thy army were filled with delight. Then Abhimanyu, forcibly bending the bow and smiling the while, with one winged arrow cut off his antagonist's head. That head, severed from the trunk, fell down on the earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नसुनगुव मुखविद्द अवनु दुरासदनाद अभिमन्युवन्नु अवन चत्र-ध्वज-सारथियन्नू सेरि हत्तु बाणगळिंद हॊडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सोऽविध्यद् दशभिर्बाणैरभिमन्युं दुरासदम् ।  
@@ -82,6 +97,11 @@ title_full = "041 अभिमन्युके द्वारा कर्ण
 <details><summary>Ganguli</summary>
 
 Beholding his brother slain and overthrown, like a Karnikara tree shaken and thrown down by the wind from the mountain top, Karna, O monarch, was filled with pain.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पितृपितामहरिगागि अति मानुष कर्मवन्नु माडुत्तिद्द कार्ष्णियु शरगळिंद गायगॊंडिदुदन्नु नोडि निन्नवरिगॆ संतोषवायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -116,6 +136,11 @@ Beholding his brother slain and overthrown, like a Karnikara tree shaken and thr
 Meanwhile, the son of Subhadra, causing Karna by means of his arrows to turn away from the field, quickly rushed against the other great bowmen. Then Abhimanyu of fierce energy and great fame, filled with wrath, broke that host of diverse forces abounding with elephants and steeds and cars and infantry. As regards Karna, afflicted by Abhimanyu with countless shafts, he fled away from the field borne by swift steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग अभिमन्युवु नगु नगुत्तले शरसंधान माडि शिंजिनियन्नु दीर्घवागि ऎळॆदु ऒंदे पत्रियिंद अवन शिरवन्नु कत्तरिसलु चंडमारुतवु पर्वतदिंद कॆळगुरुळिसिद बॆट्टकणगिले मरदंतॆ अवनु रथदिंद नॆलद मेलॆ बिद्दनु. सहोदरनु हतनादुदन्नु नोडि कर्णनु व्यथितनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्याभिमन्युरायम्य स्मयन्नेकेन पत्रिणा ।  
@@ -143,6 +168,11 @@ Meanwhile, the son of Subhadra, causing Karna by means of his arrows to turn awa
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कंकपत्रिगळिंद कर्णनन्नू विमुखनन्नागि माडि सौभद्रनु कूडले अन्य महेष्वासरन्नू आक्रमिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +208,11 @@ Meanwhile, the son of Subhadra, causing Karna by means of his arrows to turn awa
 The Kaurava array then broke.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग क्रुद्धनाद महायश अभिमन्युवु विशालवागि हरडिकॊंडिद्द गजाश्वरथपदातिग सैन्यवन्नु ध्वंसमाडलु उपक्रमिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तद् विततं सैन्यं हस्त्यश्वरथपत्तिमत्।  
@@ -211,6 +246,11 @@ When the welkin was covered with Abhimanyu's shafts, like flights of locusts or 
 Amongst thy warriors thus slaughtered by Abhimanyu with sharp shafts, none, O monarch, stayed any longer on the field of battle except the ruler of the Sindhus.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कर्णनादरो अभिमन्युविन अनेक बाणगळिंद गायगॊंडु वेगवुळ्ळ कुदुरॆगळॊंदिगॆ पलायनगैदनु. आग आ सेनॆयु भग्नवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्णस्तु बहुभिर्बाणैरर्द्यमानोऽभिमन्युना ।  
@@ -231,6 +271,11 @@ Amongst thy warriors thus slaughtered by Abhimanyu with sharp shafts, none, O mo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आकाशवु मिडितॆ हुळुगळिंद अथवा मळॆयिंद मुच्चिहोदंतॆ अभिमन्युविन शरगळिंद मुच्चि होयितु. आग एनू काणुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शलभैरिव चाकाशे धाराभिरिव चावृते।  
@@ -250,6 +295,11 @@ Amongst thy warriors thus slaughtered by Abhimanyu with sharp shafts, none, O mo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! निशित शरगळिंद आक्रमणिसिसल्पडुत्तिरुव निन्नवर योधरल्लि सैंधवनन्नु बिट्टु बेरॆ यारू अवनन्नु ऎदुरिसि निल्ललु साध्यवागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +326,11 @@ Amongst thy warriors thus slaughtered by Abhimanyu with sharp shafts, none, O mo
 Then that bull among men, viz., the son of Subhadra, blowing his conch, speedily, fell upon the Bharata host, O bull of Bharata's race!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! आग पुरुषर्षभ सौभद्रनादरो शंखवन्नु ऊदि शीघ्रदल्लि भारती सेनॆयन्नु आक्रमणिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सौभद्रस्तु ततः शङ्खं प्रध्माप्य पुरुषर्षभः।  
@@ -299,6 +354,11 @@ Then that bull among men, viz., the son of Subhadra, blowing his conch, speedily
 <details><summary>Ganguli</summary>
 
 Like a burning brand thrown into the midst of dry grass, Arjuna's son began to consume his foes, quickly careering through the Kaurava army.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हुल्लुमॆदॆय मेलॆ बिद्द ऒंदु किडियू कूड स्वल्पवे हॊत्तिनल्लि अदन्नु भस्ममाडुवंतॆ आर्जुनियु क्षणदल्लिये रिपुगळन्नु संहरिसुत्ता भारत सेनॆय मध्यॆ संचरिसुतिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,6 +392,11 @@ Like a burning brand thrown into the midst of dry grass, Arjuna's son began to c
 Having pierced through their array, he mangled cars and elephants and steeds and human beings by means of his sharp shafts and caused the field of battle teem with headless trunks.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ऒळनुग्गि निशित शरगळिंद रथ-गज-अश्व-मनुष्यरन्नु हॊडॆयुत्ता भूमियन्नु मुंडगळ राशिगळिंद मुच्चिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रथनागाश्वमनुजानर्दयन् निशितैः शरैः ।  
@@ -355,6 +420,11 @@ Having pierced through their array, he mangled cars and elephants and steeds and
 <details><summary>Ganguli</summary>
 
 Cut off by means of excellent arrows shot from the bow of Subhadra's son, the Kaurava warriors fled away, slaying, as they fled, their own comrades before them.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सौभद्रन धनुस्सिनिंद प्रयोगिसल्पट्ट श्रेष्ठ शरगळिंद गायगॊंडु जीववन्नु उळिसिकॊळ्ळलु आतुरपट्टु ओडुवाग निन्नवरन्ने तुळिदु सायिसुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -382,6 +452,11 @@ Cut off by means of excellent arrows shot from the bow of Subhadra's son, the Ka
 Those fierce arrows, of terrible effect whetted on stone and, countless in number, slaying car-warriors and elephants, steeds, fell fast on the field.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवन घोर रौद्रकर्मगळन्नु माडबल्ल, तीक्ष्ण बहुसंख्यात बाणगळु रथ-आनॆ-अश्वगळन्नु संहरिसि नॆलवन्नु हॊगुत्तिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते घोरा रौद्रकर्माणो विपाठा बहवः शिताः।  
@@ -407,6 +482,11 @@ Those fierce arrows, of terrible effect whetted on stone and, countless in numbe
 Arms, decked with Angadas and other ornaments of gold, cut off and hands cased in leathern covers, and arrows, and bows, and bodies and heads decked with car-rings and floral wreaths, lay in thousands on the field.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आयुधगळन्नु हिडिद, अंगुलित्राणगळन्नु धरिसिद्द, खड्गगळन्नु हिडिदिद्द, गदॆगळन्नु हिडिदिद्द, हेमाभरण भूषित बाहुगळु तुंडागि बिद्दिरुवुदु रणरंगदल्लि कंडुबंदवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सायुधाः साङ्‌गुलित्राणाः सगदाः साङ्गदा रणे।  
@@ -426,6 +506,11 @@ Arms, decked with Angadas and other ornaments of gold, cut off and hands cased i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भूमिय मेलॆ सहस्रारु बाणगळू, चापगळू, खड्गगळू, शरीरगळू, कुंडल-सरगळन्नु धरिसिद्द शिरगळू हरडि बिद्दिद्दवु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -454,6 +539,13 @@ Arms, decked with Angadas and other ornaments of gold, cut off and hands cased i
 <details><summary>Ganguli</summary>
 
 Obstructed with Upashkaras and Adhishthanas and long poles also with crushed Akshas and broken wheels and yokes, numbering thousands, With darts and bows and swords and fallen standards, and with shields and bows lying all about, with the bodies, O monarch, of slain Kshatriyas and steeds and elephants, the field of battle, looking exceedingly fierce, soon became impassable.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युद्धसामग्रिगळिंद कूडिद्द, आसनगळु, ईषादंडगळु, रथद अच्चुगळु, मुरिदुहोद चक्रगळु, अनेक रथगळु, शक्ति-चाप आयुधगळू महाध्वजगळू बिद्दिद्दवु.
+
+विशांपते! संहरिसल्पडुत्तिद्द क्षत्रियरु, कुदुरॆगळु मत्तु आनॆगळिंद भूमियु क्षणदल्लिये अगम्यवू दारुणवू आयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -485,6 +577,11 @@ Obstructed with Upashkaras and Adhishthanas and long poles also with crushed Aks
 The noise made by the princes, as they called upon One another while slaughtered by Abhimanyu, became deafening and enhanced the fears of the timid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतश्रेष्ठ! वधिसल्पडुत्तिद्द राजपुत्ररु इतरेतररन्नु कूगि करॆयुत्तिदुदर महा शब्धवु उद्भविसितु. हेडिगळ भयवन्नु हॆच्चिसुव आ शब्धवु सर्व दिक्कुगळल्लियू मॊळगितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वध्यतां राजपुत्राणां क्रन्दतामितरेतरम् ।  
@@ -508,6 +605,11 @@ The noise made by the princes, as they called upon One another while slaughtered
 <details><summary>Ganguli</summary>
 
 That noise, O chief of the Bharatas, filled all the points of the compass. The son of Subhadra, rushed against the (Kaurava) troops, slaying foremost of car-warriors and steeds and elephants, Quickly consuming his foes, like a fire playing in the midst of a heap of dry grass, the son of Arjuna was seen careering through the midst of the Bharata army.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अश्व-रथ-गजगळ सेनॆगळन्नु संहरिसुत्ता सौभद्रनु दिक्कु उपदिक्कुगळन्नु बॆळगिसुत्ता तिरुगुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -560,6 +662,11 @@ Encompassed as he was by our troops and covered with dust, none of us could obta
 And he took the lives of steeds and elephants and human warriors, O Bharata, almost incessantly. And soon after we saw him (come out of the press). Indeed, O monarch, we beheld him then scorching his foes like the meridian sun (scorching everything with his rays).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! आग धूळिनिंद सेनॆगळु मुसुकिहोगलु आनॆ-कुदुरॆ-सैनिकरन्नु ध्वंसगॊळिसुत्तिद्द अवनन्नु नावु काणले इल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 विचरन्तं दिशः सर्वाः प्रदिशश्चापि भारत।  
@@ -589,6 +696,13 @@ And he took the lives of steeds and elephants and human warriors, O Bharata, alm
 Equal to Vasava himself in battle, that son of Vasava's son viz., Abhimanyu, looked resplendent in the midst of the (hostile) army.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! क्षणदल्लिये मत्तॆ मध्याह्नद सूर्यनंतॆ शत्रुगणगळन्नु सुडुत्ता अभिमन्युवु काणिसिकॊंडनु.
+
+महाराज! युद्धदल्लि वासवन समनाद वासवन मगन मग अभिमन्युवु सेनॆय मध्यदल्लि विराजिसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आददानं गजाश्वानां नृणां चायूंषि भारत।  
@@ -602,6 +716,11 @@ Equal to Vasava himself in battle, that son of Vasava's son viz., Abhimanyu, loo
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 भरतनन्दन! हाथियों, घोड़ों और पैदलसैनिकोंकी आयुको छीनते हुए अभिमन्युको हमने क्षणभरमें दोपहरके सूर्यकी भाँति शत्रुसेनाको पुनः तपाते देखा था। महाराज! इन्द्रकुमार अर्जुनका वह पुत्र युद्धमें इन्द्रके समान पराक्रमी जान पड़ता था। जैसे पूर्वकालमें पराक्रमी कुमार कार्तिकेय असुरोंकी सेनामें उसका संहार करते हुए सुशोभित होते थे, उसी प्रकार अभिमन्यु कौरव-सेनामें विचरता हुआ शोभा पा रहा था॥२५-२६॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि द्रोण पर्वदल्लि अभिमन्युवध पर्वदल्लि अभिमन्युपराक्रम ऎन्नुव नल्वत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

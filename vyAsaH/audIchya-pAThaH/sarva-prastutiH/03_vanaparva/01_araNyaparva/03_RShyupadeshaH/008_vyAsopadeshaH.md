@@ -18,6 +18,11 @@ title_full = "008 व्यासजीका धृतराष्ट्रस�
 
 व्यासजीका धृतराष्ट्रसे दुर्योधनके अन्यायको रोकनेके लिये अनुरोध
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+दुर्योधननु ऒब्बंटिगनागि पांडवरॊंदिगॆ वनदल्लि वासिसबेकु; अदरिंद अवनिगॆ अवरल्लि स्नेहवु बॆळॆयुत्तदॆ ऎंदु व्यासनु धृतराष्ट्रनिगॆ सलहॆ नीडुवुदु (1-12).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -36,6 +41,11 @@ title_full = "008 व्यासजीका धृतराष्ट्रस�
 <details><summary>Ganguli</summary>
 
 "Vyasa said, 'O wise Dhritarashtra, hear what I say! I will tell thee that which is for the great good of all the Kauravas!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+व्यासनु हेळिदनु: “धृतराष्ट्र! महाप्राज्ञ! नन्न मातन्नु अर्थमाडिको. सर्व कौरवर उत्तम हितक्कागि मातनाडुत्तिद्देनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -68,6 +78,11 @@ _व्यासजीने कहा—_ महाप्राज्ञ धृ
 O thou of mighty arms, it hath not pleased me that the Pandavas have gone to the forest dishonestly defeated (at dice) by Duryodhana and others! O Bharata, on the expiration of the thirteenth year, recollecting all their woes, they may shower death-dealing weapons, even like virulent poison, upon the Kauravas! Why doth thy sinful son of wicked heart, ever inflamed with ire, seek to slay the sons of Pandu for the sake of their kingdom? Let the fool be restrained; let thy son remain quiet! In attempting to slay the Pandavas in exile, he will only lose his own life. Thou art as honest as the wise Vidura, or Bhishma, or ourselves, or Kripa, or Drona, O thou of great wisdom, dissension with one's own kin are forbidden, sinful and reprehensible! Therefore, O king, it behoveth thee to desist from such acts! And, O Bharata, Duryodhana looketh with such jealousy towards the Pandavas that great harm would be the consequence, if thou didst not interfere. Or let this wicked son of thine, O monarch, along and unaccompanied, himself go to the forest and live with the sons of Pandu. For then, if the Pandavas, from association, feel an attachment for Duryodhana, then, O king of men, good fortune may be thine.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाबाहो! दुर्योधन मत्तु अवन अनुयायिगळिंद मोसदल्लि सोतु वनक्कॆ आ पांडवरु होदुदु ननगॆ इष्टवागलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न मे प्रियं महाबाहो यद् गताः पाण्डवा वनम्।  
@@ -98,6 +113,11 @@ O thou of mighty arms, it hath not pleased me that the Pandavas have gone to the
 (This, however, may not be)!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! हदिमूरु वर्षगळु पूर्णवादनंतर अवरु तम्म कष्टगळन्नु नॆनॆसिकॊंडु कौरवर मेलॆ क्रोधद विषवन्नु बिडुगडॆमाडुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ते स्मरन्तः परिक्लेशान् वर्षे पूर्णे त्रयोदशे।  
@@ -122,6 +142,11 @@ O thou of mighty arms, it hath not pleased me that the Pandavas have gone to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकॆ निन्न ई पापात्म, अतिमंदमति पुत्रनु पांडवर मेलॆ सदा सिट्टुमाडिकॊंडु, अवरन्नु संहरिसि राज्यवन्नु अपहरिसलु बयसुत्तानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -153,6 +178,11 @@ O thou of mighty arms, it hath not pleased me that the Pandavas have gone to the
 For it hath been heard that one's congenital nature leaveth him not till death.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ मूढनन्नु ईगले तडॆहिडियबेकु. निन्न मगनु शांतनागबेकु. वनदल्लि अवरन्नु कॊल्लल्लु बयसिदरॆ तन्न प्राणवन्ने कळॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वार्यतां साध्वयं मूढः शमं गच्छतु ते सुतः।  
@@ -176,6 +206,11 @@ For it hath been heard that one's congenital nature leaveth him not till death.
 <details><summary>Ganguli</summary>
 
 But what do Bhishma and Drona and Vidura think?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राज्ञ विदुरनु एनु हेळिद्दानो, भीष्म, नानु, कृप मत्तु द्रोणरु एनु हेळुत्तिद्देवो अदन्नु ऒळ्ळॆयदॆंदे तिळि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -202,6 +237,11 @@ But what do Bhishma and Drona and Vidura think?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाप्राज्ञ! स्वजनरॊंदिगॆ युद्धमाडुवुदु खंडनार्ह. यशस्सन्नु तरद अधर्मवन्नु प्रतिपादिसबेड राजन्! पांडवर कुरितु ई रीतिय समीक्षॆयिदॆ भारत! अवरन्नु उपेक्षॆमाडुवुदरिंद अन्यायवागि महा अंत्यवन्नु तलुपिद हागॆ राजन्!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -258,6 +298,11 @@ But what do Bhishma and Drona and Vidura think?
 What also dost thou think?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! ईग निन्न मंदात्म सुतनु तन्न सहायकरिल्लदे ऒब्बंटिगनागि वनक्कॆ होगि पांडवर सहित वासिसलि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवायं सुमन्दात्मा वनं गच्छतु ते सुतः।  
@@ -282,6 +327,11 @@ What also dost thou think?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजेश्वर! ई संसर्गदिंद निन्न पुत्रनिगॆ पांडवरॊडनॆ स्नेहवुंटादरॆ नीनु कार्यसिद्धियन्नु हॊंदिदंतॆ!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -310,6 +360,13 @@ What also dost thou think?
 That which is beneficial should be done while there is time, else thy purposes will be unrealised.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! आदरू हुट्टुवागले इद्द शीलवु अवनु मृतनागुववरॆगॆ अवनन्नु बिडुवुदिल्ल ऎंदु केळिद्देवॆ.
+
+इदर कुरितु भीष्म, द्रोण, विदुर मत्तु निन्न विचारवेनु? विषयवु कै तप्पि होगुवुदर मॊदले यावुदु सरियो अदन्नु माडबेकु!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथवा जायमानस्य यच्छीलमनुजायते ।  
@@ -321,6 +378,11 @@ That which is beneficial should be done while there is time, else thy purposes w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 किंतु महाराज! जन्मके समय किसी वस्तुका जैसा स्वभाव बन जाता है वह दूर नहीं होता। भले ही वह वस्तु अमृत ही क्यों न हो? यह बात मेरे सुननेमें आयी है। अथवा इस विषयमें भीष्म, द्रोण, विदुर या तुम्हारी क्या सम्मति है? यहाँ जो उचित हो, वह कार्य पहले करना चाहिये, उसीसे तुम्हारे प्रयोजनकी सिद्धि हो सकती है॥११-१२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि अरण्यकपर्वदल्लि व्यासवाक्य ऎन्नुव ऒंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

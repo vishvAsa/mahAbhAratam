@@ -18,6 +18,16 @@ title_full = "190 कुन्ती, अर्जुन और युधिष�
 
 कुन्ती, अर्जुन और युधिष्ठिरकी बातचीत, पाँचों पाण्डवोंका द्रौपदीके साथ विवाहका विचार तथा बलराम और श्रीकृष्णकी पाण्डवोंसे भेंट
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+कृष्ण-बलरामरु पांडवरिद्द कुंबारन मनॆगॆ बंदु तम्म परिचयवन्नु माडिकॊंडिदुदु (1-5). अवरु बॆंकियिंद तप्पिसिकॊंडिरुवुदु ऒळ्ळॆयदायितॆंदु हेळि, इतररु पांडवरन्नु गुरुतिसबारदॆंदु कृष्ण-बलरामरु बेगने अल्लिंद हॊरटुहोददु (6-9).
+</details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+तावु तंद भिक्षॆयन्नु बंदु नोडु ऎंदु मनॆय बागिलल्लिये निंतु भीमार्जुनरु कुंतिगॆ हेळलु, ऒळगिनिंदले कुंतियु भिक्षॆयन्नु सहोदररल्लि हंचिकॊळ्ळि ऎन्नुवुदु (1-2). ऎल्लरू चर्चॆमाडिद नंतर युधिष्ठिरनु द्रौपदियु नम्मॆल्लर भार्यॆयागुत्ताळॆ ऎंदु निर्धरिसुवुदु (3-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -40,6 +50,11 @@ title_full = "190 कुन्ती, अर्जुन और युधिष�
 (Swayamvara Parva continued)
 
 "Vaisampayana said, 'Then those illustrious sons of Pritha, on returning to the potter's abode, approached their mother. And those first of men represented Yajnaseni unto their mother as the alms they had obtained that day.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महानुभाव नरव्याघ्र पार्थरीर्वरु कुंबारन मनॆयन्नु तलुपि अल्लि पृथॆयन्नु कंडु परमप्रतीतरागि याज्ञसेनिय कुरितु “नावु तंदिरुव भिक्षॆयन्नु नोडु!” ऎंदु हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -76,6 +91,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 And Kunti who was there within the room and saw not her sons, replied, saying, 'Enjoy ye all (what ye have obtained).' The moment after, she beheld Krishna and then she said, 'Oh, what have I said?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मनॆयॊळगिद्द अवळु तन्न पुत्ररन्नु नोडदे हेळिदळु: “नीवॆल्लरू अदन्नु समनागि हंचिकॊळ्ळि!” ऎंदळु. नंतर कुंतियु आ कन्यॆयन्नु नोडि “नानु ऎंथह कष्टकर मातुगळन्नाडिदॆ!” ऎंदळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुटीगता सा त्वनवेक्ष्य पुत्रौ  
@@ -103,6 +123,11 @@ And Kunti who was there within the room and saw not her sons, replied, saying, '
 <details><summary>Ganguli</summary>
 
 And anxious from fear of sin, and reflecting how every one could be extricated from the situation, she took the cheerful Yajnaseni by the hand, and approaching Yudhishthira said, 'The daughter of king Yajnasena upon being represented to me by thy younger brothers as the alms they had obtained, from ignorance, O king, I said what was proper, viz., 'Enjoy ye all what hath been obtained.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अधर्मभीतळागि विलज्जमानळाद आ कुंतियु परमप्रतीतॆ याज्ञसेनिय कैगळन्नु हिडिदु ऒळ होगि युधिष्ठिरनल्लि ई मातुगळन्नाडिदळु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -139,6 +164,11 @@ And anxious from fear of sin, and reflecting how every one could be extricated f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+“निन्न तम्मंदिरिब्बरु राज द्रुपदन ई मगळन्नु ननगॊप्पिसिदरु. पुत्र! नृप! यावागलू नानु हेळुवंतॆ ई बारियू प्रमाददिंद अदन्नु नीवॆल्लरू समनागि हंचिकॊळ्ळि ऎंदुबिट्टॆ!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इयं तु कन्या द्रुपदस्य राज्ञः  
@@ -173,6 +203,11 @@ _कुन्तीने कहा—_ बेटा! यह राजा द्
 <details><summary>Ganguli</summary>
 
 O thou bull of the Kuru race, tell me how my speech may not become untrue; how sin may not touch the daughter of the king of Panchala, and how also she may not become uneasy.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु हेळिद्दुदु सुळ्ळागद हागॆ मत्तु पांचालराजन सुतॆयू कूड ई हिंदॆ यारू माडिरद अधर्मवन्नु माडदहागॆ एनु माडबहुदु हेळु कुरुश्रेष्ठ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +255,11 @@ O thou bull of the Kuru race, tell me how my speech may not become untrue; how s
 "Vaisampayana continued, 'Thus addressed by his mother that hero among men, that foremost scion of the Kuru race, the intelligent king (Yudhishthira), reflecting for a moment, consoled Kunti, and addressing Dhananjaya, said, 'By thee, O Phalguna, hath Yajnaseni been won.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मुहूर्तमात्र योचनॆमाडि उत्तमौजस राज युधिष्ठिरनु तायि कुंतिगॆ समाधान माडुत्ता कुरुप्रवीर धनंजयनन्नुद्देशिसि ई मातुगळन्नु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स एवमुक्तो मतिमान् नृवीरो  
@@ -249,6 +289,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 It is proper, therefore, that thou shouldst wed her. O thou withstander of all foes, igniting the sacred fire, take thou her hand with due rites.'
 
 "Arjuna, hearing this, replied, 'O king, do not make me a participator in sin. Thy behest is not conformable to virtue. That is the path followed by the sinful.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“पांडव! याज्ञसेनियु निन्निंद गॆद्दवळु मत्तु राजपुत्रियन्नु नीने तृप्तिगॊळिसबेकु. अग्नियन्नु प्रज्वलिसि हविस्सन्नु नीडि विधिवत्तागि अवळ पाणिग्रहण माडिको!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -289,6 +334,13 @@ It is proper, therefore, that thou shouldst wed her. O thou withstander of all f
 Thou shouldst wed first, then the strong-armed Bhima of inconceivable feats, then myself, then Nakula, and last of all, Sahadeva endued with great activity. Both Vrikodara and myself, and the twins and this maiden also, all await, O monarch, thy commands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु हेळिदनु: “नरेंद्र! नानु अधर्मदल्लि पाल्गॊळ्ळुवंतॆ माडबेड! बेरॆयवरु स्वीकरिसुव धर्मविदल्ल. नीने मॊदलु मदुवॆयागबेकु. नंतर अचिंत्यकर्मि महाबाहु बीम.
+
+नंतर नानु, नन्न नंतर नकुल मत्तु नम्मॆल्लर नंतर माद्रीसुत सहदेव. राजन्! वृकोदर, नानु मत्तु अवळिगळु ऎल्लरू ई कन्यॆयु निनगे सेरबेकु ऎंदु अंदुकॊंडिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मा मां नरेन्द्र त्वमधर्मभाजं  
@@ -327,6 +379,11 @@ _अर्जुन बोले—_ नरेन्द्र! आप मुझ�
 When such is the state of things, do that, after reflection, which would be proper, and conformable virtue, and productive of fame, and beneficial unto the king of Panchala. All of us are obedient to thee. O, command us as thou likest.'
 
 "Vaisampayana continued, 'Hearing these words of Jishnu, so full of respect and affection, the Pandavas all cast their eyes upon the princess of Panchala. And the princess of Panchala also looked at them all.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई परिस्थितियल्लि एनन्नु माडिदरॆ ऒळ्ळॆयदागुवुदु, यावुदु नमगॆ धर्म मत्तु यशस्सन्नु तरुवुदु मत्तु पांचालराजनिगॆ यावुदु प्रियवादुदु ऎन्नुवुदर बग्गॆ योचिसु. नमगॆ हेळु, नावॆल्ल निन्न वशदल्लिद्देवॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -385,6 +442,11 @@ _वैशम्पायनजी कहते हैं—_ अर्जुन
 And casting their glances on the illustrious Krishna, those princes looked at one another.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ऎल्लरू अल्लि निंतिद्द यशस्विनी कृष्णॆयन्नु नोडुत्ता तम्म तम्म हृदयदल्लि अवळन्नु आराधिसुत्ता अन्योन्यरन्नु नोडिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दृष्ट्‌वा ते तत्र पश्यन्तीं सर्वे कृष्णां यशस्विनीम्।  
@@ -410,6 +472,11 @@ And casting their glances on the illustrious Krishna, those princes looked at on
 <details><summary>Ganguli</summary>
 
 And taking their seats, they began to think of Draupadi alone. Indeed, after those princes of immeasurable energy had looked at Draupadi, the God of Desire invaded their hearts and continued to crush all their senses.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अमित तेजस्विगळाद ऎल्लरू आ द्रौपदियन्नु नोडुत्तिरलु अवर मनदल्लि अवळ मेलिरुव प्रीतियु अवर इंद्रियगळन्नु कडॆयुत्तिरलु अवर मनोभावगळु गोचरवादवु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -439,6 +506,11 @@ And taking their seats, they began to think of Draupadi alone. Indeed, after tho
 As the lavishing beauty of Panchali who had been modelled by the Creator himself, was superior to that of all other women on earth, it could captivate the heart of every creature.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+स्वयं विधातनिंद विहितॆ आ पांचालॆय काम्यक रूपवु अन्यर रूपक्किंत अधिकवागित्तु मत्तु सर्वभूत मनोहरवागिद्दितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 काम्यं हि रूपं पाञ्चाल्या विधात्रा विहितं स्वयम्।  
@@ -464,6 +536,11 @@ As the lavishing beauty of Panchali who had been modelled by the Creator himself
 <details><summary>Ganguli</summary>
 
 And Yudhishthira, the son of Kunti, beholding his younger brothers, understood what was passing in their minds. And that bull among men immediately recollected the words of Krishna-Dwaipayana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरॆल्लर भावनॆगळन्नु तिळिद, द्वैपायनन अद्भुतवचनगळन्नु स्मरिसिद नरर्षभ कुंतीपुत्र युधिष्ठिर राजनु तम्मल्लिये भिरुकुंटागबहुदॆंब भयदिंद अवरॆल्लरिगू: “शुभॆ द्रौपदियु नम्मॆल्लर भार्यॆयागुत्ताळॆ!” ऎंदनु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -530,6 +607,11 @@ And the king, then, from fear of a division amongst the brothers, addressing all
 "Vaisampayana continued, 'The sons of Pandu, then, hearing those words of their eldest brother, began to revolve them in their minds in great cheerfulness.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “ज्येष्ठ पांडु अण्णन ई मातुगळन्नु केळि ऎल्लरू योचिसतॊडगिदरु. अदर अर्थवेनॆंदु मनस्सिनल्लिये चिंतिसुत्ता आ अमित तेजसरु अल्लिये कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भ्रातुर्वचस्तत् प्रसमीक्ष्य सर्वे  
@@ -557,6 +639,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 The hero of the Vrishni race (Krishna suspecting the five persons he had seen at the Swayamvara to be none else than the heroes of the Kuru race), came accompanied by the son of Rohini (Valadeva), to the house of the potter where those foremost of men had taken up their quarters.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अष्टरल्लिये अवरु कुरुप्रवीणरे इरबेकॆंदु शंकिसिद वृष्णिप्रवीरनु रौहिणेयन जॊतॆगॊंडु पुरुषप्रवीररु वसतिमाडिकॊंडिद्द आ कुंबारन मनॆगॆ बंदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -593,6 +680,11 @@ The hero of the Vrishni race (Krishna suspecting the five persons he had seen at
 On arriving there, Krishna and Valadeva beheld seated in that potter's house Ajatasanu (Yudhishthira) of well developed and long arms, and his younger brothers passing the splendour of fire sitting around him.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि कुळितिद्द दीर्घबाहु पृथॆ मत्तु आ अजातशत्रुवन्नु सुत्तुवरॆदु कुळितुकॊंडु अग्नियंतॆ बॆळगुत्तिद्दवरन्नु रौहिणेयनन्नू कूडि कृष्णनु नोडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रोपविष्टं पृथुदीर्घबाहुं  
@@ -620,6 +712,11 @@ On arriving there, Krishna and Valadeva beheld seated in that potter's house Aja
 <details><summary>Ganguli</summary>
 
 Then Vasudeva approaching that foremost of virtuous men--the son of Kunti--and touching the feet of that prince of the Ajamida race, said, 'I am Krishna.' And the son of Rohini (Valadeva) also approaching Yudhishthira, did the same. And the Pandavas, beholding Krishna and Valadeva, began to express great delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लिगॆ आगमिसिद वासुदेवनु धर्मभृतरल्लि वरिष्ठ कुंतीसुतनिगॆ “नानु कृष्ण!” ऎंदु हेळि आ अजमीड राज युधिष्ठिरन पादगळन्नु मुट्टिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -651,6 +748,11 @@ Then Vasudeva approaching that foremost of virtuous men--the son of Kunti--and t
 And, O thou foremost of the Bharata race, those heroes of the Yadu race thereafter touched also the feet of Kunti, their father's sister.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कृष्णनंतॆ रौहिणीयनू माडिदनु मत्तु कुरुगळु अवरन्नु संतोषदिंद स्वागतिसिदरु. भारत मुख्य! अनंतर आ यदुप्रवीररु तम्म तंदॆय तंगिय पादगळिगॆ नमस्करिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथैव तस्याप्यनु रौहिणेय-  
@@ -678,6 +780,11 @@ And, O thou foremost of the Bharata race, those heroes of the Yadu race thereaft
 <details><summary>Ganguli</summary>
 
 And Ajatasatru, that foremost of the Kuru race, beholding Krishna, enquired after his well-being and asked, 'How, O Vasudeva, hast thou been able to trace us, as we are living in disguise?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुशल प्रश्नॆयन्नु केळियाद नंतर कुरुप्रवीर अजातशत्रुवु कृष्णनिगॆ केळिदनु: “वासुदेव! गौप्यवागि वासिसुत्तिरुव नम्मॆल्लरन्नू नीनु हेगॆ हुडुकि गुरुतिसिदॆ?”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -709,6 +816,11 @@ And Ajatasatru, that foremost of the Kuru race, beholding Krishna, enquired afte
 And Vasudeva, smilingly answered, 'O king, fire, even if it is covered, can be known. Who else among men than the Pandavas could exhibit such might? Ye resisters of all foes, ye sons of Pandu, by sheer good fortune have ye escaped from that fierce fire.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग वासुदेवनु नगुत्ता उत्तरिसिदनु: “राजन्! गूढवागिद्दरू अग्नियु हॊरगॆ कंडे काणिसिकॊळ्ळुत्तदॆ. पांडवनन्नु बिट्टु मनुष्यरल्ले बेरॆ यारु तानॆ अंतह विक्रमवन्नु माडि तोरिसियारु?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमब्रवीद् वासुदेवः प्रहस्य  
@@ -736,6 +848,11 @@ And Vasudeva, smilingly answered, 'O king, fire, even if it is covered, can be k
 <details><summary>Ganguli</summary>
 
 And it is by sheer good fortune alone that the wicked son of Dhritarashtra and his counsellors have not succeeded in accomplishing their wishes. Blest be ye! And grow ye in prosperity like a fire in a cave gradually growing and spreading itself all around. And lest any of the monarchs recognise ye, let us return to our tent.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शत्रुसाहराद नीवॆल्ल पांडवरू आ बॆंकियिंद तप्पिसिकॊंडरॆंबुदु ऒंदु ऒळ्ळॆय विषयवे आगिदॆ. पापि धृतराष्ट्रन मगन मत्तु अवन अमात्यन संचु यशस्वियागलिल्ल ऎन्नुवुदू ऒळ्ळॆयदायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -774,6 +891,11 @@ And it is by sheer good fortune alone that the wicked son of Dhritarashtra and h
 Then, obtaining Yudhishthira's leave, Krishna of prosperity knowing no decrease, accompanied by Valadeva, hastily went away from the potter's abode.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निमगॆल्ल मंगळवागलि! गुहॆयल्लि अडगिद्दु किच्चॆत्त बॆंकियंतॆ वृद्धियागिद्दीरि. पार्थिवरल्लि यारादरू निम्मन्नु नोडि गुरुतिसियारु. आदुदरिंद नावु इल्लिंद तॆरळुत्तेवॆ.” पांडवरिंद बीळ्कॊंड आ अव्ययश्रीयु बलदेवन सहित शीघ्रवागि अल्लिंद हॊरटनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भद्रं वोऽस्तु निहितं यद् गुहायां  
@@ -787,6 +909,16 @@ Then, obtaining Yudhishthira's leave, Krishna of prosperity knowing no decrease,
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘हमारे अन्तःकरणमें जो कल्याणकी भावना निहित है, वह आपको प्राप्त हो। आपलोग सदा प्रज्वलित अग्निकी भाँति बढ़ते रहें। अभी आपलोगोंको कोई भी राजा पहचान न सकें, इसलिये हमलोग भी अपने शिविरको ही लौट जायँगे।’ यों कहकर युधिष्ठिरकी आज्ञा ले अक्षय शोभासे सम्पन्न भगवान् श्रीकृष्ण बलदेवजीके साथ शीघ्र वहाँसे चल दिये॥२५॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि रामकृष्णर आगमनदल्लि नूराऎंभत्त्मूरनॆय अध्यायवु.
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि स्वयंवरपर्वदल्लि नूराऎंभत्तॆरडनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

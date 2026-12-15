@@ -14,6 +14,11 @@ title_full = "070 श्रीकृष्णद्वारा राजा प
 
 श्रीकृष्णद्वारा राजा परिक्षित्‌का नामकरण तथा पाण्डवोंका हस्तिनापुरके समीप आगमन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+हस्तिनापुरदल्लि संतस समारंभ (1-11). परिक्षितनु हुट्टिद ऒंदु तिंगळ नंतर पांडवरु नगरक्कॆ हिंदिरुगुत्तिद्दारॆंदु तिळिदु अवरन्नु स्वागतिसलु हस्तिनापुरवु शृंगारगॊंडिदुदु (12-20).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "070 श्रीकृष्णद्वारा राजा प
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'When the Brahma-weapon was withdrawn by Krishna, at that time, the laying-in room was illumined by thy father with his energy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! कृष्णनु ब्रह्मास्त्रवन्नु उपशमनगॊळिसिद कूडले आ प्रसूतिगृहवु निन्न तंदॆय तेजस्सिनिंद बॆळगतॊडगितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -71,6 +81,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 All the Rakshasas (that had come there) were forced to leave the room and many of them met with destruction. In the welkin a voice was heard, saying, 'Excellent, O Kesava, Excellent!'--The blazing Brahma-weapon then returned to the Grandsire (of all the worlds).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग राक्षसरॆल्लरू आ प्रसूतिगृहवन्नु बिट्टु हॊरटुहोदरु. अंतरिक्षदल्लि कूड “साधु केशव! साधु!” ऎंब ध्वनियायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो रक्षांसि सर्वाणि नेशुस्त्यक्त्वा गृहं तु तत्।  
@@ -102,6 +117,11 @@ All the Rakshasas (that had come there) were forced to leave the room and many o
 Thy sire got back his life-breaths, O king. The child began to move according to his energy and might.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+उरियुत्तिद्द आ अस्त्रवू कूड पितामह ब्रह्मन बळि होयितु. जनेश्वर! आग निन्न तंदॆयु पुनः प्राणगळन्नु पडॆदनु. आ बालकनु यथोत्साहदल्लि यथाबलनागि कालु-कैगळन्नु अल्लाडिसतॊडगिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तदस्त्रं ज्वलितं चापि पितामहमगात् तदा।  
@@ -127,6 +147,11 @@ Thy sire got back his life-breaths, O king. The child began to move according to
 The Bharata ladies became filled with joy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग अल्लिद्द भरतस्त्रीयरु अत्यंत मुदितरादरु. गोविंदन आज्ञॆयंतॆ ब्राह्मणरिंद स्वस्तिवाचनगळन्नु माडिसलायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यचेष्टत च बालोऽसौ यथोत्साहं यथाबलम्।  
@@ -150,6 +175,11 @@ The Bharata ladies became filled with joy.
 <details><summary>Ganguli</summary>
 
 At the command of Govinda, the Brahmanas were made to utter benedictions. All the ladies, filled with joy, praised Janarddana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मुदितराद ऎल्ल भरतसिंहर स्त्रीयरू पारागलु दॊरकिद दोणियंतिद्द जनार्दननन्नु प्रशंसिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -189,6 +219,11 @@ At the command of Govinda, the Brahmanas were made to utter benedictions. All th
 Indeed, the wives of those Bharata lions, viz., Kunti and Drupada's daughter and Subhadra, and Uttara, and the wives of other lions among men, like (ship-wrecked) persons who have reached the shore after having obtained a boat, became exceedingly glad.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंती, द्रुपदपुत्री, सुभद्रा मत्तु उत्तरॆ हागॆये इतर नरनायकर स्त्रीयरु हृष्टमानसरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्त्रियो भरतसिंहानां नावं लब्ध्वेव पारगाः।  
@@ -220,6 +255,11 @@ Indeed, the wives of those Bharata lions, viz., Kunti and Drupada's daughter and
 <details><summary>Ganguli</summary>
 
 Then wrestlers and actors and astrologers and those who enquire after the slumbers (of princes), and bands of bards and eulogists all uttered the praises of Janarddana, while uttering benedictions fraught with the praises of the Kuru race, O chief of the Bharatas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! बळिक अल्लि मल्लरू, नटरू, ज्योतिषिगळू, सुखसमाचारगळन्नु हेळुव दूतरू, सूत-मागध गणगळू कुरुवंशद स्तुति-आशीर्वादगळॊंदिगॆ जनार्दननन्नु स्तुतिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -263,6 +303,11 @@ Then wrestlers and actors and astrologers and those who enquire after the slumbe
 Uttara, rising up at the proper time, with a delighted heart and bearing her child in her arms, reverentially saluted the delighter of the Yadus. Rejoicing greatly, Krishna made gifts unto the child of many valuable gems.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यथाकालदल्लि उत्तरॆयु ऎद्दु मगनन्नु ऎत्तिकॊंडु यदुनंदननिगॆ नमस्करिसिदळु. आग कृष्णनु प्रीतियिंद अवरिब्बरिगू अनेक विशेष रत्नगळन्नु उडुगॊरॆयन्नागित्तनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 उत्थाय तु यथाकालमुत्तरा यदुनन्दनम्।  
@@ -287,6 +332,11 @@ Uttara, rising up at the proper time, with a delighted heart and bearing her chi
 <details><summary>Ganguli</summary>
 
 The other chiefs of the Vrishni race, did the same.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये अन्य वृष्णिशार्दूलरू उडुगॊरॆगळन्नित्तरु. महाराज! अनंतर प्रभु सत्यसंध जनार्दननु निन्न तंदॆगॆ नामकरण माडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -321,6 +371,11 @@ The other chiefs of the Vrishni race, did the same.
 Then the puissant Janarddana, firmly adhering to truth, bestowed a name on the infant who was thy sire, O monarch.--'Since this child of Abhimanyu has been born at a time when this race has become nearly extinct, let his name be Parikshit!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवनु “परिक्षीणिसुत्तिरुव कुलदल्लि हुट्टिरुवुदरिंद ई अभिमन्युविन मगन हॆसरु परिक्षित ऎंदागुत्तदॆ” ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिक्षीणे कुले यस्माज्जातोऽयमभिमन्युजः ॥ ११ ॥  
@@ -350,6 +405,11 @@ Then the puissant Janarddana, firmly adhering to truth, bestowed a name on the i
 <details><summary>Ganguli</summary>
 
 Even this is what he said. Then thy father, O king, began to grow, and gladden all the people, O Bharata.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! भारत! कालक्कॆ तक्कंतॆ निन्न तंदॆयु वर्धिसिदनु मत्तु सर्वजनर मनगळिगॆ आह्लादवन्नुंटुमाडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -383,6 +443,11 @@ Even this is what he said. Then thy father, O king, began to grow, and gladden a
 When thy father was a month old, O hero, the Pandavas came back to their capital, bringing with them a profusion of wealth. Hearing that the Pandavas were near, those foremost ones of the Vrishni race went out. The citizens decked the city called after the elephant with garlands of flowers in profusions, with beautiful pennons and standards of diverse kinds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! भारत! निन्न तंदॆयु हुट्टि ऒंदु तिंगळ नंतर पांडवरु बहुरत्नगळन्नु तॆगॆदुकॊंडु हिंदिरुगिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मासजातस्तु ते वीर पिता भवति भारत ॥ १३ ॥  
@@ -407,6 +472,11 @@ When thy father was a month old, O hero, the Pandavas came back to their capital
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवरु नगरद समीपदल्लिद्दारॆ ऎंदु केळि वृष्णिपुंगवरु अवरन्नु ऎदिरुगॊळ्ळलु हॊरटरु. पुरजनरु नागसाह्वयवन्नु पुष्पराशिगळिंद अलंकरिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -436,6 +506,11 @@ When thy father was a month old, O hero, the Pandavas came back to their capital
 <details><summary>Ganguli</summary>
 
 The citizens also, O king, adorned their respective mansions.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनाधिप! विचित्र पताकॆगळिंदलू. विविध ध्वजगळिंदलू पौररु अरमनॆगळन्नु अलंकरिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -471,6 +546,11 @@ The citizens also, O king, adorned their respective mansions.
 Desirous of doing what was beneficial to the sons of Pandu, Vidura ordered diverse kinds of worship to be offered to the deities established in their respective temples.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडुपुत्ररिगॆ प्रियवागलॆंदु विदुरनु देवतालयगळल्लि बहुविधद पूजॆगळु नडॆयुवंतॆ संदेशवन्नित्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वेश्मानि समलंचक्रुः पौराश्चापि जनेश्वर।  
@@ -492,6 +572,13 @@ Desirous of doing what was beneficial to the sons of Pandu, Vidura ordered diver
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजमार्गगळन्नु पुष्पगळिंद अलंकरिसलागित्तु. आ पुरवु आग भोर्गरॆयुत्तिरुव समुद्रदंतॆ शोभिसुत्तित्तु.
+
+नर्तकर नृत्यगळिंदलू मत्तु गायनगळ इंपाद स्वरगळिंदलू आ पुरवु कुबेरन नगरियंतॆये तोरुत्तित्तु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +612,13 @@ The principal streets of the city were adorned with flowers. Indeed, the city wa
 [^g14_14_70_1_n2]: The last line is slightly expanded.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! नगरद अल्लल्लि सहस्रारु बंदिगळु अवर पत्नियरॊंदिगॆ निंतु शोभॆगॊळिसुत्तिद्दरु.
+
+गाळिय रभसदिंद ऎल्लॆडॆयल्लियू पताकॆगळु पटपटनॆ हाराडुत्तिद्दवु. हस्तिनापुरवु आग दक्षिण-उत्तर कुरुदेशगळिगॆ आदर्शप्रायवागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आसीद् वैश्रवणस्येव निवासस्तत्पुरं तदा।  
@@ -556,6 +650,11 @@ The principal streets of the city were adorned with flowers. Indeed, the city wa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजपुरुषरु “इंदिन रात्रि सर्वरू रत्नाभरणभूषितरागि विहरिसि!” ऎंब घोषणॆयन्नू माडिदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अघोषयंस्तदा चापि पुरुषा राजधूर्गताः।  
@@ -565,6 +664,11 @@ The principal streets of the city were adorned with flowers. Indeed, the city wa
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 राज-काज सँभालनेवाले पुरुषोंने सब ओर यह घोषणा करा दी कि आज समूचे राष्ट्रमें उत्सव मनाया जाय और सब लोग रत्नोंके आभूषण या उत्तमोत्तम गहने-कपड़े पहनकर इस उत्सवमें सम्मिलित हों॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि पांडवागमन ऎन्नुव अरवत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

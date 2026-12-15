@@ -26,6 +26,11 @@ title_full = "044 भीष्मकी बातोंसे चिढ़े �
 
 भीष्मकी बातोंसे चिढ़े हुए शिशुपालका उन्हें फटकारना तथा भीष्मका श्रीकृष्णसे युद्ध करनेके लिये समस्त राजाओंको चुनौती देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+शिशुपालनु पुनः भीष्मनन्नु हीयाळिसुवुदु (1-23). कृष्णनु शिशुपालनन्नु अंत्यगॊळिसलि ऎंदु भीष्मनु केळिकॊळ्ळुवुदु (24-33).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -44,6 +49,11 @@ title_full = "044 भीष्मकी बातोंसे चिढ़े �
 <details><summary>Ganguli</summary>
 
 "Bhishma said,--The will under which the ruler of Chedi summoneth thee to fight though thou art of strength that knoweth no deterioration, is scarcely his own intention. Assuredly, this is the purpose of Krishna himself, the lord of the universe.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “अच्युतनन्नु कॆरळिसुव इदु चेदिपतिय अवन बुद्धियिंदल्ल. निश्चितवागियू इदु जगद्भर्तु कृष्णन निर्धारवे आगिरबेकु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -78,6 +88,11 @@ _भीष्मजी कहते हैं—_ भीमसेन यह च�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेन! ई कुलपांसननन्नु बिट्टु दैवपरितात्मनल्लद भूमिय मेलिरुव बेरॆ याव पार्थिवनु ई रीति नन्नन्नु हीयाळिसलु साध्य?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 को हि मां भीमसेनाद्य क्षितावर्हति पार्थिवः।  
@@ -106,6 +121,11 @@ _भीष्मजी कहते हैं—_ भीमसेन यह च�
 <details><summary>Ganguli</summary>
 
 O Bhima, what king is there on earth that would dare abuse me thus, as this wretch of his race, already possessed by Death, hath done to-day? This mighty-armed one is, without doubt, a portion of Hari's energy. And surely, the Lord desireth to take back unto himself that energy of his own.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इवनु महाबाहु हरिय तेजस्सिन ऒंदु अंश मत्तु पृथुयश हरियु अदन्नु पुनः हिंदॆगॆदुकॊळ्ळलु बयसुत्तानिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -149,6 +169,11 @@ O Bhima, what king is there on earth that would dare abuse me thus, as this wret
 In consequence of this, O tiger of the Kuru race, this tiger-like king of Chedi, so wicked of heart, roareth in such a way caring little for us all."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुशार्दूल! आदुदरिंदले ई दुर्बुद्धि चेदिराजनु नम्मॆल्लर कुरितु योचिसदे शार्दूलदंतॆ गर्जिसुत्तिद्दानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 येनैष कुरुशार्दूल शार्दूल इव चेदिराट्।  
@@ -173,6 +198,11 @@ In consequence of this, O tiger of the Kuru race, this tiger-like king of Chedi,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग चैद्यनु भीष्मन मातुगळिंद तत्तरिसदे संकृद्धनागि बीष्मनिगॆ पुनः उत्तरिसिदनु:
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -216,6 +246,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana continued,--"Hearing these words of Bhishma, the king of Chedi could bear no more, He then replied in rage unto Bhishma in these words.-- 'Let our foes, O Bhishma, be endued with that prowess which this Kesava hath, whom thou like a professional chanter of hymns praisest, rising repeatedly from thy seat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+शिशुपालनु हेळिदनु: “भीष्म! नीनु स्तुतिसिद केशवन प्रभाववु नम्म द्वेषिगळद्दिरलि. नीनु सतत अवन हॊगळुभट्टनागिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्विषतां नोऽस्तु भीष्मैष प्रभावः केशवस्य यः।  
@@ -253,6 +288,11 @@ _शिशुपालने कहा—_ भीष्म! तुम सदा 
 If thy mind, O Bhishma, delighteth so in praising others, then praise thou these kings, leaving off Krishna.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒंदुवेळॆ निनगॆ सदा इन्नॊब्बरन्नु हॊगळुवुदरल्लिये संतोष दॊरॆयुत्तदॆयादरॆ जनार्दननन्नु बिट्टु बेरॆ यारादरू निज राजरन्नु हॊगळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 संस्तवे च मनो भीष्म परेषां रमते यदि।  
@@ -288,6 +328,11 @@ If thy mind, O Bhishma, delighteth so in praising others, then praise thou these
 Praise thou this excellent of kings, Darada, the ruler of Valhika, who rent this earth as soon as he was born.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हुट्टुत्तले महियन्नु तन्नदागिसिकॊंड ई पार्थिवसत्तम दरद बाह्लीकनन्नु स्तुतिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दरदं स्तुहि बाह्लीकमिमं पार्थिवसत्तमम्।  
@@ -317,6 +362,11 @@ Praise thou this excellent of kings, Darada, the ruler of Valhika, who rent this
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! वंगांगदेशगळ अध्यक्ष, बलदल्लि सहस्राक्षन सम, महाचापविकर्षण ई कर्णनन्नु स्तुतिसु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -398,6 +448,11 @@ Praise thou, O Bhishma, this Karna, the ruler of the territories of Anga and Van
 O Bhishma, praise Drona and Aswatthaman, who both father and son, are mighty warriors, worthy of praise, and the best of Brahmanas, and either of whom, O Bhishma, if enraged could annihilate this earth with its mobile and immobile creatures, as I believe. I do not behold, O Bhishma, the king that is equal in battle unto Drona or Aswatthaman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! महारथि, सततवू द्विजसत्तम स्तुतिगळिगर्ह पित-पुत्र द्रोण-द्रौणियरन्नु स्तुतिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्रोणं द्रौणिं च साधु त्वं पितापुत्रौ महारथौ।  
@@ -423,6 +478,11 @@ O Bhishma, praise Drona and Aswatthaman, who both father and son, are mighty war
 Why wishest thou not to praise them?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! अवरल्लि यारॊब्बरू संकृद्धरादरॆ ई वसुमतियन्नु सचराचरगळ अशेषमतियन्नागि माडुत्तारॆ ऎंदु नन्न अभिप्राय.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ययोरन्यतरो भीष्म संक्रुद्धः सचराचराम्।  
@@ -442,6 +502,11 @@ Why wishest thou not to praise them?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! युद्धदल्लि द्रोणन अथवा अश्वत्थामन सरिसम नराधिपनन्नु काणलारॆ. आदरू नीनु इवरिब्बरन्नु हॊगळलु बयसुत्तिल्लवल्ल!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -602,6 +667,11 @@ Passing over Bhishmaka of abundant energy, and king Dantavakra, and Bhagadatta k
 And, O Bhishma, if thy mind is always inclined to sing the praises of others, why dost thou not praise Salya and other rulers of the earth?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! निन्न बुद्धियु ऎल्लर हॊगळिकॆयल्लि निरतवागिद्दरॆ नीनु शल्य मॊदलाद वसुधाधिपरन्नु एकॆ हॊगळुत्तिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शल्यादीनपि कस्मात् त्वं न स्तौषि वसुधाधिपान्।  
@@ -633,6 +703,11 @@ And, O Bhishma, if thy mind is always inclined to sing the praises of others, wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नृप! नीनु हिंदॆ धर्मवादिगळु हेळिकॊट्टवुगळन्नु केळदिद्दरॆ नानु तानॆ एनु माडबल्लॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -669,6 +744,11 @@ And, O Bhishma, if thy mind is always inclined to sing the praises of others, wh
 O king, what can be done by me when (it seemeth) thou hast not heard anything before from virtuous old men giving lessons in morality? Hast thou never heard, O Bhishma, that reproach and glorification, both of self and others, are not practices of those that are respectable?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आर्यनॆनिसिकॊंडवनु आत्मनिंदॆ, आत्मपूजॆ, परनिंदनॆ, परस्तुति ई नाल्कन्नू माडुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आत्मनिन्दाऽऽत्मपूजा च परनिन्दा परस्तवः।  
@@ -697,6 +777,11 @@ O king, what can be done by me when (it seemeth) thou hast not heard anything be
 <details><summary>Ganguli</summary>
 
 There is no one that approveth thy conduct, O Bhishma, in unceasingly praising with devotion, from ignorance alone, Kesava so unworthy of praise. How dost thou, from thy wish alone, establish the whole universe in the servitor and cowherd of Bhoja (Kansa)?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! निन्न मोहदिंदलो भक्तियिंदलो ई केशवनन्नु स्तुतिसुत्तीयादरॆ स्तुतिसु. आदरॆ बेरॆ यारू इदक्कॆ ऒप्पिकॊळ्ळुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -728,6 +813,11 @@ There is no one that approveth thy conduct, O Bhishma, in unceasingly praising w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निन्न वैयक्तिक बयकॆयिंदागि भोजन बागिलु कावलुगारनाद ई दुरात्मनिगागि नीनु हेगॆ तानॆ सर्व जगत्तन्नू केवलगॊळिसबल्लॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -770,6 +860,11 @@ There is no one that approveth thy conduct, O Bhishma, in unceasingly praising w
 Perhaps, O Bharata, this thy inclination is not conformable to thy true nature, like to what may be in the bird Bhulinga, as hath already been said by me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अथवा ई भक्तियु निन्न प्रकृतियागिरदिद्दरॆ - नीनु भूलिंग पक्षियन्नु होलुत्तीयॆ ऎंदु मॊदले निनगॆ नानु हेळिरलिल्लवे?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ चैषा न ते बुद्धिः प्रकृतिं याति भारत।  
@@ -805,6 +900,11 @@ Perhaps, O Bharata, this thy inclination is not conformable to thy true nature, 
 There is a bird called Bhulinga living on the other side of the Himavat. O Bhishma, that bird ever uttereth words of adverse import.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! भूलिंग ऎंब हॆसरिन पक्षियु हिमालयद हत्तिरदल्लिरुत्तदॆ. अदर मातुगळु सदा अर्थहीनवागिरुत्तवॆ ऎंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूलिङ्गशकुनिर्नाम पार्श्वे हिमवतः परे।  
@@ -829,6 +929,11 @@ There is a bird called Bhulinga living on the other side of the Himavat. O Bhish
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अदु दुडुकबेड ऎंदु सदा उपदेशनीडुत्तिरुत्तदॆ. आदरॆ दड्डतनदिंद ताने दुडुकुत्ता जीविसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -858,6 +963,11 @@ There is a bird called Bhulinga living on the other side of the Himavat. O Bhish
 <details><summary>Ganguli</summary>
 
 Never do anything rash,--this is what she always sayeth, but never understandeth that she herself always acteth very rashly. Possessed of little intelligence that bird picketh from the lion's mouth the pieces of flesh sticking between the teeth, and at a time when the lion is employed in eating. Assuredly, O Bhishma, that bird liveth at the pleasure of the lion.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! याकॆंदरॆ ई अल्पचेतन पक्षियु तिन्नुत्तिरुव सिंहद मुखदमेलॆ तगलिरुव मत्तु हल्लुगळ नडुवॆ सिलुकिकॊंडिरुव मांसद तुंडुगळन्नु तिन्नुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -892,6 +1002,11 @@ Never do anything rash,--this is what she always sayeth, but never understandeth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्म! अदु सिंहद इच्छॆयंतॆ जीविसुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. अदरंतॆ नीनू कूड सदा अधर्मज्ञन मातुगळन्नाडुत्तिद्दीयॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इच्छतः सा हि सिंहस्य भीष्म जीवत्यसंशयम्।  
@@ -920,6 +1035,11 @@ Never do anything rash,--this is what she always sayeth, but never understandeth
 <details><summary>Ganguli</summary>
 
 O sinful wretch, thou always speakest like that bird. And assuredly, O Bhishma, thou art alive at the pleasure only of these kings. Employed in acts contrary to the opinions of all, there is none else like thee!"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्म! ई पार्थिवेंद्रर इच्छॆयंतॆ नीनु जीविसुत्तिद्दीयॆ ऎन्नुवुदरल्लि संशयविल्ल. याकॆंदरॆ जनरिगॆ इष्टवागदे इरुव निन्नंथ बेरॆ यारू इल्ल.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -957,6 +1077,11 @@ O sinful wretch, thou always speakest like that bird. And assuredly, O Bhishma, 
 "Vaisampayana continued,--Hearing these harsh words of the ruler of Chedi, Bhishma, O king, said in the hearing of the king of Chedi,--'Truly am I alive at the pleasure of these rulers of earth.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! चेदिपतिय ई कटुक मातुगळन्नु केळिद भीष्मनु चेदिराजनिगॆ केळुवहागॆ ई मातुगळन्नाडिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततश्चेदिपतेः श्रुत्वा भीष्मः स कटुकं वचः।  
@@ -980,6 +1105,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 <details><summary>Ganguli</summary>
 
 But I do regard these kings as not equal to even a straw.' As soon as these words were spoken by Bhishma, the kings became inflamed with wrath. And the down of some amongst them stood erect and some began to reprove Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“हौदु! ई नराधिप गणवन्नु तृणसमानवागि काणुत्तिरुव नानु ई महीक्षितर हॆसरिनल्लि जीविसुत्तिद्देनॆ!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1007,6 +1137,11 @@ But I do regard these kings as not equal to even a straw.' As soon as these word
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मन ई मातिगॆ नृपरल्लि कॆलवरु संकृद्धरादरु. कॆलवरु तत्तरिसिदरु मत्तु इन्नु कॆलवरु भीष्मनन्नु निंदिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्ते तु भीष्मेण ततः संचुक्रुशुर्नृपाः।  
@@ -1030,6 +1165,11 @@ But I do regard these kings as not equal to even a straw.' As soon as these word
 <details><summary>Ganguli</summary>
 
 And hearing those words of Bhishma, some amongst them, that were wielders of large bows exclaimed, 'This wretched Bhishma, though old, is exceedingly boastful. He deserveth not our pardon.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भीष्मन ई मातुगळन्नु केळिद इतर महेष्वासरु “पापि, अवलिप्त, वृद्ध भीष्मनु नम्म क्षमॆगॆ अर्हनल्ल!” ऎंदु कूगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1061,6 +1201,11 @@ And hearing those words of Bhishma, some amongst them, that were wielders of lar
 <details><summary>Ganguli</summary>
 
 Therefore, ye kings, incensed with rage as this Bhishma is, it is well that this wretch were slain like an animal, or, mustering together, let us burn him in a fire of grass or straw.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नृपरॆल्लरू सेरि “ई दुर्मति भीष्मनन्नु बलिपशुवंतॆ कॊंदुहाकोण अथवा कटाग्नियल्लि सुट्टुहाकोण!” ऎंदु हेळिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1098,6 +1243,11 @@ Therefore, ye kings, incensed with rage as this Bhishma is, it is well that this
 Hearing these words of the monarchs, Bhishma the grand-sire of the Kurus, endued with great intelligence, addressing those lords of earth, said,--'I do not see the end of our speeches, for words may be answered with words. Therefore, ye lords of earth, listen ye all unto what I say.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवर ई कूगन्नु केळिद कुरुपितामह मतिवंत भीष्मनु अल्लि नॆरदिद्द वसुधाधिपरल्लि हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इति तेषां वचः श्रुत्वा ततः कुरुपितामहः।  
@@ -1117,6 +1267,11 @@ Hearing these words of the monarchs, Bhishma the grand-sire of the Kurus, endued
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इल्लि ई रीति मातनाडुवुदरिंद याव अंत्यवन्नू नानु काणलारॆ. वसुधाधिपरे! नानु एनु हेळलिद्देनो अदन्नु केळि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1148,6 +1303,11 @@ Hearing these words of the monarchs, Bhishma the grand-sire of the Kurus, endued
 Whether I be slain like an animal or burnt in a fire of grass and straw, thus do I distinctly place my foot on the heads of ye all.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पशुवंतॆ नन्नन्नु कॊल्लि अथवा कटाग्नियल्लि सुडि! आदरॆ नानु निम्मॆल्लरन्नू तुळियुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पशुवद् घातनं वा मे दहनं वा कटाग्निना।  
@@ -1175,6 +1335,11 @@ Whether I be slain like an animal or burnt in a fire of grass and straw, thus do
 Here is Govinda, that knoweth no deterioration. Him have we worshipped. Let him who wisheth for speedy death, summon to battle Madhava of dark hue and the wielder of the discus and the mace; and falling enter into and mingle with the body of this god!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि निंतिद्दानॆ नावु पूजिसिद अच्युत गोविंद! यार बुद्धियु मरणक्कॆ कातरिसुत्तिदॆयो अवनु युद्धदल्लि ई शांङ्रगदाधर देव यादव माधव कृष्णनिंद पतनवागि अवन देहवन्नु प्रवेशिसलि!””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एष तिष्ठति गोविन्दः पूजितोऽस्माभिरच्युतः।  
@@ -1186,6 +1351,11 @@ Here is Govinda, that knoweth no deterioration. Him have we worshipped. Let him 
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘हमने जिनकी पूजा की है, अपनी महिमासे कभी च्युत न होनेवाले वे भगवान् गोविन्द तुमलोगोंके सामने मौजूद हैं। तुमलोगोंमेंसे जिसकी बुद्धि मृत्युका आलिंगन करनेके लिये उतावली हो रही हो, वह इन्हीं यदुकुल-तिलक चक्रगदाधर श्रीकृष्णको आज युद्धके लिये ललकारे और इनके हाथों मारा जाकर इन्हीं भगवान्‌के शरीरमें प्रविष्ट हो जाय’॥४१-४२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि सभापर्वदल्लि शिशुपालवधपर्वदल्लि भीष्मवाक्य ऎन्नुव नलवत्तॊंदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

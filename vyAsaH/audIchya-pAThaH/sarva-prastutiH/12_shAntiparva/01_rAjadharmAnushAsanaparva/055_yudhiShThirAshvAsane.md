@@ -14,6 +14,11 @@ title_full = "055 भीष्मका युधिष्ठिरके गु
 
 भीष्मका युधिष्ठिरके गुणकथनपूर्वक उनको प्रश्न करनेका आदेश देना, श्रीकृष्णका उनके लज्जित और भयभीत होनेका कारण बताना और भीष्मका आश्वासन पाकर युधिष्ठिरका उनके समीप जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+युधिष्ठिराशासन (1-).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -33,6 +38,11 @@ title_full = "055 भीष्मका युधिष्ठिरके गु
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Endued with great energy, the delighter of the Kurus (viz., Bhishma), said, 'I shall discourse on the subject of duty. My speech and mind have become steady, through thy grace, O Govinda, since thou art the eternal soul of every being.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “आग महातेजस्वि कौरवनंदननु हेळिदनु: “गोविंद! ईग नानु धर्मगळ प्रवचनवन्नु माडुत्तेनॆ. नीनु सर्वभूतगळ शाश्वत आत्मनागिरुवॆ. निन्न प्रसाददिंद नन्न मनस्सु मातुगळू दृढवागिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -73,6 +83,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Let the righteous-souled Yudhishthira question me about morality and duty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनघ! राजा युधिष्ठिरनु नन्नल्लि धर्मगळ कुरितु प्रश्निसलि. अदरिंद नानु प्रीतनागुत्तेनॆ. धर्मगळन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 युधिष्ठिरस्तु धर्मात्मा मां धर्माननुपृच्छतु।  
@@ -108,6 +123,11 @@ Let the righteous-souled Yudhishthira question me about morality and duty.
 <details><summary>Ganguli</summary>
 
 I shall then be much gratified and shall speak of all duties. Let the son of Pandu, that royal sage of virtuous and great soul, upon whose birth all the Vrishnis were filled with joy, question me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारु हुट्टिदाग सर्व ऋषिगळू हर्षितरादरो आ धर्मात्म महात्म पांडव राजर्षभनु नन्नल्लि प्रश्निसलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -146,6 +166,11 @@ I shall then be much gratified and shall speak of all duties. Let the son of Pan
 Let the son of Pandu, who has no equal among all the Kurus, among all persons of righteous behaviour, and among men of great celebrity, put questions to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु ऎल्ल धर्मचारी कुरुगळ यशस्सन्नु बॆळगिसिदनो मत्तु यारिगॆ समनादवरु बेरॆ यारू इल्लवो आ पांडवनु नन्नल्लि प्रश्निसलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वेषां दीप्तयशसां कुरूणां धर्मचारिणाम्।  
@@ -175,6 +200,11 @@ Let the son of Pandu, who has no equal among all the Kurus, among all persons of
 <details><summary>Ganguli</summary>
 
 Let the son of Pandu, in whom are intelligence, self-restraint, Brahmacharya, forgiveness, righteousness, mental vigour and energy, put questions to me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+यारल्लि नित्यवू धृति, दम, ब्रह्मचर्य, क्षमॆ, धर्म, ओजस्सु मत्तु तेजस्सुगळु नॆलसिवॆयो आ पांडवनु नन्नल्लि प्रश्निसलि!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -239,6 +269,11 @@ Let the son of Pandu, who always by his good offices honours his relatives and g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+यारल्लि सत्य, दान, तपस्सु, शौच, शांति, दक्षतॆ मत्तु असंभ्रम ई सर्व गुणगळू इवॆयो आ पांडवनु नन्नल्लि प्रश्निसलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सत्यं दानं तपः शौर्यं शान्तिर्दाक्ष्यमसम्भ्रमः।  
@@ -264,6 +299,13 @@ Let the son of Pandu, who always by his good offices honours his relatives and g
 Let the righteous-souled son of Pandu, who would never commit a sin influenced by desire of Pleasure or Profit or from fear put questions to me. Let the son of Pandu, who is ever devoted to truth, to forgiveness, to knowledge and to guests, and who always makes gifts unto the righteous, put questions to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारु काम, क्रोध, भय मत्तु अर्थक्कागि अधर्मवन्नु ऎसगलिल्लवो आ धर्मात्म पांडवनु नन्नल्लि प्रश्निसलि!
+
+संबंधिगळन्नू, अतिथिगळन्नू, सेवकरन्नू, मत्तु आश्रितरन्नु सत्करिसि सन्मानिसुव पांडवनु नन्नल्लि प्रश्निसलि!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यो न कामान्न संरम्भान्न भयान्नार्थकारणात्।  
@@ -283,6 +325,11 @@ Let the righteous-souled son of Pandu, who would never commit a sin influenced b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्यनित्यनू, क्षमानित्यनू, ज्ञाननित्यनू, अतिथिप्रियनू, सदा सत्पुरुषरिगॆ दाननीडुववनू आद पांडवनु नन्नल्लि प्रश्निसलि!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -307,6 +354,11 @@ Let the righteous-souled son of Pandu, who would never commit a sin influenced b
 <details><summary>Ganguli</summary>
 
 Let the son of Pandu, who is ever engaged in sacrifices and study of the Vedas and the practice of morality and duty who is ever peaceful and who has heard all mysteries, put questions to me.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नित्यवू अध्ययन-यागगळल्लि मत्तु सदा धर्मदल्लि निरतनागिरुव, श्रुतिगळ रहस्यगळन्नु तिळिदिरुव शांत पांडवनु नन्नल्लि प्रश्निसलि!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -339,6 +391,11 @@ Let the son of Pandu, who is ever engaged in sacrifices and study of the Vedas a
 "Vasudeva said, 'King Yudhishthira the just, overcome with great shame and fearful of (thy) curse, does not venture to approach thee. That lord of earth, O monarch, having caused a great slaughter, ventures not to approach thee from fear of (thy) curse.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वासुदेवनु हेळिदनु: “धर्मात्म युधिष्ठिरनु अत्यंत लज्जितनागिद्दानॆ. अभिशापद भयदिंद भीतनागि अवनु निन्न समीपक्कॆ बरुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लज्जया परयोपेतो धर्मराजो युधिष्ठिरः।  
@@ -364,6 +421,11 @@ _भगवान् श्रीकृष्ण बोले—_ प्रजा
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनसंहारद कदनवन्नु माडिद लोकनाथ विशांपतियु अभिशापद भयदिंद भीतनागि निन्न समीपक्कॆ बरुत्तिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 लोकस्य कदनं कृत्वा लोकनाथो विशाम्पते।  
@@ -387,6 +449,11 @@ _भगवान् श्रीकृष्ण बोले—_ प्रजा
 <details><summary>Ganguli</summary>
 
 Having pierced with shafts those that deserved his worship, those that were devoted to him, those that were his preceptors, those that were his relatives and kinsmen and those that were worthy of his highest regard, he ventures not to approach thee.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अर्घ्यादिगळन्नित्तु सत्करिसलु अर्हराद पूज्यरन्नू, मान्यरन्नू, भक्तरन्नू, गुरुगळन्नू, संबंधि-बांधवरन्नू बाणगळिंद संहरिसिद कारणदिंद अवनु निन्न समीपक्कॆ बरुत्तिल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -419,6 +486,11 @@ Having pierced with shafts those that deserved his worship, those that were devo
 "Bhishma said, 'As the duty of the Brahmanas consists of the practice of charity, study, and penances, so the duty of Kshatriyas is to cast away their bodies, O Krishna, in battle. A Kshatriya should stay sires and grandsires and brothers and preceptors and relatives and kinsmen that may engage with him in unjust battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “कृष्ण! ब्राह्मणरिगॆ दान-अध्ययन-तपस्सुगळु हेगॆ धर्मवो हागॆ समरदल्लि शस्त्रगळ मूलक संहरिसुवुदु क्षत्रियर धर्म!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणानां यथा धर्मो दानमध्ययनं तपः।  
@@ -449,6 +521,11 @@ _भीष्मजीने कहा—_ श्रीकृष्ण! जै�
 This is their declared duty.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मिथ्यरागि नडॆदुकॊळ्ळुव पितृगळन्नु, पितामहरन्नु, पुत्ररन्नु, गुरुगळन्नु मत्तु संबंधि-बांधवरन्नु युद्धदल्लि संहरिसुवुदु अवनिगॆ धर्मवे आगिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितॄन् पितामहान् भ्रातॄन् गुरून् सम्बन्धिबान्धवान्।  
@@ -472,6 +549,11 @@ This is their declared duty.
 <details><summary>Ganguli</summary>
 
 That Kshatriya, O Kesava, is said to be acquainted with his duty who slays in battle his very preceptors if they happen to be sinful and covetous and disregardful of restraints and vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+केशव! लुब्धरागि ऒप्पंदगळन्नु त्यजिसुव पापि गुरुगळन्नू कूड समरदल्लि संहरिसुव क्षत्रियनु धर्मविदुवे आगिरुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -549,6 +631,11 @@ A Kshatriya, when challenged, should always fight in battle, since Manu has said
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+क्षत्रबंधुवु रणक्कॆ आह्वानिसिदाग नित्यवू युद्धमाडबेकु. क्षत्रियनिगॆ युद्धवे धर्म, स्वर्ग मत्तु यशस्सन्नु उंटुमाडुववु ऎंदु मनुवे हेळिद्दानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आहूतेन रणे नित्यं योद्धव्यं क्षत्रबन्धुना।  
@@ -579,6 +666,11 @@ A Kshatriya, when challenged, should always fight in battle, since Manu has said
 "Vaisampayana continued, 'After Bhishma had spoken thus, Dharma's son Yudhishthira, with great humility, approached the Kuru hero and stood in his sight. He seized the feet of Bhishma who in return gladdened him with affectionate words. Smelling his head, Bhishma asked Yudhishthira to take his seat.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “भीष्मनु हीगॆ हेळलु धर्मराज युधिष्ठिरनु विनीतनागि भीष्मन समीपक्कॆ होगि अवन दृष्टिगॆ अभिमुखनागि निंतुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमुक्तस्तु भीष्मेण धर्मपुत्रो युधिष्ठिरः।  
@@ -598,6 +690,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु भीष्मन ऎरडु पादगळन्नू हिडिदु नमस्करिसिदनु. भीष्मनु युधिष्ठिरन नॆत्तियन्नु आघ्राणिसि, आश्वासनॆयन्नित्तु, कुळितुकॊळ्ळलु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -624,6 +721,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Then Ganga's son, that foremost of bowmen, addressed Yudhishthira, saying, 'Do not fear, O best of the Kurus! Ask me, O child, without any anxiety.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुरुसत्तम! आग सर्वधन्विगळ ऋषभ गांगेयनु “मगू! निर्भयनागि श्रद्धॆयिंद नन्नन्नु प्रश्निसु! भयपडबेड!” ऎंदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तमुवाचाथ गाङ्गेयो वृषभः सर्वधन्विनाम्।  
@@ -633,6 +735,11 @@ Then Ganga's son, that foremost of bowmen, addressed Yudhishthira, saying, 'Do n
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तत्पश्चात् सम्पूर्ण धनुर्धरोंमें श्रेष्ठ गङ्गानन्दन भीष्मजीने उनसे कहा—‘तात! मैं इस समय स्वस्थ हूँ, तुम मुझसे निर्भय होकर प्रश्न करो। कुरुश्रेष्ठ! तुम भय न मानो’॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारत शांतिपर्वद राजधर्मपर्वदल्लि युधिष्ठिराशासन ऎन्नुव ऐवत्तैदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

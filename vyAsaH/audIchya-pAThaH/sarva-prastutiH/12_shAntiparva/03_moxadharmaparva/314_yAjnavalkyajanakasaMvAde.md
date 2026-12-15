@@ -14,6 +14,11 @@ title_full = "314 सात्त्विक, राजस और तामस 
 
 सात्त्विक, राजस और तामस प्रकृतिके मनुष्योंकी गतिका वर्णन तथा राजा जनकके प्रश्न
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सात्त्विक-राजस-तामस प्रकृतिय जनरु हॊंदुव गति (1-12); जनकन प्रश्नॆ (13-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "314 सात्त्विक, राजस और तामस 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याज्ञवल्क्यनु हेळिदनु: “पुरुषसत्तम! ई मूरु प्रकृतिय गुणगळागिवॆ. ई गुणगळु संपूर्णजगत्तन्नू व्यापिसिकॊंडिवॆ. यावागलू ई गुणगळु जगत्तन्नु बिट्टुहोगुवुदे इल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -49,6 +59,13 @@ _याज्ञवल्क्यजी कहते हैं—_ पुरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+अव्यक्तनु प्रकृतिय साहचर्यदिंद नूरारु, साविरारु, लक्षोपलक्ष, कोट्यानुकोटि रूपगळन्नु तन्निंदले प्रकटपडिसिकॊळ्ळुत्तानॆ. [^bmr_12_302_302_1]
+
+[^bmr_12_302_302_1]: इदक्कॆ मॊदलु भारत दर्शनदल्लि ई ऒंदु श्लोकार्धविदॆ: अव्यक्तरूपो भगवान् शतधा च सहस्रधा।
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -82,6 +99,11 @@ _याज्ञवल्क्यजी कहते हैं—_ पुरु
 'Yajnavalkya said, Brahmanas conversant with the topics of enquiry speak of the two feet as Adhyatma, the act of walking as Adhibhuta, and Vishnu as Adhidaivatam (of those two limbs). The lower duct (anal canal) is Adhyatma; its function of throwing out the excreta is Adhibhuta, and Mitra (Surya) is the Adhidaivata (of that organ). The organ of generation is called Adhyatma. Its agreeable function is called Adhibhuta, and Prajapati is its Adhidaivata. The hands are Adhyatma; their function as represented by acts is Adhibhuta; and Indra is the Adhidaivata of those limbs. The organs of speech are Adhyatma; the words uttered by them are Adhibhuta; and Agni is their Adhidaivata. The eye is Adhyatma; vision or form is its Adhibhuta; and Surya is the Adhidaivata of that organ. The ear is Adhyatma; sound is Adhibhuta; and the points of the horizon are its Adhidaivata.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आध्यात्मचिंतकरु सात्त्विकनु उत्तमनॆंदू, राजसनु मध्यमनॆंदू मत्तु तामसनु अधमनॆंदू हेळुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सात्त्विकस्योत्तमं स्थानं राजसस्येह मध्यमम् ॥ ३ ॥  
@@ -108,6 +130,11 @@ _याज्ञवल्क्यजी कहते हैं—_ पुरु
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+केवल पुण्यकार्यगळिंदले जीववु मेलिन लोकवन्नु पडॆदुकॊळ्ळुत्तदॆ. पुण्य मत्तु पापकर्मगळॆरडन्नू माडुवुदरिंद मानुष्यलोकवन्नु पडॆदुकॊळ्ळुत्तदॆ. अधर्मदिंद अधोगतियन्नु पडॆदुकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 केवलेनेह पुण्येन गतिमूर्ध्वामवाप्नुयात् ॥ ४ ॥  
@@ -133,6 +160,11 @@ _याज्ञवल्क्यजी कहते हैं—_ पुरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्त्व, रजस्सु, तमोगुण ई मूरर द्वंद्व मत्तु संनिपातगळ परिणामगळन्नु यथावत्तागि हेळुत्तेनॆ. केळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -162,6 +194,13 @@ _याज्ञवल्क्यजी कहते हैं—_ पुरु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सत्त्वदॊंदिगॆ रजोगुणवु सेरिरुवुदु, रजोगुणदॊंदिगॆ तमोगुणवु सेरिरुवुदु मत्तु तमोगुणदॊंदिगॆ सत्त्वगुणवु सेरिरुवुदु कंडुबरुत्तदॆ. अव्यक्तवु केवल सत्त्वदॊंदिगॆ सेरिरुवुदू कंडुबरुत्तदॆ.
+
+अव्यक्त-सत्त्व संयुक्तनाद जीववु देवलोकवन्नु पडॆदुकॊळ्ळुत्तदॆ. रजस्सु मत्तु सत्त्व समायुक्त जीववु मनुष्यलोकवन्नु पडॆदुकॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -199,6 +238,11 @@ The tongue is Adhyatma, taste is its Adhibhuta; and Water is its Adhidaivata. Th
 I have thus truly expounded to thee, O king, with its details taken individually, the puissance of the Supreme (in manifesting Himself in different forms) in the beginning, the middle, and the end, O thou that art fully conversant with the nature of the original topics or principles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+रजोगुण मत्तु तमोगुणगळ संयुक्त जीववु कीळयोनियन्नु पडॆदुकॊळ्ळुत्तदॆ. रजोगुण-तमोगुण मत्तु सत्त्वगुण युक्तवाद जीववु मानुष्यलोकवन्नु पडॆदुकॊळ्ळुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रजःसत्त्वसमायुक्तो मानुषेषु प्रपद्यते ।  
@@ -225,6 +269,11 @@ I have thus truly expounded to thee, O king, with its details taken individually
 Prakriti, cheerfully and of her own accord, as if for sport, O monarch, produces, by undergoing modifications herself, thousands and thousands of combinations of her original transformations called Gunahs. As men can light thousands of lamps from but a single lamp, after the same manner Prakriti, by modification, multiplies into thousands of existent objects the (three) attributes (of Sattwa and Rajas and Tamas) of Purusha. Patience, joy, prosperity, satisfaction, brightness of all faculties, happiness, purity, health, contentment, faith, liberality, compassion, forgiveness, firmness, benevolence, equanimity, truth, acquittance of obligations, mildness, modesty, calmness, external purity, simplicity, observance of obligatory practices, dispassionateness, fearlessness of heart, disregard for the appearance or otherwise of good and evil as also for past acts,--appropriation of objects only when obtained by gift, the absence of cupidity, regard for the interests of others, compassion for all creatures,--these have been said to be the qualities that attach to the attribute of Sattwa.
 
 The tale of qualities attaching to the attribute of Rajas consists of pride of personal beauty, assertion of lordship, war, disclination to give, absence of compassion, enjoyment and enduring of happiness and misery, pleasure in speaking ill of others, indulgence in quarrels and disputes of every kind, arrogance, discourtesy, anxiety, indulgence in hostilities, sorrow, appropriation of what belongs to others, shamelessness, crookedness, disunions, roughness, lust, wrath, pride, assertion of superiority, malice, and calumny. These are said to spring from the attributes of Rajas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुण्य-पापगळिंद मुक्तरादवरु शाश्वतवू, अव्ययवू मत्तु अक्षरवू आद अभयवन्नु पडॆदुकॊळ्ळुत्तारॆ ऎंदु तिळिदवरु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -254,6 +303,11 @@ The tale of qualities attaching to the attribute of Rajas consists of pride of p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ज्ञानिगळिगॆ अविनाशियाद, च्युतवागद, इंद्रियातीतवाद, पाप-पुण्यगळिगॆ अवकाशवे इल्लद, हुट्टु-सावुगळन्नू अज्ञानवन्नू तॊडॆदुहाकुव श्रेष्ठ परम पदवु प्राप्तवागुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानिनां सम्भवं श्रेष्ठं स्थानमव्रणमच्युतम्।  
@@ -281,6 +335,11 @@ The tale of qualities attaching to the attribute of Rajas consists of pride of p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अव्यक्तस्थनाद परमात्मन कुरितु नीनु हेळिदुदक्कॆ उत्तरवु इदागिदॆ. अवने शरीरदल्लिरुवुदरिंद अवनन्नु प्रकृतिस्थनॆंदू करॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अव्यक्तस्थं परं यत् तत् पृष्टस्तेऽहं नराधिप।  
@@ -300,6 +359,11 @@ The tale of qualities attaching to the attribute of Rajas consists of pride of p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! अचेतन अथवा जडवागिद्दरू प्रकृतियु अव्यक्त परमात्मनिंद आश्रयिसल्पट्टिरुवुदरिंद सृष्टि-संहार कार्यगळन्नु माडुत्तदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -326,6 +390,13 @@ The tale of qualities attaching to the attribute of Rajas consists of pride of p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+जनकनु हेळिदनु: “महामुने! प्रकृति-पुरुषरिब्बरू अनादिनिधनरु. अमूर्तरु. अचलरु. तम्म तम्म गुणगळल्लि स्थिरवागिरतक्कवरु मत्तु निर्गुणरु. [^bmr_12_302_302_2]
+
+[^bmr_12_302_302_2]: अमूर्तिमंतावचलावप्रकंप्यगुणागुणौ।   (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अनादिनिधनावेतावुभावेव महामते ।  
@@ -351,6 +422,11 @@ _जनकने पूछा—_ महामते! प्रकृति औ�
 I shall now tell thee of that assemblage of qualities which springs from Tamas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऋषिशार्दूल! अवरु बुद्धिगॆ अगोचररु. हीगिरुवाग अवुगळल्लि ऒंदे हेगॆ जडवायितु? मत्तॊंदु चेतनवुळ्ळद्दु हेगायितु? मत्तु अदन्नु क्षेत्रज्ञ ऎंदु एकॆ करॆयुत्तारॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अग्राह्यावृषिशार्दूल कथमेको ह्यचेतनः ।  
@@ -370,6 +446,11 @@ I shall now tell thee of that assemblage of qualities which springs from Tamas.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+विप्रेंद्र! नीनु संपूर्णवागि मोक्षधर्मवन्नु उपासिसुत्तीद्दीयॆ. आदुदरिंद संपूर्ण मोक्षधर्मवन्नु तत्त्वतः निन्निंद केळबेकॆंदिद्देनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -394,6 +475,11 @@ I shall now tell thee of that assemblage of qualities which springs from Tamas.
 <details><summary>Ganguli</summary>
 
 They are stupefaction of judgment, obscuration of every faculty, darkness and blind darkness.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पुरुषन अस्तित्व, केवलत्व, प्रकृतियॊंदिगॆ संबंधविल्लदे इरुविकॆ मत्तु मरणहॊंदुत्तिरुव देहिय उत्क्रमणस्थानवु यावुदु मत्तु द्विज! मरणानंतर अवनु याव स्थानवन्नु पडॆदुकॊळ्ळुत्तानॆ ऎन्नुवुदन्नू नीनु ननगॆ  हेळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -447,6 +533,11 @@ By darkness is implied death, and by blind darkness is meant wrath.
 Besides these, the other indications of Tamas are greediness in respect of all kinds of food, ceaseless appetite for both food and drink, taking pleasure in scents and robes and sports and beds and seats and sleep during the day and calumny and all kinds of acts proceeding from heedlessness, taking pleasure, from ignorance (of purer sources of joy) in dancing and instrumental and vocal music, and aversion for every kind of religion. These, indeed, are the indications of Tamas--'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्तम! सांख्यज्ञानवन्नु मत्तु प्रत्येकवागि योगज्ञानवन्नू, मृत्युसूचक लक्षणगळन्नू तत्त्वपूर्वकवागि हेळबेकु. अंगैयल्लिरुव नॆल्लीकायियंतॆ निनगॆ ई विषयगळॆल्लवू संपूर्णवागि तिळिदिवॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सांख्यज्ञानं च तत्त्वेन पृथग्योगं तथैव च।  
@@ -457,6 +548,11 @@ Besides these, the other indications of Tamas are greediness in respect of all k
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 साधुशिरोमणे! साथ ही पृथक्-पृथक् सांख्य और योगके ज्ञानका तथा मृत्युसूचक लक्षणोंका यथार्थरूपसे वर्णन कीजिये; क्योंकि ये सारी बातें आपको हाथपर रखे हुए आँवलेके समान ज्ञात हैं॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि याज्ञवल्क्यजनकसंवाद ऎन्नुव मुन्नूराऎरडने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

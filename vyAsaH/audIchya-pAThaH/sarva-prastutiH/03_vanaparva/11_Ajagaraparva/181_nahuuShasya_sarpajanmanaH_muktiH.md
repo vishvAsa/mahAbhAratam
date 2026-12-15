@@ -14,6 +14,11 @@ title_full = "181 युधिष्ठिरद्वारा अपने प
 
 युधिष्ठिरद्वारा अपने प्रश्नोंका उचित उत्तर पाकर संतुष्ट हुए सर्परूपधारी नहुषका भीमसेनको छोड़ देना तथा युधिष्ठिरके साथ वार्तालाप करनेके प्रभावसे सर्पयोनिसे मुक्त होकर स्वर्ग जाना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सर्पनिंद युधिष्ठिरनु उपदेश पडॆदुदु (1-44). अजगरन देहवन्नु त्यजिसि नहुषनु त्रिदिवक्कॆ तॆरळिदुदु; भीम-युधिष्ठिररु मरळिदुदु (45-50).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "181 युधिष्ठिरद्वारा अपने प
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'In this world, you are so learned in the Vedas and Vedangas; tell me (then), what one should do to attain salvation?'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “ई लोकदल्लि नीनु ऎष्टॊंदु वेदवेदांग पारंगतनागिद्दीयॆ. याव कर्मगळन्नु माडि अनुत्तम गतियन्नु पडॆयबहुदु ऎन्नुवुदन्नु हेळु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -69,6 +79,11 @@ _युधिष्ठिरने पूछा—_ तुम सम्पूर
 "The serpent replied, 'O scion of the Bharata's race, my belief is that the man who bestows alms on proper objects, speaks kind words and tells the truth and abstains from doing injury to any creature goes to heaven.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “भारत! सपात्रनिगॆ दानवन्नु नीडुवुदरिंद, प्रियवाद मातुगळन्नाडुवुदरिंद, अहिंसॆयल्लि निरतनागिरुवुदरिंद स्वर्गक्कॆ होगबहुदु ऎंदु नन्न अभिप्राय.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पात्रे दत्त्वा प्रियाण्युक्त्वा सत्यमुक्त्वा च भारत।  
@@ -101,6 +116,11 @@ _सर्पने कहा—_ भारत! इस विषयमें म
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सर्प! दान अथवा सत्यगळल्लि यावुदु हिरियदॆंदु निनगॆ काणिसुत्तदॆ? अहिंसॆ मत्तु प्रियमातुगळल्लिरुव हिरितन मत्तु लघुत्वगळन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानाद् वा सर्प सत्याद् वा किमतो गुरु दृश्यते।  
@@ -131,6 +151,11 @@ _युधिष्ठिरने पूछा—_ नागराज! दा�
 "Yudhishthira enquired, 'Which, O snake, is the higher of the two, truth or alms-giving?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “दान, सत्यवंतनागिरुवुदु, अहिंसॆ मत्तु प्रियमातुगळु इवुगळ परिणामगळ महत्वद आधारदमेलॆ गुरुत्व लघुत्वगळन्नु हेळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दानं च सत्यं तत्त्वं वा अहिंसा प्रियमेव च।  
@@ -155,6 +180,11 @@ _सर्पने कहा—_ महाराज! दान, सत्य-�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याकॆंदरॆ कॆलवॊम्मॆ कॆलवु रीतिय दानगळिगिंत सत्यवे विशेषवागुत्तदॆ. राजेंद्र! कॆलवॊम्मॆ सत्यवाक्यक्किंतलू दानवे विशेषवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -184,6 +214,11 @@ _सर्पने कहा—_ महाराज! दान, सत्य-�
 <details><summary>Ganguli</summary>
 
 Tell me also the greater or less importance of kind behaviour and of doing injury to no creature.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महेष्वास! महीपते! हागॆये अहिंसॆयु प्रियवाक्यक्किंत हॆच्चिनदागि काणिसुत्तदॆ मत्तॆ कॆलवॊम्मॆ प्रियवाक्यवे हॆच्चिनदागि काणिसुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -216,6 +251,11 @@ Tell me also the greater or less importance of kind behaviour and of doing injur
 "The snake replied, 'The relative merits of these virtues, truth and alms-giving, kind speech and abstention from injury to any creature, are known (measured) by their objective gravity (utility). Truth is (sometimes) more praiseworthy than some acts of charity; some of the latter again are more commendable than true speech. Similarly, O mighty king, and lord of the earth, abstention from doing injury to any creature is seen to be important than good speech and vice-versa. Even so it is, O king, depending on effects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! हीगॆ इवॆल्लवू कार्यद नंतरद परिणामद मेलॆ अवलंबितवागिरुत्तदॆ. निन्न मनस्सिनल्लि बेरॆ एनन्नादरू केळबेकॆंदिद्दरॆ केळु. हेळुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एवमेतद् भवेद् राजन् कार्यापेक्षमनन्तरम्।  
@@ -240,6 +280,11 @@ Tell me also the greater or less importance of kind behaviour and of doing injur
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सर्पवे! स्वर्गक्कॆ होगिरुवुदन्नु मत्तु कर्मगळ फलवन्नु अशरीरियु हेगॆ गुरुतिसुत्तानॆ? ई विषयद कुरितु ननगॆ हेळबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -276,6 +321,11 @@ _युधिष्ठिरने पूछा—_ सर्प! मनुष�
 And now, if thou hast anything else to ask, say it all, I shall enlighten thee!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “राजन्! स्वकर्मदिंद ई मूरु मार्गगळल्लि स्वर्गक्कॆ होगबहुदु - मनुष्यनागि हुट्टुवुदरिंद, स्वर्गदल्लि वासिसुवुदरिंद मत्तु प्राणियागि जनिसुवुदरिंद.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिस्रो वै गतयो राजन् परिदृष्टाः स्वकर्मभिः।  
@@ -308,6 +358,11 @@ _सर्पने कहा—_ राजन्! अपने-अपने क
 Yudhishthira said, 'Tell me, O snake, how the incorporal being's translation to heaven, its perception by the senses and its enjoyment of the immutable fruits of its actions (here below), can be comprehended.' The snake replied, 'By his own acts, man is seen to attain to one of the three conditions of human existence, of heavenly life, or of birth in the lower animal kingdom. Among these, the man who is not slothful, who injures no one and who is endowed with charity and other virtues, goes to heaven, after leaving this world of men. By doing the very contrary, O king, people are again born as men or as lower animals.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लिये दानादिगळल्लि तॊडगिसिकॊळ्ळुवुदरिंद मत्तु अहिंसार्थ समायुक्तरागिरुवुदरिंद मानुषलोकदिंद स्वर्गवन्नु पडॆयुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र वै मानुषाल्लोकाद् दानादिभिरतन्द्रितः।  
@@ -338,6 +393,13 @@ Yudhishthira said, 'Tell me, O snake, how the incorporal being's translation to 
 <details><summary>Ganguli</summary>
 
 O my son, it is particularly said in this connection, that the man who is swayed by anger and lust and who is given to avarice and malice falls away from his human state and is born again as a lower animal, and the lower animals too are ordained to be transformed into the human state; and the cow, the horse and other animals are observed to attain to even the divine state.' O my son, the sentient being, reaping the fruits of his actions, thus transmigrates through these conditions; but the regenerate and wise man reposes his soul in the everlasting Supreme Spirit.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अदक्कॆ विपरीतकारणगळिंद मनुष्यनु प्राणियोनियल्लि जनिसुत्तानॆ. मगू! नानु अदर विशेषद कुरितु हेळुत्तेनॆ.
+
+कामक्रोधदिंदॊडगूडि हिंसॆ मत्तु लोभगळन्नु हॊंदिदवनु मनुष्यत्वदिंद परिभ्रष्टनागि तिर्यग्योनिगळल्लि हुट्टुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -376,6 +438,11 @@ The embodied spirit, enchained by destiny and reaping the fruits of its own acti
 [^g3_3_180_4_n2]: This is the well-known and popular doctrine of transmigration of souls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदेरीति त्रिर्यग्योनिगळल्लि हुट्टिदवरु इवुगळिंद मनुष्यत्ववन्नु पडॆयुत्तवॆ ऎंदु हेळुत्तारॆ. गोवुगळु, अश्वगळु देवत्ववन्नु पडॆदुदु कंडुबरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तिर्यग्योन्याः पृथग्भावो मनुष्यार्थे विधीयते।  
@@ -406,6 +473,11 @@ The embodied spirit, enchained by destiny and reaping the fruits of its own acti
 <details><summary>Ganguli</summary>
 
 "Yudhishthira asked, 'O snake, tell me truly and without confusion how that dissociated spirit becomes cognisant of sound, touch, form, flavour, and taste.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कर्ववन्नॆसगुव ऎल्ल जंतुगळू ई गतियलि चलिसुत्तवॆ. राजन्! नित्यवू महा आत्मनन्नु स्थापिसुत्तारॆ. मगू! जन्म जन्मदल्लियू बलवान् देहवान आत्मवु फलार्थगळन्नु अनुभविसुत्तदॆ मत्तु आ प्राणिय वैयक्तिक स्वरूपवन्नु हॊरसूसुत्तदॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +522,11 @@ The embodied spirit, enchained by destiny and reaping the fruits of its own acti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “सर्पवे! शब्ध, स्पर्श, रूप, रस मत्तु गंधगळिंद आत्मवु हेगॆ विकारगळिगॊळगागदे इरुत्तदॆ ऎन्नुवुदन्नु यथावत्तागि हेळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शब्दे स्पर्शे च रूपे च तथैव रसगन्धयोः।  
@@ -478,6 +555,11 @@ _युधिष्ठिरने पूछा—_ सर्प! शब्द, 
 <details><summary>Ganguli</summary>
 
 O great-minded one, dost thou not perceive them, simultaneously by the senses?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महामते! विषयगळन्नु ऒट्टिगे एकॆ हिडिदिट्टुकॊंडिरुवुदिल्ल? पन्नगसत्तम! सर्पवे! इदर कुरितु ऎल्लवन्नू हेळबेकु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -521,6 +603,11 @@ O great-minded one, dost thou not perceive them, simultaneously by the senses?
 Do thou, O best of snakes, answer all these queries!' The snake replied, 'O long-lived one, the thing called Atman (spirit), betaking itself to corporeal tenement and manifesting itself through the organs of sense, becomes duly cognisant of perceptible objects.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “आयुष्मन्! आत्मद्रव्यवु देहवन्नु आश्रयिसि करणगळ मूलक यथाविधियागि भोगगळन्नु भोगिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदात्मद्रव्यमायुष्मन् देहसंश्रयणान्वितम् ।  
@@ -551,6 +638,11 @@ _सर्पने कहा—_ आयुष्मन्! स्थूल, स
 O prince of Bharata's race, know that the senses, the mind, and the intellect, assisting the soul in its perception of objects, are called Karanas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भरतर्षभ! ज्ञान, बुद्धि, मनस्सु मत्तु करणगळु अदर बोगाधिकरणगळु ऎंदु नन्निंद तिळि.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ज्ञानं चैवात्र बुद्धिश्च मनश्च भरतर्षभ।  
@@ -575,6 +667,11 @@ O prince of Bharata's race, know that the senses, the mind, and the intellect, a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मगू! यावुदे विषयगळ मेलि हरिदिरुव मनस्सिन मूलक भूतात्मनु तन्न क्षेत्रवन्नु बिट्टु ऒंदॊंदागि विषयगळन्नु अनुभविसुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -607,6 +704,11 @@ O prince of Bharata's race, know that the senses, the mind, and the intellect, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! जंतुविन मनस्सु ऒंदु कालदल्लि ऒंदे ऒंदु विषयद कुरितु योचिसबल्लदु. अदु समग्रवागि ऎल्लवन्नू ग्रहिसलु साध्यवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र चापि नरव्याघ्र मनो जन्तोर्विधीयते।  
@@ -637,6 +739,11 @@ O prince of Bharata's race, know that the senses, the mind, and the intellect, a
 O my son, the eternal spirit, going out of its sphere, and aided by the mind, acting through the senses, the receptacles of all perceptions, successively perceives these things (sound, form, flavour, &c).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पुरुषव्याघ्र! हुब्बुगळ मध्यदल्लि नॆलॆसिरुव आत्मनु विविध द्रव्यगळ मेलॆ बुद्धियन्नु बिडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स आत्मा पुरुषव्याघ्र भ्रुवोरन्तरमाश्रितः।  
@@ -661,6 +768,11 @@ O my son, the eternal spirit, going out of its sphere, and aided by the mind, ac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजशार्दूल! बुद्धिय नंतरवे वेदनॆयागुत्तदॆ ऎंदु तिळिदवरु कंडुकॊंडिद्दारॆ. इदे क्षेत्रभावनन विधि.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -691,6 +803,11 @@ O my son, the eternal spirit, going out of its sphere, and aided by the mind, ac
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “मनस्सु मत्तु बुद्धिगळ परम लक्षणगळन्नु ननगॆ हेळु. इदु आध्यात्म विदुशर परम कार्यवॆंदु तिळियल्पट्टिदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -731,6 +848,13 @@ O most valiant of men, the mind of living creatures is the cause of all percepti
 "Yudhishthira said, 'Tell me the distinguishing characteristics of the mind and the intellect.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “मगू! उत्पातदिंद बुद्धियु आत्मनन्नु हिंबालिसुत्तदॆ ऎंदु तिळिदिदॆ. ई संज्ञॆयु अदन्ने अश्रयिसुत्तदॆ मत्तु विधियू इदरिंदले आगुत्तदॆ.
+
+बुद्धियु गुणगळ अधीनदल्लिल्ल. आदरॆ मनस्सु गुणगळ अधीनदल्लिरुत्तदॆ. बुद्धियु कार्यदल्लि हुट्टुत्तदॆ. मनस्सू अदरिंदले हुट्टुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बुद्धिरात्मानुगा तात उत्पातेन विधीयते।  
@@ -769,6 +893,11 @@ _सर्पने कहा—_ तात! आत्माके भोग औ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मगू! मनस्सु मत्तु बुद्धियु हेगॆ बेरॆ ऎन्नुवुदन्नु नानु निनगॆ हेळिद्देनॆ. नीनू कूड ई विषयदल्लि चॆन्नागि तिळिदुकॊंडिद्दीयॆ. निन्न अभिप्रायवेनु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतद् विशेषणं तात मनोबुद्ध‌्योर्यदन्तरम्।  
@@ -806,6 +935,11 @@ The knowledge of it is ordained as the chief duty of persons meditating on the S
 "The snake replied, 'Through illusion, the soul becomes subservient to the intellect. The intellect, though known to be subservient to the soul, becomes (then) the director of the latter. The intellect is brought into play by acts of perception; the mind is self-existent. The Intellect does not cause the sensation (as of pain, pleasure, &c), but the mind does.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “अहो! बुद्धिमतरल्लि श्रेष्ठने! इदरल्लि निन्न बुद्धियु सुंदरवागिदॆ. तिळियबेकादुदन्नु नीनु तिळिदिरुवॆ. नन्नन्नु एकॆ केळुत्तिद्दीयॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहो बुद्धिमतां श्रेष्ठ शुभा बुद्धिरियं तव।  
@@ -832,6 +966,11 @@ _युधिष्ठिर बोले—_ बुद्धिमानों�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वज्ञनाद, ई रीति अद्भुतकर्मगळन्नु माडिद निन्नन्नु स्वर्गदल्लि वासिसुत्तिरुवाग मोहवु हेगॆ आवरिसितु? इदरल्लि ननगॆ महा संशयविदॆ.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -863,6 +1002,11 @@ _युधिष्ठिर बोले—_ बुद्धिमानों�
 This, my son, is the difference between the mind and the intellect. You too are learned in this matter, what is your opinion?'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सर्पवु हेळितु: “ऎष्टे सुप्रज्ञनागिद्दरू मत्तु शूरनागिद्दरू संपत्तु मनुष्यनन्नु मोहिसुत्तदॆ. नन्न प्रकार वर्तमानदल्लि सुखवागिरुवरॆल्लरू विवेकदल्लि कडिमॆयागुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुप्रज्ञमपि चेच्छूरमृद्धिर्मोहयते नरम् ।  
@@ -886,6 +1030,11 @@ _सर्पने कहा—_ राजन्! यह धन-सम्पत
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'O most intelligent one, you have fine intelligence and you know all that is fit to be known. Why do you ask me that question? You knew all and you performed such wonderful deeds and you lived in heaven. How could then illusion overpower you? Great is my doubt on this point.' The snake replied, 'Prosperity intoxicates even the wise and valiant men. Those who live in luxury, (soon) lose their reason. So, I too, O Yudhishthira, overpowered by the infatuation of prosperity, have fallen from my high state and having recovered my self-consciousness, am enlightening thee thus!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! हागॆये नानु ऐश्वर्यमोहदिंद मदाविष्टनागि पतितनादॆ. सरियागि तिळिदुकॊंड नानु ईग सरियाद तिळुवळिकॆयन्नु कॊडुत्तिरुवॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -913,6 +1062,11 @@ _सर्पने कहा—_ राजन्! यह धन-सम्पत
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! परंतप! निन्नंथह साधुविनॊंदिगॆ संभाषिसि नन्न ई दारुण शापवु क्षीणवायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं कार्यं महाराज त्वया मम परंतप।  
@@ -936,6 +1090,11 @@ _सर्पने कहा—_ राजन्! यह धन-सम्पत
 <details><summary>Ganguli</summary>
 
 O victorious king, thou hast done me a good turn. By conversing with thy pious self, my painful curse has been expiated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ नानु दिवियल्लि दिव्य विमानदल्लि संचरिसुत्तिरुवाग अभिमानदिंद मत्तनागि अन्यर कुरितु स्वल्पवू योचिसुत्तिरलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -963,6 +1122,11 @@ O victorious king, thou hast done me a good turn. By conversing with thy pious s
 In days of yore, while I used to sojourn in heaven in a celestial chariot, revelling in my pride, I did not think of anything else, I used to exact tribute from Brahmarshis, Devas, Yakshas, Gandharvas, Rakshasas, Pannagas and all other dwellers of the three worlds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्रह्मर्षिगळु, देवतॆगळु, गंधर्वरु, यक्षरु, राक्षसरु, किन्नररु मत्तु ऎल्ल त्रैलोक्यवासिगळू ननगॆ करवन्नु प्रदानिसुत्तिद्दरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षिदेवगन्धर्वयक्षराक्षसपन्नगाः ।  
@@ -986,6 +1150,11 @@ In days of yore, while I used to sojourn in heaven in a celestial chariot, revel
 <details><summary>Ganguli</summary>
 
 O lord of earth, such was the spell of my eyes, that on whatever creature, I fixed them, I instantly destroyed his power.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पृथिवीपते! याव प्राणिय मेलॆ नन्न कण्णुगळु बीळुत्तिद्दवो अदर तेजस्सन्नु अपहरिसुत्तिद्दॆ. नन्न दृष्टिबलवु अंथहदागित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1019,6 +1188,11 @@ O lord of earth, such was the spell of my eyes, that on whatever creature, I fix
 Thousands of Brahmarshis used to draw my chariot. The delinquency, O king, was the cause of my fall from my high prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहस्रारु ब्रह्मर्षिगळु नन्न शिबिकॆयन्नु हॊरुत्तिद्दरु. राजन्! अवरिगॆ नानु माडिद अपमानवे नन्नन्नु संपत्तिनिंद कॆळगुरुळिसितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्मर्षीणां सहस्रं हि उवाह शिबिकां मम।  
@@ -1042,6 +1216,11 @@ Thousands of Brahmarshis used to draw my chariot. The delinquency, O king, was t
 <details><summary>Ganguli</summary>
 
 Among them, Agastya was one day drawing my conveyance, and my feet came in contact with his body; Agastya then pronounced (this curse) on me, in anger, 'Ruin seize thee, do thou become a snake.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि अगस्त्य मुनियु नन्नन्नु हॊत्तु नडॆयुत्तिरलु नानु अवनन्नु पाददिंद ऒदॆदनु. आग “सर्प! ध्वंसनागु!” ऎंदु सिट्टिनिंद नुडिद अदृश्य वाणियु केळिबंदितु. अदे क्षणदल्लि नन्न कुंदिल्लद आभूषणगळु विमानदिंद कॆळगॆ बिद्दितु. नानू कूड हॆब्बावागि कॆळगॆ बीळुत्तिरुव अरिवु ननगायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1070,6 +1249,11 @@ Among them, Agastya was one day drawing my conveyance, and my feet came in conta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नानु आ विप्रनल्लि याचिसिदॆ: “ई शापक्कॆ कॊनॆयिरलि! भगवन्! अज्ञानदिंद नडॆदुकॊंडिद्दुदन्नु क्षमिसबेकु.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -1102,6 +1286,11 @@ Among them, Agastya was one day drawing my conveyance, and my feet came in conta
 So, losing my glory, I fell down from that excellent car and while falling, I beheld myself turned into a snake, with head downwards. I thus implored that Brahmana, 'May this curse be extinguished, O adorable one! You ought to forgive one who has been so foolish from infatuation.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बीळुत्तिरुवागले कृपान्वितनाद अवनु ननगॆ इदन्नु हेळिदनु: “धर्मराज युधिष्ठिरनु निन्नन्नु शापदिंद बॆडुगडॆमाडुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रमादात् सम्प्रमूढस्य भगवन् क्षन्तुमर्हसि।  
@@ -1127,6 +1316,11 @@ _सर्पने कहा—_ भगवन्! मैं प्रमाद�
 <details><summary>Ganguli</summary>
 
 Then he kindly told me this, as I was being hurled down (from heaven), "The virtuous king Yudhishthira will save thee from this curse, and when, O king, horrible sin of pride will be extinguished in thee; thou shalt attain salvation.' And I was struck with wonder on seeing (this) power of his austere virtues; and therefore, have I questioned thee about the attributes of the Supreme Spirit and of Brahmanas. Truth, charity, self-restraint, penance, abstention from doing injury to any creature, and constancy in virtue, these, O king, and not his race of family connections, are the means, by which a man must always secure salvation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! महाराज! निन्न घोर अभिमान मत्तु बलगळ फलवु क्षीणवादाग पुण्यफलवन्नु हॊंदुत्तीयॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1165,6 +1359,15 @@ Then he kindly told me this, as I was being hurled down (from heaven), "The virt
 <details><summary>Ganguli</summary>
 
 May this brother of thine, the mighty Bhimasena, meet with good luck and may happiness abide with thee! I must go to Heaven again.'"
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+तपस्सिन बलवन्नु नोडि नानु विस्मितनादॆनु. आदुदरिंदले नानु निन्नल्लि ब्रह्म मत्तु ब्राह्मणत्वद कुरितु केळिदॆनु.
+
+नृप! सत्य, तम, तपस्सु, योग, अहिंस, नित्य दान इवु सदा पुरुषन साधकगळु. जाति अथवा कुलगळल्ल.
+
+निन्न तम्म महाभुज भीमनु पॆट्टु तिन्नदे बिडुगडॆहॊंदिद्दानॆ. महराज! निनगॆ मंगळवागलि. नानु पुनः देवलोकक्कॆ होगुत्तेनॆ.””
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1227,6 +1430,11 @@ Vaisampayana continued, "So saying, that king, Nahusha, quitted his serpentine f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “हीगॆ हेळि नृप नहुषनु अजगरन देहवन्नु त्यजिसि दिव्य देहवन्नु धरिसि त्रिदिवक्कॆ होदनु. धर्मात्म श्रीमान् युधिष्ठिरनू कूड तम्म भीमनन्नु सेरि, धौम्यन सहित आश्रमक्कॆ मरळि होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 (ततस्तस्मिन् मुहूर्ते तु विमानं कामगामि वै।  
@@ -1286,6 +1494,11 @@ The glorious and pious Yudhishthira, too, returned to his hermitage with Dhaumya
 Then the virtuous Yudhishthira narrated all that, in detail, to the Brahmanas who had assembled (there).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग धर्मराज युधिष्ठिरनु अवॆल्लवन्नू यथावत्तागि अल्लि सेरिद्द ऎल्ल ब्राह्मणरिगॆ वरदिमाडिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्विजेभ्यः सर्वेभ्यः समेतेभ्यो यथातथम्।  
@@ -1311,6 +1524,11 @@ Then the virtuous Yudhishthira narrated all that, in detail, to the Brahmanas wh
 On hearing that, his three brothers and all the Brahmanas and the renowned Draupadi too were covered with shame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अदन्नु केळिद द्विजरॆल्लरू, अवन मूवरु तम्मंदिरू, मत्तु यशस्विनि द्रौपदियू कूड सुव्रीडरादरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वा ते द्विजाः सर्वे भ्रातरश्चास्य ते त्रयः।  
@@ -1334,6 +1552,11 @@ On hearing that, his three brothers and all the Brahmanas and the renowned Draup
 <details><summary>Ganguli</summary>
 
 And all those excellent Brahmanas desiring the welfare of the Pandavas, admonished Bhima for his foolhardiness, telling him not to attempt such things again, and the Pandavas too were greatly pleased at seeing the mighty Bhima out of danger, and continued to live there pleasantly."
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पांडवर हितवन्ने बयसुत्तिद्द आ ऎल्ल द्विजश्रेष्ठरू भीमन साहसवन्नु हळिदरु मत्तु हागॆ माडबारदॆंदु हेळिदरु. पांडवरादरो महाबल भीमनु भयदिंद मुक्तनादुदन्नु नोडि तम्म हर्षवन्नु तोरिकॊंडरु मत्तु ऒट्टिगे संतोषपट्टरु.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1365,6 +1588,13 @@ And all those excellent Brahmanas desiring the welfare of the Pandavas, admonish
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 पाण्डवलोग महाबली भीमसेनको भयसे मुक्त हुआ देख हर्षसे उल्लसित हो उठे और प्रसन्नतापूर्वक वहाँ विचरने लगे॥४९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि अजगरपर्वदल्लि भीममोचनदल्लि नूराऎप्पत्तॆंटनॆय अध्यायवु.  
+इदु महाभारतद आरण्यकपर्वदल्लि अजगरपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-2/18, उपपर्वगळु-36/100, अध्यायगळु-475/1995, श्लोकगळु-15720/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

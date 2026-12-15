@@ -14,6 +14,11 @@ title_full = "117 शुभ कर्मसे एक कीड़ेको प�
 
 शुभ कर्मसे एक कीड़ेको पूर्व-जन्मकी स्मृति होना और कीट-योनिमें भी मृत्युका भय एवं सुखकी अनुभूति बताकर कीड़ेका अपने कल्याणका उपाय पूछना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मृत्युभयदिंद ओडिहोगुत्तिद्द कीट मत्तु व्यासर संवाद (1-28).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,13 @@ title_full = "117 शुभ कर्मसे एक कीड़ेको प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “पितामह! महायुद्धदल्लि बयसियो अथवा बयसदॆयो सायुववरु याव योनियन्नु पडॆदुकॊळ्ळुत्तारॆ ऎन्नुवुदन्नु हेळु. [^bmr_13_118_118_1]
+
+[^bmr_13_118_118_1]: गतिं (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -53,6 +65,13 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महायुद्धदल्लि प्राणवन्नु त्यजिसुवुदु पुरुषरिगॆ दुःखकरवादुदु. धर्मज्ञ! समृद्धनागिरलि अथवा असमृद्धनागिरलि, शुभनागिरली अथवा अशुभनागिरलि, प्राणत्यागवु सुदुष्करवादुदॆंब तत्त्ववन्नु नानु तिळिदिद्देनॆ. इदक्कॆ कारणवन्नु ननगॆ हेळु. नीनु सर्वज्ञ ऎंदु नन्न मत.” [^bmr_13_118_118_2]
+
+[^bmr_13_118_118_2]: जानासि त्वं महाप्राज्ञ (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -106,6 +125,11 @@ _युधिष्ठिरने पूछा—_ पितामह! जो �
 "Yudhishthira said, 'Desiring to die or desiring to live, many persons give up their lives in the great sacrifice (of battle). Tell me, O grandsire, what is the end that these attain to. To throw away life in battle is fraught with sorrow for men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “पृथिवीपते! समृद्धनागिरलि अथवा असमृद्धनागिरलि, शुभवागिरलि अथवा अशुभवागिरलि ई संसारदल्लि हुट्टिद प्राणिगळॆल्लवू समनागिये इरुत्तवॆ. ऎल्लरिगू ऒंदे भावविरुत्तदॆ. अदक्कॆ कारणवन्नु नन्निंद केळु. नीनु केळिद प्रश्नॆयु सरियागिये इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समृद्धौ वासमृद्धौ वा शुभे वा यदि वाशुभे।  
@@ -135,6 +159,11 @@ O thou of great wisdom, thou knowest that to give up life is difficult for men w
 "Bhishma said, 'In prosperity or adversity, in happiness or woe, living creatures, O lord of the earth, coming into this world, live according to a particular tenor. Listen to me as I explain the reason to thee. The question thou hast asked me is excellent, O Yudhishthira! In this connection, O king, I shall explain to thee the old narrative of the discourse that took place in former times between the Island-born Rishi and a crawling worm.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नृप! युधिष्ठिर! ई विषयदल्लि हिंदॆ नडॆद द्वैपायन मत्तु कीटद संवादवन्नु हेळुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्र ते वर्तयिष्यामि पुरावृत्तमिदं नृप।  
@@ -154,6 +183,11 @@ O thou of great wisdom, thou knowest that to give up life is difficult for men w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ ब्रह्मभूत विप्र कृष्णद्वैपायननु संचरिसुत्तिरुवाग ऒंदु कीटवु बंडियु होगुव दारियल्लि ओडि होगुत्तिरुवुदन्नु नोडिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -178,6 +212,11 @@ O thou of great wisdom, thou knowest that to give up life is difficult for men w
 <details><summary>Ganguli</summary>
 
 In days of old, when that learned Brahmana, viz., the Island-born Krishna, having identified himself with Brahma, roamed over the world, he beheld, on a road over which cars used to pass, a worm moving speedily.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सर्वभूतगळ गतिगळन्नू तिळिदिद्द, शरीरिगळ भाषॆगळन्नू तिळिदिद्द सर्वतवू सर्वज्ञनागिद्द अवनु कीटवन्नु नोडि हेळिदनु:
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -220,6 +259,11 @@ The Rishi was conversant with the course of every creature and the language of e
 "The worm said, 'Hearing the rattle of yonder large car I am filled with fear. O thou of great intelligence, fierce is the roar it makes. It is almost come! The sound is heard. Will it not kill me?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“कीटवे! नीनु भयगॊंडिरुवंतॆ काणुत्तिरुवॆ. आतुरदल्लिरुवॆयॆंदू तोरुत्तिरुवॆ. ऎल्लिगॆ ओडिहोगुत्तिरुवॆ? यावुदरिंद निनगॆ भयवुंटागिदॆ? अदन्नु हेळु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कीट संत्रस्तरूपोऽसि त्वरितश्चैव लक्ष्यसे।  
@@ -250,6 +294,11 @@ _व्यासजीने पूछा—_ कीट! आज तुम बह
 It is for this that I am flying away. The sound, as it is heard from a near point, I catch, of the bulls I hear. They are breathing hard under the whip of the driver, as they are drawing the heavy burden. I hear also the diverse sounds made by the men who are driving the bulls.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कीटवु हेळितु: “महाबुद्धे! बरुत्तिरुव बंडिय महा घोषवन्नु केळि ननगॆ भयवुंटागिदॆ. अदर शब्दवु दारुणवागि केळुत्तिदॆ. अदु नन्नन्नु कॊल्लबारदॆंदु दारिबिट्टु होगुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शकटस्यास्य महतो घोषं श्रुत्वा भयं मम।  
@@ -271,6 +320,11 @@ _कीड़ेने कहा—_ महामते! यह जो बहु
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्रभो! चाटिय एटिनिंद प्रचोदितगॊंड ऎत्तुगळु निट्टुसिरु बिडुवुदु केळिसुत्तिदॆ. महाभारवन्नु हॊत्तु हत्तिर बरुत्तिरुवुदु केळुत्तिदॆ. गाडियल्लिरुव मनुष्यर विविध ध्वनिगळू केळुत्तिवॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -299,6 +353,13 @@ _कीड़ेने कहा—_ महामते! यह जो बहु
 Such sounds are incapable of being heard by a creature that like us has taken his birth in the order of worms. It is for this reason that I am flying from this situation of great fright. Death is felt by all creatures to be fraught with pain. Life is an acquisition difficult to make. Hence, I fly away in fear, I do not wish to pass from a state of happiness to one of woe.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कीटयोनिय नानु इंतह शब्दवन्नु सहिसिकॊळ्ळलु शक्यनागिल्ल. आदुदरिंद ई सुदारुण भयदिंद मत्तु मार्गदिंद पारागुत्तिद्देनॆ. [^bmr_13_118_118_3]
+
+[^bmr_13_118_118_3]: श्रोतु (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रोतुमस्मद्विधेनैष न शक्यः कीटयोनिना।  
@@ -318,6 +379,11 @@ Such sounds are incapable of being heard by a creature that like us has taken hi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणिगळिगॆ मृत्युवु दुःखकरवादुदु. जीवितवु अत्यंत दुर्लभवु. सुखदिंद असुखवन्नु पडॆयबारदॆंब भीतियिंद पलायनमाडुत्तिद्देनॆ.””
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -350,6 +416,11 @@ Such sounds are incapable of being heard by a creature that like us has taken hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “इदन्नु केळि व्यासनु हेळिदनु: “कीटवॆ! निनगॆ सुखवॆन्नुवुदॆल्लिदॆ? तिर्यग्योनियल्लिरुव निनगॆ मरणवे सुखवॆंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इत्युक्तः स तु तं प्राह कुतः कीट सुखं तव।  
@@ -369,6 +440,11 @@ _भीष्मजी कहते हैं—_ राजन्! कीड़�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कीटवे! नीनु शब्द, स्पर्श, रस, गंध, अनेक विधद भोगगळु इवुगळ्यावुदन्नू तिळियलारॆ. आदुदरिंद निनगॆ मरणवे श्रेयस्करवु!”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -401,6 +477,11 @@ _भीष्मजी कहते हैं—_ राजन्! कीड़�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कीटवु हेळितु: “महाप्राज्ञ! जीववु ऎल्ल योनिगळल्लियू सुखवन्नु अनुभविसुत्तदॆ. ई कीटजन्मदल्लियू ननगॆ सुखविदॆ ऎंदु ननगन्निसुत्तदॆ. आदुदरिंद जीविसिरलु बयसुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वत्र निरतो जीव इतश्चापि सुखं मम।  
@@ -426,6 +507,11 @@ _कीड़ेने कहा—_ महाप्राज्ञ! जीव �
 "Bhishma continued, 'Thus addressed, the Island-born Vyasa said, 'O worm, whence can be thy happiness? Thou belongest to the inter-mediate order of being. I think, death would be fraught with happiness to thee! Sound, touch, taste, scent, and diverse kinds of excellent enjoyments are unknown to thee, O worm! I think, death will prove a benefit to thee!'
 
 "The worm said, 'A living creature, in whatever situation he may be placed, becomes attached to it. In even this order of being I am happy, I think, O thou of great wisdom! It is for this that I wish to live. In even this condition, every object of enjoyment exists for me according to the needs of my body. Human beings and those creatures that spring from immobile objects have different enjoyments. In my former life I was a human being.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई कीटदेहदल्लियू कूड शरीरद रचनॆगॆ अनुगुणवागि सर्व विषयसुखगळू दॊरॆयुत्तवॆ. आदरॆ भोगदल्लि मनुष्यरिगू तिर्यग्योनिगळल्लिरुववरिगू विशेष व्यत्यासविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -458,6 +544,11 @@ _कीड़ेने कहा—_ महाप्राज्ञ! जीव �
 O puissant one, I was a Sudra possessed of great wealth. I was not devoted to the Brahmanas. I was cruel, vile in conduct, and a usurer. I was harsh in speech. I regard cunning as wisdom. I hated all creatures.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन जन्मदल्लि नानु धनिक शूद्रनागिद्दॆनु. ब्राह्मणरन्नु आदरिसुत्तिरलिल्ल. क्रूरियू जिपुणनू आगिद्दॆनु. बड्डिय हणदिंद जीविसुत्तिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अहमासं मनुष्यो वै शूद्रो बहुधनः प्रभो।  
@@ -477,6 +568,13 @@ O puissant one, I was a Sudra possessed of great wealth. I was not devoted to th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नन्न मातु तीक्ष्णवागित्तु. वंचना बुद्धियित्तु. विश्वद ऎल्लवन्नू द्वेषिसुत्तिद्दॆ. धनवन्नु संग्रहिसलु मिथ्यवागि नडॆदुकॊळ्ळुत्तिद्दॆ. इन्नॊब्बरद्दन्नु अपहरिसुत्तिद्दॆ. [^bmr_13_118_118_4]
+
+[^bmr_13_118_118_4]: द्वेष्टा (भारत दर्शन).
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -501,6 +599,11 @@ O puissant one, I was a Sudra possessed of great wealth. I was not devoted to th
 <details><summary>Ganguli</summary>
 
 Taking advantage of pretexts in compacts made between myself and others.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+रुचियादुदन्नु तिन्नुव बयकॆयिंद मत्तु मात्सर्यदिंद क्रूरियागि नडॆदुकॊळ्ळुत्तिद्दॆ. नन्न मनॆयल्लि सेवकरु मत्तु अतिथिजनरु नानु तिंदु उळिदुदन्नु ऊटमाडुत्तिद्दरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -528,6 +631,13 @@ Taking advantage of pretexts in compacts made between myself and others.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळिगागि मत्तु पितृयज्ञार्थवागि श्रद्धॆयिंद माडिद अन्नवन्नु नानु अवरिगॆ नीडुत्तिरलिल्ल. धनलोभदिंदागि अन्नवन्नु दानमाडुत्तिरलिल्ल. [^bmr_13_118_118_5]
+
+[^bmr_13_118_118_5]: श्रद्धाहृतं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवार्थं पितृयज्ञार्थमन्नं श्रद्धाऽऽहृतं मया।  
@@ -553,6 +663,11 @@ Taking advantage of pretexts in compacts made between myself and others.
 I was always given to taking away what belonged to others. Without feeding servants and guests arrived at my house, I used to fill, when hungry, my own stomach, under the impulse of pride, covetous of good food. Greedy I was of wealth, I never dedicated, with faith and reverence, any food to the deities and the Pitris although duty required me to dedicate food unto them. Those men that came to me, moved by fear, for seeking my protection, I sent adrift without giving them any protection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भयदिंद शरणागतरागि बंदवरिगॆ आश्रयवन्नित्तु रक्षिसुत्तिरलिल्ल. भयदिंदिद्दवरन्नु नानु क्रूरियागि बिट्टुबिडुत्तिद्दॆनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गुप्तं शरणमाश्रित्य भयेषु शरणागताः।  
@@ -572,6 +687,11 @@ I was always given to taking away what belonged to others. Without feeding serva
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+इतररल्लिद्द धन, धान्य, प्रियपत्नियरु, वाहन, अद्भुत वस्त्रगळन्नू, संपत्तन्नू नोडि निरर्थकवागि असूयॆपडुत्तिद्दॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -596,6 +716,11 @@ I was always given to taking away what belonged to others. Without feeding serva
 <details><summary>Ganguli</summary>
 
 I did not extend my protection to those that came to me with prayers for dispelling their fear.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतरर सुखवन्नु नोडि हॊट्टेकिच्चु पडुत्तिद्दॆनु. इतररिगॆ ऒळ्ळॆयदन्नु बयसुत्तिरलिल्ल. इतरर धर्मार्थकामगळन्नु हाळुमाडुत्तिद्दॆनु. नन्न इच्छानुसारवागि व्यवहरिसुत्तिद्दॆनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -628,6 +753,11 @@ I did not extend my protection to those that came to me with prayers for dispell
 I used to feel unreasonable envy at seeing other people's wealth, and corn, and spouses held dear by them, and articles of drink, and good mansions. Beholding the happiness of others, I was filled with envy and I always wished them poverty, Following that course of conduct which promised to crown my own wishes with fruition, I sought to destroy the virtue, wealth, and pleasures of other people. In that past life of mine, I committed diverse deeds largely fraught with cruelty and such other passions. Recollecting those acts I am filled with repentance and grief even as one is filled with grief at the loss of one's dear son. In consequence of these acts of mine I do not know what the fruits are of good deeds. I, however, worshipped my old mother and on one occasion worshipped a Brahmana. Endued with birth and accomplishments, that Brahmana, in course of his wanderings, came to my house once as a guest. I received him with reverent hospitality.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदिन जन्मदल्लि माडिद नन्न कर्मगळु क्रूरगुणगळिंद तुंबिहोगिद्दवु. अवुगळन्नु स्मरिसिकॊंडु ईग नानु प्रियपुत्रनन्नु कळॆदुकॊंडवनंतॆ परितपिसुत्तिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नृशंसगुणभूयिष्ठं पुरा कर्म कृतं मया।  
@@ -653,6 +783,13 @@ I used to feel unreasonable envy at seeing other people's wealth, and corn, and 
 <details><summary>Ganguli</summary>
 
 In consequence of the merit attaching to that act, my memory has not forsaken me.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग माडिद्द शुभ कर्मगळ फलवन्नू तिळिदिद्देनॆ. वृद्ध मातॆयन्नु नानु पूजिसुत्तिद्दॆ मत्तु ब्राह्मणनोर्वनन्नु नानु अर्चिसिद्दॆ.
+
+यारॊडनॆयो नन्न मनॆगॆ आगमिसिद्द तन्न जातिगुणगळिंद युक्तनाद ब्राह्मणनोर्वनन्नु नानु पूजिसिद्दॆ. ब्रह्मन्! आ अतिथिय पूजॆयिंद नन्न स्मृतियु बिट्टुहोगिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -690,6 +827,11 @@ In consequence of the merit attaching to that act, my memory has not forsaken me
 I think that in consequence of that act I shall once more succeed in regaining happiness. O thou of ascetic wealth, thou knowest everything. Do thou in kindness tell me what is for my good."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तपोधन! नानु यावुदादरू कर्मदिंद मुंदॆ सुखवन्नु हॊंदलु बयसुत्तेनॆ. अंतह श्रेयस्कर कर्मवु यावुदॆंदु निन्निंद केळबयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कर्मणा पुनरेवाहं सुखमागामि लक्षये।  
@@ -699,6 +841,11 @@ I think that in consequence of that act I shall once more succeed in regaining h
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 तपोधन! अब मैं पुनः किसी शुभकर्मके द्वारा भविष्यमें सुख पानेकी आशा रखता हूँ। वह कल्याणकारी कर्म क्या है, इसे मैं आपके मुखसे सुनना चाहता हूँ॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासनपर्वदल्लि दानधर्मपर्वदल्लि कीटोपाख्यान ऎन्नुव नूराहदिनॆंटने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

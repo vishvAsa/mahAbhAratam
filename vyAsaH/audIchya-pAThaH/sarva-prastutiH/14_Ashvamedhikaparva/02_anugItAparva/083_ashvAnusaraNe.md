@@ -14,6 +14,11 @@ title_full = "083 दक्षिण और पश्चिम समुद्�
 
 दक्षिण और पश्चिम समुद्रके तटवर्ती देशोंमें होते हुए अश्वका द्वारका, पञ्चनद एवं गान्धार देशमें प्रवेश
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अर्जुननु शिशुपालन मग शरभनिंद पूजिसल्पट्टु, मुंदुवरॆदु दशार्णदेशद चित्रांगदनॊडनॆ युद्धमाडि, निषादराज्यक्कॆ बंदु अल्लि एकलव्यन मगनन्नु पराजयगॊळिसि, द्वारकॆगॆ बंदु अल्लि वृष्णिगळिंद गौरविसल्पट्टु, गांधारदेशक्कॆ बंदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "083 दक्षिण और पश्चिम समुद्�
 <details><summary>Ganguli</summary>
 
 "Vaisampayana said, 'Worshipped by the ruler of Magadha, Pandu's son having white steeds yoked unto his car, proceeded along the south, following the (sacrificial) steed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! श्वेतवाहन पांडवनु मागधनिंद पूजिसल्पट्टु दक्षिणदिशॆयन्नु हिडिदु कुदुरॆयन्नु हिंबालिसि होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 Turning round in course of his wanderings at will, the mighty steed came upon the beautiful city of the Chedis called after the oyster.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर आ बलशाली कामचर कुदुरॆयु पुनः हिंदिरुगि चेदियर रम्य पुरि शुक्तिपुरवन्नु तलुपितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पुनरावर्त्य हयः कामचरो बली।  
@@ -89,6 +104,11 @@ Turning round in course of his wanderings at will, the mighty steed came upon th
 Sarabha, the son of Sisupala, endued with great strength, first encountered Arjuna in battle and then worshipped him with due honours.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि शिशुपालन मग महाबल शरभनु युद्धमाडदे अवनन्नु गौरविसि पूजिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शरभेणार्चितस्तत्र शिशुपालसुतेन सः ।  
@@ -112,6 +132,11 @@ Sarabha, the son of Sisupala, endued with great strength, first encountered Arju
 <details><summary>Ganguli</summary>
 
 Worshipped by him, O king, that best of steeds then proceeded to the realms of the Kasis, the Angas, the Kosalas, the Kiratas, and the Tanganas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अल्लि पूजिसल्पट्टु आ उत्तम कुदुरॆयु काशी, आंध्र, कोसल, किरात मत्तु तंगण राष्ट्रगळल्लि संचरिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ Worshipped by him, O king, that best of steeds then proceeded to the realms of t
 Receiving due honours in all those realms, Dhananjaya turned his course. Indeed, the son of Kunti then proceeded to the country of the Dasarnas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि यथान्यायवागि सत्कारगळन्नु स्वीकरिसि पांडव कौंतेयनु पुनः हिंदिरुगि दशार्णदेशक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पूजां तत्र यथान्यायं प्रतिगृह्य धनंजयः।  
@@ -168,6 +198,11 @@ Receiving due honours in all those realms, Dhananjaya turned his course. Indeed,
 <details><summary>Ganguli</summary>
 
 The ruler of that people was Chitrangada who was endued with great strength and was a crusher of foes. Between him and Vijaya occurred a battle exceedingly terrible.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि चित्रांगद ऎंब हॆसरिन बलवान् वसुधाधिपनॊडनॆ विजय अर्जुनन अतिभैरव युद्धवु नडॆयितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -201,6 +236,11 @@ The ruler of that people was Chitrangada who was endued with great strength and 
 Bringing him under his sway the diadem-decked Arjuna, that foremost of men, proceeded to the dominions of the Nishada king, viz., the son of Ekalavya. The soon of Ekalavya received Arjuna in battle. The encounter that took place between the Kuru hero and the Nishadas was so furious as to make the hair stand on end. Unvanquished in battle, the valiant son of Kunti defeated the Nishada king who proved an obstacle to the sacrifice. Having subjugated the son of Ekalavya, O king, the son of Indra, duly worshipped by the Nishadas, then proceeded towards the southern ocean.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनन्नु कूड पराजयगॊळिसि पुरुषर्षभ किरीटियु निषादराज एकलव्यन राज्यक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं चापि वशमानीय किरीटी पुरुषर्षभः।  
@@ -220,6 +260,11 @@ Bringing him under his sway the diadem-decked Arjuna, that foremost of men, proc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+एकलव्यन मगनु अवनन्नु आग युद्धद मूलकवे स्वागतिसिदनु. निषादनॊंदिगॆ अर्जुननु रोमांचकारी संग्रामवन्नु नडॆसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -241,6 +286,11 @@ Bringing him under his sway the diadem-decked Arjuna, that foremost of men, proc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग समरदल्लि सोलन्ने हॊंददिद्द वीर कौंतेयनु यज्ञक्कॆ विघ्नवन्नुंटुमाडलु तॊडगिद्द अवनन्नू कूड समरदल्लि गॆद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तमपि कौन्तेयः समरेष्वपराजितः ।  
@@ -260,6 +310,11 @@ Bringing him under his sway the diadem-decked Arjuna, that foremost of men, proc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! नैषादियन्नु गॆद्दु अवनिंद पूजिसल्पट्टु पाकशासनियु पुनः दक्षिणसमुद्रद तीरप्रदेशक्कॆ होदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -286,6 +341,11 @@ Bringing him under his sway the diadem-decked Arjuna, that foremost of men, proc
 In those regions battle took place between the diadem-decked hero and the Dravidas and Andhras and the fierce Mahishakas and the hillmen of Kolwa.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लियू कूड द्रविड, अंध्र, रौद्र, माहिषकरु मत्तु कोल्लगिरियवरॊंदिगॆ किरीटिय युद्धवु नडॆयितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि द्रविडैरान्ध्रै रौद्रैर्माहिषकैरपि ।  
@@ -310,6 +370,11 @@ In those regions battle took place between the diadem-decked hero and the Dravid
 <details><summary>Ganguli</summary>
 
 Subjugating those tribes without having to accomplish any fierce feats, Arjuna proceeded to the country of the Surashtras, his footsteps guided by the horse. Arrived at Gokarna, he repaired thence to Prabhasa.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुदुरॆय वशदल्लिये इद्द अवनु सौराष्ट्रदेशक्कॆ होदनु. अल्लिंद गोकर्ण मत्तु प्रभास क्षेत्रगळिगू होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -344,6 +409,11 @@ Subjugating those tribes without having to accomplish any fierce feats, Arjuna p
 Next he proceeded to the beautiful city of Dwaravati protected by the heroes of the Vrishni race. When the beautiful sacrificial horse of the Kuru king reached Dwaravati, the Yadava youths, used force against that foremost of steeds.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर कुरुराजन यज्ञद आ श्रीमंत कुदुरॆयु वृष्णिवीररिंद रक्षितवाद रम्य द्वारवतियन्नु तलुपितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो द्वारवतीं रम्यां वृष्णिवीराभिपालिताम् ॥ १३ ॥  
@@ -373,6 +443,11 @@ Next he proceeded to the beautiful city of Dwaravati protected by the heroes of 
 <details><summary>Ganguli</summary>
 
 King Ugrasena, however, soon went out and forbade those youths from doing what they meditated.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! यादव कुमाररु आ श्रेष्ठ कुदुरॆयन्नु कट्टिहाकलु मुंदॆबंदाग उग्रसेननु अवरन्नु तडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -407,6 +482,13 @@ King Ugrasena, however, soon went out and forbade those youths from doing what t
 <details><summary>Ganguli</summary>
 
 Then the ruler of the Vrishnis and the Andhakas, issuing out of his palace, with Vasudeva, the maternal uncle of Arjuna, in his company, cheerfully met the Kuru hero and received him with due rites. The two elderly chiefs honoured Arjuna duly. Obtaining their permission, the Kuru prince then proceeded to where the horse he followed, led him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग वृष्णि-अंधकर राजनु, किरीटिय सोदर माव वसुदेवनॊंदिगॆ पुरदिंद हॊरबंदनु.
+
+अवरिब्बरू ऒंदागि कुरुश्रेष्ठ भरतश्रेष्ठनन्नु विधिवत्तागि परम प्रीतिपूर्वकवागि सत्करिसिदरु. अनंतर अवरिब्बरिंद अनुमतियन्नु पडॆदु अर्जुननु कुदुरॆयु ऎल्लिगॆ होगुत्तित्तो अल्लिगॆ होदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -447,6 +529,11 @@ Then the ruler of the Vrishnis and the Andhakas, issuing out of his palace, with
 The sacrificial steed then proceeded along the coast of the western ocean and at last reached the country of the five waters which swelled with population and prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बळिक आ कुदुरॆयु समुद्रद पश्चिम तीरद देशदल्लि संचरिसि, क्रमेणवागि पंचनद प्रदेशक्कॆ बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः स पश्चिमं देशं समुद्रस्य तदा हयः।  
@@ -470,6 +557,11 @@ The sacrificial steed then proceeded along the coast of the western ocean and at
 <details><summary>Ganguli</summary>
 
 Thence, O king, the steed proceeded to the country of Gandharas. Arrived there, it wandered at will, followed by the son of Kunti.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौरव्य! गांधारदेशवन्नु प्रवेशिसि अल्लियू कूड कौंतेयनिंद हिंबालिसल्पट्ट आ कुदुरॆयु यथेच्छवागि संचरिसितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -499,6 +591,11 @@ Then occurred a fierce battle between the diadem-decked hero and the ruler of Ga
 [^g14_14_83_1_n1]: The name of the city was Suktimati.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अल्लि हिंदिन वैरवन्ने साधिसुत्तिद्द शकुनिय मग गांधारराजनॊडनॆ महात्म अर्जुनन युद्धवु नडॆयितु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो गान्धारराजेन युद्धमासीत् किरीटिनः।  
@@ -508,6 +605,11 @@ Then occurred a fierce battle between the diadem-decked hero and the ruler of Ga
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 फिर तो पूर्व वैरका अनुसरण करनेवाले गान्धारराज शकुनिपुत्रके साथ किरीटधारी अर्जुनका घोर युद्ध हुआ॥२०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अश्वमेधिकपर्वदल्लि अश्वानुसरण ऎन्नुव ऎंभत्नाल्कने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

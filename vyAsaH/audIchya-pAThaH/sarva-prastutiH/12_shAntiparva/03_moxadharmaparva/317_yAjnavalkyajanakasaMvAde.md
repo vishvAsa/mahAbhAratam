@@ -14,6 +14,11 @@ title_full = "317 विभिन्न अंगोंसे प्राणो
 
 विभिन्न अंगोंसे प्राणोंके उत्क्रमणका फल तथा मृत्युसूचक लक्षणोंका वर्णन और मृत्युको जीतनेका उपाय
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+विभिन्न अंगगळिंद प्राणवु होगुवुदर फलगळु (1-7); मृत्युसूचक लक्षणगळु (8-18); मृत्युवन्नु जयिसुव उपाय (19-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "317 विभिन्न अंगोंसे प्राणो
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+याज्ञवल्क्यनु हेळिदनु: “नृप! प्राणोत्क्रमणसमयदल्लि शरीरद याव याव भागगळिंद प्राणवु हॊरटरॆ ऎंतॆंतह गतियु दॊरॆयुवुन्नुवुदन्नु हेळुत्तेनॆ. एकाग्रचित्तनागि केळु. पादगळ मूलक प्राणोत्क्रमणवादरॆ विष्णुस्थानवु दॊरॆयुत्तदॆ ऎन्नुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -52,6 +62,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 <details><summary>Ganguli</summary>
 
 "Yajnavalkya said, I have already spoken to thee of the science of the Sankhyas. Listen now to me as I truly discourse on the science of the Yogins as heard and seen by me, O best of kings!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मॊणकालुगळ मूलक प्राणोत्क्रमणवादरॆ वसुगळ लोकवन्नु सेरुत्तारॆंदु नावु केळिद्देवॆ. मंडिगळ मूलक प्राणोत्क्रमणवाद महाभागरु साध्यर लोकगळन्नु पडॆयुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -79,6 +94,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुदद्वारद मूलक प्राणोत्क्रमणवादरॆ मित्रन स्थानवन्नु पडॆयुत्तारॆ. सॊंटदिंद प्राणवु हॊरटरॆ पृथ्वीलोकवन्नू मत्तु ऎरडू तॊडॆगळिंद प्राणोत्क्रमणवादरॆ प्रजापति लोकवन्नू पडॆयुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -111,6 +131,13 @@ _याज्ञवल्क्यजी कहते हैं—_ नरेश
 There is no knowledge that can compare with that of the Sankhyas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पार्श्वगळिंद प्राणहोदरॆ मरुत्तर लोकवन्नू, मूगिनिंद होदरॆ चंद्रलोकवन्नू, बाहुगळिंद होदरॆ इंद्रत्ववन्नू मत्तु ऎदॆयिंद प्राणोत्क्रमणवादरॆ रुद्रलोकवन्नू पडॆयुत्तारॆ. [^bmr_12_305_305_1]
+
+[^bmr_12_305_305_1]: नाभ्यामिंद्रत्वमेव च।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पार्श्वाभ्यां मरुतो देवान् नाभ्यामिन्द्रत्वमेव च।  
@@ -131,6 +158,11 @@ There is no knowledge that can compare with that of the Sankhyas.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+कुत्तिगॆयिंद प्राणवु होदरॆ आ ऋषिश्रेष्ठ नरन अनुत्तम लोकवन्नु पडॆदुकॊळ्ळुत्तानॆ. मुखदिंद प्राणवु होदरॆ विश्वेदेवर लोक मत्तु किविगळिंद प्राणवु होदरॆ दिक्कुगळ अधिदेवतॆगळ स्थानवन्नु सेरुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ग्रीवया तु मुनिश्रेष्ठं नरमाप्नोत्यनुत्तमम्।  
@@ -150,6 +182,11 @@ There is no knowledge that can compare with that of the Sankhyas.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूगिनिंद प्राणगळ उत्क्रमणवादरॆ वायुदेवतॆय, ऎरडू कण्णुगळिंद आदरॆ सूर्य, हुब्बुगळ मध्यॆ आदरॆ अश्विनी देवतॆगळु मत्तु हणॆयल्लि आदरॆ पितृगळ लोकगळन्नु सेरुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -177,6 +214,11 @@ There is no knowledge that can compare with that of the Sankhyas.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+मिथिलेश्वर! नॆत्तियिंद प्राणपरित्यागवादरॆ अंथवनु देवाग्रज विभु ब्रह्म लोकक्कॆ होगुत्तानॆ. इदो नानु प्राणगळ उत्क्रमणस्थानगळ कुरितु हेळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ब्रह्माणमाप्नोति विभुं मूर्ध्ना देवाग्रजं तथा।  
@@ -202,6 +244,11 @@ There is no knowledge that can compare with that of the Sankhyas.
 There is no puissance that compares with that of Yoga. These two ordain the same practices, and both are regarded as capable of leading to Emancipation. Those men that are not blest with intelligence regard the Sankhya and the Yoga systems to be different from each other. We, however, O king, look upon them as one and the same, according to the conclusion to which we have arrived (after study and reflection). That which the Yogins have in view is the very same which the Sankhyas also have in view. He who sees both the Sankhya and the Yoga systems to be one and the same is to be regarded as truly conversant with the topics or principles that ordain the universe. Know, O king, that the vital breaths and the senses are the chief means for practising Yoga. By only regulating those breaths and the senses, Yogins wander everywhere at their will. When the gross body is destroyed, Yogins endued with subtile bodies possessed of the eight Yoga attributes of Anima, Laghima, Prapti, etc., wander over the universe, enjoying (in that body) all kinds of felicities, O sinless one. The wise have, in the scriptures, spoken of Yoga as conferring eight kinds of puissance. They have spoken of Yoga as possessed of eight limbs.
 
 Indeed, O king, they have not spoken of any other kind of Yoga. It has been said that the practices of Yogins excellent as these are (for their results), are of two kinds. Those two kinds, according to the indications occurring in the scriptures, are practices endued with attributes and those freed from attributes. The concentration of the mind on the sixteen objects named, with simultaneous regulation of the breath, O king, is one kind. The concentration of the mind in such a way as to destroy all difference between the contemplator, the object contemplated, and the act of contemplation along with subjugation of the senses, is of another kind. The first kind of Yoga is said to be that possessed of attributes; the second kind is said to be that freed from attributes. Then, again, Regulation of the breath is Yoga with attributes. In Yoga without attributes, the mind, freed from its functions, should be fixed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ईग नानु मनीषिगळु हेळिरुव अमंगल अथवा मृत्युसूचक चिह्नॆगळन्नु वर्णिसुत्तेनॆ. इदु देहधारियु शरीरवन्नु त्यजिसलु केवल ऒंदु वर्षइरुवाग अवन ऎदिरु प्रकटगॊळ्ळुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -232,6 +279,11 @@ Only the regulation of the breath which is said to be endued with attributes sho
 Without doubt, one endued with tranquillity, of subdued senses, living in retirement, rejoicing in one's own self, and fully conversant with the import of the scriptures, should (regulating one's breath in these four and twenty ways) fix one's Soul (on the Supreme Soul). Dispelling the five faults of the five senses, viz., (withdrawing them from their objects of) sound, form, touch, taste, and scent, and dispelling those conditions called Pratibha and Apavarga, O ruler of the Mithilas, all the senses should be fixed upon the mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मॊदलु नोडिद्द अरुंधति मत्तु धृव नक्षत्रगळन्नु नोडलिक्कागद; मत्तु पूर्णचंद्र मंडल मत्तु दीपद शिखॆयु यार ऎडभागक्कॆ खंडिसि बीळुत्तदॆयो अंथवरु केवल ऒंदु वर्षदवरॆगे जीवितरागिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 योऽरुन्धतीं न पश्येत दृष्टपूर्वां कदाचन।  
@@ -258,6 +310,11 @@ Without doubt, one endued with tranquillity, of subdued senses, living in retire
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+पार्थिव! यार नॆरळु इन्नॊब्बरिगॆ काणुवुदिल्लवो अवर आयस्सु ऒंदे वर्ष उळिदिदॆ ऎंदु तिळियबेकु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -290,6 +347,11 @@ Without doubt, one endued with tranquillity, of subdued senses, living in retire
 The mind should then be fixed on Consciousness, O king, Consciousness should next be fixed on intelligence or Buddhi, and Buddhi, should then be fixed on Prakriti.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ अतियाद कांतियुक्तनागि मत्तु इन्नॊम्मॆ कांतिरहितनागि काणुवुदु, ऒम्मॆ अतियाद प्रज्ञॆ मत्तु इन्नॊम्मॆ प्रज्ञॆयिल्लदवनंतॆ तोरुवुदु, हागू प्रकृतियल्लि एरु-पेरुगळु कंडुबंदरॆ आ व्यक्तियु आरु तिंगळ ऒळगॆ मृत्युवन्नप्पुवुदन्नु सूचिसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अतिद्युतिरतिप्रज्ञा अप्रज्ञा चाद्युतिस्तथा ॥ ११ ॥  
@@ -315,6 +377,11 @@ The mind should then be fixed on Consciousness, O king, Consciousness should nex
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कप्पुवर्णदवरागिद्दरू बिळिचिकॊंडिरुव, देवतॆगळन्नु अनादरिसुव मत्तु ब्राह्मणरन्नु विरोधिसुववरू कूड अरु तिंगळिगिंत हॆच्चु समय जीवितरागिरलाररु. इदु ई लक्षणगळिंद सूचितगॊळ्ळुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -345,6 +412,13 @@ The mind should then be fixed on Consciousness, O king, Consciousness should nex
 <details><summary>Ganguli</summary>
 
 Thus merging these one after another, Yogins contemplate the Supreme Soul which is One, which is freed from Rajas, which is stainless, which is Immutable and Infinite and Pure and without defect, who is Eternal Purusha, who is unchangeable, who is Indivisible, who is without decay and death, who is everlasting, who transcends diminution, and which is Immutable Brahma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सूर्य मत्तु चंद्रमंडलगळु तुंडाद कुंबारन चक्रगळंतॆ काणुववनिगॆ एळु रात्रिगळल्लि मृत्युवॊदगुत्तदॆ. [^bmr_12_305_305_2]
+
+[^bmr_12_305_305_2]: ऊर्णनाभेर्यथा चक्रं (गीता प्रॆस्).
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -378,6 +452,11 @@ Thus merging these one after another, Yogins contemplate the Supreme Soul which 
 Listen now, O monarch, to the indications of one that is in Yoga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+यारिगॆ देवालयद सुगंधित वस्तुगळिंद शवद दुर्गंधद अनुभवववागुत्तदॆयो अवनु एळु रात्रिगळल्लि वृत्युवशनागुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शवगन्धमुपाघ्राति सुरभिं प्राप्य यो नरः ॥ १४ ॥  
@@ -405,6 +484,11 @@ Listen now, O monarch, to the indications of one that is in Yoga.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नराधिप! मूगु मत्तु किविगळु ओरयादरॆ, हल्लु मत्तु कण्णुगळ बण्णवु बदलादरॆ, मूर्छॆतप्पिदरॆ, शरीरवु तण्णगादरॆ, ऎडगण्णिनल्लि अकस्मात् कण्णीरु सुरियतॊडगिदरॆ, मत्तु नॆत्तियिंद हॊगॆयु हॊरटरॆ अवनिगॆ तत्कालदल्लिये मृत्युवॊदगुत्तदॆ. इवु तत्कालदल्लिये आगुव मृत्युविन सूचनॆगळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -444,6 +528,13 @@ All the indications of cheerful contentment that are his who is slumbering in co
 He is like a rock which is incapable of being moved in the slightest degree by ever a heavy downpour from the clouds. He is incapable of being moved by the din of conches and drums, or by songs or the sound of hundreds of musical instruments beat or blown together. Even this is the indication of one in Samadhi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ई मृत्युसूचक लक्षणगळन्नु तिळिदु मनस्सन्नु वशदल्लिट्टुकॊळ्ळुव साधकनु दिन-रात्रि परमात्मन ध्यानवन्नु माडबेकु मत्तु मृत्युविन कालवन्नु प्रतीक्षिसुत्तिरबेकु. [^bmr_12_305_305_3]
+
+[^bmr_12_305_305_3]: प्रेतता भवेत्।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतावन्ति त्वरिष्टानि विदित्वा मानवोऽऽत्मवान् ॥ १७ ॥  
@@ -478,6 +569,15 @@ He is like a rock which is incapable of being moved in the slightest degree by e
 As a man of cool courage and determination, while ascending a flight of steps with a vessel full of oil in his hands, does not spill even a drop of the liquid if frightened and threatened by persons armed with weapons even so the Yogin, when his mind has been concentrated and when he beholds the Supreme Soul in Samadhi, does not, in consequence of the entire stoppage of the functions of his senses at such a time, move in the slightest degree. Even these should be known to be the indication of the Yogin while he is in Samadhi. While in Samadhi, the Yogin beholds Brahma which is Supreme and Immutable, and which is situated like a blazing Effulgence in the midst of thick Darkness. It is by this means that he attains, after many years, to Emancipation after casting off this inanimate body.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मृत्युवु इष्टवागदिद्दरॆ मत्तु इन्नू ई जगत्तिनल्लि इरबेकॆंदादरॆ अंथवनु पूर्वोक्त रीतियल्लि पंचभूतविषयगळन्नु धारणॆमाडि पृथ्वी मॊदलादवुगळ मेलॆ विजयवन्नु साधिसि संपूर्ण गंध, रस मत्तु रूपगळे मॊदलाद विषयगळन्नु स्वाधीनगॊळिसिकॊळ्ळबेकु[^bmr_12_305_305_5]. हागॆ तन्न परम अंतरात्मनिंदले मृत्युवन्नु जयिसिकॊळ्ळबहुदु. [^bmr_12_305_305_4]
+
+[^bmr_12_305_305_5]: धारणॆयिंद पंचभूतगळ मेलॆ विजय अथवा अधिकारवन्नु पडॆदुकॊंडु योगियु जन्म-मुप्पु मत्तु मृत्यु मॊदलादवुगळन्नु गॆल्लबहुदु ऎंब विषयदल्लि ई सूत्रवू प्रमाणवन्नु नीडुत्तदॆ: पृथ्व्यप्तेजोऽनिलखे समुत्थिते पंचात्मके योगगुणे प्रवृत्ते।   न तस्य रोगो न चरा न मृत्युः प्राप्तस्य योगाग्निमयं शरीरम्।।   ध्यानयोगद साधनॆयन्नु माडुत्ता यावाग पृथ्वी, जल, तेज, वायु मत्तु आकाश – ई ऐदु महाभूतगळ मेलॆ साधकन अधिकारवुंटादाग मत्तु ई ऐदु महाभूतगळॊंदिगॆ संबंधवन्निट्टुकॊंडिरुव योगविषयक ऐदु सिद्धिगळु प्रकटवादाग आ समयदल्लि योगाग्निमय शरीरवु प्राप्तवागुत्तदॆ. अंथह शरीरदल्लि रोगवुंटागुवुदिल्ल. वृद्धाप्यवुंटागुवुदिल्ल मत्तु अवनिगॆ मृत्युवू आगुवुदिल्ल. अवन इष्टविल्लदे अवन शरीरवु नष्टवागुवुदिल्ल (योगदर्पण, 3:46,47) (गीता प्रॆस्).
+
+[^bmr_12_305_305_4]: धारयीत नराधिप।   (गीता प्रॆस्).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथास्य नेष्टं मरणं स्थातुमिच्छेदिमां क्रियाम्।  
@@ -499,6 +599,11 @@ As a man of cool courage and determination, while ascending a flight of steps wi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मनुजर्षभ! सांख्य मत्तु योगद अनुसार धारणपूर्वकवागि आत्मतत्त्वद ज्ञानवन्नु पडॆदुकॊंडु ध्यान योगद मूलक अंतरात्मनन्नु परमात्मनल्लिरिसुवुदरिंद योगियु मृत्युवन्नु गॆल्लुत्तानॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -525,6 +630,11 @@ As a man of cool courage and determination, while ascending a flight of steps wi
 Even this is what the eternal Sruti declares. This is called the Yoga of the Yogins. What else is it? Knowing it, they that are endued with wisdom regard themselves as crowned with success,--
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदरिंद अवनु अशुद्धचित्तदवरिगॆ दुर्लभवाद आ अक्षय, अजन्मा, अचल, अविकारी, पूर्ण, मत्तु कल्याणमय सनातन पदवन्नु पडॆयुत्तानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गच्छेत् प्राप्याक्षयं कृत्स्नमजन्म शिवमव्ययम्।  
@@ -534,6 +644,11 @@ Even this is what the eternal Sruti declares. This is called the Yoga of the Yog
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ऐसा करनेसे वह उस सनातन पदको प्राप्त करता है, जो अशुद्ध चित्तवाले पुरुषोंको दुर्लभ है तथा जो अक्षय, अजन्मा, अचल, अविकारी, पूर्ण एवं कल्याणमय है॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि याज्ञवल्क्यजनकसंवाद ऎन्नुव मुन्नूराऐदने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

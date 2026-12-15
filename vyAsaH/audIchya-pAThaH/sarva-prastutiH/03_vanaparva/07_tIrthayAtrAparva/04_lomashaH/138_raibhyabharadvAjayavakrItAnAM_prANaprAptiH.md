@@ -14,6 +14,11 @@ title_full = "138 अर्वावसुकी तपस्याके प्
 
 अर्वावसुकी तपस्याके प्रभावसे परावसुका ब्रह्महत्यासे मुक्त होना और रैभ्य, भरद्वाज तथा यवक्रीत आदिका पुनर्जीवित होना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अरावसु-परावसु इब्बरू राजा बृहद्युम्नन सत्रदल्लि वृतरागि भागवहिसिदुदु (1-2). ऒंदु रात्रि मनॆगॆ बरुवाग अरावसुवु जिंकॆयॆंदु तिळिदु रैभ्यनन्नु कॊंदुदु (3-6). तम्म परावसुविगॆ ब्रह्महत्यादोषद व्रतवन्नु नडॆसॆंदु अरावसुवु हेळि यागकार्यदल्लि तॊडगुवुदु (7-10). ब्रह्महत्यॆयन्नु पूरैसि सत्रक्कॆ हिंदिरुगिद परावसुवन्नु अरावसुवु तन्न तंदॆयन्नु कॊंद आरोपवन्नु हॊरिसि, सत्रदिंद बहिष्कार माडिदुदु (11-14). परावसुविगॆ मॆच्चि देवतॆगळु वरगळन्नित्तुदु (15-24).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "138 अर्वावसुकी तपस्याके प्
 <details><summary>Ganguli</summary>
 
 "Lomasa said, 'At that very time, the mighty king, Vrihadyumna, of high fortune, who was the Yajamana of Raivya, commenced a sacrifice.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “इदे समयदल्लि महाभाग रैभ्यन यजमान प्रतापवान् राजा बृहद्द्युम्ननु सत्रवन्नु कैगॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! इ�
 And the two sons of Raivya, Arvavasu and Paravasu, were engaged by that intelligent monarch, to assist him in the performance of the ceremony. And, O son of Kunti, taking the permission of their father, they two went to the sacrifice, while Raivya with Paravasu's wife remained in the hermitage. And it came to pass that one day, desirous of seeing his wife.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+धीमंत बृहद्द्युम्ननु रैभ्यन मक्कळाद अरावसु मत्तु परावसुगळिब्बरन्नू ऒट्टिगे सत्रदल्लि वृतरन्नागि तॆगॆदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तेन रैभ्यस्य वै पुत्रावर्वावसुपरावसू।  
@@ -89,6 +104,13 @@ And the two sons of Raivya, Arvavasu and Paravasu, were engaged by that intellig
 <details><summary>Ganguli</summary>
 
 Paravasu returned home alone. And he met his father in the wood, wrapped in the skin of a black antelope. And the night was far advanced and dark; and Paravasu, blinded by drowsiness in that deep wood, mistook his father for a straggling deer. And mistaking him for a deer, Paravasu, for the sake of personal safety, unintentionally killed his father.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! तंदॆय अनुमतियन्नु पडॆदु अवरिब्बरू अल्लिगॆ होदरु. आश्रमदल्लि रैभ्य मत्तु परावसुविन पत्नियरिद्दरु.
+
+अनंतर परावसुवु भेटियागलु ऒब्बने तन्न मनॆगॆ बरुवाग वनदल्लि कप्पु जिनवन्नु मुच्चिकॊंडिद्द तन्न तंदॆयन्नु कंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -126,6 +148,11 @@ Paravasu returned home alone. And he met his father in the wood, wrapped in the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग बहळ रात्रियागित्तु. रात्रि स्वल्पवे उळिदित्तु. निद्दॆगॆट्टु प्रयाणिसुत्तिद्द अवनु गहनवाद अरण्यदल्लि तन्न तंदॆयन्नु जिंकॆयॆंदु अंदुकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 जघन्यरात्रे निद्रान्धः सावशेषे तमस्यपि।  
@@ -145,6 +172,11 @@ Paravasu returned home alone. And he met his father in the wood, wrapped in the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जिंकॆयॆंदु तिळिदु अवनु तन्न तंदॆयन्नु, हागॆ माडबेकॆंदु बयसिरलिल्लदिद्दरू तन्न देहवन्नु उळिसिकॊळ्ळलु, कॊंदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -173,6 +205,15 @@ Paravasu returned home alone. And he met his father in the wood, wrapped in the 
 <details><summary>Ganguli</summary>
 
 Then, O son of Bharata, after performing the funeral rites (of his father), he returned to the sacrifice and there addressed his brother saying, 'Thou wilt never be able to perform this task unassisted.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनु अवन प्रेतकार्यगळॆल्लवन्नू माडि पुनः सत्रक्कॆ हिंदिरुगि तन्न तम्मनिगॆ हेळिदनु:
+
+“ई कर्मवन्नु नीनॊब्बने पूरैसलु ऎंदू शक्तनल्ल. नानादरो जिंकॆयॆंदु तिळिदु तंदॆयन्नु कॊंदॆ.
+
+आदुदरिंद ब्रह्महत्यादोषद व्रतवन्नु नीनु नडॆसिदरॆ ऒळ्ळॆयदु. मुने! नानॊब्बने ई कार्यवन्नु मुगिसलु समर्थनागिद्देनॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -214,6 +255,11 @@ Then, O son of Bharata, after performing the funeral rites (of his father), he r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अर्वावसुवु हेळिदनु: “हागादरॆ नीने ई धीमंत बृहद्द्युम्नन सत्रवन्नु पूरैसु. नानु निन्न परवागि नियतेंद्रियनागिद्दु ब्रह्महत्यॆय प्रायश्चित्तवन्नु माडिकॊळ्ळुत्तेनॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 करोतु वै भवान् सत्रं बृहद्‌‌द्युम्नस्य धीमतः।  
@@ -248,6 +294,15 @@ _अर्वावसु बोले—_ भाई! आप परम बुद
 I again, have killed our father, mistaking him for a deer. O brother, for me do thou observe a vow, prescribed in the case of killing a Brahmana. O Muni, I shall be able to perform this work (sacrifice), without any assistant.' Arvavasu said, 'Do thou then thyself officiate at this sacrifice of the gifted Vrihadyumna; and for thee will I, bringing my senses under perfect control, observe the vow prescribed in the case of slaying a Brahmana.'
 
 "Lomasa said, 'Having observed the vow relative to the killing of a Brahmana, the sage Arvavasu came back to the sacrifice. Seeing his brother arrive, Paravasu, in accents choked with malice, addressed Vrihadyumna, saying, 'O king, see that this slayer of a Brahmana enter not into thy sacrifice, nor look at it. Even by a glance, the killer of a Brahmana can, without doubt, do thee harm.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “युधिष्ठिर! अवन ब्रह्महत्यॆय व्रतवन्नु पूरैसि मुनि अरावसुवु पुनः सत्रक्कॆ होदनु.
+
+तन्न तम्मनन्नु नोडिद परावसुवु अल्लिये परिषत्तिनल्लि कुळितिद्द बृहद्द्युम्ननिगॆ ई मातुगळन्नाडिदनु:
+
+“ई ब्रह्म हंतकनिगॆ निन्न यज्ञवन्नु नोडलु ऒळगॆ बिडबेड! ब्रह्महत्यादोषियु ऒंदु कडॆगण्णिन नोटदिंदले निन्नन्नु पीडिसबल्ल ऎन्नुवुदरल्लि संशयविल्ल.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -297,6 +352,11 @@ _लोमशजी कहते हैं—_ युधिष्ठिर! अ�
 O lord of men, immediately on hearing this, the king ordered his attendants (to turn out Arvavasu). O king, on being driven out by the king's attendants, and repeatedly addressed by them--'O slayer of a Brahmana--Arvavasu more than once cried, 'It is not I that have killed a Brahmana.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग अरावसुवु “ई ब्रह्महत्यॆयन्नु माडिद्दुदु नानल्ल।  ” ऎंदु पुनः पुनः कूगि हेळुत्तिद्दरू अवनन्नु राजन सेवकरु ऎळॆदु हॊरहाकिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तच्छ्रुत्वैव तदा राजा प्रेष्यानाह स विट्‌पते।  
@@ -336,6 +396,11 @@ _लोमशजी कहते हैं—_ प्रजानाथ! पर�
 <details><summary>Ganguli</summary>
 
 Not did he own that he had observed the vow for his own sake. He said that his brother had committed the sin, and that he had freed him therefrom.' Having said this in anger, and being reprimanded by the attendants, the Brahmana sage of austere penances, retired in silence into the woods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनु ब्रह्महत्याप्रायश्चित्तवन्नु तनगागि माडिल्लवॆंदू ब्रह्महत्यॆयन्नु स्वयं अवनु माडिल्लवॆंदु हेळिदरू यारू अदन्नु स्वीकरिसलिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -432,6 +497,11 @@ There betaking himself to the severest penances, the great Brahmana sought the p
 "Lomasa said, 'The celestials, O king, were well pleased with Arvavasu for his acts. And they made him engaged as the chief priest in the sacrifice (of Vrihadyumna), and Paravasu to be dismissed from it. Then Agni and the other celestials (of their own accord) bestowed boons on Arvavasu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! अरावसुविन कृत्यदिंद देवतॆगळु संप्रीतरादरु. अवरु अरावसुवन्नु मुख्य पुरोहितनन्नागि नियोजिसि परावसुवन्नु हॊरहाकिदरु. आग अग्निय मुखंडत्वदल्लि देवतॆगळु अवनिगॆ वरगळन्नित्तरु. अवनादरू तन्न तंदॆयु मेलेळुवंतॆ वरवन्नु केळिकॊंडनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रीतास्तस्याभवन् देवाः कर्मणार्वावसोर्नृप ॥ १९ ॥  
@@ -472,6 +542,11 @@ _लोमशजी कहते हैं—_ राजन्! अर्वा�
 <details><summary>Ganguli</summary>
 
 And they also prayed that his father might be restored to life.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हागॆये तन्न अण्णनु तंदॆयन्नु वधिसिदुदन्नु मरॆतु तप्पिल्लदंतागुवंतॆ मत्तु भरद्वाज-यवक्रि इब्बरू मेलेळुवंतॆ केळिकॊंडनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -534,6 +609,13 @@ He further prayed that his brother might be absolved from his sin; that his fath
 Thereat, O Yudhishthira, all of these persons regained their life.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! आग ऎल्लरू ऎद्दु काणिसिकॊंडरु. आग यवक्रियु अग्नियन्नु मुंदिट्टुकॊंडिद्द देवतॆगळिगॆ हेळिदनु:
+
+“अमरोत्तमरे! नानु ब्रह्मनन्नु कलितिद्दॆ मत्तु व्रतगळन्नु आचरिसिद्दॆ. हागिद्दरू कलितिद्द तपस्वि रैभ्यनु तन्न आ विधियिंद नन्नन्नु कॆळगुरुळिसलु हेगॆ शक्तनाद?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः प्रादुर्बभूवुस्ते सर्व एव युधिष्ठिर।  
@@ -582,6 +664,11 @@ Thereat, O Yudhishthira, all of these persons regained their life.
 Yavakri now addressed Agni and the other deities, saying, 'I had obtained a knowledge of all the Vedas, and also practised penances. How came it then, O chiefs of the immortals, that Raivya succeeded in killing me in that way?' Thereupon the gods said, 'O Yavakri, never act again as those have done. What thou askest about is quite possible, for thou hast learnt the Vedas without exertion, and without the help of a preceptor. But this man (Raivya) bearing various troubles, had satisfied his preceptor by his conduct, and obtained (from the latter) the excellent Vedas through great exertions and in a long time.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+देवतॆगळु हेळिदरु: “मुनि यवक्रि! नीनु हेगॆ मातन्नाडुत्तीयो हागॆ माडबेड. नीनु हिंदॆ गुरुविल्लदे वेदगळन्नु सुलभ मार्गदल्लि कलितॆ. आदरॆ रैभ्यनु गुरुवन्नु तन्न कॆलसगळिंद तृप्तिपडिसि कष्टदल्लि बहळ दीर्घ कालदल्लि अनुत्तम ब्रह्मनन्नु कलितुकॊंडनु.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मैवं कृथा यवक्रीत यथा वदसि वै मुने।  
@@ -624,6 +711,11 @@ _देवताओंने कहा—_ मुनि यवक्रीत! �
 "Lomasa said, 'Having said this to Yavakri, and restored all those to life, the celestials with Indra at their head, ascended to heaven.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+लोमशनु हेळिदनु: “हीगॆ अग्नियन्नु मुंदिट्टुकॊंडु बंदिद्द देवतॆगळु यवक्रिगॆ हेळि अवरॆल्लरन्नू जीवंतगॊळिसि पुनः देवलोकक्कॆ तॆरळिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यवक्रीतमथोक्त्वैवं देवाः साग्निपुरोगमाः ।  
@@ -656,6 +748,13 @@ _लोमशजी कहते हैं—_ राजन्! अग्नि 
 Here, O Yudhishthira, is the sacred hermitage of that sage embellished with trees bearing blossoms and fruits at all seasons. O tiger among kings, dwelling at this spot, thou wilt be delivered from all thy sins.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदु सदा फलपुष्पगळ मरगळन्नुळ्ळ अवन आ पुण्य आश्रम. राजशार्दूल! इल्लि उळिदुकॊळ्ळुवुदरिंद नीनु सर्वपापगळिंद मुक्तिहॊंदुवॆ[^bmr_03_139_139_1].”
+
+[^bmr_03_139_139_1]: महाभारतदल्लिरुव यवक्रीतन कुरिताद ई कथॆयन्नु आधरिसि गिरीश् कार्नाड् अवरु कन्नडदल्लि “अग्नि मत्तु मळॆ” ऎंब नाटकवन्नु रचिसिद्दारॆ. ई नाटकद आधारद मेलॆ “अग्निवर्ष” ऎन्नुव हिंदी चित्रपटवू इदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमस्तस्य पुण्योऽयं सदापुष्पफलद्रुमः ।  
@@ -665,6 +764,11 @@ Here, O Yudhishthira, is the sacred hermitage of that sage embellished with tree
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 नृपश्रेष्ठ! यह उन्हीं रैभ्यमुनिका पवित्र आश्रम है। यहाँके वृक्ष सदा फूल और फलोंसे लदे रहते हैं। यहाँ एक रात निवास करके तुम सब पापोंसे छूट जाओगे॥२८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि लोमशतीर्थयात्रॆयल्लि यवक्रीतोपख्यानदल्लि नूरामूवत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

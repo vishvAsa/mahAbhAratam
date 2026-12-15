@@ -20,6 +20,11 @@ title_full = "095 दक्ष प्रजापतिसे लेकर प�
 
 दक्ष प्रजापतिसे लेकर पूरुवंश, भरतवंश एवं पाण्डुवंशकी परम्पराका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+जनमेजयनु तन्न संपूर्ण वंशावळियन्नु वर्णिसलु वैशंपायननल्लि केळिकॊळ्ळुवुदु (1-5). दक्षनिंद पूरुविनवरॆगिन वंशावळि (6-10). पूरुविनिंद भरतनवरॆगिन वंशावळि (11-29). भरतनिंद कुरुविनवरॆगिन वंशावळि (30-40). कुरुविनिंद शंतनुविनवरॆगिन वंशावळि (41-50). शंतनुविनिंद जनमेजयन मग अश्वमेधदत्तनवरॆगिन वंशावळि (51-96).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "095 दक्ष प्रजापतिसे लेकर प�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “विप्र! नन्न पूर्वजर महा मूल मत्तु ई वंशदल्लि आद उदार राजर कुरितु निन्निंद केळिदॆनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -62,6 +72,11 @@ _जनमेजय बोले—_ ब्रह्मन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदरॆ ननगॆ प्रियवाद ई आख्यानवन्नु संक्षिप्तवागिये हेळिद्दीयॆ. आदुदरिंद नीनु विस्तारवागि अदे दिव्य कथॆयन्नु प्रजापति मनुविनिंद प्रारंभिसि हेळबेकॆंदु बयसुत्तेनॆ. आ सद्धर्म गुण महात्म, उत्तम अभिवृद्धि मत्तु अवर पुण्य वंशावळियन्नु केळलु यारिगॆ तानॆ इष्टवागुवुदिल्ल?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 किंतु लघ्वर्थसंयुक्तं प्रियाख्यानं न मामति।  
@@ -83,6 +98,11 @@ _जनमेजय बोले—_ ब्रह्मन्! मैंने �
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+गुणप्रभाववीर्यज, सत्वोत्साहवंत, मूरू लोकगळल्लि यशस्विगळाद, अवर अमृतस्वादसम्मितवाद कथॆयन्नु ऎष्टु केळिदरू ननगॆ तृप्तियायितॆंदॆनिसुवुदिल्ल.”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -134,6 +154,11 @@ _जनमेजय बोले—_ ब्रह्मन्! मैंने �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “राजन्! हिंदॆ द्वैपायननिंद नानु केळिद निन्न संपूर्ण शुभ वंशावळियन्नु हेळुत्तेनॆ. केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 शृणु राजन् पुरा सम्यङ्‌मया द्वैपायनाच्छ्रुतम्।  
@@ -163,6 +188,11 @@ _वैशम्पायनजीने कहा—_ राजन्! पू�
 "Vaisampayana said, 'Hear then, O monarch, as I recite in full the auspicious account of thy own race just as I had heard it from Dwaipayana before.
 
 "Daksha begat Aditi, and Aditi begat Vivaswat, and Vivaswat begat Manu, and Manu begat Ha and Ha begat Pururavas. And Pururavas begat Ayus, and Ayus begat Nahusha, and Nahusha begat Yayati. And Yayati had two wives, viz., Devayani, the daughter of Usanas, and Sarmishtha the daughter of Vrishaparvan.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+दक्षनिंद अदिति. अदितियिंद विवस्वत. विवस्वतनिंद मनु. मनुविनिंद इल. इलनिंद पुरूरव. पुरूरवनिंद आयुस्. आयुसनिंद नहुष. नहुषनिंद ययाति. ययातिगॆ ईर्वरु पत्नियरु. उशनसन पुत्रि देवयानि मत्तु वृषपर्वन मगळु शर्मिष्ठॆ. इल्लि ऒंदु श्लोकविदॆ. यदु मत्तु तुर्वसु देवयानियल्लि मत्तु द्रुह्यु, अनु मत्तु पूरु वार्षपर्वणी शर्मिष्ठॆयल्लि जनिसिदरु. यदुविनिंद यादवरादरु. पूरुविंद पौरवरादरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -253,6 +283,11 @@ Here occurs a sloka regarding (Yayati's) descendants, 'Devayani gave birth to Ya
 <details><summary>Ganguli</summary>
 
 And Puru had a wife of the name of Kausalya, on whom he begat a son named Janamejaya who performed three horse-sacrifices and a sacrifice called Viswajit. And then he entered into the woods.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+पूरुविन पत्नि कौसल्या. अवळल्लि अवनु जनमेजयनन्नु पडॆदनु. अवनु मूरु अश्वमेध यज्ञगळन्नु माडिदनु. विश्वजित् यज्ञवन्नु माडि अवनु वनवन्नु प्रवेशिसिदनु. जनमेजयनु माधवी अनंता ऎन्नुववळन्नु मदुवॆयादनु. अवरल्लि प्राचिन्वतनु जनिसिदनु. अवनु सूर्योदयवागुव वरॆगॆ पूर्वदिशॆयन्नु गॆद्दनु. आदुदरिंद अवन हॆसरु प्राचिन्वत.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -363,6 +398,11 @@ And Sanyati married Varangi, the daughter of Drishadwata and begat upon her a so
 <details><summary>Ganguli</summary>
 
 And Ahayanti married Bhanumati, the daughter of Kritavirya and begat upon her a son named Sarvabhauma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राचिन्वतनु अश्मकियन्नु विवाहवादनु. अवळल्लि संयातियु जनिसिदनु. संयातियु दृशद्वतन मगळु वरांगी ऎन्नुववळन्नु विवाहवादनु. अवरल्लि अहंपतियु जनिसिदनु. अहंपतियु कृतवीर्यन मगळु भानुमतियन्नु विवाहवादनु. अवळल्लि सार्वभौमनु जनिसिदनु. सार्वभौमनु कैकेयी सुनंदा ऎन्नुववळन्नु गॆद्दु अपहरिसि मदुवॆयादनु. अवरल्लि जयत्सेननु जनिसिदनु. जयत्सेननु विदर्भद सुश्रवळन्नु विवाहवादनु. अवळल्लि अर्चिननु जनिसिदनु. अर्चिननु विदर्भद इन्नॊब्ब स्त्री मर्यादळन्नु विवाहवादनु. अवरल्लि महाभौमनु जनिसिदनु. महाभौमनु प्रसेनजितन मगळु सुज्ञळन्नु मदुवॆयादनु. अवळल्लि अयुतनायियु जनिसिदनु. अवनु अयुत मनुष्यमेध यागवन्नु नडॆसिदनु. आदुदरिंद अवन हॆसरु अयुतनायियॆंदायितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -516,6 +556,11 @@ And Mahabhauma married Suyajna, the daughter of Prasenajit. And of her was born 
 And Ayutanayi took for a wife Kama, the daughter of Prithusravas. And by her was born a son named Akrodhana, who took to wife Karambha, the daughter of the king of Kalinga.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अयुतनायियु पृतुश्रवन मगळु भासळन्नु विवाहवादनु. अवळल्लि अक्रोधननु जनिसिदनु. अक्रोधननु कळिंगद करंदुवन्नु मदुवॆयागि अवळल्लि देवतिथियन्नु पडॆदनु. देवतिथियु विदेहद मर्यादळन्नु मदुवॆयादनु, मत्तु अवळल्लि ऋचनु जनिसिदनु. ऋचनु अंगदेशद सुदेवळन्नु विवाहवादनु. अवळल्लि ऋक्षनु जनिसिदनु. ऋक्षनु तक्षकन मगळु ज्वालाळन्नु मदुवॆयागि, अवळल्लि मतिनार ऎन्नुववन तंदॆयादनु. सरस्वती तीरदल्लि मतिनारनु हन्नॆरडु वर्षगळ दीर्घ सत्रवन्नु नडॆसिदनु. सत्रवु मुगिदाग, सरस्वतियु बंदु अवनन्नु तन्न पतियन्नागि वरिसिदळु. अवळल्लि तंसुवु जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयुतनायी खलु पृथुश्रवसो दुहितरमुपयेमे कामां नाम । तस्यामस्य जज्ञे अक्रोधनः ॥ २१ ॥
@@ -662,6 +707,11 @@ And Riksha married Jwala, the daughter of Takshaka, and he begat upon her a son 
 "Tansu was born of Saraswati by Matinara. And Tansu himself begat a son named Ilina on his wife, the princess Kalingi.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इल्लि मत्तॆ अनुवंशवायितु. मतिनारनिंद सरस्वतियल्लि तंसुवु जनिसिदनु. तंसुवु कालिंदियल्लि इलिननॆन्नुव पुत्रनन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रानुवंशश्लोको भवति—  
@@ -693,6 +743,11 @@ And Riksha married Jwala, the daughter of Takshaka, and he begat upon her a son 
 <details><summary>Ganguli</summary>
 
 "Ilina begat on his wife Rathantari five sons, of whom Dushmanta was the eldest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इलिननु रथंतरियल्लि दुःषंतने मॊदलाद ऐवरु पुत्ररन्नु पडॆदनु. दुःषंतनु विश्वामित्रन मगळु शकुंतलॆयन्नु विवाहवादनु. अवरल्लि भरतनु हुट्टिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -751,6 +806,11 @@ Here occurs two slokas about (Dushmanta's) descendants.
 "The mother is but the sheath of flesh in which the father begets the son. Indeed the father himself is the son. Therefore, O Dushmanta, support thy son and insult not Sakuntala. O god among men, the father himself becoming the son rescueth himself from hell. Sakuntala hath truly said that thou art the author of this child's being.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदर कुरितु ऒंदु श्लोकविदॆ. “तायियु तंदॆय जननि. मगनु यारिंद जनिसिदनो अवने तंदॆ. दुःषंत! निन्न पुत्रनन्नु स्वीकरिसि परिपालिसु. शकुंतलॆयन्नु तिरस्करिसबेड. नरदेव! रेतुविनिंद उत्पन्न पुत्रनु यमक्षयदिंद उद्धरिसुत्तानॆ. ई गर्भवन्नु इत्तवनु नीने. शकुंतलॆयु सत्यवन्ने नुडिदिद्दाळॆ.” आदुदरिंद अवन हॆसरु भरतनॆंदायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रानुवंशश्लोकौ भवतः—  
@@ -800,6 +860,11 @@ Here occurs two slokas about (Dushmanta's) descendants.
 <details><summary>Ganguli</summary>
 
 And Bharata married Sunanda, the daughter of Sarvasena, the king of Kasi, and begat upon her the son named Bhumanyu.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतनु काशिय सार्वसेनन मगळु सुनंदळन्नु विवाहवादनु. अवळल्लि भुमन्युवु जनिसिदनु. भुमन्युवु दाशार्हर जया ऎन्नुववळन्नु मदुवॆयादनु. अवळल्लि सुहोत्रनु जनिसिदनु. सुहोत्रनु इक्ष्वाकुवंशद सुवर्णा ऎन्नुववळन्नु विवाहवादनु. अवळल्लि हस्तियु जनिसिदनु. अवने ई हस्तिनापुरवन्नु कट्टिदनु. अवनिंदले इदु हस्तिनापुरवॆनिसिकॊंडितु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -869,6 +934,11 @@ And he begat upon her a son Suhotra who married Suvarna, the daughter of Ikshvak
 <details><summary>Ganguli</summary>
 
 And Hasti married Yasodhara, the princess of Trigarta.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हस्तियु त्रिगर्ती यशोधरॆयन्नु विवाहवादनु. अवळल्लि विकुंठननु जनिसिदनु. विकुंठननु दाशार्हि सुदेवळन्नु मदुवॆयादनु. अवळल्लि अजमीढनु जनिसिदनु. अजमीढनु २४ साविर पुत्ररन्नु कैकेयि, नाग, गंधर्वि, विमला मत्तु ऋक्षरिंद पडॆदनु. अवरल्लि प्रतियॊब्बरू राजरादरु. अवरल्लि संवरणनु वंशवन्नु मुंदुवरॆसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1058,6 +1128,11 @@ And he begat on her a son named Viduratha, who took to wife Supriya, the daughte
 And of her was born a son named Parikshit, who took for his wife Suvasa, the daughter of the Vahudas, and begat upon her a son named Bhimasena.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+संवरणनु विवस्वतन मगळु तपतियन्नु विवाहवादनु. अवळल्लि कुरुवु जनिसिदनु. कुरुवु दाशार्हि शुभांगियन्नु मदुवॆयादनु. अवळल्लि विदुरथनन्नु पडॆदनु. विदुरथनु माधवि संप्रियळन्नु मदुवॆयागि अवळल्लि अरुग्वतनन्नु पडॆदनु. अरुग्वतनु मगध देशद अमृताळन्नु विवाहवादनु. अवळल्लि भीमसेननु जनिसिदनु. भीमसेननु केकयद सुकुमारियन्नु मदुवॆयागि अवळल्लि पर्यश्रवसनन्नु पडॆदनु. अवनन्नु प्रतीप ऎंदू करॆयुत्तारॆ. प्रतीपनु शिबि देशद सुनंदळन्नु विवाहवादनु. अवळल्लि देवापि, शंतनु मत्तु बाह्लीकरन्नु पडॆदनु. देवापियु बाल्यदल्लिये अरण्यवन्नु सेरिदनु. शंतनुवु राजनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परिक्षित् खलु बाहुदामुपयेमे सुयशां नाम । तस्यामस्य जज्ञे भीमसेनः ॥ ४२ ॥
@@ -1163,6 +1238,11 @@ And Santanu became king.
 Here occurs a sloka in respect of Santanu.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इदक्कॆ ऒंदु श्लोकविदॆ: “अवनु तन्न कैयिंद मुट्टिद प्रतियॊब्ब वृद्धनू सुखवन्नु अनुभविसिदनु मत्तु पुनः युवकनादनु. आदुदरिंद अवनन्नु शंतनु ऎंदु करॆदरु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अत्रानुवंशश्लोको भवति—  
@@ -1188,6 +1268,11 @@ Here occurs a sloka in respect of Santanu.
 "Those old men that were touched by this monarch not only felt an indescribable sensation of pleasure but also became restored to youth. Therefore, this monarch was called Santanu.
 
 "And Santanu married Ganga, who bore him a son Devavrata who was afterwards called Bhishma.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शंतनुवु गंगॆ भागीरथियन्नु विवाहवादनु. अवळल्लि देवव्रतनु जनिसिदनु. अवनन्नु भीष्म ऎंदु करॆदरु. तन्न तंदॆगॆ प्रियवादद्दन्नु माडलोसुग भीष्मनु तायि सत्यवतियन्नु करॆतंदु अवनिगॆ मदुवॆमाडिसिदनु. अवळन्नु गंधकाली ऎंदू करॆयुत्तिद्दरु. अवळु कन्यॆयागिरुवागले पराशरनिंद द्वैपायननिगॆ जन्मवित्तिद्दळु. अवळु शंतनुविनिंद ईर्वरु पुत्ररन्नु पडॆदळु: चित्रांगद मत्तु विचित्रवीर्य.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1275,6 +1360,11 @@ And in her maidenhood she had a son by Parasara, named Dwaipayana.
 <details><summary>Ganguli</summary>
 
 And upon her Santanu begat two other sons named Chitrangada and Vichitravirya. And before they attained to majority, Chitrangada had been slain by the Gandharvas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि चित्रांगदनु यौवन प्राप्तियागुवुदरॊळगे गंधर्वनोर्वनिंद हतनादनु. नंतर विचित्रवीर्यनु राजनादनु. विचित्रवीर्यनु काशिराज मत्तु अवन पत्नि कौशल्यळ पुत्रियरीर्वरन्नु विवाहवादनु: अंबिका मत्तु अंबालिका. विचित्रवीर्यनु मक्कळिल्लदॆये तीरिकॊंडनु. दौःषंतन ई वंशावळियु निंतुहोगुत्तदॆयो ऎंदु सत्यवतियु चिंतिसतॊडगिदळु. अवळु ऋषि द्वैपायननन्नु नॆनपिसिकॊंडळु. अवनु अवळ ऎदिरु बंदु “एनु माडलि?” ऎंदनु. “निन्न तम्म विचित्रवीर्यनु मक्कळिल्लदॆये तीरिकॊंडिद्दानॆ. अवन पत्नियरल्लि अवन मक्कळ तंदॆयागु!”. “हागॆये आगलि!” ऎंदु अवनु मूवरु मक्कळ तंदॆयादनु: धृतराष्ट्र, पांडु मत्तु विदुर.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1427,6 +1517,11 @@ Dwaipayana, consenting to this, begat three children, viz., Dhritarashtra, Pandu
 King Dhritarashtra had a hundred sons by his wife, Gandhari in consequence of the boon granted by Dwaipayana. And amongst those hundred sons of Dhritarashtra, four became celebrated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवरल्लि धृतराष्ट्रनु द्वैपायनन वरदानदिंद गांधारियल्लि नूरु पुत्ररन्नु पडॆदनु. धृतराष्ट्रन आ पुत्ररल्लि नाल्वरु प्रधानरागिद्दरु: दुर्योधन, दुःशाशन, विकर्ण मत्तु चित्रसेन. पाडुविगॆ इब्बरु पत्नियरिद्दरु: स्त्री रत्नराद कुंती मत्तु माद्री.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र धृतराष्ट्रस्य राज्ञः पुत्रशतं बभूव गान्धार्यां वरदानाद् द्वैपायनस्य॥५६॥
@@ -1503,6 +1598,11 @@ Seeing the deer in that attitude, he killed it with his arrows, before its desir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+ऒम्मॆ पांडुवु मृगबेटॆगॆंदु होदाग अल्लि जिंकॆगळ रूपदल्लि संभोगमाडुत्तिद्द ऋषिगळन्नु कंडनु. गंडु जिंकॆयु हॆण्णु जिंकॆय मेलॆ हारि तन्न काम सुखवन्नु तीरिसिकॊळ्ळुत्तिरुवागले अवनु बाणवन्नु बिट्टनु. बाणदिंद गायगॊंड अवनु पांडुविगॆ हेळिदनु: “धर्मदल्लि नडॆयुत्तिद्द कामरसवन्नु अरितिद्दवनाद नीनु नानु कामरसवन्नु हॊंदि तृप्तनागुवुदरॊळगे नन्नन्नु हॊडॆद कारण नीनू कूड नन्न परिस्ठितियल्लिरुवाग तक्षणवे कामरसवन्नु हॊंदुवुदरॊळगे पंचभूतगळ वशनागुत्तीयॆ!”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अथ पाण्डुर्मृगयां चरन्‌ मैथुनगतमृषिमपश्यन्मृग्यां वर्तमानम् । तथैवाद्भुतमनासादितकामरसमतृप्तं च बाणेनाजघान ॥ ५९ ॥
@@ -1549,6 +1649,11 @@ But I have heard that for the childless there are no regions hereafter.'
 Therefore, he solicited Kunti to have offspring raised for him. And Kunti said, 'Let it be', So she raised up offspring. By Dharma she had Yudhishthira; by Maruta, Bhima: and by Sakra, Arjuna. And Pandu, well-pleased with her, said, 'This thy co-wife is also childless. Therefore, cause her also to bear children.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विवर्णरूपि पांडुवु शाप परिहारार्थवागि तन्न पत्नियरन्नु कूडलिल्ल. अवनु हेळिदनु: “नन्न चापल्यदिंदले इदन्नु पडॆदिद्देनॆ. मत्तु मक्कळिल्लदवनिगॆ याव लोकवू दॊरॆयुवुदिल्ल ऎंदु केळिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स्वचापल्यादिदं प्राप्तवानहं शृणोमि च नानपत्यस्य लोकाः सन्तीति। सा त्वं मदर्थे पुत्रानुत्पादयेति कुन्तीमुवाच। सा तथोक्ता पुत्रानुत्पादयामास। धर्माद् युधिष्ठिरं मारुताद् भीमसेनं शक्रादर्जुनमिति॥६१॥
@@ -1578,6 +1683,11 @@ Therefore, he solicited Kunti to have offspring raised for him. And Kunti said, 
 <details><summary>Ganguli</summary>
 
 Kunti saying, 'So be it,' imparted unto Madri the mantra of invocation.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ननगोस्कर मक्कळन्नु पडॆ!””ऎंदु अवनु कुंतिगॆ हेळिदनु. आग अवळु अल्लि पुत्ररन्नु पडॆदळु: धर्मनिंद युधिष्ठिर, वायुविनिंद भीमसेन, मत्तु शक्रनिंद अर्जुन. संतोषगॊंड पांडुवु हेळिदनु: “निन्न सपत्निगॆ मक्कळिल्ल. आ साध्वियल्लियू मक्कळागलि!” “हागॆये आगलि!” ऎंदु कुंतियु हेळिदळु. नंतर माद्रियल्लि अश्विनियरिंद नकुल-सहदेवरु हुट्टिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1635,6 +1745,11 @@ And on Madri were raised by the twin Aswins, the twins Nakula and Sahadeva.
 And (one day) Pandu, beholding Madri decked with ornaments, had his desire kindled. And, as soon as he touched her, he died. Madri ascended the funeral pyre with her lord.
 
 And she said unto Kunti, 'Let these twins of mine be brought up by thee with affection.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ऒळ्ळॆ अलंकृतळाद माद्रियन्नु नोडिद पांडुवु भावुकनागि अवळन्नु मुट्टुत्तिद्दंतॆये विदेहत्ववन्नु हॊंदिदनु. माद्रियु अवन चितॆयन्नेरिदळु. अवळु कुंतिगॆ हेळिदळु: “आर्यॆयाद नीनु ई अवळि मक्कळन्नु सरियागि नोडिको!”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1790,6 +1905,11 @@ Then Dhritarashtra sent them, by an act of deception to Varanavata, and they wen
 There an endeavour was made to burn them to death; but it proved abortive owing to the warning counsels of Vidura.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर तापसिगळु कुंतिय सहित पंचपांडवरन्नु हस्तिनापुरक्कॆ करॆतंदु भीष्म मत्तु विदुररिगॆ ऒप्पिसिदरु. अवरु अरगिनमनॆयल्लि सुट्टु होगुत्तारॆंदिद्दाग विदुरन सूचनॆयिंद हागॆ आगलिल्ल. नंतर हिडिंबनन्नु संहरिसि एकचक्रक्कॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्रापि जतुगृहे दग्धुं समारब्धा न शकिता विदुरमन्त्रितेनेति ॥ ७१ ॥
@@ -1839,6 +1959,11 @@ After that the Pandavas slew Hidimva, and then they went to a town called Ekacha
 <details><summary>Ganguli</summary>
 
 There also they slew a Rakshasa of the name of Vaka and then went to Panchala.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+एकचक्रदल्लि बक ऎन्नुव राक्षसनन्नु कॊंदु अल्लिंद पांचालनगरिगॆ बंदरु. अल्लि द्रौपदियन्नु भार्यॆयन्नागि गॆद्दु कुशलरागि तम्म नगरिगॆ हिंदिरुगिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1892,6 +2017,11 @@ And there obtaining Draupadi for a wife they returned to Hastinapura. And there 
 And Yudhishthira begat Prativindhya; Bhima, Sutasoma; Arjuna, Srutakriti; Nakula, Satanika; and Sahadeva, Srutakarman.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवळल्लि पुत्ररादरु: युधिष्ठिरनिंद प्रतिविंध्य, वृकोदरनिंद सुतसोम, अर्जुननिंद श्रुतकीर्ति, नकुलनिंद शतानीक, मत्तु सहदेवनिंद श्रुतकर्म.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कुशलिनः पुत्रांश्चोत्पादयामासुः। प्रतिविन्ध्यं युधिष्ठिरः, सुतसोमं वृकोदरः, श्रुतकीर्तिमर्जुनः, शतानीकं नकुलः, श्रुतकर्माणं सहदेव इति॥७५॥
@@ -1914,6 +2044,13 @@ And Yudhishthira begat Prativindhya; Bhima, Sutasoma; Arjuna, Srutakriti; Nakula
 <details><summary>Ganguli</summary>
 
 Besides these, Yudhishthira, having obtained for his wife Devika, the daughter of Govasana of the Saivya tribe, in a self-choice ceremony, begat upon her a son named Yaudheya. And Bhima also obtaining for a wife Valandhara, the daughter of the king of Kasi, offered his own prowess as dower and begat upon her a son named Sarvaga.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु शैब्य गोवासनन देवकि ऎंब हॆसरिन कन्यॆयन्नु स्वयंवरदल्लि गॆद्दनु. अवळल्लि यौधेय ऎंब हॆसरिन पुत्रनन्नु पडॆदनु.
+
+भीमसेननु काशिय बलधरा ऎंब हॆसरिनवळन्नु वीर्यशुल्कवागि पडॆदु मदुवॆयादनु. अवळल्लि सर्वग ऎंब हॆसरिन पुत्रनन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -1948,6 +2085,11 @@ Besides these, Yudhishthira, having obtained for his wife Devika, the daughter o
 And Arjuna also, repairing to Dwaravati, brought away by force Subhadra. the sweet-speeched sister of Vasudeva, and returned in happiness to Hastinapura. And he begat upon her a son named Abhimanyu endued with all accomplishments and dear to Vasudeva himself.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अर्जुननु द्वारवतिगॆ होगि वासुदेवन भगिनि सुभद्रॆयन्नु विवाहवादनु. अवळल्लि अभिमन्यु ऎन्नुव पुत्रनन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अर्जुनः खलु द्वारवतीं गत्वा भगिनीं वासुदेवस्य सुभद्रां भद्रभाषिणीं भार्यामुदावहत्। स्वविषयं चाभ्याजगाम कुशली। तस्यां पुत्रमभिमन्युमतीव गुणसम्पन्नं दयितं वासुदेवस्याजनयत्॥७८॥
@@ -1975,6 +2117,11 @@ And Arjuna also, repairing to Dwaravati, brought away by force Subhadra. the swe
 <details><summary>Ganguli</summary>
 
 And Nakula obtaining for his wife Karenumati, the princess of Chedi, begat upon her a son named Niramitra.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नकुलनु चैद्यदेशद करेणुवति ऎन्नुववळन्नु मदुवॆयादनु. अवळल्लि निरमित्र ऎन्नुव मगनन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2006,6 +2153,11 @@ And Nakula obtaining for his wife Karenumati, the princess of Chedi, begat upon 
 And Sahadeva also married Vijaya, the daughter of Dyutimat, the king of Madra, obtaining her in a self-choice ceremony and begat upon her a son named Suhotra.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सहदेवनु माद्रि विजयळन्नु स्वयंवरदल्लि गॆद्दु मदुवॆयादनु. अवळल्लि सुहोत्र ऎन्नुव पुत्रनन्नु पडॆदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सहदेवोऽपि माद्रीमेव स्वयंवरे विजयां नामोपयेमे मद्रराजस्य द्युतिमतो दुहितरम्। तस्यां पुत्रमजनयत् सुहोत्रं नाम॥८०॥
@@ -2033,6 +2185,11 @@ And Sahadeva also married Vijaya, the daughter of Dyutimat, the king of Madra, o
 <details><summary>Ganguli</summary>
 
 And Bhimasena had some time before begat upon Hidimva a son named Ghatotkacha. These are the eleven sons of the Pandavas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भिमसेननु मॊदले राक्षसि हिडिंबियल्लि घटोत्कच ऎंब पुत्रनन्नु पडॆदिद्दनु. इवरॆल्लरू पांडवर हन्नॊंदु पुत्ररु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2091,6 +2248,11 @@ Amongst them all, Abhimanyu was the perpetuator of the family.
 He married Uttara, the daughter of Virata, who brought forth a dead child whom Kunti took up on her lap at the command of Vasudeva who said, 'I will revive this child of six months.' And though born before time, having been burnt by the fire of (Aswatthaman's weapon) and, therefore, deprived of strength and energy he was revived by Vasudeva and endued with strength, energy and prowess.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अभिमन्युवु विराटन मगळु उत्तरॆयन्नु विवाहवादनु. अवळल्लि अवनु सत्तिद्द मगनन्नु पडॆदनु. पुरुषोत्तम वासुदेवनु “ई आरुतिंगळ गर्भवन्नु नानु बदुकिसुत्तेनॆ पृथाळु अवनन्नु तन्न बाहुगळल्लि तॆगॆदुकॊळ्ळलि!” ऎंदु हेळिदनु. अवनन्नु बदुकिसि हेळिदनु: “परिक्षीणवागुत्तिद्द कुलदल्लि हुट्टिदुदरिंद इवनु परिक्षितनॆंदागलि!””ऎंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स विराटस्य दुहितरमुपयेमे उत्तरां नाम। तस्यामस्य परासुर्गर्भोऽभवत्। तमुत्सङ्गेन प्रतिजग्राह पृथा नियोगात् पुरुषोत्तमस्य वासुदेवस्य, षाण्मासिकं गर्भमहमेनं जीवयिष्यामीति॥८३॥
@@ -2113,6 +2275,11 @@ He married Uttara, the daughter of Virata, who brought forth a dead child whom K
 <details><summary>Ganguli</summary>
 
 And after reviving him, Vasudeva said, 'Because this child hath been born in an extinct race, therefore, he shall be called Parikshit'. And Parikshit married Madravati, thy mother, O king, and thou art born to her, O Janamejaya!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परिक्षितनु माद्रवति ऎन्नुववळन्नु विवाहवादनु. अवळल्लि जनमेजयनन्नु पडॆदनु. जनमेजयनिगॆ वपुष्टमॆयल्लि ईर्वरु पुत्ररु जनिसिदरु: शतानीक मत्तु शंकु. शतानीकनु वैदेहियन्नु मदुवॆयादनु. अवळल्लि पुत्र अश्वमेधदत्तनु जनिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2176,6 +2343,11 @@ Thou hast also begotten two sons on thy wife Vapushtama, named Satanika and Sank
 <details><summary>Ganguli</summary>
 
 This excellent, virtue-increasing, and sacred history should ever be listened to by vow-observing Brahmanas, by Kshatriyas devoted to the practices of their order and ready to protect their subjects; by Vaisyas with attention, and by Sudras with reverence, whose chief occupation is to wait upon the three other orders.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+ई रीति पुरुवंश मत्तु पांडव वंशगळ कीर्तनॆयिदॆ. ई पुरुवंशावळियन्नु केळिदवरु सर्वपापगळिंदलू विमुक्तरागुत्तारॆ.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -2267,6 +2439,11 @@ This holy history of Bharata hath been composed by the sacred and illustrious Vy
 
 इस विषयमें यह श्लोक प्रसिद्ध है—  
 ‘यह महाभारत वेदोंके समान पवित्र, उत्तम तथा धन, यश और आयुकी प्राप्ति करानेवाला है। मनको वशमें रखनेवाले साधु पुरुषोंको सदैव इसका श्रवण करना चाहिये’॥९०॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आदिपर्वदल्लि संभव पर्वदल्लि पुरुवंशानुकीर्तनदल्लि तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

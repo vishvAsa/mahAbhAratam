@@ -20,6 +20,11 @@ title_full = "217 अर्जुनका प्रभासतीर्थम�
 
 अर्जुनका प्रभासतीर्थमें श्रीकृष्णसे मिलना और उन्हींके साथ उनका रैवतक पर्वत एवं द्वारकापुरीमें आना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+प्रभासदल्लि कृष्णनन्नु भेटियादुदु (1-4). ऒट्टिगे वनविहार, भोजन, मनोरंजनॆगळन्नु गैदु, अर्जुनन्नु द्वारकॆगॆ करॆदुकॊंडु होदुदु, कृष्णन भवनदल्लि अर्जुनन वास (5-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "217 अर्जुनका प्रभासतीर्थम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नंतर आ अमित विक्रमनु पश्चिमदिक्किनल्लिद्द ऎल्ल पुण्य तीर्थ प्रदेशगळिगॆ भेटियित्तनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -60,6 +70,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+पश्चिम समुद्रदल्लि याव्याव तीर्थ स्थानगळिवॆयो अवॆल्लवक्कू होगि अवनु प्रभासक्कॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समुद्रे पश्चिमे यानि तीर्थान्यायतनानि च।  
@@ -81,6 +96,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मधुसूदननु अपराजित बीभत्सुवु तीर्थयात्रॆ माडुत्ता प्रभासदेशवन्नु तलुपिद्दानॆ ऎन्नुवुदन्नु केळिदनु.
+
+कौंतेयनिगॆ तिळियदंतॆये माधवनु अल्लिगॆ होदनु मत्तु पुनः प्रभासदल्लि कृष्ण पांडवर अन्योन्य दर्शनवायितु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -104,6 +126,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अवरु अन्योन्यरन्नु आलंगिसिदरु मत्तु कुशलवन्नु विचारिसिदरु. नर-नारायण ऋषिगळागिद्द आ प्रिय सखरु वनदल्लि कुळितुकॊंडरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तावन्योन्यं समाश्लिष्य पृष्ट्‌वा च कुशलं वने।  
@@ -124,6 +151,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+नंतर वासुदेवनु अर्जुनन कुरितु केळिदनु: “पांडव! नीनु याव कारणक्कागि तीर्थयात्रॆ माडुत्तिद्दीयॆ?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततोऽर्जुनं वासुदेवस्तां चर्यां पर्यपृच्छत।  
@@ -143,6 +175,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+आग अर्जुननु नडॆदुदॆल्लवन्नू यथावत्तागि हेळिदनु. अदन्नु केळि प्रभु वार्ष्णेयनु अदु सरियॆंदु हेळिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -170,6 +207,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+प्रभासदल्लि कृष्ण-पांडवरु मनबंदंतॆ विहरिसिदरु. अवरु उळियलु रैवत पर्वतक्कॆ होदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तौ विहृत्य यथाकामं प्रभासे कृष्णपाण्डवौ।  
@@ -189,6 +231,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कृष्णन वचनदंतॆ मॊदले आ पर्वतवन्नु जनरु समलंकरिसि भोजनवन्नु एर्पडिसिद्दरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -225,6 +272,13 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 "Vaisampayana said, 'Then Arjuna of immeasurable prowess saw, one after another, all the sacred waters and other holy places that were on the shores of the western ocean. Vibhatsu reached the sacred spot called Prabhasa. When the invisible Arjuna arrived at that sacred and delightful region, the slayer of Madhu (Krishna) heard of it. Madhava soon went there to see his friend, the son of Kunti. Krishna and Arjuna met together and embracing each other enquired after each other's welfare. Those dear friends, who were none else than the Rishis Nara and Narayana of old, sat down. Vasudeva asked Arjuna about his travels, saying, 'Why, O Pandava art thou wandering over the earth, beholding all the sacred waters and other holy places?' Then Arjuna told him everything that had happened. Hearing everything, that mighty hero of Vrishni's race said, 'This is as it should be.' And Krishna and Arjuna having sported as they liked, for some time at Prabhasa, went to the Raivataka mountain to pass some days there. Before they arrived at Raivataka, that mountain had, at the command of Krishna been well-adorned by many artificers. Much food also had, at Krishna's command, been collected there. Enjoying everything that had been collected there for him, Arjuna sat with Vasudeva to see the performances of the actors and the dancers. Then the high-souled Pandava, dismissing them all with proper respect, laid himself down on a well-adorned and excellent bed.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पांडवनु अवॆल्लवन्नू स्वीकरिसि आनंदिसिदनु. मत्तु वासुदेवन सहित नटनर्तकरन्नू नोडिदनु.
+
+अवरॆल्लरन्नू प्रशंसिसि बीळ्कॊट्टु महाद्युति पांडवनु सिंगरिसिद दिव्य शयनवन्नु सेरिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रतिगृह्यार्जुनः सर्वमुपभुज्य च पाण्डवः।  
@@ -253,6 +307,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 As the strong-armed one lay on that excellent bed, he described unto Krishna everything about the sacred waters, the lakes and the mountains, the rivers and the forests he had seen.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अवनु सात्वतनिगॆ तानु कंड तीर्थगळ, पर्वतगळ, नदिगळ मत्तु वनगळ कुरितु हेळिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तत्र महाबाहुः शयानः शयने शुभे।  
@@ -277,6 +336,11 @@ As the strong-armed one lay on that excellent bed, he described unto Krishna eve
 <details><summary>Ganguli</summary>
 
 While he was speaking of these, stretched upon that celestial bed, sleep, O Janamejaya, stole upon him.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! ई कथॆगळन्नॆल्ला हेळुत्तिरुवागले निद्रॆयु कौंतेयनन्नु स्वर्गसम्मित लोकक्कॆ करॆदुकॊंडु होयितु. बॆळगागुत्तले आ अनघनु मधुर गीत, वीणॆय नाद, मत्तु मंगल स्तुतिगळिगॆ ऎच्चॆत्तनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +388,11 @@ While he was speaking of these, stretched upon that celestial bed, sleep, O Jana
 He rose in the morning, awakened, by sweet songs and melodious notes of the Vina (guitar) and the panegyrics and benedictions of the bards. After he had gone through the necessary acts and ceremonies, he was affectionately accosted by him of the Vrishni race. Riding upon a golden car, the hero then set out for Dwaraka, the capital of the Yadavas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवश्यकार्यगळन्नु मुगिसि वार्ष्णेयनिंद अभिनंदितनागि कांचनांग रथदल्लि द्वारकॆगॆ होदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स कृत्वावश्यकार्याणि वार्ष्णेयेनाभिनन्दितः ।  
@@ -354,6 +423,11 @@ He rose in the morning, awakened, by sweet songs and melodious notes of the Vina
 And, O Janamejaya, for honouring the son of Kunti, the city of Dwaraka, was well-adorned, even all the gardens and houses within it. The citizens of Dwaraka, desirous of beholding the son of Kunti, began to pour eagerly into the public thoroughfares by hundreds of thousands.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+जनमेजय! कुंतीसुतन गौरवार्थवागि द्वारकॆयन्नु गुडिसि सेरि चॆन्नागि अलंकरिसलागित्तु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अलंकृता द्वारका तु बभूव जनमेजय।  
@@ -379,6 +453,11 @@ And, O Janamejaya, for honouring the son of Kunti, the city of Dwaraka, was well
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+द्वारकावासि जनरु कौंतेयनन्नु नोडलॆंदु राज मार्गदल्लि नूरारु सहस्रारु संख्यॆगळल्लि सेरिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 दिदृक्षन्तश्च कौन्तेयं द्वारकावासिनो जनाः।  
@@ -402,6 +481,11 @@ And, O Janamejaya, for honouring the son of Kunti, the city of Dwaraka, was well
 <details><summary>Ganguli</summary>
 
 In the public squares and thoroughfares, hundreds and thousands of women, mixing with the men, swelled the great crowd of the Bhojas, the Vrishnis, and the Andhakas, that had collected there.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि भोज, वृष्णि, अंधकरु मत्तु अवर स्त्रीयर नूरारु सहस्रारु संख्यॆगळ महा समावेशवित्तु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -429,6 +513,11 @@ In the public squares and thoroughfares, hundreds and thousands of women, mixing
 Arjuna was welcomed with respect by all the sons of Bhojas, the Vrishnis, and the Andhakas. And he, in his turn, worshipped those that deserved his worship, receiving their blessings. The hero was welcomed with affectionate reception by all the young men of the Yadava tribe.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भोज, वृष्णि, अंधकात्मजरिंद सत्कृतनागि, अभिवादिसुववरन्नु अभिवादिसि सर्वरिगू संतसवन्नु तंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तथा सत्कृतः सर्वैर्भोजवृष्ण्यन्धकात्मजैः।  
@@ -448,6 +537,11 @@ Arjuna was welcomed with respect by all the sons of Bhojas, the Vrishnis, and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+कुमार सर्वरू आ वीरनन्नु सत्कारदिंद अभिवादिसिदरु. समान वयस्करु ऎल्लरू पुनः पुनः आलंगिसिदरु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -474,6 +568,11 @@ Arjuna was welcomed with respect by all the sons of Bhojas, the Vrishnis, and th
 He repeatedly embraced all that were equal to him in age. Wending then to the delightful mansion of Krishna that was filled with gems and every article of enjoyment, he took up his abode there with Krishna for many days.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु रत्न भोज्य समावृत कृष्णन भवनदल्लि कृष्णनॊडनॆ बहळष्टु रात्रिगळु तंगिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृष्णस्य भवने रम्ये रत्नभोज्यसमावृते।  
@@ -483,6 +582,13 @@ He repeatedly embraced all that were equal to him in age. Wending then to the de
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 इसके बाद नाना प्रकारके रत्न तथा भाँति-भाँतिके भोज्यपदार्थोंसे भरपूर श्रीकृष्णके रमणीय भवनमें उन्होंने श्रीकृष्णके साथ ही अनेक रात्रियोंतक निवास किया॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्वदल्लि अर्जुनद्वारकागमन ऎन्नुव इन्नूराहत्तनॆय अध्यायवु.  
+इदु श्रीमहाभारतद आदिपर्वदल्लि अर्जुनवनवासपर्ववु.  
+इदूवरॆगिन ऒट्टु महापर्वगळु-0/18, उपपर्वगळु-16/100, अध्यायगळु-210/1995, श्लोकगळु-6713/73784.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

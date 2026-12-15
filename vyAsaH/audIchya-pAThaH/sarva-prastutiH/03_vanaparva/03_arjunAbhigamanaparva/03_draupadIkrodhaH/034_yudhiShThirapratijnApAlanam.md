@@ -22,6 +22,11 @@ title_full = "034 धर्म और नीतिकी बात कहते 
 
 धर्म और नीतिकी बात कहते हुए युधिष्ठिरकी अपनी प्रतिज्ञाके पालनरूप धर्मपर ही डटे रहनेकी घोषणा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीमन मातिगॆ बेसत्तु, दुःखितागि युधिष्ठिरनु तानु धृतराष्ट्रन मक्कळिंद राज्यवन्नु पडॆयुव इच्छॆयिंद जूजिन दाळगळन्नु हिडिदनॆंदु मत्तु शकुनिय मेलिन कोपदिंदले जूजन्नु मुंदुवरॆसिदुदॆंदु हेळुवुदु (1-6). पुनः द्यूतक्कॆ बंदाग माडिकॊंड ऒप्पंदवन्नु ईग हेगॆ मुरियबहुदु ऎंदु प्रश्निसुवुदु (7-14). ऒप्पंदवन्नु माडिकॊळ्ळुव मॊदले नीनु ई पौरुषद मातन्नु एकॆ आडलिल्ल, नन्न कैगळन्नु एकॆ सुडलिल्लवॆंदु बीमनन्नु केळुवुदु (15-16). कालक्कॆ कायबेकॆंदु हेळुवुदु (17-21).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -83,6 +88,11 @@ _वैशम्पायनजी कहते हैं—_ जनमेजय
 I cannot reproach thee for thy torturing me thus by piercing me with thy arrowy words. From my folly alone hath this calamity come against you.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “भारत! निन्न मातुगळु नन्नन्नु चुच्चुत्तिवॆ मत्तु काडुत्तिवॆ ऎन्नुवुदु निस्संशयवागियु सत्य. निन्न कडुमातुगळिगॆ नानु निन्नन्नु जवाब्धारनॆंदु तिळियुवुदिल्ल याकॆंदरॆ नन्न तप्पिनिंदागिये निनगॆ ई व्यसनवु बंदिरुवुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 असंशयं भारत सत्यमेतद्  
@@ -115,6 +125,11 @@ _युधिष्ठिर बोले—_ भरतकुलनन्दन!
 <details><summary>Ganguli</summary>
 
 I sought to cast the dice desiring to snatch from Dhritarashtra's son his kingdom with the sovereignty. It was therefore that, that cunning gambler--Suvala's son--played against me on behalf of Suyodhana.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नानु धृतराष्ट्रन मक्कळिंद राज्य मत्तु राष्ट्रवन्नु पडॆयुव इच्छॆयिंद जूजिन दाळगळन्नु हिडिदॆ. आदरॆ सुबलन मग शकुनियु सुयोधनन परवागि नन्न ऎदुराळियागि आडि मोसमाडिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -151,6 +166,11 @@ I sought to cast the dice desiring to snatch from Dhritarashtra's son his kingdo
 Sakuni, a native of the hilly country, is exceedingly artful. Casting the dice in the presence of the assembly, unacquainted as I am with artifices of any kind, he vanquished me artfully. It is, therefore, O Bhimasena, that we have been overwhelmed with this calamity. Beholding the dice favourable to the wishes of Sakuni in odds and evens, I could have controlled my mind.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ महामायि, पर्वतप्रदेशदल्लि वासिसुव शकुनियु सभॆयल्लि जूजिन दाळगळन्नु ऎसॆदु मायॆयन्ने तिळियद नन्नॊडनॆ मायॆयन्नु बळसिदनु. भीमसेन! आग नानु अवन कपटतनवन्नु कंडु कुपितनादॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 महामायः शकुनिः पर्वतीयः  
@@ -185,6 +205,11 @@ Sakuni, a native of the hilly country, is exceedingly artful. Casting the dice i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सरियिरलि, बॆसॆयिरलि दाळगळु शकुनियु बयसिदंतॆ बीळुत्तिवॆ ऎंदु नोडिदागलादरू नानु नन्नन्नु नियंत्रिसिकॊळ्ळबहुदागित्तु. आदरॆ कोपवु मनुष्यन आलोचनॆयन्नु कॊल्लुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -233,6 +258,11 @@ Sakuni, a native of the hilly country, is exceedingly artful. Casting the dice i
 Anger, however, driveth off a person's patience.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+तम्म! पौरुष, मान मत्तु वीर्यवु कडॆयुत्तिरुवाग तन्नन्नु तानु नियंत्रिसिकॊळ्ळलु साध्यवागुवुदिल्ल. भीमसेन! निन्न मातुगळन्नु नानु अल्लगळॆयुवुदिल्ल. अदु हागॆये आगबेकॆंदिद्दितु ऎंदु तिळियुत्तेनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यन्तुं नात्मा शक्यते पौरुषेण  
@@ -262,6 +292,11 @@ Anger, however, driveth off a person's patience.
 O child, the mind cannot be kept under control when it is influenced by hauteur, vanity, or pride. I do not reproach thee, O Bhimasena, for the words thou usest. I only regard that what hath befallen us was pre-ordained. When king Duryodhana, the son of Dhritarashtra, coveting our kingdom, plunged us into misery and even slavery, then, O Bhima, it was Draupadi that rescued us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राज धृतराष्ट्रन मगनु नम्मिंद राज्यवन्नु कसिदुकॊळ्ळुव हठ माडिद्दुदरिंद नमगॆ ई कष्टवु बंदॊदगिदॆ. भीमसेन! अदरिंद द्रौपदियु नम्मन्नु पारुमाडुव वरॆगॆ नमगॆ दासत्ववु बंदितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स नो राजा धृतराष्ट्रस्य पुत्रो  
@@ -289,6 +324,11 @@ O child, the mind cannot be kept under control when it is influenced by hauteur,
 <details><summary>Ganguli</summary>
 
 When summoned again to the assembly for playing once more, thou knowest as well as Arjuna what Dhritarashtra's son told me, in the presence of all the Bharatas, regarding the stake for which we were to play.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नावु पुनः द्यूतक्कॆ सभॆगॆ बंदाग धृतराष्टन मगनु ननगॆ एनु हेळिद ऎन्नुवुदन्नु नीनु मत्तु धनंजय इब्बरू तिळिदिद्दीरि. मत्तु दाळद ऒंदु ऎसॆतक्कॆ पणवागि एनन्नु इडबेकु ऎन्नुवुदन्नु अल्लि सेरिद्द भारतरू केळिसिकॊंडरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +364,11 @@ When summoned again to the assembly for playing once more, thou knowest as well 
 <details><summary>Ganguli</summary>
 
 His words were, O prince Ajatsatru, (if vanquished), thou shalt have with all thy brothers, to dwell, to the knowledge of all men, for twelve years in the forest of thy choice, passing the thirteenth year in secrecy.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+“अजातशत्रु! राजपुत्र! हन्नॆरडु वर्षगळु निनगिष्टबंदहागॆ वनदल्लि ऎल्लरिगू तिळियुव रीतियल्लि वासिसुत्तीयॆ. अदर नंतर ऒंदु वर्ष यारिगू तिळियदंतॆ गूढवागि मरॆमाडिकॊंडु ऎल्ल सहोदररॊंदिगॆ वासिसुत्तीयॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -364,6 +409,11 @@ His words were, O prince Ajatsatru, (if vanquished), thou shalt have with all th
 <details><summary>Ganguli</summary>
 
 If during the latter period, the spies of the Bharatas, hearing of thee, succeed in discovering thee, thou shalt have again to live in the forest for the same period, passing once more the last year in secrecy. Reflecting upon this, pledge thyself to it. As regards myself, I promise truly in this assembly of the Kurus, that if thou canst pass this time confounding my spies and undiscovered by them, then, O Bharata, this kingdom of the five rivers is once more thine.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+नीनु हीगॆ वासिसुत्तिरुवाग आ वर्षदल्लि भारतर गूढचाररु निन्न कुरितु केळिदरॆ मत्तु गुरुतिसिदरॆ नीनु अष्टे वर्षगळु पुनः अदे रीतियल्लि वासिसुत्तीयॆ. पार्थ! निश्चयवागि ई रीति भरवसॆयन्नु नीडु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -411,6 +461,11 @@ If during the latter period, the spies of the Bharatas, hearing of thee, succeed
 We also, O Bharata, if vanquished by thee, shall, all of us, abandoning all our wealth, pass the same period, according to the same rules.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! भारत! आ समयदल्लि निन्नन्नु हुडुकलिक्कागदिद्दरॆ मत्तु नम्मवरन्नु नीनु मोसमाडिदरॆ, ई कुरुसंसदियल्लि सत्यवन्नु हेळुत्तिद्देनॆ ई ऐदुनदिगळु निन्नदागुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चरेश्चेन्नोऽविदितः कालमेतं  
@@ -450,6 +505,11 @@ We also, O Bharata, if vanquished by thee, shall, all of us, abandoning all our 
 Thus addressed by the prince, I replied unto him in the midst of all the Kurus, 'So be it!' The wretched game then commenced. We were vanquished and have been exiled.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+निन्निंद नावु सोलिसल्पट्टरॆ, नावू कूड, ऎल्ल सहोदररू, भोगगळन्नु तॊरॆदु अष्टॊंदु समय पुरद हॊरगॆ वासिसुत्तेवॆ.” हीगॆंदु राजनु कुरुगळ मध्यदल्लि हेळिदाग नानु “हागॆये आगलि!” ऎंदिद्दॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 वयं चैतद् भारत सर्व एव  
@@ -482,6 +542,11 @@ Thus addressed by the prince, I replied unto him in the midst of all the Kurus, 
 <details><summary>Ganguli</summary>
 
 It is for this that we are wandering miserably over different woody regions abounding with discomfort.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि आग अत्यंत मोसद आटवु आरंभवायितु. नावु सोतॆवु मत्तु नावॆल्लरू काडिगॆ हॊरटॆवु. ईग नावु कृच्छरागि कृच्छरूपदल्लि वन-देशगळल्लि सुत्ताडुत्तिद्देवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -520,6 +585,11 @@ Suyodhana, however, still dissatisfied, gave himself up to anger, and urged the 
 Having entered into such an agreement in the presence of all good men, who dareth break it for the sake of a kingdom on earth? For a respectable person, I think, even death itself is lighter than the acquisition of sovereignty by an act of transgression.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सुयोधननू शांतियन्नु बयसुत्तिल्ल. अवनु तन्न सिट्टिगॆ सिलुकि तुंबा तप्पन्नु माडुत्तानॆ. अवनु सर्व कुरुगळन्नू तन्नवरन्नागि माडिकॊंडिद्दानॆ मत्तु अवन वशदल्लिरुववरु अवनन्ने अनुसरिसुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सुयोधनश्चापि न शान्तिमिच्छन्  
@@ -554,6 +624,11 @@ Having entered into such an agreement in the presence of all good men, who daret
 At the time of the play, thou hadst desired to burn my hands. Thou wert prevented by Arjuna, and accordingly didst only squeeze thy own hands. If thou couldst do what thou hadst desired, could this calamity befall us? Conscious of thy prowess, why didst thou not, O Bhima, say so before we entered into such an agreement?
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+सत्यवंतर सम्मुखदल्लि ऒप्पिकॊंड ऒप्पंदवन्नु राज्यक्कोस्कर यारुताने मुरियुत्तारॆ? धर्मवन्नु उपक्रमिसि भूमियन्नु आळुवुदु आर्यरिगॆ मरणक्किंत हॆच्चिनदु ऎंदु तिळिदिद्देनॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तं संधिमास्थाय सतां सकाशे  
@@ -581,6 +656,13 @@ At the time of the play, thou hadst desired to burn my hands. Thou wert prevente
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+द्यूतद समयदल्लि नीनु ऒंदु वीरकर्मवन्ने माडलु मुंदागिद्दॆ. परिघोपमवाद निन्न बाहुगळन्नु मुट्टिकॊंडु नन्न कैगळन्नु सुडलु निश्चयिसिद्दॆ. अर्जुननु तडॆदिद्दुदरिंद नन्न कैगळन्नु सुडलिल्ल. भीम! नीनु नन्न कैगळन्नु सुट्टिद्दरॆ याव दुष्कृतवागुत्तित्तु?
+
+ऒप्पंदवन्नु माडिकॊळ्ळुव मॊदले नीनु ई रीतिय पौरुषद मातन्नु एकॆ हेळलिल्ल? ईग निनगॆ इदक्कॆ समय दॊरकिदॆ. आदरॆ तुंबा तडवायितु. निन्न समयवन्नु कळॆदुकॊंड नीनु ईग नन्नन्नु निंदिसुत्तिद्दीया?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -627,6 +709,11 @@ At the time of the play, thou hadst desired to burn my hands. Thou wert prevente
 Overwhelmed with the consequence of our pledge, and the time itself having passed, what is the use of thy addressing me these harsh words? O Bhima, this is my great grief that we could not do anything even beholding Draupadi persecuted in that way. My heart burneth as if I have drunk some poisonous liquid.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीमसेन! विषद रुचियन्नु तिळिद नावॆल्लरू नोडुत्तिरुवागले याज्ञसेनियन्नु ऎळॆदाडिदरु मत्तु अदन्नु नोडियू नावु शांतरागिद्दॆवु ऎन्नुवुदे ननगॆ अत्यंत दुःखवन्नु नीडुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 भूयोऽपि दुःखं मम भीमसेन  
@@ -664,6 +751,11 @@ Overwhelmed with the consequence of our pledge, and the time itself having passe
 <details><summary>Ganguli</summary>
 
 Having, however, given that pledge in the midst of the Kuru heroes, I am unable to violate it now. Wait, O Bhima, for the return of our better days, like the scatterer of seeds waiting for the harvest.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भरतप्रवीर! इंदु नावु एनु माडलू शक्यरिल्ल. बीजबित्तिदवनु बॆळॆगॆ हेगॆ कायुत्तानो हागॆ कुरुवीरर मध्यदल्लि हेळिदंतॆ माडि नावु सुखोदयद कालवन्नु प्रतीक्षिसोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -705,6 +797,11 @@ Having, however, given that pledge in the midst of the Kuru heroes, I am unable 
 When one that hath been first injured, succeedeth in revenging himself upon his foe at a time when the latter's enmity hath borne fruit and flowers, he is regarded to have accomplished a great thing by his prowess. Such a brave person earneth undying fame. Such a man obtaineth great prosperity.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हिंदॆ शत्रुविन वंचनॆयिंद वंचितनाद वीरनु वैरियु पुष्प-फलगळिंद कूडिरुवनॆंबुदन्नु अरितु, समयवन्नु तिळिदु शत्रुविन महागुणवन्नु पौरुषदिंद यावाग अपहरिसुवनो आगले आ वीरनु प्रपंचदल्लि कीर्तिवंतनागि बाळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदा हि पूर्वं निकृतो निकृन्तेद्  
@@ -744,6 +841,11 @@ When one that hath been first injured, succeedeth in revenging himself upon his 
 His enemies bow down unto him, and his friends gather round him, like the celestials clustering round Indra for protection.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु लोकदल्लिरुव समग्र संपत्तन्नू पडॆयुत्तानॆ मत्तु अवन शत्रुगळे अवनन्नु गौरविसुत्तारॆ. अवन मित्ररु अवनन्नु अधिकवागि प्रीतिसुत्तारॆ मत्तु देवतॆगळु इंद्रन सेवॆयन्नु हेगॆ माडुत्तारो हागॆ अनुसरिसिकॊंडिरुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 श्रियं च लोके लभते समग्रां  
@@ -773,6 +875,11 @@ His enemies bow down unto him, and his friends gather round him, like the celest
 But know, O Bhima, my promise can never be untrue. I regard virtue as superior to life itself and a blessed state of celestial existence. Kingdom, sons, fame, wealth,--all these do not come up to even a sixteenth part of truth.'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नन्न प्रतिज्ञॆयु सत्यवादुदॆंदु तिळि. जीवन मत्तु अमृतत्वक्कॆ बदलागि धर्मवन्नु आरिसिकॊंडिद्देनॆ. राज्यवागली, पुत्ररागली, यशस्सागली, धनवागली ऎल्लवू सेरियू सत्यद ऒंदंशक्कू समनल्ल.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मम प्रतिज्ञां च निबोध सत्यां  
@@ -784,6 +891,11 @@ But know, O Bhima, my promise can never be untrue. I regard virtue as superior t
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 किंतु भीमसेन! मेरी यह सच्ची प्रतिज्ञा सुनो। मैं जीवन और अमरत्वकी अपेक्षा भी धर्मको ही बढ़कर समझता हूँ। राज्य, पुत्र, यश और धन—ये सब-के-सब सत्यधर्मकी सोलहवीं कलाको भी नहीं पा सकते॥२२॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि आरण्यकपर्वदल्लि कैरातपर्वदल्लि युधिष्ठिरवाक्यदल्लि मूवत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

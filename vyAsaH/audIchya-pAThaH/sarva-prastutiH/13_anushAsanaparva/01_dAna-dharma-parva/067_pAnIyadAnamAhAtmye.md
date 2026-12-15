@@ -14,6 +14,11 @@ title_full = "067 अन्न और जलके दानकी महिम�
 
 अन्न और जलके दानकी महिमा
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+भीष्मनु युधिष्ठिरनिगॆ पानीयगळ दानद फलवन्नु वर्णिसिदुदु (1-19).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "067 अन्न और जलके दानकी महिम�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'I have heard, O sire, of the merits of the different kinds of gift upon which thou hast discoursed to me. I understand, O Bharata, that the gift of food is especially laudable and superior.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिरनु हेळिदनु: “तात! भारत! अन्नदानवन्नु विशेषवागि प्रशंसिसिद निन्निंद दानफलगळ कुरितु केळिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -64,6 +74,11 @@ _युधिष्ठिरने पूछा—_ तात! भरतनन�
 What however, are the great merits of making gifts of drink. I desire to hear of this in detail, O grandsire!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+पितामह! जलदानदिंद याव परम महाफलवु दॊरॆयुत्तदॆ ऎन्नुवुदन्नु विस्तारवागि केळ बयसुत्तेनॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पानीयदानमेवैतत् कथं चेह महाफलम्।  
@@ -94,6 +109,11 @@ What however, are the great merits of making gifts of drink. I desire to hear of
 "Bhishma said, 'I shall, O chief of Bharata's race, discourse to thee upon this subject. Listen to me, O thou of unbaffled prowess, as I speak to thee. I shall, O sinless one, discourse unto thee of gifts beginning with that of drink.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भीष्मनु हेळिदनु: “भरतर्षभ! सत्यपराक्रमि! नानु यथावत्तागि हेळुत्तेनॆ. इंदु नीनु नन्न बायिंद हेळुव इदन्नु केळु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 हन्त ते वर्तयिष्यामि यथावद् भरतर्षभ।  
@@ -117,6 +137,11 @@ _भीष्मजी कहते हैं—_ सत्यपराक्र
 <details><summary>Ganguli</summary>
 
 The merit that a man acquires by making gifts of food and drink is such that the like of it, I think, is incapable of being acquired through any other gift. There is no gift, therefore, that is superior to that of either food or drink. It is no food that all living creatures are able to exist.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अनघ! जलदानदिंद प्रारंभिसि ऎल्ल दानगळ फलवन्नू निनगॆ हेळुत्तेनॆ. अन्न मत्तु जलदानगळन्नु माडिद नरनु याव फलगळन्नु पडॆयुत्तानॆ केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -145,6 +170,11 @@ The merit that a man acquires by making gifts of food and drink is such that the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अन्न मत्तु जलदानगळिगिंत परम दानवु इन्नॊंदिल्ल ऎंदु नन्न मत. अय्या! अन्नदिंदले ऎल्ल जीविगळू उत्पन्नवागुत्तवॆ मत्तु जीवधारणॆ माडिकॊंडिरुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न तस्मात् परमं दानं किंचिदस्तीति मे मनः।  
@@ -169,6 +199,11 @@ The merit that a man acquires by making gifts of food and drink is such that the
 <details><summary>Ganguli</summary>
 
 For this reason, food is regarded as a very superior object in all the worlds.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद लोकदल्लि ऎल्ल दानगळिगिंत अन्नदानवे श्रेष्ठवादुदॆंदु हेळुत्तारॆ. अन्नदिंद प्राणिगळ बल मत्तु तेजस्सु सदा वर्धिसुत्तवॆ. आदुदरिंद प्रजापतियु अन्नदानवे श्रेष्ठवॆंदु हेळिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -203,6 +238,11 @@ For this reason, food is regarded as a very superior object in all the worlds.
 From food the strength and energy of living creatures constantly increases. Hence, the lord of all creatures has himself said that the gift of food is a very superior gift. Thou hast heard, O son of Kunti, what the auspicious words are of Savitri herself (on the subject of the gift of food).
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कौंतेय! सावित्रिय ई शुभ वचनवन्नु नीनु केळिद्दिरबहुदु. महामते! देवसत्रदल्लि यावकारणदिंद सावित्रियु एनन्नु हेळिदळु ऎन्नुवुदु ई प्रकारवागिदॆ:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सावित्र्या ह्यपि कौन्तेय श्रुतं ते वचनं शुभम् ॥ ७ ॥  
@@ -229,6 +269,11 @@ From food the strength and energy of living creatures constantly increases. Henc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“इल्लि अन्नवन्नु दानमाडिद नरनु प्राणवन्ने दानमाडिदंतॆ. ई संसारदल्लि प्राणदानक्किंत दॊड्ड दानवु बेरॆ यावुदू इल्ल.” महाबाहो! इदर कुरितु लोमशन मातन्नू नीनु केळिद्दिरबहुदु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -264,6 +309,11 @@ From food the strength and energy of living creatures constantly increases. Henc
 Thou knowest for what reason those words were said, what those words were, and how they were said in course of the sacred Mantras, O thou of great intelligence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+विशांपते! हिंदॆ शिबियु पारिवाळक्कॆ प्राणदानवन्नु नीडि याव लोकवन्नु पडॆदुकॊंडनो अदे लोकवु ब्राह्मणनिगॆ अन्नदानमाडि पडॆदुकॊळ्ळबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्राणान् दत्त्वा कपोताय यत् प्राप्तं शिबिना पुरा।  
@@ -294,6 +344,11 @@ Thou knowest for what reason those words were said, what those words were, and h
 <details><summary>Ganguli</summary>
 
 A man, by making a gift of food, really makes a gift of life itself. There is no gift in this world that is superior to the gift of life. Thou art not unacquainted with this saying of Lomasa, O thou of mighty arms! The end that was attained in former days by king Sivi in consequence of his having granted life to the pigeon is acquired by him, O monarch, who makes a gift of food unto a Brahmana. Hence, it has been heard by us that they that give life attain to very superior regions of felicity in after life. Food, O best of the Kurus, may or may not be superior to drink. Nothing can exist without the aid of what springs from water. The very lord of all the planets, viz., the illustrious Soma, has sprung from water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+प्राणवन्नु नीडिदवनु विशिष्टगतियल्लि होगुत्तानॆ ऎंदु नावु केळिद्देवॆ. कुरुसत्तम! अन्नवू जलदिंदले उत्पन्नवागुत्तदॆ. जलराशियिंद उत्पन्न धान्यद विना एनू साध्यविल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -331,6 +386,11 @@ A man, by making a gift of food, really makes a gift of life itself. There is no
 Amrita and Sudha and Swadha and milk as also every kind of food, the deciduous herbs, O monarch, and creepers (medicinal and of other virtues), spring from water. From these, O king, the life-breath of all living creatures flows. The deities have nectar for their food.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाराज! विशांपते! ग्रहगणेश्वर भगवान् सोमनु जलदिंदले उद्भविसिदनु. अमृत, सुधा, स्वाहा, वषट्कार, अन्न, औषध मत्तु लतॆगळू जलदिंदले उद्भविसिवॆ. इवुगळिंदले समस्त प्राणिगळ प्राणगळु हुट्टुत्तवॆ मत्तु पुष्टिगॊळ्ळुत्तवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 नीरजातश्च भगवान् सोमो ग्रहगणेश्वरः।  
@@ -366,6 +426,11 @@ Amrita and Sudha and Swadha and milk as also every kind of food, the deciduous h
 The Nagas have Sudha. The Pitris have Swadha for theirs. The animals have herbs and plants for their food. The wise have said that rice, etc., constitute the food of human beings.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अमृतवु देवतॆगळिगॆ अन्न, सुधॆयु नागगळिगॆ अन्न, स्वधावु पितृगळिगॆ अन्न मत्तु तृण-लतॆगळु पशुगळिगॆ अन्न.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 देवानाममृतं ह्यन्नं नागानां च सुधा तथा।  
@@ -392,6 +457,11 @@ The Nagas have Sudha. The Pitris have Swadha for theirs. The animals have herbs 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरव्याघ्र! अन्नवे मनुष्यर प्राणवॆंदु मनीषिणरु हेळिद्दारॆ. ऎल्ल अन्नगळू जलदिंदले उत्पन्नवागुत्तवॆ. अदुदरिंद जलदानक्किंतलू श्रेष्ठ दानवु इन्नॊंदिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +494,11 @@ The Nagas have Sudha. The Pitris have Swadha for theirs. The animals have herbs 
 <details><summary>Ganguli</summary>
 
 All these, O chief of men, spring from water.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+विशांपते! कौंतेय! तन्न कल्याणवन्नु बयसुव नरनु नित्यवू जलदानवन्नु माडबेकु. जलदानवु धन, यशस्सु मत्तु आयुस्सन्नु वृद्धिसुत्तदॆ. जलदानमाडिदवनु तन्न शत्रुगळिगिंत मिगिलागुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -460,6 +535,11 @@ All these, O chief of men, spring from water.
 Hence, there is nothing superior to the gift of water or drink. If a person wishes to secure prosperity for himself, he should always make gifts of drink. The gift of water is regarded as very praiseworthy. It leads to great fame and bestows long life on the giver. The giver of water, O son of Kunti, always stays over the heads of his enemies. Such a person obtains the fruition of all his wishes and earns everlasting fame.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु ई लोकदल्लि सर्वकामनॆगळन्नु मत्तु शाश्वत कीर्तियन्नु पडॆदुकॊळ्ळुत्तानॆ. पापगळिंद मुक्तनागि मरणानंतर अनंत लोकगळन्नु पडॆदुकॊळ्ळुत्तानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सर्वकामानवाप्नोति कीर्तिं चैव हि शाश्वतीम्।  
@@ -485,6 +565,11 @@ Hence, there is nothing superior to the gift of water or drink. If a person wish
 The giver, O chief of men, becomes cleansed of every sin and obtains unending felicity hereafter as he proceeds to heaven, O thou of great splendour. Mann himself has said that such a person earns regions of inexhaustible bliss in the other world.'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+महाद्युते! मनुजव्याघ्र! जलदान माडिदवनु स्वर्गक्कॆ होगि अल्लि अक्षय लोकगळन्नु पडॆदुकॊळ्ळुत्तानॆ ऎंदु मनुवु हेळिद्दानॆ.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तोयदो मनुजव्याघ्र स्वर्गं गत्वा महाद्युते।  
@@ -494,6 +579,11 @@ The giver, O chief of men, becomes cleansed of every sin and obtains unending fe
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 महातेजस्वी पुरुषसिंह! जलदान करनेवाला पुरुष स्वर्गमें जाकर वहाँके अक्षय लोकोंपर अधिकार प्राप्त करता है—ऐसा मनुने कहा है॥१९॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि अनुशासन पर्वदल्लि दानधर्म पर्वदल्लि पानीयदानमहात्म्यॆ ऎन्नुव अरवत्तारने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

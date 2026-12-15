@@ -15,6 +15,11 @@ title_full = "236 पाण्डवोंका समाचार सुनक
 
 पाण्डवोंका समाचार सुनकर धृतराष्ट्रका खेद और चिन्तापूर्ण उद्‌गार
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+ब्राह्मणनोर्वनु धृतराष्ट्रनल्लिगॆ आगमिसि पांडवर वनवाशद क्लेशगळन्नु वरदिमाडिदुदु (1-6). अदन्नु केळि धृतराष्ट्रनु करुणॆयिंद तपिसुवुदु (7-31).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -31,6 +36,11 @@ title_full = "236 पाण्डवोंका समाचार सुनक
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+जनमेजयनु हेळिदनु: “ई नराग्र पार्थरु वनदल्लि वासिसुत्तिरुवाग छळि, सॆखॆ, गाळि मत्तु बिसिलिनिंद कृशरागि पुण्यवनवन्नू सरोवरवन्नू तलुपिद नंतर एनु माडिदरु?”
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -73,6 +83,11 @@ _जनमेजयने पूछा—_ मुने! इस प्रका�
 Janamejaya said, "While those foremost of men--the sons of Pritha--were passing their days in the forest exposed to the inclemencies of the winter, the summer, the wind and the sun, what did they do, O Brahmana, after they had reached the lake and woods going by the name of Dwaita?"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “पांडुपुत्ररु सरोवरवन्नु तलुपि जनरन्नु तॊरॆदु होगलु अनुमतियन्नित्तु रम्य वन, पर्वत मत्तु नदीप्रदेशगळल्लि विहरिसिदरु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 सरस्तदासाद्य तु पाण्डुपुत्रा  
@@ -105,6 +120,11 @@ _वैशम्पायनजी बोले—_ राजन्! उस (र
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "After the sons of Pandu had arrived at that lake, they chose a residence that was removed from the habitations of men. And they began to roam through delightful woods and ever charming mountains and picturesque river-valleys. And after they had taken up their residence there, many venerable ascetics endued with Vedic lore often came to see them. And those foremost of men always received those Veda-knowing Rishis with great respect.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ प्रवीररु वनदल्लि हीगॆ स्वाध्याय-तपस्सिनल्लि निरतरागि वासिसुत्तिरुवाग वेदविदरू पुराणविदरू अल्लिगॆ बंदरु मत्तु आ नराग्ररु अवरन्नु पूजिसिदरु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -142,6 +162,11 @@ Vaisampayana said, "After the sons of Pandu had arrived at that lake, they chose
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आग ऒंदु दिन कथॆगळल्लि कुशलनाद ओर्व विप्रनु कौरवर नाडिगॆ बंदनु. अष्टरवरॆगॆ बंदिद्द अवनु नृप वैचित्रवीर्यनल्लिगॆ बंदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कदाचित् कुशलः कथासु  
@@ -174,6 +199,11 @@ Vaisampayana said, "After the sons of Pandu had arrived at that lake, they chose
 <details><summary>Ganguli</summary>
 
 And one day there came unto the Kaurava princes a certain Brahmana who was well known on earth for his powers of speech.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वृद्ध राज कुरुसत्तमनिंद कुळ्ळिरिसि सत्करिसल्पट्टु, अवनिंद प्रचोदितनागि, गाळिबिसिलुगळिंद कृशांगरागि तम्म दुःखित-उग्र मुखगळन्नु मुच्चिकॊंडिरुव धर्म, अनिल, इंद्ररिंद हुट्टिदवर मत्तु यमळर कुरिताद मत्तु वीरनाथरिद्दू अनाथळंतॆ परिक्लेश-गुणगळिंद कूडिद कृष्णॆयु हेगिद्दाळॆंदु वृत्तांतवन्नु प्ररंभिसिदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -235,6 +265,13 @@ And having conversed with the Pandavas for a while, he went away as pleased him 
 His inmost soul afflicted with sorrow and trembling all over with sighs, he quieted himself with a great effort, remembering that everything had arisen from his own fault. And the monarch said, 'Alas, how is it that Yudhishthira who is the eldest of my sons, who is truthful and pious and virtuous in his behaviour, who hath not a foe, who had formerly slept on beds made of soft Ranku skins, sleepeth now on the bare ground!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आग अवन कथॆयन्नु केळि, वनदल्लि राजन मक्कळु मत्तु मॊम्मक्कळु दुःखद नदियल्लि मुळुगिद्दारॆ ऎंदु केळि राज वैचित्रवीर्यनु करुणॆयिंद तपिसिदनु.
+
+अंतरात्मदल्लि दीननागि पार्थरिगागि कण्णीरिट्टु निट्टुसिरु बिडुत्ता अवॆल्लवक्कू मूलनु ताने ऎंदु चिंतिसि, हेगो तन्न मनस्सन्नु स्थितिगॆ तंदुकॊंडु हेळिदनु:
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततः कथास्तस्य निशम्य राजा  
@@ -262,6 +299,11 @@ His inmost soul afflicted with sorrow and trembling all over with sighs, he quie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+“नन्न मक्कळल्लि ज्येष्ठनाद धर्मराज, सत्यवंत, शुचि, आर्यनडतॆय, अजातशत्रुवु हिंदॆ रंकुविन उण्णॆय मेलॆ मलगिकॊळ्ळुत्तिद्दवनु एकॆ इंदु नॆलदमेलॆ मलगिकॊळ्ळुत्तिद्दानॆ?
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +337,11 @@ His inmost soul afflicted with sorrow and trembling all over with sighs, he quie
 <details><summary>Ganguli</summary>
 
 Alas, wakened formerly by Sutas and Magadhas and other singers with his praises, melodiously recited every morning, that prince of the Kuru race, equal unto Indra himself, is now waked from the bare ground towards the small hours of the night by a multitude of birds!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मागध-सूतर पंगडगळु नित्यवू आ स्वयं इंद्रनंतिद्दवनन्नु स्तुतिगळिंद ऎच्चरिसुत्तिद्दरु. ईग नॆलदमेलॆ मलगुव अवनन्नु पक्षिगळ गुंपुगळु सूर्योदयद ऒळगे अवनन्नु ऎच्चरिसुत्तवॆ!
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -337,6 +384,11 @@ Alas, wakened formerly by Sutas and Magadhas and other singers with his praises,
 How doth Vrikodara, reduced by exposure to wind and sun and filled with wrath, sleep, in the presence of the princess of Panchala, on the bare ground, unfit as he is to suffer such lot!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गाळि-बिसिलिनिंद अंगांगगळु सोतुहोद वृकोदरनु कोपदिंद अंगांगगळु उरियुत्तिरलु हेगॆ ताने उचितवल्लदिद्दरू भूमितायिय मेलॆ कृष्णॆय ऎदिरु नॆलदमेलॆ इरुत्तानॆ?
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं नु वातातपकर्शिताङ्गो  
@@ -368,6 +420,11 @@ Perhaps also, the intelligent Arjuna, who is incapable of bearing pain, and who,
 The twins also, who are even like a couple of blessed celestials in heaven sunk in woe though deserving of bliss, without doubt pass their nights in restless wakefulness restrained (from avenging their wrongs) by virtue and truth!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+हागॆये सुकुमार मनस्वि अर्जुननु राज धर्मसुतन वशदल्लिद्दुकॊंडु अंगांगगळॆल्लवू नोयुत्तिरलु निश्चयवागियू सिट्टिल्लदे रात्रिगळन्नु कळॆदिरलिक्किल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तथार्जुनः सुकुमारो मनस्वी  
@@ -391,6 +448,11 @@ The twins also, who are even like a couple of blessed celestials in heaven sunk 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+सुखविल्लद यमळरन्नू, कृष्णॆयन्नू, युधिष्ठिरनन्नू, भीमनन्नू नोडि अवनु उग्रतेजस्वि सर्पदंतॆ भुसुगुट्टुत्ता सिट्टिल्लदे रात्रियन्नु कळॆयलार!
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -424,6 +486,11 @@ The twins also, who are even like a couple of blessed celestials in heaven sunk 
 <details><summary>Ganguli</summary>
 
 The mighty son of the Wind-god, who is equal to the Wind-god himself in strength, without doubt, sigheth and restraineth his wrath, being tied through his elder brother in the bonds of truth!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सुखार्हराद, दिवियल्लिय अमररिगिंतलू समृद्ध रूपिगळाद यमळरू असुखिगळागिद्दारॆ; धर्म मत्तु सत्यगळिंद तडॆयल्पट्ट अवरू ईग निजवागियू निद्दॆगॆट्टिरबहुदु मत्तु अप्रशांतरागिरबहुदु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -461,6 +528,11 @@ The mighty son of the Wind-god, who is equal to the Wind-god himself in strength
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आ वायुविन बलशालि पुत्र, अवनष्टे बलवुळ्ळव वायुपुत्रन उग्रतेजस्सु धर्मपाशदिंद कट्टल्पट्टिदॆ. अवनु निजवागियु निट्टुसिरु बिडुत्ता कोपवन्नु सहिसिकॊळ्ळुत्तिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 समीरणेनाथ समो बलेन  
@@ -488,6 +560,11 @@ The mighty son of the Wind-god, who is equal to the Wind-god himself in strength
 <details><summary>Ganguli</summary>
 
 Superior in battle to all warriors, he now lieth quiet on the ground, restrained by virtue and truth, and burning to slay my children, he bideth his time.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अवनु नन्न मक्कळ वधॆयन्नु बयसुत्ता नॆलद मेलॆ हॊरळाडुत्तिरबहुदु. सत्य मत्तु धर्मगळिंद तडॆयल्पट्टु, रणदल्लि अन्यरिगिंत अधिकनाद अवनु कालवन्नु कायुत्तिद्दानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -524,6 +601,11 @@ Superior in battle to all warriors, he now lieth quiet on the ground, restrained
 The cruel words that Dussasana spoke after Yudhishthira had been deceitfully defeated at dice, have sunk deep into Vrikodara's heart, and are consuming him, like a burning bundle of straw consuming a fagot of dry wood!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+मोसदिंद अजातशत्रुवन्नु गॆद्दाग दुःशासननु ई मूदलिकॆय मातुगळन्नाडिद्दनु. अवु वृकोदरन देहवन्नु चुच्चिरबहुदु मत्तु इंधनवन्नु बॆंकियु सुडुवंतॆ अवन करुळुगळन्नु सुडुत्तिरबहुदु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अजातशत्रौ तु जिते निकृत्या  
@@ -551,6 +633,11 @@ The cruel words that Dussasana spoke after Yudhishthira had been deceitfully def
 <details><summary>Ganguli</summary>
 
 The son of Dharma never acteth sinfully; Dhananjaya also always obeyeth him; but Bhima's wrath, in consequence of a life of exile, is increasing like a conflagration assisted by the wind!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+धर्मपुत्रनु पापकृत्यद कुरितु योचिसुववनल्ल; धनंजयनादरो अवनंतॆये नडॆदुकॊळ्ळुववनु. आदरॆ अरण्यवासदिंद भीमन कोपाग्नियु गाळियिंद उरिदंतॆ हॆच्चागुत्तिदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -582,6 +669,11 @@ The son of Dharma never acteth sinfully; Dhananjaya also always obeyeth him; but
 That hero, burning with rage such as that, squeezeth his hands and breatheth hot and fierce sighs, as if consuming therewith my sons and grandsons!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ वीरनु ई कोपदिंद भुगिलॆद्दु मुष्टियन्नु अंगैगॆ हॊडॆदुकॊळ्ळुत्ता, घोरवाद बिसिउसिरु बिडुत्ता नन्न पुत्रपौत्ररन्नु सुडुववनंतिद्दानॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तेन कोपेन विदह्यमानः  
@@ -611,6 +703,11 @@ That hero, burning with rage such as that, squeezeth his hands and breatheth hot
 The wielder of the Gandiva and Vrikodara, when angry, are like Yama and Kala themselves; scattering their shafts, which are like unto thunder-bolts, they exterminate in battle the ranks of the enemy.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+गांडीवधन्वि मत्तु वृकोदररु कल्पवु अंत्यवागुव कालद अग्नियंतॆ ध्वंसमाडुववरु; सिडिलुगळंथ बाणगळन्नु अवरु तूरुवाग युद्धदल्लि शत्रुसेनॆयु उळियुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गाण्डीवधन्वा च वृकोदरश्च  
@@ -638,6 +735,11 @@ The wielder of the Gandiva and Vrikodara, when angry, are like Yama and Kala the
 <details><summary>Ganguli</summary>
 
 Alas Duryodhana, and Sakuni, and the Suta's son, and Dussasana also of wicked soul, in robbing the Pandavas of their kingdom by means of dice, seem to behold the honey alone without marking the terrible ruin.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+मंदचेतसराद दुर्योधन, शकुनि, सूतपुत्र मत्तु दुःशासनरु मधुवन्नु काणुत्तारॆ. प्रपातवन्नागली वृकोदरनन्नागली मत्तु धनंजयनन्नागली अल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -672,6 +774,11 @@ Alas Duryodhana, and Sakuni, and the Suta's son, and Dussasana also of wicked so
 <details><summary>Ganguli</summary>
 
 A man having acted rightly or wrongly, expecteth the fruit of those acts. The fruit, however, confounding him, paralyses him fully. How can man, thereof, have salvation?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शुभाशुभ कर्मगळन्नु माडि पुरुषनु तानु माडिदुदर फलवन्नु प्रतीक्षिसुत्तिरुत्तानॆ. अवनु अवश्यवागि आ फलक्कॆ बद्धनागिरुवाग पुरुषनिगॆ अदरिंद हेगॆ ताने मुक्ति दॊरॆयुवुदु?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -711,6 +818,11 @@ A man having acted rightly or wrongly, expecteth the fruit of those acts. The fr
 <details><summary>Ganguli</summary>
 
 If the soil is properly tilled, and the seed sown therein, and if the god (of rain) showereth in season, still the crop may not grow.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+हॊलवन्नु हूळि, बीजवन्नु बित्ति, देवतॆगळु ऋतुकालक्कॆ तक्कंतॆ मळॆयन्नु सुरिसिदाग बॆळॆयु बॆळॆयुवुदिल्लवे? अदन्नु यारुताने नोडिल्ल? बेरॆ एनादरू आदरॆ अदु दैववॆंदु योचिसुत्तेनॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -753,6 +865,11 @@ If the soil is properly tilled, and the seed sown therein, and if the god (of ra
 This is what we often hear. Indeed, how could this saying be true unless, as I think, it be that everything here is dependent on Destiny? The gambler Sakuni hath behaved deceitfully towards the son of Pandu, who ever acteth honestly. From affection for my wicked sons I also have acted similarly. Alas, it is owing to this that the hour of destruction hath come for the Kurus!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+साधुप्रवृत्तिय पांडवरॊंदिगॆ जूजन्नु सरियागि आडलिल्ल ऎंदु तिळिदू दुष्ट मक्कळन्नु अनुसरिसिद नानु कुरुगळ अंत्यकालवन्नु तंदॆनल्ल!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतं मताक्षेण यथा न साधु  
@@ -787,6 +904,11 @@ This is what we often hear. Indeed, how could this saying be true unless, as I t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+निश्चयवागियू गाळियु तडॆयिल्लदे बीसुत्तदॆ. निश्चयवागियू गर्भिणियु हडॆयुत्ताळॆ. निश्चयवागियू उदयवु रात्रियन्नु नाशपडिसुत्तदॆ मत्तु हागॆये संजॆयु दिनवन्नु नाशपडिसुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -831,6 +953,11 @@ This is what we often hear. Indeed, how could this saying be true unless, as I t
 <details><summary>Ganguli</summary>
 
 Oh, perhaps, what is inevitable must happen! The wind, impelled or not, will move. The woman that conceives will bring forth. Darkness will be dispelled at dawn, and day disappear at evening! Whatever may be earned by us or others, whether people spend it or not, when the time cometh, those possessions of ours do bring on misery. Why then do people become so anxious about earning wealth?
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+इतररु दुडियदिरुवाग एकॆ दुडियबेकु? पुरुषरु ऎंदू वित्तवन्नु दानमाडदिद्दरॆ एकॆ माडबेकु? संपत्तिन काल बंदरू संपत्तु इल्लवल्ल! एकॆ माडबेकॆंदु यारू एनन्नू माडुवुदिल्ल.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -878,6 +1005,11 @@ Oh, perhaps, what is inevitable must happen! The wind, impelled or not, will mov
 If, indeed, what is acquired is the result of fate, then should it be protected so that it may not be divided, nor lost little by little, nor permitted to flow out at once, for if unprotected, it may break into a hundred fragments.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावु नम्म संपत्तन्नु भागवागबारदु, ऒडॆदुहोगबारदु मत्तु सोरिहोगबारदॆंदु रक्षिसुत्तेवॆ. रक्षिसदे इद्दरॆ अदु नूरु तुंडागबहुदु. निश्चयवागियू लोकदल्लि माडिदुदु नाशवागुवुदिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कथं न भिद्येत न च स्रवेत  
@@ -918,6 +1050,11 @@ If, indeed, what is acquired is the result of fate, then should it be protected 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अरण्यदिंद शक्रलोकक्कॆ होद धनंजयन वीर्यवन्नु नोडु! अवनु पुनः ई लोकक्कॆ बंदाग अवनिगॆ नाल्कु विधद दिव्य अस्त्रगळु तिळिदिद्दवु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 गतो ह्यरण्यादपि शक्रलोकं  
@@ -950,6 +1087,11 @@ If, indeed, what is acquired is the result of fate, then should it be protected 
 <details><summary>Ganguli</summary>
 
 But whatever the character of our possessions, our acts in the world are never lost.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+सशरीरनागिये स्वर्गक्कॆ होगि, लॆक्कविल्लदष्टु कुरुगळु कालनिंद हतरागुवुदन्नु काणद याव मनुष्यनु पुनः बरलु बयसुत्तानॆ?
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -986,6 +1128,11 @@ But whatever the character of our possessions, our acts in the world are never l
 Behold what the energy of Arjuna is, who went into the abode of Indra from the woods! Having mastered the four kinds of celestial weapons he hath come back into this world! What man is there who, having gone to heaven in his human form, wisheth to come back? This would never have been but because he seeth innumerable Kurus to be at the point of death, afflicted by Time! The bowman is Arjuna, capable of wielding the bow with his left hand as well! The bow he wieldeth is the Gandiva of fierce impetus. He hath, besides, those celestial weapons of his! Who is there that would bear the energy of these three!"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ धनुष्पाणि अर्जुन सव्यसाचिय, लोकसारवाद आ गांडीव धनुस्सिन, मत्तु अवन दिव्यास्त्रगळ - ई मूरर तेजस्सन्नु यारुताने सहिसियारु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 धनुर्ग्राहश्चार्जुनः सव्यसाची  
@@ -1015,6 +1162,11 @@ Behold what the energy of Arjuna is, who went into the abode of Indra from the w
 "Hearing these words of the monarch, the son of Suvala, going unto Duryodhana, who was then sitting with Kama, told them everything in private. And Duryodhana, though possessed of little sense, was filled with grief at what he heard."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधन मत्तु सौबलरु गुट्टिनल्लि पार्थिवन आ मातुगळन्नु केळि ऎल्लवन्नू कर्णनिगॆ होगि हेळिदरु. अदरिंद अवनु संतोषवन्नु कळॆदुकॊंडु अल्पचेतसनादनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निशम्य तद् वचनं पार्थिवस्य  
@@ -1026,6 +1178,11 @@ Behold what the energy of Arjuna is, who went into the abode of Indra from the w
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 एकान्तमें कही हुई राजा धृतराष्ट्रकी उपर्युक्त सारी बातें सुनकर सुबलपुत्र शकुनिने दुर्योधन और कर्णके पास जाकर ज्यों-की-त्यों कह सुनायी। इससे मन्दमति दुर्योधन उदास एवं चिन्तित हो गया॥३१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि घोषयात्रा पर्वदल्लि धृतराष्ट्रखेदवाक्यदल्लि इन्नूराइप्पत्तैदनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

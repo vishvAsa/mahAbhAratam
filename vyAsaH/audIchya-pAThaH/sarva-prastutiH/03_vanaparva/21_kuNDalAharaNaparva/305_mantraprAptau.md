@@ -14,6 +14,11 @@ title_full = "305 कुन्तीकी सेवासे संतुष्
 
 कुन्तीकी सेवासे संतुष्ट होकर तपस्वी ब्राह्मणका उसको मन्त्रका उपदेश देना
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+मुनिवरनु कुंतिय सेवॆगॆ मॆच्चि बेकाद देवतॆयन्नु वशमाडिसिकॊळ्ळबहुदाद मंत्रगुच्छगळन्नु कॊट्टु होदुदु (1-23).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,11 @@ title_full = "305 कुन्तीकी सेवासे संतुष्
 <details><summary>Ganguli</summary>
 
 Vaisampayana said, "And that maiden of rigid vows.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “महाराज! आ संशितव्रत कन्यॆयादरो संशितव्रत ब्राह्मणनन्नु शुद्ध मनस्सिनिंद तृप्तिगॊळिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +69,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! कॆलवॊम्मॆ आ द्विजसत्तमनु बॆळिग्गॆ बरुत्तेनॆ ऎंदु हेळि सायंकाल बरुत्तिद्दनु. पुनः सायंकाल बरुत्तेनॆंदु हेळि रात्रि बरुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 प्रातरेष्याम्यथेत्युक्त्वा कदाचिद् द्विजसत्तमः ।  
@@ -82,6 +97,11 @@ _वैशम्पायनजी कहते हैं—_ महाराज
 <details><summary>Ganguli</summary>
 
 O mighty monarch, by serving with a pure heart, that Brahmana of rigid vows, succeeded in gratifying him. And, O foremost of kings, saying, 'I will come back in the morning,' that best of Brahmanas sometimes came in the evening or in night. Him, however, the maiden worshipped at all hours with sumptuous food and drink and bed.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ कन्यॆयु ऎल्ल वेळॆगळल्लियू अवनन्नु हॆच्चु हॆच्चु भक्ष्य, भोज्य मत्तु आश्रयवन्नित्तु सर्वदा पूजिसुत्तिद्दळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -114,6 +134,11 @@ O mighty monarch, by serving with a pure heart, that Brahmana of rigid vows, suc
 And as day after day passed away, her attentions to him, in respect of food and seat and bed, increased instead of undergoing any diminution. And, O king, even when the Brahmana reproved her, finding fault with any of her arrangements, or addressed her in harsh words, Pritha did not do anything that was disagreeable to him. And on many occasions the Brahmana came back after the appointed hour had long passed away.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+अवनु कुळितिरुवाग मत्तु मलगिरुवाग अवनिगॆ नीडिद अन्नादि समुदाचारगळु दिनदिंद दिनक्कॆ हॆच्चागुत्तिद्दवे हॊरतु कॊरतॆ एनू आगुत्तिरलिल्ल.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अन्नादिसमुदाचारः शय्यासनकृतस्तथा ।  
@@ -138,6 +163,11 @@ And as day after day passed away, her attentions to him, in respect of food and 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! अवनु बैयुत्तिद्दरू, तप्पुगळन्नु हुडुकि हेळुत्तिद्दरू मत्तु अप्रियवागि मातन्नाडुत्तिद्दरू सह पृथॆयु ब्राह्मणनिगॆ अप्रियवादुदन्नु माडलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -169,6 +199,11 @@ And as day after day passed away, her attentions to him, in respect of food and 
 And on many occasions (such as the depth of night) when food was hard to procure, he said, 'Give me food!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कॆलवॊम्मॆ कालवु व्यस्तवादाग बरुत्तिद्दनु. बहळष्टु सल बरुत्तले इरलिल्ल. आहारवु दॊरॆयुवुदु कष्टवागिद्दरू ऎष्टो सल ऊटवन्नु कॊडु ऎंदु केळुत्तिद्दनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 व्यस्ते काले पुनश्चैति न चैति बहुशो द्विजः।  
@@ -188,6 +223,11 @@ And on many occasions (such as the depth of night) when food was hard to procure
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+ऎल्लवू तयारिदॆ ऎंदु पृथॆयु अवनिगॆ निवेदिसुत्तिद्दळु. शिष्यॆयंतॆ, मगळंतॆ, मत्तु तंगियंतॆ नडॆदुकॊळ्ळुत्तिद्दळु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -212,6 +252,11 @@ And on many occasions (such as the depth of night) when food was hard to procure
 <details><summary>Ganguli</summary>
 
 But on all those occasions saying, 'All is ready,'--Pritha held before him the fare. And even like a disciple, daughter, or a sister, that blameless gem of a girl with a devoted heart, O king, gratified that foremost of Brahmanas. And that best of Brahmanas became well-pleased with her conduct and ministrations. And he received those attentions of hers, valuing them rightly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवनिगिष्टवादंतॆ प्रयत्निसुत्तिद्द आ अनिंदितॆ कन्यॆयु आ द्विजप्रवरन प्रीतियन्नु गळिसिदळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -245,6 +290,11 @@ But on all those occasions saying, 'All is ready,'--Pritha held before him the f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+बहळ प्रयत्नपट्टु तन्न सेवॆ माडुत्तिरुव अवळ शील नडतॆयिंद द्विजसत्तमनु तृप्तनादनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्यास्तु शीलवृत्तेन तुतोष द्विजसत्तमः।  
@@ -275,6 +325,11 @@ But on all those occasions saying, 'All is ready,'--Pritha held before him the f
 And, O Bharata, her father asked her every morning and evening saying, "O daughter, is the Brahmana satisfied with thy ministrations? And that illustrious maiden used to reply, 'Exceedingly well!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! बॆळिग्गॆ मत्तु सायंकाल अवळ तंदॆयु अवळन्नु केळुत्तिद्दनु: “पुत्रि! निन्न परिचर्यॆयिंद ब्राह्मणनु तृप्तनागिद्दानॆ ताने?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तां प्रभाते च सायं च पिता पप्रच्छ भारत।  
@@ -298,6 +353,11 @@ And, O Bharata, her father asked her every morning and evening saying, "O daught
 <details><summary>Ganguli</summary>
 
 And thereupon, the high-souled Kuntibhoja experienced the greatest delight.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आ यशस्विनियु “संपूर्णवागि!” ऎंदु उत्तरिसलु महामनस्वि कुंतिभोजनु अत्यंत संतोषपडुत्तिद्दनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -327,6 +387,13 @@ And thereupon, the high-souled Kuntibhoja experienced the greatest delight.
 <details><summary>Ganguli</summary>
 
 And when after a full year that best of ascetics was unable to find any fault whatever in Pritha, who was engaged in ministering unto him, well-pleased he said unto her, 'O gentle maid, I have been well-pleased with thy attentions, O beautiful girl! Do thou, O blessed girl, ask even for such boons as are difficult of being obtained by men in this world, and obtaining which, thou mayst surpass in fame all the women in this world'.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+आग ऒंदु वर्षवु मुगियलु, जपिगळल्लि श्रेष्ठनादवनु पृथॆयिंद याव दुष्कृतवू आगदे इद्दुदन्नु नोडि अवळॊंदिगॆ स्नेहभाववन्नु बॆळॆसिकॊंडनु. आग प्रीतिमनस्क ब्राह्मणनु हेळिदनु: “भद्रे! शुभे! निन्न परिचारिकॆयिंद परम प्रीतनागिद्देनॆ.
+
+कल्याणी! मनुष्यरु पडॆयुवुदक्कॆ कष्टवॆनिसुव मत्तु यावुदरिंद नीनु सर्व सीमंतियरिगिंतलू यशस्विनियागुत्तीयो अंथह वरवन्नु केळिको.”
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -373,6 +440,11 @@ And when after a full year that best of ascetics was unable to find any fault wh
 At these words of his, Kunti said, 'Everything hath already been done in my behalf since thou, O chief of those that are versed in the Vedas, and my father also, have been pleased with me! As regards the boons, I consider them as already obtained by me, O Brahmana!'
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+कुंतियु हेळिदळु: “वेदवित्तम! नीनु मत्तु नन्न तंदॆयु प्रसन्नरागिद्दीरि ऎंदरॆ नानु ऎल्लवन्नू साधिसिदंतॆये. विप्र! वरवु ननगॆ इदक्किंतलू हॆच्चिन एनन्नु माडीतु?”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 कृतानि मम सर्वाणि यस्या मे वेदवित्तम।  
@@ -403,6 +475,11 @@ _कुन्ती बोली—_ वेदवेत्ताओंमें 
 The Brahmana thereupon said, 'If, O gentle maid, thou dost not, O thou of sweet smiles, wish to obtain boons from me, do thou then take this mantra from me for invoking the celestials! Any one amongst the celestials whom thou mayst invoke by uttering this mantra, will appear before thee and be under thy power.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+ब्राह्मणनु हेळिदनु: “भद्रे! शुचिस्मिते! नन्निंद निनगॆ वरवु इष्टविल्लदिद्दरॆ दिवौकसरन्नु आह्वानिसबल्ल ई मंत्रगळन्नु स्वीकरिसु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यदि नेच्छसि मत्तस्त्वं वरं भद्रे शुचिस्मिते।  
@@ -422,6 +499,11 @@ _ब्राह्मणने कहा—_ भद्रे! पवित्�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+भद्रे! नीनु ई मंत्रगळिंद याव याव देवनन्नु आह्वानिसुत्तीयो आ आ देवतॆगळु निन्न वशदल्लि बंदु निंतु निन्नवरागुत्तारॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -448,6 +530,11 @@ _ब्राह्मणने कहा—_ भद्रे! पवित्�
 Willing or not, by virtue of this mantra, that deity in gentle guise, and assuming the obedient attitude of slave, will become subject to thy power!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बयसियो अथवा बयसदॆयो अवरु निन्न वशदल्लि बरुत्तारॆ मत्तु निन्न मंत्रक्कॆ बद्धराद अवरु निन्न मातन्नु सेवकरंतॆ नॆरवेरिसुत्तारॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अकामो वा सकामो वा स समेष्यति ते वशे।  
@@ -472,6 +559,11 @@ Willing or not, by virtue of this mantra, that deity in gentle guise, and assumi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+वैशंपायननु हेळिदनु: “नृप! आ द्विजप्रवरन शापक्कॆ हॆदरिद आ अनिंदितॆयु अवनन्नु ऎरडनॆय बारि निराकरिसलु शक्यळागलिल्ल.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -510,6 +602,11 @@ _वैशम्पायनजी कहते हैं—_ राजन्! �
 Vaisampayana continued, "Thus addressed, that faultless maiden could-not, O king, from fear of a curse, refuse tor the second time compliance with the wishes of that best of the twice-born ones. Then, O king, that Brahmana imparted unto that girl of faultless limbs those mantras which are recited in the beginning of the Atharvan Veda. And, O king, having imparted unto her those mantras, he said unto Kuntibhoja.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आग आ द्विजनु अनवद्यांगिगॆ अथर्वशिरदल्लि हेळिद मंत्रगुच्छगळन्नु कॊट्टनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततस्तामनवद्याङ्गीं ग्राहयामास स द्विजः।  
@@ -541,6 +638,11 @@ Vaisampayana continued, "Thus addressed, that faultless maiden could-not, O king
 <details><summary>Ganguli</summary>
 
 'I have, O monarch, dwelt happily in thy house, always worshipped with due regard and gratified by thy daughter. I shall now depart.' And saying this, he vanished there and then.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! अवुगळन्नित्तु कुंतिभोजनिगॆ हेळिदनु: “राजन्! कन्यॆयिंद परितोषितनागि सुखवागि निन्न गृहदल्लि नॆलॆसिदॆ. निन्न मगळु नन्नॊंदिगॆ सरियागि नडॆदुकॊंडु सदा पूजिसुत्तिद्दळु. अवळिंद नानु संतॊषगॊंडिद्देनॆ!” ऎंदु हेळि अंतर्धाननादनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -575,6 +677,11 @@ Vaisampayana continued, "Thus addressed, that faultless maiden could-not, O king
 And beholding that Brahmana vanish there and then, the king was struck with amazement. And the monarch then treated his daughter Pritha with proper regard."
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ द्विजनु अल्लिये अंतर्धाननादुदन्नु नोडि राजनु विस्मयनादनु मत्तु पृथॆयन्नु गौरविसिदनु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स तु राजा द्विजं दृष्ट्‌वा तत्रैवान्तर्हितं तदा।  
@@ -584,6 +691,11 @@ And beholding that Brahmana vanish there and then, the king was struck with amaz
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ब्राह्मणको अन्तर्हित हुआ देख उस समय राजाको बड़ा विस्मय हुआ और उन्होंने अपनी पुत्री कुन्तीका विशेष आदर-सत्कार किया॥२३॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यक पर्वदल्लि कुंडलाहरण पर्वदल्लि पृथॆयिंद मंत्रप्राप्तियल्लि इन्नूराऎंभत्तॊंभत्तनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

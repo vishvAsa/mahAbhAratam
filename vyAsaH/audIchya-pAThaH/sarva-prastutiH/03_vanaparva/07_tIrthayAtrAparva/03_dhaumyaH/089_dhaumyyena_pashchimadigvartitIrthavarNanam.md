@@ -14,6 +14,11 @@ title_full = "089 धौम्यद्वारा पश्चिम दिश
 
 धौम्यद्वारा पश्चिम दिशाके तीर्थोंका वर्णन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+धौम्यनु युधिष्ठिरनिगॆ पश्चिमदिक्किनल्लिरुव तीर्थक्षेत्रगळ कुरितु हेळिदुदु (1-15).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -28,6 +33,11 @@ title_full = "089 धौम्यद्वारा पश्चिम दिश
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+धौम्यनु हेळिदनु: “ईग नानु पश्चिमदिक्किनल्लि अवंतियल्लिरुव पवित्र पुण्य क्षेत्रगळ कुरितु हेळुत्तेनॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -57,6 +67,11 @@ _धौम्यजी कहते हैं—_ युधिष्ठिर! �
 <details><summary>Ganguli</summary>
 
 "Dhaumya continued, 'I shall describe to thee those sacred spots capable of producing merit that lie on the west, in the country of the Anarttas, O Bharata, there, flows in a westward course the sacred river Narmada, graced by Priyangu and mango trees, and engarlanded with thickest of canes.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+भारत! पश्चिमदिक्किनल्लि हरियुव, प्रियंगु बळ्ळिगळु मत्तु माविन वनगळिंद कूडिद, बॆत्तद वनगळ तीरदल्लिरुव नर्मदॆयु पुण्य नदि.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -118,6 +133,11 @@ All the tirthas and sacred spots, and rivers and woods and foremost of mountains
 And it hath been heard by us that the sacred asylum of the Muni Visravas, had stood there, and that there was born the lord of treasures, Kuvera, having men for his vehicles.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आ पुण्य क्षेत्रदल्लिये विश्रवस मुनिगॆ धनपति, नरवाहन कुबेरनु जनिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 निकेतः श्रूयते पुण्यो यत्र विश्रवसो मुनेः।  
@@ -141,6 +161,11 @@ And it hath been heard by us that the sacred asylum of the Muni Visravas, had st
 <details><summary>Ganguli</summary>
 
 There also is that foremost of hills, the sacred and auspicious Vaidurya peak abounding with trees that are green and which are always graced with fruit and flowers.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अल्लि दिव्यपुष्पफलगळिंदॊडगूडिद हसिरुबण्णद मरगळिरुव वैडूर्यशिखर ऎन्नुव पुण्य, शुभ मत्तु श्रेष्ठ पर्वतविदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -174,6 +199,11 @@ There also is that foremost of hills, the sacred and auspicious Vaidurya peak ab
 O lord of the earth, on the top of that mountain is a sacred tank decked with full-blown lotus and resorted to by the gods and the Gandharvas.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! आ शैलद शिखरदल्लि देवगंधर्वसेवित, अरळिद तावरॆगळिंद कूडिद धीमंत सरोवरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तस्य शैलस्य शिखरे सरः पुण्यं महीपते।  
@@ -197,6 +227,11 @@ O lord of the earth, on the top of that mountain is a sacred tank decked with fu
 <details><summary>Ganguli</summary>
 
 Many are the wonders, O mighty monarch, that may be seen on that sacred mountain which is like unto heaven itself and which is visited by celestial Rishis.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! आ पर्वतदल्लि स्वर्गक्कॆ समानवाद पुण्यकर, दिव्य, नित्यवू देवर्षि सेवित बहळष्टु आश्चर्यगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -229,6 +264,11 @@ Many are the wonders, O mighty monarch, that may be seen on that sacred mountain
 <details><summary>Ganguli</summary>
 
 There, O subjugator of hostile cities, is the sacred river called Viswamitra belonging to the royal sage of that name and which abounds, O king, in many sacred tirthas. It was on the banks of this river, that Yayati, the son of Nahusha, (fell from heaven) among the virtuous, and obtained once more the eternal regions of the righteous.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+परपुरंजय! अल्लिये सरोवरगळिंद कूडिद पुण्यतीर्थ राजर्षि विश्वामित्रनदियु हरियुत्तदॆ. अदर दडदल्लिये सत्यवंतर नडुवॆ नहुषन मग ययातियु कॆळगॆ बिद्दु पुनः धर्म सनातन लोकगळन्नु पडॆदनु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -266,6 +306,11 @@ There, O subjugator of hostile cities, is the sacred river called Viswamitra bel
 Here also are the well-known lake called Punya, the mountain called Mainaka, and that other mountain called Asita abounding in fruits and roots.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+वीर! मगू! अल्लि पुण्य सरोवरवू मैनाक पर्वतवू मत्तु बहळष्टु फलमूलगळिरुव असित ऎंब हॆसरिन पर्वतवू इवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत्र पुण्यो ह्रदः ख्यातो मैनाकश्चैव पर्वतः।  
@@ -297,6 +342,11 @@ Here also are the well-known lake called Punya, the mountain called Mainaka, and
 And here also is the sacred asylum of Kakshasena, and O Yudhishthira, the asylum of Chyavana also, which is famed over every country, O son of Pandu! In that spot, O exalted one, men attain to (ascetic) success without severe austerities. Here also, O mighty king, is the region called Jamvumarga, inhabited by birds and deer, and which constitutes the retreat of ascetics with souls under control, O thou foremost of those that have subdued their senses!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+युधिष्ठिर! पांडव! अल्लि कक्षसेनन पुण्याश्रमवू मत्तु सर्वत्र ख्यात च्यवनन आश्रमवू इवॆ. विभो! अल्लि स्वल्पवे तपस्सिनिंद मानवरु सिद्धियन्नु हॊंदुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आश्रमः कक्षसेनस्य पुण्यस्तत्र युधिष्ठिर।  
@@ -317,6 +367,11 @@ And here also is the sacred asylum of Kakshasena, and O Yudhishthira, the asylum
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महाराज! अल्लि ऋषिगळ मत्तु भावितात्मर आश्रमगळिंदॊडगूडिद, मृग पक्षिगणगळिंदॊडगूडिद जंबूमार्गविदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -349,6 +404,11 @@ And here also is the sacred asylum of Kakshasena, and O Yudhishthira, the asylum
 <details><summary>Ganguli</summary>
 
 Next lie the exceedingly sacred Ketumala, and Medhya ever graced with ascetics, and, O lord of earth, Gangadwara, and the well-known woods of Saindhava which are sacred and inhabited by the regenerate ones.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजन्! भूमिप! अल्लिये सततवू तापसरिंदॊडगूडिद केतुमाल, मेध्य मत्तु गंगारण्यगळिवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -390,6 +450,11 @@ Next lie the exceedingly sacred Ketumala, and Medhya ever graced with ascetics, 
 There also is the celebrated tank of the Grandsire, called Pushkara, the favourite abode of the Vaikanasas, and Siddhas and Rishis.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+भारत! अल्लिये पुण्यवू द्विजसेवितवू आद ख्यात सैंधवारण्य, पुष्कर ऎंब हॆसरिन वैखानसर, सिद्धर मत्तु ऋषिगळ प्रिय आश्रम पितामह ब्रह्मन पुण्य सरोवरविदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 पितामहसरः पुण्यं पुष्करं नाम नामतः।  
@@ -418,6 +483,11 @@ There also is the celebrated tank of the Grandsire, called Pushkara, the favouri
 <details><summary>Ganguli</summary>
 
 Moved by the desire of obtaining its protection, the Creator sang this verse at Pushkara, O chief of the Kurus and foremost of virtuous men!
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कुरुश्रेष्ठ! सुकृतरल्लि श्रेष्ठ! पुष्करवन्नु हॊगळि प्रजापतियु हेळिद श्लोकविदॆ. केळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -450,6 +520,11 @@ Moved by the desire of obtaining its protection, the Creator sang this verse at 
 If a person of pure soul purposes a pilgrimage to the Pushkaras in imagination even, he becometh purged from all his sins and rejoiceth in heaven!'"
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+“मनस्सिनल्लियादरू पुष्करवन्नु बयसुववनु ऎल्ल पापगळन्नू कळचिकॊंडु स्वर्गदल्लि मॆरॆयुत्तानॆ.””
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनसाप्यभिकामस्य पुष्कराणि मनस्विनः ।  
@@ -459,6 +534,11 @@ If a person of pure soul purposes a pilgrimage to the Pushkaras in imagination e
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 ‘जो मनस्वी पुरुष मनसे भी पुष्करतीर्थमें निवास करनेकी इच्छा करता है, उसके सारे पाप नष्ट हो जाते हैं और वह स्वर्गलोकमें आनन्द भोगता है’॥१८॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु महाभारतद आरण्यकपर्वदल्लि तीर्थयात्रापर्वदल्लि धौम्यतीर्थयात्रा ऎन्नुव ऎंभत्तेळनॆय अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

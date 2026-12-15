@@ -14,6 +14,11 @@ title_full = "311 अव्यक्त, महत्तत्त्व, अह�
 
 अव्यक्त, महत्तत्त्व, अहंकार, मन और विषयोंकी कालसंख्याका एवं सृष्टिका वर्णन तथा इन्द्रियोंमें मनकी प्रधानताका प्रतिपादन
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+अव्यक्त, महत्तत्व, अहंकार, मनस्सु, मत्तु विषयगळ काल परिमाण; सृष्टिय वर्णनॆ (1-14); इंद्रियगळल्लि मनस्सिन प्राधान्यतॆ (15-18).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -32,6 +37,15 @@ title_full = "311 अव्यक्त, महत्तत्त्व, अह�
 <details><summary>Ganguli</summary>
 
 "Yudhishthira said, 'It behoveth thee, O grandsire, to discourse to me on that which is freed from duty and its reverse, which is freed from every doubt, which transcends birth and death, as also virtue and sin, which is auspiciousness, which is eternal fearlessness, which is Eternal and Indestructible, and Immutable, which is always Pure, and which is ever free from the toil of exertion.'
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+याज्ञवल्क्यनु हेळिदनु: “नरश्रेष्ठ! अव्यक्तद[^bmr_12_299_299_1] काल परिमितियन्नु केळु. हत्तुसाविर कल्पगळु[^bmr_12_299_299_2] अव्यक्तद ऒंदु हगलु.
+
+[^bmr_12_299_299_1]: प्रधानक्कॆ कालविल्ल? इदु अव्यक्त प्रकृतिये?
+
+[^bmr_12_299_299_2]: 1 कल्प=864 कोटि सौरवर्षगळु.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -59,6 +73,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरश्
 "Bhishma said, 'I shall in this connection recite to thee the old narrative, O Bharata, of the discourse between Yajnavalkya and Janaka.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नराधिप! अव्यक्तद रात्रियू अष्टे प्रमाणद्दागिदॆ. मॊट्टमॊदलु सर्वदेहिगळ जीवनक्कागि आहार-ओषधिगळ सृष्टियायितु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 रात्रिरेतावती चास्य प्रतिबुद्धो नराधिप।  
@@ -79,6 +98,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरश्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+अनंतर हिरण्य अंडदिंद हॊरबंद ब्रह्मन सृष्टियायितु. आ मूर्तिये सर्वभूतगळ जन्मस्थानवॆंदु केळिद्देवॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 ततो ब्रह्माणमसृजद्धिरण्याण्डसमुद्‌भवम् ।  
@@ -98,6 +122,11 @@ _याज्ञवल्क्यजी कहते हैं—_ नरश्
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+महामुनि प्रजापतियु ऒंदु संवत्सर आ अंडदल्लिये वासिसिद्दु, नंतर हॊरबंदु अदन्नु भूमि मत्तु दिववॆंदु ऎरडागि विभजिसिदनु.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -126,6 +155,11 @@ Once on a time the famous king Daivarati of Janaka's race, fully conversant with
 "'Janaka said, 'O regenerate Rishi, how many kinds of senses are there? How many kinds also are there of Prakriti? What is the Unmanifest and highest Brahma? What is higher than Brahma? What is birth and what is death? What are the limits of Age? It behoveth thee, O foremost of Brahmanas, to discourse on all these topics unto me that am solicitous of obtaining thy grace; I am ignorant while thou art an Ocean of knowledge. Hence, I ask thee! Verily, I desire to hear thee discourse on all these subjects!
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजन्! इवु द्यावापृथिवी ऎंदे वेदगळल्लि हेळल्पट्टिवॆ. ई ऎरडु भागगळ मध्यॆ प्रभुवु आकाशवन्नु सृष्टिसिदनु.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 द्यावापृथिव्योरित्येष राजन् वेदेषु पठ्यते।  
@@ -149,6 +183,11 @@ Once on a time the famous king Daivarati of Janaka's race, fully conversant with
 <details><summary>Ganguli</summary>
 
 "'Yajnavalkya said, Hear, O monarch, what I say in an answer to these questions of thine, I shall impart to thee the high knowledge which Yogins value, and especially that which is possessed by the Sankhyas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+वेदवेदांगपारगरु ब्रह्मन कालपरिमितियु हत्तुसाविर कल्पगळिगिंद ऒंदु पाद ऊन ऎंदरॆ एळु साविरद ऐदु नूरु कल्पगळु ब्रह्मन ऒंदु हगलु ऎंदु हेळिद्दारॆ. आध्यात्म चिंतकरु ब्रह्मन रात्रियू अष्टे समयवुळ्ळद्दु ऎंदु हेळुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -207,6 +246,13 @@ Nothing is unknown to thee. Still thou askest me. One however, that is questione
 Listen now to the enumeration of those called modifications.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवुगळन्नु सृष्टिसि नंतर ऋषियु अहंकारवॆंब दिव्य भूतवन्नु सृष्टिसिदनु. आ महानृषियु देहवन्नु पडॆयुवुदर मॊदले नाल्कु[^bmr_12_299_299_3] मक्कळन्नु पडॆदुकॊंडनु. राजसत्तम! अवरु पितृगळिगू पितृगळॆंदु केळिद्देवॆ.
+
+[^bmr_12_299_299_3]: बुद्धि, अहंकार, मनस्सु मत्तु चित्त.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 चतुरश्चापरान् पुत्रान् देहात् पूर्वं महानृषिः।  
@@ -226,6 +272,15 @@ Listen now to the enumeration of those called modifications.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+नरश्रेष्ठ! देवतॆगळु[^bmr_12_299_299_4] पितृगळिगॆ[^bmr_12_299_299_5] मक्कळॆंदु केळिद्देवॆ. अवरिंदले चराचर लोकगळॆल्लवू आवृतवागिवॆ.
+
+[^bmr_12_299_299_4]: इंद्रियगळु .
+
+[^bmr_12_299_299_5]: पंचमहाभूतगळिगॆ .
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -252,6 +307,11 @@ Listen now to the enumeration of those called modifications.
 They are the ear, the skin, the tongue, and the nose; and sound, touch, form, taste, and scent, as also speech, the two arms, the two feet, the lower duct (within the body), and the organs of pleasure.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+परमेष्ठी अहंकारवु पृथिवी, वायु, आकाश, जल मत्तु ऐदनॆयदाद तेजस्सुगळॆंब पंच भूतगळन्नु सृष्टिसिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 परमेष्ठी त्वहङ्कारः सृजन् भूतानि पञ्चधा।  
@@ -271,6 +331,11 @@ They are the ear, the skin, the tongue, and the nose; and sound, touch, form, ta
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>BM Ramesh</summary>
+
+मूरनॆय सृष्टियाद अहंकारद कालपरिमाणवन्नू विद्वांसरु हेळिद्दारॆ. ऐदु साविर कल्पगळु अहंकारद ऒंदु रात्रियागुत्तदॆ. अष्टे परिमाणद हगलू सेरि अहंकारद ऒंदु दिनवागुत्तदॆ.
+</details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
@@ -295,6 +360,11 @@ They are the ear, the skin, the tongue, and the nose; and sound, touch, form, ta
 <details><summary>Ganguli</summary>
 
 Amongst these, the ten beginning with sound, and having their origin in the five great principles, are called Visesha. The five senses of knowledge are called Savisesha, O ruler of Mithila.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! पार्थिव! पंचमहाभूतगळल्लि अनुक्रमवागि शब्द, स्पर्श, रूप, रस मत्तु गंधगळॆंब विशेष गुणगळिवॆ. इवु नित्यवू इरुववुगळन्नु आवेशिसिरुत्तवॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -324,6 +394,13 @@ Amongst these, the ten beginning with sound, and having their origin in the five
 Persons conversant with the Science of Adhyatma regard the mind as the sixteenth. This is conformable to thy own views as also to those of other learned men well acquainted with the truths about principles. From the Unmanifest, O king, springs the Mahat-soul. The learned say this to be the first creation relating to Pradhana (or Prakriti): From Mahat, O king of men, is produced Consciousness. This has been called the second creation having the Understanding for its essence.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवुगळु भूतगळन्नु आवेशिसिरुवुदरिंद अन्योन्यरल्लि स्नेहवुंटागुत्तदॆ. अन्योन्यर हितदल्लि निरतरागिरुत्तारॆ. अन्योन्यरन्नु गौरविसुत्तारॆ मत्तु अन्योन्यरल्लि स्पर्धिसुत्तारॆ कूड. [^bmr_12_299_299_6]
+
+[^bmr_12_299_299_6]: अन्योन्यमतिवर्तंते (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 यैराविष्टानि भूतानि अहन्यहनि पार्थिव।  
@@ -350,6 +427,13 @@ Persons conversant with the Science of Adhyatma regard the mind as the sixteenth
 <details><summary>Ganguli</summary>
 
 From Consciousness hath sprung the Mind which is the essence of sound and the others that are the attributes of space and the rest. This is the third creation, said to relate to Consciousness. From mind have sprung the great elements, (numbering five), O king! Know that this is the fourth creation called mental, as I say. Persons conversant with the primal elements say that Sound and Touch and Form and Taste and Scent are the fifth creation, relating to the Great (primal) elements.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+अन्योन्यरन्नु कॊंदुहाकुत्ता विषयासक्त प्राणिगळु तिर्यग्योनिगळल्लि प्रवेशिसि प्रपंचदल्लि सुत्ताडुत्तिरुत्तवॆ.
+
+मूरु साविर कल्पगळु इवुगळ ऒंदु हगलॆंदु हेळुत्तारॆ. अष्टे समयद रात्रियू इवक्किवॆ. नराधिप! इदे कालमानवन्नु मनस्सिगू हेळिद्दारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -385,6 +469,13 @@ From Consciousness hath sprung the Mind which is the essence of sound and the ot
 The creation of the Ear, the Skin, the Tongue, and the Scent, forms the sixth and is regarded as having for its essence multiplicity of thought.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! इंद्रियगळिंद संचालितगॊंड मनस्सु ऎल्ल विषयगळ बळिगू होगुत्तदॆ. इंद्रियगळु विषयगळन्नु नोडुवुदिल्ल. मनस्सु मात्र विषयगळन्नु नोडुत्तदॆ. [^bmr_12_299_299_7]
+
+[^bmr_12_299_299_7]: चारितं (भारत दर्शन).
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 मनश्चरति राजेन्द्र चारितं सर्वमिन्द्रियैः ॥ १६ ॥  
@@ -417,6 +508,11 @@ The creation of the Ear, the Skin, the Tongue, and the Scent, forms the sixth an
 <details><summary>Ganguli</summary>
 
 The senses that come after the Ear and the others (i.e., the senses of action) then arise, O monarch. This is called seventh creation and relates to the senses of Knowledge. Then, O monarch, come the breath that rises upward (viz., Prana) and those that have a transverse motion (viz., Saman, Udana, and Vyana). This is the eighth creation and is called Arjjava. Then come those breaths that course transversely in the lower parts of the body (viz., Samana, Udana and Vyana) and also that called Apana coursing downwards. This, ninth creation, is also called Arjjava, O king.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कण्णु रूपगळन्नु नोडुत्तदॆयादरू अदु मनस्सिन मूलक नोडुत्तदॆ. मनस्सिल्लदे कण्णुगळु रूपगळन्नु नोडुवुदिल्ल. मनस्सु व्याकुलगॊंडिरुवाग कण्णुगळु नोडुत्तिद्दरू नोडुत्तिरुवुदिल्ल. हागॆये इंद्रियगळॆल्लवू तावे तम्म कॆलसगळन्नु माडुत्तिरुवंतॆ तोरुत्तदॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -464,6 +560,13 @@ These nine kinds of creation, and these principles, O monarch, which latter numb
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+राजेंद्र! मनस्सु विषयगळिंद विमुखगॊंडरॆ इंद्रियगळू विषयगळिंद निवृत्तवागुत्तवॆ. आदरॆ इंद्रियगळु विरक्तवादरू मनस्सु विरक्तवागुवुदिल्ल. [^bmr_12_299_299_8]
+
+[^bmr_12_299_299_8]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: न चेंद्रियाणि पश्यंति मन एवात्र पश्यति।   (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 न चेन्द्रियव्युपरमे मनस्युपरमो भवेत्।  
@@ -503,6 +606,13 @@ After this, O king, listen to me as I tell thee durations of time as indicated b
 [^g12_12_311_4_n4]: Arjjava mean 'relating to straight paths or courses,' so called from the straight course of these winds or breaths. By reference to these breaths is intended the other limbs of the physical system besides those already indicated.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद इंद्रियगळॆल्लवुगळ ऒडॆयनु मनस्सु ऎंदु हेळुत्तारॆ. ई महायशस्वी मनस्सु सर्व भूतगळन्नू आवेशिसिदॆ.” [^bmr_12_299_299_9]
+
+[^bmr_12_299_299_9]: इदक्कॆ मॊदलु ई ऒंदु श्लोकार्धविदॆ: एवं मनःप्रधानानि इंद्रियाणि प्रभावयेत्।   (भारत दर्शन)
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 इन्द्रियाणां तु सर्वेषामीश्वरं मन उच्यते।  
@@ -512,6 +622,11 @@ After this, O king, listen to me as I tell thee durations of time as indicated b
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 मनको सम्पूर्ण इन्द्रियोंका स्वामी कहा जाता है। महायशस्वी नरेश! जगत्‌के समस्त प्राणी इस मनका ही आश्रय लेते हैं॥२१॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्रीमहाभारतदल्लि शांति पर्वदल्लि मोक्षधर्म पर्वदल्लि याज्ञवल्क्यजनकसंवाद ऎन्नुव इन्नूरातॊंभत्तॊंभत्तने अध्यायवु.
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>

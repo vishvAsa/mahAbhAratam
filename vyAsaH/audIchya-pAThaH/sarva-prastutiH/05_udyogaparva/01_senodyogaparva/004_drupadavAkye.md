@@ -14,6 +14,11 @@ title_full = "004 राजा द्रुपदकी सम्मति"
 
 राजा द्रुपदकी सम्मति
 </details>
+
+<details><summary>BM Ramesh - सारः</summary>
+
+सात्यकिय मातुगळन्नु अनुमोदिसुत्ता द्रुपदनु मृदुवागि मातनाडुववनु अशक्तनॆंदु तिळिदुकॊळ्ळुव दुर्योधननॊंदिगॆ नयवागि मातनाडबारदॆंदू, दुर्योधननु अवरन्नु केळिकॊळ्ळुवुदर मॊदले मित्ररल्लि प्रस्ताविसि सेनॆयन्नु ऒट्टुगूडिसबेकॆंदू हेळि (1-9), मित्र राजर पट्टियन्नु माडिदुदु (10-27).
+</details>
 </details>
 
 <details open><summary>मूलम् (वचनम्) (गोरक्षपुर-पाठः)</summary>
@@ -34,6 +39,11 @@ title_full = "004 राजा द्रुपदकी सम्मति"
 <details><summary>Ganguli</summary>
 
 "Drupada said, 'O mighty-armed one, it will, without doubt, be even as thou hast said! Never will Duryodhana give up the kingdom by peaceful means, and Dhritarashtra, who dotes on his son, will follow him in his wish. And so will Bhishma and Drona from imbecility, and Karna and Sakuni from folly.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+द्रुपदनु हेळिदनु: “महाबाहो! नीनु हेळिदंतॆये आगुत्तदॆ ऎन्नुवुदरल्लि संशयविल्ल. दुर्योधननु ऒळ्ळॆय मातुगळिगॆ राज्यवन्नु बिट्टुकॊडुवुदिल्ल. मगन मेलिन प्रीतियिंद धृतराष्ट्र, कार्पण्यतॆयिंद भीष्म-द्रोणरु मत्तु मूर्खतनदिंद राधेय-सौबलरु अवनन्ने अनुसरिसुत्तारॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -72,6 +82,13 @@ _(सात्यकिकी बात सुनकर) द्रुपदन�
 The words of Valadeva command themselves to my judgment; the course pointed out by him should, indeed, be followed by a man who desires peaceful settlement.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+बलदेवन मातादरो नन्न ज्ञानक्कॆ सिलुकुवुदिल्ल. अवनु हेळिदुदन्नु सुनयरागिरलु बयसुव पुरुषर मुंदॆ माडबेकु.
+
+आदरॆ धार्तराष्ट्रनन्नु मृदुवाद वचनगळल्लि ऎंदू मातनाडिसबारदु. पापबुद्धिय अवनन्नु नयमातुगळिंद बदलायिसुवुदु असाध्य ऎंदु ननगन्निसुत्तदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 बलदेवस्य वाक्यं तु मम ज्ञाने न युज्यते।  
@@ -102,6 +119,11 @@ The words of Valadeva command themselves to my judgment; the course pointed out 
 <details><summary>Ganguli</summary>
 
 But Duryodhana should never be addressed in mild words. Vicious by nature, he, I believe cannot be brought to reason by mildness. In respect of an ass, mildness is in place; but in respect of animals of the bovine species, severity should be resorted to. If any one were to speak mild words to Duryodhana, vicious by nature that wicked wight would consider the speaker to be an imbecile person.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+कत्तॆगळॊंदिगॆ सौम्यवागि नडॆदुकॊळ्ळबेकु. गोवुगळॊंदिगॆ तीक्ष्णवागि नडॆदुकॊळ्ळबेकु. ऒंदुवेळॆ दुर्योधननॊडनॆ मृदुवागि मातनाडिदरॆ आ पापि पापचेतसियु मृदुवागि मातनाडुववनु अशक्तनॆंदु तिळिदुकॊळ्ळुत्तानॆ. मृदुवागि नडॆदुकॊंडरॆ आ मूढनु ताने गॆद्दॆनॆंदु तिळिदुकॊंडुबिडुत्तानॆ.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -160,6 +182,11 @@ If a mild course is adopted towards him, the fool will think that he has won.
 Let us do even this, let us make preparations; let us send word to our friends that they may collect an army for us.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+नावु इदन्नू माडोण; तयारियन्नू माडोण! नम्म मित्ररल्लि प्रस्ताविसि सेनॆयन्नु ऒट्टुगूडिसोण!
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 एतच्चैव करिष्यामो यत्नश्च क्रियतामिह।  
@@ -183,6 +210,11 @@ Let us do even this, let us make preparations; let us send word to our friends t
 <details><summary>Ganguli</summary>
 
 Let speedy messengers go to Salya, and Dhrishtaketu, and Jayatsena, and the prince of the Kekayas.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शीघ्रवागि होगबल्ल दूतरन्नु शल्य, दृष्टकेतु, जयत्सेन, मत्तु केकय राजरॆल्लर बळि कळुहिसोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -210,6 +242,11 @@ Let speedy messengers go to Salya, and Dhrishtaketu, and Jayatsena, and the prin
 Duryodhana also, on his part, will send word to all the kings, Rightminded persons, however, respond to the request of those that first beseech them. Therefore, I ask you to make haste in first preferring your suit to these rulers of men.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+दुर्योधननू कूड ऎल्लॆडॆ दूतरन्नु कळुहिसुत्तानॆ. आदरॆ ऒळ्ळॆयवरु मॊदलु बंदु केळिकॊंडवर कडॆ होगुत्तारॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 स च दुर्योधनो नूनं प्रेषयिष्यति सर्वशः।  
@@ -235,6 +272,11 @@ Duryodhana also, on his part, will send word to all the kings, Rightminded perso
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>BM Ramesh</summary>
+
+आदुदरिंद अवसर माडि मॊदले नरेंद्ररन्नु केळिकॊळ्ळोण. महाकार्यवॊंदु कायुत्तिदॆ ऎंदु ननगन्निसुत्तिदॆ.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 तत् त्वरध्वं नरेन्द्राणां पूर्वमेव प्रचोदने।  
@@ -258,6 +300,11 @@ Duryodhana also, on his part, will send word to all the kings, Rightminded perso
 <details><summary>Ganguli</summary>
 
 Meseems that a great undertaking is awaiting us.
+</details>
+
+<details><summary>BM Ramesh</summary>
+
+शीघ्रदल्लिये शल्य मत्तु अवन अनुयायि नृपरिगॆ, पूर्वसागरदल्लि वासिसुव अमितौजस राज भगदत्तनिगॆ, उग्र हार्दिक्य मत्तु आहुकरिगॆ, दीर्घप्रज्ञ, मल्ल, विभू रोचमाननिगॆ हेळि कळुहिसोण.
 </details>
 
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
@@ -332,6 +379,11 @@ Quickly send word to Salya, and to the kings under him, and to king Bhagadatta o
 Let Vrihanta be summoned and king Senavindu, and Vahlika and Mudjakesa and the ruler of the Chedis, and Suparsva, Suvahu; and that great hero, Paurava; and also the kings of the Sakas, the Pahlavas, and the Daradas, and Surari, and Nadija, and king Karnavest, and Nila, and the valiant king Viradharman; and Durjaya, and Dantavakra, and Rukmi, and Janamejaya; and Ashada and Vayuvega, and king Purvapali; and Bhuritejas, and Devaka, and Ekalaya with his sons; and also the kings of the Krausha race, and the valiant Kshemamurti, and the kings of the Kamboja and the Richika tribes, and of the western sea-coast; and Jayatsena and the king of Kashi, and the rulers of the land of the five rivers, and the proud son of Kratha, and the rulers of the mountain regions, and Janaki, and Susarman and Maniman, and Potimatsyaka, and the valiant Dhrishtaketu, and the ruler of the kingdom of Pansu; and Paundra, and Dandadhara, and the brave Vrihatsena; and Aparajita, and Nishada and Srenimat and Vasumat; and Vrihadvala of great strength, and Vahu the conqueror of hostile cities; and the warlike king Samudrasena with his son; and Uddhava, and Kshemaka and king Vatadhana; and Srutayus, and Dridhayus, and the gallant son of Salwa; and the king of the Kalingas, and Kumara, unconquerable in battle.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्लरन्नू करॆसोण: बृहंत, पार्थिव सेनाबिंदु, पापजित्, प्रतिविंध्य, चित्रवर्म, सुवास्तुक, बाह्लीक, चैद्याधिपति, मुंजकेश, सुपार्श्व, सुबाहु, महारथि पौरव, शक-पह्ल- मत्तु दरदर नृपरु, कांबोजा, ऋषिका, पश्चिम अनूपका, जयत्सेन, काशि, मत्तु पंचनदद नृपरु, जानकि, सुशर्म, मणिमान्, पौतिपत्सक, पांसुराष्ट्राधिप, वीर्यवान् दृष्टकेतु, औड्र, दंडधार, वीर्यवान् बृहत्सेन, अपराजित, निषाद, श्रेनिमत्, वसुमत्, महौजस बृहद्बल, परपुरंजय बाहु, पुत्ररॊंदिगॆ वीर्यवान राज समुद्रसेन, अदारि, नदीज, राज कर्णवेष्ट, समर्थ, सुवीर, मार्जार, कन्यक, महावीर कद्रु, निकरस्तुमुल, क्रथ, वीरधर्म नील, वीर्यवान् भूमिपाल, दुर्जय दंतवक्त्र, रुक्मि, जनमेजय, आषाढ, वायुवेग, पार्थिव पूर्वपाली, भूरितेज देवक, अवन मग एकलव्य, राज कारूषक, वीर्यवान क्षेमधूर्ति, उद्भव, क्षेमक, पार्थिव वाटदान, श्रुतायु, दृढायु, वीर्यवान् शाल्वपुत्र, कलिंगर राज युद्ध धुर्मद कुमार.
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 आनीयतां बृहन्तश्च सेनाबिन्दुश्च पार्थिवः।  
@@ -379,6 +431,11 @@ Let Vrihanta be summoned and king Senavindu, and Vahlika and Mudjakesa and the r
 Speedily send word to these. This is what recommends itself to me.
 </details>
 
+<details><summary>BM Ramesh</summary>
+
+इवरॆल्लरिगू शीघ्रदल्लि हेळिकळुहिसबेकॆंदु नन्न बद्धिगॆ हॊळॆयुत्तदॆ. राजन्! नन्न ई पुरोहित ब्राह्मणनन्नु शीघ्रदल्लिये धृतराष्ट्रनल्लिगॆ कळुहिसोण. दुर्योधननिगॆ एनु हेळबेकॆन्नुवुदन्नू, शांतनव, नृप धृतराष्ट्र मत्तु विदुषरल्लि श्रेष्ठ द्रोणनिगॆ एनु हेळबेकॆन्नुवुदन्नू अवनिगॆ तिळिसिकॊडु.”
+</details>
+
 <details><summary>मूलम् (गोरक्षपुर-पाठः)</summary>
 
 अयं च ब्राह्मणो विद्वान् मम राजन् पुरोहितः।  
@@ -413,6 +470,11 @@ And let this my priest, learned Brahmana, be sent, O king, to Dhritarashtra. Tel
 <details><summary>अनुवाद (हिन्दी) (गोरक्षपुर-पाठः)</summary>
 
 दुर्योधनसे क्या कहना है? शान्तनुनन्दन भीष्मजीसे किस प्रकार बातचीत करनी है? धृतराष्ट्रको क्या संदेश देना है? तथा रथियोंमें श्रेष्ठ द्रोणाचार्यसे किस प्रकार वार्तालाप करना है? यह सब उन्हें समझा दीजिये॥
+</details>
+
+<details><summary>BM Ramesh (समाप्तिः)</summary>
+
+इदु श्री महाभारतदल्लि उद्योग पर्वदल्लि उद्योग पर्वदल्लि द्रुपदवाक्य ऎन्नुव नाल्कनॆय अध्यायवु।
 </details>
 
 <details><summary>मूलम् (समाप्तिः) (गोरक्षपुर-पाठः)</summary>
