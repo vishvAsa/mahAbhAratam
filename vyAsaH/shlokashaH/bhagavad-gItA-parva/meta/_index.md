@@ -29,4 +29,5 @@ unicode_script = "devanagari"
 
 > **TODO: Pending details** — paid-LLM proofreading pending for:
 > - `gItA-tAtparya-chandrikA_madhyama-ShaTka.md` — paid Sanskrit proofread, hyphenation, and headings pending; see file top.
+> - `sms-chari_philosophy-of-bhagavadgita.md` — paid/human English+IAST proofread + chapter headings pending; see file top.
 > Remove when the pending pass is completed; details in each file.
