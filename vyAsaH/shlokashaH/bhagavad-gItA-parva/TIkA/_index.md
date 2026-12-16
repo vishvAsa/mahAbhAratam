@@ -3,3 +3,7 @@ title = "+टीका"
 +++
 
 मधुसूदन-सरस्वती - : [TW](https://archive.org/details/bhagavad-gita-gudhartha-dipika-madhusudana-saraswati-hindi/page/10/mode/1up)
+
+> **TODO: Pending details** — paid-LLM proofreading pending for:
+> - `viShvaksenaH_vyAkhyAmRta-saritA_hi.md` — paid/human Hindi+Sanskrit proofread + adhyāya headings pending; see file top.
+> Remove when the pending pass is completed; details in each file.
