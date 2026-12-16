@@ -26,3 +26,7 @@ unicode_script = "devanagari"
   - मधुसूदनसरस्वती
 - वल्लभः
   - पुरुषोत्तमः
+
+> **TODO: Pending details** — paid-LLM proofreading pending for:
+> - `gItA-tAtparya-chandrikA_madhyama-ShaTka.md` — paid Sanskrit proofread, hyphenation, and headings pending; see file top.
+> Remove when the pending pass is completed; details in each file.
