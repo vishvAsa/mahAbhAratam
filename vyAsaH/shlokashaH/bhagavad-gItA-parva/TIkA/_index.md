@@ -8,4 +8,5 @@ title = "+टीका"
 > - `viShvaksenaH_vyAkhyAmRta-saritA_hi.md` — paid/human Hindi+Sanskrit proofread + adhyāya headings pending; see file top.
 > - `te_peDa-tirumalAchAryaH.md` — paid/human Telugu+Sanskrit proofread + adhyāya headings pending; see file top.
 > - `hi_rangarAmAnujaH_gItA-rahasya-chandrikA.md` — paid/human Sanskrit+Hindi proofread & adhyāya headings pending; see file top.
+> - `ta_puttUr-kRShNasvAmI_07-08.md` — paid/human Tamil+Sanskrit proofread & adhyāya headings pending; see file top.
 > Remove when the pending pass is completed; details in each file.
