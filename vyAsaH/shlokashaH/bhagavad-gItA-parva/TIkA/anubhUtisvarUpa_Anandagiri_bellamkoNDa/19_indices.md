@@ -4,11 +4,15 @@ unicode_script = "devanagari"
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/bellamkoNDa-rAmarAyaH/bhagavad-gItA-bhAShyam_anubhUtisvarUpa-Anandagiri-rAmarAya_1.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread and verse/commentary blocks.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread and verse/commentary blocks.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ॥ समर्पितश्चायं श्रीहयग्रीवपरब्रह्मणे ॥
 प्रकाशमेनं परिलक्ष्य कौस्तुभप्रकाशमप्यात्मनि संशयाकुलम्।

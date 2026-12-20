@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/rAmAnujaH/gItA-bhAShyam/BHAGAVAD_GITA_VYAKHYAMRTASARITA_HINDI__RAMANUJA_SAMPRADAYA.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread (devanagari, IAST diacritics/Sanskrit quotes); hyphenate Sanskrit quotes only.
-> - Pending: chapter/adhyāya headings structure.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread (devanagari, IAST diacritics/Sanskrit quotes); hyphenate Sanskrit quotes only.
+- Pending: chapter/adhyāya headings structure.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ॥ श्रियै नमः ॥ श्रीमते रामानुजाय नमः । श्रीवादिभीकरमहागुरवे नमः ।
 

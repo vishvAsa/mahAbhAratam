@@ -5,11 +5,15 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/rAmAnujaH/gItA-bhAShyam/The_Hindu_Philosophy_of_Conduct_Lectures_On_The_Gita.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English+IAST proofread and volume/lecture headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English+IAST proofread and volume/lecture headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 THE HINDU PHILOSOPHY OF CONDUCT
 

@@ -5,12 +5,16 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/rAmAnujaH/gItA-bhAShyam/Chari-PhilosophyOfTheBhagavadgita.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread (latin); hyphenate only Sanskrit sūtras/ślokas, keep Hindi/English prose unhyphenated.
-> - Pending: prakaraṇa/chapter headings structure.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread (latin); hyphenate only Sanskrit sūtras/ślokas, keep Hindi/English prose unhyphenated.
+- Pending: prakaraṇa/chapter headings structure.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 The
 

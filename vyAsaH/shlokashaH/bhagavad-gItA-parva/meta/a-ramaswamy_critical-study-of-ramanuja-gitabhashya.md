@@ -5,11 +5,15 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/rAmAnujaH/gItA-bhAShyam/critical-study-of-ramanuja-gita-bhashya_en.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR (detexted) + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English proofread, IAST/Sanskrit quote cleanup, and chapter headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR (detexted) + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English proofread, IAST/Sanskrit quote cleanup, and chapter headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 A
 

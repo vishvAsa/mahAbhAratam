@@ -5,11 +5,15 @@ unicode_script = "tamil"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/puttUr/gItA_07-08.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Tamil+Sanskrit proofread, commentary separation, and adhyāya/śloka headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Tamil+Sanskrit proofread, commentary separation, and adhyāya/śloka headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 MEN
 1320

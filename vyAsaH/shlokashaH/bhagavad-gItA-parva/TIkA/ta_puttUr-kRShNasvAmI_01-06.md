@@ -5,11 +5,15 @@ unicode_script = "tamil"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/puttUr/gItA_09-12.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Tamil+Sanskrit proofread, commentary separation, and adhyāya 1–6 headings (note: source PDF is misnamed gItA_09-12.pdf).
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Tamil+Sanskrit proofread, commentary separation, and adhyāya 1–6 headings (note: source PDF is misnamed gItA_09-12.pdf).
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ஸ்ரீமதே ராமாநுஜாய நம
 
