@@ -57,6 +57,30 @@ Yet for the 23 For, if at any time, I do not keep Myself engaged in work without
 
 Should I fail to do work appropriate to My station in life, then even the virtuous men following My example will neglect their duties and on that account they would be destroyed and be lost.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘अहं’ - ऎंदरॆ सर्वॆश्वरनू, सत्यसंकल्पनू, नन्न संकल्प मात्रदिंदले जगत्तिन सृष्टि, अभिवृद्धि मत्तु लयगळॆंब लीलॆयन्नु माडुववनू, स्वेच्छॆयिंदले जगत्तिगॆ उपकार माडलु मर्त्यनागि मनुष्यरल्लि जनिसिद्दरू शिष्टजनरल्लि अग्रेसरनाद वसुदेवन मनॆयल्लि अवतरिसि, आ वसुदेवन कुलक्कुचितवाद कर्मानुष्ठानदल्लि जागरूकनागि यावागलू प्रवर्तिसुववनागदे होदरॆ, ‘मम’ - ऎंदरॆ शिष्टजनाग्रेसरनाद वसुदेवन पुत्रनाद नन्न मार्गवन्नु अल्पज्ञरू शिष्टरू आदवरु, ‘ऎल्ल रीतियिंदलू इदुवे धर्मवु’, - ऎंदु अनुसरिसि नडॆयुवरु. अवरादरो तम्म कर्तव्य माडदे इरुवुदरिंदलू, हागॆ माडदे इरुवुदरिंद उंटागुव प्रत्यवायदिंदलू आत्मावलोकवन्नु हॊंददॆ नरकवन्नु सेरुववरागुवरु. नानु कुलोचितवाद कर्मवन्नु माडदे होदरॆ हागॆये समस्तराद शिष्ट जनरू नन्न आचारद आधारदिंद धर्मनिश्चयवन्नु माडिकॊळ्ळुववरागि कर्मवन्नु माडदॆये ‘उत्तीदेयुः’ ऎंदरॆ नष्टरागुवरु. शास्त्रदल्लि विधिसिरुव आचारवन्नु पालनॆ माडदॆ होद कारण नानु ऎल्ल शिष्टकुलगळ संकरवन्नु उंटु माडिदवनागुत्तेनॆ. आ कारणदिंदले ई प्रजॆगळन्नॆल्ल नाश माडुववनागुवॆनु.
+
+इदे रीतियल्लिये नीनू कूड शिष्टजनरल्लि अग्रेसरनाद पांडुविन मगनू, युधिष्ठिरन तम्मनू आद अर्जुननू आगिद्दु, ऒंदु वेळॆ ज्ञाननिष्ठॆयल्लि प्रवर्तिसुववनादरॆ आग निन्न आचारवन्नु अनुसरिसि नडॆयुव अल्पज्ञरु शिष्टरू अदु मुमुक्षुगळु तम्म तम्म अधिकारवन्नु तिळियदॆ, कर्मनिष्ठॆयल्लि अधिकरिसदॆ नाशहॊंदुवरु. आदुदरिंद श्रेष्ठनॆंदु परिगणिसल्पडुव विद्वांसनू कर्मवन्ने माडबेकु.
+
+**विवरणम्**
+
+श्लोक २२रल्लि श्रीकृष्णनु तनगॆ याव कर्तव्यवागली प्रयोजनवागली इल्लवॆंदनष्टे? हागादरॆ एतक्कॆ कर्ममाडबेकु ऎंब शंकॆ एळुत्तदॆ. अदक्कॆ उत्तरवन्नु श्लोक २३रल्लि ‘यदि ह्यहं न वर्तेयं’ ऎंदु हेळिदॆ.
+
+‘न मे पार्थास्ति कर्तव्यं त्रिषु लोकेषु’ - ऎंदु हेळुवुदु ऎल्ल अवतारगळिगू अन्वयिसुवुदु. ‘मनुष्याः पार्थ सर्वशः’ ऎंदु इल्लि हेळिरुवुदरिंद, ‘यदि ह्यहं’ ऎंबुदु कृष्णावतारक्कॆ असाधारणवादुदु. आदुदरिंद ‘यदि ह्यहं’ ऎंबल्लि ‘अहं’ ऎंदु निर्देश माडिरुवुदु ईश्वरस्वभावसमुच्चितवाद कृष्णावतारक्कॆ असाधारणवागि अन्वयिसुवुदागिदॆ. आदुदरिंद भाष्यदल्लि ‘अहं सर्वॆश्वरः’ ऎंदु निरूपिसलागिदॆ.
+
+‘छंदतः जगदुपकृतिमर्त्यः जातोSपि’ - छंदतः ऎंबुवुदरिंद कर्माधीनवागि अल्ल ऎंदु हेळिदंतायितु. तन्न संकल्प मात्रदिंदले ऎल्लरन्नू नियमिसलु शक्तने आगिद्दरू ज्ञानप्रधानवे मॊदलादवुगळ मूलक प्रवर्तनगॊळिसुवुदक्कागि ‘जगदुपकृतिमर्त्यनागि हुट्टिदरू’ ऎंदु हेळलायितु. हागल्लदॆ भूतावेशन्यायदिंद प्रवर्तन माडिसिदरॆ अवरिगॆ शास्त्रवश्यतॆय अभावद कारण आ शास्त्रानुष्ठानदिंद बरुव फल बारदॆ होगुत्तदॆ ऎंब भाव. ‘जगदुपकृति मर्त्यं को विजेतुं
+
+समर्थः’(वि. पु. ५-३०-८०) ऎंदु हेळिदॆयष्टे? ‘अपि’ ऎंदु हेळिरुवुदरिंद ‘कर्मवश्यवल्लद अवतारवादरू’ ऎंबर्थ बरुत्तदॆ. ‘अजायमानो बहुधा विजायते’(पु. सू.) ऎंदू ‘नाकारणात्कारणाद्वा कारणाकारणान्नच | शरीरग्रहणं वापि धर्मत्राणाय केवलं’॥  
+(वि. पु. ५-१-५०) ऎंदु हेळिरुवुदन्नु अनुसंधान माडबेकु.
+
+“तत्कुलोचिते कर्मणि’ - ईश्वरनाद इवनु याव कर्मदल्लि ताने वर्तिसियानु? अवनु अकर्मवश्य. परमार्थतः वर्णाश्रमादिगळागली मनुष्यत्वादिगळागली अवनिगिल्ल. तन्न इच्छॆयंतॆये कर्म माडुववनादरू उचितवाद कर्मवु ताने यावुदादीतु? ई आशंकॆयन्नु परिहरिसलु ‘तत्कुलोचिते कर्मणि’ ऎंदु भाष्य. परमार्थतः इवनिगॆ वर्णाश्रमगळिल्लवॆंबुदु निजवे आदरू तत्तदुचितवाद कर्मवन्नु माडुवुदक्कागि तन्न अप्राकृतवाद रूपवन्नु आया जातीय सन्निवेशदल्लि परिणामगॊळिसुत्तानॆ. अल्लि आया जातीयत्व बुद्धियिंद अनुसरिसबेकाद अनुष्ठानगळु संभविसुवुवु ऎंब भाव.
+
+‘मदाचारायत्तधर्मनिश्चयाः’ - ऎल्ल शास्त्रार्थगळन्नू ऎल्लरू निश्चयिसिकॊळ्ळुवुदु अशक्य. आदुदरिंद शिष्टाचारद कडॆ गमन कॊट्टु अदरंतॆ आचरणॆयन्नु माडुववरागुत्तारॆ.
+
+‘अर्जुनस्य’ - तंदॆ, कुल मॊदलाद संबंधगळु हागिरलि. स्वयमेव शिष्ट जनाग्रेसरनॆंदु अर्जुन प्रसिद्धनागिद्दानॆ. ऊर्वशीवृत्तांत विराटन तनयॆय वृत्तांतगळु इवन्नु समर्थिसुत्तवॆ. इवॆल्लवू ध्वनितवागिवॆ इल्लि. ‘स्वाधिकारं अजानंतः’ ज्ञानयोग परमधर्मवादुदरिंद शिष्टनु अदन्नु अनुष्ठिसबेकु. अदन्नु अनुसरिसुवुदु जनरिगॆ मोक्षप्रदवे सरि. आदुदरिंद लोकरक्षॆये आगुवुदु. ई आशंकॆगॆ उत्तरवन्नु ‘स्वाधिकारं अजानंतः’ ऎंबल्लि हेळिदॆ. ज्ञानयोगक्कॆ अनधिकारिगळादवरु अल्लि प्रवेशिसिदरॆ अवरिगॆ ज्ञानयोग सिद्धिसुवुदिल्ल. अवरु कर्मयोगवन्नु बिट्टवरागिद्दारॆ. हीगागि उभयभ्रष्टतॆ आदीतु ऎंब भाव.
+</details>
 </details>
 
 अकरणाद् एव  
@@ -160,6 +184,7 @@ Therefore I would be destroying all these people.
 
 Similarly if you Arjuna, a son of Paandu and a brother of the most virtuous Yudhishtira claim fit enough to follow Jnaana Yoga, (fail to do your duty) then the virtuous aspirants not understanding their competence would, to follow your way, give up the practice of Karma Yoga and will be lost.
 </details>
+
 </details>
 
 
@@ -203,6 +228,7 @@ Even so, if you, Arjuna, a son of Pandu and a brother of Yudhisthira and the for
 135 Failure to perform the rituals and duties proper to one's caste and stage of life causes spiritual damage through the intermediate state of confusion of duties A Ksatriya giving up fighting in war, which is what a Brahmin's duty 18, offers an illustration of such confusion From such confusion follows disqualification for the performance of enjoined duties and rituals This consti- tutes the spiritual damage (TC)  
 136 T C here anticipates and argues against a modern view that the Gita teaches the gospel of the pursuit of worldly or secular activity The unlearned men of verse 26 are not the worldly-minded, and the work to which they are attached is not secular activity Were it so, the wise would be called upon to indulge in secular activities giving up religious duties and works This goes against the entire trend of the teaching so far Moreover, the context here 19 concerned with the nature of the self and the means for self realisation It is pointed out therefore that the unlearned are those having imperfect knowledge of the self, and the work to which they are attached is enjoined duty and rite.
 </details>
+
 </details>
 
 

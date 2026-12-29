@@ -29,6 +29,11 @@ title = "08 ज्ञानविज्ञानतृप्तात्मा"
 
 [[७-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(ज्ञान) आत्मस्वरूपद ज्ञानदिंदलू(विज्ञान) अदु प्रकृतिगिंत विलक्षणवादुदॆंब विशेष ज्ञानदिंदलू(तृप्तात्मा) तृप्ति हॊंदिद मनस्सुळ्ळवनू,(कूटस्थः) कूटदंतॆ विकार हॊंददॆ अनुवर्तिसिकॊंडु बरुव ज्ञानैकाकारनाद आत्मनल्लि स्थितनादवनू(विजितेंद्रियः) इंद्रियगळन्नॆल्ला জয়िसिदवनू(समलोष्ठात्मकांचनः) मण्णिन हॆंटॆ, कल्लु, चिन्न इवुगळन्नॆल्ला समनागि काणुववनू आद (योगी) कर्मयोगियु(युक्त इत्यु च्यते) योगाभ्यास माडलु अर्हनॆंदु हेळल्पडुत्तानॆ.
+</details>
 </details>
 
 **ज्ञान-विज्ञान-तृप्तात्मा** आत्म-स्वरूप-विषयेण ज्ञानेन,  
@@ -73,6 +78,27 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** The Yogin whose mind is sated with jnaana of the self and also the mutual difference of the self from Prakriti, who is established in self / whose senses are controlled / to whom earth, stone, gold look alike is known as "integrated".
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ज्ञानविज्ञानतृप्तात्मा- ऎंदरॆ आत्मस्वरूपवन्नु कुरित ज्ञानदिंद मत्तु अदु प्रकृतिगिंतलू विलक्षणवाद ज्ञानाकारवन्नुळ्ळुदॆंब विज्ञानदिंदलू तृप्तियन्नु हॊंदिद मनस्सुळ्ळवनू, कूटस्थ - ऎंदरॆ देव, मनुष्य मॊदलाद अवस्थॆगळल्लॆल्ला अनुवर्तिसिकॊंडे बरुवंथदू, समस्तात्मरुगळिगू साधारणवादुदू आद ज्ञानैकाकारवन्नुळ्ळ आत्मनल्लि नॆलॆ निंतवनू, आ कारणदिंदले ऎल्ल इंद्रियगळन्नू जयिसिदवनू, मण्णिन हॆंटॆ, कल्लु मत्तु चिन्न ऎंब इवुगळल्लि समभाववुळ्ळवनू - ऎंदरॆ प्रकृतिगिंतलू विलक्षणवाद आत्मस्वरूपदल्लि निष्ठनागिरुवुदरिंद प्राकृतवाद वस्तुविशेषगळल्लि भोग्यत्व बुद्धि इल्लदवनाद कारण मण्णिन हॆंटॆ, कल्लु मत्तु चिन्न ऎंब इवुगळल्लि समनाद प्रयोजनवुळ्ळवनू आद याव कर्मयोगि इरुवनो अवनु युक्तनु ऎन्निसिकॊळ्ळुत्तानॆ - ऎंदरॆ आत्मावलोकन रूपवाद योगाभ्यासक्कॆ अर्हनु ऎन्निसिकॊळ्ळुत्तानॆ.
+
+**विवरणम्**
+
+हिंदिन श्लोकदल्लि इंद्रियजयवन्नू, द्वंद्वगळन्नु सहिसिकॊळ्ळुविकॆयन्नू हेळलायितु. ई श्लोकदल्लि अवुगळिगॆ कारणवु हेळल्पडुत्तदॆ.
+
+‘ज्ञानविज्ञानतृप्तात्मा’ - ज्ञान मत्तु विज्ञान ऎंब शब्दगळिगॆ पौनरुक्यविल्लवॆंदु तोरलु अवुगळ विषयविशेषवन्नु भाष्यदल्लि तोरिद्दारॆ. ज्ञानवॆंदरॆ पारलौकिकवाद समस्त कर्मगळिगू बेकागिरुवंथ आत्मस्वरूपद ज्ञान. ऎंदरॆ देहादिगळिगिंत आत्मवु व्यतिरिक्तवादुदु ऎंब ज्ञान.
+
+विज्ञानवॆंदरॆ मोक्षाधिकारिगळु विशेषतः तिळियबेकागिरुव नित्यत्व निरतिशयानंदत्व मॊदलादवुगळ अरिवु.
+
+कूटस्थः - कूटशब्दवु परिशुद्धात्मनन्नु औपचारिकवागि बोधिसुत्तदॆ. आगंतुकवू विनश्वरवू आद अवस्थॆगळ संश्लेष हागू विश्लेषगळ प्रवाहवु इरुत्तिद्दरू स्वस्वरूपशैथिल्यरूपवाद विकारवन्नु हॊंददिरुवुदु इदर अभिप्राय. देवमनुष्यादि शरीरगळ संश्लेष विश्लेषरूपद अवस्थाप्रवाहवु इरुत्तिद्दाग्यू ‘न जायते म्रियते’(गि. २-२०) ऎंदॆंदु हेळिद प्रकार निर्विकारत्व सिद्धवागिरुवुदॆंदु कूटशब्ददिंद औपचारिकवागि इदन्नु निरूपिसिदॆ. हिंदिन श्लोकदल्लि हेळिद जितेंद्रियत्ववे मॊदलादवुगळिगॆ इदु कारण ऎंब भावदिंद - ‘तत एव विजितेंद्रियः’ ऎंदु भाष्य.
+
+अत्यंत विषमवागिरुव लोष्कादिगळिगॆ समत्ववु हेगॆ ऎंब शंकॆयन्नु निराकरिसलु इवुगळल्लि ‘समप्रयोजनः’ ऎंदु भाष्य. इवुगळल्लि भोग्यत्वदृष्टि इल्लद कारण इवुगळन्नु तृणप्रायवागि ऎणिसुवनु ऎंब भाव.
+
+‘युक्तः’ - ई शब्दवु इल्लि ‘योग्यः’ ऎंब अर्थ हॊंदिदॆ. योगाभ्यासक्कॆ अर्हनादवनु ऎंब
+
+भाव.
 </details>
 </details>
 
@@ -125,6 +151,7 @@ That Karma Yogin whose mind is content with the knowledge of the self and the kn
 
 8 The yogin whose mind is satisfied with positive knowledge (of the self) and knowledge of distinction (of the self from other things), who is established in the self in sts pure state, whose senses are conquered, and to whom a clod of earth, a stone and gold are equal (in value)-he is spoken of as fit for yoga That karma-yogin whose mind is satisfied with positive knowledge and knowledge of distinction278 that is, whose mund is satisfied with (positive) knowledge about the true nature of the self and with know- ledge of distinction about (its) nature being distinct from that of the prakrti who is established in the self in its pure form, that 18, who 1 established in the self which is of the form of knowledge common to all and continuing through all states like those of the god etc. 279 whose senses are conquered thereby deed and to whom a clod of earth,a stone and gold are equal, that is, who finds equal use in a clod of earth, a stone and gold on account of his lacking the feeling about particular material things that they are enjoyable, because of his devotion to the true nature of the self as distinct from the prakṛt-hore (such a karma-yogin) is spoken of as being fit for yoga, that is, fit for the prac tice of yoga which is of the form of the vision of the self Moreover
 </details>
+
 </details>
 
 **सम-लोष्टाश्म-काञ्चनः** प्रकृति-विविक्त-स्वरूप-निष्ठतया प्राकृत-वस्तु-विशेषेषु भोग्यत्वाभावाल् लोष्टाश्म-काञ्चनेषु सम-प्रयोजनः,

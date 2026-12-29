@@ -61,6 +61,11 @@ Sloka 18.4
 
 [[५-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(भरतसत्तम) ऎलै अर्जुनने,(तत्र) वादिगळु परस्पर विरुद्धवागि हेळुत्तिरुव(त्यागे) त्यागद विषयदल्लि(मे) नन्निंद(निश्चयं) निर्णयवन्नु(शृणु) केळु.(पुरुषव्याघ्र) पुरुषश्रेष्ठने,(त्यागः) त्यागवु(त्रिविधः) मूरु विधवागिदॆयॆंदु(संप्रकीर्तितः हि) हेळल्पट्टिदॆयष्टे?
+</details>
 </details>
 
 **त्यागः** क्रियमाणेष्व् एव वैदिकेषु कर्मसु फल-विषयतया, कर्म-विषयतया, कर्तृत्व-विषयतया च पूर्वम् एव हि मया **त्रिविधः सम्प्रकीर्तितः** --
@@ -142,6 +147,23 @@ Sloka
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 1 In regard to that (much-debated) tyaga, hear from Me the esta blished conclusion, O Arjuna (Bharata-sattama) Tyaga, indeed, 0 Arjuna, (Purusa-vyāghra), has been described to be of three kinds In regard to that thing about which there are such conflicting Views from disputants, namely, tyqu, hear from Me the established Conclusion Tyaga hus, indeed, been described by Me with respect to works which are sanctioned by the scriptures and are being performed, to be of three kinds47 -as relating to the fruits, as relating to the works themselves and as relating to the agency in the statement, "Making over all actions to Me with a mund devoted to the self, free from desire and selfishness, fight without (the) fever (of desire and anxiety)" (III 30) The giving up of fruits consists in taking the view, "Starqa and such other fruits, resulting from works, do not belong to me Tyaga as relating to the works (themselves) 18 the complete giving up of the sense of possession in works, which consists in the belief, "These works are mune, because they are the moans for the fruits which are (to be) mine.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘तत्र’ - ऎंदरॆ वादिगळल्लि विवादास्पदवाद ‘त्यागे’ - ऎंदरॆ त्याग विषयदल्लि निश्चयवन्नु नन्निंद तिळि. अनुष्ठिसल्पडुव वैदिक कर्मगळल्लि त्यागवु फल विषयक्कॆ संबंधिसिदंतॆ, कर्मविषयक्कॆ संबंधिसिदंतॆ, मत्तु
+
+कर्तृत्वविषयक्कॆ संबंधिसिदंतॆ मूरु विधवॆंदु नन्निंद ई मॊदले हेळल्पट्टिदॆ. ‘ऎल्ल कर्मगळन्नू आत्मप्रवणवाद मनस्सिनिंद नन्नल्लि समर्पिसि फलाशॆयिल्लदॆ, नन्नदॆंब बुद्धियन्नु बिट्टु विगतज्वरनागि युद्ध माडु’(गीता. ३-३०) ऎंदु आगले हेळिदॆ. कर्मदिंदुंटागुव स्वर्गवे मॊदलाद फलगळु ननगॆ आगुवुदु बेड ऎंदु हेळुवुदु फलत्याग. ‘ननगॆ उंटागुव फलवन्नु साधिसि कॊडुवुदरिंद ई कर्मवु नन्नदु’ ऎंबुवंथ भावनॆयिंद कर्मदल्लि उंटागुव ममतॆय परित्याग कर्मविषयद त्याग. सर्वॆश्वरनल्लि कर्तृत्ववन्नु अनुसंधान माडुवुदर मूलक ‘तानु कर्तृ’ ऎंब भावनॆयन्नु त्याग माडुवुदु कर्तृत्व विषयवाद त्याग.
+
+**विवरणम्**
+
+‘तत्र’ - इदु वादिगळल्लिरुव विप्रतिपत्ति विषयवन्नु सूचिसुत्तदॆ.
+
+‘मे निश्चयं’ - मत्तॊंदु मतवन्नु इल्लि कृष्णनु उपन्यास माडुत्तिल्ल- ‘नन्न मत’ ऎंदु. अदक्कागि ‘मे’ ऎन्नुवुदक्कॆ ‘मत्तः’ ऎंदु भाष्य. ‘मत्तः’ - ऎंदरॆ भ्रमॆ मॊदलाद दोषगळिल्लद नन्निंद ऎंदर्थ.
+
+‘त्रिविधः’ - मुंदॆ हेळुव सात्विक, राजस मत्तु तामस त्यागद विषयवल्ल इदु. इदु सात्विक त्यागद अवांतर भेद विषय.
+
+‘मयि सर्वाणि’ - ई श्लोक त्रिविधवाद त्यागवन्नू हेळुत्तदॆ. स्वकीयवाद प्रीतिगॆ साधनवागि स्वार्थक्कागिये भगवंतनु प्रवर्तनगॊळिसुत्तानॆ- ऎंदल्लवे मुमुक्षुविन अनुसंधान इरबेकादुदु. तन्न कर्तृत्व अवनिगॆ अधीन, अवन अनुमतियन्नवलंबिसिरुवुदु, ऎंब विश्वासदिंद सर्वॆश्वरनल्लि कर्तृत्वानुसंधान.
 </details>
 </details>
 

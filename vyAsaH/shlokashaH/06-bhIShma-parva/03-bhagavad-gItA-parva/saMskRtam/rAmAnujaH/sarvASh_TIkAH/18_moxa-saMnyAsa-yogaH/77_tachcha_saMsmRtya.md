@@ -70,6 +70,19 @@ Great amazement is caused in me, stirred by joy born of the repeated remembrance
 
 'vismayah' - great amazement springs in me owing to repeated recalling of that most wondrous and most Supreme (soverign) form - vishwa roopa - of the Lord, which was revealed to Arjuna and witnessed by me as it happened. I rejoice again and again (77).
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(राजन्) ऎलै राजने,(हरेः) श्री हरिय(अत्यद्भुतं) अतिशयवागि अद्भुतवागिद्द(तच्चरूपं) आ विश्वरूपवन्नु(संस्कृत्य संस्कृत्य) नाना साक्षात्करिसिदुदन्नु मत्तॆ मत्तॆ स्मरिसि(मे) हृष्टनाद ननगॆ(महान् विस्मयः) महत्ताद विस्मय उंटागुत्तदॆ.(पुनः पुनः) मत्तॆ मत्तॆयू(हृष्यामि) हर्षितनागुत्तेनॆ.
+
+अर्जुननिगॆ तोरिसल्पट्टुदू नन्निंद साक्षात्कृतवादुदू ऐश्वरवादुदू आद हरिय अत्यद्भुतवाद आ विश्वरूपवन्नादरू मत्तॆ मत्तॆ स्मरिसि संतोषिसुव ननगॆ महत्ताद विस्मय उंटागुत्तदॆ. मत्तॆ मत्तॆ नानु हर्षितनागुत्तेनॆ.
+
+**विवरणम्**
+
+‘तच्च रूपं’ - वसुदेवतनयन रूपक्किंत बेरॆयादुदॆंदु तोरलु ‘अर्जुनाय प्रकाशितं ऐश्वरं’ - ऎंदु भाष्य.
+
+‘हृष्यामि’ - महत्तरवाद फलवु इल्लिये कंडु बंदितु ऎंबुदु ई श्लोकद भाव.
+</details>
 </details>
 
 
@@ -80,6 +93,11 @@ Great amazement is caused in me, stirred by joy born of the repeated remembrance
 <details><summary>आदिदेवानन्दः</summary>
 
 Why say more;
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ई विषयदल्लि हॆच्चु हेळि एनु प्रयोजन?
 </details>
 </details>
 </details>

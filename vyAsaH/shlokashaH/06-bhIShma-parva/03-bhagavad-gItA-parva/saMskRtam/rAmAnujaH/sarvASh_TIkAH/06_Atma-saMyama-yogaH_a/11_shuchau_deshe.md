@@ -34,6 +34,13 @@ title = "11 शुचौ देशे"
 
 **Gita Meaning (6.11):** Having established himself in a clean spot firmly placed his seat neither high nor low, and covering it with cloth, deer skin and kusha grass in the reverse order; And occupying that seat with mind concentrated and holding it (mind) and senses in check he practise Yoga
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 6.11–12**
+
+(आत्मनः) तनगॆ(शुचौ देशे) शुचियाद प्रदेशदल्लि(स्थिरं) अलुगाडदॆ इरुवुदु(नात्युच्छ्रितं) तुंबा ऎत्तरविल्लदुदू(नातिनीचं) तुंबा तग्गागियू इल्लदुदू(चेलाजिनकुशोत्तरं) बट्टॆ, कृष्णाजिन मत्तु दर्भॆ इवुगळन्नु ऒंदर मेलॊंदु हाकिरुव(आसनं प्रतिष्ठाप्य) आसनवन्नु स्थापिसिकॊंडु(तत्र उपविश्य) आ आसनद मेलॆ कुळितुकॊंडु(मनः एकाग्र्यं कृत्वा) मनस्सन्नु एकाग्रवागि माडि, (यतचित्तेंद्रियक्रियः) बुद्धि मत्तु इंद्रियगळ व्यापारगळन्नु निग्रहिसि(आत्मविशुद्धये) बंध निवृत्तिगागि (योगं युंज्यात्) आत्मध्यान रूपवाद योगवन्नु अभ्यास माडबेकु.
+</details>
 </details>
 
 **शुचौ देशे** अशुचिभिः पुरुषैर् अनधिष्ठिते अपरिगृहीते चाशुचिभिर् वस्तुभिर् अस्पृष्टे च पवित्रीभूते देशे,
@@ -114,6 +121,27 @@ having 'established a firm seat,' a seat made of wood or similar material, which
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 11 Having established for himself, in a place which is pure, a firm seat, neither too high nor too low and well spread over with cloth, deer-skin and kusa grass 12 There, he should sit on the seat, making his faculty of attention one-pointed and keeping under control the activities of the mind and the senses, and carry on (the practice of) yoga for the purification of the self In a place which is pure in a place which has never been mipure, which is not managed nor owned by impure persons and which has no contact with impure things-having established a seat which is of wood or similar material, which is neither too high nor too low, and which is, well spread over by cloth, deer-skin and kusa grass,188 and seated in it which is conducive to calmness of mind and which is provided with a back-rest, keeping the faculty of attention one-pointed on yoga (or the Vision of the self), 284 and keeping under control in all ways the activities of the mind and the senses 85--he should practise yoga, that is, strive for the vision of the self for the purification of the self, that is, for eliminating its bondage
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+शुचौ देशे- ऎंदरॆ अशुचिगळाद पुरुषर संसर्गविल्लदिरुवुदू, स्वकीयवॆंब अभिमानविल्लदिरुवुदू, अशुचियाद वस्तुगळ संबंधविल्लदिरुवुदू आद पवित्रवाद प्रदेशदल्लि, मर मॊदलादवुगळिंद माडल्पट्टिरुवुदू, तुंबा ऎत्तरवागियागली तुंबा तग्गागियागली इल्लदिरुवुदू, बट्टॆ, कृष्णाजिन, दर्भॆगळु इवुगळन्नु ऒंदर मेलॊंदन्नु हॊंदिरुवुदू आद आसनवन्नु निर्मिसिकॊंडु, मनस्सिगॆ प्रसन्नतॆयन्नुंटुमाडुवुदू बॆन्निगॆ आश्रयवन्नुळ्ळुदू आद आ आसनदल्लि कुळितुकॊंडु, योगदल्लिये एकाग्रतॆ इरुव हागॆ मनस्सन्नु माडिकॊंडु, ऎल्ल विधदल्लियू निल्लिसल्पट्ट चित्त, इंद्रियगळ व्यापारगळन्नुळ्ळवनागि, आत्म विशुद्धये - ऎंदरॆ बंधनिवृत्तिगोस्कर योगं युंज्यात् - ऎंदरॆ आत्मावलोकनवन्नु माडतक्कद्दु.
+
+**विवरणम्**
+
+बाह्यवाद उपकरणगळ नियमवन्नु इल्लि हेळिदॆ.
+
+‘शुचि’ - ऎंब शब्दक्कॆ संकोचविल्लद कारण स्वाभाविकवाद अशुचित्ववन्नू संसर्गजवाद अशुचित्ववन्नू अदु निवर्तनगॊळिसुवुदु. अशुचिगळाद पुरुषरु पाषंडिगळु हागू पतितरु मॊदलादवरु.
+
+‘अनधिष्ठिते अपरिगृहीते’ - परकीयरु निर्वाहकरागिरुव रूपदल्लि संसर्ग हॊंददॆ इरुवंथ जाग. स्वकीयत्वाभिमान परिग्रह. अदिल्लदिरुवंतह प्रदेश. स्थिरवाद आसनवॆंदु हेळिरुवुदरिंद मर
+
+मॊदलादुदरिंद माडिरुवंथदु ऎंदु विवरणॆ. मरद आसन कठिणवागिरुवुदरिंद चेल मॊदलादवन्नु हेळिदॆ. अजिनवु शुद्ध्यर्थ. ऎल्लक्कू मेलॆ शुद्धिगागियू सत्वोन्नेषक्कागियू कुशगळु. ‘कुशाजिनचेलोत्तरं’ ऎंदू भाष्यपाठ ऒंदिदॆ. इवुगळन्नु हासिकॊळ्ळुव क्रमदल्लि व्यवस्थॆ इल्लवॆंदु कॆलवर अभिप्राय.
+
+‘सापाश्रयः’ - बॆन्निगॆ आश्रयविल्लदिद्दरॆ सरियागि कुळितुकॊळ्ळलु प्रयत्न माडुत्तिरुवुदु समाधिगॆ विरोधियादीतु ऎंब भाव. योगाभ्यास कुळिते माडबेकु. ‘आसीनः संभवात्’(वे. सू. ४ - १ - ७) ऎंदु सूत्रकाररू हेळुत्तारॆ.
+
+‘योग्यकाग्रं’ - आत्मावलोकनक्कॆ उन्मुखवन्नागि माडिकॊंडु ऎंदर्थ.
+
+‘यतचित्तेंद्रियक्रियः’ - चित्तवॆंबुदु इल्लि चिंताव्यापार. इंद्रियगळु बाह्येंद्रियगळु. एकॆंदरॆ मनस्सन्नु मॊदले ‘एकाग्रं मनः कृत्वा’ ऎंदु हेळिद्दागिदॆ. इल्लि हेळिरुव उपसंहार बाह्यविषयगळिगॆ संबंधिसिद्दु. अन्यथा आत्मावलोकनवू आगदे होदीतु | इदरिंद ‘मनसो निश्शेषवृत्तिविलयो योगः’ - ऎंदु हेळुवुदन्नु तळ्ळि हाकिदॆ. ‘आत्मविशुद्धये’ शुद्धांतःकरणवु साधिसुव साक्षात्कारदिंद साध्यवागुव आत्मविशुद्दियु मोक्षवे ऎंब अभिप्रायदिंद ‘बंधनिवृत्तये’ ऎंदु भाष्य. ‘अशुद्धास्ते समस्तास्तु देवाद्याः कर्मयोनयः’(वि. पु. ६-७-७७) ऎंदु कर्मबंधवन्नु आत्मरुगळिगॆ उंटागुव अशुद्दि ऎंदु हेळिदॆ.
 </details>
 </details>
 

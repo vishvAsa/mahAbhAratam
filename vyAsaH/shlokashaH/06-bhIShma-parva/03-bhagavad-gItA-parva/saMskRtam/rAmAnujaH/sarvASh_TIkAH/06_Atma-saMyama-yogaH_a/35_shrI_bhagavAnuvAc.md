@@ -35,6 +35,15 @@ title = "35 श्री भगवानुवाच"
 
 [[३६-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 6.35–36**
+
+(महाबाहो) ऎलै महाबाहुवे,(मनः) मनस्सु(चलं) चंचलवादुदु(दुर्निग्रहं) जयिसलु कष्टकरवादुदु ऎंबुदु(असंशयं) निस्संशयवु.(कौंतेय) ऎलै अर्जुनने,(तु) आदरॆ (अभ्यासेन) आत्मचिंतनदल्लि मनस्सन्निडुव अभ्यासदिंद मत्तु(वैराग्येण च) इतर विषयगळल्लि आशॆयन्नु बिडुवुदरिंदलू(गृह्यते) इदु निग्रहिसल्पडुवुदु.
+
+(असंयतात्मना) मनस्सन्नु निग्रहिसदे इरुववनिंद(योगः) आत्मावलोकनवु(दुष्प्रापः इति) हॊंदलसाध्यवादुदु ऎंदु(मे मतिः) नन्न अभिप्रायवु.(यतता) यत्नशीलनादवनू(वश्यात्मना) मनस्सन्नु जयिसिदवनू आदवनिंद(उपायतः) हीगॆ उपायदिंद(अवाप्तुं शक्यः) योगवन्नु पडॆयलु साध्यवु.
+</details>
 </details>
 
 श्री-भगवान् उवाच --  
@@ -105,6 +114,7 @@ However, it can be subdued with difficulty by cultivating favourable attitude in
 
 The Lord said: There's no doubt that it is difficult to restrain the mind which is fickle. But by constant contemplation of Its auspicious attributes (as being eternal, self - luminous, blissfull, karma-free etc) and with a favourable attitude it can be subdued with difficulty (35)
 </details>
+
 </details>
 </details>
 

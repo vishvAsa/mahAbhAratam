@@ -44,6 +44,11 @@ For that reason only, one who starts karma yoga without attachment to the fruits
 
 **Gita Meaning:** the senses by the mind, O Arjuna, begins practice of Karma Yoga through the organs of action and who is remaining unattached, he excels.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(अर्जुन) ऎलै अर्जुनने,(यस्तु) यावनादरो(इंद्रियाणि) इंद्रियगळन्नु(मनसा नियम्य) मनस्सिनिंद निग्रहिसि(आसक्तः) संगरहितनागि(कर्मेंद्रियैः) कर्मेंद्रियगळ मूलक (कर्मयोगं आरभते) कर्मयोगवन्नारंभिसुवनो(सः) अवनु(विशिष्यते) अतिशय हॊंदुत्तानॆ.
+</details>
 </details>
 
 ॥3.7॥ अतः पूर्वाभ्यस्त-विषय-सजातीये  
@@ -75,6 +80,17 @@ For that reason only, one who starts karma yoga without attachment to the fruits
 
 शास्त्रीये कर्मणि – If there is a doubt that the fact of controlling the senses completely seems to be contradicting starting of karmayoga, it is made clear that the karma which to be started is not any karma but it is शास्त्रीय कर्म that are to be done. इन्द्रियाणि आत्मावलोकनप्रवृत्तेन मनसा नियम्य – Here a doubt may come: We are doing karma all the time in all our previous births and so it is useful for us to do karmayoga which is also of the nature of doing karma. But we have been doing karmas which are barred in the shastras, that is we are alwlys doing निषिद्धकर्मs only and hence a very strong interest (वासनाप्राचुर्य in doing निषिद्धकर्मs) has developed over births. So is it not going to be very difficult for us to control ourselves from not doing what is not to be done? To clear this doubt and also to make it clear that desire in other fruits are to be rejected completely, it is told as ‘आत्मावलोकनप्रवृत्तेन मनसा नियम्य’. It means, since निषिद्धकर्मs are opposed to आत्मावलोकन, even though their वासना is very strong, it gets removed by putting effort in the direction of आत्मावलोकन. That is the भाव. The आत्मावलोकनप्रवृत्ति reduces the effects of वासना over a period of time.
 
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+आ कारणदिंद मॊदले अभ्यासवागिरुव विषयपरवाद कर्मगळिगॆ सजातीयवाद शास्त्रीयवाद कर्मगळल्लि आत्मावलोकनक्कागि प्रवर्तिसिद मनस्सिनिंद इंद्रियगळन्नु नियमिसि आ सहजवागिये कर्मप्रवणवाद इंद्रियगळिंद फलाभिसंधि इल्लदॆ यावनु कर्मयोगवन्नु आरंभिसुवनो अवनु याव विधवाद प्रमादद संभववू इल्लदुदरिंद केवल ज्ञानयोगावलंबियाद मिथ्याचारनिगिंतलू श्रेष्ठनॆनिसुत्तानॆ.
+
+**विवरणम्**
+
+मॊदले ज्ञानयोगक्केर बयसुवनन्नु निंदिसि कर्मयोगियन्नु ई श्लोकदल्लि प्रशंसॆ माडुत्तानॆ.
+
+‘यारे आगली याव कालदल्ले आगली कर्म माडदे इरुवुदक्कागुवुदिल्ल’ - इदे मॊदलादुदरिंद ज्ञानयोग दुष्करवॆंबुदक्कॆ याव कारणवन्नु हेळिदरो अदे कारण कर्मयोगक्कॆ उपकारकवागि कर्मयोग सुकरवागुत्तदॆ ऎंबुदन्नु ‘पूर्वाभ्यस्त विषयसजातीये’ ऎंदु भाष्यदल्लि हेळिद्दारॆ. कर्म माडि अभ्यासवागिरुवुदरिंद आ लौकिक कर्मगळिगॆ मनस्सिनिंद तॊडगबेकु ऎंब भाव. आत्मावलोकनक्कॆ निषिद्धकर्मगळु विरुद्धवादवॆंब निश्चय उंटागिरुवुदरिंद अवुगळल्लि प्रवर्तिसुवुदिल्ल. पूर्ववासनॆ स्थिरवागिद्दरू अदु तिरस्कृतवागुत्तदॆ.
 </details>
 </details>
 

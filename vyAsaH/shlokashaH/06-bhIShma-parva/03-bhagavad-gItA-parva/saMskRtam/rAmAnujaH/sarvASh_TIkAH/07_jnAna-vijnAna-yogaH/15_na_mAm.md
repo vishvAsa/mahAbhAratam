@@ -38,6 +38,11 @@ title = "15 न माम्"
 
 [[१८-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(दुष्कृतिनः) पापकर्ममाडिदवरु(मां) नन्नन्नु(न प्रपद्यंते) शरणु होगुवुदिल्ल. अवरु (मूढाः) विपरीत ज्ञानवुळ्ळवरु(नराधमाः) सामान्यवागि स्वरूप तिळिदिद्दरू नन्नल्लि औन्मुख्यविल्लदवरु, (मायया अपहृतज्ञानाः) कूट युक्तिगळ कारण ज्ञानवन्नु कळॆदुकॊंडवरु(आसुरं भावमाश्रिताः) नन्न ऐश्वर्यविषयवाद ज्ञान नन्नन्नु द्वेषिसुवुदक्कॆ आगि आसुरभाव हॊंदिदवरु - ऎंदु नाल्कु बगॆ.
+</details>
 </details>
 
 **मां दुष्कृतिनः** पाप-कर्माणो दुष्कृत-तारतम्याच् चतुर्विधा **न प्रपद्यन्ते -- मूढा नराधमा माययापहृत-ज्ञाना आसुरं भावम् आश्रिताः** इति।
@@ -125,6 +130,31 @@ The answer to the question - why all are not inclined to surrender unto the LORD
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 15 Fools, the worst of men, those persons whose knowledge is removed by maya and those who are subject to a deaunacal nature--all these evil-doers do not seek refuge in Me Evil-doors, that is, men who commit sins, do not seek refuge in Me They are of four kinds,349 according to differences in their evil deeds-fools, the worst of men, those persons whose knowledge has been removed by maya and those who are subject to a demoniacal nature Fools are those who have perverted knowledge they consider the self which, in the manner stated earlier, finds its sole delight in dependence on the Lord, and (also similarly) the whole class of enjoy- able objects as their property The worst of men are those who are incapable of being devoted to Me, although My essential nature is known in general terms (to them) Those persons whose knowledge is removed by maya are those in whose case knowledge already existent about Me and about My glory is removed by deceitful arguments making it out to be inconsistent and possible they are so called (Then there are) those who are subject to a demoniacal nature They in whose case knowledge about My self and My glory, gamed thoroughly, gives rise only to hatred towards Me---they are subject to a demoniacal nature (Among these four classes) those who come (to be men- tioned) later and later are more and more sinful ( e., they are men- tioned in the ascending order of sinfulness) 350
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+दुष्कृतिगळु ऎंदरॆ - पाप कर्मगळन्नु माडिदवरु नन्नन्नु शरणु हॊंदुवुदिल्ल. पापद तारतम्यद कारण अवरु - मूढरु, नराधमरु मायॆयिंद अपहरिसल्पट्ट ज्ञानवुळ्ळवरु मत्तु आसुर भाववन्नु आश्रयिसिदवरु - ऎंदु नाल्कु बगॆयागिद्दारॆ. मूढरु ऎंदरॆ विपरीत ज्ञानवन्नुळ्ळवरु; हिंदॆ हेळिद रीतियल्लि भगवंतनिगॆ शेषवागिरुविकॆयन्ने मुख्य स्वरूपवन्नागि उळ्ळ तन्न आत्मवन्नू मत्तु तनगॆ भोग्यवागिरुवुदन्नू तनगे शेषवागिदॆयॆंदु तिळियुववरु. नराधमरॆंदरॆ सामान्यवागि नन्न स्वरूपवन्नु तिळिदिद्दरू ननगॆ अभिमुखवागि बरलु अनर्हरु. माययापहृतज्ञाना:-ऎंदरॆ नन्न विषयदल्लि प्रस्तुतवाद यार ज्ञानवु अदु असंभववॆंदु आपादिसुव कुतर्कगळिंद अपहृतवागिदॆयो अवरु. आसुरभाववन्नाश्रयिसिदवरु ऎंदरॆ - नन्नन्नु कुरित मत्तु नन्न ऐश्वर्यवन्नु कुरित ज्ञानवु दृढवागि उपपन्नवागिद्दरू कूड आ ज्ञानवु यारिगॆ केवल नन्न मेलिन द्वेषक्कागि आगुवुदो अवरु आसुरभाववन्नाश्रयिसिदवरु. इवरल्लि मॊदलु हेळिदवरिगिंत अनंतर हेळल्पट्टवरु पापिष्ठतमरु.
+
+**विवरणम्**
+
+भगवंतनल्लि ऒब्बनु शरणागति माडुवुदक्कू इन्नॊब्बनु माडदॆ इरुवुदक्कू अवरवर सुकृत दुष्कृतगळे कारण. ई सुकृत दुष्कृतगळ तारतम्यद कारण सुकृतिगळल्लियू दुष्कृतिगळल्लियू तारतम्य उंटागिरुवुदागिदॆ.
+
+मुंदिन श्लोकदल्लि ‘चतुर्विधा’ ऎंदु हेळिरुवुदु ई श्लोकक्कू अन्वयिसुत्तदॆ. एकॆंदरॆ इल्लियू नाल्कु बगॆयाद पुरुषरुगळ निर्देशविदॆ. मूढत्व मॊदलाद विशेषणगळु ऒब्बनिगे एकॆ अन्वयिसबारदॆंब शंकॆयन्नु निवारिसलु ई नाल्कु पदगळिगॆ विशिष्टवाद व्याख्यानवन्नु माडिद्दारॆ. मूढनिगू, माययापहृत ज्ञाननिगू नडुवण अवस्थॆयन्नु नराधमशब्दवु निरूपिसुत्तदॆ.
+
+‘नराधमाः’ - इवरु सामान्येन भगवंतन ज्ञानवन्नु इतिहास पुराणादिगळिंद पडॆदुकॊंडिद्दरू भगवंतनन्नु आश्रयिसिदवरु. भगवंतनु सुलभनॆंब परिज्ञानविल्लद कारण भगवदौन्मुख्य हॊंदलु अनर्हरादवरु.
+
+‘मायया अपहृत ज्ञानाः’ - इवरिगॆ भगवंतन ज्ञान उंटागिरुवुदु. कुदृष्टिगळ मत्तु बाह्य सिद्धांतदवर कूट युक्तिगळिंद अदु अपहृतवादवरु. विचित्रवाद मोहवन्नुंटुमाडुवुदरिंद अंथ कूट युक्तिगळन्नु ‘माया’ ऎंब शब्ददिंद हेळिदॆ.
+
+‘आसुरं भावमाश्रिताः’ - इवर ज्ञान अपहृतवागिल्ल. अदु सुदृढवागि उपपन्नवागिये इरुवुदु. अदक्कॆ बाधॆ उंटागदंतॆ प्रमाण तर्कगळिंद निश्चितवागिरुवुदु. इवर भाव असुर संबंधियाद भाव. भगवंतनु अतिशयितवाद शक्ति उळ्ळवनॆंदु चॆन्नागि तिळिदुकॊंडे द्वेषवन्नाचरिसुववरु इवरु.
+
+‘विदुषः अतिक्रमे दंडभूयस्त्वं’ - ऎंब न्यायक्कनुसार मॊदलु हेळिदवनिगिंत मुंदॆ
+
+हेळिरुववनिगॆ ज्ञानप्रकर्ष इरुवुदे इवर पापिष्ठतमत्वक्कॆ कारण. ज्ञानातिशयविद्दरू वैमुख्यवुंटागुवुदक्कॆ प्राचीन पापद अतिशयवे कारण ऎंब भाव.
+
+चतुर्विधा भजंते मां जनाः सुकृतिनोऽर्जुन |
+
+(अर्जुन) ऎलै अर्जुनने,(भरतर्षभ) भरतकुलश्रेष्ठने,(आर्तः) दीननु(जिज्ञासुः) शुद्धात्मस्वरूपवन्नु पडॆयलिच्छिसुववनु(अर्थार्थी) ऐश्वर्यकामियु(ज्ञानीच) भगवंतनिगे शेषवाद आत्म स्वरूपवन्नरितवनु - ऎंब(चतुर्विधाः) नाल्कु बगॆयवराद(सुकृतिनः जनाः) सुकृतिगळाद जनरु(मां) नन्नन्नु(भजंते) भजिसुत्तारॆ.
 </details>
 </details>
 

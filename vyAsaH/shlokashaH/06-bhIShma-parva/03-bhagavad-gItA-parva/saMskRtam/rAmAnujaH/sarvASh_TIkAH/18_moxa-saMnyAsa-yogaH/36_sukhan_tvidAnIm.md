@@ -84,6 +84,19 @@ o practicing for a long time.
 
 **Gita Meaning:** O best of Bharathas, now hear from Mc three-fold categorisation of pleasure, wherein a man rejoices after long practice and reaches the end of sorrow.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(यत्र) याव सुखदल्लि(अभ्यासात्) बहळ कालद अभ्यासद कारण(रमते) संतोषिसुवनो (दुःखांतंच) दुःखद कॊनॆयन्नु(निगच्छति) हॊंदुवनो.
+
+ज्ञान, कर्म, कर्तृ मॊदलाद हिंदॆ हेळिदवॆल्ला यावुदक्कॆ शेषभूतवागिवॆयो, गुणद कारण मूरु विधवागिरुव अंथ सुखवन्नु ईग केळु.
+
+**विवरणम्**
+
+‘तु’ ऎंब शब्ददिंद मुंदिन ग्रंथ भागद संगतिय सूचितवागिदॆ.
+
+‘इदानीं’ - साधन स्वरूपद भेदगळन्नु हेळिद मेलॆ साध्यभेदगळन्नु तिळियुव आकांक्षॆ उंटाद समयदल्लि - ऎंदु भाव.
+</details>
 </details>
 
 यस्मिन् सुखे चिर-कालाभ्यासात् क्रमेण निरतिशयां रतिं प्राप्नोति, **दुःखान्तं च निगच्छति** --  
@@ -140,6 +153,19 @@ That pleasure (is of the quality of sativa) in which one, through practice exten
 
 Earlier texts talked about the knowledge, action, agent etc and these are subservient to pleasure which is three-fold based on Gunas......that pleasure through long practice gives rise to 'incomparable joy' in the person whom the pain of Samsaara will never touch again (36).
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+याव सुखदल्लि बहळ कालद अभ्यासद दॆशॆयिंद क्रमवागि निरतिशयवाद संतोषवन्नु हॊंदुत्तानॆयो मत्तु ‘दुःखांतं च निगच्छति’ - ऎंदरॆ समस्तवाद सांसारिकवाद दुःखद कॊनॆयन्नु हॊंदुत्तानॆयो(अदन्नु केळु).
+
+**विवरणम्**
+
+‘चिरकालाभ्यासात्’ - सात्विक सुख आपातमधुरवागिल्ल. आदुदरिंद अदक्कॆ अभ्यासद अपेक्षॆ इदॆ.
+
+‘क्रमेण निरतिशयां रतिं’ - लोकदल्लि अभ्यासदिंदागुव क्षुद्रवाद प्रीतियू इदॆ. अदन्नु तळ्ळि हाकलु निरतिशयवादुदु ऎंदु हेळिदॆ. ‘रतिं’ ऎंदरॆ अत्यंतवाद आदरवन्नु ऎंदर्थ.
+
+‘दुःखांतं’ - दुःख शब्दक्कॆ इल्लि संकुचितार्थविल्लद कारण समस्त दुःखवन्नू दाटुत्तानॆ ऎंदु विवरिसिदॆ.
+</details>
 </details>
 
 तद् एव विशिनष्टि --
@@ -161,6 +187,15 @@ Sri Krsna explains the same:
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 He (Sri Kripa further) describes the same (well-known pleasure):
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+अदन्ने विशेषतः निरूपिसुत्तानॆ.
+
+**विवरणम्**
+
+अभ्यासवन्नु अपेक्षिसुवुदॆंबुदू दुःखवन्नु कॊनॆगाणिसुवुदॆंबुदू प्रयोजक रूपवादवॆंबुदन्नु मुंदॆ हेळलागुत्तदॆ ऎंब अभिप्रायदिंद हीगॆ हेळिदॆ.
 </details>
 </details>
 </details>

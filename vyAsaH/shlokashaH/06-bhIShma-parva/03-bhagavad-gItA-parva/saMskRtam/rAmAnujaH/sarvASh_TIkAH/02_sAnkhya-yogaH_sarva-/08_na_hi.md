@@ -89,6 +89,17 @@ Here एवमुक्त्वा हृषीकेशं, indicates that one
 
 Arjuna Said of faint-heartedness and having lost all composure, I am asking You to tell me for certain, what is best for me. Pray instruct me, now I am your disciple who have surrendered unto You. For, even on obtaining undisputed soverignity and a prosperous kingdom on this earth and even the lordship over the Devas, I do not see any means that could eliminate the grief which is drying up my senses. Not perceiving the good in the words of the Lord, yet again overcome with affection, compassion and the fear arising out of mistaking non- righteousness for righteousness (dharma), Arjuna says thus Those whom I should rever, namely, Bhishma and Drona, how can I kill them? Allowing that I kill them, however much they are attached to enjoyments, how can I enjoy those very pleasures which they are enjoying now sitting in their places, since such enjoyments will be drenched in their blood. If it be said that 'having commenced the war, we draw back from the battle, Dhritharaashtra's sons will forcibly kill us; let it be so. Compared to securing unrighteous victory over them, who cannot distinguish between what is righteous and non- righteous, getting killed by them is better. Having said thus and overcome by dejection Arjuna surrendered at the feet of the Lord and said 'Whatever is considered best for me, please teach me who have surrendered to You' (4-8).
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+“ई रीतियागि युद्धवन्नु प्रारंभिसिबिट्टु युद्धदिंद हिंतॆगॆद व्यापारवुळ्ळ निम्मन्नु धार्तराष्ट्ररु अभिभविसि कॊल्लुवरु - ऎंदु हेळुवुदादरॆ हागॆये आगलि. अवर वधदिंद लभिसुव अधर्मयुक्तवाद नम्म विजयक्किंत धर्मवावुदु अधर्मवावुदु ऎंबुदन्नु तिळियद अवरिंद आगुव नम्म वधॆये हॆच्चु श्रेयस्करवॆंदु ननगॆ तोरुत्तदॆ” ऎंदु हेळि, “यावुदु ननगॆ श्रेयस्करवॆंदु निन्निंद निश्चयिसल्पट्टिदॆयो अदन्नु शरणागतनू निन्न शिष्यनू आद ननगॆ हेळु” - ऎंदु बहळ दीननागि भगवंतन पादगळल्लि शरणागतनादनु.
+
+**विवरणम्**
+
+‘भवतः’ ऎंदु भाष्यदल्लि हेळिरुवुदु ‘बंधु विनाशवागुवुदॆंदु हॆदरिद निन्निंद - धर्मसुत, भीम, अर्जुन मॊदलाद ऎल्ला समीप बंधुगळ विनाशवे माडिसल्पट्टंतॆ आदीतु’ - ऎंदु सूचिसुत्तदॆ.
+
+‘विद्मः’ ऎंदु मूलदल्लिरुवुदक्कनुसार भाष्यदल्लि ‘अस्माकं’ ऎंब प्रयोगविदॆ. आरनॆय श्लोकदल्लि अर्जुनन विमर्शॆ हागू अवन अभिमतवावुदॆंबुदु व्यंजितवागिवॆ. ‘यन्मह्यं श्रेय इति निश्चितं’ ऎंब भाष्योक्ति उपदेशक्कॆ योग्यतॆ उंटागुवुदक्कॆ आवश्यकवाद शिष्यगुण संपत्तियन्नु स्पष्टपडिसुत्तदॆ. ‘कार्पण्यदोषोपहतस्वभावः’ - स्वभाववॆंबुदु इल्लि धैर्य. कर्तव्यविशेषवन्नरियद कारणदिंदलू, शोकवन्नु होगलाडिसिकॊळ्ळुवुदक्कॆ उपायवावुदू इल्लदुदरिंदलू अतिमात्र कार्पण्यवु. दयॆयन्नुंटुमाडुव दीनवृत्तित्ववन्नु कार्पण्यवॆन्नुवरु. ‘शिष्यस्तेहं’, ‘त्वां प्रपन्नं’ ऎंब सूक्तिगळिगनुसारवागि ‘भगवत्पादौ उपससाद’ ऎंदु भाष्यदल्लि हेळिदॆ.
+</details>
 </details>
 
 इत्य् उक्त्वा  

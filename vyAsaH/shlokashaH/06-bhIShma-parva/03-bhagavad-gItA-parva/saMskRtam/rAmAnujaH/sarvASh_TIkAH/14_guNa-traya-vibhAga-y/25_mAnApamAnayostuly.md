@@ -74,6 +74,7 @@ Who is the same in honour and dishonour: whose equal in regard to the sides of f
 
 **Gita Meaning:** He who is indifferent to honour and ignominy, alike to friend and foe, and who has renounced all enterprises - he is said to have risen above the Gunas.
 </details>
+
 </details>
 
 तथा देहित्व-प्रयुक्त-**सर्वारम्भ-परित्यागी**  
@@ -110,6 +111,7 @@ Who 18 equal-minded towards the honour and dishonour arising from it (te, auch m
 
 The one who remains same in both honour and ignominy as these are due to misconceptions of treating body as self; he looks at friend and foe equally differentiating self from the body; and understands.
 </details>
+
 </details>
 
 अथैवं-रूप-गुणात्यये प्रधान-हेतुम् आह --
@@ -131,6 +133,15 @@ Now Sri Krsna states the main method (technie) for transcending such Gunas:
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 That there is connection between them and himself ; thus renouncing all enterprises wherein embodied beings are involved - the one who is as described here is said to have risen above the Gunas (25).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+अनंतरदल्लि ई विधवागि मूरु गुणगळन्नू दाटि होगुवुदक्कॆ बेकाद प्रधानवाद कारणवन्नु हेळुत्तारॆ.
+
+**विवरणम्**
+
+ई श्लोकदिंद बेरॆय ऒंदु उपायवन्नु हेळुत्तिद्दारॆयो ऎंब संदेहवन्नु परिहार माडिद्दारॆ. गुणवन्नु दाटि होगुवुदक्कॆ कारणवादवुगळल्लि अप्रधानवादुदन्नु हेळिद नंतर प्रधानवाद कारणवन्नु ईग हेळुत्तिद्दारॆ.
 </details>
 </details>
 </details>

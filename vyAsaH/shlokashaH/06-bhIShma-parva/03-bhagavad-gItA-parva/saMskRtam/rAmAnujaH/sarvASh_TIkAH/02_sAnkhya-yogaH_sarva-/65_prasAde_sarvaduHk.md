@@ -59,6 +59,11 @@ For such a person, if the mind becomes pure, all the दुःखs which come du
 
 **Gita Meaning:** With the atainment of such serenity of mind, all his sorrows end; for one with such a tranquil mind, the Buddhi becomes well established.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(अस्यप्रसादे) ई मनुष्यन मनस्सु निर्मलवागलु(सर्व दुःखानां हानिः) समस्त दुःखगळ नाशवु(उपजायते) उंटागुत्तदॆ.(प्रसन्न चेतसः) निर्मलवाद अंतःकरणवुळ्ळवन(बुद्धिः) आत्मविषय ज्ञानवु(आशुपर्यवतिष्ठते हि) बेग प्रकाशिसुत्तदॆयष्टे?
+</details>
 </details>
 
 
@@ -99,6 +104,17 @@ A person with a serene mind 'gets rid of all sorrows' emanating from contact wit
 The one who does not fix his mind on Me, although he is striving to control the senses, in him right disposition or Buddhi related to pure self does not arise.
 
 Not able to think on pure self due to lack of meditation on It, sense objects are sought and hence there is no serenity, thereby depriving himself the eternal and unsurpassed bliss (65).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ई पुरुषनिगॆ मनस्सु निर्मलवादद्दे आदरॆ, प्रकृति संबंधद प्रयुक्त उंटागुव समस्त दुःखगळू हानियन्नु हॊंदुत्तवॆ. ‘प्रसन्न चेतसः’ - ऎंदरॆ आत्मावलोकनक्कॆ विरोधिगळाद दोषगळिल्लद मनस्सुळ्ळ ईतनिगॆ आगले प्रकृतिगिंत विलक्षणनाद शुद्धात्मविषयकवाद ज्ञानवु दृढवागि लभ्यवागुत्तदॆ. आदुदरिंद मनःप्रसाद उंटादरॆ ऎल्ल दुःखगळ हानियु आगिये तीरुत्तदॆ.
+
+**विवरणम्**
+
+‘प्रकृतिसंसर्गप्रयुक्त’ - ‘दुःखाज्ञानमला धर्माः प्रकृतेस्ते न चात्मनः | निर्वाणमय
+
+एवायं आत्मा ज्ञानमयोऽमलः ॥’(वि. पु. ६-७-२२) ऎंदु हेळिदंतॆ दुःखगळु आत्मनिगॆ संबंधिसदॆ प्रकृतिगॆ संबंधिसिद कारण आत्मनल्लि औपाधिकवागि तोरुव कारण हानि हॊंदलु अर्हवागिवॆ ऎंदु अभिप्राय.
 </details>
 </details>
 

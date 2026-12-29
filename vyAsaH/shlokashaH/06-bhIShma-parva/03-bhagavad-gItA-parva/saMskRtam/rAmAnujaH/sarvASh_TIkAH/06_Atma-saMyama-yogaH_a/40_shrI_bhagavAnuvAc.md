@@ -44,6 +44,11 @@ Krishna says that one who has started Yoga and fallen away will attain both type
 
 [[४१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(पार्थ) ऎलै अर्जुनने,(तस्य) आ योगभ्रष्टनिगॆ(इह) ई लोकदल्लियू(अमुत्र) परलोकदल्लियू(विनाशः) याव विधवाद नष्टवू(न विद्यते) इरुवुदिल्ल. एकॆंदरॆ(कल्याणकृत्कश्चित्) ऒळ्ळॆय कॆलसवन्नु माडिदवनु यावनू(दुर्गतिं न गच्छति हि) दुर्गतियन्नु हॊंदुवुदिल्लवष्टे?
+</details>
 </details>
 
 श्रीभगवान् उवाच --  
@@ -86,6 +91,27 @@ The Lord said Neither here nor there is destruction for him who has begun Yoga w
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 THE LORD SAID 40 Run will not befall him either here (in this world) or there (in the next), O Partha (Arjuna)! For no one who does what is good, dear boy, will (ever) come to a sad fate Either here or there rum will not befall one who had begun yoga with faith and has then fallen away from it. The meaning is that there is no run either in the form of failure to attain what is desired or in the form of pratyavaya which is the attamment of what 18 undesired-in the experience of enjoyments in the material world of Svarga and the hike, and in the experience of the self Hence none who performs yoga which has the character of being surpassingly good, can meet with a sad fate in the threefold division of time (ie., the past, the present or the future) He (Sri Krspa) explains (here) how this will happen
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+श्रद्धॆयिंद योगाभ्यासवन्नु आरंभिसि अदरिंद जारिदवनिगॆ इल्लियागली परदल्लागली विनाशविल्ल. प्रकृतिसंबंधवन्नुळ्ळ स्वर्गादिलोकगळ भोगानुभवदल्लियू मत्तु आत्मावलोकनदल्लियू इष्टार्थवन्नु हॊंददॆ इरतक्क मत्तु प्रत्यवायवॆंदु हेळिसिकॊळ्ळुव अनिष्टवन्नु हॊंदुवंतह विनाशवु अवनिगॆ उंटागुवुदिल्लवॆंदु अर्थ. निरतिशयवाद कल्याणरूपवाद योगवन्नु माडिदवनु यावनू कालत्रयदल्लियू दुर्गतियन्नु हॊंदुवुदिल्ल.
+
+**विवरणम्**
+
+उभयविधवाद पुरुषार्थगळू अवनिगॆ लभ्यवागुवुदॆंदु हेळि उभय विभ्रष्टतॆयन्नु परिहार माडुत्तारॆ ई श्लोकदल्लि
+
+‘तस्य’ - अवनिगॆ प्रकृतदल्लि परामर्श माडिद ऎरडु आकारगळन्नु भाष्यदल्लि श्रद्धॆयिंद योगदल्लि तॊडगिदवनु मत्तु अदरिंद भ्रष्टनादवनु ऎंदु सूचिसिद्दारॆ.
+
+‘इह - अमुत्र’ - ई शब्दगळिगॆ भूलोक, स्वर्गलोक ऎंब अर्थवन्नु परिहार माडि प्राकृतवाद भोग मत्तु ब्रह्मानुभव ऎंदु विवरिसलागिदॆ. मुमुक्षुविगॆ पुण्यवू हेगॆ पापकोटियल्लि सेरुवुदो हागॆ ‘स्वर्ग’ मॊदलादुदू सह ‘इह’ ऎंब शब्ददिंद निर्देश माडलु तक्कुदागिदॆ ऎंब भाव.
+
+‘विनाशः’ - ‘प्रत्यवायो न विद्यते’(गी. २-४०) ऎंदु हिंदॆ हेळिदुदन्नॆल्ला इदु सूचिसुत्तदॆ.
+
+‘कल्याणकृत्’ - इल्लि कल्याणशब्दक्कॆ ई प्रकरणक्कनुसारवागि अर्थवन्नु निरूपिसि, ‘निरतिशय कल्याणरूपवाद योगदल्लि तॊडगिदवनु’ - ऎंदु विवरिसिद्दारॆ.
+
+‘गच्छति’ - अनवच्छिन्नवाद वर्तमानवन्नु इदु निर्देशिसुवुदरिंद ‘कालत्रयेऽपि’ ऎंदु भाष्य. हेगॆ कालत्रयदल्लियू दुर्गति इल्लवॆंदरॆ हीगॆ - अनेक कालदिंद कूडिसिकॊंड अनंत पुण्यदिंद योगवु साध्यवागुवुदरिंद हिंदिन कालदल्लि दुष्कृतविल्लवॆन्नबेकु. वर्तमान कालदल्लियादरो निरतिशयकल्याणरूपवाद योगदल्लि प्रवर्तिसुत्तिरुवुदरिंद दुर्गति इल्ल. मुंदिन कालदल्लियू सह पुण्यलोकद प्राप्ति, योगसिद्धि, अपवर्ग मॊदलादवु उंटागुवुदरिंद भविष्यत्तिनल्लियू दुर्गतिय संभवविल्ल.
+
+‘दुर्गति’ - नरक आगबहुदु. अनिष्टमात्रवू आगबहुदु. योगदल्लि प्रवर्तिसिदवनॊब्बनिगॆ याव कालदल्लियादरू दुर्गति प्राप्तियागुवुदॆंबुदक्कॆ याव प्रमाणवू ऎल्लियू इल्ल ऎंब भाव.
 </details>
 </details>
 
@@ -139,6 +165,11 @@ The word दुर्गति indicates नरक or hell or just undesirable t
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna explains how this is so:
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+अवनु एनागुवनु ऎंदरॆ अदक्कॆ उत्तरवन्नु हेळुत्तानॆ.
 </details>
 </details>
 </details>

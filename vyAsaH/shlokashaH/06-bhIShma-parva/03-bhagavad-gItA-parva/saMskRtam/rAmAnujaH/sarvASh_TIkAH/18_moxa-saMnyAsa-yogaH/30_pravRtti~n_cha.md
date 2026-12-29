@@ -57,6 +57,11 @@ Sloka 18.30
 
 The Dharma which is means for worldly prosperity and that which is means for release; Saatthviki - buddhi, which knows both these, is capable of discriminating what ought to be and what not ought to be done by persons of different varnas.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(याबुद्धिः) याव बुद्दियु(प्रवृत्तिं) ऐहिकवाद अभ्युदयवन्नु साधिसुव धर्मवन्नू, (निवृत्तिंच) मोक्ष साधनवन्नू(कार्याकार्यॆ) माडल्पडबेकादुदन्नू माडबारदुदन्नू, (भयाभये) शास्त्रोल्लंघनॆयिंदागुव भयवन्नू शास्त्रानुवर्तनदिंदागुव भयविल्लदिरुविकॆयन्नू (बंधं मोक्षं च) संसारद निजस्वरूपवन्नू संसार निवृत्तिय निजस्वरूपवन्नू(वेत्ति) तिळियुत्तदॆयो (सा) आ बुद्धियु,(पार्थ) ऎलै अर्जुनने(सात्त्विकी) सात्त्विकवाद बुद्धियु.
+</details>
 </details>
 
 **कार्याकार्ये** -- सर्व-वर्णानां प्रवृत्ति-निवृत्ति-धर्मयोर् अन्यतर-निष्ठानां देश-कालावस्था-विशेषेषु "इदं कार्यम्, इदम् अकार्यम्" इति च या वेत्ति;
@@ -102,6 +107,21 @@ Further, such a Buddhi is capable of distinguishing between what ought to be don
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 30 That judgement, O Arjuna (Pärtha) which discerns (the works prescribed for) the active life and (for) the life of renunciation, what ought to be done (in connection therewith) and what ought not to be done, what causes fear and what assures freedom from fear, and what is bondage (in sameära) and what is deliverance (therefrom)-that (judgement) s characterised by the sattva By the active life is meant the ritual and conduct which con- stitute the means for worldly prosperity By the life of renunciation 18 meant that which constitutes the means for final release That judgement which discerns both these as they are which knows what ought to be done and what ought not to be done, that is, (knows) in respect of persons of all castes, who are devoted to one or other of the duties of active life and of the life of renunciation, having regard to particular places, times and circumstances, "This is what ought to be done and this 18 what ought not to be done", (which knows) fear, that is, the transgression of the fastras as the cause of fear, and obedience to them as the cause of freedom from fear 888 and which knows bondage and deliverance, that is, the true nature of samsăra and the true nature of getting out therefrom --that judge- ment (which comprehends all these) is characterised by the sattva
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘प्रवृत्तिः’ - ऎंदरॆ ऐहिकवाद अभ्युदयक्कॆ साधनवाद धर्म. ‘निवृत्तिः’ - ऎंदरॆ मोक्षसाधनवाद धर्म. इवुगळॆरडन्नू यथावत्तागि याव बुद्धियु तिळियुत्तदॆयो, कार्याकार्यॆ- ऎंदरॆ प्रवृत्ति
+
+निवृत्ति धर्मगळॆरडरल्लि यावुदो ऒंदन्नु आश्रयिसिरुव ऎल्ल वर्णगळवरिगू देशकालावस्थाविशेषगळल्लि ‘इदु कार्य, इदु अकार्य’ ऎंदु याव बुद्धियु तिळियुवुदो, ‘भयाभये’ - ऎंदरॆ शास्त्रवन्नु अतिक्रमिसुवुदु भयस्थान, आ शास्त्रद अनुवर्तन अभय स्थान, ‘बंधंमोक्षंच’ - ऎंदरॆ संसारद निजस्वरूपवन्नू संसारदिंद बिडुगडॆय निज स्वरूपवन्नू याव बुद्धियु तिळियुवुदो अदु सात्त्विकवाद बुद्दि.
+
+**विवरणम्**
+
+‘प्रवृत्तिं च निवृत्तिंच’ - ‘प्रवृत्तिलक्षणं धर्म० प्रजापतिरथाब्रवीत् | निवृत्ति लक्षणं धर्म० ऋषिर्नारायणोऽब्रवीत्।।’ ऎंदु हेळिरुवुदक्कनुसार प्रधानवाद कर्मविषयवन्नु ई शब्दगळु हेळुत्तवॆ. ‘कार्याकार्यॆ’- प्रधानवाद कर्मक्कॆ सहायकवाद दृष्टवाद मत्तु अदृष्टवाद व्यापारवन्नु इवु कुरितवागिवॆ. ‘शरीरे बलमायुश्चवयः कालं च कर्म च | समीक्ष्य धर्मवित्‌बुद्ध्या प्रायश्चित्तानि निर्दिष्टेत्।।’, ‘देशं कालं तथात्मानं’ - ऎंदु हेळिदॆयष्टे? कार्याकार्यशब्दगळु इल्लि शक्याशक्यवादवन्नू बोधिसुत्तवॆ.
+
+‘भयाभये’ - सर्वप्रशासिता आद ईश्वरनिंदले तत्त्ववित्तुगळिगॆ भयवू अभयवू उंटागुत्तदॆ. अवन आज्ञॆयन्नु पालिसुवुदु अथवा उल्लंघिसुवुदे भयाभयगळिगॆ निमित्त.
+
+‘संसारयाथात्म्यं’ - बंध मिथ्य मॊदलादवादवू मोक्षवु पाषाण कल्प ऎंब वादवू ‘याथात्म्य’ ऎंब शब्ददिंद निराकृतवागिवॆ.
 </details>
 </details>
 

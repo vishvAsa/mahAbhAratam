@@ -115,6 +115,17 @@ Sanjaya said: “GudaakeSa (Arjuna, who conquered his sleep i.e.,indirectly – 
 [[७-तमस्य व्याख्या दृश्या।]]
 </details>
 
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**संजय उवाच**
+
+(भूमौ) ई भूलोकदल्लि(असपत्नं) शत्रुरहितवादुदू(ऋद्धं) समृद्धियुळ्ळुदू आद (राज्यं) राज्यवन्नू(सुराणां) देवतॆगळ(आधिपत्यंच) मेलिन आधिपत्यवन्नू(अवाप्य अपि) पडॆदुकॊंडाग्यू(इंद्रियाणां उच्चोषणं) इंद्रियगळन्नु शोषिसुत्तिरुव(मम शोकं) नन्न विषादवन्नु(यत् अपनुद्यात्) यावुदु होगलाडिसुवुदो अंथदन्नु(न हि प्रपश्यामि) निजवागियू नानु काणुत्तिल्ल.
+
+**संजयनु हेळुत्तानॆ**
+
+(परंतपः) शत्रुतापकनाद(गुडाकेशः) अर्जुननु(हृषीकेशं एवं उक्त्वा) कृष्णनन्नु कुरितु हीगॆ हेळि,(न योत्स्यामि) नानु युद्ध माडुवुदिल्ल(इति) ऎंदु(गोविंदं उक्त्वा) गोविंदनिगॆ हेळि (तूष्णीं बभूव) सुम्मनॆ इद्दुबिट्टनु.(ह) आश्चर्य!
+</details>
+
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 SANJAYA SAID 9 Having thus spoken to Sri Krsna (Hrsikeśa), Arjuna (Guda- kesa) the subduer of enemies, said (again to Sri Krsna (Govinda) "I will not fight", and, strangely enough became silent Thus, for the sake of Partha (Arjuna), whose natural character (of being brave) had been impaired by the oncoming of love and pity in an inopportune situation, who thought war to be unrighteous even though it was the highest duty of the Ksatriyas, and who sought refuge (with Sri Krsna) to know what (his) right duty was, the intro- duction to the science pertaining to the self was taught (hit made) by the Lord, the Supreme Person, holding that his (Arjuna's) delusion would not be brought to an end except through the knowledge of the real nature of the self and through the knowledge that (fighting in) war, when free from attachment to results, 1s the means for the realisation of the self It has been said (by Sri Yamunacharva) The intro- duction to the Sastra was made for sake of Partha (Arjuna), who had sought refuge (with Sri Kişna for instruction) and who, out of love and pity in an inopportune situation, had become troubled with the notion that what was righteous was anrighteous

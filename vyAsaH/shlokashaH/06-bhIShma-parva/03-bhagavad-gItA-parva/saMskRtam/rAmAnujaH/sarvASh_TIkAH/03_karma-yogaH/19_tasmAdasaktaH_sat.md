@@ -66,6 +66,7 @@ Therefore, perform always without attachment the work that ought to be done For 
 
 **Gita Meaning:** Therefore without being attached to the fruits do your work which ought to be done, for by working without attachment one attains the Supreme.
 </details>
+
 </details>
 
 ॥3.19॥ **तस्माद्** अ-सङ्ग-पूर्वकं **कार्यम्** इत्य् एव  

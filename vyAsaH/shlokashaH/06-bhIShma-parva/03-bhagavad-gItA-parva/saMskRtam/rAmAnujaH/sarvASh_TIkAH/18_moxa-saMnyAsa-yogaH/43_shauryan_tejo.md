@@ -38,6 +38,11 @@ title = "43 शौर्यन् तेजो"
 
 Herowem, invincibility, resoluteness, skill as also dauntlessness even in battle, generosity, and masterfulness-this is the duty of the Keatriya arising from his innate disposition, Heroism (auryam) 18 the capacity to get into a battle without feeling any fear Invincibility (tejas) is the ability to remain undefeated by enemies Resoluteness (dhrts) is the ability, in respect of a work that has been started, to complete it, in spite of obstacles coming up.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(शौर्यं) शौर्य(तेजः) इतररिंद अनभिभवनीयतॆ,(धृतिः) आरंभिसिदुदन्नु मुगिसुव दृढतॆ, (दाक्ष्यं) कॆलस माडुवुदरल्लि सामर्थ्य,(युद्धे चाप्यपलायनं) युद्धदल्लि हॆदरि ओडिहोगदिरुवुदु, (दानं) दान,(ईश्वर भावश्च) इतररन्नु नियमन माडुव सामर्थ्य इवु(क्षात्रं स्वभावजं) क्षत्रियन स्वभावदिंद उंटागुव(कर्म) कर्तव्यगळु.
+</details>
 </details>
 
 **तेजः** परैर् अनभिभवनीयता।
@@ -150,6 +155,23 @@ Valour - fighting without fear; Invincibility (power) - remaining undefeated by 
 
 **Notes:**  
 903 This refers to onete duty only Bhakts and prapaths are open to him ne to men of other oastes, as taught in IX 32 and elsewhere But T C considers caste duty as primary anything else should be done without hindering it
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘शौर्यं’- ऎंदरॆ युद्धदल्लि निर्भयवागि प्रवेश माडुव सामर्थ्य, ‘तेजः’- ऎंदरॆ मत्तॊब्बरिंद आक्रमिसलागदिरुविकॆ, ‘धृतिः’ - ऎंदरॆ आरंभ माडिद कॆलसक्कॆ विघ्नगळु ऎदुरादरू अदन्नु मुगिसुव सामर्थ्य, ‘दाक्ष्यं’ - ऎंदरॆ ऎल्ल कॆलसगळन्नू निर्वहिसुव सामर्थ्य, ‘युद्धे चाप्यपलायनं‘- ऎंदरॆ युद्धदल्लि तन्न मरण निश्चयवागिद्दरू हिम्मॆट्टदिरुविकॆ, ‘दानं’- ऎंदरॆ तन्नदाद धनवन्नु मत्तॊब्बरदन्नागि माडुवुदन्नु फलवागि उळ्ळत्याग, ‘ईश्वरभावः’ - ऎंदरॆ तनगिंत बेरॆयाद ऎल्ल जनरन्नू नियमिसुव सामर्थ्य, इदु क्षत्रियन स्वभावदिंद उंटाद कर्म.
+
+**विवरणम्**
+
+‘शूरं’- ‘शूरं भीरुं’ ऎंदु भीरुविगॆ विरुद्धवागि शूर शब्दवन्नु प्रयोगिसिरुवुदरिंद ‘निर्भय प्रवेश सामर्थ्यं’ ऎंदु भाष्य.
+
+दाक्ष्यक्किंत धृतिगॆ इरुव विशेषवन्नु ‘विघ्नोपनिपातेऽपि’ ऎंदु तोरिद्दारॆ. प्रवृत्ति सामर्थ्य दाक्ष्यवादरॆ आरंभवाद प्रवृत्तियन्नु परित्याग माडदिरुवुदु धृति.
+
+‘युद्धेचापि’ - इल्लि ‘अपि’ ऎंब शब्ददिंद सूचितवाद तीव्रवाद पलायन निमित्तवन्नु ‘आत्ममरण निश्चयेऽपि’ ऎंदु विवरिसिद्दारॆ.
+
+‘ईश्वरभावश्च’ - दुष्ट निग्रह हागू शिष्टानुग्रह शक्तियु इल्लि विवक्षितवागिदॆ.
+
+‘स्वव्यतिरिक्त सकल जन’ - इल्लि ‘सकल जन’ - ऎंबुदु राष्ट्रदल्लिरुव सकल जनरन्नु उद्देशिसुत्तदॆ.
 </details>
 </details>
 </details>
