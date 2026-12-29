@@ -57,14 +57,11 @@ title = "07 रजो रागात्मकम्"
 <details><summary>नरसिंहः (En)</summary>
 
 कौन्तेय Hey Arjuna, रजो the quality of rajas, रागात्मकं विद्धि know that as the desire which is the cause of experience of sense objects. तृष्णासङ्ग समुद्भवं Know that as the origin of desire and attachment which never get satiated. तत् That कर्मसङ्गेन through attachment to action which is the means to desire देहिनं निब᳔ाति binds the Atman firmly. रजो रागात्मकं – रागहेतुभूतम् । रागो योषित्पुरुषयोः अन्योन्यस्पृहा । तृष्णासङ्गसमुद्भवं - तृष्णासङ्गयोः उद्भवस्थानं, तृष्णासङ्गहेतुभूतम् इत्यर्थः । तृष्णा – शब्दादिसर्वविषयस्पृहा; सङ्गः पुत्रमित्रादिषु संबन्धिषु संश्लेषस्पृहा । तथा देहिनं कर्मसु क्रियासु स्पृहाजननद्वारेण निब᳔ाति निब᳔ाति निब᳔ाति; क्रियासु हि स्पृहया याः क्रिया आरभते देही, ताः च पुण्यपापरूपा इति तत्फलानुभव-साधनभूतासु योनिषु जन्महेतवो भवन्ति । अतः कर्मसङ्गद्वारेण रजो देहिनं निबधनाति । तद् एवं रजो रागतृष्णासङ्गहेतुः कर्मसङ्गहेतुः च इति उक्तं भवति ।  
-रजो रागात्मकं – रागहेतुभूतम् – The quality of Rajas is of the nature of raga or desire means the cause of desire. The
-
-The कारण or cause itself is told as कार्य or effect here in secondary sense.
+रजो रागात्मकं – रागहेतुभूतम् – The quality of Rajas is of the nature of raga or desire means the cause of desire. The कारण or cause itself is told as कार्य or effect here in secondary sense.
 
 condary sense.
 
 रागो योषित्पुरुषयोः अन्योन्यस्पृहा – raaga means mutual desire between man and woman.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -74,6 +71,11 @@ condary sense.
 अदरिन्द अन्तह कफल भोगगळिगागि अदक्कॆ अनुकूलवाद जन्मगळन्नॆत्तुवहागॆ पुनः पुनः बन्धकवागुत्तदॆम्ब भाववु. कौन्सॆयवॆम्ब सम्बोधनॆयिन्द श्रीकृष्ण भगर्वारवरु नीनु वीरमातॆयाद कुनिगॆ पुत्रनागि जन्म वॆत्तिदुदरिन्द, निन्नल्लि हिन्दॆ हेळिद सत्वगुणाधिक्यदॊन्दिगॆ स्वल्प मट्टिगॆ रजोगुणवू कूड वृद्धियन्नु हॊन्दिदॆ ऎन्दु हेळुवदक्कागि ऎन्दु भाविसबहुदु. हागॆ कौन्सॆयना दुदरिन्द राजसूय याग निमित्त माडिकॊण्डु दिग्विजयवन्नु माडुत्ता अनेक साहस कृत्यवन्नु माडिरुवॆ; इदू अल्लदॆ उत्तरगोग्रहणदल्लि अति साहस कृत्यगळन्नू माडिरुवॆ; पाशुनशास्त्र प्राप्ति, निवातकवचरवधॆ, इवॆल्लवू रजोगुणद माह यल्लवे? ऎम्ब भाववू सूचितवु. उपायानुष्ठानवन्नु माडदे होदरॆ ई कृत्यगळॆल्ला पुनर्जन्मवन्नुण्टु माडुव हागॆ बन्धकगळागुवदरल्लि सन्देह विल्लवॆम्ब भाववन्नू ऊहिसबहुदु. सत्वगुणवु निरलवादुदरिन्द प्रकाशकत्व अनामयत्वगळिगॆ हेतुवागि सुख सज्ञान सङ्गगळ मूलक हेगॆ बन्धकवो, हागॆये ई रजोगुणवु, काम तृष्णा सङ्गगळिगॆ हेतुवागि कर सम्बन्ध मूलक बन्धकवॆम्बुदु ई श्लोकद सारांशवु, हिन्दिन सन्दर्भदल्लि ज्ञान सङ्ग सुख सङ्गगळ अनुभवक्कागि प्रवृत्तियू पुनर्जन्मवू; ई सन्दर्भ दल्लि काम तृष्णा सङ्गगळिगागि करसण्णवू पुनर्जन्मवू; आदुदरिन्द हीगॆ ऐहिकगळ सण्णवुण्टादरॆ बन्धकवु. हिन्दिन सन्दर्भदल्लि सुकृत जन्मवू, ई सन्दर्भदल्लि अन्तह जन्मविल्लदॆ सुख दुःख मिश्रजन्मवू, उण्टागबहुदॆम्बुदू सूचितवु,
 
 भाष्यार्थवु-रजोगुणवु यावुवुगळिगॆ यावुवुगळिगॆ हेतु भूतवागि हेगॆ ई क्षेत्रज्ञनिगॆ बन्धकवागि परिणमिसुत्तदॆम्बुदु ई श्लोकदल्लि उपदेशिसल्पडु इदॆ; रजः - रजोगुणवु, रागात्मकं ऎन्दरॆ रागहेतुभूतम् - विषय प्रहॆयन्नुण्टुमाडलु कारणवु; इदक्कॆ कामवॆन्दु हॆसरु: रागवॆन्ताद्दॆं बुदक्कॆ ऒन्दु निदर्शन रूपदल्लि ऎल्ला विषय -हॆगळिगू उपलक्षणवागि बोधिसुत्तारॆ, हेगॆन्दरॆ राग ऎन्दरॆ योषित्पुरुषयोः - स्त्री पुरुषरल्लि, अन्योन्यस्पृहा - परस्पर आशॆयु; इतर समस्त विषयोप भोगगळिगू ई दाम्पत्य भाववु कारणवागबहुदादुदरिन्द इदन्नु मुख्यवागि इतर विषव स्पहॆगळिगॆ उपलक्षणवागि हेळिरुत्तारॆ; आदरॆ रजो रागात्मकं ऎम्बुदक्कॆ रागकेतुभूतं ऎम्ब व्याख्यानवु हेगॆ? रागात्मक, ऎन्दरॆ रागवे आगिरुवुदु ऎन्दु अर्थवल्लवो? ऎन्दरॆ रजोगुणवु रागवे आगुवदिल्लवु; अहङ्कार ममतॆ मॊदलादवुगळिगॆ इदु हेगॆ कारणवो, हागॆये कामक्कू हेतुवादु दॆन्दु अर्थ माडुवदे समञ्जसवागुवदरिन्द हागॆ व्याख्यानवु, हागॆये हिन्दिन श्लोकदल्लि प्रकाशकं अनामयं ऎम्ब पदगळिगू अवुगळिगॆ हेतुभूतवॆन्दू, हागॆये मुन्दिन श्लोकदल्लू मोहनं ऎम्बुदक्कॆ तमो गुणवु मोहक्कॆ हेतुवॆन्दू अर्थमाडल्पट्टिरुत्तदॆ. राग शब्दवे रज्य ते अनेन ऎम्ब व्यत्पत्तिय मूलक रजसा रज्यते ऎम्ब अर्थवु तोरिबरु वदरिन्द, रागक्कॆ रजोगुणवु हेतुवु.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(कौंतेय) अर्जुनने,(रजः) रजोगुणवु(रागात्मकं) विषयोपभोगक्कॆ कारणभूतवाद कामवॆंदु(विद्दि) तिळि.(तृष्णा संग समुद्भवं) तृप्तियिल्लद आशॆ मत्तु संगगळिगॆ इदु उत्पत्ति स्थान ऎंदु तिळि. (तत्) अदु(कर्म संगेन) काम साधनगळाद कर्मद संगदिंद(देहिनं) आत्मनन्नु(निबध्नाति) चॆन्नागि कट्टि हाकुत्तदॆ.
 </details>
 </details>
 
@@ -109,11 +111,7 @@ condary sense.
 
 तृष्णासङ्गहेतुभूतम् इत्यर्थः – that means the rajo guna is the cause of such craving and attachment.
 
-तृष्णा – शब्दादिसर्वविषयस्पृहा; सङ्गः पुत्रमित्रादिषु संबन्धिषु संश्लेषस्पृहा – तृष्णा means passion towards all sense objects such as shabda, sparsha, rupa, rasa and gandha. That is विषय-स्पृहा – deep craving in those sense object experiences. It is said तृष्णा हि सर्वपापिष्ठा नित्योद्वेगकरी स्मृता. And
-
-And
-
-And सङ्ग is deep desire to be always in the company of children, friends and other relatives.
+तृष्णा – शब्दादिसर्वविषयस्पृहा; सङ्गः पुत्रमित्रादिषु संबन्धिषु संश्लेषस्पृहा – तृष्णा means passion towards all sense objects such as shabda, sparsha, rupa, rasa and gandha. That is विषय-स्पृहा – deep craving in those sense object experiences. It is said तृष्णा हि सर्वपापिष्ठा नित्योद्वेगकरी स्मृता. And सङ्ग is deep desire to be always in the company of children, friends and other relatives.
 
 रागात्मकम् – Means the cause of raaga or desire. The cause of raaga itself is told as raaga here. तृष्णासङ्गसमुद्भवं – Rajas does not originate from तृष्णा and सङ्ग. But due to रजोगुण, passion and attachment which are born become binding and so it is said to be the place of origin of trushnaa and sanga. Here तृष्णा and सङ्ग are आत्मधर्मs. So only Atman is the place of origin for them. How can rajas be the place of origin? That is explained as तृष्णासङ्गहेतुभूतम् इत्यर्थः. It is the cause of them. तृष्णा has everything which is सांस्पर्शिक as its object. सङ्ग has as its object everything आभिमानिक – egoistic – explained as पुत्रमित्रादिषु. In order to show there is no repetition between
 
@@ -122,7 +120,6 @@ And सङ्ग is deep desire to be always in the company of children, friends
 When one gets attached to knowledge and happiness (ज्ञान, सुख), he would be prompted to engage in acts which are the means to acquire them. That would lead to attachment to action –
 
 कर्मसङ्ग. So what is it that differentiates rajas and satva? Is the question that arises. The difference is explained thus – the quality of satva has happiness as the main objective and to attain that it leads to attachment in other things. While the quality of rajas has those respective substances and actions themselves as the main objects and is indifferent to small or excess happiness. Rajas makes one desire for even small happiness and engage in acts to achieve it is the bhaava.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -239,6 +236,17 @@ The cause of Trishna (thirst /sensuality) and sanga (attachment with sons, frien
 Actions arising of these grounds, becomes the cause for binding the self and further births.
 
 In short, Rajas is responsible for sensuality, sexuality, attachment and actions on account of these (7).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+रजोगुणवु रागात्मकं- ऎंदरॆ विषयस्पृहॆयन्नुंटु माडलु कारणवु. रागः- ऎंदरॆ स्त्री पुरुषरल्लि परस्पर आशॆयु. “तृष्णासंग समुद्भवं” ऎंदरॆ - तृष्णॆ मत्तु संग इवॆरडक्कू उत्पत्ति स्थानवु. ऎंदरॆ तृष्णॆ मत्तु संगगळॆरडक्कू कारणभूतवादद्दु ई रजोगुण ऎंदर्थ. ‘तृष्णा’ ऎंदरॆ, शब्द, स्पर्श मॊदलाद ऎल्ला विषयगळल्लि आसॆ. संगवॆंदरॆ पुत्रमित्र मॊदलाद संबंधिगळल्लि यावागलू सेरिये इरबेकॆंब आसॆ. ‘तथा’ हागॆये ‘देहिनं’ ई आत्मनन्नु ‘कर्मसु’ - ऎंदरॆ आशॆयन्नुंटुमाडुव मूलक क्रियॆगळल्लि कट्टि हाकुत्तदॆ. क्रियॆगळल्लि आसॆयिंद याव क्रियॆगळन्नु देहियु आरंभिसुत्तानो अवु पुण्य-पाप रूपवागि अवुगळ फलवन्नु अनुभविसुवुदक्कॆ साधनवाद योनिगळल्लि पुरुषन हुट्टिगॆ कारणवागुत्तदॆ. आ कारणदिंद मेलॆ हेळिदंतॆ रजोगुणवु राग मत्तु तृष्णा संगगळिगॆ कारणवागि कर्मसंगक्कू कारणवागिदॆ ऎंदु हेळिदंतायितु.
+
+**विवरणम्**
+
+‘रागात्मकं’ - ऎंदरॆ रागक्कॆ कारणभूतवादद्दु. रागक्कॆ कारणवादद्दन्नु इल्लि राग शब्ददिंद हेळिदॆ. ‘तृष्णासंग समुद्भवं’ - तृष्णॆ मत्तु संगदिंद रजस्सु उत्पत्तियागुवुदिल्ल. रजोगुणदिंद तृष्णा मत्तु संगगळ उत्पत्तियु बंधकवागि बॆळॆयुवुदरिंद तृष्णासंगगळ उत्पत्ति स्थान ऎंदरु. इल्लि तृष्णॆ मत्तु संगगळु आत्म धर्मगळु. आदुदरिंद अवुगळिगॆ आत्मने उद्भवस्थानवागबेकु. रजस्सु हेगॆ उद्भव स्थानवादीतु? ऎंदरॆ भाष्यदल्लि ‘तृष्णासंग हेतुभूतं’ ऎंदु हेळिद्दारॆ. तृष्णॆयु सांस्पर्शिकवाद समस्तवन्नू विषयवन्नागि उळ्ळदु. संग आभिमानिकवादुदन्नु विषयवन्नागि उळ्ळदु.
+
+ज्ञान, सुखगळ संगवुंटादाग अवुगळन्नु पडॆयलु साधनगळु यावुवो अवुगळल्लि आत्मनु प्रवर्तिसुवंतॆ प्रेरिसुवुदरिंद क्रिया संग उंटागुत्तदॆ. आदुदरिंद इल्लि ई रजस्सिगू हागू सत्वगुणक्कू इरुव वैलक्षण्यवेनु? सत्वगुणवु सुखवन्नु प्रधानवन्नागि उद्देशिसि अदक्कागि अन्यत्र संगवुंटुमाडुत्तदॆ. रजोगुणवादरू आयाया वस्तुगळन्नु मत्तु क्रिया स्वरूपवन्नु मुख्यवन्नागिट्टुकॊंडु अल्पवाद अथवा अधिकवाद सुखदल्लि उदासीनवागिरुत्तदॆ.
 </details>
 </details>
 </details>

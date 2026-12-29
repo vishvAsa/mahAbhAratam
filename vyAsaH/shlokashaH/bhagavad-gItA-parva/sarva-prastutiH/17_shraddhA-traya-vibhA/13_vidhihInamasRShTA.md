@@ -76,7 +76,7 @@ They say that sacrifice is Tamasa, which is bereft of the authority of injunctio
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.13 17.13
+Sloka 17.13
 
 विधिहीनम् Not having permission of learned Brahmins असृष्टान्नं performed with substances not permitted by Shastra मन्त्रहीनम् with mantras not ordained for yajnas अदक्षिणं bereft of proper dakshinaa or gifts श्रद्धाविरहितं यज्ञं तामसं परिचक्षते such Yajna performed without shraddhaa is said to be taamasa.
 
@@ -89,7 +89,6 @@ Sloka 17.13 17.13
 – Performed with dravyas or substances which are not enjoined by shastra.
 
 विधिहीनम् – This does not mean अयथाशास्त्रत्व because that is told by मन्त्रहीनमदक्षिणम् etc. So this means lack of something else which is necessary for Yajna – and that is explained as - ब्राह्मणोक्तिहिनं, सदाचारयुक्तैः विधिविद्भिः ब्राह्मणैः यजस्व इति उक्तिहीनम् – that means what is ordained in shastra only is to be performed with the permission of learned Brahmins. For any shastriya karma, before starting we seek permission from sadas – नमः सदसे नमः सदसस्पतये etc There should be some learned Brahmins forming the sadas for any karma. It is said सदस्यं सप्तदशं समामनन्ति. We request them in order to perform this karma मम योग्यतासिद्धिमनुग्रहाण – they say तथास्तु, योग्यतासिद्धिरस्तु – with such explicit permission we should start the yajna. If such permission is absent, such yajna becomes taamasa.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -102,6 +101,23 @@ Sloka 17.13 17.13
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** That sacrifice performed without regard to shaastric injunctions, wherein offering not as per shaastras is used, and which witnesses no chanting of hymns, without gifts and faith that, they say, is marked by tamas.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 17.13–12**
+
+(विधिहीनं) ब्राह्मणर अनुज्ञॆ इल्लदुदू,(असृष्टान्नं) ब्राह्मण भोजनविल्लदुदू,(मंत्रहीनं) यज्ञविधियल्लि हेळिरुव मंत्रगळिल्लदुदू(अदक्षिणं) कॊडबेकाद दक्षिणॆ इल्लदुदू(श्रद्धाविरहितं) सात्विक श्रद्धॆयिंद कूडिल्लदिरुवुदू आद(यज्ञं) यज्ञवु(तामसं परिचक्षते) तामसवाद यज्ञवॆंदु हेळल्पडुत्तदॆ.
+
+‘विधिहीनं’ - ऎंदरॆ ब्राह्मणर अनुज्ञॆ इल्लदुदु, ऎंदरॆ सदाचार संपन्नरू ब्रह्मवित्तुगळू आद ब्राह्मणरिंद, ‘यज्ञवन्नु माडु’ ऎंदु प्रतिवचन रूपवाद उक्ति इल्लदुदु ऎंदर्थ. ‘असृष्टान्नं’ - ऎंदरॆ शास्त्रानुज्ञॆ इल्लद द्रव्यवन्नुळ्ळुदू, मंत्रहीनवादुदू, दक्षिणॆ इल्लदुदू, श्रद्धॆयिंद बिडल्पट्टुदू आद यज्ञवु तामसवॆंदु हेळल्पडुत्तदॆ.
+
+**विवरणम्**
+
+तामस यज्ञवु सात्विक राजसगळिगिंत अधमवादुदु. सात्विक विधिदृष्ट. राजसवु विधिदृष्टवादरू फलाभिसंधियुक्त. तामसवु विधिहीन.
+
+‘विधिहीनं’ - इदु अयथाशास्त्रत्ववन्नु हेळुवुदिल्ल. अवश्यापेक्षितवाद मत्तॊंदर हानियन्नु इल्लि सूचिसिदॆ. शास्त्रदल्लि हेळिरुव अर्थवु शिष्टरिंद अनुशिष्टवादरॆ मात्र अनुष्ठेय.
+
+‘असृष्टान्नं’ - ‘अदक्षिणं’ ऎंबुवुदरिंदले अन्नदानाभाववु सूचितवादुदरिंद ‘असृष्टान्नं’ ऎंबुवुदक्कॆ यज्ञ माडलु शूद्रादिगळिंद द्रव्यवन्नु प्रतिग्रह माडकूडदॆंब विधिगनुसार व्याख्यान माडिद्दारॆ, ‘अचोदितद्रव्यं’ ऎंदु. यज्ञक्कागि सृष्टियादुदु इल्लि ‘सृष्ट’ ऎंब शब्ददिंद विवक्षित ऎंदरॆ न्यायागतवादुदु ऎंदर्थ.
 </details>
 </details>
 
@@ -193,6 +209,7 @@ The sacrifice which is without authorisation, which makes use of materials not s
 
 'Vidhiheenam' means that sacrifice having no authority of Braahmanas, and approval from them saying 'undertake the sacrifice' and such as one in Taamasa; it employs materials not 'sanctioned' by shaastras, nor done with Vedic hymns, gifts (dakshina) and faith (shraddha) (13).
 </details>
+
 </details>
 
 अथ तपसो गुणतस् त्रैविध्यं वक्तुं तस्य शरीर-वाङ्-मनोभिर् निष्पाद्यतया तत्-स्वरूप-भेदं तावद् आह --
@@ -212,6 +229,15 @@ Now, to explain the threefold division of austerities according to their source 
 <details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
 
 टर्बत्तिऱ्कागच् चॆय्बवरिडम् इन्द तोषमॆल्लाम इरुक्कुम्। इदु सास्त्रम विदित्त यज्ञत्तैप् पऱ्ऱियदु - विदिक्कप्पडाददु एदेऩुम् अवरवर् वेद पाह्यर्गळैप् पोल् कऱ्पऩै सॆय्दु सॆय्वार् कळागिल् अदु आसुरम् असास्त्रियम् इव्वगुप्पिऩिऱ् कूड सेरादु।
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+मुंदॆ तपस्सू गुणगळिगनुसार मूरु विधवागिदॆ ऎंदु हेळलुद्युक्तरागि आ तपस्सु शरीर, वाक्कु, मनस्सु ऎंब इवुगळिंद उंटागतक्कद्दादुदरिंद अवुगळ स्वरूप भेदवन्नु मॊदलु हेळुत्तारॆ.
+
+**विवरणम्**
+
+सत्वादि गुणगळ कारण आहार मॊदलादवु मूरु विधवागिरुत्तवॆ ऎंदु प्रतिपादिसुव संदर्भदल्लि तपस्सू मूरु विधवागिदॆ ऎंदु हेळुववरागिद्दारॆ. अदक्कॆ मॊदलु तपस्सु हेगॆ शरीर, वाक्कु, मनस्सुगळिंदुंटागतक्कद्दॆंदू अवुगळ लक्षण एनॆंबुदन्नू तिळिसुत्तारॆ.
 </details>
 </details>
 </details>

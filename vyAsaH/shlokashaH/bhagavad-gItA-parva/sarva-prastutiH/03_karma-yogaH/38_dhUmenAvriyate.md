@@ -62,6 +62,11 @@ title = "38 धूमेनाव्रियते"
 
 कामम् विरोदिक्कुम् वगैयै विळक्कुगिऱार्-
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(यथा) हेगॆ(वह्निः) बॆंकियु(धूमेन आव्रियते) हॊगॆयिंद मरॆसल्पडुत्तदॆयो, (यथा च) मत्तॆ हेगॆ(आदर्शः) कन्नडियु(मलेन) कॊळॆयिंद आवरिसल्पडुत्तदॆयो(यथा) हेगॆ (गर्भः) गर्भवु(उल्बेन आवृतः) गर्भकोशदिंद आवरिसल्पडुत्तदॆयो(तथा) हागॆये(तेन) आ कामदिंद(इदं आवृतं) ई चेतनवर्गवॆल्ल आवरिसल्पट्टिरुत्तदॆ.
+</details>
 </details>
 
 **यथा धूमेन वह्निर् आव्रियते, यथा चादर्शो मलेन, यथा** चोल्बेनावृतो **गर्भस्,**  
@@ -116,9 +121,7 @@ As a fire is enveloped by smoke, as a mirror by dust and as an embryo by the mem
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 38 So
-
-So काम was told as enemy for Jnanayoga. How is it an enemy, what does it do to be called an enemy is explained with three examples next:
+Sloka 38 So काम was told as enemy for Jnanayoga. How is it an enemy, what does it do to be called an enemy is explained with three examples next:
 
 यथा Just as वन्हिः धूमेन आव्रियते fire gets covered by smoke यथा च and just as आदर्शः मलेन यथा mirror gets covered by dirt गर्भः उल्बेन आवृतः just as embryo is covered by membrane sack तथा तेन इदम् आवृतम् in the same way this entire group of sentients is enveloped by desire. यथा धूमेन वह्निः आव्रियते, यथा च आदर्शो मलेन, यथा च उल्बेन आवृतो गर्भः तथा तेन कामेन इदं जन्तुजातम् आवृतम् ।
 
@@ -127,7 +130,6 @@ Just as fire is enveloped by smoke, just as mirror is blocked by dirt, and just 
 यथा धूमेन वह्निः आव्रियते, यथा च आदर्शो मलेन, यथा च उल्बेन आवृतो गर्भः तथा तेन कामेन इदं जन्तुजातम् आवृतम् ।
 
 How desire is the enemy is explained here. In the previous sloka it was told that hatred is another state of desire only. Here also the word तेन is interpreted as तेन कामेन only inline with what is told in the next slokas as कामरूपेण, कामरूपम् etc. इदम् आवृतम् – Though the word इदम् is generic, Bhashya is इदं जन्तुजातम् as there is no possibility of addressing non-sentients here and according to prakarana, all the beings are addressed. It is according to Vishnu Purana pramana – यथा क्षेत्रज्ञशक्तिस्सा वेष्टिता पुरुषर्षभ (वि.पु.6-7-62) and so the आवरण is told for all क्षेत्रज्ञs. This covering by desire is natual due to its association with अनादिवासना – impressions which are beginningless. So the example of fire is given. The second example of mirror is given to show that even if it is eliminated, it keeps appearing again according to circumstances. The third example of embryo is given to show that it is impossible to get rid of by ones’ own willing.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -148,6 +150,19 @@ How desire is the enemy is explained here. In the previous sloka it was told tha
 
 Just as fire is covered by smoke, a mirror by dust and an embroyo by the membrane (amonion), so also the embodied beings are covered by desire.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+हेगॆ हॊगॆयिंद बॆंकियु आवरिसल्पडुत्तदॆयो, हेगॆ कॊळॆयिंद कन्नडियु मुच्चल्पडुत्तदॆयो मत्तु हेगॆ गर्भकोशदिंद गर्भवु आवरिसल्पडुत्तदॆयो हागॆ ‘तेन’ - ऎंदरॆ आ कामदिंद ‘इदं’ ऎंदरॆ ई प्राणिवर्गवु आवरिसल्पट्टिदॆ.
+
+**विवरणम्**
+
+कामवु इवनिगॆ वैरियागिदॆ ऎंबुदन्नु इल्लि तिळिसिद्दारॆ. ‘तेन’ - हिंदिन श्लोकदल्लि क्रोधवू कामद मत्तॊंदु अवस्थॆ ऎंदु हेळिदरु. मुंदिन श्लोकगळ ‘कामरूपेण’ ऎंदू ‘कामरूपं’
+
+(गी. ३-३९) ऎंदु अदे अनुवृत्तवागुवुदरिंद इल्लियू सह ‘तेन’ ऎंबुवुदरिंद कामवन्ने परामर्शिसिरुवुदागिदॆ. आदुदरिंदले भाष्यदल्लि ‘तेन कामेन’ ऎंदु विवरिसिद्दारॆ.
+
+‘इदं’ - इदु सामान्य निर्देशवागिद्दरू इल्लि अचेतनवॆंदु ग्रहिसुवुदु असंभववादुदरिंदलू प्रकरणक्कनुसारवागि ऎल्ल क्षेत्रज्ञरन्नू ऒट्टागि बोधिसुवुदरिंदलू ‘इदं जंतुजातं’ ऎंदु भाष्य. ‘यया क्षेत्रज्ञश्चक्षिस्सावेष्ठिता’(वि. पु. ६-७-६२) ऎंदु हेळिरुवंतॆ क्षेत्रज्ञरिगॆ इल्लि आवरणवन्नु हेळिदॆ. अनादिवासनॆयॊडनॆ अनुबंध हॊंदिरुवुदरिंद कामद आवरण सहजवॆंदु तोरलु बॆंकिहॊगॆय दृष्टांत कॊट्टिदॆ. निवृत्तवादरू मत्तॆ मत्तॆ उपाधिगनुगुणवागि आगमिसुवुदॆंबुदन्नु तोरलु कन्नडिय दृष्टांतवन्नु कॊट्टिवॆ. इच्छॆगनुसार निवर्तिसलु अशक्यवॆंबुदन्नु तोरलु उल्बद दृष्टांतवन्नु कॊट्टिदॆ.
+</details>
 </details>
 
 **आवरण-प्रकारम् आह**
@@ -167,6 +182,11 @@ Sri Krsna teaches the mode of this envelopement:
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 The Lord describes the way this envelopment occurs (38).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**कामवु आवरिसुव प्रकारवन्नु हेळुत्तारॆ.**
 </details>
 </details>
 </details>

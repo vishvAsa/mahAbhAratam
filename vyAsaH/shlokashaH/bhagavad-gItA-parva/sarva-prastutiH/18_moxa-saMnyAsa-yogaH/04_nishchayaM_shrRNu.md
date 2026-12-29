@@ -68,7 +68,7 @@ title = "04 निश्चयं श्रृणु"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.4 18.4
+Sloka 18.4
 
 भरतसत्तम Hey Arjuna तत्र त्यागे in the aspect of tyaaga in which there are different opinions मे निश्चयं शृणु listen to the decision from ME. पुरुषव्याघ्र O superior among men, त्यागः tyaaga त्रिविधः सम्प्रकीर्तितः हि has been told to be of three types. तत्र - एवं वादिविप्रतिपन्ने त्यागे - त्यागविषयं निश्चयं मे मत्तः शृणु । त्यागः क्रियमाणेषु एव वैदिकेषु कर्मसु फलविषयतया, कर्मविषयतया, कर्तृत्वविषयतया च पूर्वम् एव हि मया त्रिविधःसंप्रकीर्तितः - ' 'मयि सर्वाणि कर्मणि संन्यस्याध्यात्मचेतसा ।  
 निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः ॥' (3 ' (3-30) इति । कर्मजन्यं स्वर्गादिकं फलं मम न स्याद् इति फलत्यागः ।  
@@ -78,7 +78,6 @@ Sloka 18.4 18.4
 - त्यागविषयं निश्चयं मे मत्तः शृणु – Listen to the decision in respect of tyaaga from ME.
 
 तत्र – In this word indicates aspect of disagreement amoung disputants. मे निश्चयम् - We have to note that the meaning of मे is not ‘my’ but ‘from me’ as explained in bhashya मत्तः. Because Bhagavan is not teaching another view here. Also, मत्तः indicates HIS nature – Supreme Lord, Sarvanjnya, sarvashakta, sarvakarmaphalaprada, sarvakarmaadhyaksha and so on. Being taught by such a preceptor is Arjuna’s bhaghya and it is Bhagavan’s karunya that HE is teaching everyone in so much detail keeping Arjuna as pretext. HE does not have any defects such as bhrama and others. Like Nachikets says to yama – vaktaa caasya tvaadruganyo na labhyo (katha. 1-23). Bhagavan is teling it with so much of authority here, that it has to be accepted without any doubt is the bhaava..
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -93,6 +92,11 @@ Sloka 18.4 18.4
 **Gita Meaning:** O tiger among men, first listen to My judgement about Thyaaga ( abandonment) , as Thyaaga has declared to be of three kinds 5(a) Acts of sacrifice, gifts , austerities should not be given up; they must be performed
 
 [[५-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(भरतसत्तम) ऎलै अर्जुनने,(तत्र) वादिगळु परस्पर विरुद्धवागि हेळुत्तिरुव(त्यागे) त्यागद विषयदल्लि(मे) नन्निंद(निश्चयं) निर्णयवन्नु(शृणु) केळु.(पुरुषव्याघ्र) पुरुषश्रेष्ठने,(त्यागः) त्यागवु(त्रिविधः) मूरु विधवागिदॆयॆंदु(संप्रकीर्तितः हि) हेळल्पट्टिदॆयष्टे?
 </details>
 </details>
 
@@ -156,8 +160,6 @@ Tyaga has been described by Me in respect of actions prescribed by the scripture
 
 'मयि सर्वाणि कर्मणि संन्यस्याध्यात्मचेतसा । निराशीर्निर्ममो भूत्वा युध्यस्व विगतज्वरः रःरः रः ॥' (3 ' (3-30) इति – It was told as ‘Having surrendered all acts unto ME with the mind focused on the Atman, without having desire in fruits, giving up the thought of ownership in the act, engage in this war being cured of allllllll affliction’.
 
-affliction’.
-
 त्रिविधः - This is not the three types such as सात्त्विक, राजस and तामस which will be told later. But this is about the three types within सात्त्विक त्याग – so explained as phalavishaya, kartru vishaya and karma vishaya.
 
 मयि सर्वाणि – The sloka refered by Bhashyakarar indicates all three types of tyaaga – मयि कर्माणि सन्यस्य (kartrutva tyaaga), निराशीः (phalaashaatyaaga), निर्ममः (mamataa tyaaga). नाहं कर्ता, इदं कर्म
@@ -167,7 +169,6 @@ affliction’.
 Bhagavan gets everything done for HIS own SAKE with HIS own instruments for HIS own pleasure. – स्वप्रीतये स्वकीयैश्चोपकरणैः स्वस्मै स्वयमेव कारयति, कारितवान् – we say for all karmas. It is not mere sankalpa but we have to realise this in every act that we do. Then we will have no worries of any sort as nothing will bind us. Our doership is under HIS control and is subject to HIS granting us HIS consent or anumati. At the first instant HE has given us the freedom to do sankalpa. As we do, HE will give anumati from second instant onwards. Whether good or bad – whatever is our sankalpa he gives anumati. The freedom given by HIM to us is also part of HIS sarveshvaratva only. That way everything is under HIS control. This will be again examined in later slokas.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -178,6 +179,23 @@ Sloka
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 1 In regard to that (much-debated) tyaga, hear from Me the esta blished conclusion, O Arjuna (Bharata-sattama) Tyaga, indeed, 0 Arjuna, (Purusa-vyāghra), has been described to be of three kinds In regard to that thing about which there are such conflicting Views from disputants, namely, tyqu, hear from Me the established Conclusion Tyaga hus, indeed, been described by Me with respect to works which are sanctioned by the scriptures and are being performed, to be of three kinds47 -as relating to the fruits, as relating to the works themselves and as relating to the agency in the statement, "Making over all actions to Me with a mund devoted to the self, free from desire and selfishness, fight without (the) fever (of desire and anxiety)" (III 30) The giving up of fruits consists in taking the view, "Starqa and such other fruits, resulting from works, do not belong to me Tyaga as relating to the works (themselves) 18 the complete giving up of the sense of possession in works, which consists in the belief, "These works are mune, because they are the moans for the fruits which are (to be) mine.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘तत्र’ - ऎंदरॆ वादिगळल्लि विवादास्पदवाद ‘त्यागे’ - ऎंदरॆ त्याग विषयदल्लि निश्चयवन्नु नन्निंद तिळि. अनुष्ठिसल्पडुव वैदिक कर्मगळल्लि त्यागवु फल विषयक्कॆ संबंधिसिदंतॆ, कर्मविषयक्कॆ संबंधिसिदंतॆ, मत्तु
+
+कर्तृत्वविषयक्कॆ संबंधिसिदंतॆ मूरु विधवॆंदु नन्निंद ई मॊदले हेळल्पट्टिदॆ. ‘ऎल्ल कर्मगळन्नू आत्मप्रवणवाद मनस्सिनिंद नन्नल्लि समर्पिसि फलाशॆयिल्लदॆ, नन्नदॆंब बुद्धियन्नु बिट्टु विगतज्वरनागि युद्ध माडु’(गीता. ३-३०) ऎंदु आगले हेळिदॆ. कर्मदिंदुंटागुव स्वर्गवे मॊदलाद फलगळु ननगॆ आगुवुदु बेड ऎंदु हेळुवुदु फलत्याग. ‘ननगॆ उंटागुव फलवन्नु साधिसि कॊडुवुदरिंद ई कर्मवु नन्नदु’ ऎंबुवंथ भावनॆयिंद कर्मदल्लि उंटागुव ममतॆय परित्याग कर्मविषयद त्याग. सर्वॆश्वरनल्लि कर्तृत्ववन्नु अनुसंधान माडुवुदर मूलक ‘तानु कर्तृ’ ऎंब भावनॆयन्नु त्याग माडुवुदु कर्तृत्व विषयवाद त्याग.
+
+**विवरणम्**
+
+‘तत्र’ - इदु वादिगळल्लिरुव विप्रतिपत्ति विषयवन्नु सूचिसुत्तदॆ.
+
+‘मे निश्चयं’ - मत्तॊंदु मतवन्नु इल्लि कृष्णनु उपन्यास माडुत्तिल्ल- ‘नन्न मत’ ऎंदु. अदक्कागि ‘मे’ ऎन्नुवुदक्कॆ ‘मत्तः’ ऎंदु भाष्य. ‘मत्तः’ - ऎंदरॆ भ्रमॆ मॊदलाद दोषगळिल्लद नन्निंद ऎंदर्थ.
+
+‘त्रिविधः’ - मुंदॆ हेळुव सात्विक, राजस मत्तु तामस त्यागद विषयवल्ल इदु. इदु सात्विक त्यागद अवांतर भेद विषय.
+
+‘मयि सर्वाणि’ - ई श्लोक त्रिविधवाद त्यागवन्नू हेळुत्तदॆ. स्वकीयवाद प्रीतिगॆ साधनवागि स्वार्थक्कागिये भगवंतनु प्रवर्तनगॊळिसुत्तानॆ- ऎंदल्लवे मुमुक्षुविन अनुसंधान इरबेकादुदु. तन्न कर्तृत्व अवनिगॆ अधीन, अवन अनुमतियन्नवलंबिसिरुवुदु, ऎंब विश्वासदिंद सर्वॆश्वरनल्लि कर्तृत्वानुसंधान.
 </details>
 </details>
 

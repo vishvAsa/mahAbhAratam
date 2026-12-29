@@ -60,14 +60,13 @@ title = "20 त्रैविद्या माम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.20 9.20 9.20, 9.21, 9.21
+Sloka 9.20, 9.21
 
 एवं महात्मनां ज्ञानिनां भगवदनुभवैकभोगानां वृत्तम् उक्त्वा तेषाम् एव विशेषं दर्शयितुम् अज्ञानां कामकामानां वृत्तम् आह
 
 – Thus having told about the nature of those who are greatminded, knowledgeable and have only one joy which is the experience of the nature of Bhagavan, in order to show the greatness of such noble ones, the path followed by those who are ignorant and desiring worldly pleasures is being told.
 
 The three attributes about the noble ones namely महात्माs, ज्ञानिs and भगवदनुभवैकभोगs brings to memory the sloka -
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -80,6 +79,15 @@ The three attributes about the noble ones namely महात्माs, ज्�
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 [[२१-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 9.20–21**
+
+(त्रैविद्याः) मूरु वेदगळन्नु बल्लवरु(मां) नन्नन्नु(यज्ञैः इष्टा) यज्ञगळिंद आराधिसि(सोमपाः पूतपापाः) सोमपान माडुववरागि पापगळन्नु कळॆदुकॊंडु(स्वर्गतिं प्रार्थयंते) स्वर्गलोक प्राप्तियन्नु प्रार्थिसुत्तारॆ.(ते) अवरु(पुण्यं सुरेंद्रलोकं) पुण्यरूपवाद सुरेंद्र लोकवन्नु(आसाद्य) हॊंदि(दिवि) आ स्वर्गलोकदल्लि(दिव्यान् देव भोगान्) दिव्यवाद देवतॆगळ भोगगळन्नु(अश्नंति) अनुभविसुत्तारॆ.
+
+(ते) अवरु(तं विशालं स्वर्गलोकं) आ विशालवाद स्वर्गलोकवन्नु(भुक्त्वा) अनुभविसि (पुण्येक्षीणे) तम्म पुण्यवु क्षयिसि होद नंतर(मर्त्यलोकं विशंति) मनुष्यलोकवन्नु प्रवेशिसुत्तारॆ.(एवं) ई रीतियागि(त्रयीधर्मं अनुप्रपन्नाः) केवल वैदिक कर्मवन्ननुष्ठान माडुववराद(कामकामाः) स्वर्गादिकामगळन्नु बयसुववरु(गतागतं) गमनागमनगळन्नु (लभंते) हॊंदुत्तारॆ.
 </details>
 </details>
 
@@ -175,8 +183,7 @@ but they are not devoted to Vedanta (or Trayyanta). The great souls, who rely on
 
 त्रैय्यन्तनिष्ठा हि महात्मानः पूर्वोक्तप्रकारेण अखिलवेदवेद्यं माम् एव ज्ञात्वा अतिमात्रमद्भक्ति-कारितकीर्तनादिभिः ज्ञानयज्ञेन च मदेकप्राप्या माम् एव उपासते – The greatminded ones are established in the teachings of the Upanishads, having known as taught earlier ME only who is the ONE to be known from all Vedas, and due to their utmost love towards ME, they meditate on ME with chanting and others, also with the sacrifice of the form of Knowledge, having ME only as the ultimate object to be attained.
 
-attained. त्रै विद्याःत्रै विद्याः तु वेदप्रतिपाद्य-केवलेन्द्रादियागशिष्ट-सोमान् पिबन्तः, - They take the prasadam of Yajnas such as Soma after offering to Gods such as Indra and others without the knowledge of the inner ffering to Gods such as Indra and others without the knowledge of the innercontroller Paramatman and these are the sacrifices told in the Vedas,
-
+त्रै विद्याःत्रै विद्याः तु वेदप्रतिपाद्य-केवलेन्द्रादियागशिष्ट-सोमान् पिबन्तः, - They take the prasadam of Yajnas such as Soma after offering to Gods such as Indra and others without the knowledge of the inner ffering to Gods such as Indra and others without the knowledge of the innercontroller Paramatman and these are the sacrifices told in the Vedas,
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -188,6 +195,7 @@ attained. त्रै विद्याःत्रै विद्याः �
 
 **Gita Meaning:** Those proficient in Vedas purged of sin as they drink soma juice seek access to yajnair eeshtvaa swar-gathim praatha heaven worshipping Me through sacrifices. Attaining Indira's paradise they enjoy godly delights Having enjoyed the heavenly pleasures until the results of their pious activities last, they return to the world of mortals; those who practise Vedic ritual and such desires, come and go.
 </details>
+
 </details>
 
 त्रैविद्यास् तु वेद-प्रतिपाद्य-केवलेन्द्रादि-याग-शिष्ट-सोमान् पिबन्तः **पूत-पापाः** स्वर्गादि-प्राप्ति-विरोधि-पापात् पूतास्

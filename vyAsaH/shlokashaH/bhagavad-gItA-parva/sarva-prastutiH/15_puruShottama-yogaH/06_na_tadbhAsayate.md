@@ -72,14 +72,9 @@ The sun cannot illumine the light of the self, nor moon, nor fire.
 
 सूर्यः The Sun तत् न भासयते cannot illumine that pure nature of the Individual Self शशांकः न Neither can the Moon पावकः न nor fire. यद्गत्वा having achieved that realization of the nature of the Self, न निवर्तन्ते one does not get bound to samsara again तत् that मम परमं धाम exalted state is my glory, means it is the Jivatman or Individual Self who is my inseparable attribute.
 
-www.sadgopan.org
-
 तद् आत्मज्योतिः न सूर्यो भासयते, न शशाङ्को न पावकः च – Sun does not illumine that Light of the Self.
 
 तद् आत्मज्योतिः – To illumine the Self there is no need for any other light is indicated by interpreting the word तत् as अत्मज्योतिः. And this sloka is clearly about जीवात्मन् only because in previous sloka पदमव्य यं तत् was told as परिशुद्धात्मस्वरूप and the next sloka says ममैवांशो जीवलोके जीवभूतः also is about Jivatman only. So the Jivatma svarupa which is well established in shruti as स्वयंज्योति is only meant here also.
-
-www.sadgopan.org
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -92,6 +87,11 @@ www.sadgopan.org
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Neither the sun, nor the nor even fire can illumine that Supreme light ( the individual self) reaching which they return to this world; that is My Supreme Abode :
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(सूर्यः) सूर्यनु(तत्) ऎंदरॆ परिशुद्धवाद जीवात्म स्वरूपवन्नु(नभासयते) प्रकाशपडिसलारनु,(शशांकः न, पावकः न) चंद्रनू प्रकाशपडिसलारनु, अग्नियू प्रकाशपडिसलारनु. (यद्गत्वा) याव स्वस्वरूप प्राप्तियन्नु हॊंदिदनंतर(ननिवर्तंते) मत्तॆ संसारबंधवन्नु हॊंदुवुदिल्लवो(तत्) अदु(मम परमंधाम) ननगॆ विभूतियाद श्रेष्ठवाद स्थान. ऎंदरॆ अपृथक्सिद्ध विशेषणवागिरुव जीवात्मनु.
 </details>
 </details>
 
@@ -301,10 +301,9 @@ That supreme light, reaching which they do not return any more is the self, whic
 
 यद् गत्वा पुनः न निवर्तन्ते, तत् परमं धाम - परमं ज्योतिः,- Here गत्वा means प्राप्य. धाम means the Atmajyoti. That is why anvaya for अद्धाम परमं मम is तत् परमं धाम मम. मम - मदीयं मद्विभूतिभूतो ममांश इत्यर्थः – Meaning of मम is explained clearly – मद्विभूतिभूतः - and the विभूति or wealth or glory is not like a house for a owner but it is being तदपृथक्सिद्धविशेषणांशत्वेन as explained by Swamy Deshikan in tatparyachandrika. Jivatman is told as अंश or part of Paramatman in sutra – अंशो नानाव्य पदेशात् अन्यथा चापि दाशकितवादित्वमधियत एके – There are two parts in an object – विशेष्यांश and विशेषणांश. Visheshya is the substratum and visheshana is the attribute. In that way Jivatma is विशेषणांश of Bhagavan. And that is again being an inseparable attribute. This is a very important aspect in our sidhanta.
 
-The अंशत्व is not being a part of the essential nature of a partless object निरवयव स्वरूप. But अंशस्य-एकवस्तु-एकदेशरूपत्वेन भेदाश्रयत्वात् अंशांशिभावः. Otherwise questions such as who is अंश and who is www.sadgopan.org
+The अंशत्व is not being a part of the essential nature of a partless object निरवयव स्वरूप. But अंशस्य-एकवस्तु-एकदेशरूपत्वेन भेदाश्रयत्वात् अंशांशिभावः. Otherwise questions such as who is अंश and who is
 
 अंशि will arise – he himself cannot be his own part and it cannot be भेदाभेद etc as all shruti pramanas are against it. So as per the pramanas, पदोऽस्य विश्वा भूतानि (पु.सू.), तस्यावयवभूतैस्तु व्याप्तं सर्वमिदं जगत् (श्वे, 4-10), यथाऽग्नेः क्षुद्रा वुष्पुलिङ्गा (tiny sparks) व्यु च्चरन्ति (fly) एवमेव अस्मादात्मनः सर्व एवात्मानो व्यु च्चरन्ति (बृ. 4-1-20) – from all such innumerable pramans what is known is that it is विशेषणांश of a विशिष्टवस्तु. That is established in sutra प्रकाशादिवत्तु नैवं परः (वे.सू. 2-3-45) where it is established that प्रकाशादिवत् जीवः परमात्मनः अंशः. Just as the brightness of the form of rays of the sun is an अंश of the Sun. And the class such as cowness of a cow is also an attribute and अंश. And for a human, body is अंश. All these are established clearly and in detail in sribhashya and other works according to shruti, smruti and sutra pramanas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -315,6 +314,19 @@ The अंशत्व is not being a part of the essential nature of a partless
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 The self which is of the form of supreme light of knowledge reaching which, no one returns to this world, is a part of My Vibhoothi (glory).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+आ आत्मज्ञोतियन्नु सूर्यनु प्रकाशपडिसुवुदिल्ल; चंद्रनू प्रकाशिसलारनु; अग्नियू प्रकाशिसलारनु. ऎल्लवन्नू प्रकाशपडिसुवुदु ज्ञानवे ताने! हॊरगिरुव ज्योतिगळु विषयगळिगू इंद्रियगळिगू संबंधवुंटागुवुदक्कॆ विरोधियाद कत्तलॆयन्नु होगलाडिसुव मूलक उपकारकवागिवॆ. इंथा जीवात्मज्योतियन्नु प्रकाशपडिसुवुदु योग. अदक्कॆ विरोधियादुदु
+
+अनादियाद कर्म. आ कर्मद निवृत्तिगॊळिसुवुदु भगवंतनदल्लि माडिद शरणागतिय द्वारा उंटागुव ‘असंग’ मॊदलादुवॆंदु हेळलायितु. ‘यद्गत्वा’ - यावुदन्नु हॊंदि मत्तॆ संसारबंधक्कॆ हिंदिरुगुवुदिल्लवो अदु “परमं धाम” ऎंदरॆ श्रेष्ठवाद ज्योति. ‘मम’ - ऎंदरॆ नन्नदागि ननगॆ विभूतियागिरुव नन्न अंश ऎंदर्थ. आदित्यने मॊदलादवरन्नु प्रकाशपडिसुवुदरिंद आ जीवात्मनिगॆ परमत्ववन्नु हेळिदॆ. आदित्यने मॊदलाद ज्योतिस्सुगळु ज्ञानरूपवाद तेजस्सुगळिगॆ प्रकाशकरल्लवष्टे! ज्ञानरूपवाद तेजस्से ऎल्लक्कू प्रकाशकवु.
+
+**विवरणम्**
+
+बेरॆ प्रकाशकद अपेक्षॆ इल्लवॆंबुदन्नु तिळिसलु ‘तत्’ ऎंब शब्दद अभिप्रायवन्नु आत्मज्योतिः ऎंदु हेळिद्दारॆ. इदु जीवात्मपरवाद श्लोकवॆंदु इदरिंद सूचिसिदरु. ‘तत्’ शब्दवु ‘तत् अव्ययं पदं’ (गी. १५-५) ऎंदु परिशुद्धवाद आत्मस्वरूपक्कॆ अन्वयिसुत्तदॆ. मुंदॆ ‘ममैवांशो जीवलोके जीवभूतः’(गी.१५-७) ऎंदु आ जीवात्मनन्ने उल्लेखिसिरुवुदरिंद इदु जीव विषयवागिदॆ. सूर्य मॊदलादवरु प्रकाशपडिसुवुदक्कॆ आगदॆ इरुवुदु अवुगळ स्वभाव विपरीतवागिरुवुदरिंद. ज्ञानवे ऎल्लवन्नु प्रकाशपडिसुवंथाद्दु. ज्ञानवे ऎल्लवन्नु प्रकाशपडिसुवुदादरॆ आदित्यादिगळ अपेक्षॆ एकॆ? विषयेंद्रिय संबंधक्कॆ अड्डियाद कत्तलॆयन्नु होगलाडिसलु आदित्यादिगळु उपकारक.
+
+आत्मज्योतियु ऎल्लवन्नू प्रकाशपडिसुवुदादरॆ, ताने एकॆ तन्नन्नु प्रकाशपडिसिकॊळ्ळुवुदिल्ल? अदु मत्तॆ यावुदरिंद प्रकाशगॊंडीतु? ऎंब आशंकॆ उंटागुत्तदॆ. इदक्कॆ उत्तरवागि भाष्यदल्लि “अस्य च प्रकाशकः योगः‘’ ऎंदु हेळुत्तारॆ. आत्मवु स्वयंप्रकाशवागिद्दरू अदर यथावस्थितवाद समस्ताकारवन्नु ग्रहिसुवुदक्कॆ संसारिगळिगॆ योगवे उपाय ऎंब भाव. योगवु ऎल्लरिगू एकॆ सिद्धिसुवुदिल्ल? ऎंदरॆ आ योगवु उंटागुवुदक्कॆ विरोधियादुदु अनादियाद प्राचीनकर्म. सांसारिकवाद कर्म योगक्कॆ प्रतिबंधक. आ प्रतिबंधक होगबेकादरॆ भगवंतनल्लि प्रपत्तिमाडि “असंग’वन्नु पडॆदुकॊळ्ळबेकु. ‘तद्दाम’- इल्लि धाम ऎंबुदक्कॆ स्थान ऎंब अर्थ. विभूति- ई विभूतित्व अपृथक्सिद्दवाद विशेषणरूपवादुदु. इदन्ने ‘अंशः’ ऎंदु हेळिदॆ. अंशवॆंदरॆ विशिष्टवाद वस्तुविनल्लि विशेषणांश ऎंब अर्थ.
 </details>
 </details>
 

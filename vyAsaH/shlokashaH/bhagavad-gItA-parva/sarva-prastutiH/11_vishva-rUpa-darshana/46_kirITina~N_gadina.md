@@ -74,6 +74,11 @@ I wish to see You thus, as before, with a crown, and with a mace and discus in h
 
 **Gita Meaning:** I wish to see You adorned as before with crown on the head, and mace and discus in the hands. O Universal Being, appear again in the same four-armed Form.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(सहस्रबाहो) सहस्र बाहुगळन्नुळ्ळवने,(विश्वमूर्ते) ऎलै विश्व शरीरिये(किरीटिनं) किरीटधारियू,(गदिनं) गदाधरनू(चक्रहस्तंत्वां) चक्रपाणियू आगिरुव निन्नन्नु(अहं) नानु(द्रष्टुं इच्छामि) नोडलु इच्छिसुत्तेनॆ.(तथैव) हागॆये(तेनैव रूपेण) अदे रूपदिंद(भव) इरुववनागु.
+</details>
 </details>
 
 अतस् **तेनैव** पूर्व-सिद्धेन **चतुर्भुजेन रूपेण** युक्तो **भव**
@@ -174,6 +179,19 @@ The meaning 18, "Do You, who are now seen with a form having a thousand arms and
 I long to see You as before with crown on head, and a mace and discus, in Your hands.
 
 O thousand-armed Lord of the Universal Form, therefore, assume the four-armed form in place of what You have now revealed (46).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+हागॆये मॊदलिन हागॆ किरीटधारियू गदाधरनू चक्रपाणियू आद निन्नन्नु नोडलु इच्छिसुत्तेनॆ. आदुदरिंद मॊदले सिद्धवागिद्द आ चतुर्भुज रूपदिंद कूडिदवनागु. ‘सहस्रबाहो विश्वमूर्ते’ - ऎंदरॆ ईग सहस्रबाहुगळन्नु हॊंदिदवनागियू विश्ववन्ने शरीरवन्नागि हॊंदिरुववनागियू आगि तोरि बरुव रूपवन्नुळ्ळ नीनु आ रूपदिंदले कूडिदवनागु ऎंदर्थ.
+
+**विवरणम्**
+
+‘तेनैव रूपेण’ - ‘हागॆये मॊदलिन हागॆ’ ऎंदु भाष्यदल्लि विवरणॆ. ‘विश्वरूपवन्नु तोरुव मॊदलु नानु काणुत्तिद्द निन्न मॊदलिन रूपवन्नु काणलिच्चिसुत्तेनॆ’ - ऎंब भाव.
+
+‘रूपेण भव’ - ‘रूपेण युक्तो भव’ ऎंदु भाष्य. एकॆंदरॆ ‘रूपेण’ ऎंब तृतीयाविभक्ति इल्लि ‘करणार्थत्व’ हॊंदुवुदु असंभव.
+
+सहस्र बाहूदरगळिंद विशिष्टनादवनु चतुर्भुजगळिंद कूडिद रूपयुक्तनागुवुदु हेगॆ संभविसीतु ऎंब आशंकॆयन्नु ‘इदानीं’ ऎंदु कालभेददिंद परिहार माडिद्दारॆ.
 </details>
 </details>
 </details>

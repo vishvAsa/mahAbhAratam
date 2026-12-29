@@ -94,6 +94,11 @@ title = "18 यस्मात्क्षरमतीतोऽहमक्ष�
 
 मूलक्कॆ अर्थवु-हिन्दिन श्लोकदल्लि तानु श्रेष्ठनाद आत्मा, ऎल्लवन्नू स्वरूपतः व्यापिसुव शक्तियुळ्ळवनॆन्दू आ कारणदिन्द ऎल्लक्कू स्वामियागि, ऎल्ल वन्नू धरिसि, ऎल्लवन्नू नियमिसुव शक्तियुळ्ळ सर्व शेषियाद ईश्वरनु, बदलागि ऎल्लक्कू हीगॆ विलक्षणनॆन्दू, हेळिदरु. मुख्यवागि “द्वानिम” ऎम्ब श्लोकदल्लि हेळल्पट्ट क्षराक्षर शब्दवाच्यराद बद्ध मत्तु मुक्त नित्यरुगळिगिन्त विलक्षण नॆन्दु प्रतिज्ञा वाक्य रूपदल्लि तानु “ उत्तमः पुरुषः” नॆन्दु हेळल्पट्टिदुदन्नु समर्थनॆ माडि स्थापिसुत्तारॆ. बद्धरिगिन्त हेगॆ विलक्षणनु मत्तु मुक्त नित्यरुगळि गिन्त हेगॆ विलक्षणनॆन्दुउपदेशिसुत्तारॆ. बद्धरिगिन्त हेगॆ विलक्षणनॆन्दरॆ यस्मात्- याव कारणदिन्द, क्ष‌मातीतो हं, हेयवाद प्रकृति सम्बन्धविर वदरिन्द जन्म जरामरण ज्ञानसच रूप स्वभावविकारवेनु, इवुगळुळ्ळ बद्ध चेतननगिन्त विलक्षणनागि विकारशून्यवागि इरुवदरिन्दलू श्रेष्ठनो, हागादरॆ इन्तह करवतीतत्व विरुव नित्यमुक्तरहागो? ऎन्दरॆ यस्मात्क्षरमतीतोऽहमक्षरादपि चोत्तमः - अन्तह क्षरा तीत्वविरुव नित्यमुक्तरिगिन्तलू याव करणदिन्द, अवरुगळिगॆ सर्वव्यापकत्व, धारणत्व, सर्व नियमनत्व, सर्व शोषित मॊदलाद धर्मगळु आ नित्य मुक्तरुगळल्लिल्लदॆ नन्नल्लि मात्रवे इरुवद रिन्द अवरिगिन्तलू श्रेष्ठनो, अतः - आ कारणदिन्द, लोकेत - वेदार्थग ळन्ने प्रमाणवागिवुळ्ळ स्मृतिगळल्ल, इदु इवुगळिगॆ उपब्रह्मणगळाद इति हास, सात्विक पुराणगळिगू उपलक्षणवु, वेदेच, वेदगळल्लू सह पुरुषो तमः ऎन्दु प्रथितः - प्रसिद्धनागि कॊण्डाडल्पट्टिरुत्तेनॆ. प्रतिज्ञावाक्यवाद हिन्दिन श्लोकदल्लि उत्तमः पुरुषः ऎन्दु समासविल्लद प्रयोगक्कॆ ई श्लोकदल्लि पुरुषोत्तमः ऎन्दु समासयुक्त प्रयोगवु, हीगॆ विलक्षण नाद उत्तमनाद पुरुषनादुदरिन्दले ननगॆ रूढियल्लि पुरुषोत्तम नन्दे व्यवहार उण्टॆम्ब भाववन्नु तोरिसुत्तदॆ. पुरुषोत्तमनॆन्दु ऎल्लि स्मृति श्रुतिगळल्लि हेळिदॆ ऎन्दरॆ श्री यतिवर्यरू श्री देशिकरवरू तम्म तम्म भाष्यग ळल्लि प्रदर्शिसिरुत्तारॆ, अवुगळन्नु मुन्दॆ उदाहरिसुवॆवु. कर्म प्रयुक्तवाद जन्म जरामरणगळू ज्ञान सचवू, तन्मूलकवाद केशादिगळू, याववू इल्लदुदरिन्द बद्धरिगिन्त विलक्षणनॆन्दू, नित्यमुक्तरुगळिगिल्लद सर्वव्यापकत्व, भर ण, स्वाम्यत्व, नियमनत्व, श्रेषित्यादि गुणगळिरुवदरिन्द अवरिगू श्रेष्ठ नॆन्दू उपदेशिसिदरु. श्रीकृष्णनु ताने पुरुषोत्तमनॆन्दू परमात्मनॆन्दू हेळि कॊण्डिरुवदरिन्द निर्गुणवादक्कू अनुकूलविल्लवु. श्री कृष्णनु सगुण ब्रह्मनु मात्रवे ई सर्वॊत्मष्टनिगिन्त इन्नॊब्बनु उत्कृष्टनाद चिन्मात्रॆ कस्वरूप नॊब्बनुण्टु ऎम्ब वादक्कू ई श्लोकवु अनुकूलिसुवदिल्लवु. अतोस्मिलोके वेदे च प्रथितः पुरुषोत्तमः ऎन्दु श्रीकृष्णनु ताने पुरुषोत्तम नॆन्दु श्रुति स्मृतिगळल्लि हेळल्पट्टिरुवॆनु ऎन्दु हेळुवदरिन्द, श्री कृष्णने कल्याण गुण महोदधियागिये परतत्ववॆम्बुदु स्थापितवु. आगलि प्रमाणगळल्लि परम पुरुषनु निर्गुणनु ऎन्दु हेळिदॆयल्ला ऎन्दरॆ अल्लॆल्ला हेळिरुवदु पाकृत यस्मा पञ्चद शोध्यायः देव तिळियतक्कद्दु, इदे श्रीम विश्व विद्यानिलयद आधुनिक “अदैत फिलासफि” ऎम्ब हेयगुणरहितनॆम्ब भावदिन्दले निर्गुणनु ऎन्दु च्छङ्कराचार्यरवर अभिप्रायवॆन्दु कल्कत्तॆय वेदान शास्त्रज्ञराद कोकिलेश्वर शास्त्रिगळु तम्म इङ्ग्लीषु ग्रन्थदल्लि अप्पणॆ कॊडिसिरुत्तारॆ. श्वेतर समस्त आत्मरुगळिगिन्त तानु हेगॆ विलक्षणनॆम्बुदन्नु ई श्लोकद पूर्वार्धदिन्द हेळि, उत्तरार्धदल्लि तानु आकारणदिन्द पुरुषोत मनु ऎन्दु समर्थन माडि हेळिदरु.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(यस्मात्) याव कारणदिंद(अहं) नानु(क्षरम् अतीतः) बद्ध चेतननिगिंतलू उत्कृष्टनागिद्देनॆयो हागॆये(अक्षरादपि च) मुक्त पुरुषरिगिंतलू(उत्तमः) उत्कृष्टतमनागिद्देनॆयो (अतः) आ कारणदिंद(लोके) स्मृतिगळल्लियू(वेदे) श्रुतिगळल्लियू(पुरुषोत्तमः इति) पुरुषोत्तमनॆंदु(प्रथितः) प्रसिद्धनागिद्देनॆ.
+</details>
 </details>
 
 **यस्माद्** एवम् उक्तैः स्वभावैः **क्षरं** पुरुषम् **अतीतो ऽहम्;**  
@@ -145,9 +150,8 @@ Inasmuch as I transcend the perishable (i.e., bound) Person of the aforesaid nat
 
 अतः अहं लोके वेदे च पुरुषोत्तमः इति प्रथितः अस्मि – for those reasons I am well known in the smrutis and Vedas as Purushottama.
 
-अक्षरात् – Similarly, the word अक्षर is used in the sense of prakruti and Ishvara also as in अक्षरात् परतः परः, एतस्य वा अक्षरस्य प्रशासने गार्गि etc. To show that in this context it means what was told earlier is made clear in bhashya as अक्षरात् मुक्तात् inline with कूटस्थोऽक्षर उच्यते. उक्तैर्हेतुभिः उत्कृष्टतमः - Mukta is superior to baddha – bound self. Bhagavan is superior to Mukta also due to सर्वान्तरात्मत्व and other reasons told. So the use of superlative उत्कृष्टतमः for उत्तमः. (उत्, उत्तर, उत्तम). लोके वेदे च – Explained as smruti and Vedas. Because the word लोके is used along with the word वेद, it is taken to mean Smruti. Shruti means श्रूयते नित्यमिति श्रुतिः - so it is without the defects that come due to authorship etc. It is being passed on thru oral tradition for ever in guru-shishya parampara. वक्तृदोषप्रसङ्ग अभावात् अशिथिलसंप्रदायाच्च says swamy Deshikan. So it is verbal www.sadgopan.org testimony which is most valid. Manu, vyasa, parashara and others who are most trust-worthy have explained the meanings of Veda vakyas in detail and with more clarity without any contradiction and so their words are pramanas. Gauthama smruti says वेदो धर्ममूलं तद्विदां च स् मृतिशीले. One has to understand Vedas with the help of smrutis only it is said. They are called उपबृह्मणs – meaning they detail the meanings of Vedas. इतिहासपुराणाभ्यां वेदं समुपबृह्मयेत् ।  
+अक्षरात् – Similarly, the word अक्षर is used in the sense of prakruti and Ishvara also as in अक्षरात् परतः परः, एतस्य वा अक्षरस्य प्रशासने गार्गि etc. To show that in this context it means what was told earlier is made clear in bhashya as अक्षरात् मुक्तात् inline with कूटस्थोऽक्षर उच्यते. उक्तैर्हेतुभिः उत्कृष्टतमः - Mukta is superior to baddha – bound self. Bhagavan is superior to Mukta also due to सर्वान्तरात्मत्व and other reasons told. So the use of superlative उत्कृष्टतमः for उत्तमः. (उत्, उत्तर, उत्तम). लोके वेदे च – Explained as smruti and Vedas. Because the word लोके is used along with the word वेद, it is taken to mean Smruti. Shruti means श्रूयते नित्यमिति श्रुतिः - so it is without the defects that come due to authorship etc. It is being passed on thru oral tradition for ever in guru-shishya parampara. वक्तृदोषप्रसङ्ग अभावात् अशिथिलसंप्रदायाच्च says swamy Deshikan. So it is verbal testimony which is most valid. Manu, vyasa, parashara and others who are most trust-worthy have explained the meanings of Veda vakyas in detail and with more clarity without any contradiction and so their words are pramanas. Gauthama smruti says वेदो धर्ममूलं तद्विदां च स् मृतिशीले. One has to understand Vedas with the help of smrutis only it is said. They are called उपबृह्मणs – meaning they detail the meanings of Vedas. इतिहासपुराणाभ्यां वेदं समुपबृह्मयेत् ।  
 बिभेत्यल्पश्रुतात् वेदः मामयं प्रतरिष्यति । it is said. उत्तमः पुरुषः - One who is endowed with unparalleled brilliance attained by Mukta. उपसम्पत्ति means स् पर्श of paramatman. He is said to be uttama purusha in shruti as स उत्तमः पुरुषः. That is explained in upabruhmana as उत्तमः पुरुषस्त्वन्यः and hence Bhashyakarar refers the shruti vakya परंज्योतिरुपसम्पद्य.. The two words उत्तमः, पुरुषः are separated in usage and similar usage in shruti is picked as स उत्तमः पुरुषः. What is told as प्रथितः पुरुषोत्तमः is justified with the smruti pramana which explains it as, अंशावतारं पुरुषोत्तमस्य. Here the two words are combined into पुरुषोत्तमः. Other usages are also well known न च तेन विना निद्रां लभते पुरुषोत्तमः (रा.बा. 18-29), कः पुण्डरीकनयनः पुरुषोत्तमः कः (स्तोत्ररत्नम्. 12).
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -163,6 +167,21 @@ Because I transcend the destructible (purupa) and am also higher than the indest
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Since I am wholly beyond the perishable
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+याव कारणदिंद हिंदॆ हेळिद स्वभावगळिंद क्षर पुरुषनन्नु नानु मीरिसिद्देनॆयो हागॆये हिंदॆ हेळिद कारणगळिंद अक्षरनॆंबुव मुक्तनिगिंतलू उत्कृष्टतनागिद्देनॆयो आ कारणदिंदले नानु लोकदल्लियू वेददल्लियू पुरुषोत्तमनॆंदु प्रसिद्धनागिद्देनॆ. वेदगळल्लि हेळिरुव अर्थवन्ने अवलोकिसि हेळुवुदरिंद लोक ऎंबुदु इल्लि स्मृतियन्नु हेळुत्तदॆ. ऎंदरॆ श्रुति मत्तु स्मृतिगळल्लि ऎंदु अर्थ. श्रुतियल्लादरो ‘आ परंज्योति स्वरूपियन्नु सेरि तन्न स्वस्वरूपदिंद आविर्भविसुत्तानॆ. अवनु उत्तम पुरुषनु’.(छां. ८.१२.३) इवे मॊदलादवुगळु. स्मृतियल्लियू सह ‘जन्मरहितनू आदि मध्य अंतगळिल्लदवनू पुरुषोत्तमनू आद विष्णुविन अंशावतारवन्नु’(विष्णु पुराण ५.१७.३३) ऎंदॆंदु हेळिदॆ.
+
+**विवरणम्**
+
+‘उत्तमः पुरुषस्तन्वन्यः’ - उत्तम पुरुष ऎंदु हिंदॆ हेळिदुदन्नु इल्लि स्थिरीकरण माडिद्दारॆ. हिंदिन श्लोकदल्लि हेळिद उत्तम पुरुषत्ववु तन्न विषयवे ऎंदु इल्लि स्पष्टवागि हेळुत्तारॆ. ‘अतोऽस्मि लोके वेदे च’ ऎंदु. इल्लि “क्षरं” ऎंब शब्द प्रकृतियन्नु कुरितद्दल्ल ऎंबुदन्नु “क्षरं पुरुषं” ऎंब भाष्यदल्लि स्पष्टपडिसिद्दारॆ.
+
+‘अक्षरात्’ - अक्षर शब्दवु प्रकृतियन्नू, ईश्वरनन्नू बोधिसुवंतॆ प्रयोगविरुवुदरिंद अवुगळन्नु व्यवच्छेधिसलु ‘कूटस्थोSक्षर’ - ऎंदु हिंदॆ हेळिद मुक्तनन्नु सूचिसुत्तदॆ. इदन्नु “अक्षरात् मुक्तात्” ऎंदु भाष्यदल्लि हेळिद्दारॆ.
+
+‘लोके वेदे च’ - श्रुति स्मृतिगळल्लि. “श्रूयते नित्यं इति श्रुतिः” आदुदरिंद अदक्कॆ वक्तृ दोषद प्रसंगविल्ल. संप्रदायवु शिथिलवागिल्ल. आदुदरिंद अदु परम प्रमाणवादुदु. वेदगळ उपदेशवन्नु संकलन माडि आप्ततमराद मनु मॊदलादवरु हेळिरुव स्मृतिगळु प्रमाणवे. ई स्मृतिगळ सहायदिंद वेदार्थवन्नु अवलोकिसुवुदु युक्त.
+
+‘उत्तम पुरुषः’ - निरतिशय दीप्तियुक्तनादवनु उत्तम पुरुष “उत्तमः पुरुषस्तन्वन्यः” ऎंबल्लि आ श्रुतिय अर्थवन्नु निरूपिसिदॆ. ‘प्रथितः पुरुषोत्तमः’ - ऎंदु कूडिसि हेळिरुव प्रयोगवन्नु समर्थिसलु “अंशावतारं पुरुषोत्तमस्य‘’ ऎंब विष्णुपुराण वाक्यवन्नु उदाहरिसिद्दारॆ.
 </details>
 </details>
 
@@ -200,10 +219,7 @@ The Smrti is called Loka by reason of its leading to the meaning of the Vedas. T
 
 वेदार्थावलोकनात् लोक इति स्मृतिः इह उच्यते – Because smruti examines and explains the meanings told in the Vedas, the word loka here means smruti.
 
-www.sadgopan.org
-
 श्रुतौ स्मृतौ च इत्यर्थः – So the meaning of लोक and वेद is smruti and Vedas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

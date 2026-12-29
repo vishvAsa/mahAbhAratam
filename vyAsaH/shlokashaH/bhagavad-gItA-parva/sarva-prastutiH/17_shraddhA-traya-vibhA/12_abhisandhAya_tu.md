@@ -73,14 +73,13 @@ That sacrifice, performed to gain fruits, full of ostentation and with fame as i
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.12 17.12
+Sloka 17.12
 
 भरतश्रेष्ठ Hey Arjuna, फलम् अभिसन्धाय Desiring to attain meager and impermanent fruits अपिच and दम्भार्थं to get praised that he is performing such Yajna यः यज्ञः इज्यते whichever Yajna is performed, तं राजसं विद्धि know that as raajasa yajna. फलाभिसन्धियुक्तैः दम्भगर्भो यशःफलः च यः यज्ञ इज्यते, तं यज्ञं राजसं विद्धि – By those who desire some se who desire some benefits and associated with dambha and performed for the purpose of attaining fame only d with dambha and performed for the purpose of attaining fame only – whichever yajna is performed thus – know that as raajasa.
 
 दम्भार्थम् – Indicates दम्भहेतुकत्व – explained as दम्भगर्भम् – filled with dambha – which is desire in getting fame of the nature ‘this person performed such and such yajna’. Dambha is the cause of performing Yajna and not the fruit. They have desire in ऐहिकामुष्मिकफल – benefits attained here and other worlds. Raajasatva is due to this desire in ऐहिकामुष्मिकफल.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -105,6 +104,17 @@ Sloka
 **Gita Meaning:** But the sacrifice which is offered for some material benefit or for the sake of mere show, know it, O Arjuna, to be Raajasika
 
 Whereas, the sacrifice marked by expectation of fruits, ostentation and fame as aims, know such sacrifice to be characterised by Rajas' (12).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(भरतश्रेष्ठ) ऎलै अर्जुनने,(फलं) अल्पास्थिरवाद फलगळन्नु(अभिसंधाय) पडॆयबेकॆंदु आशिसि माडुवंथदू,(अपिच) मत्तू(दंभार्थ०) यज्ञवन्नु इवनु माडिदवनॆंदु हॊगळिसिकॊळ्ळुवुदक्कागली(यः यज्ञः) याव यज्ञवु(इज्यते) माडल्पडुत्तदॆयो(तं) अदन्नु (राजसं विद्दि) राजसयज्ञवॆंदु तिळि.
+
+फलदल्लि अपेक्षॆयन्नुळ्ळवरिंद दंभदिंद कूडिरुवुदू यशस्सन्ने फलवन्नागि उळ्ळुदू आद याव यज्ञवु अनुष्ठिसल्पडुवुदो अदन्नु राजस यज्ञवॆंदु तिळि.
+
+**विवरणम्**
+
+‘दंभार्थं’ - इदु दंभहेतुकत्ववन्नु तिळिसुवुदु ऎंब भाव. यज्ञानुष्ठानक्कॆ दंभ हेतु. दंभ फलवल्ल. दांभिकत्ववन्नु प्रसिद्धि पडिसिकॊळ्ळुव अभिसंधि इल्लदवनागि ऎंब भाव. केवल दंभगर्भवादुदु तामस. ऐहिकामुष्टिक फलाभिसंधि इवरिगुंटु.
 </details>
 </details>
 </details>

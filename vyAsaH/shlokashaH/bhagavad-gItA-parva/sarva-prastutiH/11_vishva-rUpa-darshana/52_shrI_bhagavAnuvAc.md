@@ -87,6 +87,21 @@ THE LORD SAID 52 This form of Min, which you have seen, is very difficult to get
 
 **Gita Meaning:** The Lord said: My dear Arjuna, this form of Mine which you have just seen is exceedingly hard to perceive. Even the gods are ever cager to behold this form.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(मम) नन्न(इदं) ई(यत् रूपं) याव रूपवन्नु(दृष्टवानसि) नीनु साक्षात्करिसिदॆयो अदु(सुदुर्दर्शं) यारिंदलू नोडुवुदक्कॆ शक्यवागदुदु.(देवाः अपि) देवतॆगळू सह(नित्यं) यावागलू(अस्य रूपस्य) ई रूपद(दर्शनकांक्षिणः) दर्शन हॊंदलु अपेक्षॆयुळ्ळवरागिद्दारॆ.
+
+ऎल्लरन्नू नियमिसुवुदरल्लि अवस्थितवादुदू, सर्वाश्रयवादुदू, सर्वकारणभूतवादुदू
+
+आद नन्न याव ई रूपवन्नु नीनु नोडिदवनादॆयो, अदु ‘सदुर्दर्शं’ - ऎंदरॆ यारिंदलू नोडुवुदक्कॆ शक्यवागदुदु. ई रूपवन्नु देवतॆगळू सह नोडलु नित्यवू कांक्षॆयन्नु हॊंदिद्दारॆ. आदरॆ अवरु नोडिदवरागलिल्ल.
+
+**विवरणम्**
+
+‘यन्मम’ - इल्लिन ‘यत्’ ऎंब पददिंद तोरिबरुव प्रसिद्धवाद आकारवन्नु, ‘सर्वस्य प्रशासने अवस्थितं’ इवे मॊदलाद विशेषणगळिंद विवरिसिद्दारॆ.
+
+‘नित्यं’ - इदु आकांक्षॆय नित्यत्ववन्नू आदरॆ दर्शनद अभाववन्नू तोरुवुदरिंद, ‘न तु दृष्टवंतः’ ऎंदु भाष्य.
+</details>
 </details>
 
 **अस्य रूपस्य देवा अपि नित्यं दर्शन-काङ्क्षिणः;** न तु दृष्टवन्तः।
@@ -140,6 +155,7 @@ Bhagavan’s form is very very difficult and Arjuna had the bhagya of perceiving
 
 The Lord said Even the gods fervently desire to see this form of Mine seen by you and which has the entire Universe under its control, forming the base and origin of all entites; the gods have not seen it (52).
 </details>
+
 </details>
 
 कुत इत्य् अत्र आह --
@@ -154,6 +170,15 @@ Why; Sri Krsna says:
 <details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
 
 कस्मादित्यत आह
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**ऎतक्कॆ हागॆ ऎंदरॆ हेळुत्तारॆ-**
+
+**विवरणम्**
+
+मुंदिन श्लोकवु अवन रूपवु सुदुर्दर्शवादुदेतक्कॆ ऎंबुदन्नु प्रतिपादिसुवुदु.
 </details>
 </details>
 </details>

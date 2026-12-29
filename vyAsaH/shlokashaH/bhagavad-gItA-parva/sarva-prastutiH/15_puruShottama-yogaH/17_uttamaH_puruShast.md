@@ -51,16 +51,11 @@ title = "17 उत्तमः पुरुषस्त्वन्यः"
 
 <details><summary>नरसिंहः (En)</summary>
 
-www.sadgopan.org
-
-उत्तमः पुरुषस्तु But the most exalted Purusha अन्यः is other than the Kshara and Akshara purusha. परमात्मा इति उदाहृतः He has been told as Paramatma. यः Who लोकत्रयम् the three types of realities namely acetana, baddha and mukta आविश्य having pervaded them as inner-controller or antaryami अव्य यः being immutable ईश्वरः being Ruler of all बिभर्ति supports them, HE is Uttama
-
-Purusha.
+उत्तमः पुरुषस्तु But the most exalted Purusha अन्यः is other than the Kshara and Akshara purusha. परमात्मा इति उदाहृतः He has been told as Paramatma. यः Who लोकत्रयम् the three types of realities namely acetana, baddha and mukta आविश्य having pervaded them as inner-controller or antaryami अव्य यः being immutable ईश्वरः being Ruler of all बिभर्ति supports them, HE is Uttama Purusha.
 
 उत्तमः पुरुषः तु ताभ्यां क्षराक्षरशब्दनिर्दिष्टाभ्यां बद्धमुक्तपुरुषाभ्याम् अन्यः – But the Uttama Purusha is different from the two namely the bound selves and the liberated selves addressed by the word und selves and the liberated selves addressed by the word Kshara and Akshara,
 
 उत्तमः पुरुषः तु ताभ्यां क्षराक्षरशब्दनिर्दिष्टाभ्यां बद्धमुक्तपुरुषाभ्याम् अन्यः – Sloka says अन्यः but does not specify from whom is HE different. That is made clear in Bhashya as ताभ्यां.. अर्थान्तरभूतः परमात्मा इति उदाहृतः सर्वासु श्रुतिषु – Sloka has परमात्मा इति उदाहृतः - by whom is it told – all the shrutis. Which are they – तस्याश्शिखाया मध्ये परमात्मा व्यवस्थितः (ना), आत्मा नारायणः परः (ना) – and so on.. clearly say HE is परमात्मा. परमात्मा इति निर्देशाद् एव हि उत्तमः पुरुषो बद्धमुक्तपुरुषाभ्याम् अर्थान्तरभूतः इति अवगम्यते । कथम्? – By the word Paramatma itself how it is known that HE is different is explained in second half of sloka.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -82,6 +77,23 @@ The Highest Person is other than these He is described as the Supreme Self (in t
 **Gita Meaning:** as the immutable one and the Lord, entering three worlds, maintains them
 
 Beyond the 'perishable' and 'imperishable' or 'bound' and 'liberated' selves seen as before, there is the Supreme Person belonging to an absolutely different (annayaha) category. How is He different from the two?
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(उत्तमः पुरुषस्तु) आदरॆ सर्वोत्कृष्ट पुरुषनादरो(अन्यः) क्षर मत्तु अक्षर पुरुषरिगिंत बेरॆयादवनु.(परमात्मा इति) परमात्मनॆंदु(उदाहृतः) हेळल्पट्टिरुत्तानॆ.(यः) यावनु (लोकत्रयं) चेतन, बद्ध, मुक्तरॆंब मूरु बगॆयवरन्नु(आविश्य) अंतर्यामियागि व्यापिसि (अव्ययः) विकार रहितनागि(ईश्वरः) सर्वनियामकनागि(बिभर्ति) धरिसिद्दानॆयो अवनु पुरुषोत्तमनु.
+
+उत्तम पुरुषनादरो क्षर, अक्षर ऎंब शब्दगळिंद हेळल्पट्ट बद्ध पुरुषरु मत्तु मुक्त पुरुषरुगळिगिंत “अन्यः” ऎंदरॆ बेरॆय पदार्थवाद परमात्मनु ऎंदु ऎल्ल श्रुतिगळल्लियू हेळल्पट्टिद्दानॆ. परमात्मनु ऎंदु निर्देशिसल्पट्टिरुवुदरिंदले उत्तम पुरुषनु बद्ध पुरुष मत्तु मुक्त पुरुषरिगिंत बेरॆयादवनॆंदु तिळिदु बरुत्तदॆ. हेगॆ विलक्षणनु? ऎंदरॆ याव परमात्मनु लोकत्रयवन्नु व्यापिसि धारणॆ माडुत्तानॆयो “लोकत्रयमाविश्य बिभर्ति” - ऎंदरॆ, यावुदु प्रमाणगळिंद तिळियल्पडुत्तदो अदु लोक. त्रिसंख्यातगळाद अवु लोकत्रय. अचेतन अदरॊडनॆ सेरिरुव चेतन मत्तु मुक्तात्मनु, ऎंब ई मूरू प्रमाणगळिंद तिळिदुबरुत्तवॆ. यावनु ई मूरन्नू
+
+अवुगळिगॆ आत्मनागि व्यापिसि धरिसिरुवनो, अवनु तन्निंद व्यापिसल्पट्टवुगळिगिंत बेरॆयादवनागि बेरॆ वस्तुवादवनागि इद्दानॆ. याव कारणदिंद अवनु अव्ययनागि ईश्वरनागिद्दानॆयो आ कारणदिंदले मेलॆ हेळिद लोकत्रयक्किंत बेरॆय वस्तुवागिद्दानॆ. व्यय स्वभाववन्नुळ्ळ अचेतनक्किंतलू आ अचेतनद संबंधदिंद अदन्नु अनुसरिसुव चेतननिगिंतलू, अचित्संबंधवागलु योग्यनागिद्दु, हिंदॆ अदरॊडनॆ संबंधिसिद्दु ईग मुक्तनाद चेतननिगिंतलू - अव्ययवाद स्वभाववन्नुळ्ळवनु बेरॆय पदार्थवागिद्दानष्टॆ. हागॆये अवनु ई लोकत्रयक्कू ईश्वरनागिद्दानॆ. नियाम्यवाद अवुगळिगिंत नियामकनाद ईश्वरनु विलक्षणनागि बेरॆयवनागिद्दानॆ.
+
+**विवरणम्**
+
+‘सर्वासु श्रुतिषु’ - ‘तस्याः’ शिखायाः मध्ये परमात्मा व्यवस्थितः’, ‘आत्मानारायणः परः’ - इवे मॊदलाद श्रुतिगळल्लि उत्तम पुरुष स्वरूप हेळिदॆ.
+
+‘लोकत्रयं’ - ई शब्ददिंद इल्लि क्षर मत्तु अक्षर ऎंदु हेळल्पडुव वस्तुगळिगिंत अन्यत्ववन्नु साधिसबेकागिरुवुदरिंद इल्लि अचित्तु, बद्ध जीव मत्तु मुक्तजीव ऎंदु लोकत्रयक्कॆ विवरणॆ कॊट्टरु. मूरु लोकगळन्नु अथवा स्वर्ग, मर्त्य, पाताळगळन्नु इल्लि हेळिदरॆ अवुगळन्नु व्यापिसि धरिसिरुवुदरिंद सर्वात्मत्ववू परमात्मत्ववू सिद्धवागुत्तवॆ. आदरॆ क्षर अक्षरगळिगिंत अन्यत्ववु सिद्धवागुवुदिल्ल. अदक्कागि हीगॆ व्याख्यान माडिद्दारॆ.
+
+‘ईश्वरः’ - सर्वनियामकनादवनू नियाम्यवाद वस्तुविगिंत बेरॆयादवनु. ई ईश्वर शब्ददिंद शेषित्ववु स्थापिसल्पट्टिदॆ. “अंतः प्रविष्टः शास्ता जनानां सर्वात्मा” ‘भर्ता सन्‌भ्रियमाणो बिभर्ति’’, ‘पतिं विश्वस्य आत्मेश्वरं‘’ ऎंब श्रुतिगळु अवनु ऎल्लवन्नू व्यापिसिरुवनॆंदू, धारणमाडिरुवनॆंदू मत्तु ऎल्लक्कू ईश्वरनागिद्दानॆंदू तिळिसुत्तवॆ. हीगॆ पुरुषोत्तमनु तनगिंत बेरॆयाद समस्त वस्तुगळिगिंतलू विलक्षणनागिद्दानॆ.
 </details>
 </details>
 
@@ -107,12 +119,9 @@ All Srutis call Him the Supreme Self. But by that very designation as the Suprem
 
 <details><summary>नरसिंहः (En)</summary>
 
-Here
-
 Here अन्यः means: means अर्थान्तरभूतः - is different and has been told as the Supreme Self in all shrutis.
 
 परमात्मा इति निर्देशाद् एव हि उत्तमः पुरुषो बद्धमुक्तपुरुषाभ्याम् अर्थान्तरभूतः इति अवगम्यते – By the very designation of Paramatma itself it is known that The Uttama Purusha is a different entiry distinct from the two - bound and liberated Purushas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -181,20 +190,17 @@ How; 'Entering the threefold world,' supports it. 'Loka' (world) is that which i
 
 अचेतनं तत्संसृष्टः चेतनो मुक्तः च – The non-sentient matter, the Self associated that matter and the liberated self.
 
-www.sadgopan.org
-
 Thus this triad which is known from valid means is lokatraya. These. These three,
 
 आत्मतया आविश्य बिभर्ति – HE supports or bears pervading them as their Self.
 
-Lokatraya can have multiple meanings – if it is taken as three worlds – svarga, martya, paataala www.sadgopan.org
+Lokatraya can have multiple meanings – if it is taken as three worlds – svarga, martya, paataala
 
 – even then सर्वात्मत्व, परमात्मत्व etc can be said but that aspect of paramatman being different from kshara purusha and akshara purusha will not be clear. So Bhashyakarar explains meaning of lokatraya this way. Here लोकत्रयम् is explained as लोक्यते इति लोकः that which is perceived – but the Self is cannot be seen with out eyes etc so that is made clear as प्रमाणावगम्यम्. यो लोकत्रयम् आविश्य बिभर्ति - The shruti vakyas अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा (तै. आ. 3-11), भर्ता सन् भ्रियमाणो बिभर्ति (तै. आ. 3-14), पति विश्वस्यात्मेश्वरम् and such pramanas establish that Paramatman is pervading everything, supporting everything and is the Lord. HE is शेषि is told as पति in shrutis.
 
 Thus HE is different and distinct from everything else. So these aspects of Paramatman pervading, supporting and being Lord of everythng establish that HE is different through
 
 कर्मकर्तृभाव. Karma is object – everything else is supported by HIM, HE is pervading – is the kartaa here. Rules over everything.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -314,12 +320,9 @@ Similarly, He is the Lord of these 'three worlds,' a category distinct from thos
 
 And this is mentioned in the avatarika of ext chapter observes swamy Deshikan here. Or the word ईश्वर itself can mean शेषि.
 
-www.sadgopan.org
-
 Bhagavan said earlier मयि सर्वमिदं प्रोतं, मे भिन्ना प्रकृतिरष्टधा अपरेयम् इतस्त्वन्यां प्रकृति विद्धि मे पराम् – etc. that both prakrutis are HIS or HE is the master, that aspect of शेषित्व is meant by the word ईश्वर here.
 
 All these Bhagavan said in third person –as though HE is talking about some one else as Purushottam. In order make it clear that the Purushottam told thus is none other than HIMSELF, Bhagavan continues..
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

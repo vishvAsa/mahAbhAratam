@@ -45,6 +45,11 @@ title = "16 द्वाविमौ पुरुषौ"
 
 मूलक्कॆ अर्थवु मॊदलु ई श्लोकदल्लि “नित्य नित्यानां” ऎम्ब श्रुतियल्लि हेळुव जीवात्म भेदगळन्नु पुनः उपदेशिसुत्तारॆ, लोके-लोक्यते अनेनेति लोक ऎन्दरॆ इदरिन्द तिळियल्पडुत्तदॆयादुदरिन्द लोकवॆन्दरॆ, शास्त्र प्रमाणवॆन्दु श्री निगमास्त देशिकरु अर्थ माडिरुत्तारॆ. शास्त्र प्रमाणदल्लि इम्‌पुरुषो-ई जीवात्मरु, हिन्दिन श्लोकदल्लिरुव सस्य- सचेतनरन्नुद्देशिसि, इव ऎम्ब शब्द प्रयोगवु, दौ - ऎरडु निधवु; ऒन्दु जातिय जीवात्मरु, क्षर - कररॆन्दु हेळुव बद्ध जीवात्मरु; इन्नॊन्दु विध जीवात्मरु, अक्षर एवच - हिन्दॆ अनेक सल अक्षर अव्यक्त शब्दगळिन्द हेळल्पट्ट, प्रकृति वियुक्त जीवात्मरु ऎन्दरॆ मुक्तरु; कर मत्तु अक्षर शब्दगळु: जात्रॆवचन रूपदल्लि प्रयोगिसल्पट्टिवॆ. मुन्दॆ क्षरक्षर शब्दगळिन्द यारु हेळल्पट्टरॆन्दु उत्तरार्धदिन्द व्यक्तपडुत्तदॆ. क्षरशब्ददिन्द हेळल्पट्ट वरुयारॆन्दरॆ कर-सरणि भूतानि-समस्त बद्ध जीवरु; देव, मनुष्य, तिक् स्थावर रूपदल्लि नाल्कु विध देहयुक्तराद प्राणिगळु, इदरिन्द लीला विभूतियल्लिरुव सर्व जन्तुगळू हेळ ल्पट्टरु; देवतॆगळू कररे, करस्सराणि भूतानि ऎम्ब व्याख्यानदिन्दले जात्रॆक वचनवु व्यक्तवु, हागादरॆ अक्षरः- अक्षरनुयावनॆन्दरॆ जाकवचनदिन्द मुक्त रॆन्दु हेळुत्तारॆ. कूटस्थः - जनन मरणादि क्षेशगळिल्लदॆ शाश्वतवागि इरुववनु, मुक्तनु, अल्लि साणि भूतानि ऎन्दु बहुवचन प्रयोग मत्तु कूटस्थ ऎम्ब एकवचन प्रयोग, इवुगळ तात्पर्यवेनॆन्दु विमर्शिसिदरॆ, विविध विचित्र देह रचनॆगळिन्दलू स्वभाव परिणामगळिन्दलू भिन्न भिन्न रूपगळल्लि तोरुवदरिन्द बहुवचनवु. ई सतत परिणामियद देहवु तॊलगुवदरिन्द स्वरूपतः ऎल्ला मुक्तरू बेरॆ बेरॆयादरू ज्ञानैकाकारतॆयिन्द ऒन्दे विधवागि तोरिबरुवद रिन्द एकवचनवॆन्दु भाविसतक्कद्दु. ई श्लोकवु अदैतवादिगळिगॆ प्रबल विरो धवादुदु. ई श्लोकदल्लि लोके ऎम्ब पदक्कॆ रूढियल्लिल्लदॆ योगरूपदल्लि अर्थ माडिदुदु न्यायवो ऎम्ब आक्षेपवन्नु तरबहुदु. रूढियल्लिरुवहागॆ लोके ऎन्दरॆ ई लोकदल्लि ऎन्दु अर्थमाडिदरॆ, मुक्तरु ई लोकदल्लिरुव दिल्लवादुदरिन्द अर्थवु समञ्जसवागुवदिल्लवु, हागॆ लोकॆ ऎन्दरॆ लोकदल्लि ऎन्दे अर्थमाडबेकॆन्दु निर्बन्धिसिदरॆ, लोके-अवरवरुगळ लोकदल्लि ऎन्दु अर्थमाडि, बद्धरिगॆ ई लीला विभूतियाद लोकवॆन्दू मुक्तरिगॆ वैकुण्ठ लोक ऎन्दरॆ नित्य विभूतियॆन्दू अर्थ माडबहुदु, आदरॆ वैकुण्ठ लोकदल्लि नित्यरू इरुवदरिन्द, अक्षर शब्ददिन्द अवरु हेळल्पडलिल्लवो ऎन्दरॆ अक्षर शब्दवु कररल्लदवरु ऎन्दु इष्टु मात्रवे अर्थवागुवदरिन्द, ऒन्दु कालदल्लि क्षररागि अनं तर कररल्लद मुक्तरू, यावकालदल्लि क्षररल्लदे इरुव नित्यरू इब्बरू हेळु ट्टरॆन्दु भाविसबहुदु, कूटस्थ शब्दवन्नु ई नित्यरु मुक्तरु इब्बरिगू अन्न यिसबहुदु. हीगॆ जीवात्मरु त्रिविधरादरू, सित मुक्तरु नित्य एभूतियल्लि ऒट्टिगॆ सेरिरुवदरिन्द अक्षर शब्ददिन्दल, ऒद्दरु लीला विभूतियल्लि इरुवदॆ रिन्द चेतनलु द्विविधवॆन्दु भाविसि द्विम पुरुष ऎन्दु हेळुवदरल्लि सामञ्जवे विना असमञ्जस्यवेनू इल्लवु.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(इमौ पुरुषौ) ई पुरुषरु(लोके) शास्त्र प्रमाणक्कनुसारवागि(द्वौ) ऎरडु बगॆयागिद्दारॆ. (क्षरश्च) क्षरनॆंदु हेळल्पडुव बद्धात्मनु.(अक्षर एव च) अक्षर ऎंदु हेळल्पडुव मुक्तात्मनु.(क्षरः) क्षर शब्ददिंद हेळल्पडुववरु(सर्वाणि भूतानि) समस्त बद्धजीवरु.(कूटस्थः) जननमरणादिगळिल्लदॆ स्वस्वरूपदल्लिरुव कूटस्थनु(अक्षर उच्यते) अक्षर पुरुषनॆंदु हेळल्पडुत्तानॆ.
+</details>
 </details>
 
 **क्षरश् चाक्षर एव चे**ति **द्वाव् इमौ पुरुषौ लोके** प्रथितौ।
@@ -79,12 +84,11 @@ For that reason, listen to the quintessence of all Vedas from ME only Bhagavan s
 
 Bhaga Bhagavan said वेदैः च सर्वैः अहम् एव वेद्यः HE is only known from all Vedas and how is HE known is going to be told now.
 
-In Vedartha Sangraha, Bhashyakarar starts उपसंहार – conclusion in the end as follows: www.sadgopan.org
+In Vedartha Sangraha, Bhashyakarar starts उपसंहार – conclusion in the end as follows:
 
-लोके – As per the व्यु त्पत्ति, लोक्यते अनेन, the word लोक here denotes प्रमाण – valid testimony such as shruti, smruti and others. The meaning ‘in the world’ would not be appropriate in this context www.sadgopan.org because the Muktas or liberated selves are not in this world. And the pramanas meant here are,
+लोके – As per the व्यु त्पत्ति, लोक्यते अनेन, the word लोक here denotes प्रमाण – valid testimony such as shruti, smruti and others. The meaning ‘in the world’ would not be appropriate in this context because the Muktas or liberated selves are not in this world. And the pramanas meant here are,
 
 ‘अजो को जुषमाणोऽनुशेते जहात्येनां भुक्तभोगाम् अजोऽन्यः (ना) and others. तत्र क्षरशब्दनिर्दिष्टः पुरुषो जीवशब्दाभिलपनीय – Atman who is told as पुरुष does not undergo modifications in his essential nature and so the word क्षर is applicable only through body. That is explained thus. The bound selves only are called Jivas while the liberated selves are called Atmas only – muktatma.
-
 </details>
 </details>
 
@@ -138,7 +142,7 @@ One is the bound Self called as Kshara अक्षर एव च and the other 
 
 stras.
 
-तत्र क्षरशब्दनिर्दिष्टः पुरुषो जीवशब्दाभिलपनीय – Of them, the Purusha denoted by the word Kshara is called by the word Jiva www.sadgopan.org
+तत्र क्षरशब्दनिर्दिष्टः पुरुषो जीवशब्दाभिलपनीय – Of them, the Purusha denoted by the word Kshara is called by the word Jiva
 
 ब्रह्मादिस्तम्बपर्यन्तब्र ह्मादिस्तम्बपर्यन्त क्षरणस्वभाव-अचित्संसृष्ट-सर्वभूतानि – and including all the beings which are associated with matter and are of the nature of undergoing modification and includes beings all starting with d are of the nature of undergoing modification and includes beings all starting with Chaturmukha brahma and extending till the lowest of insects.
 
@@ -149,7 +153,6 @@ stras.
 association with body of brahma and such. That means when liberated he will of extraordinary form of असङ्कुचितज्ञानैकाकार – consciousness that never contracts as told in shruti स्वेन रूपेण अभिनिष्पद्यते (छा. 8-12-2). So the vyutpatti for word कूटस्थ can also be taken as कूटवत् तिष्ठति. So the meaning given here is अचित्संसर्गवियुक्तः for कूटस्थ who is told as अक्षरपुरुष. Here also for the word in singular it means all the liberated souls are having the same adjunct of the nature of
 
 अचित्संसर्गवियोग. That is explained with reason also as ‘नहि इतः पूर्वमनादौ काले मुक्तः एक एव’ along with Bhagavan’s own words mentioning multiplicity of liberated souls.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -169,6 +172,20 @@ The destructible class consists of all beings The indestructible class is descri
 **Gita Meaning:** There are two classes of Purushas, spoken of in the shaastra, the perishable and the imperishable. The perishable are the bodies of all beings and the imperishable is called the unchanging ( embodied soul) Besides these two there is the Supreme Person He is named the Supreme self (Paramaathma in all the Vedas. He who
 
 Kshara (perishable) and Akshara (imperishable) are the two types of Persons (or Purushas) stated in the shaastras.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+क्षर, अक्षर ऎंदु ऎरडु बगॆय चेतनरु शास्त्रगळिगनुसार प्रसिद्धरागिद्दारॆ. अवरल्लि क्षरशब्ददिंद हेळल्पट्ट पुरुषनु, ‘जीव’ ऎंब शब्ददिंद करॆयल्पडुववराद, चतुर्मुख ब्रह्मनिंद हिडिदु क्रिमिकीटगळ पर्यंतवाद, विकार हॊंदुव स्वभाववुळ्ळ अचित्पदार्थदॊडनॆ संस्कृष्टवाद समस्त प्राणिगळु. इल्लि अचित्संबंधरूपवाद उपाधियु ऒंदे आदुदरिंद ‘पुरुषः’ ऎंदु एकवचनदल्लि निर्देशमाडिदॆ. अक्षर ऎंब शब्ददिंद निर्दिष्टनादवनु ‘कूटस्थः’ - ऎंदरॆ अचित्संबंधदिंद बिडल्पट्टवनू, तन्न स्वरूपदल्लिरुववनू आद मुक्तात्मनु. अवनादरो अचित्तिन संसर्गविल्लदिरुवुदरिंद, अचित्परिणाम विशेषवाद ब्रह्मने मॊदलाद देहगळल्लि असाधारणवाद आकारवन्नु हॊंददॆ इरुवुदरिंद ‘कूटस्थ’ ऎंदु हेळल्पडुत्तानॆ. इल्लियू ‘एकत्व निर्देशवु’ अचित्तिनिंद वियुक्तवागिरुव रूपद ऒंदे उपाधिय दृष्टियिंद हेळल्पट्टिदॆ. इदक्कॆ हिंदॆ अनादिकालदिंद मुक्तनादवनु ऒब्बने अल्लवष्टे? ‘नन्न अवतार स्वरूपद ज्ञानवॆंब तपस्सिनिंद परिशुद्धरागि नन्न स्वभाववन्नु हॊंदिदवरु अनेकरु’(गीता. ४-१०), ‘मुक्तरागि नन्नॊडनॆ साधर्म्यवन्नु हॊंदिदवरु सृष्टिकालदल्लि जनिसुवुदिल्ल. प्रळय कालदल्लि क्लेश हॊंदुवुदिल्ल’(गीता. १४-२) ऎंदु हेळिदॆयष्टे?
+
+**विवरणम्**
+
+‘लोके’ - ‘लोक्यते अनेन’ ऎंब व्युत्पत्तियिंद ई शब्दक्कॆ प्रमाणपरवाद अर्थ माडिद्दारॆ. श्रुति स्मृत्यादि प्रमाणगळिगनुसारवागि ऎंब भाव. ‘लोकदल्लि’ ऎंब अर्थ समंजसवागुवुदिल्ल. एकॆंदरॆ मुक्तरु ई लोकदल्लिल्ल. ‘अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगां अजोऽन्यः|  
+(श्वे. उ. ४-५) इत्यादि प्रमाणगळु इल्लि अभिप्रेतवागिवॆ.
+
+‘क्षरशब्दनिर्दिष्टः पुरुषः’ - ‘पुरुष’ ऎंब शब्ददिंद हेळल्पडुव आत्मनिगॆ स्वरूपदल्लि क्षरत्ववु संभविसुवुदिल्लवादुदरिंद अदु शरीर द्वारा ऎंब अभिप्रायदिंद हीगॆ हेळिद्दारॆ. ‘क्षरः’ ऎंदु एकवचनविद्दु ‘भूतानि’ ऎंदु बहुवचनविरुवुदु उपाधिकृतवादुदरिंद ऎंब शंकॆयन्नु परिहरिसलु ‘अचित्संसर्गोपाधिना’ ऎंदु हेळिद्दारॆ. बद्धात्मरल्लि स्वरूपतः भेदविल्लवॆंदरॆ ऎल्लर सुखदुःखानुभव ऎल्लरिगू आगबेकागुत्तदॆ ऎंब भाव.
+
+‘कूटस्थः’ - इल्लि परम पुरुषनन्नु इदु हेळुवुदिल्ल. एकॆंदरॆ मुंदिन श्लोकदल्लि ‘उत्तमः पुरुष स्तव्यः’ ऎंदिदॆ. अवनु हिरण्यगर्भनू अल्ल. एकॆंदरॆ अवनू बद्धने. इल्लि योगवृत्तिगनुसार ‘अचित्संसर्गवियुक्तः’ ऎंदु अर्थ निरूपणॆ माडिद्दारॆ. ‘ब्रह्म’ मॊदलाद देहसंबंधाधीनवाद सुखदुःखादि असाधारणाकारनागि आगुवुदिल्ल ऎंब भाव.
 </details>
 </details>
 
@@ -226,6 +243,7 @@ Kshara stands for those who unite with non-sentient matter and these are Chaturm
 
 The Akshara is the unchanging known as 'Kootastha' meaning liberated self.
 </details>
+
 </details>
 
 अत्राप्य् एकत्व-निर्देशो ऽचिद्-वियोग-रूपैकोपाधिनाभिहितः।  

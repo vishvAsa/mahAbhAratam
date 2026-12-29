@@ -108,6 +108,7 @@ title = "05 क्लेशोऽधिकतरस्तेषामव्य�
 
 **Gita Meaning (12.5):** The strain is greater for those whose minds are thus attached to the unmanifest ; for atonement with unmanifest is hard to achieve by the embodied beings.
 </details>
+
 </details>
 
 **तेषाम् अव्यक्तासक्त-चेतसां क्लेशस्** त्व् अधिकतरः;
@@ -225,6 +226,11 @@ The superiority of those who adore the Supreme Being is now stated clearly:
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 It has been affirmed that those who follow the path of 'avyaktha', the unmanifest, find it difficult to achieve the goal being embodied beings and perceive that the body is 'self'. (3, 4 and 5).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+भगवंतनन्नु उपासनॆ माडुववरु शीघ्रवागि फलप्राप्ति हॊंदुवरॆंबुदन्नु बहळ स्पष्टवागि हेळुत्तानॆ.
 </details>
 </details>
 </details>

@@ -84,7 +84,7 @@ title = "13 पञ्चैतानि महाबाहो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.13 18.13
+Sloka 18.13
 
 इदानीं भगवति पुरुषोत्तमे अन्तर्यामिणि कर्तृत्वानुसंधानेन आत्मनि अकर्तृत्वानुसंधानप्रकारम् आह - तत एव फल फलकर्मणोः अपि ममतापरित्यागो भवति इति । परमपुरुषो हि स्वकीयेन जीवात्मना स्वकीयैः च करणकलेवरप्राणैः स् वलीलाप्रयोजनायस्वलीलाप्रयोजनाय कर्माणि आरभते; अतो जीवात्मगतं क्षुन्निवृत्त्यादिकम् अपि फलं - तत्साधनभूतं च कर्म परमपुरुषस्य एव – इदानीं भगवति पुरुषोत्तमे अन्तर्यामिणि
 
@@ -115,7 +115,6 @@ Here हि indicates something that is well known.
 The fact that everything is subservient to Paramatman and that he engages everything in action through sense oragans which are subservient to HIM for this own purpose known as Leela through Jivatman who is also subservient to HIM is told in many places
 
 त्वं न्यञ्चद्भिरुदञ्चद्भिः कर्मसूत्रोपपादितैः । हरे विहरसि क्रीडाकन्दुकैरिव जन्तुभिः (शेषधर्म), ‘बालः क्रीडनकैरिव’ (भा. स. 61-31), ‘कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम्’ (भा. स. 41-23) etc. स् वकीयैः च करणकलेवरप्राणैः - Paramapurusha is told as स कारणं करणाधिपाधिपः - master of the master of senses. So even when senses are subservient to Jivatman, their subservience to Paramatman still exists.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -125,6 +124,17 @@ The fact that everything is subservient to Paramatman and that he engages everyt
 मूलक्कॆ अर्थवु विहित करगळन्नु बिडलु मार्गवे इल्लवु; अवु गळन्नु अनुष्ठिसलेबेकॆन्दु हेळि, अवुगळ करत्व ममता फलगळन्नु त्याग माडिद अनुसन्धानविद्दरॆ, बन्धकगळागि अनिष्ट, इष्ट, मिश्रफलगळन्नु कॊडुव दिल्लवु; परवापुरुषाराधनारूपवागिरुवदरिन्द भगवतियन्नुण्टुमाडु वुवुगळागि मोक्षक्कॆ साधनवागुववॆन्दु हेळल्पट्टित इन्तह त्यागद अनु सन्धानवेनु यथार्थवाद विषयद अनुसन्धानवे इल्लवे हागॆ शास्त्र बोधना मात्रवे ऎम्ब सन्देहदल्लि यथार्थवादुदु अनस धानवे ऎन्दु हेळलु हॊरटु, साधारणवागि ऎल्ला कल्पगळू शास्त्रचोदि६वादवे आगलि लौकिकवे आगलि, जीवात्मनॊब्बनिन्दले आ तक्कद्दल्लवॆन्दू, ऐदु हेतुगळिन्द प्रतियॊन्दु करवू नडॆयुत्तदॆन्दू, अदरल्लि प्रधानकारणवु परमात्म सल्प मॆदू, वास्तववागि कत्रत्ववु जीवात्मनिगॆ मात्रवे अल्लवादुदरिन्द, अदन्नु परमात्मनल्लि समद्धिसुवदे य थ र्थवाद विषयवॆन्दू उपदेशिसुत्तारॆ हे महाबाहो महत्व: द बाहु पराक्रमगळन्नु ळ ओ अर्जुनने, सत्व करणां सिद्ध-स स कुगळु सिद्धिसलु, पब् तानि-मुन्दिन श्लोक दल्लि हेळल्पडुव ई ऐदु कारणगळु, मे-सरज्ञनाद नन्निन्द, निबोध-चन्नागि तिळि. यदल्लि ई विष दल्लि निनगॆ सन्देह बेकिवॆ; नीनु इदरल्लि सम्पूर्ण नम्बिकॆयन्निडबहुदु; एकॆन्दरॆ ई ऐदु कारणगळॆन्दू, ई ऐदु कारणगळॆन्दू, साङ्ख्यिकृताने यथावत्ताददन्ने तिळिसुव वैदिक सिद्धानदल्लि, प्रोक्तानि व्यक्तवागि हेळल्प ट्टिरुववु. ई मुन्दॆ हेळुव ऐदु कारणगळल्लि यावुदॊन्दु इल्लदिद्दरू याव करवू नडॆयुवदिल्लव. निनगॆ कत्ववेनो उण्टु, इल्लवॆन्दु हेळ लिल्लवु निन्न सङ्कल्पवू आवश्यकवु. आदरॆ अदु ऐदरल्लॊन्दु. हीगिरुवाग नीने का ऎम्बुदु हेगॆ यथार्थव? इन्तह निन्न प्रवृत्तिगॆ इन्नु नाल्कर सहायबेकु. अवुगळल्लि परमात्म सल्पवॆ, मिक्कल्लक्कू हेतुवादुदरिन्द प्रधानवाद हेळुवु. हीगिरुवाग परमात्मने कर हीगिरुवाग परमात्मने करा ऎम्ब अनुसन्धानवु यथार्थवादुदष्टे, निन्न सङ्कल्प, प्रयतन, प्रवृत्तिगळिगॆ सहायकवागि परमात्म सल्लवू मत्तु आतनिन्द दयपालिसल्पट्ट परिकरगळू आवश्यकवॆन्द द नन्तर, भगवन्तनिगे ई जीवन पारवश्यतॆयु एर्पट्टितु. हागिरुव सन्दर्भदल्लि श्री कृष्ण भगर्वारवर हे महाबाहो ऎम्ब सम्बोधनॆयु लज्जॆयन्नुण्टु माडबेकल्लवे, स्वामि सल्पविल्लदॆ महा सबाहत्ववु अर्जुननिगॆ लभिसिते? अदक्कू प्रधानकारणनु नाने ऎन्दु भगवन्तने हेळिकॊण्ड हागायितु, सिद्धये ऎन्द. अदरिन्द, मनुष्यनादवनु चॆन्नागि सल्पिसि, प्रयत्निसि, प्रवृत्तिसिदरू कार सिद्धियु अनेक सन्दर्भदल्लि उण्टागुवदिल्लवु. माडबेकाद सव सवू नडॆदिद्दरू पविल्लदे होगबहुदु. इदरिन्द नावु ऊहिसबेकादुदेनॆन्दरॆ स्वामि सङ्कल्पविल्लदुदरिन्द कार सिद्धियिल्लवॆम्बुदु.
 
 साङ्ख्यिकृत स्त्री ऎम्बुदरिन्द वेदबाह्यरागि ईश्वरनन्नु ऒप्पद साङ्ख्य कापिलर सिद्दन प्रक्रियॆयु इल्लि हेळल्पडलिल्लवु. ई विषयवु मुन्दॆ भाष्य दल्लि उपपादित वेदशास्त्र तदु पब्रह्मणगळल्लि हेळल्पट्टिवॆ ऎम्ब भाववु, श्रीमद्भागवतदल्लि हेळिरुव कापि सिद्दानवु नमगॆ उपादेयवादुदु. सुम्मनॆ निबोधवॆन्द हेळिदॆ निबोधमे ऎम्बुदरिन्द सत्येश्वरनाद तनगिन्त सत्ववू तिळदु. थार्थवादुदागियू, सहस्र माता पिता ऒट्टिगॆ सेरि बोधिसुव हितक्किन्तलू मेलाद परवहितवन्नु तानु बोधिसुवनॆम्ब भाववु तोरिबरुत्तदॆ.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(महाबाहो) ऎलै अर्जुनने,(सर्वकर्मणां) ऎल्ल कर्मगळ(सिद्धये) उत्पत्तिगॆ(सांख्ये) वेदोक्तवाद विचारक्कनुगुणवाद(कृतांते) निर्णयदल्लि(एतानि) ई(पंचकारणानि) ऐदु कारणगळु (प्रोक्तानि) हेळल्पट्टिवॆ.(मे) नन्निंद(निबोध) अवुगळन्नु तिळियुववनागु.
+
+**श्रुत्यनुसारवाद आ निर्णयवन्नु हेळुत्तानॆ.**
+
+**विवरणम्**
+
+हिंदॆ हेळिदुदक्कॆ विवरण रूपवागि मुंदिन ऎरडु श्लोकगळू बंदिरुवुदरिंद पुनरुक्ति इल्ल. इदु श्रुतिसिद्धवादुदु ऎंब भाव, परमत इदक्कॆ विरोधवादुदु ऎंदू अभिप्राय.
 </details>
 </details>
 
@@ -194,11 +204,7 @@ The fact that everything is subservient to Paramatman and that he engages everyt
 
 Paramapurusha, one has to always contemplate on the idea that everything till the fruits in all acts belong to Paramapurusha. The षष्ठीविभक्ति परमपुरुषस्य एव – indicates स्व-स्वामिभावसम्बन्धविशेष. पञ्चैतानि महाबाहो कारणानि निबोध मे ।  
 साङ्ख्ये कृतान्ते प्रोक्तानि सिद्धये सर्वकर्मणाम् ॥ 13 ॥  
-महाबाहो Hey Arjuna, सर्वकर्मणां सिद्धये for the fulfillment of all karmas, सांख्ये कृतान्ते in the final decision arrived at according to what is told in the Vedas, एतानि पञ्चकारणानि these five causes प्रोक्तानि are told. मे निबोध Know them from ME. संख्या – बुद्धिः; सांख्ये कृतान्ते - यथावस्थित्त्वविषयया वैदिक्या बुद्ध्या, अनुसंहिते निर्णये सर्वकर्मणां सिद्धये – उत्पत्तये, प्रोक्तानि ᬹञ्चᬹ ञ्चᬹञ्चᬹ ञ्च एतानि कारणानि निबोध मे - मम सकाशात् अनुसंधत्स्व । वैदिकी हि बुद्धिः शरीरेन्द्रियप्राणजीवात्मोपकरणं परमात्मानम् एव कर्तारम् अवधारयति । ' 'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद, यस्यात्मा शरीरम्, य आत्मानमन्तरो यमयति, स त आत्मान्तर्याम्यमृतः ( ( ( (श. प. 14
-
-14 14-5-30) 'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3
-
-3 3-11 11 11-3) इत्यादिषु ।  
+महाबाहो Hey Arjuna, सर्वकर्मणां सिद्धये for the fulfillment of all karmas, सांख्ये कृतान्ते in the final decision arrived at according to what is told in the Vedas, एतानि पञ्चकारणानि these five causes प्रोक्तानि are told. मे निबोध Know them from ME. संख्या – बुद्धिः; सांख्ये कृतान्ते - यथावस्थित्त्वविषयया वैदिक्या बुद्ध्या, अनुसंहिते निर्णये सर्वकर्मणां सिद्धये – उत्पत्तये, प्रोक्तानि ᬹञ्चᬹ ञ्चᬹञ्चᬹ ञ्च एतानि कारणानि निबोध मे - मम सकाशात् अनुसंधत्स्व । वैदिकी हि बुद्धिः शरीरेन्द्रियप्राणजीवात्मोपकरणं परमात्मानम् एव कर्तारम् अवधारयति । ' 'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद, यस्यात्मा शरीरम्, य आत्मानमन्तरो यमयति, स त आत्मान्तर्याम्यमृतः ( ( ( (श. प. 14 14-5-30) 'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3 3-11 11 11-3) इत्यादिषु ।  
 संख्या – बुद्धिः; - sankhyaa means buddhi or intellect.
 
 सांख्ये कृतान्ते - यथावस्थित्त्वविषयया वैदिक्या बुद्ध्या,- So saankhye krutaante means with the intellect which is inline with what is established in Vedas in respect of the true nature of realities,
@@ -210,7 +216,6 @@ Paramapurusha, one has to always contemplate on the idea that everything till th
 प्रोक्तानि ᬹञ्चᬹ ञ्चᬹञ्चᬹ ञ्च एतानि कारणानि निबोध मे – the five causes that were told ses that were told – know from ME,
 
 - मम सकाशात् अनुसंधत्स्व – means know and dwell on them.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -223,6 +228,21 @@ Paramapurusha, one has to always contemplate on the idea that everything till th
 **Gita Meaning:** Learn from Me, O Arjuna, according to saankhya - krithaantha the science of exact understanding of things for the accomplishment of all actions there are five causes for accomplishing actions.
 
 Saankhya and Saankhya-Krithaanthe respectively mean Buddhi and the resultant after deliberations by the Buddhi as per Vedhas on things as they are. 'Nibhodamay'-Learn the five causes for actions from Me.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘संख्या’ - ऎंदरॆ बुद्धि. ‘सांख्ये कृतांते’ - ऎंदरॆ यथावस्थितवाद तत्त्वविषयकवाद वैदिकवाद बुद्दियिंद अनुसंधान माडल्पट्ट निर्णयदल्लि ‘सर्वकर्मणांसिद्धये’ - ऎंदरॆ ऎल्ल कर्मगळ उत्पत्तिगॆ कारणगळॆंदु हेळल्पट्ट ई ऐदन्नु ‘निबोधमे’ - ऎंदरॆ नन्निंद केळि अनुसंधान माडु. वैदिकवाद बुद्धियु शरीर, इंद्रिय, प्राण, जीवात्मा ऎंब इवुगळन्नु उपकरणवन्नागि उळ्ळ परमात्मनन्ने कर्ता ऎंदु निश्चयिसुवुदु. ‘यावनु आत्मनल्लिरुवनो आत्मन ऒळगिरुवनो, यारन्नु आत्मनु अरियलिल्लवो, यारिगॆ आत्मनु शरीरवो यावनु आत्मनन्नु ऒळगिद्दुकॊंडे नियमिसुवनो आ अंतर्यामियाद अमृतनु निनगॆ आत्मनु’(बृ. उ. ३-७-२२), ‘यावनु अंतःप्रवेश माडिरुवनो यावनु ऎल्ल जनरिगू नियामकनागिद्दानॆयो, यारु सर्वात्मनो’(यजु आ. ३-११-२) इवे मॊदलाद श्रुतिगळु इदन्नु हेळुत्तवॆ.
+
+**विवरणम्**
+
+‘सांख्ये कृतांते’ - ऎंबल्लि सांख्य सिद्धांतवु विवक्षितवल्ल. एकॆंदरॆ अवरु ईश्वरनन्नु अंगीकरिसिल्ल. आ सिद्दांत वेदविरुद्धवादुदरिंद अदन्नु उदाहरिसुव संभववे इल्ल. आदुदरिंद वेदगळल्लिये यथावस्थितवाद तत्त्वनिर्णयक्कागि प्रवृत्तवाद भागवन्नु ‘सांख्येकृतांते’ ऎंब शब्दगळु बोधिसुत्तवॆ.
+
+‘मे निबोध’ - ‘मम कारणानि’ ऎंदु अन्वयिसुवुदु असंभववादुदरिंदलू, मुंदिन
+
+श्लोकदल्लि ‘दैव’ ऎंब शब्ददिंद निर्देशिसिरुवुदु अनन्वितवागुवुदरिंदलू, ‘मत्सकाशात् अनुसंधत्स्व’ - ऎंदु भाष्य.
+
+‘वैदिकी हि बुद्धिः’ - इप्पत्तारनॆय तत्त्ववाद परमात्मनन्नु अंगीकरिसिदवरिगू, इप्पत्तैदनॆय तत्त्ववाद जीवात्मनल्लि कर्तृत्ववन्नु आरोप माडुववरिगू ई प्रकरण विरुद्धवादुदॆंब अभिप्रायदिंद यौगिकार्थवन्नु उपपादिसि शरीरेंद्रिय प्राणगळन्नू जीवात्मनन्नू उपकरणगळन्नागि उळ्ळवनु कर्ता ऎंदु हेळुत्तारॆ. उद्दिष्टवाद कार्यवन्नु निर्वहिसुवुदक्कागि उपयोगिसुव परिकरवु उपकरणवॆन्निसुवुदु.
 </details>
 </details>
 
@@ -262,20 +282,15 @@ But the understanding according to the Vedas (Vaidiki-buddhi) is that the Suprem
 
 वैदिकी हि बुद्धिः शरीरेन्द्रियप्राणजीवात्मोपकरणं परमात्मानम् एव कर्तारम् अवधारयति – The buddhi which is vaidikee – that is follows what is told in Vedas, decides fi that is follows what is told in Vedas, decides firmly that Paramatman only is the doer rmly that Paramatman only is the doer having body, senses, praana and Jivatman as instruments.
 
-'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद, यस्यात्मा शरीरम्, य आत्मानमन्तरो यमयति, स त आत्मान्तर्याम्यमृतः (श. प. 14
+'य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद, यस्यात्मा शरीरम्, य आत्मानमन्तरो यमयति, स त आत्मान्तर्याम्यमृतः (श. प. 14 14-5-30) – ‘One who resides in the Atman, is the indweller of the atman, whom the atman does not know, to WHOM the atman is body, who controls the atman being inside, that antaryaami, amruta is your atman’, and
 
-14 14-5-30) – ‘One who resides in the Atman, is the indweller of the atman, whom the atman does not know, to WHOM the atman is body, who controls the atman being inside, that antaryaami, amruta is your atman’, and
-
-'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3
-
-3 3-11 11 11-3) इत्यादिषु – HE who has entered inside, who is the ruler of all, he who is sarvaatman’ these are the shrutis which establish this.
+'अन्तः प्रविष्टः शास्ता जनानां सर्वात्मा' (तै. आ. 3 3-11 11 11-3) इत्यादिषु – HE who has entered inside, who is the ruler of all, he who is sarvaatman’ these are the shrutis which establish this.
 
 सांख्ये कृतान्ते – Here the saankhya siddhanta is not intended. Because they do not accept Ishvara.
 
 They do not accept kartrutva to Jivatman etc. So sankhya darshana is opposed to what is taught in the Vedas, there is no possibility of mentioning it here as example. So parts of Veda only which establish the true nature of realities are meant by ‘saankhye krutaanta’.
 
 मे निबोध – The word दैव in next sloka indicates that the meaning here मत्सकाशात् अनुसन्धत्स्व. वैदिकी हि बुद्धिः - The यौगिकार्थ is taken to explain the meaning of saankhye krutaante. That also establishes the fact that this prakarana is not conducive to sankhya sidhanta which accepts only 25 tattvas and in which doership is imposed on Jivatman. So doer is one who has sharira, indriyas, praana and Jivatman as instruments is explained here. Instrument or उपकरण is that which is used to execute an act that is intended to be performed. Slokas 18.14, 18
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -303,6 +318,7 @@ Up (Madh. 3.7.22) 'He dwelling in the self / rules the self from within the Inne
 
 Aaranyaka (3.11.3) 'He is the Ruler of all creatures and the self of all' (13).
 </details>
+
 </details>
 </details>
 

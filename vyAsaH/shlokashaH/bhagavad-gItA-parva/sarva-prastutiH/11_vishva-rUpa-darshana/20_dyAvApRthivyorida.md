@@ -88,6 +88,11 @@ Arjuna says, having seen such wonderful form of yours, all the Gods and others a
 
 [[२१-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(महात्मन्) ऎलै महात्मने,(द्यावापृथिव्योः) द्युलोक मत्तु पृथिवीलोकगळ(अंतरं) अवकाशवॆल्लवू(दिशश्च सर्वाः) मत्तु ऎल्ला दिक्कुगळू(त्वयाएकेन) निन्नॊब्बनिंदले(व्याप्तं) व्यापिसल्पट्टिदॆ.(तव) निन्न(अद्भुतं उग्रं) अद्भुतवू उग्रवू आद(इदं रूपं) ई रूपवन्नु(दृष्ट्वा) नोडि(लोकत्रयं) अनुकूल प्रतिकूल, उदासीनरॆंब मुब्बगॆय जनगळू(प्रव्यथितं) व्यथॆगॊंडिरुत्तारॆ.
+</details>
 </details>
 
 
@@ -146,18 +151,9 @@ The 'Antara', or that between heaven and earth, denotes the space between them i
 
 एवंभूतम् त्वाम् – Means you who are having such frightful form. According to the usage प्रव्य थितम्, the word लोक has to be understood as people. So अवतारिका has देवादयः. And the bhashya अहं च is as per what is going to be told later दृष्ट्वा लोकाः प्रव्य थिताः तथाहम्. द्यावापृथिव्योरिदमन्तरंद्योरिदमन्तरं हि व्याप्तं त्वयैकेन दिशश्च सर्वाः ।
 
-महात्मन् O Mahatman, द्यावापृथिव्योः अन्तरं all the space between the dyuloka and antarikshaloka दिशश्च सर्वाः and all the directions त्वया एकेन व्याप्तं are pervaded by YOU alone. तव अद्भुतम् उग्रम् इदं रूपं दृष्ट्वा Having seen such wonderful and frightening form of yours लोकत्रयं प्रव्य थितम् all the people of three categories – those who are favourable, who are opposed and who are disinterested are all frightened. द्यु शब्दःद्यु शब्दः पृथिवीशब्दश्व उभौ उपरितनानाम् अधस्तनानां च लोकानां प्रदर्शनार्थौ । द्यावापृथिव्योः अन्तरम् - अवकाशः, यस्मिन् अवकाशे सर्वे लोकाः तिष्ठन्ति । सर्वः अयम् अवकाशः दिशश्च सर्वाः त्वया एकेन व्याप्ताः । दृष्ट्वा अद्भुतं रूपम् उग्रं तव इदम् - अनन्तायामविस्तारम् अत्यद्भुतम् अति उग्रं च रूपं दृष्ट्वा लोकत्रयं प्रव्य थितम् प्रव्य थितम् - युद्धदिदृक्षया आगतेषु ब्रह्मादिब्र ह्मादि देवासुर पितृगणसिद्धगन्धर्व-यक्ष-राक्षसेषु प्रतिकूलानुकूलमध्यस्थरूपं लोकत्रयं सर्वं प्रव्य थितम् प्रव्य थितम् – अत्यन्तभीतम् । महात्मन् - अपरिच्छेद्यमनोवृत्ते । एतेषाम् अपि अर्जुनस्य इव विश्वाश्रयरूप साक्षात्कारसाधनं दिव्यं चक्षुः भगवता दत्तम् । किमर्थम् इति चेत्? अर्जुनाय स्वैश्वर्यं सर्वं प्रदर्शयितुम्; अत इदम् उच्यते - 'दृष्ट्वाद्भुतं रूपमुग्रं तवेदं लोकत्रयं प्रव्य थितं प्रव्य थितं महात्मन्' इति । द्यु शब्दःद्यु शब्दः पृथिवीशब्दश्व उभौ उपरितनानाम् अधस्तनानां च लोकानां प्रदर्शनार्थौ – The
-
-The
-
-The द्युशब्दद्यु शब्द and पृथिवीशब्द are both indicative of all worlds above and worlds below. द्यावापृथिव्योःद्योः अन्तरम् - अवकाशः, यस्मिन् अवकाशे सर्वे लोकाः तिष्ठन्ति – And
-
-And
-
-And अन्तरम् means space where all the worlds exist.
+महात्मन् O Mahatman, द्यावापृथिव्योः अन्तरं all the space between the dyuloka and antarikshaloka दिशश्च सर्वाः and all the directions त्वया एकेन व्याप्तं are pervaded by YOU alone. तव अद्भुतम् उग्रम् इदं रूपं दृष्ट्वा Having seen such wonderful and frightening form of yours लोकत्रयं प्रव्य थितम् all the people of three categories – those who are favourable, who are opposed and who are disinterested are all frightened. द्यु शब्दःद्यु शब्दः पृथिवीशब्दश्व उभौ उपरितनानाम् अधस्तनानां च लोकानां प्रदर्शनार्थौ । द्यावापृथिव्योः अन्तरम् - अवकाशः, यस्मिन् अवकाशे सर्वे लोकाः तिष्ठन्ति । सर्वः अयम् अवकाशः दिशश्च सर्वाः त्वया एकेन व्याप्ताः । दृष्ट्वा अद्भुतं रूपम् उग्रं तव इदम् - अनन्तायामविस्तारम् अत्यद्भुतम् अति उग्रं च रूपं दृष्ट्वा लोकत्रयं प्रव्य थितम् प्रव्य थितम् - युद्धदिदृक्षया आगतेषु ब्रह्मादिब्र ह्मादि देवासुर पितृगणसिद्धगन्धर्व-यक्ष-राक्षसेषु प्रतिकूलानुकूलमध्यस्थरूपं लोकत्रयं सर्वं प्रव्य थितम् प्रव्य थितम् – अत्यन्तभीतम् । महात्मन् - अपरिच्छेद्यमनोवृत्ते । एतेषाम् अपि अर्जुनस्य इव विश्वाश्रयरूप साक्षात्कारसाधनं दिव्यं चक्षुः भगवता दत्तम् । किमर्थम् इति चेत्? अर्जुनाय स्वैश्वर्यं सर्वं प्रदर्शयितुम्; अत इदम् उच्यते - 'दृष्ट्वाद्भुतं रूपमुग्रं तवेदं लोकत्रयं प्रव्य थितं प्रव्य थितं महात्मन्' इति । द्यु शब्दःद्यु शब्दः पृथिवीशब्दश्व उभौ उपरितनानाम् अधस्तनानां च लोकानां प्रदर्शनार्थौ – The द्युशब्दद्यु शब्द and पृथिवीशब्द are both indicative of all worlds above and worlds below. द्यावापृथिव्योःद्योः अन्तरम् - अवकाशः, यस्मिन् अवकाशे सर्वे लोकाः तिष्ठन्ति – And अन्तरम् means space where all the worlds exist.
 
 सर्वः अयम् अवकाशः दिशश्च सर्वाः त्वया एकेन व्याप्ताः – This entire space and all quarters are all pervaded tire space and all quarters are all pervaded by you alone.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -252,6 +248,25 @@ Gods headed by Brahma, the Asuras, the manes, the Siddhas, the Gandharvas, the Y
 
 The 'anthara' is the space between the heaven and earth - You pervade all this space as also all the quarers. the three worlds are trembling seeing Your form of endless length, breadth, at the same frightened. time marvellous and terrible - all the three worlds are Like Arjuna other beings would have been given the divine eyes behold his divine form to demonstrate His soverignity as in the case of Arjuna.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘द्यु’ शब्द मत्तु ‘पृथिवी’ शब्द ऎंब इवॆरडू मेलिन लोकगळु मत्तु अधोलोकगळन्नु उपलक्षणवागि बोधिसुत्तवॆ. द्यावापृथिविगळ अंतर- ऎंदरॆ अवकाश. याव प्रदेशदल्लि समस्तलोकगळू इरुत्तिरुवुवो अदु. ई समस्तप्रदेशवू मत्तु ऎल्ल दिक्कुगळू निन्नॊब्बनिंदले
+
+व्यापिसल्पट्टिवॆ. ‘दृष्ट्वाद्भुतं रूपमुग्रं तवेदं’ -ऎंदरॆ कॊनॆ इल्लद उद्द मत्तु विस्तारवन्नुळ्ळुदू अत्यद्भुतवादुदू, अत्युग्रवादुदू आद रूपवन्नु नोडि ‘लोकत्रयं प्रव्यथितं’ - ऎंदरॆ युद्धवन्नु नोडुव इच्छॆयिंद बंद चतुर्मुख ब्रह्मने मॊदलाद देवतॆगळु, असुररु, पितृगणगळु, सिद्दरु, गंधर्वरु, यक्षरु, राक्षसरु ऎंब इवरल्लि प्रतिकूलरु, अनुकूलरु मत्तु ऎरडू अल्लद तटस्थरु ऎंब मूरु बगॆय ऎल्ल जनरू, ‘प्रव्यथितं’ - ऎंदरॆ अत्यंतवागि भयगॊंडिद्दारॆ. ‘महात्मन्’ - ऎंदरॆ परिच्छेदिसलागदंतह मनोवृत्ति उळ्ळवने ऎंदर्थ. अर्जुननिगॆ हेगो हागॆ इवरिगू समस्तवाद विश्वक्कू आश्रयवागिद्द आ रूपवन्नु साक्षात्करिसुवुदक्कॆ साधनवाद दिव्य दृष्टियु भगवंतनिंद कॊडल्पट्टित्तु. याव उद्देशदिंद कॊडल्पट्टित्तु - ऎंदरॆ अर्जुननिगॆ तन्न सर्वैश्वर्यवन्नू तोरिसुवुदक्कागि. आदुदरिंदले, ‘महात्मने, निन्न अद्भुतवू उग्रवू आद ई रूपवन्नु नोडि लोकत्रयवू भयगॊंडिदॆ’  
+- ऎंदु अर्जुन हेळिरुत्तानॆ.
+
+**विवरणम्**
+
+‘इदं अंतरं’ - ‘अंतरं’ ऎंबुवुदक्कॆ ‘मध्यप्रदेश’ ऎंदु अर्थ माडिदरॆ इतर पदार्थगळ व्यावृत्तियिंद परिच्छिन्नत्ववु उंटागुत्तदॆ. अदरिंद ‘अंतरं’ ऎंबुवुदक्कॆ ‘अवकाशः’ ऎंदु भाष्य. याव अवकाशदल्लि द्यावापृथिविगळिवॆयो आ अवकाशवन्नॆल्ला व्यापिसिद्दानॆ ऎंब भाव. परमात्मन शक्ति विशेषद कारण ‘सप्रतिघत्वविरोधाद्यभाव’ ऎंब अभिप्राय. ऎंदरॆ ‘एककालदल्लि ऎरडु वस्तुगळु ऒंदु स्थळदल्लिरलारवु’ - ऎंब नियम परमात्म व्याप्तियल्लि इल्ल ऎंब भाव.
+
+‘दृष्टाद्भुतं रूपमुग्रं तवेदं’ - ‘अनंतायामविस्तारं रूपं’ ऎंदु भाष्य माडिद्दारॆ. इल्लि हेळिरुव व्याप्ति पूर्वापर वाक्यगळ विमर्शॆगनुसार रूपव्याप्तिये विना स्वरूपव्याप्ति अल्ल. रूपद महत्त्ववन्नु हेळुव प्रकरण इदु.
+
+‘लोकत्रयं प्रव्यथितं’ - ‘लोकत्रय’ ऎंब शब्द पृथिव्यादि लोकगळन्नु इल्लि हेळुवुदिल्ल. ‘प्रव्यथितं’ ऎंबुदु आग असंगतवागुत्तदॆ. ‘लोक’ शब्दक्कॆ लक्षणॆयिंद ‘प्राणिगळु’ ऎंदु अर्थ हेळुवुदक्किंत ‘लोक’ शब्दक्कॆ मुख्यार्थदल्लिये ‘जन’ ऎंदु हेळबहुदु. जनगळु शत्रु, मित्र, उदासीन-ऎंदु मूरु बगॆ. युद्धवन्नु नोडबेकॆंब आशॆयिंद आ मूरु बगॆयवरू बंदु नॆरॆदवरागिद्दारॆ. ऎदुरागिरुववर प्रतिक्रियॆयन्नु मात्र कंडवनु लोकत्रयदवर बगॆगॆ निर्देशिसुवुदु संभविसदु. भाष्यदल्लि अदक्कागि ‘देवासुरादिगळ’न्नु उल्लेखिसिद्दारॆ. अदरल्लि मनुष्यरन्नु सेरिसिल्ल. एकॆंदरॆ युद्ध माडुवुदक्कागि अल्लि नॆरॆद मनुष्यरु भगवंतन आ विश्वरूपवन्नु काणलिल्ल.
+
+‘भगवंतनु विश्वरूपवन्नु पार्थनिगॆ ताने तोरिसिद्दु? अवनिगे दिव्यचक्षुस्सन्नु भगवंतनु कॊट्टनु. देवासुरादिगळिगॆल्ल तन्न विश्वरूपवन्नु काणुवंतॆ दिव्यचक्षुस्सन्नु कॊडुवुदक्कॆ कारण कंडुबरुवुदिल्ल’ - ऎंब आशंकॆगॆ उत्तरवन्नु भाष्यदल्लि ‘अर्जुनाय स्वैश्वर्यं सर्वं प्रदर्शयितुं’  
+- ऎंदु हेळिद्दारॆ.
+</details>
 </details>
 
 
@@ -283,9 +298,7 @@ It has to be understood that like Arjuna, other beings also were granted by the 
 
 किमर्थम् इति चेत्? – And why did Bhagavan grant them such divine sight? अर्जुनाय स्वैश्वर्यं सर्वं प्रदर्शयितुम्; - To reveal to Arjuna the entirety of Bhagavan’s sovereignty.
 
-अत इदम् उच्यते - 'दृष्ट्वाद्भुतं रूपमुग्रं तवेदं लोकत्रयं प्रव्य थितं प्रव्य थितं महात्मन्' इति – That is why he says thus – O
-
-O mahatma, beholding this marvelous and frightful form of yours, all the people are extremely frightened.
+अत इदम् उच्यते - 'दृष्ट्वाद्भुतं रूपमुग्रं तवेदं लोकत्रयं प्रव्य थितं प्रव्य थितं महात्मन्' इति – That is why he says thus – O mahatma, beholding this marvelous and frightful form of yours, all the people are extremely frightened.
 
 इदम् अन्तरम् – If the meaning is taken as ‘space in-between’, it will limit its scope as other things gets eliminated. So it is commented as अवकाशः. In which space the upper and lower worlds exist, all that space is pervaded by HIM alone is the bhaava. And that happens due to the extraordinary powers of Bhagavan. That means the general rule that two things cannot exist at the same place at the same time does not apply to Bhagavan’s pervasion.
 
@@ -302,6 +315,7 @@ O mahatma, beholding this marvelous and frightful form of yours, all the people 
 
 It is stated by Arjuna: seeing Your marvellous and terrible form, the three worlds are trembling (20).
 </details>
+
 </details>
 </details>
 

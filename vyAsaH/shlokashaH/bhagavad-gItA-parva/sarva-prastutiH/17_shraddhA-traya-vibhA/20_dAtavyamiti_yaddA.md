@@ -80,7 +80,7 @@ Gifts given without thought of return of favours and with the feelings, 'These g
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.20 17.20
+Sloka 17.20
 
 यत् दानं The daana which is दात मिति with the intent of only giving अनुपकारिणे देशे काले पात्रे च दीयते given to one who has not done any favour to us, and given in the right place and time, and to the deserving one तद्दानं सात्त्विकं स्मृतम् is said to be saatvika daana. फलाभिसन्धिरहितं दातव्य म् दातव्य म् इति देशे काले पात्रे च अनुपकारिणे यद् दानं दीयते तद् दानं सात्त्विकं स्मृतम्
 
@@ -89,7 +89,6 @@ Without expecting any benefits, the daana which is given in the right place at t
 फलाभिसन्धिरहितम् – While telling about राजसदान it is said फलमुद्दिश्य and so here it is understood that such daana is given without desire in svarga and such fruits. अनुपकारे – indicates absence of desire in fruits obtained here also – दृष्टफल. अनुपकारिणे – This itself includes सत्पात्र – one who deserves to be given. So the meaning can be extended as – even among सत्पात्रs one who has not done any favours is to be preferred. देशकाल – desha means Punya kshetras and kaala means parva kaalas – they are proper for daana.
 
 पात्रे च - One who deserves to be given –‘ न विद्यया केवलया जन्मना वापि पात्रताम् । यस्य व्रतमिमे चोक्ते तद्धि पात्रं प्रचक्षते’ (या.स्मृ.आ. 200). One whose conduct is good is a deserving person and not does not become deserving by mere education or birth it is said. Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -109,6 +108,19 @@ Without expecting any benefits, the daana which is given in the right place at t
 **Gita Meaning:** Gifts made with a sense of duty to one who does not return, at the proper place and time to the deserving person - that has been pronounced as Saathvika.
 
 Giving gifts without expecting any return one who does with that feeling to a person deserving of it and who does not return it- such gifts are saathvic (20).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(यत् दानं) याव दानवु(दातव्यं इति) कॊडतक्कद्दु ऎंब भावनॆयिंद(अनुपकारिणे) तनगॆ उपकार माडदवनिगॆ(देशे काले पात्रे च) उत्तमवाद देशदल्लि मत्तु कालदल्लि उत्तम पात्रक्कॆ (दीयते) कॊडल्पडुत्तदो(तद्दानं) अंथ दानवु(सात्विकं स्मृतं) सात्विकवाद दान ऎंदु स्मृत्यादिगळल्लि हेळल्पट्टिदॆ.
+
+फलापेक्षॆ इल्लदॆ, दान कॊडतक्कद्दु नन्न कर्तव्य ऎंब भावनॆयिंद, युक्तवाद देशदल्लि कालदल्लि सत्पात्रदल्लि, तनगॆ उपकारवन्नु माडदिरुववनल्लि याव दानवु कॊडल्पडुवुदो आ दानवु सात्विक ऎंदु स्मृति मॊदलादवुगळल्लि हेळिदॆ.
+
+**विवरणम्**
+
+‘फलाभिसंधिरहितं’ - राजसदानवन्नु हेळुवाग ‘फलमुद्दिश्य’ ऎंदु हेळिरुवुदरिंद स्वर्ग मॊदलाद फलगळल्लि संगनिवृत्तियन्नु हेळिदंतायितु. ‘अनुपकारिणे’ ऎंदु हेळिरुवुदरिंद दृष्टवाद फलदल्लियू अभिसंधि इरकूडदु ऎंब भाव.
+
+इल्लि सत्पात्रवन्ने ‘अनुपकारिणे’ ऎंदु विशेषिसि हेळिद्दरू अथवा पात्रवु सिद्धवागिद्दाग अवरल्लि अनुपकारिगॆ दानवन्नु नीडबेकु. देश ऎंदरॆ पुण्यक्षेत्रगळल्लि, ‘काल’ ऎंदरॆ पर्वादि समयदल्लि, ‘पात्र’वु “न विद्यया केवलया जन्मना वापि पात्रतां | यस्य वृत्तं इमे चोक्ते तद्दि पात्रं प्रचक्षते॥’ ऎंदु हेळिदंतॆ अन्वयिसुत्तदॆ.
 </details>
 </details>
 </details>

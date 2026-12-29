@@ -49,18 +49,13 @@ title = "11 अवजानन्ति माम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.11 9.11
+Sloka 9.11
 
 भूत महेश्वरं मम परं भावम् My Supremacy which is exercising OverLordship of all beings अजानन्तः not knowing that, मूढाः the ignorant ones मानुषीं तनुम् आश्रितं माम् अवजानन्ति reject ME who has taken the body of a human.
 
-– Thus ME, who is the Ruler of all beings, who is omniscient, of True Willing, who is the sole cause of this entire world and who has taken the body of a human due to my nature of utmost compassion and in order that all can take refuge in ME, n take refuge in ME, स् वकृतैःस्वकृतैः पापकर्मभिः मूढा अवजानन्ति - प्राकृतमनुष्यसमं मन्यन्ते – The ignorant ones due to the bad deeds done by themselves know ME
-
-ME
-
-ME as similar to a human found in this world.
+– Thus ME, who is the Ruler of all beings, who is omniscient, of True Willing, who is the sole cause of this entire world and who has taken the body of a human due to my nature of utmost compassion and in order that all can take refuge in ME, n take refuge in ME, स् वकृतैःस्वकृतैः पापकर्मभिः मूढा अवजानन्ति - प्राकृतमनुष्यसमं मन्यन्ते – The ignorant ones due to the bad deeds done by themselves know ME as similar to a human found in this world.
 
 Not knowing this Supreme Nature of ME who is the Overlord of all beings, who is endowed with unlimited compassion, generosity, quality of mingling with the lowly as though equal, nature of not seeing any defect in others, and due to such divine qualities having resorted to a form fect in others, and due to such divine qualities having resorted to a form having the characteristics of humans,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -68,6 +63,11 @@ Not knowing this Supreme Nature of ME who is the Overlord of all beings, who is 
 मूलक्कॆ अर्थवु:-“योगमैश्वरं” ऎन्दु हेळल्पट्ट नन्न माहा यादरो, भीष्म, द्रोण, अक्रूर, उद्धव, सञ्जय, कुचेल, मुचुकुन्द मॊदलाद महानुभावरुगळिगॆ मात्रवे विदितवे विना दुर्योधन, दुश्यासन, कंस, जरासन्ध, मॊदलादवरु तन्न परत्व सौलभ्यादिगळन्नु अरियद मूढरॆन्दु हेळुत्तारॆ. प्रथमतः अन्तह मूढरन्नु निन्दिसि, मुन्दिन ऎरडु श्लोकगळिन्द सुकृतिगळाद महानुभावरन्नु १३ नॆय श्लोकदल्लि श्लाघिसुत्तारॆ. भूतमहेश्वरं – ब्रह्मरुद्रेन्द्र मॊदलुगॊण्डु क्रिमि कीटादिगळवरॆगू मत्तु स्थावरग ळागि इवरुगळिगॆल्ला नियामकनागिरुव, मम - श्री कृष्णनागि अवतरिसिरुव नन्न, परम्भावं - “ अजोपिर्स अव्ययात्मा” ऎम्ब (४-६) श्लोकदल्लि उप पादिसिरुवहागॆ अवतार दशॆयल्लियू बिडदॆ हॊन्दिरुव नानु पारमैश्वर स्वभा ववन्नु हॊन्दिरुव परत्ववन्नु, अजानन्तः - ज्ञान तिरोधानदिन्द तिळियदव रागि, नन्नन्नु स्वल्पवादरू स्मरिसिद्दरॆ, आ सुकृतदिन्द ज्ञानतिरोधानवु कम्मि यागुत्तित्तु; हागॆ माडदिरुवदरिन्द, अजानन्तः - तिळियदवरागि, आ कारणदिं दले मूढाः - ज्ञानशून्यराद दुर्योधनादिगळु ऎम्ब भाववु.
 
 आश्रितर उद्धारक्कागिये अवतरिसुव परमकारुणिकनागि सौलभ्य सौशील्य वात्सल्य औदारवे मॊदलाद आश्रयोपयुक्त कल्याण महोदधियागि, हीगॆ परत्व, सौलभ्यादिगळिन्द कङ्गॊळिसुव नन्नन्नु, केवल मानुषिं तनुमाश्रि तं- साधारण मानुष शरीरवन्नु आश्रयिसिदवनन्नागि ऎन्दरॆ साधारण मनुष्यन नागि, अवजानन्ति - तप्पागि तिळिदु नन्नन्नु तिरस्करिसुवरु. ई अभिप्रायवे हिन्दॆ ७-२५ रल्लि, मूढयं नाभिजानाति लोको मा मज मव्ययं ऎन्दु हेळल्पट्टिरुत्तदॆ.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(भूत महेश्वरं) सर्व भूतगळिगू महेश्वरनाद(मम परं भावं) नन्न परत्ववन्नु (अजानंतः) तिळियदवरागि(मूढाः) मूढरादवरु(मानुषीं तनुं आश्रितं) मनुष्य शरीरवन्नु आश्रयिसिरुव(मां) नन्नन्नु(अवजानंति) तिरस्करिसुत्तारॆ.
 </details>
 </details>
 
@@ -126,6 +126,25 @@ In order to praise the nature of the greatminded ones, the nature of the ignoran
 **Gita Meaning:** Fools deride Me when I descend in human form not knowing My transcendental (higher) nature, as the Supreme Lord of all that be.
 
 Ruled by Karmas fools disregard Me, the omniscient Lord, the cause of the Universe and who has taken human form out of sheer compassion for providing refuge to all.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+हीगॆ सर्वभूत नियामकनू, सर्वज्ञनू, सत्यसंकल्पनू, समस्त जगत्तिगॆल्ला एकैक कारणनू, परमकारुणिकनादुदरिंद ऎल्लरू आश्रयिसलॆंदु मनुष्य शरीरवन्नु आश्रयिसिरुववनू आद नन्नन्नु तावु तावु माडिद पापकर्मगळिंद मूढरादवरु अवज्ञॆ माडुवरु ऎंदरॆ प्राकृतनाद मनुष्यनिगॆ समाननॆंदु तिळियुवरु. सर्वभूतमहेश्वरनाद नन्न ऎल्लॆ इल्लद कारुण्य, औदार्य, सौशील्य, वात्सल्य ऎंब गुणगळ कारण मनुष्यत्ववन्नु आश्रयिसिरुव लक्षणवन्नुळ्ळ ई नन्न परत्व स्वरूपवन्नु अरियदवरागि मनुष्यत्ववन्नु आश्रयिसिरुव मात्रदिंद नन्नन्नु मनुष्य जातिगॆ सेरिदवनॆंदु तिळिदु तिरस्करिसुत्तारॆ ऎंदर्थ.
+
+**विवरणम्**
+
+महात्मर विशेषवन्नु हेळुवुदक्कागि मॊदलु मूढर स्वभाववन्नु इल्लि हेळिदॆ;
+
+‘भूतमहेश्वरं’ ऎंबुदु ‘मां’ ऎंबुवुदर जॊतॆगॆ अन्वयवागुत्तदॆ. ‘भूतमहेश्वरं’ ऎंबुदक्कॆ विवरणॆ ‘सर्वज्ञं, सत्यसंकल्पं’ मॊदलाद विशेषणगळु.
+
+‘मानुषीं’ - मनुष्यनिगॆ संबंधिसिद ऎंदर्थ. मनुष्यन रूपक्कॆ सजातीयवाद रूपवन्नु हॊंदि ऎंब भाव. चिन्नद कॊडवू मण्णिन कॊडवू द्रव्यवु बेरॆ बेरॆयागिद्दरू रूपदल्लि साम्यवन्नु हॊंदिरुवंतॆये इल्लियू सह रूपदल्लि साम्यविदॆ. मत्स्यकूर्मादिगळ रूपवन्नाश्रयिसिरुवागलू हीगॆये.
+
+‘मूढाः’ - मौड्यक्कॆ ईश्वरने कारणनल्लवे? ऎंदरॆ अदन्नु परिहरिसुवुदक्कागि ‘स्वकृतैः पाप कर्मभिः’ ऎंदु भाष्य.
+
+‘परंभावं अजानंतः’ - परत्वक्कू सामान्यवाद मनुष्य रूपक्कू भेदवन्नु ग्रहिसलारदे होदुदु भ्रमॆगॆ कारण. मनुष्य रूपवन्नाश्रयिसिरुवुदरिंद इतर मनुष्यरॊडनॆ सादृश्यवु तोरिबरुवुदरिंद प्राकृतनाद मनुष्यनॆंदु भ्रमॆ उंटागुवुदु.
+
+तन्न पर स्वभाववन्नु बिट्टुकॊडदॆ ई रीतियाद मनुष्यत्ववन्नाश्रयिसुवुदू वस्तुतः अवन परत्व कोटिगे सेरुवुदु.
 </details>
 </details>
 

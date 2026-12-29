@@ -112,6 +112,17 @@ THE LORD SAID
 
 The Lord said He who hates not light (born of Sattva), and activity (born of Rajas) and even delusion (born of Tamas) when pre- valent, nor longs for them when they have disappeared; He who sitting like a witness is un- concerned, or undisturbed by the Gunas, knowing that Gunas only among Gunas, remain established in God and is unshaken. He who, established in self, takes woe and joy alike, regards a clod of earth, a stone, a piece of gold as equal in value, is equally disposed to dear and hateful things and views both blame and praise of himself as equal. The Lord said that 'the one who does not hate the effects of Sattva (illumination), Rajas (activity) and Tamas (delusion) when they are prevalent w.r.t. undesired things other than the self nor longs them when they have disappeared, that is, desired things other than the self are unavailable. Neither hating such things not helpful to self- realisation, nor desiring those helpful for that, do not fall under this 'law stated in the text' (22).
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(पांडव) अर्जुनने,(संप्रवृत्तानि) आत्म व्यतिरिक्तवाद विषयगळल्लि तोरिबरुत्तिरुव (प्रकाशं च) ज्ञान प्रकाशवन्नू(प्रवृत्तिंच) व्यापार विशेषगळन्नू(मोहमेव च) मोहरूपवाद कार्यवन्नू(न द्वेष्टि) द्वेषिसुवुदिल्ल.(निवृत्तानि) अवुगळु निवृत्तवादाग(न कांक्षति) अवुगळन्नु अपेक्षिसुवुदिल्ल. इदु गुणातीतन लक्षण.
+
+तन्न आत्मनिगिंत बेरॆयाद अनिष्टवाद वस्तुगळल्लि चॆन्नागि प्रवृत्तवाद सत्व रजस्तमोगुणगळ कार्यगळन्नु ऎंदरॆ ज्ञानरूपवागियू प्रवृत्तिरूपवागियू मोहरूपवागियू इरुव कर्मगळन्नु यारु द्वेषिसुवुदिल्लवो, हागॆये आत्म व्यतिरिक्तवाद तनगॆ इष्टगळाद वस्तुगळल्लि निवृत्ति हॊंदिद अवुगळन्ने यावनु इच्छिसुवुदिल्लवो अवने गुणातीतनु ऎंदु हेळल्पडुववनु.
+
+**विवरणम्**
+
+‘आत्म व्यतिरिक्तेषु’ - आत्म व्यतिरिक्तवाद वस्तुगळु ऎरडु बगॆयागि कंडु बरुत्तवॆ. कॆलवु इष्टवादवु. कॆलवु अनिष्टवादवु. अवुगळल्लि अनिष्टवादवुगळू अवुगळिगॆ उपायवादवुगळू उंटागुवुदरल्लि द्वेषविरुत्तदॆ. इष्टवादवु, अवुगळिगॆ साधनवादवु निवृत्तगळागि होदरॆ अवुगळल्लि इच्छॆयिरुत्तदॆ. इदु लोकसिद्धवाद विषय आदरॆ अनिष्टवादवुगळु संप्रवृत्तवादाग आ गुणगळ कार्यगळन्नु यावनु द्वेषिसुवुदिल्लवो इष्टवादुदन्नु साधिसुवल्लि साधनगळागि निवृत्तवादवुगळन्नु यावनु इच्छिसुवुदिल्लवो, अवनु गुणातीतनु.
+</details>
 </details>
 </details>
 

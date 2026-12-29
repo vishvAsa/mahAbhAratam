@@ -83,6 +83,11 @@ That which at the 'beginning,' i.e., at the time of experience looks like elixir
 
 **Gita Meaning:** That pleasure which is derived from the contact of the senses with their objects, which appears like nectar in the beginning but eventually becomes poison at the end, is said to be Raajasika.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(यत्तत्) याव सुखवु(विषयेंद्रिय संयोगात्) विषय मत्तु इंद्रियगळ संयोगद कारण(अग्रे) अनुभव कालदल्लि(अमृतोपमं) अमृत समानवागिदॆयो मत्तु(परिणामे) विपाक कालदल्लि(विषमिव) विषद हागिरुवुदो(तत्‌सुखं) आ सुखवु(राजसं स्मृतं) राजस सुखवॆंदु हेळल्पट्टिदॆ.
+</details>
 </details>
 
 **परिणामे** विपाके विषयाणां सुखता-निमित्त-क्षुधादौ निवृत्ते, तस्य च सुखस्य निरयादि-निमित्तत्वाद् **विषम्** इव पीतं भवति; **तत् सुखं राजसं स्मृतम्**।
@@ -163,6 +168,15 @@ That which at the beginning is like nectar on account of the unson of the sense-
 On the otherhand that which looks like nectar at the beginning while experiencing of senses with their objects being agreeable to them, arising out of incapacity or over-indulgence in them, appears like poison at the end.
 
 Such enjoyments, said to be Raajasika, gives rise to misery of Naraka (38).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘अग्रे’ - ऎंदरॆ अनुभविसुव समयदल्लि, विषयगळु मत्तु इंद्रियगळ संयोगद कारण, यावुदु अमृतदंतॆ इरुवुदो, ‘परिणामे’ - ऎंदरॆ फलवन्नु कॊडुव समयदल्लि विषयगळु सुखवागिरुवुदक्कॆ कारणवाद हसिवु मॊदलादवु निवृत्तवादाग, आ सुखवु नरकवे मॊदलादवुगळिगॆ निमित्तवागुवुदरिंद विषवन्नु पान माडिदंतॆ आगुत्तदॆयो आ सुखवु राजसवॆंदु हेळल्पडुत्तदॆ.
+
+**विवरणम्**
+
+‘विषयाणां’ - इंद्रियगळ विषयगळाद अन्नपानादिगळ ऎंदर्थ. ‘क्षुदादौ निवृत्ते’ ऎंदु हेळिरुवुदरिंद राजस सुखद प्रातिकूल्यद कारणवु कंडुबरुत्तदॆ ऎंब भाव. ‘अग्नेश्चितेन तोयस्य तृषा भक्तस्य च क्षुधा। क्रियते सुखकर्तृत्वं तद्विलोमस्य चेतरैः ॥’ ऎंदू, “क्षुतृष्णोपशमं तद्वच्छीताद्युपशमं सुखं। मन्यते बाल बुद्धित्वात् दुःखमेव हि तत्पुनः ॥” ऎंदु हेळलागिदॆ.
 </details>
 </details>
 </details>

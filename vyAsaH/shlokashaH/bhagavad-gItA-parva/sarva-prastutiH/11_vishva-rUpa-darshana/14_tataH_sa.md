@@ -73,6 +73,13 @@ Then he, Arjuna (Dhananjaya), overcome by wonder, and with hair standing on end,
 
 Arjuna, bewildered and amazed at seeing the entire Universe at a point in the Lord, who enables all things to act and is home to a multitude of auspicious attributes, had his hair end-on and bowing down reverentially with folded hands to the Lord, said: (14).
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(ततः) अनंतर(सः धनंजयः) आ अर्जुननु(विस्मयाविष्टः) आश्चर्यभरितनागि(हृष्टरोमा) हर्षदिंद रोमांचवुळ्ळवनागि(देवं) श्रीकृष्णनन्नु(शिरसा प्रणम्य) शिरस्सिनिंद दंडवत्प्रणाम माडि (कृतांजलिः) कै जोडिसिकॊंडु(अभाषत) हीगॆ हेळिदनु.
+
+अनंतर अर्जुननु, महाश्चर्ययुक्तवाद सर्वजगत्तिगू तन्न देहद एकदेशदिंदले आश्रय भूतनादवनू, समस्तक्कू नियामकनागिरुववनू आश्चर्यतमवाद अनंत ज्ञानादि कल्याण गुणगळ गणगळिंद कूडिदवनू आद देवनन्नु कंडु विस्मयदिंद कूडिद मनस्सुळ्ळवनागि, हर्षद कारण रोमांचवुळ्ळवनागि, शिरस्सिनिंद दंडवत्प्रणाम माडि अंजलिबद्धनागि हीगॆ हेळिदनु.
+</details>
 </details>
 
 **हृष्ट-रोमा शिरसा** दण्डवत् **प्रणम्य कृताञ्जलिर् अभाषत।**

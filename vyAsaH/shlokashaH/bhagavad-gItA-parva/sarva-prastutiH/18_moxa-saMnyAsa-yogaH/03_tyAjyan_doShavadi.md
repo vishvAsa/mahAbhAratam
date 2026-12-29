@@ -47,11 +47,10 @@ title = "03 त्याज्यन् दोषवदित्येके"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.3 18.3
+Sloka 18.3
 
 एके Some मनीषिणः knowledgeable ones दोषवत् because of being defective कर्म त्याज्यम् इति प्राहुः said that all karmas such as Yajna and others should be given up. अपरे च While others said यज्ञदानतपःकर्म karmas such as Yajna, Daana and Tapas न त्याज्यम् इति should not be renounced. एके - मनीषिणः कापिला वैदिकाः च तन्मतानुसारिणो रागादिदोषवत् बन्धकत्वात् सर्वं यज्ञादिकं कर्म मुमुक्षुणा त्याज्यम् इति आहुः । अपरे पण्डिता यज्ञादिकं कर्म न त्याज्यम् इति प्राहुः ।  
 एके - मनीषिणः कापिला वैदिकाः च तन्मतानुसारिणो – Some means the followers of kapila rushi and the vaidikas who follow the mata of kapila which is sankhya mata,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -64,6 +63,11 @@ Sloka 18.3 18.3
 **Gita Meaning:** Sages contend that all actions must be renounced as evil; others declare that works like sacrifices, penance and gifts should not be given up
 
 [[५-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(एके) कॆलवरु(मनीषिणः) ज्ञानिगळु(दोषवत्) दोषयुक्तवादुदरिंद(कर्मत्याज्यं) ऎल्ल यज्ञादि कर्मगळन्नु त्याग माडतक्कद्दु(इति) ऎंदु(प्राहुः) हेळिदरु.(अपरेच) इतररादरो (यज्ञदानतपः कर्म) यज्ञ, दान मत्तु तपस्सु ऎंब कर्मगळन्नु(नत्याज्यं) त्यजिसकूडदु(इति) ऎंदु हेळिदरु.
 </details>
 </details>
 
@@ -147,6 +151,25 @@ Some sages declare that (all) works are to be given up as being full of evil, an
 **Notes:**  
 846 Kapila in the founder of the Sankhya system of philosophy in which it is held that hurting and killing animals in sacrifices make sacrifices evil Sankara also thinks that there is a reference here to the Sankhya system He goes on, however, to insist that the discussion here relates only to those to whom the performance of karmas is obligatory and not to the nannyians According to Sri Madhva, the reference here is to the giving up of the fruits of works and not to the giving up of works themselves Hence these wise men do not essentially differ from the Lords teachings  
 847 Sri Sankara takes this to refer to the threefold division according to the gupes.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘एकेमनीषिणः’ - ऎंदरॆ कपिलमतानुयायिगळु मत्तु अवर मतवन्ननुसरिसुव वैदिकरू सह राग मॊदलाद दोषगळन्नु हॊंदि बंधकवागिरुवुदरिंद यज्ञवे मॊदलाद ऎल्ल कर्मगळू
+
+मुमुक्षुविनिंद त्यजिसल्पडबेकु ऎंदु हेळिदरु. इतर पंडितरु यज्ञवे मॊदलाद कर्मवन्नु त्याग माडकूडदु ऎंदु हेळिदरु.
+
+**विवरणम्**
+
+‘एके’ - ई शब्द सामान्यवागि कॆलवरन्नु निर्देश माडिदरू ‘दोषवत्’ ऎंब हेतुविन अन्वय माडिरुवुदरिंद विशेषवागि कपिलर मतानुयायिगळाद सांख्यरन्नू, अवर मतवन्ननुसरिसुव वैदिकरन्नू बोधिसुत्तदॆ. सर्वकर्मगळ स्वरूपसंन्यासवन्नु हेळुववर मतवन्नू इदु सूचिसुत्तदॆ. विध्युक्तवाद हिंसॆयू दोषतया निषिद्धवॆंदु सांख्यर मत. अंथ कर्म पुरुषनिगॆ दोषवन्नुंटु माडुवुदे विना उपकारकवल्लवॆंब भाव.
+
+‘रागादिदोषवत्’ - रागादि दोषगळु बंधकवॆंदु ऎल्ल सिद्धांतगळवरू ऒप्पिद्दारॆ.
+
+‘सर्वं यज्ञादिकं कर्म’ - ‘कर्म’ शब्दवु सामान्य विषयवादरू, ‘यज्ञदानतपःकर्म’ऎंदु पक्षांतरक्कॆ विशेषणवागि हेळिरुवुदरिंद इल्लि शास्त्रदल्लि विधिसिरुव कर्मवन्नु बोधिसुवुदु.
+
+‘मुमुक्षुणा’ - ऎल्लरू ऎल्ल कर्मगळन्नू त्याज्य माडबेकॆंदु हेळुव पक्षदल्लि अवुगळन्नु विधिसिरुव शास्त्रक्कॆ अप्रामाण्य प्रसंग बरुवुदरिंद ‘मुमुक्षुणा’ ऎंदु विशेषवन्नु हेळिदॆ.
+
+‘अपरे’ - इदु तन्न मतवन्ननुसरिसुववरन्नु कुरितद्दु. आदुदरिंद अवरन्नु ‘पंडिताः’ ऎंदु हेळिदरु. त्याज्यवावुदु उपादेयवावुदु ऎंब विभागवन्नरितवरु ऎंदर्थ.
 </details>
 </details>
 

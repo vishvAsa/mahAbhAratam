@@ -78,11 +78,10 @@ Whatever manifestations there be that are divine, unie to Yourself - You alone a
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.16 10.16
+Sloka 10.16
 
 याभिः विभूतिभिः By means of whichever of your glories त्वम् इमान् लोकान् व्याप्य तिष्ठसि you are present pervading all these worlds दिव्या आत्मविभूतयः such divine glories of yours अशेषेण वक्तुम् अर्हसि please tell me about all of them without leaving anything. दिव्याःाः - त्वदसाधारण्यो विभूतयो याः, ताः त्वम् एव अशेषेण वक्तुम् अर्हसि - त्वम् एव व्य ञ्जयव्य ञ्जय इत्यर्थः । याभिः अनन्ताभिः विभूतिभिः - यैः नियमनविशेषैः युक्तः इमान् लोकान् त्वं नियन्तृत्वेन व्याप्य तिष्ठसि ।  
 दिव्याःाः - त्वदसाधारण्यो विभूतयो याः, ताः त्वम् एव अशेषेण वक्तुम् अर्हसि - त्वम् एव व्य ञ्जयव्य ञ्जय इत्यर्थः – दिव्याः means: means whichever groups are controlled by you about all of them you please tell me e tell me – enlighten me is the meaning.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -100,6 +99,11 @@ Sloka 10.16 10.16
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** You tell me in full without reserve your divine glories whereby You pervade all these worlds Supreme Lord , how shall know and how can I constantly think of You . And in what particular forms are You to be meditated upon by me.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(याभिः विभूतिभिः) याव याव विभूतिगळिंद(त्वं) नीनु(इमान्‌लोकान्) ई ऎल्ल लोकगळन्नू(व्याप्य) व्यापिसि(तिष्ठसि) इरुत्तिरुवॆयो अंथ(दिव्या आत्मविभूतयः) दिव्यवाद निन्न विभूतिगळन्नु(आशेषेण) संपूर्णवागि(वक्तुं अर्हसि) नीने हेळु.
 </details>
 </details>
 
@@ -145,9 +149,7 @@ With these innumerable Vibhutis, these instances of your manifestation indicatin
 
 <details><summary>नरसिंहः (En)</summary>
 
-याभिः अनन्ताभिः विभूतिभिः - यैः नियमनविशेषैः युक्तः इमान् लोकान् त्वं नियन्तृत्वेन व्याप्य तिष्ठसि - Please
-
-Please enlighten me with all the infinite glories of yours - means the way you are present pervading as controlle controller all the worlds consisting of all things which are ruled by you. r all the worlds consisting of all things which are ruled by you.
+याभिः अनन्ताभिः विभूतिभिः - यैः नियमनविशेषैः युक्तः इमान् लोकान् त्वं नियन्तृत्वेन व्याप्य तिष्ठसि - Please enlighten me with all the infinite glories of yours - means the way you are present pervading as controlle controller all the worlds consisting of all things which are ruled by you. r all the worlds consisting of all things which are ruled by you.
 
 आत्मविभूतयः - The word आत्म indicates that it is not subordinated to any one else. So bhashya is त्वदसाधारण्यः - unique to you only. अर्हसि – This word which denotes योग्यत्व actually is used in the sense of prayer. Arjuna prays
 
@@ -158,7 +160,6 @@ Arjuna’s bhagya is so great that Bhagavan is directly teaching him about HIS d
 याभिः विभूतिभिः - Bhagavan says later in this chapter itself नास्त्यन्तो विस्तरस्य मे (10-19) and so bhashya is अनन्ताभिः विभूतिभिः. Meaning of विभूतिभिः is explained as नियमन विशेषैः. And the नियमनविशेष is well established in shrutis and the pervasion is not like ether and others and so bhashya is नियन्तृत्वेन व्याप्य. The shrutis says अन्तः प्रविष्टः शास्ता जनानाम् (य.आ.3-10), अन्तरो यमयति (बृ.3-7) and so on. व्याप्य तिष्ठसि – These words remind the shruti vakya अन्तर्बहिश्च तत्सर्वं व्याप्य नारायणः स्थितः.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -177,6 +178,25 @@ Sloka
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 You alone can describe without any trace Your extraordinarily divine manifestations - You can alone throw light on them.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+दिव्याः - ऎंदरॆ निनगे असाधारणगळाद नियाम्यवर्गगळु यावुवो अवुगळन्नु नीने यावुदू उळियदंतॆ हेळलु अर्हनागिद्दीयॆ - ऎंदरॆ नीने अवुगळन्नु प्रकाशगॊळिसु ऎंदर्थ. याव अनंतवाद विभूतिगळिंद ऎंदरॆ निन्न नियमनक्कॆ ऒळपट्ट विशेष वस्तुगळिंद कूडिदवनागि ई लोकगळॆल्लवन्नू नीनु नियंत्र्तेन व्यापिसि इरुत्तिरुवॆयो अवुगळन्नु प्रकाशगॊळिसु.
+
+**विवरणम्**
+
+‘आत्मविभूतयः’ - इल्लि ‘आत्म’ शब्ददिंद अवु इतररिगॆ विभूतियल्लवॆंबुदन्नु तोरिसुत्तदॆ. अदरिंद निनगे असाधारणवादवु’ - ऎंदु भाष्य.
+
+‘विभूतयः’ ऎंबुवुदु प्रथमांतवागिरुवुदरिंद ‘वक्तुमर्हसि’ ऎंबुवुदरॊडनॆ अन्वयवागुवुदिल्ल. अदक्कागि ‘याः विभूतयः ताः वक्तुमर्हसि’ ऎंदु विवरिसिद्दारॆ.
+
+‘अर्हसि’ - योग्यत्ववन्नु निर्देश माडिरुव उद्देश अवुगळन्नु हेळबेकॆंब प्रार्थनॆय रूपवादुदु. ईश्वरनू निश्शेषवागि हेळुवुदु अशक्यवादुदरिंदलू अर्जुननिंद निश्शेषवागि केळुवुदू अशक्यवादुदरिंदलू ‘वक्तुमर्हिसि’ ऎंबुवुदु वचनतः प्रकाशन मात्रवन्नु कुरितद्दागिदॆ. आ अभिप्रायदिंद ‘त्वमेव व्यंजय’ ऎंदु भाष्य.
+
+‘याभिः विभूतिभिः’ - इल्लि बहुवचनक्कॆ संकोचविल्लदुदरिंदलू, ‘नास्त्यंतो विस्तरस्य’ (गी. १०-१९) ऎंदु हेळिरुवुदरिंदलू ‘अनंताभिः विभूतिभिः’ ऎंदु भाष्य. ‘विभूतिभिः’ ऎंबुवुदक्कॆ ‘नियमन विशेषैः’ ऎंदु विवरिसिदॆ. ‘विभूतिभिः’ ऎंबल्लि तृतीयाविभक्ति करणार्थदल्लि अन्वयिसुवुदिल्लवादुदरिंद ‘इत्थंभूतलक्षणार्थत्व’वु विवक्षितवाद कारण ‘युक्तः’ ऎंदु भाष्यदल्लि विवरिसिद्दारॆ.
+
+नियमनविशेषवु श्रुत्यनुसारवादुदरिंदलू, आकाश मॊदलादवुगळ व्याप्तियन्नु व्यवच्छेदिसुवुदक्कागियू, ‘नियंतृत्वेन व्याप्य’ ऎंदु भाष्य ‘अंतः प्रविष्टः शास्त्रा जनानां’ (यजु आ. ३-१०) ‘अंतरो यमयति’(बृ. उ. ३-७) ऎंब श्रुतिगळ अभिप्राय इदे.
+
+‘व्याप्य तिष्ठति’ - इदु ‘व्याप्य नारायणः स्थितः’ ऎंब श्रुत्यर्थवन्नु नॆनपु माडि कॊडुत्तदॆ.
 </details>
 </details>
 

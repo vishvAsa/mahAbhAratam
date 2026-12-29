@@ -62,12 +62,11 @@ They are held in 'high esteem by themselves'; the meaning is they are full of th
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 16.17 16.17
+Sloka 16.17
 
 आत्मसम्भाविताः Praising themselves, स्तब्धाः thinking they are paripoornas or complete धनमानमदान्विताः being filled with arrogance due to the feeling of greatness of their wealth, birth etc. ते नामयज्ञैः engaged in sacrifices which have only fame that ‘they have performed such yagas’ as the benefit, दम्भेन for mere fame अविधिपूर्वकं यजन्ते they perform sacrifices in a way opposed to what is ordained in shastras.
 
 आत्मनैवात्मानम् – The defect of the nature of self-praise is meant by this. The virtuous ones feel ashamed even when others praise them while the asuras praise themselves. आत्मप्रशंसा is a दोष – the is present in them Bhagavan says. स् तब्धाः - When Shvetaketu returns after complting studies, Uddalaka addresses him – श्वेतकेतो स् तब्धोऽसि । उत तमादेशमप्रक्ष्यः येन अश्रुतं श्रुतं भवति etc. Shvetaketu was having a look of one who feels he is complete. Then he realizes he does not know and being of good nature requests his father to teach him about that aadesha. But those of asura svabhava do not even respect their gurus because they think they are complete in all aspects.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -85,6 +84,11 @@ Sloka 16.17 16.17
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Intoxicated by wealth and honour these self-conceited and haughty men perform sacrifices in the name only, with dambhenaavidhi- poorvakam (17) ostentation without following the injunctions of shaastras
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(आत्मसंभाविताः) तावे तम्मन्नु प्रशंसॆ माडिकॊळ्ळुववरागि(स्तब्धाः) तावु परिपूर्णरॆंदु तिळिदवरागि(धनमानमदान्विताः) धन, कुल इवुगळ बगॆगॆ इरुव अभिमानदिंद उंटाद मददिंद कूडिदवरागि(ते) अवरु(नामयज्ञैः) याग माडिदवनु ऎंदु हॆसरन्ने प्रयोजनवन्नागि उळ्ळ यागादिगळिंद(दंभेन) ख्यातिगागि(अविधिपूर्वकं) अशास्त्रीयवागि(यजंते) याग माडुत्तारॆ.
 </details>
 </details>
 
@@ -143,19 +147,33 @@ How; They are 'possessed of the intoxication of wealth and pride,' viz., they ar
 
 आत्मना एव सम्भाविताः - आत्मना एव आत्मानं सम्भावयन्ति इत्यर्थः – They praise themselves is the meaning.
 
-meaning. स् तस्तब्धाः - परिपूर्णं मन्यमाना न किञ्चित्कुर्वाणाः – Thinking they are complete they do not engage in anything.
+स् तस्तब्धाः - परिपूर्णं मन्यमाना न किञ्चित्कुर्वाणाः – Thinking they are complete they do not engage in anything.
 
 कथम्? – How do they think they are complete.
 
 They are intoxicated by wealth, wealth, knowle knowledge and clan in which they are born, dge and clan in which they are born,
 
 विद्याभिजनाभिमानेन – It is said विद्यामदो धनमदः तृतीयोऽभिजनो मदः (भा.उ. 34-46). Accordingly, though in the sloka धन is mentioned, मान is taken as अभिमान out of vidyaa and आभिजन्य as explained in bhashya.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎन्दरॆ धनमान मदान्विता ऎन्दरॆ धनेन विद्याभिजना भिमानेन च जनितमदान्विता – धनदिन्दलू, विद्यद अभिमानदिन्दलू, अभि जनवॆन्दरॆ तन्न वंशद अभिमानदिन्दलू, हीगॆ मूररिन्दलू उत्पन्नवाद मद दिन्द कूडिदवरु, मूलदल्लि, धनमद मानमदवॆन्दिरुवदन्नु धनमद, विद्या मद, आभिजात्यमदवॆन्दु मूरन्नु हेळलु कारणवेनॆन्दरॆ, मूलद मानमदवु विद्याभिमानदिन्दलू अभिजनाभिमानदिन्दलू उण्टागबहुदादुदरिन्द हागॆ व्याख्यानवु, भारतोद्योगपर्वदल्लि हागॆये हेळल्पट्टिरुत्तदॆ, “विद्या मदो धनमद सतीयो 2 भि ज नोमदः। एतेऽव अस्तानामेत एव सतां दमाः”-भागवतोत्तमराद श्री विदुररन्नु धृतराष्ट्रनु तन्न मक्कळिगॆ श्रेय साधनवाद मार्गवु यावुदु ऎम्ब प्रश्नॆगॆ युधिष्ठिरादिगळिगॆ अवर राज्यवन्नु कॊट्टु बिडुवदे ऒळ्ळेदॆन्दु हेळुव प्रकरणवु, राजनादुदरिन्द निन्न मक्कळिगॆ ई मूरु मदगळू उण्टु ऎन्दु साक्षात्तागि हेळुवदु अलौकिक मत्तु अगौरव वादुदरिन्द, ई मूरु मदगळन्नू सत्पुरुषरादवरु निग्रहिसबेकॆन्दु उत्तरवन्नु हेळुत्तारॆ.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+आत्मनैवसंभाविताः- ऎंदरॆ तावे तम्मन्नु प्रशंसॆ माडिकॊळ्ळुत्तारॆ ऎंदु अर्थ. स्तब्धाः- ऎंदरॆ तावु परिपूर्णरॆंदु तिळिदवरागि एनन्नू माडदॆ सुम्मनिरुववरु हेगॆ परिपूर्णरु ऎंदरॆ - धन, विद्यॆ मत्तु कुल इवुगळ कारण उंटाद मदवन्नुळ्ळवरु ‘नामयज्ञैः’ - ऎंदरॆ हॆसरन्ने प्रयोजनवन्नागि हॊंदि ‘इवनु याग माडिदवनु’ ऎंब प्रशंसॆ मात्रवे प्रयोजनवागि उळ्ळ यागादिगळन्नु माडुत्तारॆ. अदन्नू दंभेन- ऎंदरॆ याग माडिदवनु ऎंदु कीर्तियन्नु हॊंदुवुदक्कागि, ‘अविधिपूर्वकं’ऎंदरॆ शास्त्रोक्तवाद रीतिगिंत बेरॆय रीतियल्लि याग माडुत्तारॆ.
+
+**विवरणम्**
+
+‘आत्मनैवात्मानं’ - इदरिंद आत्म प्रशंसादिरूपवाद दोषवन्नु हेळिदंतायितु. सज्जनरु तम्मन्नु इतररु प्रशंसॆ माडिदरू लज्जिसुत्तारॆ.
+
+‘स्तब्धाः’ - तम्मन्नु परिपूर्णरॆंदु तिळिदुकॊंडु अवरु गुरुवंदनादिगळन्नू माडुवुदिल्ल.
+
+‘विद्याभिजनाभिमानेन’ - ‘विद्यामदो धनमदः तृतीयोऽभिजनोमदः’ ऎंदु हेळिदॆ यष्टे? इल्लि धनवन्नु हेळिरुवुदरिंद ‘विद्या, अभिजन’ ऎंबुवुदर अभिमानद कारण मद इवरिगॆ उंटागुवुदॆंदु हेळिद्दारॆ.
+
+‘अविधिपूर्वकं’ - विधि ऎंबुदु विधायकवाद वाक्य. अदरल्लि हेळिरुव प्रकारवन्नु परित्याग माडुवुदरिंद ‘अविधिपूर्वक’वायितु ई आचरणॆ.
 </details>
 </details>
 
@@ -285,6 +303,15 @@ Sri Krsna says that they perform sacrifices in the following manner:
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 भाषावतारिकॆय अर्थवु ते - अवरुगळादरो इन्नू ऎन्तवरॆन्दरॆ ई दृताश्च - ई मुन्दिन श्लोकदल्लू हेळिरुव गुणगळन्नुळ्ळवरागि,यजने यज्ञगळन्नु माडुत्तारॆ, इत्याह ऎन्दु हेळुत्तारॆ. हीगॆ अवतारिकॆयन्नु दय पालिसिरुवदु, बेरॆ प्रकरणवु मुन्दिन श्लोकदिन्द हेळल्पडुत्तदॆम्ब इतराभिप्रा यगळु सरियल्लवॆन्दु हेळुवदक्कू, अहङ्कार बल दर्पादिगळन्नु आश्रयिसिरु त्तारॆन्दु तिळिसुवदक्कू ऎन्दु भाविसतक्कद्दु. ई आसुर प्रकृतिगळु ऎन्दु हेळिदरॆ पुनरुक्ति दोषप्राप्तियागुत्तदॆम्ब आक्षेपद समाधानक्कागियू हागॆ अवतारि कॆयु. इवरुगळु माडुव यजनवु सात्विक यजनरूपवाद इतिकर्तव्यतॆगॆ विरुद्धवादुदॆन्दु तिळिसुत्तारॆ.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+अवरादरो मुंदिन श्लोकदल्लि हेळिरुव ई बगॆयवरागि यज्ञगळन्नु अनुष्ठिसुत्तारॆ ऎंदु हेळुत्तारॆ.
+
+**विवरणम्**
+
+सात्विक्यजनक्कॆ याव याव अंशगळु बेको अवुगळिगॆ विपरीतवाद रीतियन्नु हॊंदिद्दारॆ ऎंदु हेळि पुनरुक्ति परिहार माडिद्दारॆ.
 </details>
 </details>
 </details>

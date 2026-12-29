@@ -61,18 +61,13 @@ title = "23 नैनञ् छिन्दन्ति"
 
 Sh Shlokas 23, 24: lokas 23, 24:
 
-पुनरपि 'अविनाशि तु तद्विद्धि येन सर्वमिदं ततम् '। (गीता 2।17) इति पूर्वोक्तम् अविनाशित्वं सुखग्रहणाय व्य ञ्जयन्व्य ञ्जयन् द्र ढयतिद्र ढयति – नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः । न चैनं क्लेदयन्त्यापो न शोषयति मारुतः ॥ 23
-
-23
-
-23 ॥
+पुनरपि 'अविनाशि तु तद्विद्धि येन सर्वमिदं ततम् '। (गीता 2।17) इति पूर्वोक्तम् अविनाशित्वं सुखग्रहणाय व्य ञ्जयन्व्य ञ्जयन् द्र ढयतिद्र ढयति – नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः । न चैनं क्लेदयन्त्यापो न शोषयति मारुतः ॥ 23 ॥
 
 For the aatman (enam) weapons (shastraani) cannot cut (na chindanti). Fire (paavakah) for the aatman (enam) cannot burn (na dahati). Water (aapah), for the aatman (enam) cannot wet it (na kledayanti). Air (maarutah) cannot dry it (na shoshayati). Weapons cannot cut the aatman. Fire cannot burn the aatman. Water cannot wet the aatman. Ari cannot dry it.
 
 This aatman (ayam) cannot be cut (acchedyah). This aatman cannot be burnt (ayam adaahyah). This aatman cannot be wetted (akledyah). And it cannot be dried (ashoshya eva cha). This aatman (ayam) is eternal (nityah), is existing at all places (sarva gatah), is unshakeable (sthaanuh) and is always existing (sanaatanah). By nature, this aatman cannot be cut, cannot be burnt, cannot be wetted, and cannot be dried, because the aatman is eternal, existing at all places, is unshakeable, and is always existing. Whatever was told earlier is being told again for firm understanding and easy grasping.
 
 The first sloka is not commented upon separately as the aspects of Atman being ungraspable by sense organs, not being an object of knowing by senses etc are all included in the second sloka explanation itself.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -90,6 +85,21 @@ The first sloka is not commented upon separately as the aspects of Atman being u
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning (2.23):** Weapons cannot cut It (the self) into pieces, nor can fire burn It; waters do not wet It, nor can wind dry It.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 2.23–24**
+
+(एनं) ई आत्मनन्नु(शस्त्राणि) शस्त्रगळु(न छिंदंति) कत्तरिसुवुदिल्ल.(पावकः) बॆंकियु(एनं) ई आत्मनन्नु(नदहति) सुडुवुदिल्ल.(आपः) जलवु(एनं) ई आत्मनन्नु(न क्लेदयंति) तोयिसुवुदिल्ल. (मारुतः) वायुवु(न शोषयति) ऒणगिसुवुदिल्ल.
+
+(अयं) ई आत्मनु(अच्छेद्यः) कत्तरिसलसाध्यनु.(अयं अदाह्यः) ई आत्मनु सुडल्पडुवुदिल्ल. (अक्लेद्यः) ई आत्मनु तोयिसलिक्कागदवनु.(अशोष्य एव च) मत्तॆ शोषिसल्पडलू साध्यनल्ल.(अयं) ई आत्मनु(नित्यः) नित्यनु(सर्वगतः) ऎल्लवन्नू प्रवेशिसुव स्वभावदवनु(स्थाणुः) स्थिरस्वभावनु(सनातनः) ऎंदॆंदू इरुववनु.
+
+मत्तॆयू, ‘यावुदरिंद इदॆल्लवू व्याप्तवागिदॆयो अदन्नु अविनाशि ऎंदु तिळि’(गी. २-१३) ऎंदु मॊदलु हेळिद अविनाशित्ववन्नु सुलभवागि तिळियुवुदक्कागि व्यक्तपडिसि दृढपडिसुत्तानॆ.
+
+**विवरणम्**
+
+मॊदलु हेळिदुदन्नु मत्तॆ हेळुवुदु इल्लि दोषवल्ल. एकॆंदरॆ इदक्कॆ दृढीकरण मत्तु सुखग्रहण ऎंब बेरॆ प्रयोजनगळिवॆ.
 </details>
 </details>
 
@@ -190,6 +200,17 @@ Being subtler than all the elements, it is omnipresent and the effects of cleavi
 > नामरूपे व्याकरवाणि" (छा.उ. ६।३।२ ),
 
 इत्य् अभिप्रेतम् अत्र।
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+शस्त्र, अग्नि, जल, वायु - इवुगळु आत्मनन्नु कुरितंतॆ क्रमवागि छेदन, दहन, क्लेदन, शोषण इवुगळन्नु माडलु शक्तवल्ल. एकॆंदरॆ आत्मनु सर्वगतनागिद्दानॆ ऎंदरॆ ऎल्ल तत्त्वगळन्नू व्यापिसुव स्वभाववन्नुळ्ळवनादुदरिंद ऎल्ल तत्त्वगळिगिंतलू सूक्ष्मवागिरुवुदरिंद अवुगळिंद व्यापिसल्पडलु तक्कवनागिल्ल. छेदन, दहन, क्लेदन मत्तु शोषणगळु ऒंदु पदार्थवन्नु व्यापिसि माडबेकाद व्यापारगळु. आदुदरिंद आत्मनु नित्यनु; स्थिरवागिरुववनु; अचलनु. इवनु सनातननु. स्थिर स्वभावनु, कदलिसलसाध्यनु मत्तु पुरातननु.
+
+**विवरणम्**
+
+‘अच्छेद्यः’ इत्यादौ प्रत्ययोऽर्हार्थः |
+
+‘सर्वगतत्वादात्मनः’ - अणुवाद आत्मनिगॆ सर्वगतत्ववु हेगॆ? सर्वगतशब्द इल्लि बहुश्रुति विरुद्धवाद विभुत्ववन्नु हेळुवुदिल्ल. आदरॆ ‘अनुप्रवेश विशेषयोग्यता’ ऎंबुदन्नु तिळिसुत्तॆ. आदुदरिंद ‘सर्वतत्त्व व्यापन स्वभावतया’ ऎंदु भाष्यदल्लि हेळिदॆ. ‘आत्मा नित्यः’ - सूक्ष्मत्वेन छेदनाद्ययोग्यत्वात् आत्मा नाशरहितः इत्यर्थः | ‘पुरातनः’ - ‘नित्य’ शब्ददिंद अनंतत्ववन्नु हेळिबिट्टिरुवुदरिंद ‘सनातन’ शब्दक्कॆ ‘अनादित्वॆ’वॆंदु अर्थवन्नु संकुचितगॊळिसबेकु ऎंब भाव.
 </details>
 </details>
 

@@ -62,6 +62,7 @@ Karmanishtha who has bhakti is dear to ME.
 
 **Gita Meaning (12.18):** He who is alike to friend and foe, equi- poised in honour and dishonour heat and cold, happiness and distress and other contrary experiences and free from all attachments - Who takes fame and infamy alike is silent and satisfied with anything does not care for a home, has firmness of mind
 </details>
+
 </details>
 
 "अद्वेष्टा सर्व-भूतानाम्" (गीता 12।13) इत्यादिना शत्रु-मित्रादिषु द्वेषादि-रहितत्वम् उक्तम्।  
@@ -123,6 +124,25 @@ It was told previously as ‘ It was told previously as ‘one who does not have
 <details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
 
 18 H who is alike to for and friend, as also in honour and dishonour, who is alike in cold and heat and pleasure and 18 free from all attachments parn who 14 To whom censure and praise are equal who is silent (when prassed blamed) content with anything whatever, who has no home, and who is of a steady mind and devoted to Me he is dear to Me 613 By the passage beginning with, "He who has no hatred in relation to all beings' (XII 13), has been taught freedom from hatred and other such feelings towards foes, friends etc Here it Is taught that the possession of everness of mind, even when they (se, such persons) are near, is far superior to that (ie, the qualities taught above) One who has no home is one who 18 free from attach- ment to home and such other things because of his being of a steady mind in relation to the relf On account of this, he is alike even in honour and dishonour He who is like this and is full of devotion (for Me), he is de to Me He (Sri Krsne) sums up in accordance with the beginning (of this chapter), demonstrating the superiority of one devoted to the discipline of devotion to this devotee of the self 614
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘याव प्राणिगळल्लियू द्वेषवन्नु माडदिरुववनु’(गी. १२-१३) ऎंबुवुदे मॊदलादुदरिंद शत्रुमित्रादिगळल्लि द्वेष मॊदलादवुगळु इल्लदिरुविकॆयन्नु हेळलायितु. इल्लि
+
+अवरुगळु सन्निहितरागिरुवागलू समचित्तत्व रूपवाद, अल्लि हेळिरुवुदक्किंतलू अधिकवाद विशेषवु हेळल्पडुत्तदॆ. आत्मनल्लि स्थिरवाद बुद्धि इरुवुदरिंद मनॆये मॊदलादवुगळल्लि आसक्ति इल्लदवनागि अनिकेतनु. आदुदरिंदले मानापमानगळल्लियू समाननागिरुवनु. हीगिरुत्तिरुव भक्तनु ननगॆ प्रियनु.
+
+**विवरणम्**
+
+ई ऎरडु श्लोकगळिंद बहुविधवाद साम्यवन्नु सकारणवागि हेळलागिदॆ.
+
+सन्निहितवागिरुव ‘मानापमान’ मॊदलाद द्वंद्वगळॊडनॆ हेळिरुवुदरिंद सन्निहितराद शत्रुमित्रर विषय इल्लि हेळिरुवुदु. सन्निहितवागिरुवुदु अतिशयवाद विकारवन्नुंटु माडुत्तदॆ.
+
+‘समचित्तत्वं ततोप्यतिरिक्तं’ - ऎल्लियो दूरदल्लिरुव शत्रुगळ विषयदल्लि द्वेषविल्लदिरबहुदु. आदरॆ आ शत्रुगळु हागॆये मित्ररुगळू सन्निहितवागिद्दागलू, विकारवन्नुंटु माडुव कारणगळिद्दरू समचित्तत्ववन्नु उळिसिकॊळ्ळुवुदु ‘अतिरिक्तवाद विशेष’.
+
+‘मौनी’ - इल्लि इदरिंद मनन विवक्षितवल्ल. ‘स्थिरमतिः’ ऎंबुवुदरिंदले अदु सिद्धवागिदॆ. मातनाडदॆ इरुव मूकत्ववू इदल्ल. एकॆंदरॆ संकीर्तनादिगळन्नु अवनिगॆ विधिसिदॆ. लोकद जन तम्मन्नु निंदिसुववरन्नु निंदिसुत्तारॆ. स्तुतिसुववरन्नु स्तुतिसुत्तारॆ. हागॆ निंदॆयागली स्तुतियागली प्रसक्तवादाग मौनियागिरुवुदन्नु इदु हेळुवुदु. ‘संतुष्टोयेन केनचित्’ आगिरुवुदरिंद मौनियागिरुवनु.
+
+‘अनिकेतः’ -गृहस्थरे मॊदलादवरिगॆ मनॆ इरुवुदन्नु इदु निषेधिसुवुदिल्ल. अवुगळल्लि ‘संगमात्र’वन्नु निषेधिसिदॆ. आदुदरिंद ‘निकेतनादिषु आसक्तः’ ऎंदु भाष्य.
 </details>
 </details>
 
@@ -287,6 +307,17 @@ Showing the superiority of Bhakti-Nistha over Atma-nistha, Sri Krsna now conclud
 ' One without attachment for home, has firmness of mind opposite self, is same in honour and dishonour and filled with devotion to Me, he is dear to Me.
 
 As stated in text 2, the Lord concludes after propounding the superiority of Bhakti-nishta over Atma-nishta (18, 19).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ई आत्मनिष्ठनिगिंत भक्तियोगनिष्ठन श्रेष्ठतॆयन्नु प्रतिपादिसुवनागि उपक्रम माडिदुदक्कनुगुणवागि उपसंहार माडुत्तानॆ.
+
+**विवरणम्**
+
+ई अध्यायद आरंभदल्लि अक्षरनिष्ठनिगिंतलू भक्तियोग निष्ठनु श्रेष्ठनॆंदु हेळलायितु. भक्तियोगक्कॆ अशक्तनादवन प्रसंगदल्लि अक्षरयोग परंपरॆयागि भक्तियोगक्कॆ साधनवॆंदु हेळि आ अक्षर योगक्कॆ अपेक्षितवाद गुणगळन्नु हेळलायितु. अध्यायद आरंभदल्लि केळलाद प्रश्नॆगॆ निरूपिसिद उत्तरवन्नु ईग कॊनॆयल्लि हेळुत्तारॆ.
+
+‘यथोपक्रमं’ - ‘मय्यावेश्य मनो ये मां’(गी. १२-२) ऎंदु हेळिद श्लोकद अर्थवन्ने ई श्लोकदल्लि हेळिदॆ ऎंब अभिप्रायदिंद हीगॆ हेळिदॆ.
 </details>
 </details>
 </details>

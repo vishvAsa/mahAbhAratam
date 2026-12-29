@@ -105,7 +105,7 @@ But that knowledge which clings to a 'single type of act' as what ought to be do
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.22 18.22
+Sloka 18.22
 
 तु But एकस्मिन् कार्ये in a lowly act कॄत्स्नवत् as though it is everything अहेतुकं सक्तम् got involved without proper reason अतत्त्वार्थवत् is about unreal objects अल्पं has very meager fruits तत् such knowledge तामसम् उदाहृतम् is said to be taamasa. यत् तु – ज्ञानम्, एकस्मिन् कार्ये - एकस्मिन् कर्तव्ये कर्मणि प्रेतभूतगणाद्याराधनरूपे अत्यल्पफले कृत्स्नफलवत् सक्तम्, अहेतुकं - वस्तुतः अकृत्स्नफलवत्तया तथाविधसङ्गहेतुरहितम्, अतत्त्वार्थवत् - पूर्ववद् एव आत्मनि पृथक्त्वादियुक्ततया मिथ्याभूतार्थविषयम्, अत्यल्पफलं च प्रेतभूताद्याराधन विषयत्वाद् अल्पं च, तद् ज्ञानं तामसम् उदाहृतम् ।  
 यत् तु – ज्ञानम्, But that knowledge which is attached to or clings to, ich is attached to or clings to,
@@ -135,7 +135,6 @@ Mula sloka has कार्ये सक्तम् – the word कार्�
 पूर्ववदेव in bhashya means रजसवत् – just like raajasa jnaana told earlier. It was told earlier सत्त्वात् सञ्जायते ज्ञानम् (14-17) – that means raajasa and taamasa are अज्ञानs compared to saatvika. That was also told as अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् । एतत् ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा (13-11). अतत्त्वार्थवत् - पूर्ववद् एव आत्मनि पृथक्त्वादियुक्ततया मिथ्याभूतार्थविषयम्, अत्यल्पफलं च प्रेतभूताद्याराधन विषयत्वाद् अल्पं च, तद् ज्ञानं तामसम् उदाहृतम् ।
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -156,6 +155,21 @@ Sloka
 **Gita Meaning:** taj jnaanam living entities know that knowledge to
 
 But that knowledge yielding meagre fruits through worship (clinging to a single act) of evil spirits and ghosts; 'that act not founded on any reason for having attachment', based on false beliefs like viewing differences in Aathman and therefore untrue; of no relevance since it yields poor results - knowledge of this type, therefore, is called Taamasika (22).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(तु) आदरॆ(एकस्मिन्‌कार्ये) अल्पवाद ऒंदु कार्यदल्लि(कृत्स्न वत्) अदे ऎल्लवू आद हागॆ (अहेतुकं) युक्तवाद कारणविल्लदॆ(सक्तं) सक्तवादुदू(अतत्वार्थवत्) तत्त्ववल्लद विषयवन्नु कुरितद्दू(अल्पं) अत्यल्प फलवुळ्ळुदू आद(तत्) आ ज्ञानवु(तामसं उदाहृतं) तामसज्ञानवॆंदु हेळल्पट्टिदॆ.
+
+‘यत्तु’ - ऎंदरॆ याव ज्ञानवु ‘एकस्मिन्‌कार्ये’ - ऎंदरॆ अत्यल्पफलवुळ्ळुदू प्रेत भूतगणगळे मॊदलादवुगळ आराधनरूपवाद ऒंदु कर्तव्य कर्मदल्लि कृत्स्नफलसाधकवाद कर्मवो ऎंबंतॆ सक्तवागिरुवुदो, ‘अहेतुकम्’ - ऎंदरॆ वस्तुतः आ कर्मवु अकृत्स्नवाद फलक्कॆ कारणवागिरुवुदरिंद आ रीतिय संगक्कॆ कारणविल्लवो, ‘अतत्वार्थवत्’ - ऎंदरॆ हिंदॆ हेळिदंतॆ आत्मनल्लि इल्लदिरुव पृथक्त्व मॊदलादवुगळन्नु तिळियुवुदरिंद मिथ्याभूतवाद फृथक्त्ववन्नु विषयवन्नागि हॊंदिदॆयो, अत्यल्प फलवुळ्ळदू प्रेत, भूत मॊदलादवुगळ आराधन विषयवादुदरिंद अल्पवू आगिरुवुदो आ ज्ञानवु तामस ऎंदु हेळल्पट्टिदॆ.
+
+**विवरणम्**
+
+‘कार्ये’ - इल्लि कार्य शब्द उत्पत्ति मात्रवन्नु हेळुवुदिल्ल. इदु स्वकर्तव्य विषयवादुदु.
+
+‘एकस्मिन्’ - एक शब्दवु फलद्वारा परिमितवादुदन्नु हेळुत्तदॆ. इदरिंद अदु संगक्कॆ अनर्हवॆंदु हेळिदंतायितु. अल्प फलक्कॆ कारण हिंदॆ हेळिदंतॆ परिमितवाद शक्ति उळ्ळवर आराधनॆ.
+
+‘पूर्ववदेव’ - हिंदॆ हेळिद राजस ज्ञानदंतॆ ऎंदु अर्थ.
 </details>
 </details>
 
@@ -185,6 +199,15 @@ After having thus classified the threefold division of knowledge relating to wor
 
 **Notes:**  
 881. When work is looked upon as a substantive with attributes, the performer of the work becomes an attribute of the work The division of the work made in the three previous stansas refers to the ways in which the performers of work are regarded by various kinds of agents with varied kinds of knowledge.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+हीगॆ माडल्पडबेकाद कर्मवन्नु कुरित ज्ञानदल्लि कर्माधिकारद वेळॆयल्लि अधिकारिय अंशदिंद बरुव सत्वादिगुणगळ कारण आद मूरु बगॆयन्नु हेळि अनुष्ठिसल्पडुव कर्मद गुणमूलवाद त्रैविध्यवन्नु हेळुत्तारॆ.
+
+**विवरणम्**
+
+‘अधिकार्यंशेन’ - ‘अविभक्तत्व’, ‘विभक्तत्व’ मॊदलादवुगळिंद विशेषितवाद कर्माधिकारिय स्वरूपानुसंधानदिंद ऎंदर्थ. विशिष्टवाद कर्मदल्लि विशेषणभूतवागिरुव अधिकारिय अंशत्ववन्नु हेळलायितु.
 </details>
 </details>
 </details>

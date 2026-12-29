@@ -68,14 +68,13 @@ This denotes the world of the manes etc., described by the term 'starting with s
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.25 8.25
+Sloka 8.25
 
 धूमः Dhuma, रात्रिः raatri, तथा कृष्णः and Krishna paksha षण्मासा दक्षिणायनं six months of dakshinaayana चान्द्रमसं ज्योतिः the brightness of moon, one who departs in this path तत्र प्राप्य having reached there योगी निवर्तते that Yogi comes back. एतत् च धूमादिमार्गस्थपितृलोकादेः प्रदर्शनम् । अत्र योगि शब्दः पुण्यकर्मसम्बन्धिविषयः ।
 
 This is also indicative of पितृलोक etc that are present in the path starting with Dhuma or
 
 धूमादिमार्ग. The word. The word योगी here means one who is associated with meritorious deeds.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -97,6 +96,17 @@ Here the word, 'yog', relates to one who is connected with good deeds.
 **Gita Meaning:** The other path is ruled by gods of smoke, night, dark night, and six months of dakshinaayana / sun's southward course; The yogin set on this path returns.
 
 [[२६-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(धूमः) धूम,(रात्रिः) रात्रि(तथाकृष्णः) कृष्णपक्ष(षण्मासा दक्षिणायनं) आरु तिंगळुगळन्नुळ्ळ दक्षिणायन(चांद्रमसं ज्योतिः) चंद्रन ज्योतिस्सु इवुगळ मार्गवागि होदवनु(तत्रप्राप्य) अल्लि होगि सेरिदवनागि(योगी) योगियु(निवर्तते) मत्तॆ हिंदिरुगुत्तानॆ.
+
+इदादरो धूमादि मार्गदल्लिरुव पितृलोकवे मॊदलादवुगळिगॆ उपलक्षणवागिदॆ. इल्लि ‘योगि’ ऎंब शब्दवु पुण्यकर्मद संबंधवुळ्ळवनन्नु कुरितद्दागिदॆ.
+
+**विवरणम्**
+
+‘पितृलोकादेः’ - इल्लि ‘आदि’ ऎंबुवुदरिंद आकाश, चंद्र ऎंब इवरन्नु सूचिसिदॆ. ‘योगिनः’ योगिगळिगॆ धूमादि मार्गवन्नू पुनरावृत्तियन्नू हेगॆ हेळबहुदु ऎंदरॆ - ‘इल्लि योग ऎंब शब्द ‘उपाय मात्र’वन्नु हेळुत्तदॆ. अथवा संबंध मातन्नु हेळुत्तदॆ. धूमादि मार्गवॆंदु हेळिरुवुदरिंदले पुण्यकर्म स्वरूप संबंधद विशेषवु सिद्धिसुत्तदॆ ऎंब भाव. ‘अथये इमे ग्रामे इष्टापूर्तदत्तमित्युपासते ते धूमं अभिसंभवंति, धूमाद्रात्रिं, रात्रेरपरपक्षं, अपरपक्षात् यान् षड्‌दक्षिणैतिमासान् तान्नते संवत्सर मभिप्राप्नुवंति | मासेभ्यः पितृलोकं पितृलोकात् आकाशं आकाशाच्चंद्रमसमेव सोमोराजा तद्देवानामन्नं तं देवा भक्षयंति’(छां. ५-१०-३,४) ऎंब श्रुतिय उपबृंहणवागिदॆ इदु.
 </details>
 </details>
 
@@ -150,6 +160,7 @@ Sloka
 **Notes:**  
 409 The devayana, the path of the gods, is described in the Vedas and Upanishads as the path by which departing souls travel to attain the hoaven of their salvation The Chandogya text (V 10 1) quoted in the commentary to verse 22 above, doscribes the path in some detail. Laght is first reached on this path by the departing soul The day, the fortnight of the waxing moon, the six months of the northern progress of the sun, the year, the sun, the moon and lightning are further stages in the journey The person of the lightning, who is supramundane, then leads the soul to the Brahman The pur-yana or the path of the manes is taken by those souls which are to be reborn They first reach smoke, and thence they pass on to night, the fortnight of the waning moon and the six months of the southern progress of the sun They do not reach the year, or the stages subsequent thereto men. tioned in connection with the deva-yona But from the months they proceed to the world of the manes, the skyey expanse and the moon As verses 24 and 25 are meant to describe the paths by which emanci- pated and bound souls depart, it is pointed out that time' there has the implied meaning of path' The several stages in these paths are taken to be presided over by deities connected with particular periods of time See 8 B (IV 3. 1-5) Originally regarded as the paths by which souls dying at propitious and unpropitious times travelled the deva-yana and pur-yana appear later to have come to stand for two different ideals of ethics, one leading through dis- interested deeds to salvation, and the other, through interested good works, to recurring births "It is to be noted," says Prof M Rangacharya," that we have to recognise here the superposition of a well-known Vedantic teaching on the old tradition of the deva-yana and the pur-yana" (LG II. p. 165). For an interesting theory about the two paths, see B. G Tilak's The Archic Home in the Vedas.
 </details>
+
 </details>
 </details>
 

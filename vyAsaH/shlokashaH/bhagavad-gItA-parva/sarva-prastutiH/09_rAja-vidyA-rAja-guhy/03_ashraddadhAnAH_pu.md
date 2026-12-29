@@ -61,6 +61,11 @@ title = "03 अश्रद्दधानाः पुरुषा"
 
 हे परन्तद - ओ शत्रुगळन्नु तपिसुवहागॆ माडुव अर्जुनने, अस्य - नानु हिन्दॆ तिळिसिद अतिशय महिमॆयुळ्ळ, धरस्य - निष्क्रियस साधनभूतवाद उपासनद विषयद, अश्रद्दधानाः पुरुषा - श्रद्धॆ इल्लद उपासकरु, मां नन्नन्नु, आप्राप्य - हॊन्ददॆ, मृत्युसंसारवर्त्मनि - मृत्यु रूपवागि सर्व विध केशगळिगॆ आकरवाद संसार मार्गदल्लि, निवर - हिन्तिरुगुत्तारॆ, ऎन्दरॆ नन्नन्नु हॊन्दबेकॆन्दु यत्निसिदरू, नन्नन्नु हॊन्दुवदन्नु बिट्टु, पुनः संसारदल्ले बिद्दु नरळुवहागॆ माडिकॊळ्ळुत्तारॆम्ब भाववु. ई साद्योपाय वेनो महत्तादुदु ऎम्बुदु निनगॆ तिळियुवदु, आदरॆ अदरल्लि श्रद्धॆयन्नु मात्र त्यजिसबेडवॆन्दु परम कृपया हेळिदन्तायितु. बेकाद ज्ञानवन्नु हॊन्दि, कर्मयोगादिगळन्ननुष्ठिसि, परभक्तियिन्द कूडिद उपासनवन्नु कैकॊण्डु, निरतिशय सुखवन्नु हॊन्दुव योग्यतॆयन्नु हॊन्दिद्दरू, श्रद्धॆ यॊन्दिल्लदॆ हिडिदुदन्नु बिट्टु हिन्तिरुगि पुनः दुःखगळिन्द केश पडुव बन्धकवाद संसार पथक्केनॆ बन्दु बीळुवदु तुम्बा शोचनीयविषयवॆम्ब भाववु. नीनु परन्तपनु बहिश्यत्रुगळनॆल्ला निग्रहिसुव सामर्थ्यवुळ्ळवनु. आदरॆ ईग बेकागिरुव श्रद्धा विरोधिगळाद अन्तश्यतुगळन्नु निग्रहिसुवदु अत्यावश्यक वॆम्ब अभिप्रायदिन्द हे परन्तप वॆम्ब सम्बोधनॆयु
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(परंतप) शत्रुगळन्नु तपिसुवंतॆ माडुव अर्जुनने,(अस्य धर्मस्य) ई उपासनॆय विषयदल्लि(अश्रद्दधानाः पुरुषाः) श्रद्धॆ इल्लद जनरु(मां अप्राप्य) नन्नन्नु हॊंददॆ (मृत्यु संसारवर्त्मनि) मृत्यु रूपवाद संसार मार्गदल्लि(निवर्तंते) हिंतिरुगुत्तारॆ.
+</details>
 </details>
 
 **अस्य** उपासनाख्यस्य **धर्मस्य** निरतिशय-प्रिय-मद्-विषयतया  
@@ -104,11 +109,9 @@ title = "03 अश्रद्दधानाः पुरुषा"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.3 9.3
+Sloka 9.3
 
-परंतप Hey Arjuna, अस्य धर्मस्य अश्रद्दधानाः पुरुषाः people who do not have faith in this upasana माम् अप्राप्य मृत्युसंसारवर्त्मनि निवर्तन्ते return to Samsara which is of the form of death without attaining
-
-ME.
+परंतप Hey Arjuna, अस्य धर्मस्य अश्रद्दधानाः पुरुषाः people who do not have faith in this upasana माम् अप्राप्य मृत्युसंसारवर्त्मनि निवर्तन्ते return to Samsara which is of the form of death without attaining ME.
 
 Inspite of being eligible to practice this Upasana which is most enjoyable due to being about ME who is most dear and it is a means to attain ME who is परमनिःश्रेयस्, utmost benefit, it never perishes, such upasana even though people who are eligible to perform this if they do not have any urgency with faith to perform this bhakti, they largely remain in samsara which is of the form of death. Oh, it is so very surprising!
 
@@ -118,7 +121,6 @@ As told in previous sloka, here also it is told that one cannot attain liberatio
 Inspite of having the capability and eligibility to perform this Upasana, those who show no urgency in practicing this get caught in samsara only is the bhava. Having known that by its very nature as well as by means the fruits it begets, that it is easy to perform, that it is the most desirable thing for all – निरतिशयपुरुषार्थ and having known that its performance itself showers joy on the seeker, if people do not take it up, it is very surprising.
 
 They also know that संसार is अपुरुषार्थ of the highest order and still they do everything to get caught in it with great liking and seeing this Bhagavan is surprised is the bhava.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -146,6 +148,23 @@ Persons who have no faith in this dharma, O Arjuna (Parantapa), persist, without
 The Lord emphasizes the all-important 'faith' without which such of those who become suitable for practice of this Dharma which having Me as goal is immensely dear being means to attain Me, will slide back to samsaara.
 
 The Lord, calling it strange, says that it is caused by the evil Karma.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+अत्यतिशयवागि प्रियनाद नन्नन्नु कुरितद्दादुदरिंद तानू निरतिशय सुखरूपवागिरुवुदू, परम निश्श्रेयसरूपवाद नन्न प्राप्तिगॆ साधनवागिरुवुदू, ऎंदू क्षयवन्नु हॊंददिरुवुदू आद ई
+
+उपासनॆयॆंब धर्मवन्नु अनुष्ठान माडलु योग्यवाद दॆशॆयन्नु हॊंदियू, ‘अश्रद्दधानाः’ ऎंदरॆ विश्वासपूर्वकवागिरुव त्वरॆ इल्लद पुरुषरु नन्नन्नु हॊंददॆ मृत्युरूपवाद संसार मार्गदल्लिये अधिकवागि इरुत्तारॆ. अहह! इदु महत्तरवाद आश्चर्य!
+
+**विवरणम्**
+
+हिंदिन श्लोकदल्लि हेळिदंतॆ परम धर्मरूपवाद ई उपासनॆय ज्ञान मत्तु अनुष्ठानविल्लदॆ होदरॆ मोक्षवु सिद्धिसुवुदिल्लवॆंदु ई श्लोकदल्लि तिळिसुत्तारॆ. निरतिशय सुखरूपवाद इदन्नु ऎल्लरू एकॆ अनुष्ठिसुवुदिल्लवॆंबुदक्कॆ कारणवन्नू इल्लि तोरिद्दारॆ.
+
+‘अस्य’ - ऎंदरॆ ‘हिंदिन ऎरडु श्लोकगळल्लि हेळिद सुखरूपत्वादिगळन्नुळ्ळ ई उपासनॆय’ ऎंब भाव. ई उपासनॆयन्नु अनुष्ठिसुव योग्यतॆयन्नु हॊंदिद्दरू इंथदरल्लि श्रद्धॆ इल्लदवरु संसारद बंधक्कॆ गुरियागुत्तारॆ. स्वरूपदिंदलू फलद कारणदिंदलू निरतिशयवाद पुरुषार्थवन्नु अरितवरागियू, उपासनॆयु सुकरवॆंदु तिळिदू आ उपासनॆयन्नु माडदॆ बिडुवुदु आश्चर्यकर. पुरुषार्थगळल्लि तारतम्यवन्नरितवरू सह अत्यंतवागि अपुरुषार्थवाद संसारवन्नु आदरदिंद सेविसुवरल्ला ऎंदु परमात्मनु विस्मयाविष्टनागिद्दानॆ.
+
+‘अहो’ - दुष्कर्मद प्रभाव ऎष्टु आश्चर्यतमवादुदु ऎंब भाव.
+
+‘परंतप’ बहिश्यत्रुगळन्नु निग्रहिसुव सामर्थ्य उळ्ळवनु. आदरॆ अश्रद्धॆगॆ कारणवाद आंतरशत्रुगळन्नू ईग निग्रहिसबेकागिदॆ.
 </details>
 </details>
 
@@ -215,6 +234,15 @@ Listen then to the inconceivable glory of Myself, who am the goal tobe attained:
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Then the Lord goes on to talk about 'His inconceivable glory', the final goal (3).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ऎल्लरू उपासनॆयिंद पडॆदुकॊळ्ळबेकाद नन्न चिंतिसुवुदक्कू शक्यवल्लद महिमॆयन्नादरू केळु-
+
+**विवरणम्**
+
+ई अध्यायद प्रधानवाद अर्थ भगवंतनन्नु पडॆदुकॊळ्ळलु उपायवाद उपासनॆय महिमॆ. अदर महिमॆयन्नु इदुवरॆगॆ हेळलायितु. प्राप्यनाद भगवंतन महिमॆयन्नु हेळुवुदर मूलक प्रापकवाद उपासनॆय महिमॆयन्नु दृढपडिसुत्तारॆ. इदन्नरितरॆ निन्न श्रद्धॆ इन्नू दृढवागि वृद्धि हॊंदुत्तदॆ ऎंब भाव.
 </details>
 </details>
 </details>

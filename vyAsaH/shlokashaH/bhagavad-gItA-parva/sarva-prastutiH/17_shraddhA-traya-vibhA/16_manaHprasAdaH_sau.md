@@ -60,7 +60,7 @@ Serenity of mind, viz., absence of wrath etc., practice of benevolence, viz., th
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.16 17.16
+Sloka 17.16
 
 मनःप्रसादः Pleasantness of mind सौम्यत्वं celebrating others gains मौनम् controlling speech through mind आत्मविनिग्रहः focusing the mind on the object of meditation भावसंशुद्धिः purity of thoughts and emotions इत्येतत् all these मानसं तप उच्यते are said to be tapas related to the mind. मनः प्रसादः - मनसः क्रोधादिरहितत्वम्, सौम्यत्वं - मनसः परेषाम् अभ्युदयप्रावण्यम्, मौनं - मनसा वाक्प्रवृत्तिनियमनम्, आत्मविनिग्रहः - मनोवृत्तेः ध्येयविषये अवस्थापनम्, भावसंशुद्धिः - आत्मव्य तिरिक्तविषयचिन्तारहितत्वम् आत्मव्य तिरिक्तविषयचिन्तारहितत्वम्, एतत् मानसं तपः ।
 
@@ -71,7 +71,6 @@ Pleaseantness of mind leaseantness of mind – means absence of anger etc, saumy
 By सौम्यत्वम् - Associating the mind with good thoughts about others is told. In Yoga also सन्तोष is told as a quality needed for Yogis and that is feeling elated on seeing others prosper. In Vishnu Purana – Maitreya asks Paraashara – what should one do in order not to get into the clutches of Yama. Shri Parashara says this was taught to Nakula by Bhishma and I will tell you the same. Then he describes the discusson between Yama and his kinkaras – the famous sloka स् वपुरुषमभिवीक्ष्य पाशहस्तं वदति यमः किल तस्य कर्णमूले । परिहर मधुसूदनप्रपन्नान् प्रभुरहं अन्यनृणामवैष्णवानाम् । -
 
 Yama says secretly in his ears that he is the lord of only those who are not Vishnu bhaktas and asks his kinkara not to go near Vishnu bhaktas etc. In the dialogue between Yama and his kinkara, Yama explains the signs of a Vishnu bhakta which is wonderful – सममतिरात्मसुहृत्विपक्षपक्षे etc. and विमलमतिरमत्सरः प्रशान्तः शुचिचरितः अखिलसत्त्वमित्रभूतः, प्रियहितवचनः अस्तमानमायो वसति सदा हृदि तस्य वासुदेवः and so on. There is a sloka which Swamy Deshikan quotes here in this context – वसति हृदि सनातने च तस्मिन् भवति पुमान् जगतोऽस्य सौम्यरूपः - such a person is pleasing in his form also to the world. That kind of आकरसौम्यत्व is the result of मनःसौम्यत्व. मौन – isa said to be मानसतपस् because it involves also the mind. आत्मविनिग्रहः - Preventing the mind from wandering about अप्राप्तविषयs – those which should not be thought of and establishing it intently in the object of meditation.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -86,6 +85,11 @@ Yama says secretly in his ears that he is the lord of only those who are not Vis
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Coolness of mind, benevolence, gravity (mental), self control and purity of mind - these form the austerity of the mind.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(मनःप्रसादः) मनस्सिन प्रसन्नतॆ,(सौम्यत्वं) इतरर अभ्यु दयदल्लि संतोषिसुवुदु,(मौनं) वाक्किनप्रवृत्तियन्नु मनस्सिनिंद तडॆयुवुदु(आत्मविनिग्रहः) ध्यान माडबेकाद विषयदल्लि मनस्सन्नु नॆलॆ निल्लिसुवुदु,(भाव संशुद्धिः) मनस्सिन भावगळ परिशुद्धतॆ,(इत्येतत्) इवे मॊदलादवु(मानसं तपः उच्यते) मनस्संबंधवाद तपस्सॆंदु हेळल्पडुत्तदॆ.
 </details>
 </details>
 
@@ -179,6 +183,17 @@ Sloka
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 भावसंशुद्धि ऎन्दरॆ आत्मव्यतिरिक्त विषयदल्लि चिन्नाविल्लोदिरोणवु; एतत्-इष्टु लक्षणवुळ्ळदुदु, मानसं तप उच ते-मनस्सिन तपस्सु ऎन्दु हेळल्पडुत्तदॆ. भावसंशुद्धिः ऎम्बल्लि भावशब्दवु अभिप्रायवन्नु कुरितु हेळुत्तदॆ. मुन्दॆ १८नॆय अध्यायद १४, १५नॆय श्लोकगळल्लि ऒन्दु काव्यरूप प्रवृत्तिगॆ शरीरवाल्मनस्सॆल्ला बेकागिरुवाग तपस्सु शारीरवॆन्दू वाह्मयवॆन्दू मानसवॆन्दू माडिद विभागद अभिप्रायवेनु? ऎन्दरॆ, ऎल्लवू ऒट्टिगॆ आवश्यकवागिद्दरू आया लक्षणगळु प्राधान्यदिन्द शरीरवात्मनस्सुगळिगॆ सेरिदवु ऎन्दु विभजिसि हेळु वदक्कागि मात्रवे विना अन्यथा अल्लवु. यन्मनसाध्यायते तद्वाचा वदति तक्करणा करोति ऎम्ब प्रमाणवे मेलिन अभिप्रायवन्नु समर्थिसु तदॆ. मुन्दिन श्लोकदल्लि ई अभिप्रायवन्नु मनस्सिनल्लिये त्रिविधं तपः ऎन्दु शरीरवात्मन सम्बन्धि तपस्सुगळु ऒट्टिगॆ हेळल्पट्टवु.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘मनःप्रसादः’ - ऎंदरॆ मनस्सिनल्लि क्रोधादिगळिल्लदिरुविकॆ, ‘सौम्यत्वं’ - ऎंदरॆ इतररिगॆ अभ्युदयवुंटागुवुदरल्लि प्रवणतॆ, ‘मौनं’ - ऎंदरॆ मनस्सिनिंद वाक्किन व्यापारवन्नु तडॆयुविकॆ, ‘आत्मविनिग्रहः’ - ऎंदरॆ धैयवाद विषयदल्लि मनस्सन्नु नॆलॆ निल्लिसुवुदु, ‘भावसंशुद्धिः’ - ऎंदरॆ आत्मनिगिंत बेरॆयाद विषयदल्लि चिंतॆ इल्लदिरुवुदु- इदु मानसवाद तपस्सु.
+
+**विवरणम्**
+
+‘मनःप्रसाद’ मत्तु ‘सौम्यत्वं’ ऎंब इवॆरडरिंद इतरर विषयदल्लि अहिताभिप्रायरूपवाद कालुष्यद निवृत्तियन्नू हिताभिप्राय योगवन्नू हेळलागिदॆ. ‘वसति हृदि सनातने च तस्मिन् भवति पुमान् जगतोऽस्य सौम्यरूपः’ ऎंदु हेळिदंतॆ ‘आकार सौम्यत्ववू’ ‘मनः सौम्यत्व’द फलवागिदॆ. ‘मौन’वु मानस तपस्सु ऎंदु हेळिरुवुदक्कॆ मनोव्यापारपूर्वकवागिरुवुदु कारण.
+
+‘आत्मविनिग्रहः’ - अप्राप्तवाद विषयवन्नु निवारिसुवुदु ऎंदरॆ प्राप्तवाद विषयदल्लि एकाग्रतॆयन्नु हॊंदुवुदे आगिदॆ ऎंब अभिप्रायदिंद ‘ध्येय विषयदल्लि अवस्थान’ ऎंदु विवरिसलागिदॆ. ‘भाव संशुद्धिः’ - मनः प्रसाद मॊदलादवुगळॊडनॆ हेळिरुवुदरिंद पुनरुक्ति परिहारक्कागि आत्मनिगिंत बेरॆयाद विषयदल्लि चिंतॆ इल्लदिरुवुदु ऎंदु अर्थैसिदॆ. ‘भाव’ ऎंदरॆ अभिप्राय. अदर संशुद्दि ऎंदरॆ समस्तेतर वर्जनं.
 </details>
 </details>
 </details>

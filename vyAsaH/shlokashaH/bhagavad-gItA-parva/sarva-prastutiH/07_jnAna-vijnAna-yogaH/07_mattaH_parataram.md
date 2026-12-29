@@ -67,8 +67,6 @@ title = "07 मत्तः परतरम्"
 
 मत्तः परतरं नान्य नान्यत्किञ्चिदस्ति धनञ्जय । (First half of 7 th thth Sloka)
 
-Sloka)
-
 धनञ्जय Hey Arjuna, मत्तः परतरम् अन्यत् किञ्चित् नास्ति there is nothing superior to ME.
 
 यथा सर्वकारणस्य अपि प्रकृतिद्वयस्य कारणत्वेन सर्वाचेतनवस्तुशेषिणः चेतनस्य अपि शेषित्वेन कारणतया शेषितया च अहं परतरः, तथा था ज्ञानशक्त्यादिगुणयोगेन च अहम् एव परतरः । मत्तः अन्यत् मद्व्यतिरिक्तं ज्ञानबलादिगुणान्तरयोगि किञ्चिद् अपि परतरं न अस्ति ।
@@ -78,7 +76,6 @@ Sloka)
 मत्तः अन्यत् मद्व्यतिरिक्तं ज्ञानबलादिगुणान्तरयोगि किञ्चिद् अपि परतरं न अस्ति - मत्तः अन्यत् – means among s among things other than ME there is nothing which is superior to ME having the qualities of ज्ञान, बल and others.
 
 यथा सर्वकारणस्य अपि प्रकृतिद्वयस्य कारणत्वेन सर्वाचेतनवस्तुशेषिणः चेतनस्य अपि शेषित्वेन कारणतया शेषितया च अहं परतरः, - Sri Krishna says that there is no one who is equal to HIM or superior to HIM. The aspect of निस्समाभ्यधिकत्व which was not told earlier is told here. Being the cause of the two prakrutis परा and अपरा and being their Lord HE is without an equal or superior, in the same way HE is superior to everything else being associated with ज्ञान, शक्ति and such infinite auspicious qualities. The word तथा in the previous sloka continues here and due to that the Lord having the two विभूतिs is shown as an example for HIS being associated with inifinite qualities. The words कारणतया and शेषितया show how HE is superior to all. तथा ज्ञानशक्त्यादिगुणयोगेन च अहम् एव परतरः – The word एव in Bhashya indicates that ‘I am the only one who is सर्वश्रेष्ठ’ meaning just as there is no one superior to ME, there is no one equal to ME also.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -107,6 +104,21 @@ Sloka)
 **Gita Meaning:** There is nothing superior to Me, Arjuna. Everthing rests upon Me as beads are strung on thread.
 
 O Partha, I am the original seed of all beings, I am the intelligence of the intelligent and the glory of the glorious.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(सूत्रे) दारदल्लि(मणिगणा इव) पोणिसिद मणिगळ हागॆ(इदं सर्वं) इदॆल्लवू(मयि) नन्नल्लि(प्रोतं) आश्रय हॊंदिवॆ.
+
+जगत्तिन समस्त वस्तुगळिगू कारणवागिरुव परापर प्रकृतिगळॆरडक्कू कारणवागिरुवुदरिंद, समस्तवाद अचेतन वस्तुविगॆ शेषियागिरुव चेतननिगू शेषियागिरुवुदरिंद, ऎल्लक्कू कारणवागिरुवुदरिंदलू शेषियागिरुवुदरिंदलू नानु हेगॆ परतरनो हागॆये ज्ञान, शक्ति मॊदलाद गुणगळ योगदिंदलू नाने परतरनु. ‘मत्तः अन्यत्’ - ऎंदरॆ ननगिंत बेरॆयागिरुव वस्तुगळल्लि ज्ञान, बल मॊदलाद गुणांतरगळन्नुळ्ळ ननगिंत परतरवागिरुव वस्तु यावुदू इल्ल.
+
+**विवरणम्**
+
+तनगॆ यारू अधिकरू इल्ल, समरू इल्ल ऎंबुदन्नु ई श्लोकदल्लि तिळिसिद्दानॆ श्रीकृष्ण. मॊदलु उपदेश माडदॆ इरुव निस्समाभ्यधिकत्ववन्नु इल्लि हेळिदॆ. परापर प्रकृतिगळिगॆ तानु कारणनागि, शेषियागि निस्समाभ्यधिकनागिरुवंतॆ ज्ञानशक्यादि अनंतगुणयोगदिंदलू परतरनागिद्दानॆ. हिंदिन श्लोकदल्लिरुव ‘तथा’ ऎंबुदु इल्लि अनुषक्तवागिदॆ. अदरिंद अनंत गुणयोगक्कॆ अनंत महा विभूति योगवन्नु दृष्टांतवन्नागि सूचिसिदॆ. ‘कारणतया शेषितया’ ऎंदु हेळिरुवुदु अवनु हेगॆ परतरनागिरुवनॆंबुदन्नु तोरिसुत्तदॆ.
+
+‘अहमेव परतरः’ - ‘एव’ ऎंदु भाष्यदल्लि हेळिरुवुदु एकॆंदरॆ ‘नानॊब्बने सर्व श्रेष्ठनु’ ऎंदरॆ तनगॆ अधिकरिल्लद हागॆ समरू इल्लवॆंबुदन्नु समर्थिसुवुदक्कागि.
+
+‘ज्ञानबलादिगुणांतरयोगि किंचिदपि’ - इदरिंद चतुर्मुख ब्रह्म, रुद्र, इंद्र मॊदलादवरू, परिशुद्धात्मरुगळू यारू परतररल्लवॆंदु हेळिदंतायितु. नाल्कनॆय श्लोकदिंद हिडिदु ई श्लोकद पूर्ता प्रतिपादिसिरुव अंशगळु हीगिवॆ -(१) निरपेक्ष प्रकृति परिणामवादवु युक्तवल्ल.(२) पुरुषन सान्निध्य मात्रदिंद प्रकृतियु परिणाम हॊंदुवुदॆंबुदु साधुवल्ल. (३) प्रकृति पुरुषरु स्वतंत्ररु, ईश्वरनिगॆ शेषभूतरल्लवॆंब वादवू असारवादुदु.(४) ‘मत्तःपरं’ ऎंबुवुदरिंद त्रिमूर्तिगळिगू अधिकनादवनॊब्बनिरुवनॆंबुदन्नागलि, प्रवाह रूपदल्लि ईश्वररुगळागुवरॆंदागली हेळुव वादगळन्नॆल्ला निराकरिसलागिदॆ.
 </details>
 </details>
 
@@ -199,8 +211,6 @@ The aggregate of all the animate and inanimate things, whether in their causal s
 
 सर्वम् इदं चिदचिद्वस्तुजातं कार्यावस्थं कारणावस्थं च मच्छरीरभूतं सूत्रे मणिगणवत् आत्मतया अवस्थिते मयि प्रोतम् - आश्रितम् - All these collectivity of sentient and non-sentient entities are my body in the causal state ( state (कारणावस्था) and state of effect () and state of effect () and state of effect (कार्यावस्था) and are resting in ME who is the) and are resting in ME who is the आत्मन् just like the bunch of gems in a thread.
 
-thread.
-
 This aspect of the world and the Brahman being present in the आत्म-शरीर भाव or body-soul relationship is well established in the अन्तर्यामि ब्राह्मण and other प्रमाणs such as ‘For whom the earth is the body’, ‘For whom the Self is the body’, ‘This ONE is the innerself of all beings, is opposed everything defiling, HE is the resplendent God, the one non-second Narayana’ and so on.
 
 The second half of this sloka shows that Paramatman is सर्वशरीरि having everything as HIS body by being the support of everything. By this two aspects get established – 1. Though Paramatman is the material cause of everything, HE is not subjected to any change of any nature and 2. Because Paramatman is the support of everything the प्रकृति and पुरुष cannot exist independent of HIM and they exist as HIS inseparable attributes.
@@ -213,7 +223,6 @@ sentients existing in all possible states.
 This is the teachings of the Upanishads which are told here. As said, सर्वोपनिषदो गावः दोग्धा गोपालनन्दनः । पार्थो वत्सः सुधीः भोक्ता दुग्धं गीतामृतं महत् ॥. In Bruhadaranyaka, sage Uddalaka questions Yajnavalkya about the सूत्र and the अन्तर्यामि – वेत्था त्वं तत्सूत्रं येनायं लोकः परश्च लोकः सर्वाणि च भूतानि संदृब्धानि भवन्ति (बृ. 3-7-2, 3)– Do you know that sutra by which this world, the other world and all beings are strung together? Yajnavalkya says वेद वा अहं तत्सूत्रं तं च अन्तर्यामिणम् (बृ. 3-7-5)–
 
 I know that sutra and also the antaryamin you are talking about. Uddalaka then says anyone may simply say I know but tell me what is it that you know. Then he goes about telling वायुर्वै गोतम तत्सूत्रम् (बृ. 3-7-6) and यः पृथिव्यां तिष्ठन् (बृ. 3-7-7) etc. Then Gargi asks Yajnavalkya कस्मिस्तदोतं च प्रोतं च and he goes on telling the paramatma svarupa as supporting everything. Those teaching are found here being told by the Supreme Paramatman, Krishna, Himself directly.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -271,6 +280,23 @@ I am superior to i) all the things in this Universe comprising 'paraapara', (the
 
 No other entity equal or superior to Me exists.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ई ऎल्ल चेतनाचेतन पदार्थगळ समूहवु कार्यावस्थॆयल्लियू हागॆये कारणावस्थॆयल्लियू ननगॆ शरीरवागि, सूत्रदल्लि मणिगणगळंतॆ, आत्मनागिरुव नन्नल्लि प्रोतवागिदॆ - ऎंदरॆ नन्नन्नु आश्रयिसिदॆ. ‘यारिगॆ पृथिवियु शरीरवो’(बृ. ३-७-३), ‘यारिगॆ आत्मवु शरीरवो’ (बृ. ३-७-२२), ‘इवनु ऎल्ल भूतगळिगू अंतरात्मनु, अपहतपाप्मनु. परमव्योमवाद
+
+नारायणनु’(सुबाल. ७) इवे मॊदलाद अंतर्यामि ब्राह्मणवे मॊदलादवुगळ प्रमाणदिंद जगत्तु मत्तु ब्रह्म आत्म शरीर भावदिंद इरुवुदु सिद्धवागिदॆ.
+
+**विवरणम्**
+
+परमात्मनु ऎल्लक्कू आधारवागिरुवुदर मूलक सर्व शरीरियागिद्दानॆ ऎंबुदन्नु ई श्लोकद उत्तरार्ध तिळिसुत्तदॆ. इदरिंद ऎरडु अंशगळु सिद्धवागुत्तवॆ -(१) भगवंतनु सर्वक्कू उपादान कारणनागिद्दरू याव बगॆय विकारक्कू ऒळगागुवुदिल्ल.(२) ऎल्लक्कू भगवंतनु आधारनागिरुवुदरिंद प्रकृति मत्तु पुरुषरु अवनिंद अगलि स्वतंत्रवागिरुत्तिल्ल. अवु अवनिगॆ अपृथक्सिद्ध विशेषणगळागिवॆ.
+
+‘सर्वमिदं’ ऎंदु हेळुवुदरिंद ऎल्ल अवस्थॆगळल्लिरुव ऎल्ल चिदचिद्वस्तुगळन्नू हेळिदंतायितु.
+
+सूत्र-मणिगणद दृष्टांतद बलदिंदलू ‘प्रोतं’ ऎंदू हेळिरुवुदरिंदलू - ‘अनुप्रवेश’ वन्नू, ‘आश्रय आश्रयि भाव’वन्नू इल्लि सूचिसिदॆ. इदरिंद शरीर लक्षणवन्नु सूचिसिदंतायितु. ई अभिप्रायदिंद भाष्यदल्लि ‘मच्छरीरभूतं’ ऎंदु हेळिद्दारॆ. सूत्रदृष्टांतदिंद(१) ऒंदे ऎल्लक्कू आधारवागिदॆ ऎंबुदू,(२) अनुप्रवेशिसुवुदु गूढवागिदॆ ऎंबुदू,(३) आधेयवाद प्रकृत्यादिगळिगॆ अदु अधीनवागिल्लद स्थिति हॊंदिदॆ ऎंबुदू सिद्दवागुत्तदॆ.
+
+सूत्रक्कॆ हेगो हागॆ परमात्मनिगू बहिर्व्याप्ति इल्लवॆंब प्रतीतियन्नु निरकारिसलु ‘प्रोतं’ ऎन्नुवुदक्कॆ ‘आश्रितं’ ऎंदु अर्थ निरूपणॆ माडिदॆ.
+</details>
 </details>
 
 अतः सर्वस्य परम-पुरुष-शरीरत्वेनात्म-भूत-परम-पुरुष-प्रकारत्वात् सर्व-प्रकारः परम-पुरुष एवावस्थित इति सर्वैः शब्दैस् तस्यैवाभिधानम् इति तत्-तत्-सामानाधिकरण्येनाह -- **रसो ऽहम्** इति चतुर्भिः।
@@ -308,6 +334,17 @@ Thus, as everything constitutes the body of the Supreme Person forming only a mo
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 The entire group of (chetana) animate and (achetana) inanimate objects whether in karanaavasthe (causal) or kaaryavasthe (effect) is strung on Me like beads with a thread. They all depend on Me (7).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+आदुदरिंद ऎल्लवू परम पुरुषनिगॆ शरीरवागिरुवुदरिंद, आत्मनाद परम पुरुषनिगॆ अवॆल्लवू प्रकारवागिरुवुदु. आदुदरिंद सर्ववन्नू तन्न प्रकारवन्नागि उळ्ळ परम पुरुषनॊब्बने अवस्थितनागिद्दानॆ. ई कारणदिंद ऎल्ल शब्दगळू अवन अभिधानवे आगिवॆ. आदुदरिंद आया वस्तुगळॊडनॆ सामानाधिकरण्यदिंद अवनन्नु हेळुत्तानॆ.
+
+**विवरणम्**
+
+‘भूमिरापोऽनलो’(गी. ७-४) इत्यादि श्लोकदिंद भेद श्रुतिय अर्थवन्नु विवरिसलायितु. ‘मयिसर्वं’(गी. ७-७) ऎंबुदु घटक श्रुत्यर्थवन्नु हेळुत्तदॆ. इवॆरडन्नू अरितरॆ अवुगळु निर्वहिसुव अभेदश्रुत्यर्थद उपबृंहणवू अवुगळ मूलक सामानाधिकरण्यदिंद हेळुव तात्पर्यगळू स्पष्टवागुत्तवॆ. प्रकारवन्नु हेळुव शब्द प्रकारियल्लि पर्यवसानवागुवुदु. जगत्तॆल्ल परमात्मनिगॆ प्रकार. आदुदरिंद ऎल्ल शब्दगळू मुख्यार्थदल्लि परमात्मनन्ने बोधिसुवुवु.
+
+‘अभिधान’ - मुख्य वृत्तियिंद बोधिसुवुदु.
 </details>
 </details>
 </details>

@@ -120,6 +120,13 @@ Because of its freedom from impurity, it is illuminating Freedom from impurity i
 
 Sattva's nature being pure is luminous; purity is the quality which shows up light and happiness, and is their cause.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(तत्र) आ सत्व, रजस्तमस्सुगळल्लि(सत्त्वं) सत्वगुणवु(निर्मलत्वात्) दोषरहितवागिरुवुदरिंद (प्रकाशकं) पदार्थगळ स्वरूपवन्नु यथार्थवागि प्रकाशपडिसुवंतहुदु.(अनामयं)
+
+रोगरहितवादुदु. आरोग्यक्कॆ कारणवादद्दु.(अनघ) दोषरहितने, आ सत्व गुणवु आदुदरिंद (सुखसंगेन बध्नाति) सुखवन्नुंटुमाडुव संगवुंटागुव हागॆ कट्टि हाकुत्तदॆ.(ज्ञान संगेन) ज्ञानक्कॆ उपयुक्तवाद संगदिंदलू शरीरदल्लिरुव आत्मनन्नु कट्टि हाकुत्तदॆ.
+</details>
 </details>
 
 प्रकाशो वस्तु-याथात्म्यावबोधः।  
@@ -257,8 +264,6 @@ When attachment to knowledge and happiness is born, one engages oneself in secul
 
 ज्ञानसुखयोः सङ्गे हि जाते तत्साधनेषु लौकिकवैदिकेषु प्रवर्तते – Because only when one gets attached to knowledge and happiness, one starts to engage in their means which are लौकिक-वैदिक कार्यs s - wordly and Vedic activities.
 
-activities.
-
 ततः च तत्फलानुभव-साधनभूतासु योनिषु जायते – Because of engaging in such activites, one is born in births which are means to experience those fruits.
 
 इति सत्त्वं सुखज्ञानसङ्गद्वारेण पुरुषं ब᳔ाति ब᳔ाति ब᳔ाति – thus satva binds the purusha through attachment to usha through attachment to happiness and knowledge.
@@ -280,7 +285,6 @@ Swamy Deshika clarifies one doubt here – bhashya says ज्ञानसुख
 Even in respect of Rajas, it is going to be told in next sloka as ता पुण्यपापरूपाः. That is how it is clarified here.
 
 Satva causes knowledge and happiness and also attachment towards them - ज्ञानसुखजननं पुनः अपि तयोः सङ्गजननं च सत्त्वम् इति उक्तं भवति. That is how it binds one. How to increase satva without getting bound is going to be tod later – निवर्तनप्रकार. First how these gunas bind one is being told.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -303,6 +307,21 @@ Satva causes knowledge and happiness and also attachment towards them - ज्�
 Sattva, however, binds one's self because of attachment to happiness and knowledge and Vedic means are used to obtain them.
 
 Sattva therefore generates knowledge and happiness as also attachment to them (6).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+तत्र - ऎंदरॆ सत्वरजस्तमस्सुगळल्लि सत्वद स्वरूपवु इंथदु - दोष रहितवादुदरिंद विषयगळन्नु यथावत्तागि प्रकाशपडिसुवुदु. अनुकूलरूपवाद सुखक्कॆ प्रतिबंधकविल्लदिरुवुदे निर्मलत्व ऎनिसुवुदु. प्रकाश सुखवन्नु उंटुमाडुवुदॊंदन्ने स्वभाववन्नागि हॊंदिरुवुदरिंद प्रकाश सुखक्कॆ कारणभूतवादद्दु ऎंदर्थ. प्रकाशः ऎंदरॆ वस्तुविन याथात्म्यवन्नु तोरिसुव ज्ञान.
+
+अनामयं - ऎंदरॆ रोगरूपवाद कार्यवु यावुदरल्लिल्लवो अदु अनामय ऎन्निसुत्तदॆ. ऎंदरॆ आरोग्यक्कॆ कारणभूतवादुदु ऎंदु अभिप्राय. ई सत्वगुणवु ई आत्मनन्नु सुखसंगदिंदलू ज्ञानसंगदिंदलू कट्टिहाकुत्तदॆ. ऎंदरॆ पुरुषनिगॆ सुखसंगवन्नू ज्ञानसंगवन्नू उंटुमाडुत्तदॆ ऎंदर्थ. ज्ञान मत्तु सुखगळ संगवु उंटादरॆ ताने अवुगळिगॆ साधनगळाद लौकिक मत्तु वैदिक कार्यगळल्लि प्रवर्तिसुत्तानॆ? आ कारणदिंद आया फलगळ अनुभवक्कॆ साधनगळाद जन्मगळल्लि हुट्टुत्तानॆ. हीगॆ सत्वगुणवु सुख मत्तु ज्ञानगळल्लि संगवन्नु उंटुमाडुवुदर मूलक क्षेत्रज्ञनन्नु बंधिसुत्तदॆ. सत्वगुणवु ज्ञान सुखगळन्नु उंटुमाडुवंथाद्दु. मत्तॆ अवुगळल्लि संगवन्नु उंटुमाडतक्कदु ऎंदु हेळिदंतायितु.
+
+**विवरणम्**
+
+‘प्रकाश सुख जननैकांत स्वभावतया’ - निर्मलवागिरुव स्फटिक मणि मॊदलादवुगळु प्रकाशकत्व हॊंदिद्दरू सुखजननत्व हॊंदिल्ल. आवरण स्वभावरहितवाद आकाश, वायु मॊदलादवुगळिगॆ प्रकाशकत्वविल्ल. सत्व मिश्रवाद रजस्सु, तमस्सुगळू भ्रांति बुद्धिविशेषक्कॆ कारणवागिदॆ. प्रकाशकत्व ऎंदरॆ एनु? सत्ववु मात्र एकॆ प्रकाशक? इदक्कॆ उत्तरवागि भाष्यदल्लि ‘वस्तुविन यथात्मज्ञानवु प्रकाश’ ऎंदु हेळिद्दारॆ.
+
+‘अनामयं’ - सत्वक्कॆ आमय प्रसंगवे इल्ल. अदन्नु निषेधिसुवुदु हेगॆ युक्त? ऎंदरॆ भाष्यदल्लि ‘आमयाख्यं कार्यं न विद्यते’ ऎंदु निरूपणॆ माडिद्दारॆ.
+
+‘बंधः’ - ऎंदरॆ कर्मफलवन्नु अनुभविसुवुदक्कागि उंटागुव देह संबंध. अदु कर्म मूलवादद्दु.
 </details>
 </details>
 </details>

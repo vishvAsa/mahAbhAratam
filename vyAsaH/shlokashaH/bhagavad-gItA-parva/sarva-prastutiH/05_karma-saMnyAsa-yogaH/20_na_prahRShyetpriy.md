@@ -71,10 +71,7 @@ The steps are as noted by Swamy Deshika, हर्षोद्वेगनिव
 
 In whichever body and whichever state one is, in that body and state, whatever is exper In whichever body and whichever state one is, in that body and state, whatever is experienced ienced as favourable or unfavourable due to the age old reminiscent impressions, during such times one should not be overjoyed or be agitated. How is it possible not to be under the sway of joy or being agitated? स्थिरबुद्धिः - means स्थिरे आत्मनि बुद्धिः यस्य सः - one whose mind is established in the Self who is steadfast or stable. असंमूढः - संमोह means misconception or delusisisision of the nature on of the nature of perceiving the Self who is stable as identical or one with the body which is not stable. How is even that possible?
 
-ible?
-
 ible? ब्रह्मवित्ब्र ह्मवित् ब्रह्मणिब्र ह्मणि स्थितः - having acquired the knowledge of the nature of the Self through the teachings of a preceptor, being firmly established in the continuous contemplation of such nature of the Self.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -92,6 +89,11 @@ ible? ब्रह्मवित्ब्र ह्मवित् ब्रह
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** That one who knows Brahman (self and is established in it, whose mind is constantly on the self and not deluded by the body consciousness , neither he (20) rejoices on getting what is pleasant nor is perturbed by meeting with the unpleasant.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(प्रियं प्राप्य) प्रियवादुदन्नु हॊंदि(न प्रहृष्येत्) आनंदिसकूडदु;(अप्रियं प्राप्य) अप्रियवादुदन्नु हॊंदि(नोद्विजेत्) दुःखिसकूडदु.(स्थिरबुद्धिः) स्थिरनाद आत्मनल्लि बुद्दि उळ्ळवनागबेकु.(असंमूढः) देहात्म भ्रमॆ इल्लदवनागबेकु.(ब्रह्मवित्) उपदेशदिंद आत्मस्वरूप तिळिदवनागि(ब्रह्मणिस्थितः) आत्मस्वरूपद अनुसंधानदल्लिये नॆलॆ निंतिरबेकु.
 </details>
 </details>
 
@@ -241,14 +243,11 @@ Because the things by themselves are not प्रिय or अप्रिय b
 
 असंमूढः - अस्थिरेण शरीरेण स्थिरम् आत्मानम् एकीकृत्य मोहः संमोहः, तद्रहितः – The उपसर्ग सम् here is in the sense of unity or एकीभाव. Having the misconception that the Self who is immutable is the same as the body which is ever changing. Not having such misconception is असंमूढः. तत् च कथम्? ब्रह्मविद् ब्रह्मणि स्थितः - उपदेशेन ब्रह्मवित् सन् तस्मिन् ब्रह्मणि अभ्यासयुक्तः – How are these possible is answered here. The meaning of ब्रह्मवित् is explained as acquiring knowledge through
 
-the instruction of a preceptor and ब्रह्मणि स्थिति is through अभ्यास and not mere वाक्यार्थज्ञान. So what is ordained (विधि) here is the विशिष्टज्ञान which is of the nature of continuous contemplation – अभ्यासरूप of the knowledge acquired through a preceptor. ब्रह्म is also referring to Individual
-
-Self.
+the instruction of a preceptor and ब्रह्मणि स्थिति is through अभ्यास and not mere वाक्यार्थज्ञान. So what is ordained (विधि) here is the विशिष्टज्ञान which is of the nature of continuous contemplation – अभ्यासरूप of the knowledge acquired through a preceptor. ब्रह्म is also referring to Individual Self.
 
 So what was told ealier विद्याविनयसंपन्ने etc – the knowledge, humility and such qualities or size and form of the body or conduct or occupation and so on are all either related to the प्रकृति (matter) or धर्मभूतज्ञान and not स्वरूपज्ञान. The substantive consciousness of the Self remains same all the time and the svarupa of all selves is equal in the sense that it is ज्ञानाकार and does not undergo any change and so all are equal in their essential nature.
 
 एतद् उक्तं भवति - तत्त्वविदाम् उपदेशेन आत्मयाथात्म्यविद् भूत्वा तत्र एव यतमानो देहात्माभिमानं परित्यज्य स्थिररूपात्मावलोकन-प्रियानुभवे व्यवस्थितः अस्थिरे प्राकृते प्रियाप्रिये प्राप्य हर्षोद्वेगौ न कुर्याद् इति – What was explained so far is summarized in a महावाक्य giving the link of cause-effect among the aspects told. First one acquires the knowledge of the reality of Self through instruction of a preceptor, then keeps contemplating on it and gets rid of the idea of body as the Self and then gets established in the joyous experience of the vision of the Self – such a person should not get joy or grief on account of any pleasant or unpleasant experience related to material things (प्राकृत). The word तत्त्वविदाम् – shows one should acquire the right knowledge about the realities and not get mislead by views which are opposed or outside of those of the Vedas.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -270,6 +269,23 @@ So what was told ealier विद्याविनयसंपन्ने etc 
 Knowing Brahman (self) through teachers, he establishes himself in Brahman with practices for 'winning Brahman'.
 
 In the process, one does not regard the body as the self and experiences joy in the vision of 'constant self' (20).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+तानु ऎंथ देहदल्लि याव अवस्थॆयल्लि इरुवनो अंथ देहदल्लि हागू अवस्थॆयल्लि, प्राचीनवाद कर्मवासनॆय कारण यावुदु प्रियवागुवुदो अथवा यावुदु अप्रियवागुवुदो, अवॆरडू प्राप्तवादाग हर्षवन्नागली उद्वेगवन्नागली हॊंदबारदु. हर्षोद्वेगगळिगॆ वशनागदिरुवुदु हेगॆ साध्य? स्थिरबुद्धिः - ऎंदरॆ स्थिरनाद आत्मनल्लि यावन बुद्दियु नॆलसिरुवुदो अवनु स्थिरबुद्धियु. असमूढः - अस्थिरवाद शरीरदॊडनॆ स्थिरनाद आत्मनन्नु ऒंदु माडि ऒंदे ऎंदु तिळियुव मोह संमोह. अदिल्लदिरुववनु असंमूढ. अदू कूड हेगॆ साध्य? ब्रह्मवित् ब्रह्मणिस्थितः - ऎंदरॆ गुरूपदेशदिंद आत्मस्वरूपज्ञानवन्नु तिळिदवनागि आ आत्मस्वरूपद अनुसंधानदल्लि अभ्यासयुक्तनागुवुदु. इल्लि इष्टु हेळिदंतायितु. तत्त्वज्ञानिगळ उपदेशदिंद आत्मस्वरूपद याथात्म्यवन्नु तिळिदवनागि, अदरल्लिये यत्नशीलनागि, देहात्माभिमानवन्नु बिट्टु स्थिररूपनाद आत्मन अवलोकनवॆंब प्रियानुभवदल्लि व्यवस्थितनागि, अस्थिरवाद प्रकृति संबंधदिंदाद प्रियाप्रियगळन्नु हॊंदिदाग हर्षवन्नागली उद्वेगवन्नागली माडबारदु - ऎंदु.
+
+**विवरणम्**
+
+प्रिय हागू अप्रियगळू अवुगळिंदागुव हर्षोद्वेगगळू देहद हागू आया अवस्थॆगळ उपाधिगळ भेदद कारण उंटागुत्तवॆ ऎंबुदन्नु तोरिसलु - ‘यादृश देहावस्थस्य’ ऎंदु भाष्य.
+
+‘यदवस्थस्य’ - देह मॊदलादवुगळिंदागिरुव ज्ञानसंकोचद अवस्थॆयन्नु इदु कुरितद्दु ऎंदू हेळबहुदु.
+
+प्रियाप्रियगळु ऒदगिदाग अवुगळ कार्यगळाद हर्षोद्वेगगळन्नु बिडुवुदु दुश्यक्य आदुदरिंद इदु हेगॆ साध्य? ई प्रश्नॆगॆ उत्तर ‘स्थिरबुद्धिः’ ऎंबुदु. इल्लि वृधिकरणसमास माडि ‘स्थिरे आत्मनि बुद्धिः’ ऎंदु विवरिसुवुदु हॆच्चु उपयुक्तवॆंदु हागॆ भाष्यदल्लि विवरिसलागिदॆ.
+
+‘असमूढः’ - ‘सम्’ ऎंब उपसर्ग एकीभाववन्नु सूचिसुत्तदॆ. हीगॆ स्थिरबुद्धियू असंमूढनू आगुवुदु हेगॆ साध्यवॆंबुदन्नु ‘ब्रह्मविद् ब्रह्मणिस्थितः’ ऎंबुवुदरिंद विशदीकरिसिद्दारॆ.
+
+‘ब्रह्मवित्‌सन्’ - ऎंदु तत्त्वज्ञानिगळ उपदेशदिंद उंटाद ज्ञानवन्नु उल्लेखिसि ‘ब्रह्मणिस्थितः’ - ऎंबुवुदरिंद अदर अभ्यास रूपवाद विशिष्टवाद विज्ञानवन्नु विधिसिदॆ ऎंबुदन्नु सूचिसलागिदॆ.
 </details>
 </details>
 </details>

@@ -108,9 +108,7 @@ title = "12 ये चैव"
 
 ये चैव सात्विका भावाः All those feelings known as सात्विक भावs which arise due to abundance of satva तामसाश्च and all those feelings which are taamasa तान् मत्त एव इति विद्धि know that all of them are caused by ME. अहं तु तेषु न But I am not in them. ते मयि they are in ME. किं विशिष्य अभिधीयते? सात्त्विकाः राजसाः तामसाः च जगति देहत्वेन इन्द्रियत्वेन भोग्यत्वेन तत्तद्धेतुत्वेन अवस्थिता ये भावाः तान् सर्वान् मत्त एव उत्पन्नान् विद्धि । ते मच्छरीरतया मयि एव अवस्थिता इति च । न तु अहं तेषु - न अहं कदाचिद् अपि तदायत्तस्थितिः, अन्यत्र आत्मायत्तस्थितित्वे अपि शरीरस्य, शरीरेण आत्मनः स्थितौ अपि उपकारो विद्यते, मम तु तैःन कश्चि द् कश्चि द् तथाविध उपकारः; केवल लीला एव प्रयोजनम् इत्यर्थः ।
 
-What is the need to say qualifying each and everything specifically? Being the forms of सात्विक, राजस, तामस being body, being senses, being the sense objects of enjoyment and being the causes of the respective objects, whichever object exists in this world, know that all those object are created by ME. Also know that being my body they are resid are created by ME. Also know that being my body they are residing in ME. ing in ME. न तु अहं तेषु – means I am never in a state dependent on them. With respect to other things however, though the body is under the control of the Self, the Self also has some dependence on the body for existence and that way the body is useful to the Self. But for ME however, there is no such use from them. Mere
-
-Mere लीला is only the benefit.
+What is the need to say qualifying each and everything specifically? Being the forms of सात्विक, राजस, तामस being body, being senses, being the sense objects of enjoyment and being the causes of the respective objects, whichever object exists in this world, know that all those object are created by ME. Also know that being my body they are resid are created by ME. Also know that being my body they are residing in ME. ing in ME. न तु अहं तेषु – means I am never in a state dependent on them. With respect to other things however, though the body is under the control of the Self, the Self also has some dependence on the body for existence and that way the body is useful to the Self. But for ME however, there is no such use from them. Mere लीला is only the benefit.
 
 किं विशिष्य अभिधीयते? - What was told in four slokas starting with रसोऽहमप्सु is concluded here as िं क विशिष्य अभिधीयते. The bhashya तत्तद्धेतुत्वेन indicates that the state of समष्टि is also included in this.
 
@@ -131,7 +129,6 @@ Krishna that HE is the sole efficient and material cause of everything.
 न तु अहं तेषु - न अहं कदाचिद् अपि तदायत्तस्थितिः – This may seem to indicate that HE is not present in them. But that would be against the fact that HE exists everywhere as inner controller or
 
 अन्तर्यामि. So the explanation is नाहं कदाचिदपि तदायत्तस्थितिः.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -154,6 +151,71 @@ Those things which are sättvika, those which are rajasa and those which are tam
 **Gita Meaning:** Know that all states (modes) of being viz Satthva (goodness), Rajas (passion) and Tamas (inactivity) have evolved from Me alone. In one sense I am everything but independent. I am not under the modes of material nature but they are within Me.
 
 Why should it call for special mention?
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(ये चैव सात्विका भावाः) सत्व प्राचुर्यदिंद याव याव सात्विक भावगळिरुवुवो, (तामसाश्च) याव याव तामसभावगळिरुवुवो(तान्) अवुगळॆल्लवन्नू(मत्त एव इति) नन्निंदले
+
+उंटादवॆंदु(विद्दि) तिळि.(अहं तु तेषु न) आदरॆ अवुगळल्लि नानिल्ल.(ते मयि) अवु नन्नल्लिरुवुवु.
+
+ई ऎल्ला विलक्षणवाद भावगळु नन्निंदले उंटागिरुवुवु; ननगे शेषभूतवादवु; ननगॆ शरीरवागिरुवुदरिंद नन्नल्ले इरुवंथवागिवॆ. आदुदरिंद आया प्रकारगळन्नुळ्ळवनागि नाने इरुत्तिरुवॆनु.
+
+**विवरणम्**
+
+इल्लि बरुव ‘रस’ मॊदलाद शब्दगळु लोकदल्लि निष्कर्षक शब्दगळागि बळसलागुत्तवॆ. ‘अप्पु’
+
+मॊदलाद द्रव्यवन्नु उपादानवन्नागि हॊंदिवॆ. आदरू आ रसादिगळु परमात्मनिगॆ शरीरवाद द्रव्यगळ प्रकारगळागिरुवुदरिंद, परमात्मनिगू प्रकारगळागिरुवुदरिंद, अवुगळन्नु परमात्मनॊडनॆ सामानाधिकरण्य माडि प्रयोग माडिदॆ. आदुदरिंद इल्लि अवु निष्कर्षक शब्दगळल्ल. परमात्म वाचकगळे आगिवॆ.
+
+द्रव्यगळल्लि प्रधानवाद रस, गंध मॊदलादवुगळिगू परमात्मने प्रकारि आगिरुवुदरिंद ‘अहं’ ऎंदु प्रयोग माडिदॆ. द्रव्यगळु हेगॆ भगवंतनिगॆ प्रकारगळो हागॆये आ द्रव्यगळ प्रकारगळू अवनिगॆ प्रकारगळागिवॆ. प्रभा- तनगॆ आश्रयवागिरुव द्रव्यक्किंत बेरॆयागिरुवुदू हरडुव तेजस्सन्नुळ्ळुदू आद द्रव्यविशेष. चंद्र सूर्यरु जगदुपकारकरागिरुवुदु प्रभॆयिंदले आद कारण आ प्रभॆयन्नु प्रधानवन्नागि उळ्ळवरागिद्दारॆ.
+
+‘पौरुषं’ कॆलवरु पुरुष बुद्धि ऎन्नुत्तारॆ. संतान परंपरॆगॆ हेतु भूतवाद रेतस्सु ऎंदु मत्तितररु हेळुत्तारॆ. अथवा पौरुषवॆंदरॆ सामर्थ्य; कर्तृत्वशक्ति.
+
+‘नृपु’ ऎंदरॆ जीवरुगळल्लि ऎंब भाव.
+
+‘पुण्योगंधः’ - तुलसी मॊदलादवुगळ गंध; सुरभिगंध मात्रवागबहुदु.
+
+‘विभावसुः’ इल्लि अग्नि ऎंदु इदर अर्थ. अल्लिरुव तेजस्सॆंदरॆ दाहकशक्ति.
+
+‘जीवनं’ - प्राणनं, प्राणस्थिति हेतु.
+
+‘सर्वभूतानां सनातनं बीजं’ - इदु प्रकृति तत्त्व. अथवा बीजशब्द उपादानत्ववॆंबुव स्वभाववन्नु हेळबहुदु.
+
+‘बुद्धिः’ - अध्यवसाय. अथवा ज्ञानमात्रवागबहुदु.
+
+‘तेजः’ - अनभिभवनीयत्व अथवा पराभिभव सामर्थ्य.
+
+‘बलं’- धारणादिशक्तिः | बलवु कामरागगळिगॆ वशवादाग परपीडादिगळ कारणवागुत्तदॆ. आदुदरिंद धर्मोपयुक्तवाद शरीरादिधारण मात्रवन्नु कुरितद्दॆंदु सूचिसलु ‘कामरागविवर्जितं’ ऎंदु विशेषिसिदॆ.
+
+‘राग’ - इच्छॆ. ‘कामः’ इच्छॆय काष्ठाप्राप्तदशॆ.
+
+‘भूतेषु’ - देव मनुष्यादिरूपगळल्लिरुव जंतुगळल्लि.
+
+‘धर्माविरुद्धः कामः’ - तन्न पत्नियल्लि प्रीति मॊदलादवु.
+
+ऒंदॊंदन्नु विशेषिसि हेळबेकादुदेनु? सात्विक राजसतामसरूपगळागि जगत्तिनल्लि देहभावदिंदलू, इंद्रिय रूपदिंदलू, भोग्यवाद विषयद रूपदल्लियू मत्तु आया वस्तुगळिगॆ कारण रूपदल्लियू याव याव वस्तुगळिरुवुवो, अवुगळॆल्लवन्नू नन्निंदले उत्पन्नवादवॆंदु तिळि. अवु नन्न शरीरवागिरुवुदरिंद नन्नल्ले इरुत्तिवॆ ऎंदू तिळि. ‘न तु अहं तेषु’ - ऎंदरॆ नानु यावागलू अवुगळिगॆ अधीनवाद स्थितियन्नु उळ्ळवनागिल्ल. बेरॆय विषयदल्लादरो, शरीरवु आत्मनिगॆ अधीनवाद स्थितियन्ने हॊंदिद्दरू आ शरीरदिंद आत्मन स्थितिगू उपकारविरुवुदु. ननगादरो अवुगळिंद अंथ उपकारवु यावुदू इल्ल. केवल लीलॆये प्रयोजन ऎंदर्थ.
+
+**विवरणम्**
+
+‘रसोऽहमप्पु’(गी. ७-८) ऎंदु आरंभिसि नाल्कु श्लोकगळल्लि प्रदर्शनार्थवागि हेळिदुदन्नु इल्लि उपसंहार माडिद्दारॆ.
+
+‘तत्तद्धेतुत्वेन’ - ऎंब भाष्यसूक्तियिंद समष्टिदशॆयू इदरल्लि सेरिदॆ ऎंदु तिळिसिदॆ.
+
+‘येचैव’ - ऎंदु हेळिरुवुदु देह मॊदलाद रूपगळ विभागवन्नू, अनुभविसल्पडुत्तिरुव प्रकारगळन्नू उद्देशिसुत्तदॆ. देहादिगळल्लि ‘सात्विक’ मॊदलादवु प्रत्येक प्रत्येकवागि अन्वयिसुत्तवॆ.
+
+‘प्रहर्षः प्रीतिरानंदः सुखं संशांतचित्तता’(भारत. मो. २१९-२७) इवे मॊदलादवु सात्विक भावगळु.
+
+‘अतुष्टिः परितापश्च क्रोधो मोहस्तथाक्षमा’(२१९-२८) मॊदलादवु राजसभावगळु. ‘अविवेकस्तथामोहः प्रमादः स्वप्न तंद्रिता’(२१९-२९) मॊदलादवु तामस भावगळु.
+
+‘मत्तएव’ - हीगॆ ऒत्ति हेळिरुवुदरिंद इवुगळिगॆ निमित्त कारणवू उपादान कारणवू तानॊब्बने ऎंदु हेळिदंतायितु. इवुगळॊंदॊंदू विचित्रवाद शक्ति उळ्ळवादवुगळादुदरिंद अवुगळिगॆ तक्क अनेक निमित्तत्वगळुंटॆंबुदन्नू इदरिंद तळ्ळिहाकिदॆ.
+
+‘मच्छरीरतया मय्येवावस्थिताः’ - ‘रसोहमप्सु’ ऎंदु माडिरुव सामानाधिकरण्यद कारण, आ सामानाधिकरण्यवु शरीर शरीरि भावदिंदाद कारण, शरीरवाद अवुगळॆल्लवू अवनिगे अधीनवागिवॆ
+
+ऎंबुवुदन्नु ‘मत्तएव’ ऎंबुदु निरूपिसुवुदॆंबुदन्नु ई भाष्योक्ति साधिसुत्तदॆ. अवुगळॆल्ल अवनिगॆ शरीरवागि अपृथक्सिद्ध विशेषणवागिरुवुदरिंदले हीगॆ सामानाधिकरण्यवन्नु माडिदॆ ऎंब भाव.
+
+‘न त्वहं तेषु’ - अंतर्यामित्वेन भगवंतनिगॆ सर्वत्रव्याप्ति उंटु. अदन्नु इल्लि तळ्ळि हाकिदॆ ऎंब भ्रमॆयन्नु निराकरिसलु ‘नाहं कदाचिदपि तदायत्तस्थितिः’ ऎंदु भाष्य. जीवात्मन विषयदल्लि हेगॆ अवन शरीरदिंद अवनिगॆ उपकारवो अंथ उपकारवु यावुदू ननगिल्ल ऎंब भाव.
+
+सर्वोपकार निषेध माडिदॆ ऎंदरॆ अवुगळन्नु सृजिसुवुदे मॊदलादवु व्यर्थवागुवुवु ऎंबुदन्नु परिहार माडलु ‘केवल लीलैव प्रयोजनं’ ऎंब भाष्यसूक्ति बंदिदॆ.
 </details>
 </details>
 
@@ -199,10 +261,7 @@ To say it is not so, it is commented as केवल लीला एव प्�
 
 - a ruler is called so only because he has something to rule over. If nothing exists he cannot be called a ruler. In that way प्रमाणाधीन सत्ता of Paramatman – establishing HIM from pramanas for which one has to resort to Vedas and brahmasutras etc. and that becomes difficult. But that does not harm HIS very existence स्वाधीन सत्ता - as HE exists even without anything. Everything
 
-is his अधीन and HE is not under the control of anything else. This aspect is made clear here by
-
-Bhashyakarar.
-
+is his अधीन and HE is not under the control of anything else. This aspect is made clear here by Bhashyakarar.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

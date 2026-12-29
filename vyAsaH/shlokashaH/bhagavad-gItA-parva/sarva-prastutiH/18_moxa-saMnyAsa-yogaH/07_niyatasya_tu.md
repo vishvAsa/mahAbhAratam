@@ -52,12 +52,11 @@ title = "07 नियतस्य तु"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.7 18.7
+Sloka 18.7
 
 तु But नियतस्य कर्मणः संन्यासः renunciation of nitya naimittika karmas न उपपद्यते is not reasonable. मोहात् Out of delusion तस्य त्यागः rejecting them तामसः परिकीर्तितः is said to be taamasa tyaaga.
 
 When some siddhanta has to be established, pramaanas are first important. If there are different opinions on how pramaanas are interpreted, along with it uppapattis are also needed – it should be established with proper reasons also. Bhagavan say ‘na upapadyate’ here.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -65,6 +64,13 @@ When some siddhanta has to be established, pramaanas are first important. If the
 मूलक्कॆ अर्थवु. ई विहित करगळन्नु ममताफल करत्वगळन्नु त्यागमाडि, वरमपुरुषाराधन रूपदल्लि नडॆसि आतनल्लि यावदायुषं अनु पिसि, अहरहः आतनल्ले समर्पिसतक्कद्दॆम्बुदन्नु विधिसि, इदे उत्तममत ऎन्दुपदेशिसिदरु. अदक्कॆ विरुद्धवाद प्रवृत्तियु सातना कूडदु ऎन्दु, अन्तह ई नियतकरगळ बिडोणवु अधमाभिप्रायवॆन्दू, अदु तामस वॆन्दॆनिसि, उपासन फलवु ऎन्दिगू सिद्धिसुवदिल्लवॆन्दू, अष्टु मात्रवू अल्लदॆ भगवन्नि गहवू विहितकरगळ त्याग मूलक उण्टागुवदरिन्द, निकृष्ट फलवू प्राप्तवागुत्तदॆन्दू, तिळिसत्तारॆ.-नियतस्यतु करणः सा सः-वर्णाश्रम धर्मगळाद नित्य नैमित्तिक करगळन्नु सम्पूर्णवागि बिडोणवादरो, नोप शे. ७]।
 
 तु शब्दवु विहित करगळन्नु सह ज्ञानप्राप्त कालानन्तर त्यजिसबहुदॆम्ब पक्षवन्नु व्यावरिसि तिळिसुवदक्कागि ऎन्दु भाविसतक्कद्दु; विहितगळल्लद करगळन्नु बेकादरॆ त्याग माडबहुदे विना नियतवाद करगळन्नु परित्यागमाडलु साध्यवे इल्लवॆम्ब भाववु, अनावश्यकबन्धक काव्यकगळन्नु बिडबहुदे विना, मोक्षार्थियु उपासनारूप ब्रह्मविद्यॆगॆ अङ्गवाद नित्मनैमित्तिकगळन्नु यावजीववू अनुष्ठ सले बेकॆम्बुदु सिद्धानवु. आदुदरिन्द अन्तह करगळ परित्यागवु विपरीत ज्ञानद विजृम्भणॆयादुदरिन्द अदु तामसवॆन्दु हेळुत्तारॆ. तस्य.अन्तह नित्य नैमित्तिक करद, मोहात् अवुगळू बन्धकगळॆम्ब अज्ञानदिन्द, परि त्यागः-सम्पूर्णवागि स्वरूपतः त्यागमाडोणवु, तामसः परिकीर्तितः- तामसवॆन्दु हेळिसिकॊळ्ळुत्तदॆ; तामसवादुदरिन्द, आसुरव्यापारवागि, अधो गतियन्नुण्टुमाडुवदागुत्तदॆम्ब भाववु. इदु एतक्कॆम्बुदन्नु सुलभवागि ग्रहिसबहुदु. ई नित्य नैमित्तिकगळु पावनानि मनीषिणां ऎम्बल्लि हेळिरुव हागॆ विरोधिगळाद अनादियागि बन्दिरुव प्राचीन करगळ नाशवु इल्लवादुद रिन्द तमोवृद्धि युण्टागि आसुरस्वभाववुळ्ळवनागुवदरिन्द आधोगतियु; सत्व वृद्धियु आ नित्य नैमित्तिकगळ अनुष्ठानदिन्द उण्टागुत्तित्तु. अदु तप्पि, तमोवृद्धिगॆ हेतुवायितु. अज्ञानदिन्द तमोरूप प्रवृत्तियेनु, मत्तु भगवदाजोल्लङ्घनरूप नित्य नैमित्तिकगळ त्यागदिन्द भगवन्नि ग्रहवेनु, इवॆरड रिन्दलू आत्मनाशक्कॆ कारणवॆम्ब भावव. ई शो दिन्द, क्षत्रियनाद अर्जुननिगॆ शिष्ट परिपालन, अदक्कागि दुष्टनिग्रहवु नियतकरगळु, अवुगळन्नु ओ अर्जुनने मोहात् परित्यागमाडुवदु तामसवॆन्दु व्यक्तवागि हेळल्पट्टितु.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 18.7–6**
+
+(तु) आदरॆ(नियतस्य) नित्य नैमित्तिकवाद(कर्मणः) कर्मद(संन्यासः) त्यागवु(नउपपद्यते) उपपन्नवागुवुदिल्ल.(मोहात्) मोहदिंद(तस्य त्यागः) अदर त्यागवु(तामसः परिकीर्तितः) तामस त्यागवॆंदु हेळल्पट्टिदॆ.
 </details>
 </details>
 
@@ -105,10 +111,7 @@ When some siddhanta has to be established, pramaanas are first important. If the
 
 संन्यासः - त्यागो न उपपद्यते – their abandonment is not reasonable.
 
-reasonable.
-
 नियतस्य – That which cannot be given up as it is associated with varna and aashrama is said to be नियत. तु संन्यासः - The word संन्यास along with तु, indicates svarupa tyaaga that was told earlier as त्याज्यं दोषवत् (18-3). And that is ridiculed here in second half of this sloka as मोहात् तस्य परित्यागः तामसः. मोहात् means thinking that if karmas are done, fruits will come and they have to be experienced and it will generate further interest and such feelings and so finally it binds. Hence it is better to give up karmas itself – giving up like this is taamasa tyaaga.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -169,6 +172,23 @@ Text 3.8 says: without work, even the body cannot be sustained.
 
 Eating remnants from sacrifices produces 'perfect knowledge'; 'sinful ones eat sin' (3.13) - food which is not a remnant from sacrifices gives rise to erroneous knowledge in mind.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘नियतस्य’ - ऎंदरॆ नित्यनैमित्तिकवाद महायज्ञवे मॊदलाद कर्मद ‘संन्यासः’ - ऎंदरॆ त्यागवु उपपन्नवागुवुदिल्ल. ‘कर्म माडदॆ होदरॆ शरीर यात्रॆयू निनगॆ सिद्दिसुवुदिल्ल’(गीता. ३-८) ऎंदु हेळिदंतॆ शरीरद यात्रॆये सिद्दिसुवुदिल्ल. यज्ञशेषवाद आहारदिंद पोषिसल्पट्ट शरीरद स्थितियु सम्यक् ज्ञानवु उंटागुवुदक्कॆ कारणवागुवुदु. हागिल्लदिद्दरॆ, ‘आ पापिगळु पापवन्ने ऊट माडुत्तारॆ’(गीता. ३-१३) ऎंदु हेळिदंतॆ यज्ञशेषवल्लद पापरूपवाद अन्नदिंद मनस्सिगॆ पोषणॆ उंटादरॆ अदु विपरीत ज्ञानक्कॆ कारणवागुवुदु. ‘ऎलै सोम्यने, मनस्सु अन्नमयवादुदु’(छां. उ. ६-५-४) ऎंदु हेळिरुवंतॆ अन्नदिंदल्लवे मनस्सु आप्यायन हॊंदुवुदु? ‘आहारवु शुद्धवादुदादरॆ मनस्सु शुद्धवागुत्तदॆ. मनश्शुद्दियादरॆ ध्रुववाद उपासनॆ शक्यवागुवुदु. अंथ उपासनॆयु निष्पन्नवादाग ऎल्ल ग्रंथिगळू बिच्चिकॊळ्ळुवुवु’(छां. उ. ७-२६-२) ऎंदु ब्रह्म साक्षात्कार रूपवाद ज्ञानवु आहार शुद्धिगॆ अधीनवागिदॆ ऎंदु श्रुतियु हेळुत्तिदॆ. आदुदरिंद महायज्ञादि नित्यनैमित्तिक कर्मवु देहवन्नु बिट्टु प्रयाण माडुव पर्यंत ब्रह्मज्ञानक्कोस्करवे उपादेयवादुदरिंद, अदर त्यागवु युक्तवागुवुदिल्ल. हीगॆ ज्ञानवन्नु उत्पन्नगॊळिसुव कर्मवन्नु अदु बंधकवॆंब मोहदिंद परित्याग माडिदरॆ आ त्यागवु तामस त्यागवॆंदु हेळल्पट्टिदॆ. तमस्सिन कारण आगुव त्याग तामसवादुदु. तमस्सिन
+
+कार्यवाद अज्ञानवु आ त्यागक्कॆ मूलवागिरुवुदरिंद अदु तमो मूलवादुदु. ‘प्रमाद मोहगळु तमस्सिनिंद उंटागुत्तवॆ. हागॆये अज्ञानवू उंटागुत्तदॆ’ गीता. १४-१७) ऎंदु तमस्सु अज्ञानद मूलवॆंदु हेळल्पट्टिदॆ. अज्ञानवादरो ज्ञानक्कॆ विरोधियाद विपरीत ज्ञान. हागॆये अदर स्वरूपवु मुंदॆ हेळलागुत्तदॆ- ‘याव बुद्धियु तमस्सिनिंद आवृतवागि अधर्मवन्नु धर्मवॆंदु तिळियुवुदो, ऎल्ल अर्थगळन्नू विपरीतवागि तिळियुवुदो आ बुद्धियु, ऎलै पार्थने, तामसवाद बुद्दि’ (गीता. १८-३२) ऎंदु. आदुदरिंद नित्यनैमित्तिकवे मॊदलाद कर्मद त्यागवु विपरीत ज्ञानमूलवादुदे ऎंदर्थ.
+
+**विवरणम्**
+
+‘नियतस्य’ - वर्णाश्रम प्रयुक्तवादुदरिंद यावुदु दुस्यजवादुदो अदु नियतवादुदु.
+
+‘तु संन्यासः’ - ‘तु’ ऎंबुवुदरॊडनॆ कूडिरुव ‘संन्यास’ शब्द ‘त्याज्यं दोषवत्’(गीता. १८-३) ऎंदु हिंदॆ हेळिद स्वरूप त्यागवन्नु हेळुत्तदॆ. अदन्नु ‘मोहात्तस्यपरित्यागः’ ऎंदु ई श्लोकद उत्तरार्धदल्लि निंदिसिदॆ.
+
+‘अन्नमयं हि सोम्य मनः’ - ‘पंच भूतात्मकैर्भोगैः पंचभूतात्मकं वपुः | आप्यायते’ - ऎंदु स्मृति हेळुवुदरिंद आहारदिंद मनस्सिन आप्यायन हेगागुवुदु?’ ऎंदु हेळिदरॆ अदक्कॆ उत्तरवागि मेलिन श्रुति वाक्यवन्नु उदाहरिसिद्दारॆ. ‘अन्नमयं’ ऎंदरॆ अन्नद विकारवल्ल मनस्सु. एकॆंदरॆ अदु सात्विकाहंकारदिंद आदुदु. अन्नवादरो तामसाहंकार जन्यवादुदु.
+
+‘अतः नित्यनैमित्तिकादेः’ - इल्लि आदि शब्ददिंद फलाभिसंधिरहितवाद काम्यकर्मगळन्नू हेळिदॆ.
+</details>
 </details>
 
 > अन्नमयं हि सोम्य मनः (छा॰ उ॰ 6।5।4)
@@ -208,13 +228,9 @@ For, as declared in the Sruti, 'The mind consists of food' (Cha. U., 6.5.4), the
 
 अन्यथा ' ते त्वघं भुञ्जते पापाः भुञ्जते पापाः भुञ्जते पापाः' (3 ' (3-13) इति अयज्ञशिष्टाघरूपाशनाप्यायनं मनसो विपरीतज्ञानाय भवति – otherwise as told, ‘those sinners eat sin only’, enjoying the food that is consumed without offering to Bhagavan in yajnas would only cause errorneous knowledge in the mind.
 
-'अन्नमयं हि सोम्य मनः' (छा. उ. 6
+'अन्नमयं हि सोम्य मनः' (छा. उ. 6 6-5-4) इति अन्नेन हि मन आप्यायते – The mind gets pleased on consuming food as told, ‘Hey Somya, mind is supported and accelerated by food’.
 
-6 6-5-4) इति अन्नेन हि मन आप्यायते – The mind gets pleased on consuming food as told, ‘Hey Somya, mind is supported and accelerated by food’.
-
-'आहारशुद्धौ सत्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवाध्रु वा स्मृतिः । स्मृतिलम्भे सर्वग्रन्थीनां विप्रमोक्षः' (छा. उ. 7
-
-7 7-26 26 26-2) इति – As told, ‘If the food that is taken is pure then the mind will be pure, When the mind is pure the meditation upon God will be steady, When constant meditation is gained all knots of the heart of the form of ignorance, desires etc get dest of ignorance, desires etc get destroyed’ royed’ royed’ – ब्र ह्मसाक्षात्काररूपंब्र ह्मसाक्षात्काररूपं ज्ञानम् आहारशुद्ध्यायत्तमिति श्रूयते – Achieving the knowledge of the form of direct perception of Brahman is dependent on purity of food consumed is told in shruti.
+'आहारशुद्धौ सत्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवाध्रु वा स्मृतिः । स्मृतिलम्भे सर्वग्रन्थीनां विप्रमोक्षः' (छा. उ. 7 7-26 26 26-2) इति – As told, ‘If the food that is taken is pure then the mind will be pure, When the mind is pure the meditation upon God will be steady, When constant meditation is gained all knots of the heart of the form of ignorance, desires etc get dest of ignorance, desires etc get destroyed’ royed’ royed’ – ब्र ह्मसाक्षात्काररूपंब्र ह्मसाक्षात्काररूपं ज्ञानम् आहारशुद्ध्यायत्तमिति श्रूयते – Achieving the knowledge of the form of direct perception of Brahman is dependent on purity of food consumed is told in shruti.
 
 अन्नमयं हि सोम्य मनः - The pratyaya मयट् here is not in विकारार्थ but स्वार्थ. Because mind is not vikaara of anna. It is said in Vishnu Purana – पञ्चभूतात्मकैः भोगैः पञ्चभूतात्मकं वपुः । अप्यायते (वि. 6-7- 18) – food is made of five elements – pancha bhutas. Body is made of pancha bhutas. That is why food is said to be apyaayana to mind as mind is not a modification of anna. Mind is born of
 
@@ -225,7 +241,6 @@ For, as declared in the Sruti, 'The mind consists of food' (Cha. U., 6.5.4), the
 One cannot live itself is the first reason – to live one has to eat – what should one eat – that which is offered to bhagavan – that means aaradhana has to be done – for which sandhya etc are necessary. If we say we will take prasadam from someone else, even then to eat – means to do anuyaaga – one should be pure – should have done sandhya etc. so all these show nitya karmas cannot be abandoned.
 
 If we say we will eat anything – it will lead to vipareeta jnaana – ayajnashishta food will only lead to vipareeta jnaana and will cause lot more harm only Then brahma sakshaatkaara rupa jnaana can be attained if one consumes yajnashishta only – if one is ultimately interested in moksha, for meditation to fulfill, aaharashuddi is a must. Shuddha aahaara means yajnashishta and that again leads to performance of nitya karmas. So Bhagavan is explaining importance of nitya karmas with so many reasons and bhashyakarar explains Bhagavan’s teachings with so much clarity.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

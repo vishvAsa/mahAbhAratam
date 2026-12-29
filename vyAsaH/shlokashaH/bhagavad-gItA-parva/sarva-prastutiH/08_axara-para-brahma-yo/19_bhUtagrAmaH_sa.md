@@ -279,6 +279,11 @@ Now Sri Krsna teaches that there is no return to Samsara even for those who have
 
 But for those who attain Me there is no return to samsaara (19).
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+कैवल्यवन्नु पडॆदुकॊंडवरिगू पुनरावृत्ति इरुवुदिल्लवॆंदु मुंदॆ हेळुत्तारॆ.
+</details>
 </details>
 </details>
 

@@ -94,6 +94,27 @@ title = "01 श्री भगवानुवाच"
 
 **Gita Meaning:** The Lord said: Absolute fearlessness, perfect purity of mind, devotion to meditation on the knowledge (of self), charity in saatvic form, self- control , performance of sacrifice , worship, study of Vedas, austerity uprightness (simplicity);
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 16.1–2**
+
+(अभयं) भयविल्लदिरुविकॆ(सत्व संशुद्धिः) मनस्सिन परिशुद्धतॆ(ज्ञानयोग व्यवस्थितिः) आत्मस्वरूपज्ञानद चिंतनॆयल्लि इरुविकॆ(दानं) न्यायवागि संपादिसिद धनवन्नु सत्पात्ररल्लि विनियोगिसुवुदु(दमः) बहिरिंद्रियगळन्नु निग्रहिसुवुदु(यज्ञश्च) भगवदाराधन रूपवागि पंचमहायज्ञवन्नु अनुष्ठिसुवुदु(स्वाध्यायः) वेदाभ्यास(तपः) कृच्छ्र, चांद्रायणादि व्रतगळ अनुष्ठान(आर्जव) मनोवाक्कायगळल्लि एकतॆ(अहिंसा) परपीडॆयन्नु वर्जिसुवुदु(सत्यं) भूतहितवाद यथार्थवाद भाषण(अक्रोधः) कोपविल्लदिरुविकॆ(त्यागः) तन्न हितक्कॆ विरोधियागिरुव परिग्रहवन्नु बिट्टुकॊडुवुदु(शांतिः) इंद्रियगळ निग्रह(अपैशुनम्) इतररिगॆ अनर्थवागुव मातुगळन्नु हेळदिरुवुदु(दयाभूतेषु) ऎल्ल भूतगळिगॆ प्राप्तवाद दुःखवन्नु नोडि सहिसदॆ इरुवुदु(अलोलुप्त्वं) विषयगळल्लि निष्पृहनागिरुवुदु(मार्दवं) कठिणस्वभावविल्लदिरुवुदु (ह्रीः) लज्जॆ(अचापलम्) चापल्यविल्लदिरुविकॆ.(तेजः) दुर्जनरिंद अलुगाडिसुवुदक्कागदिरुविकॆ(क्षमा) अपराधमाडिदवर बगॆगॆ चित्तविकारविल्लदिरुविकॆ(धृतिः) आपत्कालदल्लियू धैर्य(शौचं) बाह्य मत्तु अंतर इंद्रियगळ परिशुद्धतॆ(अद्रोहः) इतररिगॆ अहितवागुव हागॆ प्रवर्तिसदिरुवुदु (नातिमानिता) अस्थानदल्लि गर्वविल्लदिरुविकॆ(भारत) ऎलै अर्जुनने ई मेलॆ हेळिद गुणगळु (दैवीं संपदं अभिजातस्य) दैवी संपत्तिगॆ अर्हरागि हुट्टिदवरिगॆ(भवंति) उंटागुत्तवॆ.
+
+हिंदिन मूरु अध्यायगळिंद प्रकृति मत्तु पुरुषरु बेरॆ बेरॆयागि विलक्षणवागिरुवुदक्कू मत्तु अवु ऎरडू ऒट्टिगॆ सेरिरुवुदक्कू गुणगळ संबंध इरुवुदु, इल्लदिरुवुदु कारणवागिदॆयॆंब अंशवन्नू, समस्त प्रकारगळिंदलू इरुत्तिरुव प्रकृति पुरुषरु भगवंतनिगॆ विभूतियागिद्दारॆ ऎंबुदन्नू विभूतिगळन्नु हॊंदिद भगवंतनु विभूतिगळाद अचिद्वस्तु मत्तु बद्ध, मुक्त ऎंब ऎरडु रूपदल्लिरुव चेतनरु, इवरुगळिगिंत अव्ययत्व, व्यापन, भरण, स्वाम्य ऎंब इवुगळिंद बेरॆयागि पुरुषोत्तमनागिरुव निजस्वरूपवन्नू वर्णिसलायितु. इदाद ऒडनॆये इदुवरॆगॆ हेळिद अर्थगळु स्थिरपडुवुदक्कागि शास्त्रवश्यतॆयन्नु हेळलु हॊरटु शास्त्रक्कॆ अधीनवागिरुव, शास्त्रल्लंघनॆ माडुव देव हागू आसुर सृष्टिगळ विभागवन्नु श्री भगवंतनु उपदेशिसुत्तानॆ.
+
+**विवरणम्**
+
+हिंदिन अध्यायद कॊनॆयल्लि शास्त्रवु प्रस्तापिसल्पट्टितु. अदक्कॆ अधिकारियादवनन्नु ‘अनघ, भारत’ ऎंब शब्ददिंद सूचिसलायितु. आ अर्जुननिगॆ मुंदॆ नीनु दैवी संपत्तुळ्ळवनु ऎंदु हेळलागुत्तदॆ. इल्लि हेळिद अर्थगळ निश्चय शास्त्रक्कॆ अधीनवागिरुवुदरिंद पुरुषनु शास्त्रवश्यनागिरबेकॆंदु हेळबेकागिदॆ. अदन्नु ई अध्यायद कॊनॆय श्लोकदल्लि हेळुत्तारॆ. अधिकारि विशेषद विवेचनॆगागि दैवासुर विभागवन्नु हेळुवुदर मूलक शास्त्रवश्यतॆयन्नु उपदेशिसिदॆ.
+
+‘कृत्स्नस्य अर्थस्य स्थेम्ने’ - मुंदॆ हेळुव अर्थगळु अनुष्ठानदल्लि परिणमिसबेकु ऎंब भाव.
+
+‘शास्त्रवश्यतां वक्तुं’ - हेयवादुदन्नू, उपादेयवादद्दन्नू हेळुवुदक्कॆ फलहेयवादुदन्नु बिडुवुदक्कू उपादेयवादुदन्नु ग्रहिसुवुदक्कू आगबेकु. हीगॆ इरुवुदु शास्त्रवश्यतॆ.
+
+‘शास्त्रवश्य तद्विपरीतयोः’ - शास्त्रवश्यत्ववन्नु निरूपिसुवाग देवासुर विभागवन्नु हेळुवुदु हेगॆ
+
+संगत? भगवदाज्ञॆये शास्त्र. अदन्नु अनुवर्तिसुववरु देवतॆगळु. आदुदरिंद आ भगवंतन अनुग्रहवन्नु हॊंदलु शास्त्रवन्नु अनुसरिसबेकु. अवन आज्ञॆयन्नु अतिक्रमिसुववरु असुररु. अवरु भगवन्निग्रहक्कॆ गुरियागुवरु. आदुदरिंद हागॆ शास्त्रवन्नु उल्लंघिसबारदु.
+</details>
 </details>
 
 **सत्त्व-संशुद्धिः** सत्त्वस्यान्तःकरणस्य रजस्-तमोभ्याम् असंस्पृष्टत्वम्।
@@ -193,10 +214,7 @@ Jnana. Because for सात्विकs all three karmayoga, jnanayoga and bha
 
 दानं - न्यायार्जितधनस्य पात्रे प्रतिपादनम् – Distributing wealth earned through righteous means to the ous means to the deserving ones.
 
-It is going to be told - दातव्य मिति दातव्य मिति यद्दानं दीयते अनुपकारिणे देशे पात्रे च काले च तद्दानं सात्विकं स्मृतम् । It
-
-It should be donated because one wants to give and not for any other benefit.
-
+It is going to be told - दातव्य मिति दातव्य मिति यद्दानं दीयते अनुपकारिणे देशे पात्रे च काले च तद्दानं सात्विकं स्मृतम् । It should be donated because one wants to give and not for any other benefit.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -349,14 +367,11 @@ Mind runs after sense objects. It is impossible to control it. One has to put gr
 
 <details><summary>नरसिंहः (En)</summary>
 
-इन्द्रियाणि हयानाहुः विषयान्स्तेषु गोचरान् बुद्धि तु सारथि विद्धि मनः प्रग्रह एव च. यज्ञः – फलाभिसन्धिरहित भगवदाराधनरूप महायज्ञाद्यनुष्ठानम् – Performance of maha yajna and others as a form of worship of Bhagavan and without any desire in fruits thereof. स् वाध्यायःस्वाध्यायः - सविभूतेः भगवतः तदाराधनप्रकारस्य च प्रतिपादकः कृत्स्नो वेदः, इति अनुसंधाय वेदाभ्यासनिष्ठा – Being
-
-Being steadfast in the study and reciting of Vedas with the understanding that the entire Vedas are establishing the mode of worship of Bhagavan and the nature of Bhagavan along with HIS Vibhuti which is inseparable from HIM.
+इन्द्रियाणि हयानाहुः विषयान्स्तेषु गोचरान् बुद्धि तु सारथि विद्धि मनः प्रग्रह एव च. यज्ञः – फलाभिसन्धिरहित भगवदाराधनरूप महायज्ञाद्यनुष्ठानम् – Performance of maha yajna and others as a form of worship of Bhagavan and without any desire in fruits thereof. स् वाध्यायःस्वाध्यायः - सविभूतेः भगवतः तदाराधनप्रकारस्य च प्रतिपादकः कृत्स्नो वेदः, इति अनुसंधाय वेदाभ्यासनिष्ठा – Being steadfast in the study and reciting of Vedas with the understanding that the entire Vedas are establishing the mode of worship of Bhagavan and the nature of Bhagavan along with HIS Vibhuti which is inseparable from HIM.
 
 यज्ञः - Without any desire in fruits and performed as bhagavad aradhana – यज्ञार्थात् कर्मणोऽन्यत्र लोकोयं कर्मबन्धनः what is told here is सात्विक यज्ञ as this is Moksha prakarana and later आसुरयज्ञ is going to be told as यजन्ते नामयज्ञैस्ते दम्भेनाविधिपूर्वकम् (16-17). That is indicated in bhashya as फलाभिसन्धिरहित भगवदाराधनरूप महायज्ञाद्यनुष्ठानम्. Here आदि in महायज्ञादि includes all नित्यनैमित्तिक कर्मs. स् वाध्यायः - What is told in taittiriya aaranyaka as स्वाध्यायोऽध्येतव्यः is specifically स्वशाखाध्ययन. But here it is explained in bhashya as वेदाभ्यासनिष्ठा as one has to contemplate on meanings known from all shakhes. सविभूतेः भगवतः तदाराधनप्रकारस्य च प्रतिपादकः कृत्स्नो वेदः इति अनुसंधाय वेदाभ्यासनिष्ठा – when studying Vedas one should firmly know that the earlier part is भगवदाराधनप्रकार प्रतिपादक and the latter part establishes भगवत् स्वरूप. Both put together it is one shastra. Thus entire Veda establishes mode of worship of Bhagavan qualified by the two vibhutis. By this it is made clear how a mumukshu should do vedabhyasa. It is as told earlier यावानर्थ उदपाने सर्वतः सम्प्लुतोदके etc. All Vedas establish Bhagavan is told in shrutis as सर्वे वेदा यत्पदमामनन्ति (कठ. 2-1-5), सर्वे वेदा यत्रैकं भवन्ति (य.आ. 3-11-1) and so on. By this just as what is said in the Mundakopanishat mantra तमेवेकं ध्यायथ आत्मानम् अन्या वाचो विमुञ्चथ अमृतस्य एष सेतुः, other things are to be given up. Bhagavan has to be contemplated upon through Pranava as ओमित्येवात्मानं ध्यायथ. तपः - One who gets purified through tapas becomes eligible to all bhagavat kainkaryas such as archane etc. Tapas is said to be शास्त्रीयभोगसङ्कोच.
 
 Even if upavasa is not done on ekadashi, dvadashi vrata has to be done and it is separate it is said. That is told as dvadashyupavaasa OR it can be the paaraNe done on dvaadashi following ekadashi upavaasa.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

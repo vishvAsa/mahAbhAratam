@@ -52,7 +52,7 @@ title = "06 यं यम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 8.6 8.6 8.6 स् मर्तुःस्मर्तुः स्वविषयसजातीयाकारतापादनम् अन्त्यप्रत्ययस्य स्वभाव इति सुस्पष्टम् आह –
+Sloka 8.6 स् मर्तुःस्मर्तुः स्वविषयसजातीयाकारतापादनम् अन्त्यप्रत्ययस्य स्वभाव इति सुस्पष्टम् आह –
 
 The nature of the knowledge which exists at the last moment is that it leads to a form which is of the same class as that of the object of his contemplation (स्वविषयसजातीयाकार). This is being told clearly now.
 
@@ -61,7 +61,11 @@ The nature of the knowledge which exists at the last moment is that it leads to 
 अन्ते means at the time of death whichever one thinks of and leaves the body, he attain a form according to that only after death. The thoughts whic according to that only after death. The thoughts which come at the time of death are about the h come at the time of death are about the very objects which were thought about earlier.
 
 It is not that the nature of final thought is such with respect to Bhagavan. It is the nature of final thought common to everything (सर्वसाधारणस्वभाव of अन्तिमस्मृति). The word अन्ते in mula means the same as what was told in previous sloka as अन्तकाले. The power of the final thought is reminded here.
+</details>
 
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(कौंतेय) ऎलै अर्जुनने,(अंते) मरण कालदल्लि(यं यं भावं वापि) याव याव भाववन्नादरू(स्मरन्) साधकनु स्मरिसुत्ता(कलेवरं त्यजति) देहवन्नु बिडुवनो,(सदा) यावागलू (तद्भावभावितः) आ भाववन्ने स्मरिसुत्तिद्दवनाद अवनु(तं तं एव एति) आया भाववन्ने हॊंदुत्तानॆ.
 </details>
 </details>
 
@@ -124,6 +128,27 @@ Remembering whichsoever attributes one gives up the body at the end (of one's li
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** ever absorbed in its thought
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘अंते’ - ऎंदरॆ देहावसान कालदल्लि याव यावुदन्ने आगलि स्मरिसुत्ता देहवन्नु बिडुवनो हागॆ स्मरिसिद आया भाववन्ने मरणानंतर हॊंदुत्तानॆ. कॊनॆय कालदल्लि बरुव नॆनहादरो हिंदॆ भाविसुत्तिद्द विषयदल्लिये उंटागुत्तदॆ.
+
+**विवरणम्**
+
+ईश्वरनन्नु कुरितंतॆ उंटागुव अंतिम स्मृतिय स्वभाव इदु ऎंदु मात्रवल्ल. सर्व साधारणवाद ई स्वभाववन्नु इल्लि उपयुक्तवादुदरिंद हेळिदॆ. हेगॆ सदा भावनॆ इरुवुदो हागॆ अंतिम प्रत्यय उंटागुत्तदॆ ऎंब भाव.
+
+‘अंते’ - इदु हिंदिन श्लोकदल्लि हेळिद ‘अंतकाले’ ऎंबुदन्ने सूचिसुत्तदॆ.
+
+अंतिम प्रत्ययद प्रभाववन्नु इल्लि नॆनपिगॆ तंदिदॆ.
+
+‘वा अपि’ - इंथदे विषयवन्नु स्मरिसुवनॆंब नियमविल्लवॆंबुदन्नु इदु तोरिसुत्तदॆ. नीचवादुदो उत्तमवादुदो यावुदादरू स्पर्तव्यवागबहुदु.
+
+‘तंतमेव’ - ‘तं तं’ ऎंदु मत्तॆ मत्तॆ हेळिरुवुदरिंद संकीर्णवागद आयाया भाववन्नु हॊंदुत्तानॆ ऎंबर्थ. ‘एव’ ऎंबुदरिंद प्रबलवाद पुण्यांतरदिंदलू इदन्नु निवारिसलागुवुदिल्ल ऎंब भाव.
+
+‘भाव’ ऎंब शब्द इल्लि स्वभाववन्नु हेळुत्तदॆ. यावुदो जन्मदल्लि सर्वसाधारणवाद तज्जातियोग मात्रवल्लवॆंबुदन्नु ‘मरणानंतरं’ ऎंदु भाष्यदल्लि स्पष्टपडिसिद्दारॆ.
+
+‘सदातद्भावभावितः’ - इदरिंद अंतिम स्मृति याव कारणदिंद उंटागुवुदॆंबुदन्नु सूचिसिदॆ. ‘तद्भावनावासितः’ ऎंदु अर्थ. ‘तस्मिन् भावो भावितो येन इति वा तद्भावभावितः’.
 </details>
 </details>
 

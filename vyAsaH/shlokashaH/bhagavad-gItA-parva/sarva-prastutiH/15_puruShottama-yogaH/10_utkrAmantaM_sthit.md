@@ -117,14 +117,11 @@ The deluded do not perceive the Atman (self) as a form of knowledge separate fro
 
 कदाचिद् अपि प्रकृतिपरिणामविशे प्रकृतिपरिणामविशेष मनुष्यत्वादि पिण्डात् विलक्षणं ज्ञानैकाकारं विमूढा न अनुपश्यन्ति – whatever state he is in, this Self is a sentient being very different from the bodies such as manushyatva and others which are nothing but modifications of prakruti and the Self is of the nature of only e nature of only consciousness – all these those who are deluded.
 
-www.sadgopan.org
-
 विमूढाः – मनुष्यत्वादि पिण्डा(कारा)त्माभिमानिनः – विमूढाः means those who are egoistic about the: means those who are egoistic about the bodies of manushyatva and others.
 
 गुणान्वितम् – This is the cause of everything else and hence has been told first. कदाचिदपि – उत्क्रमण and others told here denote all other states also. Considering that bhashya is कदाचिदपि न अनुपश्यन्ति – the deluded ones do not realize the existence of Atman in any state is the bhaava.
 
 मनुष्यत्वादि पिण्डाद्विलक्षणम् – All know themselves as अहम्. So how can it be said that they do not see Atman as the vyavahara is I eat, I see etc addressing Atman as differently only. The answer is they do not perceive the Self of the nature of only consciousness and as different from bodies of human and others.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -144,6 +141,25 @@ The deluded never see753 it ( e, the individual self) as distinct from the human
 **Gita Meaning:** The ignorant (deluded) know not how a living entity can quit his body, or dwelling in the body, or enjoying the objects of senses under the spell of the three Gunas. Those who have the eye of knowledge see It thus.
 
 The self is combined with Prakriti when it is in embodied state and the ignorant ones do not perceive the self (aathman) as a form of knowledge totally different from Its human form or other shapes.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+हीगॆ ‘गुणान्वितं’ - ऎंदरॆ सत्वादिगुणप्राचुर्यवुळ्ळ प्रकृतिय परिणाम विशेषवे आद मनुष्यत्व मॊदलाद रूपवन्नुळ्ळ शरीरदॊडनॆ सेरिदवनन्नागली आया शरीरविशेषदिंद हॊर हॊरडुववन्नागली, आया शरीरदल्लिरुत्तिरुववनन्नागली, गुणमयवाद विषयगळन्नु अनुभविसुववनन्नागली, याव अवस्थॆयल्लिरुवागले आगलि, प्रकृतिय परिणाम विशेषवाद मनुष्यत्वादि शरीरक्किंत बेरॆयागि ज्ञानैकाकारनागिरुव चेतननॆंदु विशेषवागि मूढरादवरु काणुवुदिल्ल. ‘विमूढाः’ - ऎंदरॆ मनुष्यत्व मॊदलाद शरीरवन्ने आत्मवॆंदु अभिमानिसुववरु. शास्त्रज्ञानवॆंब दिव्यवाद दृष्टियन्नुळ्ळवरु देह मत्तु शरीर इवुगळ वैलक्षण्य ज्ञानवन्नुळ्ळवरागि ई ऎल्ल अवस्थॆगळल्लिरुत्तिद्दरू ई जीवात्मनन्नु बेरॆयाद स्वरूपवन्नुळ्ळवनु ऎंदे काणुत्तारॆ.
+
+**विवरणम्**
+
+कर्मपाशदिंद कट्टिहाकल्पट्टिरुववनिगॆ शरीरवॆंब कारागृहवास, अल्लिंद उत्क्रमिसुवुदु मत्तु अल्लिगॆ प्रवेशिसुवुदु ऎंब क्लेश, अल्लिरुत्तिरुवाग क्षुद्रतरवाद विषयोपभोग- इवुगळॆल्ला हेळल्पट्टिवॆ. इदक्कॆल्ल कारणवादुदु आत्मापहरण चौर्यवॆंदु हेळि आ आत्मनु ऎल्ल अवस्थॆगळल्लियू तत्त्वदर्शिगळाद ज्ञानिगळिंद काणल्पडुत्तानॆ ऎंदु प्रतिपादिसुत्तारॆ.
+
+‘गुणान्वितं’ - मिक्क ऎल्लदक्कू कारणवागुवुदरिंद गुणान्वितत्ववन्नु मॊदलु विवरिसलागिदॆ.
+
+‘कदाचिदपि’ - उत्क्रमणवे मॊदलादवन्नु हेळिरुवुदु उळिद ऎल्ल अवस्थॆगळिगू उपलक्षण. आ अभिप्रायदिंद ‘याव अवस्थॆयल्लियू तिळियलाररु’ ऎंबुदन्नु ‘कदाचिदपि’ ऎंबुदरिंद हेळिदॆ.
+
+‘मनुष्यत्वादि पिंडाद्विलक्षणं’ - ‘ऎल्लरू तम्मन्नु अहं ऎंदे तिळियुवरु. भुजिसुवुदु मॊदलादवॆल्ल आत्मसाक्षिकवागिये आगुवाग कॆलवरु हेगॆ ताने आत्मनन्नु काणलाररु ऎंदु हेळबहुदु?’
+
+मनुष्यशरीर मॊदलादवक्किंत विलक्षणनाद, ज्ञानैकाकारनाद आत्मनन्नु काणलाररु ऎंदु इदक्कॆ समाधान.
+
+‘विमूढाः’ - इदु देहात्माभिमानक्कॆ कारणवादुदरिंद देह स्वरूप हागू आत्मस्वरूपद विषयदल्लि इरुव अन्यथाज्ञानक्कॆ अन्वयिसुत्तदॆ.
 </details>
 </details>
 

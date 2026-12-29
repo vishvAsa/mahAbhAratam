@@ -74,7 +74,7 @@ title = "03 सत्त्वानुरूपा सर्वस्य"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.3 17.3
+Sloka 17.3
 
 भारत Hey Arjuna, सर्वस्य श्रद्धा for everyone shraddhaa सत्वानुरूपा भवति would be as per their respective mind. अयं पुरुषः This embodied soul kshetrajna, श्रद्धामयः is a form of modification of shraddhaa. यः यत् श्रद्धः whatever is one’s shraddhaa सः स एव he will be verily according to that only.
 
@@ -85,7 +85,6 @@ For all persons shraddha will be just like their mind.
 सत्त्वानुरूपा – Here the word satva does not mean satva guna. Because sloka says सत्त्वानुरूपा सर्वस्य श्रद्धा भवति – if the word सत्त्व here means satva guna then there will no scope for division of shraddhaa into satva, rajas and tamas. It is not even that satva assists in all other types also. Because that would equally apply to qualities of rajas and tamas also. Then those two also would influence everything else. So these three would be existing in the form of main and accessory – अङ्ग-अङ्गि भाव. Hence for all these three types of shraddhaa what is commonly told as satva here in this sloka can only be अन्तःकरण as explained in bhashya and it is also indicative of देह, इन्द्रिय etc. श्रद्धामयः अयं पुरुषः - here the मयट् pratyaya is in विकारार्थ. The मयट् प्रत्यय has three applications – स् वार्थ, प्राचुर्यार्थ, and विकारार्थ. Like in अन्नमय it is विकारार्थ, in प्राणमय it is in स्वार्थ, and in आनन्दमय it is in प्राचुर्यार्थ. Here it is in विकारार्थ because other two do not make in this context. After telling in general that fruits are as per shraddhaa for all, the specific फलविशेष for those who have specific kind of shraddhaa is told as यो यत् श्रद्धः स एव सः. The reason why तादृशध्रद्धापरिणामः was told in bhashya – modification of shraddhaa – that if one performs punya karmas, one attains good fruits and so the fruits are primarily dependent on the nature of shraddhaa one has. Arjuna wanted to know what is the difference in the fruits obtained by people having different kinds of shraddhaa is the bhaava.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -103,6 +102,11 @@ The fouth of everyone, O Arjuna (Bhārata)' is in consonance with he internal or
 **Gita Meaning:** O, son of Bharatha, the faith of all men conform to their 'anthahkarana' (internal organ). One evolves a particular faith; whatever his faith is, he is verily that.
 
 Listen about this faith. 'Satthvam' means Anthahkarana or manas (mind; representing body / senses); everyone's faith is as per his mind.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(भारत) ऎलै अर्जुनने(सर्वस्य) ऎल्लरिगू(श्रद्धा) श्रद्धॆयु(सत्वानुरूपा) अवनवन मनस्सिगॆ अनुरूपवागि(भवति) आगुत्तदॆ.(अयं पुरुषः) ई क्षेत्रज्ञनु(श्रद्धामयः) श्रद्धॆय परिणाम रूपवादवनु.(यः) यावनु(यत्‌श्रद्धः) याव श्रद्धॆयुळ्ळवनो(सः) अवनु(स एव) अंथवने.
 </details>
 </details>
 
@@ -217,8 +221,7 @@ Of whatever faith he is, viz., with whatever faith a man is possessed, that veri
 
 स एव सः - स तादृश श्रद्धापरिणामः – he will be that only. Means he will become according to that shraddha.
 
-shraddha. This is explained further r -
-
+This is explained further r -
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -281,6 +284,17 @@ Man comprises faith and whatever faith a man is possessed,' he is that verily- t
 
 That means the the fruits are shraddha or faith-related.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘सत्वं’- ऎंदरॆ अंतःकरण अथवा मनस्सु, ऎल्ला पुरुषर श्रद्धॆयु अवरवर अंतःकरणक्कॆ अनुगुणवागि आगुत्तदॆ. ऎंदरॆ अवर मनस्सु ऎंथ गुणदिंद कूडिरुवुदो आ विषयद श्रद्धॆयु उंटागुत्तदॆ. इल्लि ‘सत्व’ ऎंब शब्दवु हिंदॆ हेळिद देह, इंद्रिय मॊदलादवुगळन्नु तिळिसुत्तदॆ. “श्रद्दामयोऽयं पुरुषः‘’ - ऎंदरॆ ई पुरुषनु श्रद्धॆय परिणामवागिरुवनु. “यः यच्छ्रद्धः‘’ऎंदरॆ याव पुरुषनु याव बगॆय श्रद्धॆयिंद कूडिरुवनो, ‘स एव सः’ ऎंदरॆ अवनु अंथ श्रद्धॆय परिणामवागिरुवनु. पुण्य कर्म विषयगळल्लि श्रद्धायुक्तनागिद्दरॆ अवनु पुण्य कर्मद फलदॊडनॆ संयुक्तनागुत्तानॆ ऎंदु हेळिदुदरिंद फलद संबंधवु श्रद्दाप्रधानवादद्दु ऎंदु हेळिदंतॆ आयितु.
+
+**विवरणम्**
+
+‘सत्वानुरूपा’ - इल्लि सत्वगुणवन्नु हेळिल्ल. एकॆंदरॆ ऎल्ल पुरुषर श्रद्धॆयु सत्वगुणक्कॆ अधीनवागिरुवुदादरॆ राजस, तामस श्रद्धा विभाग सरि हॊंदुवुदिल्ल. सत्ववु सहकारियागि ऎल्ल कडॆयल्लियू अपेक्षितवागिदॆ ऎंदु हेळिदरॆ ‘हागल्ल’ ऎन्नुत्तेवॆ. एकॆंदरॆ रजो गुण मत्तु तमो गुणगळु हागॆये सर्वत्र इरुत्तवॆ. परस्पर अंगभावदिंद इद्दु इवु कॆलसवन्नु आरंभिसुत्तवॆ. ऎल्ल बगॆय श्रद्धॆगळिगू साधारण कारणवागि निर्दिष्टवाद सत्ववु गुणत्रयदिंद कूडिद अंतःकरणवे. ‘सत्व शब्दः देहेंद्रियादीनां प्रदर्शनार्थः’ -
+
+ऒंदु सामग्रियल्लि ऒंदन्नु निर्देशमाडुवुदु अवॆल्लवन्नू निर्देश माडिदंतॆये आगुत्तदॆ.
+</details>
 </details>
 
 तद् एव विवृणोति --
@@ -290,6 +304,15 @@ That means the the fruits are shraddha or faith-related.
 <details><summary>आदिदेवानन्दः</summary>
 
 Sri Krsna further explains the same subject:
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+अदन्ने विवरिसुत्तारॆ.
+
+**विवरणम्**
+
+श्रद्धॆयु सात्विक, राजस, तामसवॆंदु मूरु बगॆयागिरुवुदॆंदु हेळियाद मेलॆ सत्ववु ऎंदरॆ मनस्सु राजस, तामसवागिद्दरॆ श्रद्धॆयू राजस तामसवागुवुदु. मनस्सु सात्विकवागिद्दरॆ श्रद्धॆयू सात्विकवागिरुवुदु, ई अभिप्रायदिंद फल विशेषगळिगॆ श्रद्धा विशेषगळु कारण ऎंदु विवरिसुत्तारॆ.
 </details>
 </details>
 </details>

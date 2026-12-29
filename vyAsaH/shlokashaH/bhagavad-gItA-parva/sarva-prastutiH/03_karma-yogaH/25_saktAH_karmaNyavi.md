@@ -66,6 +66,17 @@ title = "25 सक्ताः कर्मण्यविद्वांसो"
 
 **Gita Meaning:** As the ignorant perform their duties with attachment, O Arjuna, so should men act without any the wise attachment, seeking manitenance of the world order.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 3.25–26**
+
+(भारत) ऎलै अर्जुनने,(अविद्वांसः) पूर्णवाद आत्मज्ञानविल्लदवरु(कर्मणि सक्ताः) कर्मबंध उळ्ळवरागि(यथा) हेगॆ(कुर्वंति) कर्मयोगवन्नु माडुत्तारॆयो(तथा) हागॆये (विद्वान्) आत्मज्ञानवुळ्ळवनू सह(असक्तः) संगविल्लदवनागि(लोकसंग्रहं चिकीर्षुः) लोकद जनरिगॆ सरियाद मार्गवन्नु तोरलिच्चिसिदवनागि(कुर्यात्) कर्मयोगवन्नु माडबेकु.
+
+**(अज्ञानां) आत्मन पूर्णज्ञानविल्लद(कर्मसंगिनां) कर्मयोगाधिकारिगळिगॆ(बुद्धिभेदं)**
+
+व्यत्यस्तवाद बुद्धियन्नु(न जनयेत्) उंटुमाडबारदु.(विद्वान्) ज्ञानियादवनु(युक्तः) कर्मयोगदिंदले आत्मावलोकनवन्ने साधिसबहुदॆंब बुद्धियिंद कूडिदवनागि(समाचरन्) कर्मयोगवन्ने आचरिसुववनागि(सर्वकर्माणि) सकल कर्मगळन्नु(जोषयेत्) अंतहवरु प्रीतिसुवंतॆ माडबेकु.
+</details>
 </details>
 
 
@@ -190,6 +201,7 @@ Such ones are not qualified for Jnaana Yoga which is practising knowledge about 
 
 They are qualified for Karma Yoga and practise it for the vision of the self and similarly the virtuous ones, should practise Karma Yoga, being unattached to work but for the vision of the self.
 </details>
+
 </details>
 
 
@@ -207,6 +219,7 @@ They are qualified for Karma Yoga and practise it for the vision of the self and
 
 The latter, giving guidance to others in virtuous conduct should protect the world from chaos with their example.
 </details>
+
 </details>
 
 

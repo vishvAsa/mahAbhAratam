@@ -88,8 +88,6 @@ If You think that Your form as all-creator, as all-ruler and as all-supporter, c
 
 ज्ञानबलैश्वर्यवीर्यशक्तितेजसां निधे – An abode to ज्ञान, बल, ऐश्वर्य, वीर्य, शक्ति and तेजस्तेजस् आत्मानं त्वम् अव्य यं अव्य यं मे दर्शय – reveal to me your form completely.
 
-Here
-
 Here अव्य य अव्य य is a क्रियाविशेषण – qualifies the verb
 
 दर्शय – it is an adverb. Reveal everything about your self to me is the meaning.
@@ -97,7 +95,6 @@ Here अव्य य अव्य य is a क्रियाविशेषण
 तत् – This indicates Bhagavan’s form which is supporting everything being the ruler and controlling creation, sustenance and functioning of every entiry. Here also the essential nature is mainly taught. Whether it is about form or about HIS modes, the extraordinary form of Bhagavan including everything is meant.
 
 योगेश्वर – In the group of auspicious qualities, even the ऐश्वर्य of the nature of अणिमा, महिमा etc are included. Arjuna desires to see the form that is going to be revealed by Bhagavan later. Krishna did not show अष्टाङ्गयोग etc. So the word योग means कल्याणगुणयोग. That is told as पश्य मे योगमैश्वरम्. ऐश्वरम् योगम् means being associated with the extraordinary power of rulership. प्रभो – This word in मया द्रष्टु म् इति प्रभो - indicates the bhaava ‘if you think so there is nothing impossible for you’. Or it may indicate the meaning of योगेश्वर. Just as words अश्वपति, धनपति etc denote lordship, one who rules over even the qualities which are limitless, he is called योगेश्वर. अव्य यम् – What Arjuna desires while wishing to see the wonderful vision of the Lord is indicated by this word. This denotes the form that is qualified by the entire set of auspicious qualities, vibhuti, roopa etc. That is commented in bhashya as सकलम्.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -117,6 +114,23 @@ Here अव्य य अव्य य is a क्रियाविशेषण
 **Gita Meaning:** If You think can behold Your cosmic form, then O Lord of Yoga, reveal Yourself to me completely
 
 If you think I can behold Your cosmic form comprising creation, sustentation, then O Lord of Yoga (Yoga connoting possession of knowledge and attributes - 11.8 will describe His knowledge, strength, glory etc. that are not expected in any one else) - reveal Yourself to me completely (4).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(प्रभो) स्वामिये,(योगेश्वर) कल्याणगुणगळ योगक्कॆ स्वामियादवने,(तत्) आ निन्न दिव्याद्भुत रूपवन्नु(मया द्रष्टुं शक्यं इति) नन्निंद नोडुवुदु शक्यवॆंदु(यदि मन्यसे) नीनु भाविसुवुदादरॆ(ततः) आ कारणदिंद(त्वं) नीनु(आत्मानं) निन्नन्नु(मे) ननगॆ(अव्ययं दर्शय) परिपूर्णवागि तोरिसु.
+
+आ - ऎंदरॆ ऎल्लवन्नू सृजिसुवुदू, ऎल्लवन्नू नियमिसुवुदू, ऎल्लक्कू आधारभूतवागिरुवुदू आद निन्न रूपवु नन्निंद नोडलु साध्यवॆंदु नीनु तिळिदिरुवुदादरॆ, आ कारणदिंद ऎलै योगेश्वरने, - योगवॆंदरॆ ज्ञान मॊदलाद कल्याण गुणगळयोग, ‘नन्न कल्याण गुणगळ योगवन्नू विभूति योगवन्नू नोडु’(गी. ११-८) ऎंदु मुंदॆ हेळल्पडुवुदष्टे? निनगिंत बेरॆयाद यारिगू उंटागलारद ज्ञान, बल, ऐश्वर्य, वीर्य, शक्ति, मत्तु तेजस्सुगळिगॆ निधियादवने, निन्नन्नु नीनु परिपूर्णवागि ननगॆ दर्शन माडिसु. ‘अव्ययं’ ऎंबुवुदु इल्लि क्रिया विशेषण. ‘निन्नन्नु सकलवागि ननगॆ तोरिसु’ - ऎंदर्थ.
+
+**विवरणम्**
+
+‘तत्’ - ई शब्दवु सृष्टिकर्ता आगि ऎल्ल स्थिति प्रवृत्तिगळिगॆ नियामकवागि ऎल्लक्कू आधारवाद रूपवन्नु बोधिसुत्तदॆ. इल्लियू स्वरूपवन्नु मुख्यवागि हेळिदॆ. रूपपरवादरू, प्रकारपरवादरू हिंदिन श्लोकदल्लि हेळिरुवंतॆ स्वरूप मत्तु रूप मॊदलादवन्नु ऒळगॊंडिरुव असाधारणवाद आकारवन्नु हेळुत्तदॆ.
+
+‘योगेश्वर’ - ‘अणिमा’, ‘गरिमा’ मॊदलाद ऐश्वर्य शक्तियू सह गुणगळल्लि अंतर्भाव हॊंदुत्तवॆ. मुंदॆ याव आकारवन्नु तोरिसिकॊडुत्तानॆयो अदन्नु इल्लि काणलु बयसिदॆ. अष्टांग योगादिगळन्नु अर्जुननिगॆ तोरिसिकॊट्टिल्ल. आदुदरिंद ‘योग’ शब्दक्कॆ कल्याणगुणगळ योगवॆंब अर्थ. इदन्नु ‘पश्य मे योगमैश्वरं’ ऎंदु ताने हेळिद्दानॆ श्री कृष्ण.
+
+‘प्रभो’ - ‘नीनु हागॆ ऎणिसुवुदादरॆ निनगॆ यावुदू दुष्करवल्ल’ ऎंदु तिळिसुव गुण विशेषवन्नु ई शब्द तिळिसुत्तदॆ. अथवा योगेश्वर ऎंब शब्द हेळुव अभिप्रायवन्नु इदु सूचिसबहुदु. ‘अश्वपति’, ‘धनपति’ मॊदलाद शब्दगळ हागॆ अपारवागिरुव गुणगळ दृष्टियिंद गुणगळन्नू नियमिसुववनादुदरिंद योगेश्वर शब्दवन्नु इल्लि हेळिदॆ.
+
+‘अव्ययं’ - परमात्मन अद्भुतरूपवन्नु काणलिच्छिसुववनु विशेषवागि अपेक्षिसुवुदन्नु इदु सूचिसुत्तदॆ. समस्तवाद गुण, विभूति, रूप इवुगळिंद विशिष्टवाद रूपवन्नु इदु हेळुत्तदॆ. इदन्नु भाष्यदल्लि ‘सकलं’ ऎंदु हेळिद्दारॆ.
 </details>
 </details>
 
@@ -177,6 +191,15 @@ Thus, prayed to by Arjuna, who was desirous to know, and whose voice was therefo
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 समस्त कल्याणगुणगळेनु, महत्तु गळाद विभूतिगळेनु, इवुगळिन्द विशिष्टवाद रूपवन्नु प्रदर्शय ऎम्ब प्रार्थनॆ ऎन्दु विशेषार्थवु दॊरॆयुत्तदॆम्ब भाववु. इदरिन्द
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+हीगॆ कूतूहलदिंद कूडिदवनू हर्षदिंद गद्गदवाद स्वरवुळ्ळवनू आद अर्जुननिंद प्रार्थिसल्पट्ट भगवान् श्रीकृष्णनु हीगॆ हेळिदनु.
+
+**विवरणम्**
+
+भगवंतनु तन्न विश्वरूपवन्नु अर्जुननिगॆ तोरलु कारणवन्नू हागॆ अर्जुननु प्रश्निसुवाग अवन भक्त्यवस्थॆयन्नू इल्लि सूचिसिद्दारॆ. भक्तन अवस्थॆयु ‘बद्धेनांजलिना नतेन शिरसा गात्रैस्सरोमोद्गमैः कंठेन स्वरगद्गदेन नयनेनोद्दीर्णबाष्पांबुना’(मुकुंदमाला. २०) ऎंबंतॆ इरुवुदॆंबुदन्नु इदु तोरिसुत्तदॆ.
 </details>
 </details>
 </details>

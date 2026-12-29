@@ -2,7 +2,8 @@
 title = "+टीका"
 +++
 
-मधुसूदन-सरस्वती - : [TW](https://archive.org/details/bhagavad-gita-gudhartha-dipika-madhusudana-saraswati-hindi/page/10/mode/1up)
+मधुसूदन-सरस्वती - : [TW](https://archive.org/details/bhagavad-gita-gudhartha-dipika-madhusudana-saraswati-hindi/page/10/mode/1up)  
+Nyasabhakti.com: [गीताभाष्यम् — तात्पर्यचन्द्रिका](https://nyasabhakti.com/book-reader/?book=gitabhashya&wc=gitabhashya-v1.2.0-normalized-editor&page=page-0017) · [गीताभाष्यम् (कन्नड, एन्. एस्. अनन्तरङ्गाचार्यः)](https://nyasabhakti.com/book-reader/?book=gitabhashya-nsa-kannada&wc=gitabhashya-nsa-kannada-candidate-20261217T154737Z&page=page-0001)
 
 <details><summary>TODO: Pending</summary>
 

@@ -81,6 +81,13 @@ Which are those fruits attained that are without any blemish and are due to incr
 
 To the query 'regarding fruits of Sattva', the Lord responds - Ascending Sattva witnesses 'true and direct knowledge of the self.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(सत्वात्) अभिवृद्धवाद सत्त्वगुणदिंद(ज्ञानं) यथार्थ ज्ञानवु(सं जायते) उंटागुत्तदॆ. (रजसः) रजोगुणदिंद(लोभः एव च) लोभवे प्राप्तवागुत्तदॆ.(तमसः) तमो गुणदिंद(प्रमाद मोहौ) प्रमाद मोहगळू(अज्ञानमेव च) हागू अज्ञानवे(भवतः) उंटागुत्तवॆ.
+
+अधिकवाद सत्त्वगुणदिंद उंटाद आ निर्मलवे मॊदलाद फलवु यावुदु ऎंबुदन्नु हेळुत्तारॆ.
+</details>
 </details>
 
 **तथा प्रवृद्धाद् रजसः** स्वर्गादि-फल-**लोभो** जायते।
@@ -137,10 +144,7 @@ From Tamas similarly develops 'negligence' leading to evil deeds; and from this,
 
 ततः च मोहो विपरीतज्ञानम्, ततः च अधिकतरं तमः, ततः च अज्ञानं । ज्ञानाभावः – from that delusion or wrong knowledge, from that further increase in tamas and again from that ignorance or absence of proper knowledge happens.
 
-happens.
-
 In the previous sloka it was told that from the quality of satva the excess impurities of mind will be removed and their mind will become pure. It was also told that from the quality of rajas which has increased grief arises and from the quality of tamas which has increased ignorance arises. When these conditions happen, what important things happen due to them is told here. In the mind which is pure, knowledge of discrimination arises and the leads to the realization of the knowledge of the Self. From the quality of rajas, desire in the experience of wordly and heavenly pleasures arises. When the quality of tamas increases, engagement in wrong activities happens and that leads to wrong knowledge and finally lack of knowledge.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -159,6 +163,17 @@ From the rayas similarly increased, there springs covetousness for Searga and su
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Negligence leading to evil deeds is the result of Tamas - as a consequence of this, delusion develops leading to Tamas furthermore and hence ignorance (17).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+हीगॆ जन्म परंपरॆयिंद उंटाद अधिकवाद सत्त्वगुणदिंद आत्म याथात्म्यद साक्षात्कार रूपवाद ज्ञानवु उंटागुत्तदॆ. हागॆये वृद्धिहॊंदिद रजोगुणदिंद स्वर्ग मॊदलाद फलगळल्लि आशॆयुंटागुवुदु. हागॆये अभिवृद्धवाद तमोगुणदिंद ‘प्रमादः’ - ऎंदरॆ अजागरूकतॆय कारण असत्कर्मगळल्लि प्रवृत्ति उंटागुत्तदॆ. आ कारणदिंदले ‘मोहः’ - ऎंदरॆ विपरीत ज्ञान उंटागुत्तदॆ. अदरिंद इन्नू हॆच्चाद तमस्सु. आ कारणदिंद ‘अज्ञानं’ - ऎंदरॆ ज्ञानद अभाववुंटागुत्तदॆ.
+
+**विवरणम्**
+
+हिंदिन श्लोकदल्लि सत्त्वदिंद मनस्सिन अधिकवाद दोषगळु होगि परिशुद्ध चित्तरागुवरॆंदु हेळलायितु. वृद्धि हॊंदिद रजोगुणदिंद दुःखवू, वृद्धि हॊंदिद तमोगुणदिंद अज्ञानवू उंटागुवुवु ऎंदु हेळिदरु. हीगॆ आदरॆ अवुगळिंद मुख्यवागि उंटागुवुवु यावुवु ऎंबुदन्नु इल्लि हेळुत्तारॆ.
+
+परिशुद्धवाद चित्तदल्लि शास्त्रज्ञान, विवेकज्ञानगळु उंटागि आत्मन निजस्वरूपद ज्ञान उंटागुत्तदॆ. रजोगुणदिंद ऐहिकवाद मत्तु पारलौकिकवाद फल भोगदल्लि आशॆ उंटागुत्तदॆ. तमोगुणद आधिक्यदल्लि अकार्यगळल्लि प्रवृत्तियू अदरिंद विपरीत ज्ञानवू उंटागि कॊनॆगॆ ज्ञानाभावदल्लि फलिसुत्तदॆ.
 </details>
 </details>
 </details>

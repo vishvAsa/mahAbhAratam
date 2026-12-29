@@ -86,6 +86,19 @@ Whatever body It acires, and from whatever body It departs, the lord of the sens
 
 **Gita Meaning:** The jivaatma, which is the controller of the body, carries Its different conceptions of life ( mind and senses) vaayur gandhaan ivaashayaath (8) from one body (and again
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(ईश्वरः) देहेंद्रियगळिगॆ ईश्वरनागिरुव जीवात्मनु(यत् शरीरं) याव शरीरवन्नु(यदा) यावाग(आप्नोति) हॊंदुत्तानॆयो(यत् च अपि) याव शरीरद स्थितियिंद मरणहॊंदि(उत्कामति) हॊरहॊरडुत्तानो आग(एतानि) ई इंद्रियगळन्नु(गृहीत्वा) तॆगॆदुकॊंडु(वायुः) वायुवु (आशयात्) गंधक्कॆ आश्रयवागिरुव हूवे मॊदलादवुगळिंद(गंधानि इव) परिमळगळन्नु हेगॆ तॆगॆदुकॊंडु होगुत्तदॆयो हागॆ(संयाति) हॊरटु होगुत्तानॆ.
+
+ई जीवात्मनु याव शरीरवन्नु हॊंदिरुत्तानो, हागॆये याव आ शरीरदिंद निष्क्रमिसुत्तानॆयो, आ शरीरदल्लि इंद्रियगळिगॆल्ला नियामकनागिरुत्ता ई जीवात्मनु ई इंद्रियगळन्नु भूतसूक्ष्मगळ जॊतॆगॆ तॆगॆदुकॊंडवनागि, वायुवु सुगंधक्कॆ आश्रयवाद द्रव्यदिंद गंधवन्नु हेगॆ तॆगॆदुकॊंडु होगुवुदो हागॆ प्रयाण माडुत्तानॆ.
+
+‘वायुर्गंधानिवाशयात्’ - ऎंदरॆ हूमालॆ, चंदन, कस्तूरि इवे मॊदलाद आश्रयदिंद सूक्ष्मवाद अवयवगळिंद कूडिद गंधगळन्नु ग्रहिसि बेरॆय कडॆगॆ वायु हेगॆ संचरिसुत्तानॆयो हागॆ जीवनु तानु(बिट्टुहोगुव) शरीरदिंद इंद्रियगळन्नु तॆगॆदुकॊंडु होगुत्तानॆ ऎंदु अर्थ.
+
+**विवरणम्**
+
+जीवनु यावाग भूतसूक्ष्मगळन्नू इंद्रियगळन्नू तॆगॆदुकॊंडु होगुवनॆंबुदन्नु इल्लि हेळिदॆ. देहेंद्रियादिगळिगॆ स्वामियादवनु इवनु. कर्मानुगुणवागि तनगॆ प्राप्तवाद शरीरदिंद मरणकालदल्लि हॊरहॊरडुवाग सूक्ष्मरूपदल्लि जीवनु भूतसूक्ष्मगळन्नू आरु इंद्रियगळ सूक्ष्मगळन्नू तन्नॊडनॆ तॆगॆदुकॊंडु होगुत्तानॆ. ई भूतसूक्ष्मगळ मत्तु इंद्रियगळ संबंध इवनिगॆ मोक्षवागुववरॆगू तप्पिद्दल्ल. “तदंतर प्रतिपत्तौरंहति संपरिष्कृतः”(वे. सू. ३-१-१) ऎंदु सूत्रगळल्लि हेळि जीवनिगॆ उत्कांतियल्लियू प्रकृति संबंधवन्नु निरूपिसिदॆ. इल्लि ज्ञानेंद्रियगळन्नु मात्र हेळिदॆयल्ला? कर्मेंद्रियगळन्नु हेळिल्लवल्ला? ऎंदु केळिदरॆ कर्मेंद्रियगळ गमन उपलक्षित. अवुगळ व्यापार ज्ञानेंद्रियगळिगॆ अधीनवागिदॆ. आदुदरिंद ज्ञानेंद्रियवन्नु हेळिदुदरल्लि कर्मेंद्रियगळु अंतर्गतवागिवॆ.
+</details>
 </details>
 
 **वायुर् गन्धान् इवाशयात्** --  
@@ -111,8 +124,7 @@ Just as the wind takes away scents with subtle parts from flower-garlands, sanda
 
 <details><summary>नरसिंहः (En)</summary>
 
-वायुः गन्धान् इव आशयात् - यथा वायुः स्रक्चन्दनकस्तूरिकाद्याशयात् - तत्स्थानात् सूक्ष्मावयवैः सह गन्धान् गृहीत्वा अन्यत्र संयाति तद्वदित्यर्थः – It is just like air travels carrying with it scents with subtle parts from fragrant substances such as flower garlands, sandal, kasturi etc. www.sadgopan.org In this sloka, when Jivatman carries subtle elements and senses with him is told. He is the lord of the body and senses. He has acquired the body according to the karma done earlier. When the duration of that life ends, he departs from that body and would enter into another body. That time he carries with him the subtle elements and all six senses in subtle state is told here as per shrutis, sutras also. This association exists for the Jivatman till moksha. It is said in brahma sutra तदन्तर प्रतिपत्तौ रंहति संपरिष्वक्तः प्रश्न निरूपणाभ्याम् (वे.सू. 3-1-1). Though only sense organs of knowledge – ज्ञानेन्द्रियs are mentioned here, it includes कर्मेन्द्रियs also. The functioning of the karmendriyas are under the control of jnaanendriyas and so it is assumed that they are also included.
-
+वायुः गन्धान् इव आशयात् - यथा वायुः स्रक्चन्दनकस्तूरिकाद्याशयात् - तत्स्थानात् सूक्ष्मावयवैः सह गन्धान् गृहीत्वा अन्यत्र संयाति तद्वदित्यर्थः – It is just like air travels carrying with it scents with subtle parts from fragrant substances such as flower garlands, sandal, kasturi etc. In this sloka, when Jivatman carries subtle elements and senses with him is told. He is the lord of the body and senses. He has acquired the body according to the karma done earlier. When the duration of that life ends, he departs from that body and would enter into another body. That time he carries with him the subtle elements and all six senses in subtle state is told here as per shrutis, sutras also. This association exists for the Jivatman till moksha. It is said in brahma sutra तदन्तर प्रतिपत्तौ रंहति संपरिष्वक्तः प्रश्न निरूपणाभ्याम् (वे.सू. 3-1-1). Though only sense organs of knowledge – ज्ञानेन्द्रियs are mentioned here, it includes कर्मेन्द्रियs also. The functioning of the karmendriyas are under the control of jnaanendriyas and so it is assumed that they are also included.
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -132,6 +144,7 @@ In regard to what indeed these organs of sense are, Ho (Sri Krya)
 
 Just as the wind carries with it scents from flower-garlands, sandal, musk etc so also the self on its way to the next body takes with It from the departed body the senses and subtle elements (different conceptions of life) (8).
 </details>
+
 </details>
 </details>
 

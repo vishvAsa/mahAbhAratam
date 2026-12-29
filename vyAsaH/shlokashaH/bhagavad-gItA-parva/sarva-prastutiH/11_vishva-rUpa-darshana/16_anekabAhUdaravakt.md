@@ -71,10 +71,9 @@ I behold Your infinite form on all sides with many arms, stomachs, mouths and ey
 
 I behold you everywhere having many arms, stomachs, mouths and eyes and having infinite form.
 
-form. विश्वेश्वर – O ruler of the Universe, विश्वरूप – One who has the entire universe as his body, because you are अनन्त – the reason why you are infinite, for that same reason I do not see your end or middle or beginning.
+विश्वेश्वर – O ruler of the Universe, विश्वरूप – One who has the entire universe as his body, because you are अनन्त – the reason why you are infinite, for that same reason I do not see your end or middle or beginning.
 
 We have to note again the anvaya of सर्वतः here – If it is सर्वतोऽनन्तरूपम् – If the anvaya is such, the word सर्वतः would be of no use as आनन्त्य is already told. If the anvaya is taken as सर्वतः पश्यामि then it would be proper for having got दिव्य चक्षुस्. So Bhashya is सर्वतः पश्यामि. विश्वेश्वर – This is the cause of being विश्वरूप and so explained as विश्यस्य नियन्तः. A शरीरि is one who pervades and controls the body.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -92,6 +91,21 @@ Everywhere I see You of boundless form, with many arms, stomachs, mouths, and ey
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Arjuna Said: Lord , I behold assembled in Your body all gods and hosts of different beings - Brahma in his lotus - throne Siva who is in Brahma, the seers and the lustrous snakes.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(अनेक बाहूदरवक्त्रनेत्रं) अनेकगळाद बाहुगळेनु उदरगळेनु, मुखगळेनु, नेत्रगळेनु इवुगळन्नुळ्ळवनू(अनंतरूपं) अनंतरूपगळन्नुळ्ळवनू आद(त्वां) निन्नन्नु(सर्वतः) ऎल्लॆल्लियू (पश्यामि) नोडुत्तिद्देनॆ.(विश्वेश्वर) विश्वनियामकने,(विश्वरूप) विश्वशरीरकने,(नांतं पश्यामि) निन्न रूपद अंतवन्नु काणुत्तिल्ल,(पुनः तव आदिं न) मत्तॆ निन्न रूपद आदियावुदॆंबुदन्नु काणुत्तिल्ल. (मध्यं न) मध्यवन्नू काणुत्तिल्ल.
+
+अनेकवाद बाहुगळु, उदरगळु, वक्त्रगळु मत्तु नेत्रगळन्नुळ्ळवनू, अनंतरूपनू आद निन्नन्नु ऎल्ल कडॆयल्लियू संदर्शिसुत्तिरुवॆनु. विश्वेश्वर - ऎंदरॆ विश्वक्कॆल्ला नियामकनादवने, विश्वरूप - ऎंदरॆ विश्ववन्नॆल्ला तन्न शरीरवन्नागि उळ्ळवने, याव कारणदिंद नीनु अनंतनागिरुवॆयो आ कारणदिंदले निन्न अंतवन्नागली मध्यवन्नागली, आदियन्नागली काणुवुदिल्ल.
+
+**विवरणम्**
+
+‘सर्वतोऽनंतरूपं’ ऎंदु अन्वयवादरॆ ‘सर्वतः’ ऎंब शब्दक्कॆ वैयर्थ्यवुंटागुत्तदॆ. ‘सर्वतः पश्यामि’ ऎंदु अन्वय माडिदरॆ दिव्यचक्षुस्सिन लाभक्कॆ अनुगुणवागुवुदु. आदुदरिंद अन्वयवन्नु हागॆ माडिद्दारॆ.
+
+‘विश्वेश्वर’ - ‘विश्वेश्वर’ ऎंब शब्दवु ‘विश्वरूपत्व’क्कॆ कारणवॆंब भावदिंद ‘विश्वेश्वर’ शब्दक्कॆ विश्वद नियंता ऎंब अर्थ माडिद्दारॆ. व्यापिसि नियमन माडुववनु शरीरियष्टे?
+
+‘नांतं नमध्यं’ - अंतवू, मध्यवू इरुत्तिद्दरू काणुत्तिल्ल ऎंब अर्थ इल्लि विवक्षितवल्ल. एकॆंदरॆ अर्जुननिगॆ दिव्यचक्षुस्सन्नु कॊट्टिरुवुदरिंद हागॆ काणदॆ इरुवुदक्कागुवुदिल्ल. आदुदरिंद ‘अनंतरूप’ नादुदरिंद आदि, मध्य, अंतगळ अभावद कारण काणुत्तिल्ल ऎंब भाव. ‘विश्वरूप’ ऎंबुवुदरिंदलू इदु विवक्षित. देशतः, कालतः, आदिमध्यांतगळ निषेधवन्निल्लि माडिदॆ ऎंब भाव.
 </details>
 </details>
 

@@ -63,13 +63,11 @@ That gift which is given to unworthy recipients at wrong place and time, without
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.22 17.22
+Sloka 17.22
 
 अदेशकाले In a place and at a time against what is prescribed by shastra अपात्रेभ्यः यत् दानं दीयते daana that is given to unworthy recipients असत्कृतम् and daana given without due respect अवज्ञातं and uncourteously, तत् तामसमुदाहृतम् that is said to be taamasa daana. अदेशकाले अपात्रेभ्यः च यत् दानं दीयते, असत्कृतं - पादप्रक्षालनादिगौरवरहितम्, अवज्ञातं - सावज्ञम्, अनुपचारयुक्तम् यत् दीयते तत् तामसं उदाहृतम् ।
 
 Daana given in a place and at a time not prescribed by shastra and also to undeserving ones is taamasa daana. Also asatkrutam – means without respect like paada prakshaalana etc.
-
-etc.
 
 etc., and अवज्ञातम् – means with contempt or without the courtesy as ordained in shastra – what ever daana is given is said to be taamasa daana.
 
@@ -80,7 +78,6 @@ etc., and अवज्ञातम् – means with contempt or without the cou
 अवज्ञातम् – One should utter nice words – like ‘we are really blessed that you are receiving this daana, it is our bhagya that we have such a person as you receiving daana and so on’. If one thinks he is superior to the one receiving and neglects him while giving daana, it is taamasa daana. So even in proper place and time, सत्कार etc are necessarily to be followed.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -98,6 +95,21 @@ Sloka
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** The gift made at an unpurified place and improper time to undeserving person without due respect and attention is called the gift of Taamasic nature.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 17.22–21**
+
+(अदेशकाले) शास्त्रक्कॆ विरुद्धवाद देश मत्तु कालदल्लि(अपात्रॆभ्यः) दानक्कॆ अर्हरल्लदवरिगॆ(यत् दानं दीयते) याव दानवु कॊडल्पडुत्तदॆयो मत्तु(असत्कृतं) गौरवरहितवागि(अवज्ञातं) अलक्ष्यदिंद याव दानवु कॊडल्पडुत्तदॆयो(तत्) आ दानवु(तामसमुदाहृतं) तामस ऎंदु हेळिसिकॊळ्ळुत्तदॆ.
+
+विहितवल्लद देशदल्लियू कालदल्लियू दानक्कॆ अनर्हरादवरिगॆ याव दानवु कॊडल्पडुत्तदॆयो ‘असत्कृतं’ - ऎंदरॆ पादप्रक्षाळनॆ मॊदलाद गौरवविल्लदॆ ‘अवज्ञातं’ - ऎंदरॆ अलक्ष्यदिंद अंदरॆ शास्त्र विहितवाद उपचारविल्लदॆ याव दानवु कॊडल्पडुत्तदॆयो अदु तामसवॆंदु हेळल्पडुत्तदॆ.
+
+**विवरणम्**
+
+“अदेशः” - निकृष्टवाद देशदल्लि(भगवद्भक्तरु इल्लदंतह देशदल्लि) अकाले- रात्रि मॊदलादद्दु, ‘अपात्रॆभ्यः’ - पंक्ति भोजनक्कॆ बहिष्कृतरादवरू, मूर्खरू, तस्कररू, जूजुगाररू वंदिवैताळिकरू मॊदलादवरु दानक्कॆ अनर्हरु.
+
+‘असत्कृतं’-सत्कार माडदॆ अंदरॆ पाद प्रक्षालन, अर्घ्य, पाद्य, इवुगळन्नु माडदॆ सावज्ञं - उपचारोक्तिगळन्नु हेळदॆ, तन्न उत्कर्षदल्लि अभिमान हॊंदि दान स्वीकरिसुववन विषयदल्लि निकृष्ट बुद्धि इरुवुदु अवज्ञॆ. देश काल मॊदलादवु कूडिद्दरू सत्कार, मानपूर्वकवागि आगदे होदरॆ दानवु ऊर्जितवागुवुदिल्ल.
 </details>
 </details>
 
@@ -136,6 +148,15 @@ So far, the divisions due to differences of Gunas in respect of sacrifices, aust
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 The gift that is made to undeserving persons at a wrong place and improper time without extending due respect like cleansing the feet (asathkritham), and with contempt / disdain and without courtesy, is said to be of Tamasic nature (22).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ई प्रकारवागि वेद विहितवाद यज्ञ, तपस्सु मत्तु दानगळिगॆ सत्त्वादि गुणगळ भेददिंद भेदवु हेळलायितु. ईग वैदिकवाद आ यज्ञादिगळिगॆ प्रणवद संबंधदिंदलू मत्तु ‘तत्’, ‘सत्’ ऎंब शब्दगळॊडनॆ हेळल्पडुवुदरिंदलू उंटागुव लक्षणवु हेळल्पडुत्तदॆ.
+
+**विवरणम्**
+
+इदुवरॆगॆ हेळिद त्रैविध्यदंतॆ, इदु बेरॆ ऒंदु त्रैविध्यवन्नु हेळुवुदॆंब शंकॆयन्नु होगलाडिसलु इल्लि इदुवरॆगॆ हेळिदुदॆल्लदर लक्षणपरवादुदु इदु ऎंदु संगतियल्लि तिळिसलागिदॆ.
 </details>
 </details>
 </details>

@@ -85,7 +85,7 @@ title = "01 श्री भगवानुवाच"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 9.1 9.1
+Sloka 9.1
 
 यत् ज्ञात्वा Knowing which अशुभात् मोक्ष्यसे you will be released from all evil गुह्य तमं that utmost secret or confidential teaching विज्ञानसहितं along with specifics ज्ञानम् that knowledge which is of the form of devotional meditation अनसूयवे ते प्रवक्ष्यामि I will teach in detail to you who is without any jealousy.
 
@@ -106,7 +106,6 @@ The main teaching of this chapter is nature of Upasana.
 The terms राजविद्या, राजगुह्य म् etc praise and extol Bhaktiyoga and that is it is अर्थवाद which means प्रशंसावाक्यs. And the reasonableness of all these is justified which is उपपत्ति. By all these, it is concluded that the main teaching of this chapter is deciding the nature of Bhakti.
 
 इदं तु – The word तु indicates this is superior to Karmayoga and Jnanayoga. ते गु तमं – The word गुह्य तमम् is in superlative. It conveys several meanings – that it has been kept high confidential or it is the most secret teaching and that one should acquire this knowledge with utmost concentration, faith and devotion. It attracts one’s immediate attention. It is a great secret and so should be protected very carefully. One should not teach this to anyone and everyone. In the end also Krishna says – इदं ते नातप्स्काय नाभक्ताय कदाचन । न च अशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति ॥ (18-67). It is very very valuable and capable of getting utmost benefits. All these are meant by the word गुह्य तमम्. भक्तिरूपम् उपासनाख्यं ज्ञानं विज्ञानसहितम् – उपासनगत-विशेषज्ञान-सहितम् – Here ज्ञानं in mula sloka means भक्तिरूपम् उपासनाख्यं ज्ञानम्. It is not mere knowledge but knowledge of the form of devotional meditation. विज्ञानसहितम् is commented as उपासनगतविशेषज्ञानसहितम् – the special knowledge of the various aspects or specifics of upasana. The words ज्ञन and विज्ञान told here are to be taken as per context. Earlier also it was told ज्ञानं तेऽहं सविज्ञानं इदं वक्ष्यामि अशेषतः (7-2) where ज्ञानम् means the knowledge of the essential nature of Paramatman and विज्ञानम् means the various unique attributes of Paramatman. Here it is about upasana.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -130,6 +129,13 @@ THE LORD SAID 1 I shall teach you who are without envy this most secret knowledg
 (3) The Lord said My dear Arjuna, to you who do not find fault, I shall unfold the most confidential knowledge knowing which you shall be relieved from the evil of worldly existence.
 
 This is the sovereign science, the most secret of all secrets, because it gives the direct perception which is as per Dharma, enjoyable to practise and everlasting.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(यत्‌ज्ञात्वा) यावुदन्नु तिळिदुकॊंडु(अशुभात्) अशुभवादुदरिंद(मोक्ष्यसे) बिडल्पडुवॆयो अंतह(गुह्यतमं) परमरहस्यवादुदू(विज्ञानसहितं) विशेष ज्ञानगळिंद कूडिदुदू आद(ज्ञानं) भक्तिरूपवाद उपासनॆ ऎंब ज्ञानवन्नु(अनसूयवे ते) असूये इल्लद निनगॆ (प्रवक्ष्यामि) चॆन्नागि तिळिय हेळुत्तेनॆ.
+
+(नाल्कु बगॆय) उपासकरल्लि इरुव भेदक्कॆ कारणवाद विशेषगळन्नु प्रतिपादिसिद्दायितु. ईग उपास्यनाद परम पुरुषन माहात्म मत्तु ज्ञानिगळ वैलक्षण्य इवुगळन्नु विवेचिसि भक्तिरूपवाद उपासनॆय स्वरूपवन्नु हेळुत्तारॆ.
 </details>
 </details>
 
@@ -179,6 +185,39 @@ Having heard Krishna say that Krishna is different and distinct from all sentien
 Men having no faith in this Dharma, Oh Arjuna, the conqueror of enemies, fail to attain Me revolving in the pathway of samsaara.
 
 To you, Arjuna who are not jealous of Me, I shall declare the most confidential knowledge known as Upasaana, of bhakti - form, clarifying as to how it is different from other meditation.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+असूयॆ इल्लदवनाद निनगॆ परम रहस्यवादुदू, भक्तिरूपवागिद्दु उपासनॆ ऎंदु हेळिसिकॊळ्ळुवंथदू आद ज्ञानवन्नु, आ उपासनॆगॆ हॊंदिकॊंडिरुव विशेष ज्ञानदॊडनॆ हेळुवॆनु. नन्न विषयवादुदू, इतर समस्त विषयगळिगिंत विलक्षणवादुदू, अपरिमितवाद प्रकारवन्नुळ्ळुदू आद माहात्म्यवन्नु केळि, ‘इदु हीगॆये संभविसुत्तदॆ’, - ऎंदु तिळियुव निनगॆ हेळुत्तेनॆ ऎंब अर्थ. ई
+
+ज्ञानवन्नु अनुष्ठान पर्यंतवागि तिळिदरॆ नन्न प्राप्तिगॆ विरोधवागिरुव ऎल्ल अशुभगळिंदलू नीनु मुक्तनागुवॆ.
+
+**विवरणम्**
+
+ऎंटनॆय अध्यायक्कू ऒंभत्तनॆय अध्यायक्कू इरुव संगतियन्नु यामुनर गीतार्थ संग्रहक्कनुसारवागि निरूपिसिद्दारॆ. गीतार्थ संग्रह श्लोकक्कनुसारवागि(श्लो. १३) ई अध्यायदल्लि (१) भगवंतन महात्म्यॆ(२) मनुष्यनागि अवतरिसिरुवागलू परत्वविरुविकॆ(३) महात्मर विशेष मत्तु (४) भक्तियोग स्वरूप ऎंब नाल्कु अंशगळन्नु प्रतिपादिसलागिदॆ.
+
+ई अध्यायदल्लि हेळुव प्रधानवाद विषय उपासनॆय स्वरूपद निष्कर्षॆ.
+
+‘भक्तिरूपस्य उपासनस्य’ - ई अध्यायदल्लि हागू बेरॆ प्रकरणगळल्लि बळसिरुव ‘भजनॆ’, ‘उपासन’ ऎंब शब्दगळु ऒंदे विषयवन्नु कुरितद्दाद्दरिंद, श्रुतियल्लि सिद्धवाद ‘उपासन’वन्ने इल्लि ‘भक्ति’ शब्ददिंद विशेषिसि हेळिदॆ ऎंब अभिप्राय.
+
+भक्ति स्वरूप निष्कर्षॆये ई अध्यायद तात्पर्य. उपक्रम, उपसंहार, अभ्यास, अपूर्वतॆ, अर्थवाद मत्तु फल - ऎंब आरु तात्पर्य लिंगगळिंद इदु सिद्धवागुत्तदॆ. ‘इदं तु ते गुह्यतमं’ ऎंदु ज्ञानरूपवादुदन्नु उपक्रमदल्लि हेळिदॆ. अदन्ने ‘मन्मनाभव’ ऎंदु उपसंहार माडिदॆ. अध्यायद मध्यदल्लि अनेक सल ‘भजनॆ’ य विचारवन्ने मत्तॆ मत्तॆ हेळिदॆ. प्रत्यक्षरूपत्व, निरतिशय प्रियत्व, कीर्तन, नमस्कार मॊदलाद अपूर्ववादवन्नु भक्तिस्वरूपक्कॆ सेरिदवॆंदु हेळिदॆ. इदु तन्न स्वरूपदिंदले निरतिशयवाद फलवन्नु साधिसिकॊडुवुदॆंदू प्रतिपादिसलागिदॆ.
+
+‘राजविद्या राजगुह्यं’ मॊदलाद प्रशंसा रूपवाद अर्थवादवू कंडुबरुत्तिदॆ. आदुदरिंद ई आरु उपपत्तिगळिंद ई अध्यायद तात्पर्य भक्तिस्वरूपद निष्कर्षॆ ऎंदु सिद्धवागुत्तदॆ.
+
+‘इमंतु’ - इल्लि ‘तु’ ऎंबुवुदरिंद कर्मयोग मत्तु ज्ञान योगगळिगिंत इदु अधिकवादुदॆंदु सूचिसिदॆ.
+
+‘गुह्यतमं’ - ई उपदेशवन्नु आदरदिंद केळलु प्रोत्साहिसुवुदक्कू ई उपदेशवन्नु गोप्यवागिडबेकॆंबुदन्नु सूचिसुवुदक्कू हीगॆ हेळिदॆ.
+
+‘ज्ञानं विज्ञान सहितं’ - ‘ज्ञानं’ ऎंदरॆ भक्तिरूपवाद उपासनॆय ज्ञान. ‘विज्ञानं’ ऎंदरॆ आ उपासनॆय प्रकारगळन्नु तिळिसुव विशेष ज्ञान. हिंदॆ ‘ज्ञानं तेऽहं सविज्ञानं इदं वक्ष्याम्य शेषतः’ (गी. ७-२) ऎंबल्लि हेळिरुव ‘ज्ञान’ मत्तु ‘विज्ञान’ शब्दगळु परमात्मन स्वरूप ज्ञानवन्नू आ परमात्मन विशेषणगळ ज्ञानवन्नू क्रमवागि हेळुत्तवॆ. इल्लि हेळिरुव ‘ज्ञान’ ‘विज्ञान’गळु अवुगळिगिंत बेरॆयादवु.
+
+‘अनसूयवे ते’- अर्जुननु असूयॆ इल्लदवनु ऎंबुदन्नु निरूपिसलु भाष्यदल्लि ‘मद्विषयं’ ऎंदारंभिसि ‘एवमेव संभवतीति मन्वानाय’ ऎंदु विवरिसिद्दारॆ. भगवंतनु तनगिंत बेरॆयाद ऎल्ल चेतनाचेतन पदार्थगळिगिंत विलक्षणनागि अपारवाद महिमॆयुळ्ळवनु ऎंबुदन्नु
+
+केळि, ‘अदु हागॆये सरि’ - ऎंदु तिळियुववनादुदरिंद अर्जुन असूयॆ इल्लदवनु. गुणवुळ्ळुदरल्लि गुणविदॆयॆंदु निश्चयवन्नु हॊंदुवुदु अनसूयुविन लक्षण. गुणदल्लि दोषत्व बुद्धि असूयॆ. शिष्यनु उपदेशक्कॆ योग्यनॆंबुदु अवन अनसूयत्वदिंद निश्चयवागुत्तदॆ. ‘विद्या ब्राह्मणमेत्याह शेवधिस्तेऽस्मि रक्षमां । असूयकाय मां मादाः तथा स्यां वीर्यवत्तमा ॥’(भा. मो. ३२८-४९) गीतॆयल्लियू, ‘न च मां योऽभ्यसूयति’(गी. १८-६७) ऎंदु हेळलागिदॆ.
+
+‘यज्ञानं अनुष्ठान पर्यंतं ज्ञात्वा’ - एनन्नु माडबेकु ऎंबुदर ज्ञानवे मोक्षक्कॆ कारणवल्ल. हागॆ उपासन स्वरूपवन्नु तिळिदु अदन्नु हागॆ अनुष्ठिसबेकु. अनुष्ठानद मूलकवे मोक्ष. वाक्यार्थ ज्ञान मात्रदिंदले मोक्षविल्लवॆंब भाव.
+
+‘मत्प्राप्ति विरोधिनः सर्वस्मादशुभात्’ - कर्मयोग मॊदलादवु भक्तिय उत्पत्तिगॆ विरोधियाद पापगळन्नु नाश माडुत्तवॆ. भक्तियादरो भगवत्प्राप्तिगॆ विरोधियागिरुव समस्त पापगळन्नू निरसन माडुत्तदॆ. ‘अशुभ’ ऎंब शब्द स्वर्गादिगळिगॆ कारणवागुव पुण्यवन्नू हेळुत्तदॆ. भगवत्प्राप्तिगिंत बेरॆयाद प्राप्ति ऎल्लवू अशुभवे. श्रुतियू, ‘पुण्यपापे विधूय निरंजनः परमं साम्यमुपैति’(मुं. ३-१-३) ऎंदु हेळुत्तदॆयष्टे?
 </details>
 </details>
 

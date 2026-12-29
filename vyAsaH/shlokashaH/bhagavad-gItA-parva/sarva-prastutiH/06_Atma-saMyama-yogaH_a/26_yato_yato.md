@@ -69,6 +69,11 @@ Due to it very nature of being wavering the mind which does not stay focused on 
 
 [[२५-तमस्य व्याख्या दृश्या।]]
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(अस्थिरं) आत्मनल्लि स्थिरवागि सल्लद(चंचलं मनः) चलनस्वभाववन्नुळ्ळ मनस्सु(यतः यतः) याव याव विषयाभिलाषॆय कारणदिंद(निश्चरति) हॊरगॆ हरियुवुदो(ततः ततः) आया विषयदिंद (एतत्) ई मनस्सन्नु(नियम्य) निग्रहिसि तडॆदु(आत्मन्येव) आत्मनल्लिये इरुवंतॆ(वशं नयेत्) वशपडिसिकॊळ्ळबेकु.
+</details>
 </details>
 
 चल-स्वभावतयात्मन्य् **अस्थिरं मनः यतो यतो** विषय-प्रावण्य-हेतोर् बहिर् **निश्चरति**,
@@ -123,6 +128,7 @@ Whithersoever the mind, which because of its having a wavering nature is unstead
 
 Wherever the restless and unsteady mind wanders due to its inclination towards sense objects, he should, striving to subdue the mind, bring it under control so that he remains in the self by happiness comes as a matter of course.
 </details>
+
 </details>
 
 **ततस् ततो** यत्नेन मनो **नियम्य**, **आत्मन्य् एव**  
@@ -164,6 +170,21 @@ he should, subduing the mind everywhere with effort, bring it under control in o
 The Yogin free from impurities (sins) devoting himself to the Yoga of the self attains easily the supreme bliss of contact with the Brahman.
 
 The Yogin whose mind is 'fixed' in Yoga sees unity (equality) everywhere; he beholds the self as abiding in all beings and also all beings in his self. 'contemplating' on the unexcelled bliss therefrom (26).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+चलिसुव स्वभाववन्नु हॊंदिरुवुदरिंद आत्मनल्लि स्थिरवागि निल्लद मनस्सु याव याव विषयासक्तिय कारण हॊरगॆ विषयाभिमुखवागि संचरिसुवुदो, आया विषयगळिंद आ मनस्सन्नु प्रयत्नपूर्वकवागि नियमिसि, आत्मनल्लिये अतिशयितवाद सुखवुंटॆंब भावनॆयिंद, वशगॊळिसबेकु.
+
+**विवरणम्**
+
+मनस्सन्नु निग्रहिसुवुदु कष्टवॆंबुदन्नु सूचिसि ऎच्चरिकॆयिंदिरबेकॆंदु इल्लि तिळिसुत्तारॆ. ‘चंचलं’, ‘अस्थिरं’ ऎंब इवॆरडु शब्दगळिगॆ पौनरुक्त्यविल्लवॆंदु तिळिसलु ‘चंचलस्वभावतया आत्मन्यस्थिरं’ ऎंदु भाष्यदल्लि रूपिसिदॆ.
+
+‘यतो यतो निश्चरति’ - याव याव इंद्रियद मूलक हॊरगॆ संचरिसुत्तदॆयो ऎंदर्थ. अथवा याव याव विषयक्कॆ अभिमुखवागि संचरिसुवुदो ऎंदू आगबहुदु.
+
+‘विषयप्रावण्यहेतोः’ - विषयद संबंधवन्नु हॊंदुवुदक्कागि ऎंदर्थ. विषय प्रावण्यवन्नु हॊंदुव कारणदिंद ऎंदू आगबहुदु. विषयगळ सन्निधान, विषयगळ बगॆगॆ हेळुवुदु, केळुवुदु मॊदलाद अनेक कारणगळु विषयप्रावण्यक्कॆ उंटागुत्तवॆ. हेगॆ यावाग विषयप्रावण्यवुंटागुवुदॆंबुदन्नु ऊहिसलू शक्यविल्ल.
+
+‘वशं नयेत्’ - आत्मनल्ले अतिशयितवाद सुखवुंटॆंब भावनॆयिंद मनस्सन्नु वशपडिसिकॊळ्ळुवुदु शक्य ऎंदु हेळलागिदॆ.
 </details>
 </details>
 </details>

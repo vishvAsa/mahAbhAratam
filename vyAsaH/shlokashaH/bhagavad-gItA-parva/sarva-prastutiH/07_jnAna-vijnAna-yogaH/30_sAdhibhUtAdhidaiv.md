@@ -65,16 +65,13 @@ Here, other alified persons distinct from those already mentioned (i.e., those w
 
 Here, because there is an addressing ये again, it can be inferred that these are di again, it can be inferred that these are different from the fferent from the
 
-अधिकारिs told earlier. What is told as – ‘those ‘those
-
-‘those ऐश्वर्यार्थिs (ones who are seeking wealth) who know ME along with अधिभूत and अधिदैव’ ’ ’ ’ – though this looks like a re-statement, it is to be taken as a
+अधिकारिs told earlier. What is told as – ‘those ‘those ऐश्वर्यार्थिs (ones who are seeking wealth) who know ME along with अधिभूत and अधिदैव’ ’ ’ ’ – though this looks like a re-statement, it is to be taken as a
 
 विधि or injunction. That is because this aspect has not been told earlier and is found newly here.
 
 In the same way, the aspect of साधियज्ञं is also ordained for all three categories of seekers without any distinction. Because the अर्थस्वभाव or nature of the object addressed is such. For all these three categories of seekers, the daily and occasional duties of the nature of महायज्ञs are ordained and are to be followed without fail. ते च - means they also will know ME in accordance to what they seek even at the time of leaving their body. Because of the words ते च, it means that those seekers after जरामरणमोक्ष told earlier are also included along with these in respect of knowing ME at the time leaving their body.
 
 And according to the nature of object addressed it is to be understood that even ज्ञानिs with know ME along with अधियज्ञ and they will also know ME in accordance to their final goal at the time of leaving their body.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -87,6 +84,11 @@ And according to the nature of object addressed it is to be understood that even
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Those who know My integral part comprising Adhibhootha (higher material (highest among divinities) and Adhiyajna (the ultimate receiver of sacrificial offerings), they also can understand Me and know Me at the time of death.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(ये) यारु(साधिभूताधिदैवं) अधिभूत मत्तु अधिदैवदॊडनॆ कूडिदंतॆ(साधियज्ञं च) अधियज्ञदॊडनॆयू कूडिदंतॆ(मां विदुः) नन्नन्नु तिळियुत्तारॆयो अंतह(युक्त चेतसः) समाहित चित्तरु(प्रयाण कालेऽपि) शरीरवन्नु बिडुव मरण कालदल्लियू(मां विदुः) नन्नन्नु तिळियुवरु.
 </details>
 </details>
 
@@ -110,6 +112,27 @@ Even though the declaration - those seekers of fortune who know Me as being conn
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 साधि भूतं इत्यादि-साधिभूत साधिदैवनाद नन्नन्नु ऐश्वर्यार्थिगळु यारु तिळियुत्तारो, इत्येतत् - ऎन्दु हीगॆ हेळिरुवदु, अनुवाद रूपमपि-अनु वाद रूपवॆन्दु तोरिदरू, अप्राप्तार्थत्वात् - हिन्दॆ हेळदॆ हॊसदागि हेळुव अभिप्रायवुळ्ळदादुदरिन्द, विधायकम् एव - विधिरूपवादुदे ऎन्दु भाविसतक्कद्दु, विधुः ऎन्दु वर्तमान रूपदल्लि हेळिद्दरू, विदुः इति - तिळिय तक्कद्दु ऎम्बर्थवु द्योतितवॆम्ब भाववु, तथा - हागॆये ऎन्दरॆ आ प्रकार वागिये, मां साधियज्ञं च ये विदुः ऎम्बुदक्कॆ व्याख्यान माडुत्तारॆ- साधियज्ञ मित्यपि-साधियज्ञ ऎम्बुदू कूड, त्रयाणा मधिकारिणां ई मेलॆ हेळिद कैवल्यार्थिगळु, ऐश्वर्यार्थिगळु, मुमुक्षुगळु, ई मूरु अधिकारिगळिगू अविशेषण - एनॊन्दु व्यत्यासविल्लदॆ, अदरल्लि हेळिरुव ज्ञातवांशवु इवरॆल्लरिगू आवश्यकवादुदरिन्द ऎम्ब भाववु, विधीयते- विधिसल्पट्टिरुत्तदॆ. अदु हेगॆ ऎल्लरिगू आवश्यकवॆम्बुदक्कॆ कारणवन्नु हेळुत्तारॆ- मूलदल्लि कारणवेनू हेळल्पडलिल्लवल्ला? ऎन्दरॆ, अर्थस्वाभाव्यात् - अर्थ स्वभावदिन्द हागॆ ऎल्ला भक्तरुगळिगू हेळल्पट्टितॆन्दु भाविसतक्कद्दु, अदु हेगॆ अर्थ स्वभावदिन्द तोरिबरुत्तदॆम्बुदन्नु उपादिसुत्तारॆ.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+इल्लि ‘ये’ - ‘यारु’ ऎंदु पुनः निर्देशविरुवुदरिंद मॊदलु निर्देशमाडिदवरिगिंत इवरु बेरॆय अधिकारिगळॆंदु तिळिदुबरुत्तारॆ. अधिभूतदॊडनॆयू अधिदैवदॊडनॆयू कूडिद नन्नन्नु याव ऐश्वर्यार्थिगळु तिळियुवरो - हीगॆ हेळिरुव इदु अनुवादद रूपवॆंदु तोरिबंदरू विधिरूपवादुदे आगिदॆ. एकॆंदरॆ ई अभिप्राय हिंदॆ हेळिरदॆ हॊसदागि हेळिरुवुदागिदॆ. हागॆये ‘साधियज्ञं’ ऎंबुदू कूड मूरु बगॆय अधिकारिगळिगू याव व्यत्यासवू इल्लदॆ विधिसल्पट्टिरुत्तदॆ. एकॆंदरॆ अर्थ स्वभाववु हीगॆये इरुवुदागिदॆ. ई मूरु बगॆय अधिकारिगळिगू नित्यनैमित्तिकरूपवाद महायज्ञादिगळ अनुष्ठानवु तप्पिद्दल्लवु. ते च - ऎंदरॆ अवरू कूड देह वियोग कालदल्लि अवरवरुगळ प्राप्यक्कॆ अनुगुणवागि नन्नन्नु तिळियुत्तारॆ. ‘ते च’ - ऎंदु ‘च’कारद प्रयोगविरुवुदरिंद
+
+हिंदिन श्लोकदल्लि जरामरण मोक्षक्कागि प्रयत्न माडुववरॆंदु हेळिदवरू सह ‘देह वियोग कालदल्लि तिळियुवरु’ ऎंदु इवरॊडनॆ सेरिसल्पट्टिद्दारॆ.
+
+इदरिंद अर्थस्वभावक्कनुसारवागि ज्ञानिगळू सह - ‘अधियज्ञदॊडनॆ कूडिद नन्नन्नु तिळियुवरु, प्रयाण कालदल्लियू तम्म प्राप्यक्कनुगुणवागि नन्नन्नु तिळियुवरु’ - ऎंदु हेळिदंतागुवुदु.
+
+**विवरणम्**
+
+ई श्लोकवु ऐश्वर्यार्थिविषय ऎंबुदन्नु निरूपिसलु इल्लि हेळिरुव अधिकारियु हिंदिन श्लोकदल्लि हेळिरुव अधिकारिगिंत बेरॆयादवनॆंदु - ‘ये इति पुनर्निर्देशात्’ - ऎंदु भाष्यदल्लि विवरिसिद्दारॆ. प्रश्नोत्तरगळ सरणिगनुसार अधिकारभेद सिद्धिसुत्तदॆ.
+
+‘विदुः’ - इल्लियू ‘विदुः’ ऎंबुदु अनुवादवल्ल. इदु विधि. तिळियतक्कद्दु ऎंब अर्थदल्लि इदन्नु प्रयोगिसिदॆ. प्रश्नॆ माडिरुवुदरिंदले विधियु फलिसुत्तदॆ.
+
+‘साधियज्ञं’-इदु ऒब्ब अधिकारिगे निर्दिष्टवागिद्दरू अर्थ स्वाभाव्यदिंद मूरु बगॆय अधिकारिगळिगू अन्वयिसुत्तदॆ.
+
+‘युक्तचेतसः’ - अंतिम प्रत्ययवु ऒब्बॊब्ब अधिकारिगू अवनवनिगॆ प्राप्यवादुदु यावुदो अदक्कनुगुणवाद आकारवन्नु हॊंदुत्तदॆ ऎंबुदन्नु ई पद सूचिसुत्तदॆ.
+
+‘यज्ञ’ मत्तु ‘अंतिम प्रत्यय’ - इवॆरडू मूरु बगॆय अधिकारिगळिगू समानवागि अन्वयिसुत्तदॆ. आदुदरिंद भाष्यदल्लि ‘ज्ञानिनोऽपि अर्थस्वाभाव्यात् साधियज्ञं मां विदुः’, प्रयाण कालेऽपि स्वप्राप्यानुगुणं मां विदुः’ - ऎंदु विवरिसलागिदॆ.
 </details>
 </details>
 
@@ -165,6 +188,7 @@ The statement of knowing Me as being connected with the sacrifice is also enjoin
 
 Besides the above-mentioned category of aspirants (i.e. seeking for kaivalya) those, seeking a fortune, knowing Me as connected with 'the higher material entities (Adhibhootha), as being higher to demigods (Adhidaivatha), and as being connected with sacrifice (Adhiyajna), all these aspirants (including those for kaivalya) have to observe performance of daily, periodical and occasional rituals besides sacrifices.
 </details>
+
 </details>
 
 ते च **प्रयाण-काले ऽपि** स्व-प्राप्यानुगुणं **मां विदुः**।
@@ -191,6 +215,7 @@ They know Me at the hour of death in a way corresponding with their objectivies.
 
 हिन्दॆ हेळदे इरुव अप्राप्त विषयवन्नल्लवे शास्त्रवु बोधिसतक्कद्दु? देहोत्पत्तिगॆ कारणभूतवाद विसर्जनवे कर्मवॆनिसुवदु. इदु छान्दोग्यदल्लि पञ्चाग्नि विद्या सन्दर्भ दल्लि, आत्मनु पुरुष रेतस्सन्नु हॊन्दि अल्लिन्द योषिद्योनियल्लि विसर्जिसल्पट्टु आ योषिदर्भदल्लि ९, १० तिङ्गळु वास माडुत्तानॆन्दु हेळल्पट्टिरुत्तदॆ.
 </details>
+
 </details>
 
 **ते च** इति चकारात् पूर्वे जरा-मरण-मोक्षाय यतमानाश् च **प्रयाण-काले ऽपि विदुः** इति समुच्चीयन्ते।
@@ -240,6 +265,7 @@ Since there is the word, "too" (cha), in "they too", those who have been mention
 
 These aspirants (i.e. adhikaaris seeking kaivalya / wealth / liberation) know Me at the hour of death in keeping with their objectives.
 </details>
+
 </details>
 
 अनेन ज्ञानिनो ऽप्य् अर्थ-स्वाभाव्यात् **साधियज्ञं मां विदुः, प्रयाण-काले ऽपि** स्व-प्राप्यानुगुणं मां विदुर् इत्य् उक्तं भवति।
@@ -296,6 +322,7 @@ By this it may be taken to be stated that even the men of wisdom know Me as bein
 
 Along with those striving for release from death and old age mentioned before, others like jnaani, knowing that I am connected with sacrifice also know Me at the time of death in keeping with their objective.
 </details>
+
 </details>
 </details>
 

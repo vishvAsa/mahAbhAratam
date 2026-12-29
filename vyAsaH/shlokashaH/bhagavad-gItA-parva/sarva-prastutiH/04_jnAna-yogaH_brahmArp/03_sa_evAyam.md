@@ -143,6 +143,17 @@ In this connection, in order to know the truth about the Lord's descent correctl
 165 Such as Asvapati, Ambarisa and Janaka. (T.C)  
 166. A cycle of four yugas is equal to 4,320,000 years About 71 of them are found in every Manu's epoch In that of the present Manu 28 such cycles have elapsed
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ई प्रसंगदल्लि भगवंतन अवतारद निजस्थितियन्नु हेगिदॆयो हागॆ तिळियलु अर्जुननु प्रश्निसुत्तानॆ.
+
+**विवरणम्**
+
+ई प्रसंगदल्लि ऎंदरॆ कर्मयोग माडबेकॆंबुदन्नु दृढीकरण माडुव संदर्भदल्लि ऎंदर्थ.
+
+‘भगवदवतारयाथात्म्यं’ - अकर्मवश्यत्ववे मॊदलादवन्नु प्रमाणगळ उपपत्तिपूर्वकवागि तिळियलु ऎंदर्थ.
+</details>
 </details>
 </details>
 

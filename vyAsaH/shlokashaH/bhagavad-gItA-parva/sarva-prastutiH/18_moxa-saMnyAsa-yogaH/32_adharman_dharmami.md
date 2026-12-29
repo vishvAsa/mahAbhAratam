@@ -63,7 +63,7 @@ That Buddhi is of the nature of Tamas which is 'enveloped in Tamas' and 'reverse
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.32 18.32
+Sloka 18.32
 
 या बुद्धिः That buddhi which तमसावृता being covered by tamas अधर्मं इति knows adharma as dharma च सर्वार्थान् विपरीतान् मन्यते and understands everything in a wrong way पार्थ सा तामसी Hey
 
@@ -72,7 +72,6 @@ Arjuna, such buddhi is said to be taamasee buddhi.
 तामसी तु बुद्धिः तमसा आवृता सती सर्वार्थान् विपरीतान् मन्यते – But the taamasee buddhi he taamasee buddhi being enveloped by tamas knows everything as opposed to their real nature.
 
 erything as opposed to their real nature.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -89,6 +88,11 @@ erything as opposed to their real nature.
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** That Buddhi which, wrapped in ignorance, regards Adharma to be Dharma and which sees all other things upside down, is Thaamasika That unwavering firmness, Dhrithi, by which one controls the activities of the mind and vital force and these sense organs through that ,
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(या बुद्धिः) याव बुद्धियु(तमसावृता) तमो गुणदिंद आवृतवागि(अधर्म० धर्म० इति) अधर्मवन्नु धर्मवॆंदू(च) मत्तु(सर्वार्थान्) ऎल्ल विषयगळन्नू(विपरीतान्) विपरीतवागि (मन्यते) तिळियुत्तदॆयो(पार्थ) ऎलै अर्जुनने,(सा) अदु(तामसी) तामसी बुद्धियु.
 </details>
 </details>
 
@@ -225,6 +229,21 @@ Sloka
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 The Thaamasika Buddhi is wrapped in Thamas and views all values upside down. i.e. Adharma as Dharma, and Dharma as Adharma; existent as non-existent and, non-existent as existent; higher truth as lower truth and vice versa ; thus it reverses all values (32).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+तामसी आद बुद्धियादरो तमस्सिनिंद आवृतवागिद्दु ऎल्ल विषयगळन्नू अवुगळ स्वरूपक्कॆ विरुद्धवादुदागि तिळियुत्तदॆ. अधर्मवन्नु धर्मवॆंदू धर्मवन्नु अधर्मवॆंदू, इरुत्तिरुवुदन्नु इल्लदिरुवुदॆंदू, इल्लदिरुव विषयवन्नु इरुत्तिरुवुदॆंदू, परतत्त्ववन्नु अपरतत्त्ववॆंदू अपरतत्त्ववन्नु परतत्त्ववॆंदू, हीगॆ ऎल्लवन्नू विपरीतवागि तिळियुत्तदॆ ऎंदर्थ.
+
+**विवरणम्**
+
+‘तमसावृता’ - ‘तामसी’ ऎंदु हेळिदुदरिंदले तमोमूलत्ववु सिद्धवायितु. आदुदरिंद ‘तमसा आवृता’ ऎंबुवुदक्कॆ आ समयदल्लि ज्ञानप्रसरणवन्नु तडॆयुव ‘तमस्सिनिंद आवृतवागि’ ऎंदर्थ माडिद्दारॆ. ‘सर्वार्थान्’ - सिद्धवागिरुवुदु, साध्यवागिरुवुदु ऎंब ऎल्लवन्नू ऎंब भाव. बाह्यर मत हागू कुदृष्टिगळ मत तामस ऎंदु इदरिंद हेळिदंतायितु.
+
+‘या वेदबाह्याः स्मृतयः याश्चकाश्च कुदृष्टयः |  
+सर्वास्ता निष्फलाः प्रेत्य तमोनिष्ठा हि ताः स्मृताः ||  
+ऎंदु मनु वचनवे इदॆ.
+
+राजस मत्तु तामस बुद्धिगळ व्यत्यास हीगिदॆ- राजस बुद्धियल्लि असमग्र वेदन मत्तु अन्यथा वेदन इरुवुदादरॆ तामसी बुद्धियल्लि ऎल्लवन्नू विपरीतवागिये तिळियुवुदु इरुत्तदॆ. स्वरूप निरूपक धर्मगळ वैपरीत्यवु तामस बुद्धियल्लि आदरॆ, निरूपित स्वरूप विशेषक धर्म वैपरीत्यवादरॆ राजसी बुद्दि ऎंब भाव. शुक्तियन्नु रजतवॆंदु तिळियुवुदु तामसी. शंखवु हळदियागिदॆ- पीतः शंखः ऎंदु तिळियुवुदु राजसी.
 </details>
 </details>
 </details>

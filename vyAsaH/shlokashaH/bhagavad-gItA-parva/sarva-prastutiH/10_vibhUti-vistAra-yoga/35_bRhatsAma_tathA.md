@@ -75,20 +75,22 @@ Of Saman hymns, I am the Brhatsaman.
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.35 0.35
+Sloka 10.35, 0.35
 
 साम्नां बृहत्साम Among Saamas I am the exalted Bruhatsaama. तथा छन्दसाम् अहं गायत्री In the same way, among Chandas I am the Gayatri Meter. मासानाम् अहं मार्गशीर्षः Among months I am Maargasheersha. ऋतूनां कुसुमाकरः Among seasons I am the Vasanta season (spring). साम्नां बृहत्साम अहम् । छन्दसां गायत्री अहम् । कुसुमाकरः वसन्तः ।  
-Among Saamas I am the Bruhatsaama. Among meters I am the Gayatri meter. कुसुमाकर means
-
-Vasanta.
+Among Saamas I am the Bruhatsaama. Among meters I am the Gayatri meter. कुसुमाकर means Vasanta.
 
 साम्नां बृहत्साम अहम् – Among Saamas, the Bruhatsaama is well known to be superior from the shrutis. Aitareya Brahmana says बृहच्च वा इदमग्रे रथन्तरं च आस्तां वाक् च etc. Saama is singing of Ruk mantras. As told, ऋचि अध्यूढं साम (छा.1-6-1), गीतिषु सामाख्या. There are seven notes or swaras in saama called कृष्ट, प्रथमा, द्वितीया, तृतीया, चतुर्थ, मन्द्र, अतिस्वार. There are many types of saamas called Bruhat, Rathantara, Gayatra, Vaamadevya, Vairupa, Shakvaree, Yajnaa-yajniya etc. These are all dealt with in Chandogya Upanishat which belongs to the Saama Veda for various types of upasanas and fruits etc.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 भाष्यार्थवु:-सामारि - सामवेदगळल्लि, बृहत्सानवु नाने, बृह तामक्कॆ श्रुतियल्ले माहात्रॆयु हेळल्पट्टिरुत्तदॆ. इदू रथन्तरवू अत्यु तम स्तोत्रवॆन्दु हॊगळल्पट्टिरुत्तवॆ. छन्दसां - वैदिक छन्दस्सुगळल्लि, गायहम् - गायत्रिमन्त्रविरुव छन्द नाने. ब चोप निषत्तिनल्लि अग्रं वै छन्दसारि गायत्रि ” ऎन्दु गायत्रिगॆ महा यु हेळल्पट्टिदॆ ऎन्दु श्रीदेशिकरु उदाहरिसुत्तारॆ.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(साम्नां) सामगळल्लि(बृहत्साम) उत्कृष्टवाद बृहत्साम ऎंब साम नानु.(तथा) हागॆये (छंदसां) छंदस्सुगळल्लि(अहं गायत्रि) नानु गायत्री छंदस्सु.(मासानां) मासगळल्लि(अहं मार्गशीर्षः) नानु मार्गशीर्षमास.(ऋतुनां) ऋतुगळल्लि(कुसुमाकरः) वसंतऋतु नानु.
 </details>
 </details>
 
@@ -125,6 +127,21 @@ Of meters, I am the Gayatri.
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Of the hymns in Saama Veda, I am the Brihathsaaman; and of the metrical poetry I am the Gayathri; of the twelve months, I am maargashirusha (Nov- Dec); and of seasons, I am the vernal season (of flowers).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+सामगळल्लि बृहत्साम नानु. छंदस्सुगळल्लि नानु गायत्री. कुसुमाकरः ऎंदरॆ वसंत.
+
+**विवरणम्**
+
+सामगळल्लि बृहत्सामक्कॆ उत्कृष्टतॆ श्रुतियिंदले सिद्धवागिदॆ. ‘बृहच्चवा इदमग्रे रथंतरं च आस्तां वाक्‌च तन्मनश्चास्तां वाग्वैरथंतरं मनोबृहत् तद्बृहत्तूर्वं सस्यजानं रथंतरमत्यमन्यत तद्रथंतरं गर्भमधत्त’(ऐ. ब्रा. ४-१९-६) ऎंदु श्रुतिये इदॆ.
+
+‘गायत्री’ - ‘छंदसां माता’ ऎंदु इदक्कॆ उत्कर्षविदॆ. बह्षचोपनिषत्तिनल्लि ‘अग्रं वै छंदसां गायत्री’ ऎंदु हेळिदॆ.
+
+‘मार्गशीर्षः’ - मळॆय मोड कट्टुव कालवु इदादुदरिंद इदक्कॆ अतिशय. मासाधिदेवतॆगळाद केशवादि द्वादश नामगळल्लि मॊदलनॆयदाद केशवन मास इदादुदरिंद इदक्कॆ अतिशय.
+
+‘कुसुमाकरः’ - वसंतऋतु सर्व प्राणिगळिगू सुख हेतुवादुदरिंद अदर अतिशय सिद्धवागिदॆ. ‘वसंते वसंते ज्योतिषा यजेत’(आ. श्रौ.), ‘वसंते दीक्षयेद्विप्रं’ ऎंब उक्तिगळिंदलू इदर अतिशय तिळिदुबरुत्तदॆ.
 </details>
 </details>
 

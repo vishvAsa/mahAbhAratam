@@ -76,6 +76,11 @@ What I told you earlier was not understood by you properly. It was told by me ea
 
 **Gita Meaning:** The Lord said: O sinless Arjuna, in this world two courses of saadhana have been enun- ciated by Me in the past for saankhyayogi, the path of knowledge and for Karma Yogin, the path of Action.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(अनघ) दोष रहितनाद अर्जुनने,(अस्मिन्‌लोके) ई लोकदल्लि(द्विविधा निष्ठा) ऎरडु विधवाद निष्ठॆयु(पुरा) हिंदॆ(मया उक्ता) नन्निंद हेळल्पट्टितु.(सांख्यानां) आत्मतत्त्वज्ञानाकांक्षिगळिगॆ (ज्ञानयोगेन) ज्ञानयोगदिंद निष्ठॆयू(योगिनां) व्याकुल बुद्धियुक्तरिगॆ(कर्मयोगेन) कर्मयोगद द्वारा निष्ठॆयू हेळल्पट्टितु.
+</details>
 </details>
 
 
@@ -349,6 +354,27 @@ By mere not starting of the ordained duties, one will not be able to achieve ज
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 The Lord said: It is apparent that you have not properly understood what I taught earlier. As the world comprises people of different qualifications, I have taught in the past to the aspirants two paths - jnaana Yoga (knowledge) and Karma Yoga (action); there is no contradiction whatever in this. It is just not on' that all peoples of the world would get interested and become capable' to follow Jnaana Yoga. However, he who worships Supreme Brahman expecting no fruits thereof, thoroughly washes off the inner impurities and has his senses restrained, that one is fit for the path of knowledge. Later on the text 18.46 it will be taught: 'From whom the tide of creation has streamed forth, by worshipping Him through his own duties man attains the highest perfection'. In 2.47 it was said 'you have the right only to work...' without attachment to fruits. Further in 2.55: 'when a man thoroughly renounces all the desires of the mind...... he is said to be enjoined in Jnaana Yoga. Those who are competent to acquire knowledge of the self, the saankhyaas, Jnaana Yoga is taught to them and those who are fit for work (Yogins) are taught Karma Yoga. Endowed with Buddhi and having the self only for its object are saankhyans and since their Buddhi is not agitated, they become competent for Jnaana Yoga. Those who are not fit for this and have their Buddhi agitated are qualified for Karma Yoga. There is no contradiction or anything confusing in this teaching. In the next verse it will be taught that Jnaana Yoga is rather difficult to practise even when there is desire in the person for liberation (3).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+नानु मॊदलु हेळिदुदन्नु नीनु सरियागि तिळियलिल्ल. विचित्राधिकारिगळिंद पूर्णवागिरुव ई लोकदल्लि अवरवर अधिकारक्कनुगुणवागि ज्ञानवन्नु मत्तु कर्मवन्नु कुरितंतॆ ऎरडु निष्ठॆगळु ऒंदरॊडनॊंदु बॆरॆयदंतॆ मॊदले नन्निंद हेळल्पट्टवु. लोकदल्लिरुव ऎल्ल पुरुषरू मोक्षाभिलाषॆ उंटागलु आगले ज्ञानयोगाधिकारिगळागलु समर्थरागुवुदिल्ल. आदरॆ फलापेक्षॆ इल्लदॆ, केवल परमपुरुषन आराधनॆय रूपवागि माडिद कर्मदिंद मनस्सिन कश्मलगळन्नु नाशपडिसिकॊंडवनागि, व्याकुलगॊळ्ळद इंद्रियगळन्नुळ्ळवनागि ज्ञाननिष्ठॆगॆ अधिकारियागुत्तानॆ. ‘ऎल्ल प्राणिगळ प्रवृत्तियु यारिंद आगुवुदो, यारिंद इदॆल्लवू व्याप्तवागिदॆयो अंतह सर्वॆश्वरनन्नु तन्न कर्मदिंद आराधिसि मानवनु सिद्धियन्नु हॊंदुत्तानॆ’(गी. १८-४६) ऎंदु कर्मगळिगॆ परम पुरुषन आराधनॆये स्वरूपवॆंदु मुंदॆ हेळल्पडुत्तदॆ. इल्लियू सह, ‘कर्मवन्नु माडुवुदरल्लि मात्र निनगॆ अधिकार’(गी. २-४७) इदे मॊदलादुदरिंद फलदल्लि अपेक्षॆयन्नु हॊंददॆ कर्मवन्नु अनुष्ठिसतक्कद्दु ऎंदु विधिसि, अंथ कर्मानुष्ठानदिंद विषयगळिंदागुव व्याकुलता रूपवाद मोहदिंद उत्तीर्णवाद बुद्धिउळ्ळवनिगॆ, ‘यावाग ऎल्ल कामगळन्नू संपूर्णवागि बिट्टु बिडुवनो’(गी. २-५५) इवे मॊदलादुदरिंद ज्ञानयोगवु हेळल्पट्टितु. आदुदरिंद सांख्यरिगेने ज्ञानयोगनिष्ठॆयु हेळल्पट्टितु. योगिगळिगादरो कर्मयोगदल्लि निष्ठॆ. संख्या ऎंदरॆ बुद्दि अदिरुववरु सांख्यरु. ऎंदरॆ आत्मवॊंदन्ने कुरित बुद्धियिंद संबंधिसिदवरु सांख्यरु अदक्कॆ अर्हतॆ इल्लदवरु कर्मयोगाधिकारिगळु अवरे योगिगळु. विषयगळिंद व्याकुलवाद बुद्धियुळ्ळवरिगॆ कर्मयोगदल्लि अधिकार. अव्याकुलवाद बुद्धियुळ्ळवरिगादरो ज्ञानयोगदल्लि अधिकारवु हेळल्पट्टितु. इल्लि विरुद्धवादुदू व्यामिश्रवादुदू एनु हेळल्पट्टिल्ल.
+
+**विवरणम्**
+
+‘विचित्राधिकारिपूर्णे’ - ई लोकदल्लि कॆलवरिगॆ ज्ञानयोगक्कॆ अधिकार मत्तॆ कॆलवरिगॆ कर्मयोगक्कॆ अधिकार. हीगॆ भेदवु संबंधवॆंदु तिळिसलागिदॆ. परस्पर विरुद्धवाद धर्मगळू सह आया अधिकारिगळ व्यवस्थॆगनुगुणवागि वर्ण, आश्रम, देश, काल, कामनॆ, निमित्त मॊदलादवुगळ कारण अवरवरिगॆ अन्वयिसुवुवाद कारण विरोधविल्लवॆंब भाव.
+
+‘अनघ’ - नीनु अनघनादुदरिंद अपवर्गसाधनॆगॆ अधिकारि आगिद्दीयॆ. इतररु काम्यादिगळिगॆ अधिकारिगळु. अनघमात्रनिगॆ कर्मयोगक्कॆ अधिकार. अनंतररिगॆ ज्ञानयोगक्कॆ अधिकार. संसार दाह ज्वर चिकित्सकनू सर्वज्ञनू आद वैद्यनु आया अवस्थॆगॆ तक्कंतॆ उपदेश माडिद्दानॆ.
+
+‘ज्ञाननिष्ठायां अधिकरोति’ - मोक्षाभिलाषॆ उंटादरू नूरारु जन्मगळल्लि माडिद
+
+सुचरितदिंद कल्मषगळॆल्ला नाशवाद कॆलवरिगॆ मात्र आगले ज्ञानयोगाधिकारवॆंदु कंडु बंदिदॆ. ज्ञानकर्मयोगगळ व्यवस्थॆ आ कारण शक्त मत्तु अशक्तरिगॆ तक्कंतॆ अन्वयिसुत्तदॆ. अशक्तरिगॆ हागादरॆ यावागलू ज्ञानयोगक्कॆ अधिकार इल्लवॆंदू इल्ल. एकॆंदरॆ निष्कामनागि परमपुरुषनन्नु आराधिसुव रूपदल्लि तन्न कर्मगळन्नु माडिदरॆ सर्वज्ञनू सर्वशक्तनू करुणाकरनू आद भगवंतन अनुग्रहद कारण ज्ञानयोगक्कॆ अधिकार बरुवुदु.
+
+व्याकुलेंद्रियत्व ज्ञाननिष्ठॆगॆ विरोधि. इंद्रियगळु व्याकुलगॊळ्ळुवुदक्कॆ कारण अंतःकरणद कल्मषगळु. अवुगळु अनादि पुण्य पापरूपवाद दुष्कर्मगळ कारण आद रजस्तमस्सुगळ परिणाम. आ दोषगळन्नु सत्वोन्नेषक्कॆ कारणवाद निष्कामकर्मगळिंद होगलाडिसबेकु. आदुदरिंद ज्ञाननिष्ठॆगॆ हेतुभूतवाद ‘शांति’गॆ कारणवागुवुदरिंद कर्मयोग अदक्कॆ अनुकूलवादुदे ऎंब भाव. ‘धर्मेण पापमपनुदति’ मॊदलादवुगळन्नु इल्लि अनुसंधान माडबेकु.
+
+‘सांख्यानां एव’ - इल्लि सांख्यशब्द सांख्यदर्शननिष्ठरन्नु हेळुवुदिल्ल. आत्म स्वरूप निश्चयज्ञानदिंद कूडिदवरु सांख्यरु.
+
+‘योगिनां’ - योगसंबंध उळ्ळवरु योगिगळु. इल्लि हेळिरुव योग कर्मयोग संबंधवॆंबुदु इल्लि योग्यता रूपवादुदु.
 </details>
 </details>
 

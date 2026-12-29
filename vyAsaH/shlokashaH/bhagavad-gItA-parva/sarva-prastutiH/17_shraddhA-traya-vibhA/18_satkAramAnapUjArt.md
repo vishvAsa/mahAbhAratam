@@ -46,12 +46,11 @@ title = "18 सत्कारमानपूजार्थन् तपो"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.18 17.18
+Sloka 17.18
 
 सत्कार मान पूजार्थं In order to gain respect of others, so that others praise with words, and do namaskaras – in order to achieve all these, दम्भेन चैव and with a desire to attain fame that one is a tapasvee, यत् तपः क्रियते whatever tapas is performed तत् राजसं प्रोक्तं such tapas is said to be raajasa tapas. चलं And such tapas is not steady अध्रुवम् and is impermanent.
 
 मनसा आदरः सत्कारः, वाचा प्रशंसा मानः, शारीरो नमस्कारादिः पूजा - सत्कार means having respect in mind. मान means praising with words. पूजा is performing namaskaara which is done with the body. फलाभिसन्धिपूर्वकं सत्काराद्यर्थं च दम्भेन हेतुना यत् तपः क्रियते, तद् इह राजसं प्रोक्तम्, – Such tapas which is performed to achieve मनसा, वाचा and काया respect, praise, namaskaara and such fruits and out of दम्भ means for just gaining fame that one is a great tapasvee – such tapas is said to be raajasa tapas here. स् वर्गादिफलसाधनत्वेनस्वर्गादिफलसाधनत्वेन अस्थिरत्वात् चलम् अध्रुव अध्रुवम् – Becasue such tapas is the means to attain fruits of the nature of svarga and others which are temporary, such tapas itself is said to be unsteady and impermanent.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -69,6 +68,13 @@ Sloka 17.18 17.18
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Penance performed with ostentation for gaining renown, honour and reverence is said here to be Raajasa. It is neither steady nor permanent.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 17.18–17**
+
+(सत्कार मान पूजार्थं) मनस्सिनिंद आदरिसुवुदु, मातुगळल्लि प्रशंसॆ माडुवुदु, नमस्कारगळन्नु माडुवुदु- इवुगळन्नु हॊंदुवुदक्कागि(दंभेन चैव) तपस्वी ऎंब ख्याति उंटागबेकॆंब फलापेक्षॆयिंदलू(यत्‌तपः क्रियते) याव तपस्सु आचरिसल्पडुत्तदॆयो(तत्) अंथ तपस्सु(राजसं) राजस तपस्सु ऎंदु(प्रोक्तं) हेळल्पट्टिदॆ(चलं) अदु कदलुवंथदू(अध्रुवं) स्थिरवल्लदुदू आगिदॆ.
 </details>
 </details>
 
@@ -174,6 +180,17 @@ That austerity which is performed with expecta- tion of fruits for the purpose o
 Austerity performed expecting rewards, like afore-mentioned respect etc. is known as Raajasa.
 
 Its rewards temporary stay at heaven, the fear of falling 1 respect etc. are neither steady nor permanent (18).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+मनस्सिनिंद आदरिसुवुदु ‘सत्कार’. मातिनिंद प्रशंसॆ माडुवुदु ‘मान’. शरीरदिंद माडुव नमस्कार मॊदलादुदु ‘पूजा’. फलापेक्षापूर्वकवागि सत्कारवे मॊदलादवुगळिगागि दंभद प्रयुक्त याव तपस्सु आचरिसल्पडुत्तदॆयो अदु ई प्रकरणदल्लि राजसवॆंदु हेळल्पट्टिदॆ. स्वर्ग मॊदलाद फलगळिगॆ साधनवाद कारण स्थिरवल्लदुदरिंद अदु चल मत्तु अध्रुव. चलत्व ऎंदरॆ पतन भयविरुवुदरिंद चलनक्कॆ कारणवागिदॆ. अध्रुवत्वं ऎंदरॆ क्षयवन्नु हॊंदुविकॆ.
+
+**विवरणम्**
+
+‘फलाभिसंधिपूर्वकं’ - सात्विक तपस्सु ‘अफलाकांक्षि’गळिंदादुदरिंद ई अंश अर्थसिद्धवागिदॆ इवरिगॆ.
+
+अस्थिरवाद स्वर्ग मॊदलादुवक्कॆ साधनवादुदरिंद इदू अस्थिर. फलद्वारा चलत्व मत्तु अध्रुवत्व. अध्रुव शब्दक्कॆ ‘फलद अनित्यत्व’ ऎंदु हेळिरुवुदरिंद ‘चल’ शब्दक्कॆ फलवु इरुत्तिरुव दॆशॆयल्लि उंटागुव दोषवन्नु अर्थैसिदॆ.
 </details>
 </details>
 </details>

@@ -71,7 +71,7 @@ Verbal austerity consists in using words that do not hurt others, are true, are 
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 17.15 17.15
+Sloka 17.15
 
 यत् वाक्यम् Speech which अनुद्वेगकरं does not cause stress to others सत्यं is truthful प्रियहितं is pleasing and does good that स्वाध्यायभ्यसनं च and that which involves study of Vedas वाङ्मयं तपः उच्यते such tapas is said to be vaangmaya – austerity of speech. परेषाम् अनुद्वेगकरं सत्यं प्रियहितं च यद् वाक्यं स्वाध्यायाभ्यसनं च इति एतद् वाङ्मयं तप उच्यते ।
 
@@ -86,7 +86,6 @@ they attain brahmaloka of Supreme it is said.
 प्रियहितम् – Pleasing words which lead to some good to others. It is said सत्यं ब्रूयात् प्रियं ब्रूयात् न ब्रू यात् सत्यमप्रियम् । प्रियं च नानृतं ब्रूयात् एष धर्मः सनातनः ॥ Welcome with pleasant words, supporting dharma etc are all said to be priyavacana. One should not praise things which are irrelevant or unconnected – that is not hitavacana. Hita vacana is said to be that which is पुरुषार्थपर्यवसायि – leads to some good. स् वाध्यायाभ्यसनम् – This is वेदाभ्यास as prescribed – यथाविधि. It applies to only those who are eligible. This is said to be जपयज्ञ्.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -99,6 +98,25 @@ Sloka
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Speaking words which cause по annoyance (fear etc) and are truthful, agreeable and beneficial, and chanting of scriptures, are termed the austerity of speech.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 17.15–14**
+
+(यत्‌वाक्यं) याव वाक्यवु(अनुद्वेगकरं) उद्वेगवन्नुंटुमाडुवुदिल्लवो(सत्यं) यथार्थवादुदो,(प्रियहितं) प्रियवागियू हितवागियू इरुवुदो अदु(स्वाध्या याभ्यसनंच) हागॆये वेदगळ अध्ययनवन्नुळ्ळुदु यावुदो अदु(वाह्मयं तपः) वाग्रूपवाद तपस्सु ऎंदु (उच्यते) हेळल्पडुत्तदॆ.
+
+मत्तॊब्बरिगॆ उद्वेगवन्नुंटु माडदॆ इरुवुदू, सत्यवादुदू प्रियवू हितवू आदुदू आद याव वाक्यविदॆयो अदू, वेदाध्ययनवन्नुळ्ळुदु यावुदो अदु वाह्मयवाद तपस्सॆंदु हेळल्पडुत्तदॆ.
+
+**विवरणम्**
+
+‘अनुद्वेगकरं’ - पुरुषन मर्मोद्घाटनॆ माडुवुदु, खेदवन्नुंटु माडुवुदु मॊदलादवु इल्लद वाक्य. याव मातु भय मॊदलादवुगळिगॆ कारणवागुवुदिल्लवो अंथदु.
+
+‘सत्यं’ - यथाभूतवाद अर्थवन्नुळ्ळुदागि भूतहितवाद वाक्य.
+
+‘प्रियहितं’ - पुरुषार्थ पर्यवसायियाद प्रियवचन.
+
+‘स्वाध्यायाभ्यसनं’ - इदु यथाविधियाद वेदाभ्यास. यारिगॆ अधिकार उंटो अवरिगॆ मात्र अन्वयिसुत्तदॆ.
 </details>
 </details>
 

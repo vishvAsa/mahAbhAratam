@@ -59,12 +59,9 @@ title = "24 पुरोधसाञ् च"
 
 पार्थ Hey Arjuna, पुरोधसां Among the Purohits of Kings मुख्यं बृहस्पति मां विद्धि know ME as Bruhaspati who is the foremost. सेनानीनाम् Among generals अहं स्कन्दः I am skanda. सरसां सागरः अस्मि Among reservoirs I am the ocean. पुरोधसाम् उत्कृ उत्कृष्टो बृहस्पतिः यः सः अहम् अस्मि । सेनानीनां सेनापतीनां स्कन्दः अहम् अस्मि । सरसां सागरः अहम् अस्मि ।
 
-Among
-
 Among राजपुरिहितs or the priests of kings, one who is paramount, I am that Bruhaspati. Among generals I am Skanda. Among reservoirs I am the ocean.
 
 Meaning of बृहस्पति is बृहतां पतिः. By this his excellence is known. He is also the lord of speech – वाक्पति. सेनानीनाम् – This is about सेनापतिs who are कर्मवश्यs. Skanda is Kumaraswamy who is the General of Gods and so has excellence.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -75,6 +72,21 @@ Meaning of बृहस्पति is बृहतां पतिः. By this 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Among the family priests, know Me to be the chief Brihaspathi; Among generals, I am Skandha; and among the water-bodies I am the Ocean.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(पार्थ) ऎलै अर्जुनने,(पुरोधसां) राजपुरोहितरुगळल्लि(मुख्यं) मुख्यनाद (बृहस्पतिं) बृहस्पतियन्नागि(मां विद्दि) नन्नन्नु तिळिदुको.(सेनानीनां) सेनानायकरल्लि(अहंस्कंदः) नानु स्कंद.(सरसां) सरस्सुगळल्लि(सागरः अस्मि) नानु सागरवागिद्देनॆ.
+
+राजपुरोहितरुगळल्लि उत्कृष्टनाद बृहस्पतियु यावनो अवनु नानागिद्देनॆ. सेनानीनां ऎंदरॆ सेनापतिगळल्लि नानु स्कंदनागिद्देनॆ. सरस्सुगळल्लि नानु सागरवागिद्देनॆ.
+
+**विवरणम्**
+
+बृहस्पति ऎंदरॆ ‘बृहतां पतिः’ ऎंदर्थ. इदरिंदले अवन अतिशय सिद्धवायितु. अवनु वाक्प्रतियू हौदु.
+
+‘सेनानीनां’ ऎंबुदु कर्मवश्यराद सेनापतिगळन्नु कुरितद्दु. स्कंदनु ऎंदरॆ कुमारस्वामियु देवसेनानियागिरुवुदरिंद अतिशय हॊंदिद्दानॆ.
+
+‘सरसां’ - प्रवाहक्किंत व्यतिरिक्तवाद तंगिरुव सलिलाशयवन्नु ई शब्द बोधिसुत्तदॆ. प्रवाहगळ विषय मुंदॆ बरुवुदागिदॆ - ‘स्रोतसामस्मि जाह्नवी’(गी. १०-३१) ऎंदु.
 </details>
 </details>
 

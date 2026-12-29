@@ -79,6 +79,11 @@ title = "01 श्री भगवानुवाच"
 
 मूलक्कॆ अर्थवु:- कफलं - कर्मयोगानुषा न प्रभेदगळिगॆ हेळिरुव स्वर्गादिफलवन्नु, अनाश्रितः - आश्रयिसदॆ ऎन्दरॆ अपेक्षिसदे, कर्म ऎम्बुदु पूर्वार्धद मध्यदल्लिरुवदरिन्द काकाक्षिन्याय प्रकार ऎरडु कडॆगू अन्वयिसबहुदु; कर्म कारं - कर्मानुष्ठानवन्नु माडतक्कद्दु ऎन्दु, य- याव करयोगियु, करकरोति- तन्न करयोगक्कॆ सम्बन्धिसिद नित नैमित्तिक ऐच्छिक कर्मानुष्ठानवन्नु माडुवनो, स-अवने, सन्यासी चपकृतियल्लि आत्मभ्रमॆ इल्लदॆ, करवन्नु प्रकृतियल्लिट्टु अकरानुसन्धानमाडुव, ज्ञाननिष्ठनू हौदु; योगी च - कयोगनिष्ठनू हौदु; ई सन्न्यासियू योगियू आदवनु आश्रम सन्न्यासिय हागल्लवॆन्दु मुन्दॆ हेळुत्तारॆ; साधारण सन्न्यासि यादरो निरग्नियु, अक्रियनु; सन्न्यासिगॆ पत्नियिल्लदुदरिन्द औपासन वैश्वदेवादिगळिगॆ अग्नि इल्लदवनागि अवुगळल्लि अधिकारविल्लवु, द्रव्य साध्य कर गळल्लि अधिकारविल्लवु. मनुस्मृतियु हागॆये हेळिरुत्तदॆ. ईतनादरो विल क्षणनाद सन्न्यासियू हौदु, करयोगियू हौदु; ज्ञाननिष्ठ कर निष्ठॆगळि रडू ईतनिगॆ उण्टॆम्ब भाववु. ईतनु न निरग्नि - ईतनु पत्नि यॊन्दिगॆ औपास नादि करगळिगॆ योग्यनागिरुवदरिन्द निरग्नियू अल्लवु; भगवद्भागवत कैङ्कय्या दिगळिगू करयोग धर्मानुष्ठानगळिगू, यज्ञशिष्ट्याशन प्राप्तिगळिगू बेकाद धनार्जनादि करगळन्ननुषिसुवनादुदरिन्द, न चाक्रियः - न अक्रियः आक्रि यनू अल्लवु, हीगॆ ई कर्मयोगियु विलक्षण सन्न्यासियु ऎन्दु उपदेशिसि रुत्तारॆ. ई सन्न्यास शब्दक्कॆ हिन्दॆये ५नॆय अध्यायदल्लि कर सन्न्यासवॆम्ब अभिप्रायवॆन्दु सूचिसुवदक्कागि, मॊदलनॆय श्लोकदल्लि कर सन्नासवॆन्दु प्रयोगिसि, अदन्ने ऎरडनॆय श्लोकदल्लि केवल सन्न्यास शब्ददिन्दले हेळिरु त्तारॆ. हागॆये इल्लियू ई आरनॆय अध्यायद प्रथम श्लोकदल्लि सन्न्यासी ऎन्दु प्रयोगिसि, ई सन्न्यासियु यारु ऎम्बपेक्षॆयल्लि ऎरडनॆय श्लोकदल्लि सन्यस्त सल्पनॆन्दु तावे व्याख्यनमाडि व्यक्तपडिसिरुत्तारॆ. ई ज्ञाननिधियाद श्री व्यासमहर्षियु, तम्म दिव्य सूक्तिगळल्लि मॊदलु गूढवागि पदगळन्नु प्रयोगिसि, ऎल्लि सरियागि अर्थमाडिकॊळ्ळदॆ होगुत्तारो ऎम्ब परितापदिन्द अदन्ने मुन्दॆ व्यक्तपडिसुव वाडिकॆयु अवरल्लि साधारणवागि उण्टु; प्राप्त स्थळगळल्लि इदन्नु प्रदर्शिसुवॆवु. श्रुतियल्लू सह ई वाडिकॆये उण्टु. सन्यसङ्कनु यारॆन्दरॆ आत्मयाथात्मवु ई कर्मयोगिगॆ उण्टागिरुवदरिन्द देहदल्लि आत्मावॆम्ब आत्मावॆम्ब सङ्कल्प वर्जितनु; अथवा प्रकृतियल्ले चॆन्नागि इडल्पट्ट कर्म सल्पवुळ्ळवनु, अकर तानुसन्धान माडुव ब ननिगॆ युळ्ळ कर्मसन्न्यासियु ऎम्ब भाववु. आदु दरिन्द कर्मयोगवन्नु सपत्निकनाद अर्जुननिगॆ बोधिसुव प्रकरणदल्लि इल्लि सन्न्यासि ऎम्बुदरिन्द सन्न्यासाश्रमिये हेळल्पट्टनॆन्दु अर्थ माडुवदु उचित वागि तोरुवदिल्लवु. सन्यासि ऎन्दु अर्थमाडि, अग्नि क्रियारहितनाद सन्न्या सिगू इदरिन्द अग्नियू उण्टु, क्रियॆयू उण्टु ऎन्दु अर्थमाडुवदु तुम्बा बलात्कारद विषयवु. सन्न्यासिय प्रकरणवे इल्लदिरुवाग आतनन्नु कुरितु हेळ ल्पट्टितॆम्बुदु बलात्कार विषयवे, मोक्षशास्त्रवु हागादरॆ सन्न्यासाश्रमिगॆ मात्र वे? ब्रह्मचारि, गृहस्थ, वारप्रस्तरुगळिगॆ इल्लवे? श्रुतियू ब्रह्मसूत्रवू नाल्कु आश्रमिगळिगू उण्टॆन्दु हेळिरुत्तदॆ.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(कर्मफलं) कर्मदिंद लभिसुव फलवन्नु(अनाश्रितः) अपेक्षिसदवनागि(कार्यं) कर्मानुष्ठान माडबेकॆंदु(यः) याव कर्मयोगियु(कर्म करोति) कर्मानुष्ठान माडुवनो(सः) अवनु (संन्यासी च) अकर्तृत्वानुसंधान माडुव ज्ञाननिष्ठनू हौदु.(योगी च) कर्मयोगनिष्ठनू हौदु. (न निरग्निः) अग्नि इल्लदवनू(हागॆ) अल्ल.(न च अक्रियः) क्रियारहितनागिरुववनू(हागॆ) अल्ल.
+</details>
 </details>
 
 श्रीभगवान् उवाच --  
@@ -119,7 +124,7 @@ title = "01 श्री भगवानुवाच"
 
 कर्मफलं - स्वर्गादिकम् अनाश्रितः, कार्यं - कर्मानुष्ठानमेव कार्यं, सर्वात्मना अस्मत्सुहृद्भूत-परमपुरुषाराधनरूपतया कर्मैव मम प्रयोजनं न तत्साध्यं किंचिद्िं कचिद्िं कचिद् इति यः कर्म करोति, स संन्यासी च – ज्ञानयोगनिष्ठश्च; योगी च – कर्मयोगनिष्ठश्च; - One who is not desiring for fruits such as attaining heaven etc. performs Karma only with a sense of duty and with the idea that it is in every aspect the worship of our dearest friend, Parama Purusha and so mere performance is the benefit and nothing else is to be achieved rusha and so mere performance is the benefit and nothing else is to be achieved – with such idea – is a ज्ञानयोगनिष्ठ and also a कर्मयोगनिष्ठ – is established in Jnanayoga as well as Karmayoga.
 
-Karmayoga. Jnana here is Jivatma Jnana.
+Jnana here is Jivatma Jnana.
 
 आत्मावलोकन-योगसाधनभूतोभयनिष्ठ इत्यर्थः - That means he is established in both Jnana and Karmayogas which are means to achieving Yoga of the form of आत्मावलोकन. । न निरग्निर्न चाक्रियः - न चोदितयज्ञादिकर्मसु अप्रवृत्तः, न च केवलज्ञाननिष्ठः; तस्य हि ज्ञाननिष्ठा एव, कर्मयोगनिष्ठस्य य तु उभयम् अस्ति इति अभिप्रायः - He is not a निरग्नि – means one who does not engage in karmas such as Yajna and others which are ordained in the Shastras. He is also not a mere Jananayoga nishtha. For a mere ज्ञानयोगनिष्ठ is only established in Jnanayoga while a Karmayoga nishthaa has both these aspects of Jnana and Karma.
 
@@ -130,7 +135,6 @@ Karmayoga. Jnana here is Jivatma Jnana.
 Bhashyakarar mentions योगाभ्यासविधि as the main teaching of sixth chapter. In sangraha, योगाभ्यास विधिः is told first and since all other aspects mentioned such as four types of Yogis, Yoga sadhanas such as अभ्यास, वैराग्य etc., Yoga siddhi (that is even for one who is योगभ्रष्ट there is no प्रत्यवाय or punishment and so on) and the greatness of स्वयोग (svayoga is performance as worship of Lord Vasudeva etc) mentioned and taught here are for that purpose only.
 
 तत्र कर्मयोगस्य निरपेक्षयोगसाधनत्वं द्रढयितुं - In this chapter, starting with अनाश्रितः कर्मफलम् (6-1) and till the 9th sloka, समबुद्धिः विशिष्यते (6-9) – the first nine slokas are repeated but they are not without use but do have a purpose is mentioned in Bhashya thus.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -150,6 +154,33 @@ THE LORD SAID 1 He who, not depending on the fruits of works, performs works, (r
 'Karmaphalam' meaning he who expecting heaven as the fruits of his works, performs them thinking that works are a sole aim as they mean worshipping the Supreme Lord, who is our friend in every respect.
 
 Thinking that there is nothing to be got other than Him, if he works, he, a sannyaasin, is not only devoted to Jnaana Yoga but also to Karma Yoga.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+कर्मयोगवन्नु अदर परिकरगळॊडनॆ हेळिद्दायितु. ईग ज्ञानयोग मत्तु कर्मयोग इवुगळिंद साधिसल्पडबेकाद आत्मावलोकनरूपवाद योगद अभ्यासद विधियु हेळल्पडुत्तदॆ आ संदर्भदल्लि कर्मयोगवु मत्तॊंदर अपेक्षॆ इल्लदॆये योगक्कॆ साधनवागुवुदॆंबुदन्नु दृढपडिसलु ज्ञानाकारवादुदू योगवन्नु मुख्यफलवन्नागि उळ्ळुदू आद कर्मयोगवन्नु अनुवाद माडिदॆ. कर्मफलं - ऎंदरॆ स्वर्गवे मॊदलाद फलवन्नु अपेक्षिसदवनागि कर्मानुष्ठानवन्ने माडतक्कद्दु. ऎल्ल रीतियिंदलू नमगॆ परमसुहृत् आगिरुव परमपुरुषन आराधन रूपवागिरुवुदरिंद कर्मानुष्ठानवन्नु माडुवुदे ननगॆ प्रयोजनवे विना आ कर्मदिंद साधिसल्पडबेकादुदु यावुदू इल्ल ऎंदु यावनु कर्मवन्नु माडुवनो अवनु ज्ञाननिष्ठनू हौदु; कर्मनिष्ठनू हौदु. ऎंदरॆ आत्मावलोकनरूपवाद योगक्कॆ साधनवाद ऎरडु योगगळल्लियू निष्ठनु ऎंदर्थ. ‘न निरग्निः न
+
+चाक्रियः’ - ऎंदरॆ शास्त्रदल्लि विधिसिरुव यज्ञादिकर्मगळल्लि प्रवर्तिसदॆ इरुववनू हागॆ(उभय योगनिष्ठनु) अल्ल. केवल ज्ञानयोगनिष्ठनू हागल्ल. अवनिगॆ केवल ज्ञाननिष्ठॆ अष्टे. कर्मयोगनिष्ठनिगादरो ऎरडु निष्ठॆगळू इवॆ ऎंदु अभिप्राय.
+
+**विवरणम्**
+
+कर्मयोगवन्नु हिंदिन अध्यायगळल्लि हेळिद्दायितु. आ कर्मयोगदिंद एनन्नु साधिसबेकॆंदु हेळलायितो आ योगवन्नु अदर अंगगळॊडनॆ इल्लि हेळलागुत्तदॆ. यामुनर संग्रहश्लोकदल्लि योगाभ्यास विधियन्नु मॊदलु हेळिरुवुदरिंदलू इतर अंशगळॆल्ला अदक्कागिये आदुदरिंदलू भाष्यदल्लि ‘योगाभ्यासविधिः उच्यते’ ऎंदु हेळिद्दारॆ.
+
+ई अध्यायदल्लि ‘अनाश्रितः कर्मफलं’(गी. ६-१) ऎंदु प्रारंभ माडि ‘समबुद्धिर्विशिष्यते’ (गी. ६-९) ऎंदु कॊनॆयागुव ऒंभत्तु श्लोकगळल्लि हिंदॆ हेळिद कर्मयोगवन्ने हेळिरुवुदु निष्ट्रयोजनवल्लवे ऎंब आशंकॆयन्नु परिहार माडि ‘तत्र कर्मयोगस्य निरपेक्षयोगसाधनत्वं द्रढयितुं’ ऎंदु भाष्यदल्लि निरूपिसिदॆ.
+
+‘ज्ञानाकारो योगशिरस्कः’ - कर्मयोगवु आत्मज्ञानवन्नु ऒळगॊंडिरुवुदन्नू, साध्यवाद आत्मावलोकनवु मध्यॆ याव व्यवधानवन्नू हॊंदिरुवुदिल्लवॆंबुदन्नू ई ऎरडु पदगळु तिळिसुत्तवॆ.
+
+‘अनाश्रितः कर्मफलं’ ऎंब ई श्लोकद पूर्वार्धवु ज्ञानाकारवाद कर्मयोगवन्नु अनुवाद माडुत्तदॆ. ई श्लोकद उत्तरार्ध इदरिंद लभ्यवागुव आत्मावलोकनक्कॆ इदक्किंत मत्तॊंदर अपेक्षॆ इल्लवॆंबुदन्नु दृढीकरिसुत्तदॆ. हिंदिन अध्यायद कॊनॆय श्लोकदल्लि ‘सुहृदं सर्वभूतानां’ (गी. ५-२९) ऎंबुवुदन्नु परामर्शिसि भाष्यदल्लि ‘सर्वात्मना अस्मत्सुहृद्भूत’ ऎंदु विवरिसलागिदॆ.
+
+‘आत्मावलोकनयोग - साधनभूत उभयनिष्ठः’ - कर्मनिष्ठॆ मत्तु ज्ञाननिष्ठॆ ऎंब ऎरडु साधनगळिंदलू लभ्यवागुव फल आत्मावलोकन. बेरॆ बेरॆयाद इवॆरडू साधनगळिंद साध्यवाद फलवु इवनिगॆ लभ्यवागुवुदॆंब अभिप्रायदिंद ‘उभयनिष्ठं’ - ऎंदु औपचारिकवागि हेळिदॆ. अदरिंद कर्मयोग निरपेक्ष साधनवॆंबुदन्नु हेळिदंतायितु. उभय निष्ठत्ववन्नु इन्नू ऒंदु रीतियल्लि हेळबहुदु. हेगॆंदरॆ - कर्मयोगदल्लि ऒंदंशवागिरुव ज्ञान मत्तु मत्तॊंदंशवागिरुव क्रिया इवुगळ भेदद कारण उभय निष्ठत्ववु सिद्दिसुवुदु.
+
+‘निरग्निः’ - अग्नि शब्दवु अग्नियॊडनॆ संबंधिसिरुव कर्मवन्नु सूचिसुवुदाद कारण ‘यज्ञादिकर्मसु अप्रवृत्तः’ ऎंदु भाष्य. निरग्निः ऎंबुदु इल्लि संन्यासाश्रमवन्नु हेळुवुदिल्ल.
+
+‘अक्रियः’ - ‘निरग्निः’ ऎंबुदु कर्मनिवृत्तियन्नु हेळिबिट्टिरुवुदरिंद अक्रियः ऎंबुदु क्रियाव्यतिरिक्तवादुदरल्लि निष्ठॆयन्नु हेळुत्तदॆ. ई प्रकरणदल्लि अदु ज्ञानयोगवादुदरिंद ‘केवल ज्ञाननिष्ठः’ ऎंदु भाष्य
+
+‘निरग्निः’, ‘न चाक्रियः’ ऎंब श्रौतस्मार्तक्रियाविशेष निषेधकवाद ऎरडु शब्दगळिंदलू
+
+फलितवादुदन्नु ‘न केवल ज्ञाननिष्ठः’ ऎंदु हेळिदॆ. यज्ञादि कर्मगळल्लि प्रवृत्ति इल्लदवनू उभयनिष्ठनल्ल. बरिय ज्ञाननिष्ठनादवनू उभय निष्ठनल्ल. आदरॆ कर्मयोगि उभयनिष्ठ. कर्मयोगिगॆ कर्मानुष्ठानवू उंटु. ज्ञाननिष्ठॆयू उंटु. इल्लि अग्नियन्नुळ्ळवनन्नू कर्म माडुत्तिरुववनन्नू संन्यासि ऎंदु हेळिदॆ.
 </details>
 </details>
 
@@ -234,14 +265,11 @@ Karmayoga as a means does not need the intervention of Jnanayoga to achive that 
 <details><summary>नरसिंहः (En)</summary>
 
 न निरग्निर्न चाक्रियः - न चोदितयज्ञादिकर्मसु अप्रवृत्तः, न च केवलज्ञाननिष्ठः; तस्य हि ज्ञाननिष्ठा एव, कर्मयोगनिष्ठस्य तु उभयम् अस्ति इति अभिप्रायः ।  
-उक्तः कर्मयोगः सपरिकरः, इदानीं ज्ञानयोग-कर्मयोगसाध्यात्मावलोकनरूप-योगाभ्यासविधिः उच्यते । -Karmayoga
+उक्तः कर्मयोगः सपरिकरः, इदानीं ज्ञानयोग-कर्मयोगसाध्यात्मावलोकनरूप-योगाभ्यासविधिः उच्यते । -Karmayoga along with its accessories was taught. Now the योगाभ्यासविधि – the ordained way of performance of yoga which is of the form of achieving vision of the Self and is attained through Karmayoga and Jnanayoga is going to be told. । तत्र कर्मयोगस्य निरपेक्षयोगसाधनत्वं द्रढयितुंद्र ढयितुं ज्ञानाकारः कर्मयोगो योगशिरस्कः अनूद्यते; - In that, in order to confirm that Karmayoga which is ज्ञानाकार that is it is verily meditation on the Self and has Yoga as the final stage and so is not depending on anything else to achieve Yoga is going to be told again.
 
-Karmayoga along with its accessories was taught. Now the योगाभ्यासविधि – the ordained way of performance of yoga which is of the form of achieving vision of the Self and is attained through Karmayoga and Jnanayoga is going to be told. । तत्र कर्मयोगस्य निरपेक्षयोगसाधनत्वं द्रढयितुंद्र ढयितुं ज्ञानाकारः कर्मयोगो योगशिरस्कः अनूद्यते; - In that, in order to confirm that Karmayoga which is ज्ञानाकार that is it is verily meditation on the Self and has Yoga as the final stage and so is not depending on anything else to achieve Yoga is going to be told again.
-
-again. (Yoga in primary sense is आत्मपरमात्मनोर्योगः योग इत्यभिधीयते. Here it means making the. Here it means making the mind think of the nature of Individual Self – vision of self is attained thru that and vision is through Jnana as Jivatma cannot be seen with eyes ma cannot be seen with eyes – he is known through Jnana which is samadarshana etc).
+(Yoga in primary sense is आत्मपरमात्मनोर्योगः योग इत्यभिधीयते. Here it means making the. Here it means making the mind think of the nature of Individual Self – vision of self is attained thru that and vision is through Jnana as Jivatma cannot be seen with eyes ma cannot be seen with eyes – he is known through Jnana which is samadarshana etc).
 
 न निरग्निः न चाक्रियः - न चोदितयज्ञादिकर्मसु अप्रवृत्तः,- The word अग्नि indicates karmas associated with the use of sacred fire and so यज्ञादिकर्मसु is the Bhashya. The word निरग्निः does not mean सन्यासाश्रम here. अक्रियः - Since न निरग्निः already indicates such a one has karmas such as Yajna etc, न च अक्रियः is about being steadfast in something other than क्रिया which is ज्ञानयोग as per this chapter and so Bhashya is केवल ज्ञाननिष्ठः. न च केवलज्ञाननिष्ठः; तस्य हि ज्ञाननिष्ठा एव, कर्मयोगनिष्ठस्य तु उभयम् अस्ति इति अभिप्रायः - OR, it can be that न निरग्निः, न चाक्रियः - these two negate श्रौत-स्मार्तक्रियाविशेषs and that can also be told as न केवल ज्ञाननिष्ठः. The gist is that one who is not engaged in karmas such as यज्ञ and others is not a उभयनिष्ठ and one who is only a ज्ञाननिष्ठ is also not उभयनिष्ठ. But a Karmayogi is उभयनिष्ठ as he has कर्मानुष्ठान as well as ज्ञाननिष्ठा. The word सन्यासि here is intending one who has sacred fire and is performing karmas. It is not about सन्यासाश्रम as told by Manu as अनग्निरनिकेतस्स्यात् or त्यक्त्वा द्रव्याग्नि साध्यानि कर्माणि (मनु. 6-25, 43). Etc. which are about an ascetic.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -262,6 +290,7 @@ again. (Yoga in primary sense is आत्मपरमात्मनोर्�
 
 Such a Karma Yogin being intent on both enables himself attainment of Yoga, that is of the form of the 'vision of self'.
 </details>
+
 </details>
 
 उक्त-लक्षणे कर्म-योगे ज्ञानम् अप्य् अस्तीत्य् आह --
@@ -291,6 +320,15 @@ Now Sri Krsna teaches that there is an element of knowledge in the Karma Yoga as
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Not he who has renounced sacred fires / works and neither he who devotes himself to mere knowledge, and in contrast to them a Karma Yogin has both knowledge and works (1).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+हिंदॆ हेळिद लक्षणगळन्नुळ्ळ कर्मयोगदल्लि ज्ञानवू कूड उंटॆंदु हेळुत्तारॆ -
+
+**विवरणम्**
+
+‘संन्यास’द उल्लेख माडि अदन्नु ‘योग’वॆंदु विधिसिरुवल्लि ज्ञानयोगदल्लि कर्मयोगविदॆ ऎंब भ्रमॆ उंटागबहुदु. उत्तरार्धदल्लि ‘न ह्यसंन्यस्त - संकल्पः’ ऎंदु माडिरुउ उपपादनॆगॆ अदु विरुद्धवागुत्तदॆ. आदुदरिंद हागॆ अर्थ माडुवुदु उपयुक्तवागदु. ई अभिप्रायदिंद ‘कर्मयोगल्लि ज्ञानवू इदॆ’ - ऎंदु भाष्यदल्लि विवरणॆ माडिद्दारॆ.
 </details>
 </details>
 </details>

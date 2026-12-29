@@ -96,12 +96,9 @@ Karmayoga is capable of achieving directly the vision of the Self. There is no n
 सांख्ययोगौ Jnanayoga and karmayoga are पृथक् different in respect of their end result बालाः प्रवदन्ति thus say the ignorant one. पण्डिताः न those knowledgeable about the shastras do not say so. उभयोः एकमपि सम्यक् आस्थितः One who adopts any one of these two which have the same end result in a proper way फलं विन्दते gets the fruits.
 
 Those who opine that Jnanayoga and Karmayoga are different in respect of end result achieved are बालाः - meaning those who have not yet acquired the right knowledge. So they are न पण्डिताः
-- do not have the knowledge yet. ऊहापोहक्षमा बुद्धिः पण्डा सास्य सञ्जाता इति पण्डितः. That means those who say ‘Karmayoga can only beget Jnanayoga and Jnanayoga only can lead to आत्मसाक्षात्कार and so due to difference in result achieved they are different’ – such people are not पण्डितs. Since both the yogas have the same end result of the form of आत्मावलोकन, one who adopts any one of these would attain that result of आत्मावलोकन only. ज्ञानयोगकर्मयोगौ – The word सांख्ययोगौ does not indicate Kapila maharshi’s सांख्य दर्शन or पतञ्जलि’s योगदर्शन. That is not relevant in this context. Those darshanas are refuted in Brahmasutras very clearly. So they mean Jnanayoga and Karmayoga respectively – सांख्य means संख्यया बुद्ध्या अवधारणीयम् आत्मतत्त्वं सांख्यम्, तदवधारणरूपं सांख्यम् – that is Jnanayoga here and योग means
-
-Karmayoga.
+- do not have the knowledge yet. ऊहापोहक्षमा बुद्धिः पण्डा सास्य सञ्जाता इति पण्डितः. That means those who say ‘Karmayoga can only beget Jnanayoga and Jnanayoga only can lead to आत्मसाक्षात्कार and so due to difference in result achieved they are different’ – such people are not पण्डितs. Since both the yogas have the same end result of the form of आत्मावलोकन, one who adopts any one of these would attain that result of आत्मावलोकन only. ज्ञानयोगकर्मयोगौ – The word सांख्ययोगौ does not indicate Kapila maharshi’s सांख्य दर्शन or पतञ्जलि’s योगदर्शन. That is not relevant in this context. Those darshanas are refuted in Brahmasutras very clearly. So they mean Jnanayoga and Karmayoga respectively – सांख्य means संख्यया बुद्ध्या अवधारणीयम् आत्मतत्त्वं सांख्यम्, तदवधारणरूपं सांख्यम् – that is Jnanayoga here and योग means Karmayoga.
 
 फलभेदात् पृथग्भूतौ ये प्रवदन्ति ते बालाः अनिष्पन्नप्रज्ञाः, न पण्डिताः - अकृत्स्नविदः । कर्मयोगो ज्ञानयोगम् एव साधयति, ज्ञानयोगस्तु एक आत्मावलोकनं साधयति इति तयोः फलभेदेन पृथक्त्वं वदन्तो न पण्डिता इत्यर्थः । उभयोः आत्मावलोकनैकफलयोः एकफलत्वेन एकम् अपि आस्थितः तद् एव फलं लभते - – The mula sloka has पृथक् बालाः प्रवदन्ति – The difference is not in their nature itself – they are different by nature – स्वरूपपृथक्त्व does exist, it is प्रामाणिक and that is not what is negated here but the difference in terms of the end result achieved by them. This is also told clearly in the next sloka itself as ‘यत्सांख्यैः प्राप्यते स् थानं तद्योगैरपि गम्यते’. So practicing both independently is established only. So Bhashya is फलभेदात् पृथग्भूतौ. In the next sloka, those who accept both as giving the same result are praised as यः पश्यति स पश्यति and here those who do not see so are ridiculed as बालाः. The meaning of न पण्डिताः in mula sloka is not ignorance which ends up in अशास्त्रीय अनुष्ठान – that is practicing what is not according to shastra. So Bhashya is अकृत्स्नविदः - meaning those who do not have complete knowledge.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -119,6 +116,21 @@ Karmayoga.
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Only those who are ingnorant speak of saankhya (Jnaana Yoga) and Yoga (Karma Yoga) as distinct; he who is firmly set in one, attains the fruit of both.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(सांख्ययोगौ) ज्ञानयोगवू कर्मयोगवू(पृथक्) फलभेददिंद बेरॆयादवॆंदु (बालाः) अज्ञानिगळु(प्रवदंति) हेळुत्तारॆ.(पंडिताः न) शास्त्रज्ञानवुळ्ळवरु हागॆ हेळुवुदिल्ल. (उभयोः) ऒंदे फलवन्नुळ्ळ इवॆरडरल्लि(एकमपि) यावुदन्नादरू ऒंदन्नादरू(सम्यक् आस्थितः) चॆन्नागि अनुष्ठिसिदवनु(फलं ऎंदते) फलवन्नु हॊंदुत्तानॆ.
+
+ज्ञानयोग कर्मयोगगळु फलभेददिंद बेरॆ बेरॆयागिवॆ ऎंदु यारु हेळुवरो अवरु बालाः - ऎंदरॆ इन्नू सरियागि ज्ञान उंटागदवरु. न पंडिताः ऎंदरॆ ज्ञानवन्नु हॊंदिदवरल्ल. ‘कर्मयोगवु ज्ञानयोगवन्नु मात्र साधिसिकॊडुत्तदॆ. ज्ञानयोगवॊंदे आत्मावलोकनवन्नु साधिसिकॊडुत्तदॆ’ - ऎंदु अवुगळ फलभेददिंद अवुगळिगॆ पृथक्त्वविदॆ ऎंदु हेळुववरु पंडितरल्ल ऎंदर्थ. ऎरडु योगगळिगू आत्मावलोकनवॆंब ऒंदे फलविरुवुदरिंद ऒंदे फलवुळ्ळ अवुगळॆरडरल्लि याव ऒंदन्ने आदरू अनुष्ठिसिदवनु अदे फलवन्नु हॊंदुत्तानॆ.
+
+**विवरणम्**
+
+ई श्लोकदल्लिरुव ‘सांख्य’ मत्तु ‘योग’ शब्दगळु कपिलर सांख्य सिद्धांतवन्नागली, पतंजलिगळ योगदर्शनवन्नागली हेळुवुदिल्ल. अवु ई संदर्भक्कॆ प्रस्तुतवादवल्ल. वेदांत सूत्रगळल्लि(वे. सू. २-२-१),(वे. सू. २-१-३) अवुगळ स्पष्टवाद निराकरणॆये इदॆ. ई श्लोकदल्लि अवु क्रमवागि ‘ज्ञानयोग’ मत्तु ‘कर्मयोग’वन्नु प्रतिपादिसुत्तवॆ.
+
+‘पृथक् बालाः प्रवदंति’ - ई ऎरडु योगगळ स्वरूपपृथक्त्ववन्नु इल्लि निषेधिसिल्ल. एकॆंदरॆ अदु प्रामाणिकवे आदुदु. अवुगळॆरडन्नू समुच्चय माडिकॊळ्ळबेकॆंदू इदु हेळुवुदिल्ल. एकॆंदरॆ ‘यत्सांख्यैः प्राप्यते स्थानं तद्योगैरपि गम्यते’(गी. ५-५) ऎंदु पृथक्कागि अवुगळ अनुष्ठान सिद्धवे आगिदॆ. आदुदरिंद फलभेदद कारण भेदवॆंबुवुदन्नु निषेधिसिदॆ. आदुदरिंद ‘फलभेदात् पृथग्भूत्’ ऎंदु भाष्य. इवु ऒंदॊंदक्कू फलवु बेरॆ बेरॆ ऎंदु हेळुववरन्नु इल्लि ‘ये प्रवदंति ते बालाः’ - ऎंदु निंदिसिदॆ. मुंदिन श्लोकदल्लि इवॆरडक्कू फलवु ऒंदे ऎंदु हेळुववरन्नु ‘यः पश्यति स पश्यति’ ऎंदु प्रशंसॆ माडिदॆ.
+
+‘न पंडिताः’ - अशास्त्रीयवाद अनुष्ठानदल्लि पर्यवसितवागुव अज्ञान ऎंदु इल्लि अभिप्रायवल्ल. अदक्कागि ‘अकृत्स्नविदः’ - ऎंदु भाष्य
 </details>
 </details>
 
@@ -211,6 +223,17 @@ Sri Krsna further expounds the same:
 <details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
 
 सम्यगेकैनाश्रयेणापि उभयफलं सिध्यति इत्यर्थः ।
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+इदन्ने मुंदिन श्लोकदल्लि विवरिसुत्तानॆ-
+
+**विवरणम्**
+
+ज्ञानयोग कर्मयोगगळिगॆ भिन्नवाद फलविरुवुदरिंद अवु बेरॆ बेरॆ ऎंदु हेळुववरन्नु
+
+हिंदिन श्लोकदल्लि निंदिसिदॆ. एकफलत्वेन अवुगळॆरडू समानवादवॆंदु हेळुववरन्नु मुंदिन श्लोकदल्लि प्रशंसॆ माडिदॆ.
 </details>
 </details>
 </details>

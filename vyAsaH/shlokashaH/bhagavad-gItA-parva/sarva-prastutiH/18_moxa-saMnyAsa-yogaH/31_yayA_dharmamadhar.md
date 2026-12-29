@@ -57,7 +57,7 @@ That Buddhi by which one does not know exactly the twofold Dharma previously men
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.31 18.31
+Sloka 18.31
 
 पार्थ Hey Arjuna, यया by which buddhi धर्मम् अधर्मं knows dharma as adharma च and कार्यम् अकार्यमेव and what ought to be done as that which should not be done अयथावत् प्रजानाति thus in a wrong way perceives सा बुद्धिः राजसी such buddhi is said to be raajasee buddhi. यया पूर्वोक्तं द्विविधं धर्मं तद्विपरीतं च तन्निष्ठानां देशकालावस्थादिषु कार्यं च अकार्यं च यथावत् न जानाति सा राजसी बुद्धिः ।
 
@@ -66,7 +66,6 @@ By which buddhi one knows the two types of dharmas told earlier in a wrong way a
 पूर्वोक्तं द्विविधं धर्मं – The word dharma denotes both pravrutti dharma and nivrutti dharma as per the vyutpatti धृतिसाधनं धर्मः. So bhashya is पूर्वोक्तं द्विविधं धर्मं.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -90,6 +89,17 @@ Sloka
 **Gita Meaning:** The which does not perceive truly what is Dharma and what is Adharma, what ought to be done and what ought not to be done , O that Buddhi is Raajasika.
 
 That Buddhi through which one cannot discriminate exactly the two-fold Dharma already stated and its opposite, what ought to be done and what ought not to be done according to place/time / conditions, that Buddhi is Raajasika (31).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(पार्थ) अर्जुनने,(यया) याव बुद्धियिंद(धर्मं) धर्मवन्नु(अधर्मं) अधर्मवॆंदू,(च) मत्तू(कार्यं) कार्यवन्नु(अकार्यं एव) माडल्पडबारद्दॆंदू (अयथावत्) अवु इरुवुदक्कॆ विपरीतवागि(प्रजानाति) तिळियुवनो(साबुद्धिः) आ बुद्धियु(राजसी) राजसीबुद्धि.
+
+याव बुद्धियिंद हिंदॆ हेळिद ऎरडु विधवाद धर्मवन्नु अवुगळिगॆ विपरीतवागि तिळियुवनो मत्तु आ धर्मगळल्लि निष्ठरादवरिगॆ आया देश कालावस्थॆगळे मॊदलादवल्लि माडल्पडतक्कद्दन्नू माडबारदुदन्नू यथावत् तिळियुवुदिल्लवो, अदु राजसी आद बुद्दि.
+
+**विवरणम्**
+
+‘धृतिसाधनवादुदु धर्म’- ऎंब व्युत्पत्तिगनुगुणवागि धर्म शब्दवु प्रवृत्ति निवृत्ति धर्मगळॆरडक्कू साधारणवादुदरिंद भाष्यदल्लि, ‘पूर्वोक्तं द्विविधं धर्मं’ ऎंदु हेळिद्दारॆ.
 </details>
 </details>
 </details>

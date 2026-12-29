@@ -71,7 +71,7 @@ Whatever knowledge perceives in Brahmana etc., at the time of work, the entity k
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18.21 18.21
+Sloka 18.21
 
 सर्वेषु भूतेषु In all beings पृथक्त्वेन due to brahmana and such different forms नानाभावान् even Atmans being different and of various kinds पृथक्विधान् and also eligible for being associated with phala and others यत् ज्ञानं वेत्ति that knowledge which causes such understanding तत् ज्ञानं राजसं विद्धि know that knowledge as raajasa. सर्वेषु भूतेषु - ब्राह्मणादिषु ब्राह्मणाद्याकारपृथक्त्वेन आत्माख्यान् अपि भावान् नानाभूतान् सितदीर्घादिपृथक्त्वेन च पृथग्विधान् फलादिसंयोगयोग्यान् कर्माधिकारवेलायां यद् ज्ञानं वेत्ति, तत् ज्ञानं राजसं वि विद्धि ।  
 सर्वेषु भूतेषु - ब्राह्मणादिषु – sarveshu bhuteshu means in all beings such as brahmana and others, ब्राह्मणाद्याकारपृथक्त्वेन – because the forms of brahmana and others are different,
@@ -89,7 +89,6 @@ Sloka 18.21 18.21
 सर्वेषु भूतेषु - ब्राह्मणादिषु ब्राह्मणाद्याकारपृथक्त्वेन आत्माख्यान् अपि भावान् नानाभूतान् सितदीर्घादि पृथक्त्वेन च पृथग्विधान् – Means being qualified by pruthaktva. In order to show there is no repetition in the use of the word पृथक् many times, that there is no पुनरुक्तिदोष – bhashya explains as ब्राह्मणाद्याकारपृथक्त्वेन, सितदीर्घादि पृथक्त्वेन च पृथग्विधान्. So the words पृथक्त्व, नानात्व, पृथग्विध – are
 
 explained as differences in jaati, visheshya or the qualified object and guna or qualities- जातिभेद विशेष्यभेद गुणभेद. सर्वेषु भूतेषु – Is about विशिष्टवस्तु and भावान् is addressing विशेष्य or qualified object which is the atman here and hence explained as अत्माख्यान् भावान्. फलादिसंयोगयोग्यान् कर्माधिकारवेलायां यद् ज्ञानं वेत्ति, - The words ज्ञानं वेत्ति is कर्तृत्वोपचार. Knows the knowledge – means knows as such or has such knowledge. That is raajasa. Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -121,6 +120,19 @@ explained as differences in jaati, visheshya or the qualified object and guna or
 Perceiving, as for example, Braahmana in the type of work performed by a Braahmana, and Aathman to be of diverse kinds in different beings, tall, fair etc know that kind of knowledge to be Raajasika.
 
 It does not follow from this that the view of plurality of aathman is being condemned but the 'lack of understanding' is faulted as Raajasa (21).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(सर्वॆषु भूतेषु) ऎल्ल प्राणिगळल्लि(पृथक्वेन) ब्राह्मणादि बेरॆ बेरॆ आकारगळ कारण आत्मरुगळन्नू सह(नानाभावान्) बेरॆ बेरॆयागि नाना विधवागिरुवुदन्नू(पृथग्विधान्) फल मॊदलादवुगळ संयोग हॊंदलु योग्यरागिरुवुदन्नू(यत्‌ज्ञानं) याव ज्ञानवु(वेत्ति) तिळियुत्तदॆयो(तत् ज्ञानं) आ ज्ञानवन्नु(राजसं विद्दि) राजस ज्ञानवॆंदु तिळि.
+
+‘सर्वॆषुभूतेषु’ - ऎंदरॆ ब्राह्मण मॊदलाद भूतगळल्लि ब्राह्मणादि आकारगळु बेरॆ बेरॆयागिरुवुदरिंद आत्मनॆंब भावगळन्नू बेरॆ बेरॆयागिरुवंतॆयू, बिळुपु, दीर्घवागिरुवुदु मॊदलादवु बेरॆ बेरॆयागिरुवुदरिंद आत्मवू बेरॆ बेरॆ विधवागिरुवुदॆंदू, बेरॆ बेरॆ फल मॊदलादवुगळ संयोगक्कॆ योग्यवागिरुवरॆंदू, याव ज्ञानवु कर्माधिकारद वेळॆयल्लि तिळियुवुदो आ ज्ञान राजसवॆंदु तिळि.
+
+**विवरणम्**
+
+‘पृथक्त्वेन’ - ऎंदरॆ बेरॆ बेरॆ आकारगळिंद विशेषवागि ऎंदु अर्थ. पृथक्त्वमॊदलाद शब्दगळ पुनरुक्तिय परिहारक्कागि ‘ब्राह्मणाद्याकार पृथक्त्वेन’ - ऎंदु भाष्य. ‘सर्वॆषु भूतेषु’ ऎंबुदु विशिष्टवादुदर उक्ति. ‘भावान्’ ऎंबुवुदु विशेष्यद निष्कर्ष ऎंब अभिप्रायदिंद ‘आत्माख्यानपि भावान्’ ऎंदु हेळिद्दारॆ.
+
+जाति भेद, विशेष्य भेद, गुणादिभेद इवुगळन्नु क्रमवागि पृथक्त्व, नानात्व, पृथग्विध शब्दगळु बोधिसुवुदरिंद पुनरुक्ति इल्ल.
 </details>
 </details>
 </details>

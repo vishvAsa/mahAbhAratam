@@ -100,6 +100,11 @@ And the tamas is born from knowledge relating to what is the opposite of the tru
 
 **Gita Meaning:** O Arjuna, know that Tamas is born of ignorance (false knowledge) and deludes all the embodied selves. It binds one with error, indolence and sleep.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(भारत) ऎलै अर्जुनने(तमः) तमोगुणवादरू(अज्ञानजं) अज्ञानवन्नुंटुमाडुवुदॆंदु (विद्दि) तिळि.(सर्वदेहिनां) ऎल्ला आत्मरुगळिगू(मोहनं) मोहवन्नुंटुमाडुवुदॆंदु तिळि.(तत्) आ गुणवु(प्रमादालस्य निद्राभिः) प्रमाद आलस्य मत्तु निद्रॆगळिंद(निबध्नाति) आत्मरुगळन्नु कट्टि हाकुत्तदॆ.
+</details>
 </details>
 
 **मोहनं सर्व-देहिनाम्।**  
@@ -187,10 +192,9 @@ d to be done. So it is wrong-doing. For eg. Reciting mantra without proper svara
 
 आलस्यं कर्मसु अनारम्भस्वभावः, स्तब्धता इति यावत् – आलस्य is being of the nature of not starting work s being of the nature of not starting work itself.
 
-itself. स्तब्धता means not moving or just lying down without engaging in action or feeling lazi to do work. That is due to tamas. It is said during this state some senses are not functioning.
+स्तब्धता means not moving or just lying down without engaging in action or feeling lazi to do work. That is due to tamas. It is said during this state some senses are not functioning.
 
 प्रमाद – this means अनवधान non attention. It makes one enegage on what is not to be done. It causes one to be born in evil births. How can that cause bondage is explained as कर्तव्यात् कर्मणः अन्यत्र प्रवृत्तिहेतुभूतम् अनवधानम्. It makes one engage in acts other than ordained duties. आलस्य – Not starting what ought to be done also causes one to be born in evil births. Manu says अकुर्वन् विहितं कर्म निन्दितं च समाचरन् । प्रसजंश्च इन्द्रियार्थेषु प्रायश्चि त्तीयते नरः ॥. निद्रा – sleep has the states of dream state and deep sleep. तत्र बाह्ये न्द्रियप्रवर्तनोपरमः स्वप्नः । मनसः अपि उपरतिः सुषुप्तिः. Though we are always in tamas, why only nidraa is told which happens sometimes only? When senses get tired due to continuous functioning, to give them rest nidraa happens. In sushupti everything is quiet and only prana is active. How can this become cause of bondage is because it prevents one from performing ordained duties. Lead to one performing duties at wrong times or not doing at prescribed times and so on. That is how it binds the Self.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -208,6 +212,23 @@ The meaning is that it (se, the tamas) 18 the cause of perverse knowledge It, th
 Knowledge contrary to this, termed false knowledge, is Tamas.
 
 Embodied selves are led by erroneous knowledge or delusion.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ज्ञानक्किंत बेरॆयादुदु इल्लि अज्ञानशब्ददिंद हेळल्पट्टितु. वस्तुविन यथार्थवाद तिळिवळिकॆयु ज्ञान. अदक्किंत बेरॆयादुदु अदर विपर्यय ज्ञान. तमोगुणवादरो वस्तुविन याथात्म्यक्कॆ विपरीतवाद विषयज्ञानवन्नु उंटुमाडुवंथाद्दु. ‘मोहनं सर्व देहिनां’ - ऎंदरॆ मोह
+
+विपर्ययज्ञान. विपरीत ज्ञानक्कॆ कारणवादद्दु ऎंदर्थ. ‘तत्’ ऎंदरॆ आ तमोगुण प्रमाद आलस्य मत्तु निद्रॆगॆ कारणवागिरुवुदरिंद ई मूलक आत्मनन्नु कट्टिहाकुत्तदॆ. “प्रमादः” - ऎंदरॆ माडबेकाद कॆलसवन्नु बिट्टु अन्यत्र प्रवृत्तिगॆ कारणभूतवाद अजागरूकतॆ. “आलस्यं” - ऎंदरॆ माडतक्क कर्मगळन्नु आरंभिसदे इरुव स्वभाव. स्तब्धतॆ ऎंदरॆ तटस्थनागिरुव स्वभाव.
+
+पुरुषनिगॆ इंद्रियगळ प्रवृत्तिय श्रांतियिंद आगुव समस्तवाद इंद्रियगळ व्यापार शून्यतॆयु निद्रॆ. अदरल्लि बाह्येंद्रियगळ प्रवर्तनविल्लदिरुवुदु स्वप्न. अदर जॊतॆगॆ मनस्सिगू निर्व्यापारवुंटादरॆ अदु सुषुप्ति.
+
+**विवरणम्**
+
+‘तमस्तु’ - इल्लि ‘तु’ ऎंबुवुदरिंद इदु अत्यंत परिहरणीयवादद्दु ऎंदु तोरुत्तदॆ.
+
+‘अज्ञानजं’ - अज्ञानशब्द पुण्यपापरूपवाद कर्म ऎंदु तिळिसुत्तदॆ. हागॆये ज्ञानद अभाव ऎंबल्लियू अज्ञान शब्दद प्रयोगविदॆ. ई प्रकरणदल्लि मोहवन्नुंटुमाडुवुदक्कॆ अनुरूपवाद कारणविषयवन्नु अज्ञानवु तिळिसुत्तदॆ. अदक्कॆ ‘ज्ञानादन्यत्’ ऎंदु भाष्य. विपर्यय ज्ञानवन्नु तमस्सु हेगॆ उंटुमाडुवुदॆंदरॆ पापानुष्ठानद मूलक. प्रमाद शब्दक्कॆ अनवधान ऎंदु अभिप्राय. प्रमादवु हेगॆ बंधहेतु ऎंबुदक्कॆ अकर्तव्यवादुदरल्लि प्रवृत्तिय मूलक ऎंदु हेळिदॆ. अदु पापिष्ठ जन्मादिगळिगॆ कारणवागुत्तदॆ. कर्तव्यवाद कर्मवन्नु प्रारंभ माडदिरुवुदू हीगॆये बंधक्कॆ कारणवागुत्तदॆ. “अकुर्वन् विहितं कर्म निंदितं च समाचरन्| प्रसजंश्च इंद्रियार्थेषु प्रायश्चित्तीयते नरः’ ऎंदु मनु हेळिद्दारॆ.
+
+स्वप्न - सुषुप्तिगळु निद्रॆय बेरॆ बेरॆ भेदगळु. निद्रॆयु हेगॆ बंधक ऎंदरॆ विहितवादुदर अनुष्ठानक्कॆ विरुद्धवादुदरिंदलू अकालदल्लि माडुवुदरिंदलू सकालदल्लि माडदिरुवुदरिंदलू बंधनवॆंदु तिळियबेकु. ‘युक्तस्वप्नावबोधस्य’ ऎंदु हिंदॆये हेळिदॆ.(गी. ६-१७)
 </details>
 </details>
 
@@ -286,6 +307,11 @@ He states the cardinal feature forming the ways of bondage through Sattva etc.
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ माडतक तमस्तु कॆलसगळल्लि अनवधानवो, इल्लवे विळम्बवो, अवकाशविल्लदॆयो अन्तू हीगॆ अनर्थगळिगॆ क्षेत्रज्ञनन्नु गुरिमाडि, पापकरगळन्नु माडुव हागॆ प्रेरिसि, पापयोनिगळल्लि जनिसुव हागॆ माडि, चन्नागि बन्धकवागुवदक्कॆ कारणवागुत्त दॆम्बुदु तात्परवु.॥ ८॥
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+सत्त्व मॊदलाद गुणगळिंद उंटागुव संसारबंधक्कॆ कारणवादवुगळल्लि प्रधानवादवन्नु हेळुत्तानॆ.
 </details>
 </details>
 </details>

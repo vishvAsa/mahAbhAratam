@@ -74,6 +74,11 @@ title = "39 आवृतञ् ज्ञानमेतेन"
 
 मूलक्कॆ अर्थवु:-हे कौन्तेय - ओ कुन्तीपुत्रनाद अर्जुनने, हागॆये ज्ञानिनः - ज्ञानस्वरूपनागियू ज्ञान स्वभावनागियू इरुव ई ज्ञानयोगारम्भकनागिरुव मोक्षार्थिय, ज्ञानं - तन्न आत्मविषयक ज्ञानवू कूड, दुष्पूरेण - हॊन्दलशक्यवादवुगळल्लि आशॆयुळ्ळ, अनलेन च - तृप्ति ये इल्लदिरुव, नित्यवैरिणा - सदा वैरियागिरुव, एतेन - ई मेलॆ हेळिद कामरूपेण - कामदिन्द, आवृतं - आवरिसल्पट्टिरुत्तदॆ. हिन्दॆ सामान्यवागि हेळिदुदन्ने प्रकृत विषयवाद कर्मयोगवन्नु त्यजिसिद ज्ञानयोगारम्भकन आत्मविषयक ज्ञानक्कू अन्वयिसुत्तदॆन्दु हेळुत्तारॆ. ईतन आत्म विषयक ज्ञानवू कूड कामदिन्द आवरिसल्पट्टिरुत्तदॆ. आ कामनु ईतनिगू सदावैरियु. पडॆयलसाध्यवाद विषयगळल्लि आशॆयन्नुण्टुमाडुवन्थाद्दु, मत्तु ऎष्टु अनुभविसिदरू साकु ऎम्ब तृप्तियन्नुण्टुमाडतक्कद्दल्लवु. इल्लि ज्ञानिनः ज्ञानं ऎम्बुदरिन्द धर्मियाद आत्मनु ज्ञानस्वरूपनॆन्दू आतन धर्मवू ज्ञानरूपवादुदागि धर्मभूत ज्ञानवॆन्दु हेळल्पट्टिरुवदरिन्द आत्मा ज्ञान स्वरूपमात्रवे, अदु निर्गुणवादुदु ऎम्ब वादक्कॆ ई श्लोकदल्लि अवकाश ऎल्लवु. नानादरो आत्मनु ज्ञानस्वरूपनू ज्ञानगुण कनू ऎन्दु हेळुवदरिन्द नमगॆ ई श्लोकवु समञ्जसवादुदु. आवरण हेगॆ ऎन्दरॆ धर्मरूपज्ञानद तिरोहितत्ववु. इदु प्रकृति संसर्गरूप आवरणदिन्द उण्टादुदु; आदुदरिन्दले रजोगुण समुद्भवं" ऎन्दु हिन्दिन श्लोकदल्लि हेळल्पट्टितु. मनस्सन्नु पर मात्मनल्लिट्टु विहितकर्मगळन्नु परमात्मनल्लि समर्पिसि कर्मयोगवन्न नुष्ठिसि दरॆ, परमात्मन कृपॆयु ऒदगि पापगळु तॊलगि उपायवु कैगूडि, ई ज्ञान तिरोहितत्वक्कॆ कारणवागिद्द प्रकृति सम्बन्धवु तॊलगि तन्न धर्मभूतज्ञानवु निरतिशय प्रकाशदिन्द विराजिसुत्तदॆन्दु श्रुतियल्लि “नरूपेणाभि निष्पद्यते” ऎन्दु हेळल्पट्टिरुत्तदॆ; हागॆ आत्माविगॆ गुणविल्लवादरॆ, गुणक्कॆ तिरोहित प्रकाशत्ववन्नु हेळदॆ, स्वरूपक्कॆ अविद्या वेष्टि तत्ववन्नु कल्पिसि, आत्मस्वरूपक्कॆ हेयत्ववन्नु हेळबेकागुत्तदॆ.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(कौंतेय) ऎलै अर्जुनने,(ज्ञानिनः) ज्ञानस्वभावनाद चेतनन(ज्ञानं) आत्मविषयवाद ज्ञानवु(दुष्टूरेण) पडॆयलनर्हवाद विषयगळल्लि कुंदद आशॆयुळ्ळदू,(अनलेन) योग्यवादुदर प्राप्तियिंद ‘अलंबाव’वन्नु हॊंददुदू,(नित्यवैरिणा) अनादि कालदिंद वैरियागिरुवुदू आद(एतेन कामरूपेण) ई कामदिंद(आवृतं) आवरिसल्पट्टिरुवुदु.
+</details>
 </details>
 
 अस्य जन्तोर् **ज्ञानिनो** ज्ञान-स्वभावस्यात्म-विषयं **ज्ञानम्**  
@@ -145,9 +150,7 @@ The knowledge, about the self, of this embodied person (the Jiva) who is of the 
 
 Jnanayoga because for one who is in that state, knowledge covered by kaama would not be there. So this applies to all embodied souls who have not achieved Jnana yet. So Bhashya is
 
-ज्ञानस्वभावस्य – one whose nature is consciousness (स्वाभाविक) and this is established in shrutis. The मतुप् प्रत्यय shows नित्यसम्बन्ध told as स्वाभाविकसम्बन्ध here. That also means the covering by kaama is औपाधिक – due to some limiting adjunct such as karma. This covering is not natural for
-
-Self.
+ज्ञानस्वभावस्य – one whose nature is consciousness (स्वाभाविक) and this is established in shrutis. The मतुप् प्रत्यय shows नित्यसम्बन्ध told as स्वाभाविकसम्बन्ध here. That also means the covering by kaama is औपाधिक – due to some limiting adjunct such as karma. This covering is not natural for Self.
 
 आत्मविषयं ज्ञानम् – Knowledge about the Atman or the Self is covered. For an individual who is experiencing the fruits of karma, the sense experiences are not covered. So what is covered is made clear in the Bhashya as the knowledge about the Atman. This is his attributive knowledge.
 
@@ -158,7 +161,6 @@ which has a general meaning that one which can take any desired form. The demons
 Rakshasas can take any form such as bird etc. so they are कामरूपs. But that is not the meaning here. Here, in this context the meaning of कामरूपेण is ‘of the form of काम or intense desire’ told as कामाकारेण. विषयव्यामोहजननेन – Then how is it covering the knowledge about Atman? It is by creating deep interest in sense objects that it covers the knowledge of Self.
 
 नित्यवैरिणा आवृतं; - That which exists till Atma Sakshatkara happens and from beginningless time it is an enemy. So काम is called नित्यवैरि. दुष्पूरेण प्राप्त्यनर्हविषयेण अनलेन च पर्याप्तिरहितेन – The meaning of अनल is अलंभावराहित्य. Absence of idea of enoughness in anything which is worthy of attaining. But the word दुष्पूर indicates the idea of enoughness here is in sense objects which are not worthy of attaining and which can never be attained fully – it is said सेवनात्तु विवर्धते. Can the sense organs be satisfied fully by experiencing the sense objects in great measure? No. It is said that the more the experience, the more the desire. So it is दुष्पूर and hence is it also said as अनल. So the Bhashya is दुष्पूरेण प्राप्त्यनर्हविषयेण अनलेन च पर्याप्तिरहितेन. OR, the word अनल can mean अग्नि or fire which consumes anything without differentiation and any amount. In the same way, this काम also works.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -178,6 +180,19 @@ Rakshasas can take any form such as bird etc. so they are कामरूपs. B
 **Gita Meaning:** The knowledge of the intelligant self stands covered by this constant enemy, O Arjuna, which is, the insatiable. desire, difficult to gratify.
 
 The jiva of the embodied person is of the nature of knowledge having self as its subject and the knowledge is covered by constant enemy, that is, desire 'this brings about attachment to sense objects'.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ज्ञानिनः ऎंदरॆ - ज्ञानस्वभावनाद ई जंतुविन आत्म विषयकवाद ज्ञानवु एतेन ऎंदरॆ ई कामरूप हॊंदि विषयगळल्लि व्यामोहवन्नु उंटुमाडुव नित्यवैरियिंद आवृतवागिदॆ. दुष्टूरेण ऎंदरॆ हॊंदुवुदक्कॆ अर्हवल्लद विषयगळन्नु हॊंदिरुव कामदिंद; अनलेन च ऎंदरॆ ‘साकु’ ऎंब तृप्ति इल्लदिरुवुदरिंद ऎंदर्थ.
+
+**विवरणम्**
+
+‘तेनेदमावृतं’(गी. ३-३८) ऎंदु हिंदिन श्लोकदल्लि हेळलायितु. ‘यावुदु आवरिसल्पट्टिदॆ?’ ऎंब रीतिय आकांक्षॆगिंत ‘हेगॆ आवरिसल्पट्टिदॆ’ ऎंब आकांक्षॆ युक्तवादुदु ऎंब भाव.
+
+‘ज्ञानिनः’ - इदु निष्पन्नवाद ज्ञानवुळ्ळवनन्नु हेळुवुदिल्ल. एकॆंदरॆ आ अवस्थॆयल्लिरुववनिगॆ कामदिंद आवरिसल्पट्टिरुव ज्ञानविरुविकॆ इरुवुदिल्ल. आदुदरिंद ज्ञान निष्पन्नवागद ऎल्ल क्षेत्रज्ञरिगू इदु अन्वयिसुवुदु. आदुदरिंद श्रुतिसिद्दवाद स्वाभाविक संबंधवन्नु तोरिसि आवरणवु औपाधिकवादुदॆंबुदन्नु तिळिसलु ‘ज्ञानस्वभावस्य’ ऎंदु भाष्य. ‘ज्ञानं’ कर्मफलवन्ननुभविसुव क्षेत्रज्ञनिगू सह शब्दादि विषयज्ञानद आवरणविरुवुदिल्ल. आदुदरिंद ‘आत्मविषयं ज्ञानं’ - ऎंदु बाष्य.
+
+‘कामरूपेण’ - इदु स्वेच्छॆयिंद गृहीतवाद रूपवल्लवॆंदु सूचिसलु ‘कामकारेण’ - ऎंदु भाष्य. विषयव्यामोहवन्नु उंटुमाडुवुदर मूलक आवरणवागुवुदु ऎंदर्थ. ‘नित्यवैरिणा’ - ई वैर अनादिकालदिंद इरुवुदागि आत्मसाक्षात्कारवन्नु उत्तरावधियन्नागि हॊंदिदॆ ऎंदर्थ. ‘अनलेन’ -योग्यवादुदन्नु पडॆदुकॊंड मेलॆयू ‘अलंबाव’ इल्लदिरुविकॆ. ‘तृष्णाखनिरगाधेयं दुष्टूरा केन पूर्यते| या महद्भिरपि क्षिपैः पूर्णैरेव खन्यते’ || ऎंदु हेळिरुवंतॆ योग्यवल्लदवू दुर्लभवादवू आदवल्लि प्रवृत्तिगॆ कारणवागुवुदिदु. अथवा ‘अनल’ ऎंदरॆ बॆंकि. कामवन्नु गौणार्थदल्लि बॆंकि ऎंदु हेळिदॆ. अग्निगॆ विषय विभागवू इल्ल; पर्याप्तियू इल्ल. हागॆये कामक्कू ऎंब भाव.
 </details>
 </details>
 
@@ -247,6 +262,15 @@ Now listen to what constitutes the instruments with which desire subdues the sel
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 Difficult to satisfy, this desire has objects unworthy of attainment and is insatiable (39).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+याव उपकरणगळन्नु सहायवन्नागि हॊंदि ई कामवु जीवात्मनन्नु आश्रयिसिरुत्तदॆ ऎंदु केळिदरॆ अदक्कॆ उत्तरवन्नु मुंदिन श्लोकदल्लि हेळुत्तारॆ.
+
+**विवरणम्**
+
+‘आत्मानमधितिष्ठति’ - ऎंदरॆ स्वतंत्रनाद आत्मनन्नु आक्रमिसि परतंत्रवन्नागि माडुत्तदॆ ऎंदर्थ. मूल
 </details>
 </details>
 </details>

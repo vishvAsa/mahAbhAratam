@@ -54,6 +54,11 @@ Suppose you have sinned much more than all the worst sinners, you will still be 
 आत्मज्ञानप्रशंसा is done here - The greatness of the knowledge of Self is highlighted here after teaching the importance of the aspect of knowledge in Karmayoga and the nature of attainment of Vision of Self. Knowledge of Self has the capability to destroy all the obstructions.
 
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(सर्वेभ्यः पापेभ्यः) समस्तराद पापिष्ठरिगिंत(पापकृत्तमः अपि) अत्यतिशयवागि पाप माडिदवने(असिचेत्) नीनु आगिद्दरू सह(सर्वं वृजिनं) समस्त पापवन्नू(ज्ञानप्लवेनैव) ज्ञानरूपवाद नावॆयिंदले(संतरिष्यसि) दाटुवॆ.
+</details>
 </details>
 
 
@@ -127,6 +132,21 @@ If it is taken in the sense of sin, then it would mean that due to the sins you 
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 With the raft of knowledge concerning the self, even if you are the foulest of all sinners, you will completely cross over the ocean of sins accumulated in the past (36).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+ऒंदु वेळॆ ऎल्ल पापगळिगिंत हॆच्चिन पापवन्ने नीनु माडिदवनागिद्दरू, अंथ पूर्वार्जितवाद पापरूपद समुद्रवन्नॆल्ला आत्मविषय ज्ञानरूपद नावॆयिंदले दाटिबिडुवॆ.
+
+**विवरणम्**
+
+हिंदॆ ज्ञानांशद प्राधान्यवन्नू अदर साक्षात्काररूपद लक्षणवन्नू उपदेशिसिदरु. आ ज्ञानद माहात्म्यवन्नु इल्लि हेळिदॆ. अदु ऎल्ल विरोदिगळन्नू निवृत्तिगॊळिसुवंतह महिमॆयन्नुळ्ळुदु.
+
+‘पापकृत्तमः’ ऎंबुदक्कॆ प्रतियोगियागि ‘पापेभ्यः’ ऎंबुव शब्द इरुवुदरिंद अदु पापविशिष्टराद पुरुषरन्नु तिळिसुवुदु.
+
+‘पापेभ्यः’ ऎंबुदु पाप मात्रवन्नु हेळुवुदॆंदु अन्वयिसिदरॆ अदु पंचमी विभक्तियल्लि ‘हेतु’विन अर्थ हॊंदि - ‘ऎल्ल पापगळ दॆशॆयिंद पापकृत्तमनादवनु’ - ऎंब अभिप्रायवन्नु हेळुवुदु.
+
+‘ज्ञानप्लवेन संतरिष्यसि’ - ऎंदु हेळिरुवुदरिंद ‘वृजिनरूपं समुद्रं’ ऎंदु रूपण माडिदॆ भाष्यदल्लि. समुद्रक्कॆ अनुगुणवागुवुदक्कागि ‘सर्व’ ऎंब शब्ददिंद हेळल्पट्ट ‘आनंत्य’ ‘अनादिकालप्रवृत्तत्व’ इवुगळ अभिप्रायवन्नु ‘पूर्वार्जितं’ ऎंदु भाष्यदल्लि विवरिसिद्दारॆ. पापवॆंबुदु अनादियागि पूर्वार्जितवागि बॆळॆदु अपारवाद समुद्रदोपादि इदॆ ऎंब भाव.
 </details>
 </details>
 </details>

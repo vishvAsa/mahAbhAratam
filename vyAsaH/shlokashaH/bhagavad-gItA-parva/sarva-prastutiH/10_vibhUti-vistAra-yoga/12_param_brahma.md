@@ -69,13 +69,11 @@ title = "12 परम् ब्रह्म"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.12 10.12 10.12, 13, 13
+Sloka 10.12, 13
 
 'यतो वा इमानि भूतानि जायन्ते, येन जातानि जीवन्ति, यत्प्रयन्त्यभिसंविशन्ति, तद्विजिज्ञासस्व, तद्ब्रह्मेति' (तै. उ. 3-1)
 
 – By whom all these beings are born, by whom all the being By whom all these beings are born, by whom all the beings that are born are living, staying in
-
-WHOM
 
 WHOM they merge unto HIM, meditate upon HIM. That is Brahman.
 
@@ -84,7 +82,6 @@ WHOM they merge unto HIM, meditate upon HIM. That is Brahman.
 'स यो ह वै तत्परमं ब्रह्मब्र ह्म वेद ब्रह्मैवब्र ह्मैव भवति' (मु. उ. 3-2-9) इति – One who does upasane on Brahman and asane on Brahman and perceives HIM, attains similarity with Brahman. Thus say the shrutis.
 
 यतो वा इमानि – This indicates the Brahman who is उपास्य – the object of meditation. In order to show that the Brahman who is the object of meditation is the one to be attained also and is
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -105,6 +102,13 @@ WHOM they merge unto HIM, meditate upon HIM. That is Brahman.
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 **Gita Meaning:** Arjuna said: You are the Supreme Personality of Godhead, the Supreme light and the Supreme Purifier, the Absolute Truth, the Eternal, Divine Person.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(परंब्रह्म) परब्रह्मनॆंदू(परंधाम) श्रेष्ठवाद प्राप्यस्थानवॆंदू(परमं पवित्रं) परम पवित्रनॆंदू यारन्नु श्रुति हेळुवुदो अवनु(भवान्) नीने.(सर्वॆ ऋषयः) ऎल्ल ऋषिगळू(त्वां)
+
+निन्नन्ने(पुरुषं) परम पुरुषनॆंदू,(शाश्वतं) सनातननॆंदू(दिव्यं) दिव्यवैकुंठदल्लिरुववनॆंदू, (आदिदेवं) परम कारणनाद देवनॆंदू(अजं) उत्पत्तिये मॊदलाद विकारगळिल्लदवनॆंदू(आहुः) हेळुवरु.(तथा) हागॆये(देवर्षिःनारदः) देवर्षिगळाद नारदरू(असितः) असितरू(देवलः) देवलरू(व्यासः) व्यासरू हेळुत्तारॆ.(स्वयंचैव) नीनू कूड(मे) ननगॆ(ब्रवीषि) हागॆये हेळुत्तीयॆ.
 </details>
 </details>
 
@@ -502,11 +506,7 @@ So also divine sage Narada, Asita, Devala and Vyasa declare: 'This Narayana, Lor
 
 एवं सकलेतरविसजातीयं भगवदसाधारणं शृण्वतां निरतिशया निरतिशयानन्दजनकं कल्याणगुणगणयोगं तदैश्वर्यवितति च श्रुत्वा तद्विस्तारं श्रोतुकामः अर्जुन उवाच –
 
-Thus Arjuna had the great fortune of listening directly to Bhagavan who is the ध्येय वस्तु standing in front of him and telling him about HIS greatness unique to HIM which is HIS
-
-HIS
-
-HIS nature being different and distinct from everything else, and all the innumerable groups of auspicious qualities which generate incomparable bliss to listeners and the expanse of HIS sovereignty etc. Having heard all these, Arjuna had a deep d Having heard all these, Arjuna had a deep desire to listen to all these aspects in great detail. So esire to listen to all these aspects in great detail. So he says thus.
+Thus Arjuna had the great fortune of listening directly to Bhagavan who is the ध्येय वस्तु standing in front of him and telling him about HIS greatness unique to HIM which is HIS nature being different and distinct from everything else, and all the innumerable groups of auspicious qualities which generate incomparable bliss to listeners and the expanse of HIS sovereignty etc. Having heard all these, Arjuna had a deep d Having heard all these, Arjuna had a deep desire to listen to all these aspects in great detail. So esire to listen to all these aspects in great detail. So he says thus.
 
 The सङ्गति for seven slokas starting with परं ब्रह्म परंधाम and till शृण्वतो नास्ति मेऽमृतम् with the previous prakarana here and the prakarana afterwords is summarized in this avatarike. Arjuna knew that Bhagavan’s nature was सकलेतरविसजातीय when Lord taught him यो माम् अजमनादिं च वेत्ति लोकमहेश्वरम् and that the greatness of HIS auspicious qualities is most blissful to listeners as well
 
@@ -529,9 +529,7 @@ as to those who tell as told तुष्यन्ति च रमन्ति 
 
 28 28-32)
 
-कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम् ॥' (म. सभा. 38
-
-38 38-33)3) इति । तथा स् वयम्स्वयम् एव ब्रवीषिब्र वीषि च 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च । अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥' (7 ' (7-8)
+कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम् ॥' (म. सभा. 38 38-33)3) इति । तथा स् वयम्स्वयम् एव ब्रवीषिब्र वीषि च 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च । अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥' (7 ' (7-8)
 
 ऋषयः च सर्वे परावरतत्त्वयाथात्म्यविदः त्वाम् एव शाश्वतं दिव्यं पुरुषम् आदिदेवम् अजं विभुम् आहुः । तथा एव देवार्षिः नारदः असितो देवलो व्यासः च – All the sages who know as is the real nature of the higher and the her and the lower order of reality have told that you are the Eternal, you are the one having the Vaikuntha as your abode, you are called by the word Purusha, you are the primeval god, the Immutable, and you are all pervading. And Narada who is a Devarshi and Asita, Deval and Asita, Devala and Vyasa also say the same.
 
@@ -547,29 +545,19 @@ as to those who tell as told तुष्यन्ति च रमन्ति 
 
 ‘ (म. अरण्य. 86. 86. 86-28,25), 28,25), 28,25), - The
 
-द्वारवतीक्षेत्र where Sri Krishna who is मधुसूदन lives is most sacred. He is the very same parama Purusha. This पुराणपुरुष is the embodiment of सनातनधर्म. ‘ये च वेदविदो विप्रा ये चाध्यात्मविदो जनाः । ते वदन्ति महात्मानं कृष्णं धर्मं सनातनम् ॥ पवित्राणां हि गोविन्दः पवित्रं परमुच्यते । पुण्यानामपि पुण्योऽसौ मङ्गलानां च मङ्गलम् ॥ त्रैलोत्रै लोक्यं पुण्डरीकाक्षो देवदेवः सनातनः । आस्ते हरिरचिन्त्यात्मा तत्रैव मधुसूदनः ॥' (म. वन. 76
-
-76 76-24 24 24-28) – The learned Brahmins who know the Vedas and those who have the knowledge of the Atman or know the अध्यात्मविद्या – they all say that the great Krishna is an embodiment of सनातनधर्म. Govinda is t. Govinda is the most pure among whatever is pure.
+द्वारवतीक्षेत्र where Sri Krishna who is मधुसूदन lives is most sacred. He is the very same parama Purusha. This पुराणपुरुष is the embodiment of सनातनधर्म. ‘ये च वेदविदो विप्रा ये चाध्यात्मविदो जनाः । ते वदन्ति महात्मानं कृष्णं धर्मं सनातनम् ॥ पवित्राणां हि गोविन्दः पवित्रं परमुच्यते । पुण्यानामपि पुण्योऽसौ मङ्गलानां च मङ्गलम् ॥ त्रैलोत्रै लोक्यं पुण्डरीकाक्षो देवदेवः सनातनः । आस्ते हरिरचिन्त्यात्मा तत्रैव मधुसूदनः ॥' (म. वन. 76 76-24 24 24-28) – The learned Brahmins who know the Vedas and those who have the knowledge of the Atman or know the अध्यात्मविद्या – they all say that the great Krishna is an embodiment of सनातनधर्म. Govinda is t. Govinda is the most pure among whatever is pure.
 
 he most pure among whatever is pure.
 
 He is the sacred among all that is sacred. The most auspicious among all that is auspicious. All the three worlds are this पुण्डरीकाक्ष who is the God of Gods and is सनातन. One who has a nature. One who has a nature beyond grasp, who is Madh beyond grasp, who is Madhusudana, that Hari lives there only. usudana, that Hari lives there only.
 
-तथा 'यत्र नारायणो देवः परमात्मा सनातनः । तत्र कृत्स्नं जगत्पार्थ तीर्थान्यायतनानि च ॥ तत्पुण्यं तत्परं ब्रह्मब्र ह्म तत्तीर्थं तत्तपोवनम् । तत्र देवर्षयः सिद्धाः सर्वे चैव तपोधनाः ।…
-
-…
-
-… आदिदेवो महायोगी यत्रास्ते मधुसूदनः । पुण्यानामपि तत्पुण्यं माभूत्ते संशयोऽत्र वै ॥' (म. वन. 90
-
-90 90-28 28 28-32) – In the same way, where ever is Narayana who is सनातन, परमात्मा and देव, hey Arjuna, there lies the entire world, all the पुण्यतीर्थs (sacred waters), पुण्यक्षेत्रs s (holy shrines), that only is the sacred place. That place only is परब्रह्म. That is. That is तपोवन. All the. All the
+तथा 'यत्र नारायणो देवः परमात्मा सनातनः । तत्र कृत्स्नं जगत्पार्थ तीर्थान्यायतनानि च ॥ तत्पुण्यं तत्परं ब्रह्मब्र ह्म तत्तीर्थं तत्तपोवनम् । तत्र देवर्षयः सिद्धाः सर्वे चैव तपोधनाः ।… … आदिदेवो महायोगी यत्रास्ते मधुसूदनः । पुण्यानामपि तत्पुण्यं माभूत्ते संशयोऽत्र वै ॥' (म. वन. 90 90-28 28 28-32) – In the same way, where ever is Narayana who is सनातन, परमात्मा and देव, hey Arjuna, there lies the entire world, all the पुण्यतीर्थs (sacred waters), पुण्यक्षेत्रs s (holy shrines), that only is the sacred place. That place only is परब्रह्म. That is. That is तपोवन. All the. All the
 
 देवर्षिs, s, s, सिद्धs, s, s, तपोधनाs all dwell there. Where ever dwells Madhusudana who is आदिदेव and
 
 महायोगि, that place is most sacred among all sacred places. You shall not have any doubt in thi, that place is most sacred among all sacred places. You shall not have any doubt in this s aspect.
 
-कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम् ॥' (महा. सभा. 38
-
-38 38-33) इति –
+कृष्ण एव हि लोकानामुत्पत्तिरपि चाप्ययः । कृष्णस्य हि कृते भूतमिदं विश्वं चराचरम् ॥' (महा. सभा. 38 38-33) इति –
 
 Krishna only is the cause of the creation and delusion of all worlds. This world of movables and. This world of movables and immovables is created only for HIS Krishna’s sake.
 
@@ -582,7 +570,6 @@ The sloka त्रिलोक्यं पुण्डरीकाक्षः
 is explained in Vedartha Sangraha by Bhashyakarar as गम्भीराम्भस्समुद्भूत-सुमृष्टनाल-रविकरविकसित-पुण्डरीकदलामलायतेक्षणः. The smruti vakya – एष नारायणः श्रीमान् क्षीरार्णव निकेतनः - Indicates the meanings of नारायणानुवाक. The words श्रीमान्, क्षीरार्णवनिकेतनः give the meanings of the shruti vakyas – ह्रीश्च ते लक्ष्मीश्च प᳁यौ (पु.सू.), अम्भस्य पारे (ना), यमन्तस्समुद्रे (ना) etc. स् वयमेव ब्रवीषि – You who are स्वतः सर्वज्ञ and for Brahma and other also you are the गुरु and you are also telling me. The slokas भूमिरापोऽनलो etc quoted in Bhashya indicate Bhagavan’s सर्वशेषित्व, सर्वकारणत्व, सर्वशरीरित्व and others.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -615,6 +602,53 @@ ARJUNA SAID 12-13 You are He who is the Supreme Brahman, the Supreme Light, and 
 The same Upanishad also says he who knows Brahman attains the Highest (2.1.1).
 
 Other Upanishads assert: He is the Supreme Light, the Light of Lights; Naaraayana is the Supreme Brahman, the Supreme Light and Supreme Self (12).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘परंब्रह्म’, ‘परंधाम’, ‘परमंपवित्रं’ ऎंदु यारन्नु श्रुतिगळु हेळुत्तिवॆयो, अवने नीनागिरुवॆ. ‘यावनिंद ई प्राणिवर्गवॆल्ल हुट्टुत्तवॆयो, जन्मवॆत्तिद ई प्राणिगळु यावनिंद जीविसुत्तिवॆयो, यावनल्लि इरुत्ता लयवन्नु हॊंदुत्तवॆयो अवनन्ने उपासिसु. अदुवे ब्रह्म’ (तै. ३ -१-१), ‘ब्रह्मवन्नु उपासिसि साक्षात्करिसिदवनु आ परब्रह्मवन्ने हॊंदुत्तानॆ’(तै. २-१-१), ‘यावनु आ परब्रह्मवन्ने हॊंदुत्तानॆ’(तै. २-१-१), ‘यावनु आ परब्रह्मवन्नु उपासिसि साक्षात्करिसुवनो अवनु ब्रह्मसाम्यवन्नु हॊंदिदवनागुवनु’(मुं. ३-२-९) ऎंदु श्रुतिगळु हेळुत्तिवॆ. हागॆये ‘परंधाम’ ऎंदु हेळल्पडुववनू नीने. ‘धाम’ ऎंब शब्दवु ‘ज्योति’यन्नु हेळुत्तदॆ. ‘परंधाम’ ऎंदरॆ ‘परंज्योति’. ‘इन्नु ई दिवक्किंत आचॆगॆ याव ज्योतियु बॆळगुत्तिदॆयो’ (छां. उ. ३-१३-७), ‘परंज्योतिस्सन्नु सेरि तन्न नैज स्वरूपदिंद आविर्भविसुवनु’(छां. उ. ८-१२-२), ‘अवनन्नु देवतॆगळु ज्योतिगळिगॆल्ला ज्योति ऎंदु’(बृ. उ. ४-४-१६) ऎंदॆंदु श्रुतिगळु हेळुत्तवॆ. हागॆये ‘परमं पवित्रं’ ऎंबुदू. परमपावनवादुदु ऎंदु इदर अर्थ. स्मरिसुववनिगॆ मुंदॆ उंटागुव कल्मषगळावुवू अंटदंतॆ माडुववनु हागू हिंदिन पापगळन्नु नाश माडुववनु ऎंब अर्थ. ‘हेगॆ कमलपत्रदल्लि नीरु अंटुवुदिल्लवो हागॆये हीगॆ उपासिसुववनिगॆ पाप कर्मवु अंटुवुदिल्ल’(छां. उ. ४-१४-३), ‘हेगॆ मौंजी हुल्लिनल्लिरुव हत्तियु बॆंकियल्लि बिद्दाग सुट्टु भस्मवागुत्तदॆयो हागॆ इवन ऎल्ल पापगळू दग्धवागि होगुवुवु’(छां. उ. ५-२४-३), ‘नारायणने परंब्रह्म, नारायणनु परतत्त्व, नारायणनु परंज्योति, नारायणने परमात्मनु’ (महानारायण. २१-३) ऎंदल्लवे श्रुतिगळु हेळुवुदु! परतत्त्व मत्तु अवर तत्त्वगळ निजस्वरूपवन्नु इद्दुदिद्दंतॆ तिळिद ऋषिगळॆल्लरू निन्नन्ने शाश्वतनॆंदू, वैकुंठनिलयनॆंदू, पुरुषशब्दवाच्यनॆंदू, आदिदेवनॆंदू, अजनॆंदू, विभुवॆंदू हेळुत्तारॆ. हागॆये देवर्षियाद नारदरू, असितरू, देवलरू, व्यासरू हेळुत्तारॆ. ‘इवने क्षीराब्बिशायियू लक्ष्मीयुक्तनू आद नारायणनु. ईग नाग शयनवन्नु बिट्टु मधुरानगरिगॆ बंदिरुवनल्लवे!’(हरिवंश. विष्णुपर्व. १२३-६२), ‘मधुसूदननाद श्रीकृष्णनु ऎल्लि इरुत्तिरुवनो अंथ द्वारवती क्षेत्रवु पुण्यतमवादुदु. इवनु साक्षात्ताद परमपुरुषनु. पुराण पुरुषनाद इवनु सनातनवाद धर्मरूपिये आगिद्दानॆ’(भारत. अरण्य ८६-२४, २५), ‘वेदगळन्नु अरित विप्ररु यारुंटो, यारु अध्यात्मविद्यॆयन्नरितवरो आ जनरॆल्लरू महात्मनाद कृष्णनन्नु सनातनवाद धर्मरूपियॆंदु हेळुत्तारॆ. पवित्रवादवुगळल्लॆल्ला गोविंदनु परम पवित्र. पुण्यगळल्लॆल्ला इवनु श्रेष्ठवाद पुण्य. मंगळगल्लॆल्ला परममंगळ. मूरु लोकगळू देव देवनू, सनातननू आद पुंडरीकाक्षने. चिंतिसलू अशक्यवाद स्वरूपवन्नुळ्ळवनू, मधुसूदननू
+
+आद हरियु अल्लिये इरुत्तानॆ’(भारत-वनपर्व ७६-२४ रिंद २८); हागॆये ‘सनातननू परमात्मनू देवनू आद नारायणनु ऎल्लिरुवनो अल्लिये, ऎलै अर्जुनने, समस्त जगत्तू, पुण्यतीर्थगळू, पुण्यक्षेत्रगळू. अदे पुण्य स्थळ; आ स्थळवे परब्रह्मवु; अदे तपोवन; समस्त देवर्षिगळू, सिद्दरू, तपोधनरू अल्लिये’.... ‘आदिदेवनू महायोगियू आद मधुसूदननु ऎल्लि इरुत्तानॆयो आ प्रदेशवु पुण्यगळल्लॆल्ला पुण्यतमवादुदु. ई विचारदल्लि निनगॆ संशयवे बेड’(भारत. वन. ९०-२८ रिंद ३२); ‘कृष्णने समस्त लोकगळ उत्पत्ति कारण मत्तु लय कारण. ई चराचरवाद विश्ववॆल्लवू कृष्णनिगोस्करवे उंटादुदु’(भारत. सभा-४१-२३). हागॆये नीनू सह, ‘भूमि, नीरु, अग्नि, वायु, आकाश, मनस्सु, बुद्धि मत्तु अहंकार ऎंदु ई नन्न प्रकृति ऎंटु विधवागि भिन्नवागिरुत्तदॆ’ (गी. ७-४) ऎंदु प्रारंभिसि ‘नानु समस्त जगत्तिगॆ उत्पत्ति स्थान, नन्निंदले ऎल्लवू प्रवर्तिसुत्तिरुवुदु’ (गी. १०-८) ऎन्नुववरॆगॆ इदन्ने हेळुत्तिरुवॆ.
+
+**विवरणम्**
+
+‘परंब्रह्म’ - ‘परंब्रह्म’, ‘परंधाम’, ‘परमंपवित्रं’ ऎंब इवु मुख्यवागि उद्देश्यवादवु. अवुगळु ‘भवान्’ ऎंबुदरॊडनॆ संगतवागुत्तवॆ. उद्देश्यवादवु मॊदले सिद्धवागिरबेकाद कारण ‘यारन्नु श्रुतिगळु हीगॆ हेळुवुवो अवनु नीने’ - ऎंदु भाष्यदल्लि निरूपिसिदॆ. इवु मूरक्कू श्रुतिगळ प्रमाणवन्नु तोरिद्दारॆ. ‘यतो वा इमानि’ ऎंबुदु उपास्यवाद ब्रह्मद लक्षणवन्नु तिळिसुव वाक्य. अदे प्राप्यवॆंदु तिळिसलू, अदु परत्व विशिष्टवादुदॆंदू तोरलु ‘ब्रह्मविदाप्नोति परं’ ऎंब श्रुतियन्नु उदाहरिसिद्दारॆ. इवॆरडु अंशगळन्नू ‘यो ह वै तत्परमं ब्रह्मवेद’ ऎंबुदु स्पुटवागि तोरिसुत्तदॆ. ‘ब्रह्मैव भवति’ ऎंबुदु ‘ब्रह्मदॊडनॆ अत्यंत साम्य हॊंदुवुदरिंद ब्रह्मैव ऎंदु हेळिदॆ ऎंदु तिळियबेकु. ‘एव’ ऎंबुवुदक्कॆ ‘इव’ ऎंबर्थवू उंटागुवुदु. ‘इववद्वैवमेव’ ऎंदु निघंटुविनल्लियू हेळिदॆ. ‘वैष्णवं वामनमालभेत स्पर्धमानो विष्णुरेव भूत्वेमान् लोकानभिजयति’(यजु. २-१-३-१६) ऎंदु प्रयोगवू प्रसिद्धवागिदॆ. इल्लि हेळिरुव पशुयागदिंदले अवनु विष्णुवागुवुदिल्ल. स्पर्धॆ माडुत्तिरुववनिगॆ मोक्षाधिकारवू इल्ल. ‘विष्णुरेव भवति’ ऎंदु हेळि आद मेलॆ ‘इमान् लोकान् अभिजयति’ ऎंदु सांसारिक फलवन्नू हेळिदॆ. आदुदरिंद पराक्रम मॊदलाद गुणयोगदिंद विष्णुविनंतॆ आगुवनु ऎंदु इदर अर्थ. हागॆये ‘ब्रह्मैव भवति’ ऎंबुदू सह.
+
+‘परंधाम’ - इल्लि ‘धाम’ ऎंबुदु ‘ज्योति’ ऎंबुदन्नु हेळुत्तदॆ. ‘परंज्योतिः’ ऎंब विशिष्टवाद प्रयोग प्रसिद्धवे आगिदॆ.
+
+‘पवित्रं परमं’ - परमपावनत्वभगवंतनिगे असाधारणवादुदु.
+
+‘प्रदूयंते’ ऎंदरॆ नाश हॊंदुत्तवॆ ऎंदर्थ. ‘तदधिगम उत्तरपूर्वाघयोः आश्लेषविनाशौ तद्व्यपदेशात्’(वे. सू. ४-१-१३) ऎंदु ब्रह्मसूत्रकाररु हेळिरुवरष्टे?
+
+‘भवान्’ - ई शब्द नारायणनन्ने बोधिसुत्तदॆ. ‘परंब्रह्म’ ऎंदु नारायणनन्नु श्रुति
+
+हेळुत्तदॆ. ‘नारायण परंब्रह्म’ ‘नारायणपरोज्योतिः’ - ऎंबल्लि नारायण शब्दक्कॆ विभक्ति प्रत्यय लोपवागिदॆ. इदु प्रथमा विभक्तियल्लिदॆ ऎंबुदन्नु ‘तत्त्वंनारायणः परः’ ऎंब वाक्यगळ जॊतॆगॆ इदु बंदिरुवुदरिंद तिळियबेकु.
+
+हीगॆ श्रुतियिंद सिद्धवाद अर्थ स्मृति, इतिहास, पुराणगळु मत्तु महर्षि वचनगळिंद सिद्धवागुवुदॆंदु मुंदॆ विवरिसलागिदॆ.
+
+‘सर्वे - ऋषयश्च’ ऎंदु हेळिरुवुदरिंद अवरल्लि एकाभिप्रायविदॆ ऎंदु हेळलागिदॆ.
+
+‘परावरतत्त्व याथात्म्यविदः’ - इदु ऋषि ऎंब शब्दद स्वारसिकवाद अर्थ. अवरु आप्ततमरॆंबुवुदन्नू इदरिंद तोरिसलागिदॆ. यथार्थदर्शिगळू यथार्थवक्तृगळू आदवरु ऎंब भाव.
+
+‘त्वां’ - अवतार माडिरुव निन्नन्ने ‘शाश्वतं’ ऎंदरॆ नित्यनु. ‘दिव्यं’ ऎंदरॆ परमव्योमदल्लिरुववनु. पुरुष सूक्तदल्लि ‘त्रिपादस्य अमृतं दिवि’ ऎंदु हेळिरुवुदक्कनुसारवागि त्रिपाद्विभूति विशिष्टरूपदल्लि शाश्वतत्ववन्नु इल्लि सूचिसिदॆ.
+
+‘आदिदेवः’ - ‘आदि’ ऎंदरॆ जगत्कारण भूतनाद ‘देव’ ऎंदरॆ क्रीडारूपवाद जगद्व्यापारवन्नुळ्ळवनु. ‘क्रीडाहरेरिदं सर्वं’, ‘लोकवत्तु लीलाकैवल्यं’(वे. सू. २-१-३३) मॊदलादवुगळन्नु अनुसंधान माडबेकु. ‘एको ह वै नारायण आसीत् न ब्रह्मानेशानः’ (महो. १-१) मॊदलाद प्रमाणगळिंद देवजातिगळॊळगॆ सेरिद ब्रह्मादिगळू भगवंतनिंद सृष्टरादवरॆंदे तिळिदु बरुत्तदॆ. इदरिंद कारण वाक्यगळ अर्थवन्नु निरूपिसिदंतायितु.
+
+‘अजं विभुं’ - इवु शोधक वाक्यगळ अर्थवन्नु प्रतिपादिसुत्तवॆ. ‘अजं’ ऎंदरॆ कर्मकृतवाद शरीरविल्लदवनु. ‘आकाशवत् सर्वगतश्च नित्यः’ - ऎंबुदु अवन सर्वव्यापकत्ववन्नु तिळिसुत्तदॆ. ‘विभु’ शब्द नियंतृत्ववन्नू हेळबहुदु.
+
+‘देवर्षि: नारदः’ - ‘सर्व ऋषिगळू’ ऎंदु सामान्यवागि हेळिद्दरू अत्यंत आप्ततमरादवरु ऎंब अभिप्रायदिंद इवरन्नु प्रत्येकवागि हेसरिसिद्दारॆ. देवलरु असितर तंदॆ. व्यासरु भगवान् पराशरर पुत्ररु.
+
+‘वेदविदः’ - ऎंदरॆ कर्मभागवन्नु तिळिदवरु. ‘अध्यात्मविदः’ वेदांतार्थवन्नरितवरु.
+
+‘कृष्णं महात्मानं सनातनं धर्मं वदंति’ - ऎंदु अन्वय. महात्मशब्द सर्वातिशायियाद परमैश्वर्यवन्नु हेळुत्तदॆ. ‘महान् आत्मा’ ऎंदु परमात्मत्ववन्नु हेळुत्तदॆ.
+
+याग, दान मॊदलादवु यावुदो कालदल्लि यावुदो देशदल्लि परिमितवाद फलवन्नु कॊडुत्तवॆ. अवु अनित्यवे आगिवॆ. श्रीकृष्णनॆंबुव धर्मवादरो नित्यनागि नित्यवू निरतिशयवू आद फलवन्नु कॊडुववनाद कारण ‘सनातनधर्म’ आगिद्दानॆ.
+
+‘त्रैलोक्यं पुंडरीकाक्षः’ - कार्यकारण भावदिंदागली शरीरात्मभावदिंदलागली इवुगळिगॆ सामानाधिकरण्य. ‘त्रैलोक्यं’ ऎंदरॆ बद्धमुक्तनित्यरु.
+
+‘एष नारायणः श्रीमान् क्षीरार्णवनिकेतनः’ - परतत्त्ववन्नु निर्णयिसिरुव नारायणानुवाकद अर्थ ‘नारायण’ शब्द. ‘ह्रीश्चते लक्ष्मीश्च पत्न्यौ’, ‘अंभस्यपारे’, ‘यमंतस्समुद्रॆ’ मॊदलाद श्रुत्यर्थगळन्नु इल्लि नॆनपिगॆ तंदिदॆ.
+
+‘स्वयमेव ब्रवीषि’ - स्वतः सर्वज्ञनू, ब्रह्मादिगळिगू गुरुवादवनू आद नीने हीगॆ हेळुवि ऎंब भाव.
 </details>
 </details>
 
@@ -658,12 +692,9 @@ And you yourself say so in the passage beginning with 'Earth, water, fire, ether
 इत्यादिना, ', 'अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते' (10 ' (10-8) इत्यन्तेन ।  
 परं ब्रह्मब्र ह्म परं धाम परमं पवित्रम् इति यं श्रुतयो वदन्ति स हि भवान् – You are the one extolled as परंब्रह्म, परंधाम, परमंपवित्रम् etc by shrutis.
 
-shrutis.
-
 तथा स्वयम् एव ब्रवीषिब्र वीषि च 'भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च । अहंकार इतीयं मे भिन्ना प्रकृतिरष्टधा ॥' (7 ' (7-8)
 
 इत्यादिना, ', 'अहं सर्वस्य प्रभवो मत्तः सर्वं प्रवर्तते' (10 ' (10-8) इत्यन्तेन – In the same way you also say, starting with ‘My prakruti is of eight-fold – earth, waters, fire, air, aakasha, mind, mahat mahat-tatva tatva and ahankaara-tatva tatva’ and ending with ‘I am the origin of the entire world and everything is made to ’ and ending with ‘I am the origin of the entire world and everything is made to function by ME only’.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

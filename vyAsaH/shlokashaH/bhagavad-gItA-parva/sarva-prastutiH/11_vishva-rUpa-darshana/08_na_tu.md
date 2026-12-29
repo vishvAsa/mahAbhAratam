@@ -80,6 +80,11 @@ I shall reveal to you the whole universe in one part of my body.
 
 भाष्यार्थवु:- मॊदलु हिन्दिन श्लोकानुवादपूरकवागि ई श्लोकक्कॆ सतियन्नु प्रदर्शिसुवदक्कू, मूलदल्लिरुव तु शब्दाभिप्रायवन्नू व्यक्तपडि सुवदक्कू उचितवाद व्याख्यानवन्नु दयपालिसुत्तारॆ.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(अनेन स्वचक्षुषा एव) निन्न ई प्राकृतवाद कण्णुगळिंदले(मां) नन्नन्नु(द्रष्टुं) नोडलु(नतु शक्ष्यसे) नीनु समर्थनागुवुदिल्ल.(ते) निनगॆ(दिव्यंचक्षुः) दिव्य दृष्टियन्नु(ददामि) कॊडुत्तेनॆ.(मे) नन्न(योगं ऐश्वरं) अनंत ज्ञानादियोगवन्नू विभूतिय योगवन्नू(पश्य) नोडु.
+</details>
 </details>
 
 त्वं **त्व् अनेन** नियमित-परिमित-वस्तु-ग्राहिणा प्राकृतेन **स्वचक्षुषा मां**  
@@ -114,9 +119,7 @@ But, with your physical eye, which can see only limited and conditioned things, 
 
 त्वं तु अनेन नियत परिमित-वस्तु-ग्राहिणा प्राकृतेन स्वचक्षुषा, - But you with your material eyes which have determined vision and can view only limited objects,
 
-मां तथाभूतं सकलेतरविसजातीयम् अपरिमेयं द्रष्टुं न शक्ष्यसे - with such eyes you will not be able to see ME
-
-ME who is different and distinct compared to every other object, who is limitless and who has taken such form.
+मां तथाभूतं सकलेतरविसजातीयम् अपरिमेयं द्रष्टुं न शक्ष्यसे - with such eyes you will not be able to see ME who is different and distinct compared to every other object, who is limitless and who has taken such form.
 
 </details>
 
@@ -135,6 +138,23 @@ ME who is different and distinct compared to every other object, who is limitles
 **Gita Meaning:** Sanjaya said: But surely you cannot see Me with your present eyes. Therefore I grant you divine cyes. Behold My divine power of Yoga.
 
 I on My part can show you the entire Universe in a part of My body. but you, used to seeing limited and conditioned things cannot behold Me, totally different and out of bounds.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+नानु नन्न देहद ऒंदु भागदल्लि समस्त जगत्तन्नू तोरिसुत्तेनॆ. नीनादरो नियतवागि परिमितवाद वस्तुगळन्नु ग्रहिसुव ई प्राकृतवाद निन्न कण्णिनिंद मां - ऎंदरॆ इतर ऎल्ल पदार्थगळिगिंत विलक्षणवादवनू, अपरिमेयनादवनू, अंथ रूपवन्नु धरिसिदवनू आद नन्नन्नु नोडलु
+
+समर्थनागुवुदिल्ल. निनगॆ ‘दिव्यं’ - ऎंदरॆ अप्राकृतवादुदू नन्नन्नु नोडुवुदक्कॆ साधनवादुदू आद कण्णन्नु कॊडुत्तेनॆ. ‘पश्यमे योगमैश्वरं’ - ऎंदरॆ नन्न असाधारणवाद योगवन्नु नोडु. नन्न अनंत ज्ञानादि योगवन्नू अनंत विभूति योगवन्नू नोडु ऎंदर्थ.
+
+**विवरणम्**
+
+‘न तु मां शक्ष्यसे’ - ‘तु’ ऎंब शब्ददिंद सूचितवागुव अशक्तिगॆ कारणवन्नु भाष्यदल्लि ‘प्राकृतेन स्वचक्षुषा’ ऎंदु विवरिसिद्दारॆ. दिव्यवाद चक्षुवन्नु अवनु कॊडुववनागिरुवुदरिंद अदक्कॆ प्रतिपक्षवागिरुव ‘प्राकृत’चक्षुस्सु ऎंदु इल्लि निरूपिसिदॆ.
+
+‘मां’ - विग्रह विशिष्टनाद नन्नन्नु ऎंदर्थ.
+
+‘मद्दर्शनसाधनं’ - अप्राकृतवाद दृष्टियन्नु कॊडुवुदरिंद उंटागुव फलवन्नु इदु सूचिसुत्तदॆ. आ दृष्टि अवनन्नु काणुवुदक्कॆ साधनवागुवुदु ऎंब भाव.
+
+‘ऐश्वरं’ - ई पदद अभिप्रायवन्नु ‘ननगे असाधारणवादुदु’ ऎंदु विवरिसिदॆ. ई प्रकरणक्कनुगुणवागि ‘ऐश्वरं’ ऎंब पददिंद हॊरबरुव अर्थवन्नु ‘अनंत ज्ञानादियोग’ मत्तु ‘अनंत विभूतियोग’ ऎंदु विवरिसिद्दारॆ. ईश्वरत्व ऎंबुदु ‘नियमनशक्ति’. अदरॊडनॆ कूडिरुव ‘योग’वु अदक्कुचितवाद ‘गुणविभूति योग’. चक्षुस्सु दिव्यवादुदरिंद ज्ञानादि गुणगळ दर्शन आगुत्तदॆ. ‘अनंतवीर्यं’(गी. ११-१९) ऎंदु - ‘वीर्य’ मॊदलाद गुणगळिंद विशिष्टवागिरुव रूपवन्नु काणुत्तिद्देनॆ’ ऎंदु अर्जुन हेळुवनष्टे?
 </details>
 </details>
 
@@ -222,16 +242,13 @@ Behold My Lordly Yoga' (sovereign endowment)! Behold My unie Yoga (special power
 
 ’ means see my extraordinary Yoga. That means see my limitless Jnana and such Yogas and also endless Vibhuti yoga.
 
-न तु मां शक्ष्यसे – The incapability of Arjuna which is indicated by the word तु is explained as प्राकृतेन स् वचक्षुषा. That is opposed to the divine or non-material eyes that Bhagavan is going to grant
-
-Arjuna.
+न तु मां शक्ष्यसे – The incapability of Arjuna which is indicated by the word तु is explained as प्राकृतेन स् वचक्षुषा. That is opposed to the divine or non-material eyes that Bhagavan is going to grant Arjuna.
 
 माम् – Means ME who is qualified by divine auspicious form. मद्दर्शनसाधनम् – If Krishna takes HIS vishvarupa and reveals HIMSELF but Arjuna is not able to see, there is no use. So Krishna grants him the means to perceive such divine form. This is the fruit of granting divine sight to Arjuna - that it becomes an instrument to perceive Lord’s cosmic form.
 
 ऐश्वरम् – The meaning conveyed by this word is explained as ‘what is unique to ME’. The ऐश्वर योग is of two types – अनन्त ज्ञानादियोग and अनन्त विभूति योग. ईश्वरत्व is HIS नियमनशक्ति. And the Yoga associated with such power of ruling is गुणविभूतियोग. And how can one see ज्ञानादियोग? Because the sight he has now is non-material or divine and with that he can perceive ज्ञानादिगुणs
 
 also. And Arjuna says later अनन्तवीर्यम् (11-19) – that he is seeing the form of Lord qualified by वीर्य and such attributes.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>

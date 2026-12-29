@@ -76,8 +76,6 @@ Arjuna said Again Arjuna, being moved by love, compassion and fear, mistaking un
 
 Shlokas 4, 5: Arjuna said (Arjuna uvaacha):
 
-O
-
 O destroyer of enemies (arisoodana), O Madhusoodana (Madhusoodana), in this war (samkhye), how can I fight (katham pratiyotsyaami aham) with weapons (ishubhih), with Bheeshma, Drona (bheeshmam dronam cha) who need to be respected, worshipped (poojaarhou)? W (poojaarhou)? Without killing (ahatvaa) these persons deserving a lot of respect ithout killing (ahatvaa) these persons deserving a lot of respect (mahaanubhaavaan), and teachers (guroon) and others, in this world, (iha loke), even if I live by doing begging, (bhaikshyam chartum api), it is better (shreyah hi). Even if they are desirou doing begging, (bhaikshyam chartum api), it is better (shreyah hi). Even if they are desirous of s of wealth, (artha kaamaan tu) killing (hitvaa) these gurus (guroon), here itself (iha eva) how can I ever think of enjoying (bhunjeeya) the enjoyments (bhogaan), which are tainted with the blood of the gurus (rudhira pradigdhaan)?
 
 Again Arjuna, being moved by love, compassion and fear, mistaking unrighteousness for righteousness, and not understanding, i.e., not knowing the beneficial words of Sri Krshna, said as follows: 'How can I slay Bhishma, Drona and others worthy of reverence? After slaying those elders, though they are intensely attached to enjoyments, how can I enjoy those very pleasures which are now being enjoyed by them? For, it will be mixed with their blood.
@@ -96,6 +94,17 @@ Again Arjuna, being moved by love, compassion and fear, mistaking unrighteousnes
 **Gita Meaning:** Arjuna said: O killer of enemies , slayer of Madhu how can I aim arrows in battle against men like Bhishma and Drona who are worthy of reverence ?
 
 [[८-तमस्य व्याख्या दृश्या।]]
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+**श्लोकाः 2.4–5**
+
+**अर्जुन उवाच**
+
+(अरिसूदन) शत्रुसंहारकने,(मधुसूदन) कृष्णने(पूजार्हौ) पूजिसलु योग्यराद (भीष्मं) भीष्मरन्नू(द्रोणं च) द्रोणरन्नू(अहं) नानु(संख्यॆ) युद्धदल्लि(इषुभिः) बाणगळिंद (कथं प्रतियोत्स्यामि) हेगॆ ताने ऎदुरिसि युद्ध माडियेनु?
+
+(महानुभावान्) महामहिमराद(गुरून्) गुरुगळन्नु(अहत्वा) कॊल्लदॆ(इहलोके) ई लोकदल्लि(बैक्त्यं चर्तुं अपि) भिक्षाचरणॆयू सह(श्रेयः हि) श्रेयस्करवल्लवे?(अर्थकामांस्तु) अर्थकामरे आगिद्दरू(गुरून्) अंथ गुरुगळन्नु(हत्वा) कॊंदु(इहैव) इल्लिये(रुधिरप्रदिग्धान्) अंथवर रक्तदिंद तॊय्द(भोगान्) सुखगळन्नु(भुंजीय) हेगॆ अनुभविसियेनु?
 </details>
 </details>
 
@@ -200,23 +209,29 @@ After slaying those elders, though they are intensely attached to enjoyments, ho
 
 <details><summary>नरसिंहः (En)</summary>
 
-पुनरपि पार्थः स्नेहकारुण्यधर्माधर्मभयाकुलो भगवदुक्तं हिततमम् अजानन् इदम् उवाच - Now Arjuna replies in an objectionalble tone to Krishna’s आक्षेप as he does not understand the fact that the युद्ध which Krishna asked him to do would lead him परंपरया to परमनिःश्रेयस् and hence it is हिततम. Arjuna had such अज्ञान due to अस्थानस्नेह etc. is indicated as ‘पुनरपि’ in bhashya. Here स्नेह – बन्धुस्नेह. भीष्मद्रोणादिकान् – आदि here is as per द्रोणं च in mula sloka where चकार gives अनुक्तसमुच्चयार्थ. गुरून् बहुमन्तव्यान् – In
-
-In
-
-In Mula sloka पूजार्हौ is indicated by बहुमन्तव्यान् or it could be for महानुभावान्. They are as it is बहुमन्तव्याः and being पितामह, धनुर्वेदाचार्य etc they are अत्यन्तबहुमन्तव्याः कथम् अहं हनिष्यामि – They deserve to be worshipped with flowers etc and not doing so itself is साहस and killing them would be अतिसाहस. Mula sloka – अहम् इषुभिः प्रतियोत्स्यामि – अहम् indicates famous dynasty etc.. I am supposed to fight against the opponents of गुरुs and how can I kill them? is the भाव of हनिष्यामि. मधुसूदन, अरिसूदन – Arjuna is telling Krishna that he did not do anything like that to his own Guru सान्दीपिनि etc. He killed मधु-कैटभ demons and he is also known as अरिसूदन – one who kills enemies.
+पुनरपि पार्थः स्नेहकारुण्यधर्माधर्मभयाकुलो भगवदुक्तं हिततमम् अजानन् इदम् उवाच - Now Arjuna replies in an objectionalble tone to Krishna’s आक्षेप as he does not understand the fact that the युद्ध which Krishna asked him to do would lead him परंपरया to परमनिःश्रेयस् and hence it is हिततम. Arjuna had such अज्ञान due to अस्थानस्नेह etc. is indicated as ‘पुनरपि’ in bhashya. Here स्नेह – बन्धुस्नेह. भीष्मद्रोणादिकान् – आदि here is as per द्रोणं च in mula sloka where चकार gives अनुक्तसमुच्चयार्थ. गुरून् बहुमन्तव्यान् – In Mula sloka पूजार्हौ is indicated by बहुमन्तव्यान् or it could be for महानुभावान्. They are as it is बहुमन्तव्याः and being पितामह, धनुर्वेदाचार्य etc they are अत्यन्तबहुमन्तव्याः कथम् अहं हनिष्यामि – They deserve to be worshipped with flowers etc and not doing so itself is साहस and killing them would be अतिसाहस. Mula sloka – अहम् इषुभिः प्रतियोत्स्यामि – अहम् indicates famous dynasty etc.. I am supposed to fight against the opponents of गुरुs and how can I kill them? is the भाव of हनिष्यामि. मधुसूदन, अरिसूदन – Arjuna is telling Krishna that he did not do anything like that to his own Guru सान्दीपिनि etc. He killed मधु-कैटभ demons and he is also known as अरिसूदन – one who kills enemies.
 
 Here by the term मधुसूदन, one who had conquered रजस्, तमस् and was always rooted in सत्व is going to remove the रजस् and तमस् which are the causes of शोक is also indicated. कथन्तरां - The meaning of Mula sloka हत्वार्थकामांस्तु गुरून् – the तु shabda shows this is much more cruel compared to what was told in previous with कथं – so कथन्तराम्
 
 भोगेष्वतिमात्रसक्तान् हत्वा – अर्थं कामयन्ते or अर्थेषु कामो येषाम् - अर्थकामाः - If they had been निष्कामाs then stealing their भोग would be tolerated but this is like stealing food from one who is very hungry.
 
 तैः भुज्यमानान् तान् एव भोगान् तद्रुधिरेण उपसिच्य भुञ्जीय - It is more cruel than killing is meant here. The pleasures got by killing gurus would bring to memory their being soaked in blood and become themselves दूषित. तेषु आसनेषु उपविश्य भुञ्जीय - उपसेचन – स्वयम् अद्यमानं सत् अन्यस्य अदनहेतुः - sitting in their own places and having food which is रुधिरप्रदिग्धान् mixed with blood - becomes विपरीत. Arjuna says – it is better to take up भिक्षाचर्य which is Brahmana Dharma instead of this क्षत्रियधर्म.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
 
 भोगेषु - ऐहिक भोगगळल्लि, अतिमात्रसक्तान् - हॆच्चागि आसक्तरागिरुववर, र्ता - अन्तह पूज्यरन्नु, हत्वा - कॊन्दु, तैर् भुज्यमानान् - अवरुगळिन्द अनुभविसल्पडुत्ता इरुवागले, तानेव भोर्गा - अन्तह भोगगळन्ने, अवरुगळ रक्तदिन्दले, तोयिसि, तेष्टासनेषु अवरुगळु कूतुकॊळ्ळुव आसनगळल्ले कुळितु, कथरां भुञ्जीय?-हेगॆ ताने अनुभविसलु साध्यवु? ऊटक्कॆ कूतिरुववरन्नु ओडिसि, आ ऊटवन्नु ऊट माडलु मनस्सादीते? ऎम्ब तात्सरवु.
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+मत्तॆयू पार्थनु स्नेह, कारुण्य, धर्मवन्ने अधर्मवॆंदु तिळिदुदरिंद आद भयइवुगळिंद व्याकुलनागि भगवंतनु हेळिदुदु हिततमवादुदॆंदु तिळियदवनागि हीगॆ हेळुत्तानॆ - ‘विशेषवागि गौरविसबेकाद भीष्म, द्रोण मॊदलाद गुरुगळन्नु नानु हेगॆ कॊल्ललि? ऐहिक भोगगळल्लि हॆच्चागि आसक्तरागिरुव अवरन्नु कॊंदु, अवरिंद अनुभविसल्पडुत्तिरुव अवे भोगगळन्नु अवर रक्तदिंद तोयिसि अवर आ आसनगळल्लिये कुळितु हेगॆ ताने अनुभविसलि?’
+
+**विवरणम्**
+
+भगवंतनु युद्धमाडॆंदु हेळिद उपदेश परंपरया परम निःश्रेयस्सिगॆ कारणवागुवुदॆंबुदन्नु तिळियदवनागि अदक्कॆ उत्तरवन्नु मत्तॆ अर्जुन हीगॆ हेळिद. अवन आ विधवाद अज्ञानक्कॆ कारण अस्थानदल्लि स्नेह कारुण्यगळन्नु हॊंदि व्याकुलनादुदे. ‘आ गुरुगळु स्वत एव अत्यंत गौरवास्पदरु. ऒब्बरु पितामहरु; इन्नॊब्बरु धनुर्वेदाचार्यरु. अवरन्नु गौरविसदिरुवुदे तप्पु. अंथदरल्लि कॊल्लुवुदु अति साहसवे सरि. गुरुभक्तियिंद आ गुरुगळ विरोधिगळॊडनॆ युद्ध माडबेकु. आ गुरुगळॊडनॆये हेगॆ कादुवुदु?’ ऎन्नुत्तानॆ अवनु.
+
+‘अर्थकामान्’ - ऎंबुदक्कॆ ‘अर्थेषु कामः येषां’ ऎंदु विग्रहवाक्य. अर्थगळु भोगगळु. काम अतिमात्रवाद संग. ‘अर्थ्यंते इत्यर्थाः भोगाः | कामश्च अतिमात्र संगः |’ ‘अर्थं कामयंते इति अर्थकामाः’ ऎंदू हेळबहुदु. अवरु निष्कामरागिद्दरॆ अवर भोगहरणवन्नु सहिसबहुदु. आदरॆ अवरु हागिल्ल. गुरुवधॆयिंद साध्यवागुव भोग रक्तसिक्तराद गुरुगळन्ने नॆनपिगॆ तरुवुदरिंद अवू सह रुधिरप्रदिग्धवे आगि दुर्भोज्यवागुवुवु ऎंब भाव.
 </details>
 </details>
 </details>

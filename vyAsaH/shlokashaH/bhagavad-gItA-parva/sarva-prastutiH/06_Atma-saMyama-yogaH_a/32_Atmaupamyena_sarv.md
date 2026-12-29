@@ -66,6 +66,11 @@ title = "32 आत्मौपम्येन सर्वत्र"
 
 मूलक्कॆ अर्थवु:-हिन्दॆ अनेक श्लोकगळल्लि सम्बोधनॆ इल्लदॆ इल्लि मात्र अरुन ऎन्दु सम्बोधिसिरुवदरिन्द, इल्लिगॆ करयोगद सम्पूज्ञ परिपक्वदशॆय मुगियुवदरिन्द, कर्मयोगद माहात्रॆय उपदेशवु निगमन माडल्पट्टितॆन्दु सूचिसुवदक्कागि हागॆ संशोधनॆयॊन्दिगॆ निगमनवु ऎन्दु भाविसतक्कद्दु. यः- याव करयोगियु विपाकदल्लि यल्लि सत्र तन्न इतररल्लू सह ऎल्लरल्ल, आतनन्नोन आत्माविगॆ प्रकृति सम्बन्धविल्लदिरुवाग ऎल्ला आत्मरु असुचित ज्ञानै काकारतॆयिन्द समरागिरुवदरिन्द, सरतॆ ऎम्बुदु काकाक्षिन्यायदिन्द ऎरडु कडॆगू अन्वयिसतक्कद्दु; सत - ऎल्ला कडॆयल्ल ऎन्दरॆ तन्नल्लू इतररल्ल, सुखं वा. सुखवन्नेयागलि, दुःखं ना - दुःखवन्नेयागलि, प्रकृतियाद देहक्कॆ सम्बन्धिसिदुदे विना आत्माविगॆ सम्बन्धिसिदुदल्लवॆन्दू, ई विषयदल्लि ऎल्ला आत्मरू समवॆन्दु, सत्वत - ऎल्ला आत्मरल्ल, नोडुत्तानो, स योगी - अन्तह योगीग, परमो मतः योगद परम काष्ठादशॆयन्नु हॊन्दिरु वदरिन्द सप्रनॆम्बुदु नन्न अभिप्रायवु " ऎन्दु श्री कृष्णनु उपदेशि सिदनु. योगदल्ले व ग्रनादवनिगॆ इदु सुख इदु दुःखवॆम्ब विवेकज्ञानवे इरुवदिल्लवु. तनगॆ प्राप्तवादुवुगळ विषयदल्लि इतररिगॆ प्राप्तवादाग हेगॆ निरि कारवो हागॆ ऎम्ब भाववु. प्रह्लादनु परमात्मनन्नु ध्यानिसुवाग हागॆ इद्दनॆन्दु हेळल्पट्टिरुत्तदॆ. सुखदुःखगळिन्द एकार हॊन्ददॆ स्थितियु ध्यानवन्नु बिट्टागलू कूड अनुवरिसि बरुत्तदॆम्ब तात्पर्यवु.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(आत्मौपम्येन) ज्ञानैकाकारनागिरुव तनगॆ इतररॆल्लरू समनागिरुवुदरिंद(सर्वत्र) तन्नल्लि हागू इतररॆल्लरल्लि इरुव(सुखं वा यदि वा दुःखं) सुखवन्नागली दुःखवन्नागली(समं यः पश्यति) यावनु आत्मनिगॆ संबंधिसिदुदल्लवॆंदु समानवागि नोडुत्तानॆयो(सः योगी) अंथ योगियु (परमो मतः) सर्वोत्कृष्टनॆंदु नन्न अभिप्राय.
+</details>
 </details>
 
 आत्मनश् चान्येषां चात्मनाम् असङ्कुचित-ज्ञानैकाकारतया  
@@ -130,9 +135,7 @@ The word सर्वत्र is applicable to आत्मौपम्ये�
 
 The सुखदुःखसाम्य told here is not अन्वयसाम्य but व्य तिरेकसाम्य. Everyone is related to joys and sorrows and so that there is similarity in being related to joy and sorrow is not the meaning here but असम्बन्धसाम्य – analogy of non-relation. Just as one is not related to the birth of a son etc of some one else, one is not related to birth of one’s own son and such things also.
 
-स योगी परमो मतः - योगकाष्ठां गतो मतः - This is the highest state of जीवात्मयोग – meditation on the
-
-Self.
+स योगी परमो मतः - योगकाष्ठां गतो मतः - This is the highest state of जीवात्मयोग – meditation on the Self.
 
 Slokas 33, 34
 
@@ -177,7 +180,6 @@ Slokas 35, 36
 महाबाहो Hey Valiant one, मनः that the mind चलं is fickle दुर्निग्रहम् and difficult to control असंशयम् is undoubted. कौन्तेय Hey Arjuna तु but अभ्यासेन with the repeated practice of establishing the mind in the Self वैराग्येण च and renunciation of desire in other things गृह्य ते it can be brought under control.
 
 असंयतात्मना By one who has no restraint on his mind योगः the vision of the Self दुष्प्राप इति मे मतिः is impossible to attain in my opinion. यतता One who is striving hard वश्यात्मना and has won over his mind उपायतः by such a person tactfully अवाप्तुं शक्यः it is possible to attain Yoga. चलस्वभातया मनो दुर्निग्रहम् एव इत्यत्र न संशयः, तथापि आत्मनो गुणाकरत्वाभ्यास-जनिताभिमुख्येन आत्मव्य तिरिक्तेषु आत्मव्य दोषाकरत्वदर्शनजनितवैतृष्ण्येन च कथञ्चिद् गृह्य ते गृह्य ते ।
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -197,6 +199,23 @@ Slokas 35, 36
 **Gita Meaning:** Arjuna, he who sees the pleasure or pain as the same everywhere because of the similarity of selves, that Yogin is deemed the highest of all.
 
 The Lord now speaks about the maturest stage: 'Asambandha saamya'-the one viewing similarity between his and other selves who are all of similar 'uncontracted knowledge in their essential being' looks equally at the pleasures (birth of a son) and sorrows (death of a son) for reasons of unrelatedness to pleasures and pains - such a Yogin is regarded as the highest / The mind is restless and difficult to curb no doubt, O mighty- armed son of Kunthi, but by practice and by the exercise of dispassion, it can be brought under control. has attained the acme of Yoga [The right interpretation of the verse is that the highest of Yogins perceive the self to be 'unrelated' to pleasures and pains of their own body-mind/also perceive that to be the same with other selves] (32).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+तन्न आत्मनु हागू इतररुगळ आत्मरुगळु असंकुचितवाद ज्ञानवॆंब ऒंदे आकारवन्नु हॊंदिरुवुदरल्लि समत्व हॊंदिरुवुदरिंद, तन्नल्लि हागू इतररुगळल्लि, हीगॆ ऎल्लॆडॆयल्लियू इरुत्तिरुव पुत्रजन्मवुंटागुवुदे मॊदलाद सुखवन्नू अंथ पुत्रादिगळ मरणादिरूपवाद दुःखवन्नू यावनु तनगॆ संबंधिसिल्लदिरुवुदरल्लि साम्यविरुवुदरिंद समवागि नोडुवनो, ऎंदरॆ तन्न स्वंत पुत्रन जन्म
+
+मरणादिगळन्नु मत्तॊब्बर पुत्र जन्म मरणादिगळिगॆ समवागि नोडुवनो ऎंदु इदर अभिप्राय. अंथ योगियु ‘परमो मतः’ ऎंदरॆ योगद सर्वोत्कृष्ट दॆशॆयन्नु हॊंदिदवनु ऎंदु नन्न अभिप्रायवु.
+
+**विवरणम्**
+
+ईग योगद परिपाकद सर्वोत्कृष्टदॆशॆयन्नु हेळुत्तारॆ. प्रबलवाद दुःखगळिगॆ कारणगळुंटादरू निर्विकारतॆयिंद इरलु ई दॆशॆयिंद साध्य. कर्म, ज्ञान इवुगळ तारतम्यद कारण तलॆदोरुव सुखदुःखगळ तारतम्यवन्नु कळॆदुकॊळ्ळुव अनुसंधानरूपवादुदु इदु.
+
+‘आत्मौपम्येन’ ऎंबुदु ‘सर्वत्र’ ऎंबुदर जॊतॆगॆ अन्वितवागिदॆ. ‘पश्यति’ ऎंबुदर जॊतॆगॆ अल्ल. ‘समं’ ऎंबुदु ‘पश्यति’ ऎंबुदरॊडनॆ अन्वयिसिदॆ. उपमाशब्द ‘तुल्य’, ‘समान’ ऎंब अर्थ हॊंदिदॆ. ऎल्ल आत्मरुगळू मॊदले हेळिदंतॆ देहक्किंत विलक्षवागिरुवुदरल्लि साम्य हॊंदिद्दारॆ.
+
+‘सर्वत्र’ - इदु ‘आत्मौपम्येन’ ऎंबुदरॊडनॆयू हागॆये ‘समं पश्यति’ ऎंबुदरॊडनॆयू अन्वयवन्नु हॊंदिदॆ.
+
+ऎल्लरिगू विषमवागि सुखदुःखादिगळ संबंधविरुवुदरिंद ‘सुखदुःखगळ अन्वयवु’ ऎल्लरिगू समवॆंब ‘सुखदुःखान्वयसाम्य’ वॆंब भ्रमॆयन्नु तळ्ळिहाकि इल्लि ‘व्यतिरेकसाम्य’द अनुसंधानवन्नु तोरलागिदॆ - ‘असंबंध साम्यात्’ ऎंदु. परपुत्र जन्मादिगळल्लि तनगॆ हेगॆ संबंधविल्लवो तन्न पुत्र जनादिगळल्लि इतररिगॆ हेगॆ संबंधविल्लवो हागॆ तनगू अवु संबंधिसिल्लवॆंदु हेळिदंतायितु. इदु जीवात्म योगद अत्युन्नत दॆशॆ.
 </details>
 </details>
 

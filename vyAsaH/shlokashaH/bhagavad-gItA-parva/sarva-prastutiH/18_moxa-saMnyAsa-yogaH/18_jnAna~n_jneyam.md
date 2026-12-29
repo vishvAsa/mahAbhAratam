@@ -49,16 +49,15 @@ title = "18 ज्ञानञ् ज्ञेयम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 18 18 Sloka 18.18.18
+Sloka 18.18
 
 सर्वम् इदम् अकर्तृत्वाद्यनुसन्धानं सत्त्वगुणवृद्ध्या एव भवति इति सत्त्वत्वोपादेयताज्ञापनाय कर्मणि सत्त्वादिगुणकृतं वैषम्यं प्रपञ्चयिष्यन् कर्मचोदनाप्रकारं तावद् आह –
 
 All these - contemplation of aka ontemplation of akartrutva and others are possi rtrutva and others are possible only with increased satva guna ble only with increased satva guna and so Bhagavan is going to explain the differences that ensue in karmas due to satva and other gunas in order to teach the point that satva guna is very important and one should acquire that.
 
-that. For that Bhagavan first tells about कर्मचोदना - the way karmas are ordained.
+For that Bhagavan first tells about कर्मचोदना - the way karmas are ordained.
 
 The nature of saatvika tyaaga was examined earlier and going to be in future also. So next what should be researched in order is the importance of increasing satva guna as told earlier
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -69,6 +68,13 @@ The nature of saatvika tyaaga was examined earlier and going to be in future als
 मूलक्कॆ अर्थवु मुन्दॆ हेळतक्क विषय वेनॆन्दरॆ, मोक्षार्थियु माडुव शास्त्रविहित करगळल्लि कर त्याग, ममतात्याग, फलत्यागगळन्नु माडि परमपुरुषाराधन रूपवॆन्दु अकरत्यानुसन्धानपूरैक सात्विक त्यागक्कॆ कावाद तानु सात्विकनागियू, सात्विकज्ञानवन्नु हॊन्दि सात्विककरवन्नु माडतक्कद्दॆन्दु मुन्दॆ उपदेशिसलु उपक्रमिसुत्तारॆ. अदक्कॆ पूरभावियागि ऒन्दु करवन्नु शास्त्ररीत्या अनुष्ठि सोणवु याव यावुगळन्नु ऒळगॊण्डिदॆ ऎन्दु पूरार्धदिन्द तिळिसि, उत्तरार्धदिन्द आ विहितकरवे यावु यावुगळन्नु ऒळगॊण्डिरबेकॆम्बुदन्नु मॊदलु तिळिसु त्तारॆ. इल्लि हेळुव विषयवाद लौकिक करचोदना वैदिककरगळिगू सह उपलक्षणवागि भाविसबहुदु. आदुदरिन्द सामान्यवागि ऎल्ला कर प्रेरणॆय मत्तु ऎल्ला करगळू, “ न्याय्यंवाविपरीतंवा ” ऎन्दु हिन्दॆ हेळिद हागॆ मूरु मूरु अंशगळुळ्ळवॆन्दु उपदेशिसुत्तारॆ ज्ञानं-माडबेकागिरुव करद ज्ञानवू, जोयं-आज्ञानक्कॆ विषय वाद करवू, परिज्ञाता-करवु ता-करवु न्यायवादुदे विपरीतवादुदे ऎन्दु विमर्शिसि चन्नागि तिळियुव अधिकारियु, हीगॆ त्रिविधा मूरन्नु उळ्ळदु, ऎन्दरॆ हीगॆ मूरंशगळन्नु हॊन्दिदुदु, करचोदना करद प्रेरणॆयु; ऒन्दु कल्मवन्नु माडबेकॆम्ब प्रेरणॆगॆ मूरु बेका दुदु; अवु यावुवॆन्दरॆ (१) करवन्नु हेगॆ माडतक्कद्दॆम्ब ज्ञानवु बेकु. (२) आ करवु यावुदु ऎन्दु तिळिदिरबेकु, (३) इदन्नॆल्ला तिळिदिरुव ऒब्ब अधिकारियु, हीगॆ ई मूरू सेरिदरॆ कर प्रेरणॆयु नडॆयुत्तदॆम्ब भाववु. आदरॆ चोदना शब्दवु शास्त्रविधियन्नु बोधिसुव अर्थदल्ले प्रयोगवादुद रिन्दलू प्रकरणवु मोक्षार्थिय विषयवादुदरिन्द, ज्ञानवॆन्दरॆ कु वन्नु यथाशास्त्रवागि अनुष्ठिसुव ज्ञानवॆन्दू करवॆन्दरॆ शास्त्रविहितवाद कवॆन्दू, परिज्ञातावॆन्दरॆ इवुगळन्नॆल्ला चॆन्नागि विमर्शिसि तिळियुव अधि कारिऎम्ब ध्वन्यर्थवन्नू इल्लिये ग्रहिसबहुदु. आदरू, हागल्लदॆ सामान्यवागि ऎल्ला करगळिगू ई श्लोकदल्लि अन्वयव. एकॆन्दरॆ करक्कॆ याव विशेष णवू इल्लदॆ कचोद प्रकारमाह ऎन्दु हेळिरुवदरिन्द, आदरॆ हिन्दॆ हेळिरुव उपपादनवन्नु गमनिसिदरॆ श्रीयतिवररिगॆ मुमुक्षुविन करचोद नवे मुख्यवाद विषयवागिद्दरू प्रासकवागि ज्ञान, ज्ञय, का सह मूरु विधगळॆन्दु, मुन्दिन श्लोकगळल्लि हेळुत्तारॆ. राजस तामसगळिगू वैलक्षवन्नु उपपादिसिदरॆ, सात्विकद माहात्मक्के आधिक्य वॆम्ब भावदिन्द मूरू हेळल्पडुत्तवॆ. हीगॆ तामसगुणगळिगू सह इदु अन्वयिसत्तदॆ. उत्तरार्धदल्लि आ ऎरडनॆयदाद आ माडतक्क कारवू सह मूरन्नु ऒळगॊण्डिरबेकु; अवु यावुवॆन्दरॆ हेळुत्तारॆ. (१) करणं-करक्कॆ उपकारकवाद सहकारि द्रव्यवु, कर-न्यायवो विपरीतवो आद करवु, आदरॆ प्रकरणवु मोक्षार्थिय विषयवादुदरिन्द निवृत्ति रूपधरवु, का करवन्नु अनुष्ठिसुववनु, हीगॆ त्रिविधः-मूरु अंशगळन्नुळ्ळदु, करसङ्गहः- कर विषयदल्लि तिळियतक्क विषयवु; करवॆन्ताद्दु ऎन्दु तिळियबेकादरॆ, करानुष्ठातृवु ऎन्तावनु? आ कण्मगळिगॆ बेकाद द्रव्यादि उपकरणगळु ऎन्तवु? करस्वरूपवॆन्ताद्दु? ऎम्ब मूरु विषयगळन्नु करवु ऒळगॊण्डि रुत्तदॆम्ब भाववु. इल्लियू कूड करवॆन्दरॆ शास्त्रविहितकरवादुदरिन्द, करण वॆन्दरॆ द्रव्यादि सलकरणगळॆन्दू, करा हागॆ अनुष्ठिसुव अधिकारि ऎन्दू अर्थ माडबहुदु, महा कविय दिव्यसूक्तियादुदरिन्द ई श्लोकदल्लि ऒन्दु ध्वन्यर्थवू तोरिबरुत्तदॆ, एनॆन्दरॆ- करचोदना ऎम्बल्लि मोक्ष प्राप्तिरूप करद चोदनवु, ज्ञानं परमापासनदिन्दुण्टागुव 'सञ्ज्ञायतेयेन तदस्तदोषं शुद्धपरं निरलमेकरूपम्। सन्दृश्यते वाप्यधिगम्यते वातत्‌ ज्ञान मज्ञान मतो न्युक्त ” ऎन्दु (ऎ. पु.
 
 हेळिरुव हागॆ, परमात्म साक्षात्कारवु, जोयं.नारायणं महा जैयंविश्वात्मानम्परायणं ऎन्दु श्रुतियल्लि हेळिरुव हागॆ प्राप्य वाद, श्री वासुदेवरूपदल्लि दिव्य वैकुण्ठदल्लिरुव दिव्यमङ्गळ विग्रहवु, परिज्ञाता-तनगिन्त परमात्म स्वरूपद वैलक्षण्यवन्नु विवेकिसि तिळियुव ज्ञाता, हीगॆ मूरन्नू ऒळगॊण्डिरुत्तदॆ ऎम्ब अर्थवू सूचितवु, इदरिन्द परमपुरुषनु ज्ञानमात्रवु; यवू अल्लवु, ज्ञातावु अल्लवु ऎम्ब वादवु निरस्तवु. आत्मा अनुभूति मात्रवे ऎन्दु हेळुववरिगॆ ज्योत एव ऎम्ब ब्रह्मसूत्रवू, “ द्रष्टाश्मिता” (ब. ६-५ १५.) इत्यादि श्रुतिगळू विरोध वागुत्तवॆ. आगलि, विज्ञानं यज्ञतनुते (कै, उ.) ऎम्बल्लि ज्ञानमात्रवॆन्दु हेळिदॆयल्ला ऎन्दरॆ, ज्ञानवु प्रधान गुणवॆन्दु तिळिसुवदक्कागि हागॆ प्रयोग वॆन्दु तिळियतक्कद्दु. आदुदरिन्द आत्मनु बद्ध मुक्तावस्थॆगळल्लि ज्ञातवॆं बुदु सिद्धवु. सुषुप्ति मूर् मॊदलाद अवस्थॆगळल्लि ज्ञातृत्ववु उण्टु; आदरॆ आग अभिव्यक्तविल्लदॆ, जागरावस्थॆयुण्टादाग विकसितवागि अभिव्यक्तवा गुत्तदॆन्दु तिळियतक्कद्दु. ऎब्बिसिद ऒडनॆये अभिव्यक्तियुण्टागबेकादरॆ, मॊदलु इद्दे इरबेकल्लवे. इल्लदुदु हेगॆ उत्पन्नवादीतु?॥१८॥
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(ज्ञानं) कर्मविषयकवाद ज्ञान(ज्ञेयं) माडबेकाद कर्म(परिज्ञाता) अदन्नु तिळियुववनु ऎंदु(कर्मचोदना) कर्मविधि(त्रिविधा) मूरु बगॆयागिरुत्तदॆ.(करणं)
+
+कर्मसाधन(कर्म) कर्म मत्तु(कर्ताइति) कर्म माडुववनु ऎंदु(कर्मसंग्रहः) कर्मद संग्रहवु(त्रिविधः) मूरु बगॆयागिरुवुदु.
 </details>
 </details>
 
@@ -139,6 +145,17 @@ The Lord explains how the actions are induced by various Gunas such as Satthya a
 
 Knowledge about actions that should be undertaken, 2. act itself which should be performed 'forming the object of knowledge' 3. the one who knows the act- the knower; the vedic injunctions to do acts like jyothistoma combine knowledge/its object/the knower.
 </details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+‘ज्ञानं’ - ऎंदरॆ माडबेकाद कर्मवन्नु कुरित ज्ञान, ‘ज्ञेयं’ - ऎंदरॆ माडल्पडबेकाद कर्म, ‘परिज्ञाता’ - ऎंदरॆ अदन्नु तिळियुववनु ऎंदु ‘त्रिविधा कर्मचोदना’ - ऎंदरॆ कर्मविधियु मूरु विध. तिळिवु, तिळियल्पडबेकादुदु मत्तु तिळियुववनु ऎंदु ई मूरन्नू ऒळगॊंडिरुवुदु ज्योतिष्टोमवे मॊदलादवन्नु विधिसुव कर्मविधि ऎंदर्थ. अवुगळल्लि बोद्धव्यरूपवाद कर्मवु करण, कर्म, कर्तृ ऎंदु संग्रहिसल्पडुत्तदॆ. ‘करणं’ - ऎंदरॆ साधनवाद द्रव्य मॊदलादवु. ‘कर्म’ - ऎंदरॆ याग मॊदलादवु. ‘कर्ता’ - ऎंदरॆ अनुष्ठान माडुववनु.
+
+**विवरणम्**
+
+‘कर्तव्यकर्मविषयं’ - ज्ञान, ज्ञेय मत्तु ज्ञातृ शब्दगळु सामान्य विषयवन्नु कुरितद्दादरू इल्लि कर्मबोधनॆय मूरु विध हेळुव कारण विशेषपरवादवु. प्रवर्तकवाद वचनरूपवाद चोदना स्वरूपक्कनुगुणवागि इल्लि विलक्षणवाद ज्ञान, ज्ञेय मत्तु ज्ञातृगळु उद्दिश्यवागिवॆ. अवुगळन्नु बोध, बोद्धव्य बोद्ध - ऎंदु हेळलागिदॆ. इल्लि मूरु विध ऎंदु हेळिरुवुदु चोदना वाक्यक्कनुगुणवाद प्रकारत्ववन्नु हेळुत्तदॆ.
+
+‘त्रिविधः कर्मसंग्रहः’ - इल्लि अनुकृतवाद बेरॆ त्रैविध्यवन्नु हेळिल्ल. मेलॆ हेळिदवुगळल्लि ऒंदाद ‘कर्तव्यं कर्म’ - ऎंबुदर स्वरूपवन्नु हेळिदॆ.
+</details>
 </details>
 
 तत्र बोद्धव्य-रूपं कर्म त्रिविधं सङ्गृह्यते  
@@ -201,8 +218,6 @@ Among these, action itself, which is the object of knowledge, is briefly describ
 
 कर्म - यागादिकम्, कर्ता - अनुष्ठाता इति - Karma is yaaga and such. And the kartaa is the doer – one who performs the karma.
 
-karma.
-
 कर्तव्य कर्मविषयम् – Though the words ज्ञान, ज्ञेय and ज्ञाता are in general meaning knowledge about something, object of knowledge and the knower in general, here according to context they are to be taken to mean as pertaining to karma. So ज्ञान is not शास्त्रज्ञान as told in other commentaries. The sloka says कर्मचोदना and चोदना is प्रवर्तकवचनरूप – चोदना is the vidhivakya ordaining performance of some karma – it impels one to act – yajeta means one should perform yaaga. So chodana vaakyas impel one to do something. As per the nature of such chodana, the
 
 ज्ञान, ज्ञेय, ज्ञातृ that are very specific to that are told here. That is explained as बोध, बोद्धव्य and
@@ -210,7 +225,6 @@ karma.
 बोद्धृ. त्रिविधः कर्मसङ्ग्रहः - The three types are not something new but the three aspects of karma itself which is told as ज्ञेय – कर्तव्यं कर्म – which is one of three aspects of chodanaa. कर्मसङ्ग्रहः means कर्मणः सङ्ग्रहः. करणम् – साधनभूतं द्रव्यादिकम् – karaNa means the material etc required for carrying out the karma. Karma itself is the means to fruit. So it is क्रियाकरण that is meant. As told व्रीहिभिर्यजेत (आप. श्रौ. 6- 31-24), द᳔ा जुहोति (आप. श्रौ. 6-25-10) etc. With what substances such as vrihi, dadhi and so on one should perform the karma. That is said as karaNa here. The word आदि includes जाति etc. One doubt may arise here – The first part of sloka says ज्ञानं, ज्ञेयं, परिज्ञाता and second line has करणं, कर्म, कर्ता. So should not करणम् be same as ज्ञानम् as per vyutpatti ज्ञायते अनेन. The next sloka also has ज्ञानं, कर्म, कर्ता. Swamy Deshikan makes this observation and clarifies – though the three are told again here the words do not give such meaning - शब्दस्वारस्याभावात् he says. And telling the same thing what was told in first part of sloka again in second part using different words does not serve any specific purpose. Whereas the interpretation given by Bhashyakarar is useful for acquiring discriminatory knowledge – अवान्तरविभजनस्य विवेकोपयुक्तत्वात्. So what is told in bhashya is proper is explained.
 
 Sloka
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -222,6 +236,7 @@ Sloka
 
 Action itself - the object of knowledge - is described as instrument / action agent which are material means/sacrifice/performer respectively (18).
 </details>
+
 </details>
 </details>
 

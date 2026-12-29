@@ -40,11 +40,8 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 
 <details><summary>नरसिंहः (En)</summary>
 
-27
-
 27 ॥॥॥॥  
 प्रशान्तमनसम् One who has a calm mind अकल्मषं without impurities शान्तरजसं without the quality of Rajas ब्रह्मभूतम् staying fixed in the contemplation of the Self एनं योगिनम् to such a yogi उत्तमं सुखम् उपैति हि this supreme happiness of the experience of the Self seeks. प्रशान्तमनसम् - आत्मनि निश्च लमनसम् निश्च लमनसम्, तत एव हेतोः दग्धाशेषकल्मषं, - प्रशान्तमनसम् means one who has his mind firmly established in the Self, and for that reason only having all impurities burnt away,
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -64,6 +61,11 @@ title = "27 प्रशान्तमनसं ह्येनम्"
 **Gita Meaning:** control of the self alone.
 
 "Prashaantha manasam'- for the Yogin whose mind abides in the self and due to that his impurites (sins) have been burnt away; for the same reason 1) his Rajas has been destroyed, and 2) brahma bhootham-who has become Brahman-remaining steady as Aathman, his essential nature; 'hi'- connoting 'for that reason' (for) - the supreme happiness, which is identical with experience of the self, comes to that Yogin (27).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(प्रशांतमनसं) शांतवाद मनस्सुळ्ळवनू(अकल्मषं) कल्मषविल्लदवनू,(शांतरजसं) रजोगुणविल्लदवनू,(ब्रह्मभूतं) जीवात्म स्वरूपदल्लिरुववनू आद(एनं योगिनं) इंथ योगियन्नु(उत्तमं सुखं) उत्तमवाद आत्मस्वरूपानुभवद आनंदवु(उपैति) सेरुत्तदॆ.
 </details>
 </details>
 
@@ -133,6 +135,23 @@ whose impurities are thery completely burnt away; whose Rajas is thery 'wholly a
 
 एनं योगिनम् आत्मस्वरूपानुभवरूपम् उत्तमं सुखम् उपैति – the experience of the essential nature of the Self which is of the form of utmost bliss seeks such a yogi.
 
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+प्रशांतमानसं - ऎंदरॆ आत्मनल्लि निश्चलवाद मनस्सन्नुळ्ळ अदे कारणदिंदले भस्म माडल्पट्ट समस्त
+
+कल्मषगळन्नुळ्ळ, आ कारणदिंदले नष्ट हॊंदिद रजोगुणवुळ्ळ, ई आ कारणदिंदले ब्रह्मभूतं - ऎंदरॆ तन्न निजस्वरूपदल्लिरुत्तिरुव. ई श्लोकदल्लिरुव ‘हि’ ऎंबुदु कारणवन्नु बोधिसुत्तदॆ. आत्मस्वरूपवु उत्तम सुखद रूपवन्नु हॊंदिरुवुदरिंद ऎंदर्थ.
+
+**विवरणम्**
+
+आत्मवशीकरणोपायवन्नु हिंदॆ हेळलायितु. इल्लि अदरिंदागुव प्रयोजनवन्नु विवरिसलागिदॆ.
+
+कारण- कार्यभाववु इल्लि हेगॆ ई पदगळिगॆ अन्वयिसुवुदॆंबुदन्नु स्पष्टपडिसिद्दारॆ. योगिनं - अकल्मषं - शांतरजसं - शांतमनसं - ब्रह्मभूतं एनं - ई सरणियल्लि हेतु - कार्यभावद अन्वयविदॆ. इवुगळल्लि हिंदु हिंदिनदु मुंदु मुंदिनदक्कॆ कारण.
+
+‘ब्रह्मभूतं’ - ‘देहात्मभ्रमादिप्रयुक्त -क्लेशादि - दशारूप - अब्रह्मत्वव्यवच्छेदार्थं’. देहात्म भ्रमॆय कारण उंटाद क्लेशगळ दॆशॆये अब्रह्मत्व. अदन्नु होगलाडिसिकॊंडिरुविकॆ ‘ब्रह्मभूतत्व’. जीवनु अणुवादरू धर्मभूतज्ञानद मूलक अवनिगू बृहत्त्व उंटु.
+
+‘उत्तमं सुखं’ - उत्तम शब्दवु इदु विषयसुखक्किंत बेरॆयादुदॆंदु सूचिसुवुदु. आदुदरिंद ‘स्वरूपानुभवरूपं’ ऎंदु भाष्यदल्लि हेळिदॆ. ई सुख निरतिशयवादुदरिंदलू दुःखसंबंधविल्लदिरुवुदरिंदलू उत्तम सुख.
 </details>
 </details>
 

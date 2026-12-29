@@ -79,7 +79,7 @@ I, 'Your devotee' (Yogin), namely, one engaged in Bhakti Yoga, and 'constantly m
 
 <details><summary>नरसिंहः (En)</summary>
 
-Sloka 10.17 10.17
+Sloka 10.17
 
 अहं योगी I being a bhaktiyoga nishtha – steadfast in Bhaktiyoga, त्वां सदा परिचिन्तयन् meditating on you all the time कथं विद्याम्? how can I realize you? भगवन् Hey Bhagavan, केषु च भावेषु in which all mental dispositions मया चिन्त्यः असि? are you to be meditated upon? (किमर्थं तत्प्रकाशनम्? इति अपेक्षायाम् आह ) – not in Appa’s book or Annangaracharya’s publication, 1941)
 
@@ -90,7 +90,6 @@ Sloka 10.17 10.17
 योगी – The meaning of this word according to Prakarana and according to what is told in sloka as सदा परिचिन्तयन् which is unique characteristic of Bhakti yoga, is commented as भक्तियोगनिष्ठः सन् as it denotes a Yogi who is very special among Yogis. The word सन् indicates it is not about one who has already realized the goal of such Yoga. Other bhashyas use पाठान्तर as योगिन् which is not accepted by our bhashya.
 
 सदा परिचिन्तयन् – The word सदा here indicates भक्त्या. Here Arjuna is asking the question of a साधक who wants to know about the object of meditation is detail. His bhagya is that the object of meditation is directly in front of him and Bhagavan is telling HIM – I am such and you meditate upon ME like this etc.
-
 </details>
 
 <details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
@@ -114,6 +113,11 @@ Practising yoga,503 that is, following the discipline of devotion, and engaged c
 **Gita Meaning:** Jnaardhana, tell me once more in detail about Your attributes and glories; for I know no satiety in hearing Your nectar-
 
 The yogin or devotee that I am, meditating on You constantly, more precisely having started meditation, You tell how I should realise You, as possessing auspicious attributes like Overlordship etc?
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+(अहं) नानु(योगी) भक्तियोग निष्ठनागि(त्वां) निन्नन्नु(सदा परिचिंतयन्) यावागलू ध्यानिसुववनागि(कथं विद्यां) हेगॆ साक्षात्करिसिकॊळ्ळलि?(भगवन्) हे भगवंतने,(केषुकेषु च भावेषु) याव याव भावगळल्लि(मया चिंत्यः असि) नन्निंद नीनु ध्यानिसल्पडतक्कवनागिद्दीयॆ?
 </details>
 </details>
 
@@ -162,6 +166,21 @@ And in what varied mental disposi- tions,504 which have not yet been mentioned a
 <details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
 
 And in what modes of mental dispositions as yet untold different from the buddhi (intelligence) and Jnaana (knowledge) spoken of earlier and controlled by You, You are to be meditated upon (17).
+</details>
+
+<details><summary>अनन्तरङ्गाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+
+नानु ‘योगी’ - ऎंदरॆ भक्तियोगनिष्ठनागि भक्तियिंद निन्नन्नु यावागलू ‘परिचिंतयन्’ - ऎंदरॆ ध्यानिसलु तॊडगिदवनागि ध्यानिसलु योग्यनादवनू परिपूर्णवाद ऐश्वर्यकल्याण गुणगणगळिंद विशिष्टनादवनू आद निन्नन्नु हेगॆ साक्षात्करिसियेनु? हिंदॆ उपदेशिसिद बुद्धिज्ञानादिभावगळिगिंत बेरॆयागिरुवुवू, हिंदॆ हेळल्पडदॆ इरुवुवू आद याव याव वस्तुगळल्लि अवुगळिगॆल्ला नीनु नियंता ऎंब भावदिंद नीनु नन्निंद धैयनागिद्दीयॆ?
+
+**विवरणम्**
+
+‘योगी’ - योगिशब्द प्रकरणक्कनुगुणवागियू ‘सदा परिचिंतयन्’ ऎंदु हेळिरुवुदक्कनुसारवागियू योगिगळल्लि विशिष्टनादवनन्नु बोधिसुवुदॆंब अभिप्रायदिंद ‘भक्तियोगनिष्ठः सन्’ ऎंदु भाष्य. ‘सन्’ ऎंदु हेळिरुवुदरिंद निष्पन्नवाद योगियन्नु इदु हेळुवुदिल्ल. ‘योगिन्’ ऎंब इतरर पाठ अनार्षवादुदॆंब भाव.
+
+‘सदा परिचिंतयन्’ - ‘सदा’ ऎंब विशेषणद सामर्थ्यदिंद ‘भक्त्या’ ऎंबुदु सिद्धवागुत्तदॆ.
+
+‘चिंतयन्’ ऎंबुवुदक्कॆ ‘चिंतयितुं प्रवृत्तः’ ऎंदु हेळिरुवुदेकॆंदरॆ वेदनक्कॆ मॊदलु चिंतनशक्ति इरुवुदिल्ल. ‘कथं विद्यां’ ऎंदु चिंतनक्कॆ कारणवागिरुवुदरिंदलू हागॆ हेळिदॆ.
+
+ई प्रश्नॆ तनगॆ तिळियदॆ इरुव विशेषवन्नु तिळिसि कॊडबेकॆंब उद्देशदिंद माडिरुवुदरिंद ‘हिंदॆ हेळिदुदक्किंत व्यतिरिक्तवाद भावगळल्लि’ ऎंदु भाष्य.
 </details>
 </details>
 </details>
