@@ -1,0 +1,159 @@
++++
+title = "+रामानुजः"
++++
+
+<details><summary>रामानुजः</summary>
+
+क्षेत्राध्याये क्षेत्र-क्षेत्रज्ञ-भूतयोः प्रकृति-पुरुषयोः स्वरूपं विशोध्य  
+विशुद्धस्यापरिच्छिन्न-ज्ञानैकाकारस्यैव पुरुषस्य प्राकृत-गुण-सङ्ग-प्रवाह-निमित्तो  
+देवाद्य्-आकार-परिणत-प्रकृति-सम्बन्धो ऽनादिर् इत्य् उक्तम्।  
+अनन्तरे चाध्याये पुरुषस्य कार्य-कारणोभयावस्थ-प्रकृति-सम्बन्धो गुण-सङ्ग-मूलो भगवतैव कृत इत्य् उक्त्वा  
+गुण-सङ्ग-प्रकारं स-विस्तरं प्रतिपाद्य  
+गुण-सङ्ग-निवृत्ति-पूर्वकात्म-याथात्म्यावाप्तिश् च भगवद्-भक्ति-मूलेत्य् उक्तम्।  
+इदानीं भजनीयस्य भगवतः क्षराक्षरात्मक-बद्ध-मुक्त-विभूतिमत्तां,  
+विभूति-भूतात् क्षराक्षर-पुरुष-द्वयान् निखिल-हेय-प्रत्यनीक-कल्याणैकतानतया अत्यन्तोत्कर्षेण विसजातीयस्य भगवतः पुरुषोत्तमत्वं च वक्तुम् आरभते।
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>वेङ्कटनाथः</summary>
+
+॥15.1॥ एवम् अध्याय-द्वयेन प्रथम-षट्कोदित-प्रकृति-पुरुष-तत्-प्रकार-विशेष-विशोधनं कृतं,  
+तत्रेयं प्रकृतिः स्व-गुणैर् यद्-अधीन-सत्तादि,  
+पुरुषश् च यद्-अपराधाद् बद्धो, यत्-प्रसादाच् च मोक्ष्यत इत्य् उक्तं,  
+स इदानीं मध्यम-षट्कोदितः परमात्मा विशोध्यत इति सङ्गतिम् आह --  
+**क्षेत्राध्याय** इत्यादिना **आरभत** इत्य् अन्तेन।  
+एतेन --
+
+> अचिन्-मिश्राद् विशुद्धाच् च चेतनात् पुरुषोत्तमः।  
+> व्यापनाद् भरणात् स्वाम्याद् अन्यः पञ्चदशोदितः \[गी.सं.19\]
+
+इति सङ्ग्रह-श्लोको ऽप्य् अनुसंहितः।  
+त्रयोदश-शेषतया चतुर्दशे वृत्ते, तद्-अन्ते "**मां च**" (26;27) इत्यादि-श्लोक-द्वयेन  
+अव्यभिचारि-भक्त्या भजनीयः फल-प्रदश् च परम-पुरुषः प्रसक्तः,  
+पञ्चदशे तत्-प्रकर्ष-विशेष-विशोधन-परतया चतुर्दशेन सङ्गतिः "**भजनीयस्य**" इत्य् अनेन दर्शिता।  
+विभूतिमत्त्व-प्रतिपादनम् इह वैलक्षण्य-प्रतिपादनार्थम् इत्य् अभिप्रायेण "**आरभत**" इत्य् उक्तम्।  
+प्रकृताभ्यां बद्ध-मुक्ताभ्यां विभूतिमत्त्वम् इह वर्ण्यत इत्य् अपि प्रकृताध्याय-द्वय-सङ्गतिर् अभिप्रेता।
+</details>
+
+<details><summary>एन्नाच्चान्-दासः - गीताभाष्यरहस्यार्थसङ्ग्रहः (यान्त्रिक-पाठः)</summary>
+
+एवम् अध्यायद्वयेन प्रथमषट्कोदितप्रकृतिपुरुष तत्प्रकारपरिशोधनं कृतम् । तत्रेयं प्रकृतिः स्वगुणैः यदधीना पुरुषश्च यदपराधाष्टद्धो यत्प्रसादान्मोक्ष्यते स मध्यमषट्कोदितः परमात्मा इदानीं शोध्यते ।
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः - गीतार्थम् (त) (यान्त्रिक-पाठः)</summary>
+
+संसारबन्दम् अऩादि ऎऩ्ऱु कीऴे कूऱिऩार्। इऩि संसारत्तै ऒरु मरमाग वर्णित्तु अदऩै वॆट्टियॆऱियाद पत्तरॆऩ्ऱ क्षर जीवर्गळुक्कुम्, वॆट्टि विलगिऩ अक्षररॆऩ्ऱ मुक्तर्गळुक्कुम मेम्बट्टवऩ् सर्वेच्वरऩाऩ पुरुषोत्तमऩॆऩ्गिऱार्। अदऩाल् इदु पुरुषोत्तमात्तियायम् -
+</details>
+
+<details><summary>नरसिंहः (En)</summary>
+
+A summary of the 13 th thth chapter is given first in the avataarikaa of this chapter. In the thirteenth chapter known as क्षेत्राध्याय, the differences in the nature of prakruti and purusha told as क्षेत्र and क्षेत्रज्ञ was told with good amount analysis
+
+विशुद्धस्य अपरिच्छिन्न-ज्ञानैकाकारस्य एव पुरुषस्य – To that Purusha only who is pure and of the nature of unlimited consciousness,
+
+प्राकृतगुणसङ्गप्रवाहनिमित्तो देवाद्याकारपरिणतप्रकृतिसंबन्धः अनादिः इत्युक्तम् – the association with prakruti which has modified into the forms of deva and others is beginningless. And that is due to the ningless. And that is due to the stream of attachment to qualities of prakruti. That is the summary of the teachings of 13 th thth chapter.
+
+अनन्तरे च अध्याये – In the next chapter which is 14 th thth,
+
+पुरुषस्य कार्यकारणोभयावस्थप्रकृतिसंबन्धो – the association with prakruti akruti in both the causal state and the state of effect for the Individual Self,
+
+गुणसङ्गमूलो भगवता एव कृतः, - was caused due to attachment to the qualities such as satva and others and it was done by Bhavan only, (in the sense he is the controller of all t (in the sense he is the controller of all these) hese)
+
+इति उक्त्वा गुणसङ्गप्रकारं सविस्तरं प्रतिपाद्य – having said that, the way attachment to Gunas happens was taught in detail,
+
+गुणसङ्गनिवृत्तिपूर्वकात्मयाथात्म्यावाप्तिः च भगवद्भक्तिमूला इति उक्तम् – It was told that for realisaton of true nature of Self after getting rid of attachment also devotion to Bhagavan only is the cause. lf after getting rid of attachment also devotion to Bhagavan only is the cause.
+
+इदानीं भजनीयस्य भगवतः क्षराक्षरात्मकबद्धमुक्तविभूतिमत्तां – Now, in this chapter, the fact that Bhagavan who is the object od meditation has two vibhutis, namely baddha and muk who is the object od meditation has two vibhutis, namely baddha and mukta told as ta told as क्षर and
+
+अक्षर, विभूतिभूतात् क्षराक्षरपुरुषद्वयात् निखिलहेयप्रत्यनीक-कल्याणैकतानतया अत्यन्तोत्कर्षेण विसजातीयस्य – and compared to the two – क्षरपुरुष and अक्षरपुरुष which are HIS vibhutis, being of a different class due to the attributes of being far from anything defiling and being an abode to only auspicious ng far from anything defiling and being an abode to only auspicious qualities and for that reason possessing unsurpassed excellence,
+
+भगवतः पुरुषोत्तमत्वं च वक्तुम् आरभते – That Bhagavan is none other than the most exalted purusha or
+
+पुरुषोत्तम is going to be told.
+
+तत्र तावत् असङ्गरूपशस्त्रच्छिन्नबन्धाम् अक्षराख्यविभूति च वक्तुं – In this context, in order to tell about the
+
+मुक्तात्म विभूति called अक्षर who have the bondage cut off by the weapon of the form of nonattachment,
+
+छेद्यरूप बन्धाकारेण विततम् अचित्प अचित्परिणामविशेषम् – The body which is the special modification of matter which is pervading in the form of bondage to be cut off,
+
+अश्वत्थवृक्षाकारं कल्पयन् श्रीभगवानुवाच ऊर्ध्वमूलमिति – is imagined to be of the form of a papal tree (अश्वत्थ tree) tree) tree) and the nature of that prakruti is being told by Bhagavan. re of that prakruti is being told by Bhagavan.
+
+Bhashyakarar gives a brief summary of previous two chapters. In the thirteenth chapter, the nature of prakruti and purusha taught in the first six chapters was searched further. In this chapter, the nature of Paramatman who controls the prakruti having the gunas, by transgressing whose commands purusha gets bound, and because of whose grace only he gets released from that bondage – all these are going to be taught. परमात्मस्वरूप विशोधन is going to be done now.
+
+This is as per गीतार्थसङ्ग्रह श्लोक by Bhagavad Yamunacharya: अचिन्मिश्रात् विशुद्धाच्च चेतनात् पुरुषोत्तमः । व्यापनात्-भरणात्-स्वाम्यात् अन्यः पञ्चदशोदितः ॥  
+So in these three chapters 13, 14 and 15, the स्वरूप of तत्त्वत्रयs – अचित्, चित् and ईश्वर are being explored is to be observed as per Swmay Deshika’s commentary of Gitartha Sangraha.
+
+Bhashyakarar explains this व्यापनात्-भरणात्-स्वाम्यात् अन्यः in the commentary of यो लोकत्रयमाविश्य बिभर्ति अव्य य ईश्वरः. In the last sloka मां च योऽव्य भिचारेण, of the fourteenth chapter it was told that Paramatman only is to be worshipped with unswerving devotion and that HE is only the bestower of all fruits. In this fifteenth chapter, HIS greatness is told as भजनीयस्य भगवतः and HIS पुरुषोत्तमत्व is established. This is the सङ्गति for this chapter with previous one.
+
+Swamy Deshikan observes several aspects to establish the relevance of this sloka and chapter: 1. The metaphorical depiction of अश्वत्थवृक्ष is for प्रतिपत्तिसौकर्यार्थ – for ease of understanding of this very important aspect. This is also as per shrutis – it is said similarly in
+
+Kathopanishat and taittiriya also. Some say this is to generate वैराग्य by generating interest in knowing about the nature of Paramatman. Because it is mainly to establish the fact that Paramatman controls the vibhutis being their master. 2. Later it becomes clear that the imagined ashvattha tree is nothing but samsara which is about attachment because cutting it with the weapon of non-attachment is told. And it is differentiated from the wordly papal tree by depicting it as having its root at the top. 3. And why should the tree be not मूलप्रकृति itself? It cannot be because here what is told is the aspect of attachment which does not happen in primordial matter – मूलप्रकृति. And it is to be cut off which also does not apply to मूलप्रकृति as it is eternal. Considering these, Bhashyakarar says in bhashya as अचित्परिणामविशेषम् अश्वत्थवृक्षाकारम् etc. 4. The same thing is also told in puranas. Mahabharata says thus: अ क्तमूल प्रभवः तस्यैवानुग्रहोच्छ्रितः । बुद्धिस्कन्दमयश्चै व इन्द्रियान्तर कोटरः ॥ महाभूतविशाखश्च विषयैः पत्रशाखवान् ।  
+धर्माधर्मसुपुष्पश्च सुखदुःखफलोदयः ॥ आजीव्यः सर्वभूतानां ब्रह्मवृक्षः सनातनः । एतद्ब्रह्मवनं चैव ब्रह्मवृक्षस्य तस्य तत् ॥ एतच्छित्वा च भित्वा च ज्ञानेन परमासिना । ततश्चात्मरति प्राप्य यस्मान्नावर्तते पुनः (भा. 14-35). 5. Some said so comparing the body of every individual self as the head is on top and hands/legs below etc. which is figuratively said as ऊर्ध्वमूलम् etc.
+6. While some said about the body of हिरण्यगर्भ (collectivity of sentients). तदिदं व्य ष्टिक्षेत्रम्, अथ समष्टिक्षेत्रमुच्यते, कृत्स्नमिदं ब्रह्माण्डं हिरण्यगर्भशरीरं विराडित्युच्यते, तस्य, द्यौश्शिरः चक्षुषी चन्द्रसूर्यौ etc. 7. So Swamy Deshika notes several ways in which this is explained and concludes that what needs to be understood from all these is that samsara is to be rejected totally. Hence instead of explaining it in many ways, it is better to imagine the samsara as the tree.
+
+</details>
+
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः)</summary>
+
+पञ्च द
+
+भाष्यावतारिकय अर्थवु- ई पट्टद हिन्दिन ऎरडु अध्यायगळल्लि हेळ ल्पट्टिदुदन्नु अनुवाद माडि हेळि, ई अध्यायदल्लि एनु उपदेशिसल्पडुत्तदॆम्बु दन्नु तिळिसुत्तारॆ, क्षेत्राध्याये - क्षेत्र क्षेत्रज्ञ विभागयोगोध्यायदल्लि हीगॆ विस्तरवागि हेळुवुदक्कॆ बदलागि सूक्ष्मवागि क्षेत्राध्यायवॆन्दरू १३ नॆय अध्यायवॆन्दु व्यक्तवागुवदरिन्द हागॆ प्रयोगवु; १३ नॆय अध्यायदल्लि क्षेत्र क्षेत्रज्ञ इत्यादि - क्षेत्र क्षेत्रज्ञराद प्रकृति पुरुषर, स्वरूपं विशोध्य - स्वरूपगळल्लिरुव वैलक्षण्यवन्नॆल्ला चन्नागि विवेचनॆ माडि हेळि, विशुद्ध स्य - हेयत्वविल्लदॆ परिशुद्धनाद, विशुद्धस्यापरिच्छिन्नज्ञानैकाकारस्यैव पुरुषस्य - अळ विल्लद ज्ञानस्वरूपनागि विभुवाद धरभूतज्ञानवुळ्ळ चेतननिगॆ, प्रकृति सम्बन्धः – देहसम्बन्धवु, आनादिरितुक्रम् - अनादियागि प्राप्तवादुदॆन्दु हेळल्पट्टितु; आनरेचाध्यायॆ - अदर मुन्दिन अध्यायवाद हदिनाल्कनॆय अध्यायदल्लि, पुरुषस्य - पुरुषनिगॆ, कार्यकारणोभयावस्थप्रकृतिसम्बन्धो - प्रळयदल्लिरुव अवस्थॆयल्ल, सृष्टि दॆशॆयल्लि उण्टागिरुव प्रकृति सम्बन्धवु, गुण सण्ण मूलः - अदरल्लिरुव त्रिगुणगळाद सत्त्वरजस्तमस्सुगळ सम्बन्ध मूलवादु दागि, भगवतैव कृत इत्य् – आ गुणगळिगॆ अनुसारवागि माडिद करगळिगॆ अनुगुणवागि भगवन्तनिन्द माडल्पट्टितॆन्दु हेळि, गुणसङ्गप्रकारं - आ त्रिगुण सम्बन्धवु बन्धिसुव प्रकारवन्नु, सविस्तरं - विस्तारवागि, प्रतिपाद्य - प्रति पादिसि हेळि, गुणसङ्ग निवृत्ति पूरैकात्मयाथात्मा, वाप्तिश्च आ गणगळ सम्बन्ध निवृत्ति पूरैकवाद ऎन्दरॆ प्रकृति, सम्बन्धवु तॊलगुवदर मूलक, आत्मयाथात्मावाप्तिश्च, तन्न नैजवाद परिशुद्धवाद स्वस्वरूपाविर्भाववू सह, भगवद्भक्तिमूलेत्य् उक्तम् - भगवन्तनल्लि माडिद भक्तिय मूलक भजनीयस्य भगवतः क्षराक्षरात्मक बद्धमुक्त विभूतिमत्तां विभूति भूतात् कराक्षर पुरुषद्वयात निखिल हेय प्रत्यनीक कल्याण् कतानतया अत्यन्तोत्कर्षण विसजातीयस्य भगवतः पुरु वागिये ऎन्दु हेळल्पट्टितु, इल्लि १५ नॆय अध्यायक्कॆ सण्णतियन्नु तिळिसुव सन्दर्भदल्लि १३ नॆय अध्यायवन्नु मॊदलु माडि हेळुवदक्कॆ कारणवेनॆन्दरॆ, हिन्दिन ऎरडु अधिकारगळल्लू प्रकृति पुरुष स्वरूप विशोधनवे माडल्पट्टरु वदरिन्द ऎरडन्नू सेरिसि तिळिसल्पट्ट अंशवन्नु बोधिसिदरु. हिन्दॆ हेळल्पट्ट दुदु, तत्त्वतयगळु ऒट्टिगॆ सेरिरुवदरल्लि, ऎरडु तत्वगळाद चिदचित्तुगळिगॆ सम्बन्धवु अनादि ऎन्दू, अचित्तिनल्लिरुव त्रिगुणक्कॆ वशनागि ई चेतननु माडुव सुकृत दुष्कृतगळिगनुसारवागि उत्कृष्टा पकृष्ण जन्मसङ्गतिगळॆन्दू, उत्कृष्ट शरीरगळाद देव मनुष्य शरीरगळु प्राप्तवादागले ईतनु उपायानुष्ठान वन्नु माडि ई हेय प्रकृतियिन्द बिडुगडॆयन्नु हॊन्दबेकॆन्दू, भगवन्तनल्लि भक्तियोगवन्नु माडलु योग्यवाद शरीरप्राप्ति इरुवागले अदन्ननुष्ठिसि बन्धवन्नु कळॆदुकॊण्डु अमोघवागि अत्याश्चय्यकरवाद स्वस्वरूपा विर्भाव वन्नु पडॆदु मुक्तियन्नु हॊन्दतक्कद्दॆन्दु उपदेशिसल्पट्टितु. ई प्रकृति पुरुष विषयवु हिन्दॆ प्रथम पट्टदल्लि हेळिदुदे, ई ऎरडु अध्याय गळल्लि विशोधिसल्पट्टिदुदु. मध्यम मट्टदल्लि हेळल्पट्ट, ई चिदचित्तुगळन्ने शरीरवागि अवुगळिगॆ तानु आत्मावागि, अवुगळिगॆ नियामकनागि अवुगळॊन्दिगेने इरुव मूरनॆय तत्त्ववाद ईश्वरतत्व विषयवु हेळल्पडुत्तदॆन्दु सहवागि तिळिसुवदक्कागि, १३, १४ नॆय अध्यायगळल्लि हेळल्पट्ट अंशवन्नु ऒट्टिगॆ सूचिसि दरु; अदन्नु इदानीं ऎन्दारम्भिसि हेळुवाग तम्म गुरुगळाद श्री यामुन मुनिगळ ई १५ नॆय अध्यायद सह श्लोकवाद “ अचिनिशाद्वि शुद्धाच्च “अचिन्निशाद्विशुद्धात्म चेतनात्पुरुषोत्तमः। व्यापनाद्धरणाामादन्यः पञ्चद शोदितः” ऎम्बुदन्ननुसरिसि सब्बतियन्नु दयपालिसुत्तारॆ. प्रकृति सम्बन्धविरुव बद्ध जीवरुगळिगिन्तलू, मत्तु प्रकृति सम्बन्धवु तॊलगि परिशुद्धराद मुक्त जीवरुगळि गिन्तलू, परम विलक्षणवागिरुव भगवन्तनु बेरॆयागि पुरुषोत्तमनॆनिसुवनु, एतरिन्दॆन्दरॆ, ऎल्लवन्नू व्यापिसिरुवनु, ऎल्लवन्नू भरिसुव शक्तियुळ्ळवनु, ऎल्लक्कू स्वामियागि नियमिसुव शक्तियुळ्ळवनु ऎन्दु कारणवन्नु अनुग्रहिसिरुत्तारॆ, इदानीं. ई १५ नॆय अध्यायदल्लादरो (१) भजनीयस्य भगवतः - उप्प सिसलु योग्यनाद भगवन्तन कराक्षरात्मक बद्ध मुक्ति विभूतिम त्वं-क्षरा क्षर शब्दगळिन्द हेळल्पट्ट स्वभाव विकारवेनु तद्राहित्यवेनु इवुगळुळ्ळ बद्ध मुक्तरूपदल्लिरुव ऎरडु विध नियाम्य वरदिन्द सेरिरुव भाववन्नू, (२) विभूतिभूतात् क्षराक्षरपुरुषद्वयान् - हीगॆ तनगॆ विभूतिगळाद बद्ध मुक्तराद ऎरडु विध जीवात्मरुगळिगिन्त, निखिलहेयप्रत्यनीककल्याणैकतानतया - समस्त हेयग णगळिगू प्रतिभट रूपवाद ऎन्दरॆ अवुगळ गन्धवु स्वल्पवू इल्लदॆ, कल्याणगुणगळिगॆ मुख्याश्रयनागिरुवदरिन्द, अत्यन्तोत्कर्षेण विसजातीयस्य भगवतः - निरतिशयवाद उत्कर्षविरुवदरिन्द अवुगळ गिन्त विलक्षणनागिरुव भगवन्तन, पुरुषोत्तमत्वं च- पुरुषश्रेष्ठतमत्ववन्नू वु मारभते - हेळल, प्रारम्भिसल्पडुत्तदॆ. श्रीयामुन मुनिगळ सह श्लोकदल्लि ऒन्दे विषयवु हेळिरुवाग श्री भाष्यकाररु ऎरडॆन्दु हेळिदुदु हेगॆ ऎन्दरॆ, इवुगळिगिरुव भगवन्तन व्याप्ति यू स्वामित्ववू श्री यामुनमुनि गळिन्द हेळल्पट्टिरुवदरिन्द इवॆरडू अवरिन्दलू हेळल्पट्टवॆन्दु भाविसतक्कद्दा गिरुत्तदॆ. विभूति भूतात् ऎन्दु श्री भाष्यकारर दिव्य सूक्तियल्ले श्री यामुन मुनिगळु कॊट्ट व्यापनादि मूरु हेतुगळू अन्तर्गतगळु; स्वामिगॆ वैलक्षण्य वन्नु हेळुव सन्दर्भदल्लि निखिलहेय प्रत्यनीक कल्या कतानतया ऎन्दु हेळल्पट्टिरुत्तदॆ. भगवन्तनु क्षरनिगिन्त विलक्षणनेनो सरिये, आदरॆ मुक्तनु परिशुद्धनागिरुवाग अवनिगिन्त हेगॆ ई विषयदल्लि विलक्षणनॆन्दरॆ, मुक्तनिगॆ बहु कालदवरॆगू हेय सम्बन्धवित्तु; ईतनिगादरो हेयगन्धवे इल्लवु. मुक्त नु अणुवु, पुरुषोत्तमनु विभुवु. ई आध्यायदल्लि ईश्वरतत्व वैलक्षण्यवु विशोधि सल्पडुत्तदॆ; ऎन्दरॆ ऊर्ध्वमूल मधश्या खं ऎन्देनो प्रारम्भिसि, ऒन्दु अश्वत्थ वृक्ष कल्पनॆयु, हेळल्पट्टिदॆयल्ला इदु एनु ऎन्दु केळिदरॆ अदक्कू उत्तर वन्नु सण्ण तिरूपवागिये तिळिसुत्तारॆ तत्र तावत्-आ सन्दर्भदल्लि ऎन्दरॆ ईश्वर तत्व विशोधनॆ माडुव विषयदल्लि, मॊदलु असण्ण रूप शस्त्रचिन्न बां- ऐहिक विषयवाद संसारदल्लि सङ्ग राहित्य रूपवाद शस्त्रदिन्द कत्तरिसिल्पट्ट बन्धवुळ्ळ, अक्षरा ख्यविभूतिं - मुक्तात्मनॆम्ब विभूतियन्नु, वस्तुम् - हेळुवदक्कागि, छेद्यरूपबना कारेण विततं - भेदिसलु योग्यवाद बन्धरूपदिन्द व्याप्तवागि तोरिबरुव, अचित्परिणामविशेषं - अचित्परिणामविशेषं - अचित्तिन परिणामवन्नुळ्ळ प्राणिगळ देहविशेषवन्नु, अश्वत्थ वृक्षाकारं - अश्वत्थ वृक्षद आकारवुळ्ळद्द नागि, कल्पर्य - श्रुतियल्लि समानवृक्षं” ऎम्बल्लि हेळिरुव अंशवन्न रूपक माडि हेळुववरागि, श्री भगर्वा उवाच - श्री कृष्ण भगवानरु हेळुत्तारॆ. ई नम्म देहवु बन्धरूपवागिरुवदरिन्द वृश्चिते ऎन्दरॆ छिद्यते ऎम्ब व्युत्पत्तियिन्द छेदनार्हवादुदरिन्द वृक्षवागि भाविसल्पट्टिरुवदु; वृक्ष गळल्लि शाखोपशाखॆगळागि बॆळॆयुव शक्तियिरुवदरिन्द अश्वत्थ वृक्षरूपदल्लि रूपक माडल्पट्टिरुत्तदॆ. चतुरुखने बुडवागि मॊदलु माडिकॊण्डु दक्ष प्रजापति, अनन्तर दाम्पत्यभावदिन्द इतररु, हेगॆ अगाधवागि बॆळॆदुबन्दिरुवद रिन्द अश्वत्थ वृक्ष साम्यवु. इदन्नु छेदिसलु शस्त्रवु यावुदु ऎन्दरॆ संसार दल्लि सण्णवन्नु तॊरॆदु परमात्मनन्नु ऐकान्त्यदिन्द भजिसुव भक्तियोगवे; आदुद
+</details>
+
+<details><summary>सम्पत्कुमारन् (En) (यान्त्रिक-पाठः)</summary>
+
+In the chapter relating to the ketra (e, the XIII chapter), it has been stated, after a thorough examination of the nature of the prakrts and of the self, that the association of the self which is exceed. ingly pure and constituted solely of unlimited knowledge, with the prakrts, which has evolved into the forms of goods etc, causes the flow of attachment to the gunas of the prakrts and is without beguining In the next chapter, it was stated that the association of the self with the prakrit in its two states as effect and cause has for its roots attach- ment to the gunas and is brought about by the Lord Himself Then the ways of attachment to the gunas were described in detail Finally it was taught that the realisation of the true nature of the self preceded by the removal of attachment to the gunas, has its roots in devotion to the Lord.
+
+Now (in the present chapter) He (Sri Krspa) proceeds to speak about the adorable Lord exercising sovereign control over the destruc- tible and the indestructible entities consisting of the bound and the free (souls) and to teach that the Lord is the Supreme Person, as, by reason of supreme greatness because of His being the opposite of all that is evil and His remaining as the sole seat of auspicious qualities He is of a different kind from both the destructible and indestructible kinds of souls which form the subjects of His sovereign control 731 There, in order to speak of that object of (His) sovereign rule which is known as the indestructible (aksara), and the bondage of which has been cut off by the weapon in the form of non-attachment, the Lord describes the image of an afvattha tree to represent the parti- cular modification of non-intelligent matter which has spread itself in the form of the bondage to be cut off.
+
+**Notes:**  
+781. Vide G. 8. 19.
+</details>
+
+<details><summary>के. आर्. कृष्णस्वामी (En) (यान्त्रिक-पाठः)</summary>
+
+It was shown after due examination in chapter 13 of Kshetra (Field) and Kshetrajna (Field knower), termed respectively as Prakriti and Purusha, that the Purusha, who is of the nature of pure knowledge, takes the form of deva, man etc. due to union with Prakriti and it was related to the 'attachment to the Gunas of the Prakriti'.
+
+In the following chapter, that is chapter 14, the following aspects were dealt with: (i) The combination of the self and Prakriti in Kaaryavasthe (effect) and Kaaranaavasthe(cause) relates itself to Gunas for its source and it is the Lord who decides it, (ii) The circumstances of attachment to Gunas and annihilation of the same through devotion to the Lord after which the true nature of the self is achieved.
+
+In the present chapter, the ever adorable Lord is stated as having Kshara and Akshara selves (or bound selves and imperishable selves) constituting the Universe over which the Lord has absolute control.
+
+It is stated that the Lord is the Supreme Person, having kalyaana gunas (auspicious qualities) and being free from anything evil or antagonistic and as such they are separate or different from Kshara and Akshara selves, and that they constitute His glory.
+
+The Lord clarifies further the Akshara's (or liberated selves') manifestation, whose bondage has been severed through the sword of non-attachment; He also describes as to how the Kshara (non intelligent Prakriti) has to be modified for severing the bondage the Lord brings in the comparison of 'Prakriti leading to banyan tree (Ashvattha vriksha). bondage' with
+</details>
+</details>
+</details>
+
+<details><summary>Govindacharya</summary>
+
+Śrī Yāmunāchārya, Gītārtha-Saṅgraha, (Stanza, 19).
+
+Distinct from souls, both stained and cleansed, is the Lord Supreme, For He's in all, props, owns, rules. Such is Fifteenth's theme'. Śrī Yogī Pārthasārathi Aiyaṅgār.
+
+IN the Lecture (XIII), treating of the distinction between the natures of matter and soul in their relationship as Kshetra (the abode) and Kshetrajña (the abider) respectively, it was shown that the association of the pure and infinitely (essentially) conscious soul with matter as represented by the bodies of deva, man etc.,—brought about by his attachment for eons to the qualities (of matter)—was one which has had no beginning.
+
+In the next Lecture (XIV), the points treated of were that:—
+
+(1) This association with matter in both its subtle and manifested forms, due to the attachment which the soul has for (matter's) qualities—is by the decrees of the Blessed Lord Himself (XIV-3 and 4);
+
+(2) The manner, in some detail, in which this association with the qualities is formed (XIV-6 to 25); and that
+
+(3) The method by which to surmount these qualities and realise soul nature is by Loving Devotion to the Blessed Lord (XIV-26-27).
+
+Now in this Lecture (XV), will be shown how the Worshippable Blessed Lord's Sovereign glory of the Universe is constituted of kshara—transient bound souls[^gov_15_1_1]—and akshara—freed souls, for eternity[^gov_15_1_2]—and how from this twofold kshara and akshara souls constituting His Kosmos the Lord differs, He being the Supreme Person (Purushottama), supreme beyond description, and distinguished as He who is endowed with Glorious Attributes, as he Who is exempt from all that is evil. For the elucidation of this truth, the Blessed Lord takes the Aṣvattha Tree as the symbol,[^gov_15_1_3] to represent the evolved material universe as one of bondage (or keeping the kshara souls in bondage) and as one which (i. e., the Tree) the souls ought to exterminate, so that the kshara souls may escape from the bondage (in this Tree of Saṃsāra), to become the akshara souls of His glorious scheme of evolution. And this freedom (from the Tree of Saṃsāra) is to be effected by cutting the Tree asunder by the weapon of non-attachment.
+
+[^gov_15_1_1]: Called Līlā-vibhūti or Bhoga-vibhūti.
+
+[^gov_15_1_2]: Called Nitya-vibhūti-
+
+[^gov_15_1_3]: For yogic interpretation of this Symbol consult Uttara-Gīta : ch : II-15, 17. Also see Simon Magus, p: 78.
+</details>
+
+<details><summary>विजय-राघवः (क) (यान्त्रिक-पाठः) - गीतार्थसङ्ग्रहः</summary>
+
+श्रियॆ नव श्रीम द्यामुन मुनि प्रणीते श्रीमतार्थसङ्ख हे पञ्चदशाध्याय सहार्थ अचिम्मिश्रा द्विशुद्धाच्च चेतनात्पुरुषोत्तमः। व्यापना दृरणा ताम्याद न्यः पञ्चदशोदितः॥
+
+ई श्लोकद तात्परवन्नु श्री यतिवय्यरु ई अध्यायद अवतारिकॆयल्लि “इदा नीं ऎन्दारम्भिसि, “पुरुषोत्तमत्वं वस्तु मारभ के”ऎन्दु पूरैसिद वाक्य दिन्दतिळिसिरुत्तारॆ. आदुदरिन्द श्रीनिगमान्य देशिकरू बेरॆ व्याख्यानवन्नु अनुग्रहिस लिल्लवु. अचि निश्रात् चेतनात् - जडप्रकृतिय सम्बन्धवुळ्ळ क्षरशब्द वाच्यनाद बद्द पुरुषनिगिन्तलू, विशुद्दाच्च चेतना - अन्तह प्रकृतिसम्बन्धवन्नु नीगिकॊण्डु परिशुद्धनाद मुक्तात्मनिगिन्तलू, पुरुषोत्तमः-पुरुषोत्तमनॆनिसिद सत्येश्वरनु व्यापना त - सत्ववन्नू व्यापिसि समस्त चिदचित्तू तनगॆ अपृथद्द विशेषण रूपदल्लि शरीरवागियू अवुगळिगॆल्ला तानु आत्मावागि यू, इरुवदरिन्द, भरणात्- अवुगळन्नॆल्ला सत्तॆयन्नित्तु भरिसुवदरिन्दलू, स्वानात् - अवुगळिगॆल्ला तानु नियामकनागि, स्वामियागि, शेषियागिरुवदरिन्दलू, अन्यः- आ क्षराक्षरराद चेत नरिगिन्तलू विलक्षणनागि बेरॆयादवनु,द्रव्यवे बेरॆबेरॆ ऎम्बभाववु, इति ऎन्दु इट्टुकॊळ्ळबेकु, ऎम्बदागि, पञ्चदशोदितः - ई १५नॆय अध्यायदल्लि हेळ ल्पट्टितु. इदु १६, १७नॆय श्लोकगळल्लि उपपादितवु. ई श्लोकगळल्लि हेळिरु वदु सारभूतविषयवागि गुह्यतमवॆन्दु हेळल्पट्टिरुवदरिन्द इष्टु मात्रवे मुख्यवागि हेळिदरु. व्यासनात्, भरणात्, स्वाम्यात् ऎन्दु मूरु हेतु गळिन्द पुरुषोत्तमत्ववु स्थापिसल्पट्टिरुत्तदॆन्दु हेळिदरल्ला अदु ऎल्लि ऎन्दरॆ अदू, “यो लोकत्रय माविश्य भिभव्यय ईश्वरः” ऎन्दु अदे १७नॆय श्लोकद उत्तरार्धदल्ले हेळल्पट्टिरुत्तदॆ; ईश्वर शब्ददिन्द ई त्रिविध चेतनरू तन्न स्वत्तु, तानु अवरिगॆ स्वामियु ऎम्बुदु तोरिबरुत्तदॆ. इदरिन्द “पतिं विश्व साक्षेश्वरं शिव मच्चु तं” ऎम्ब श्रुत्यर्थवु इल्लि उपपादितवु. तानु ऎल्ला चेतनरिगू आत्मा ऎम्बुदु “सस्य चाहं हृदि सन्नि नि” ऎम्ब १२नॆय श्लोकदल्लू “ममैवांशजीवलोके” ऎम्ब ७नॆय श्लोकदल्लू उपदेशि सल्पट्टिरुत्तदॆ; १३नॆय श्लोकदल्लू “धारयामह मोजसा” ऎम्बदरल्लू भर णवु हेळल्पट्टिरुत्तदॆ; हागॆये ईश्वरत्वक्कॆ बेकाद सत्व नियमनत्ववू तनगे उण्टॆन्दु १५नॆय श्लोकदल्लि उपपादितवु. आदुदरिन्द ई अध्यायदल्लि ई समस्त चिदचित्तुगळू तन्न विभूति ऎन्दु हिन्दॆ हेळिदुदन्ने विशदीकरिसि, ई ऎल्ला चिदचित्तुगळू तन्न स्वत्तॆन्दू तानु ऎल्लक्कू स्वामियागि नियामकनॆन्दू, सङ्ख हक स्वभावविकारवुळ्ळ ई बद्ध चेतननिगॆ प्राप्यवागुव क्षेत्रवु भेद्यवाद वृक्षरूप वादुदॆन्दू, अदन्नु छेदिसलु तानु क्षेत्रक्किन्त विलक्षणनॆन्दू, प्रकृति सम्बन्ध विरुव क्षरपुरुषरु, प्रकृति सम्बन्धविल्लद दिव्यतेजस्वरूपवुळ्ळ अक्षर पुरुषरू, हीगॆ त्रिविध चेतनराद बद्धमुक्त नित्यरुगळन्नू व्यापिसि नियमिसुव शक्तियुळ्ळव नागि परम विलक्षणनागिरुव वुरुषोत्तमने तानॆन्दू, इन्तह ज्ञानवु सार भूतवागि उपायानुष्ठानक्कॆ हेतुवागुत्तदॆन्दू उपदेशिसल्पट्टितु.
+</details>
